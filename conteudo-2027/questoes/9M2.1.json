@@ -448,9 +448,9 @@
     "explicacao_acerto": "Correto! 500 + 700 + 800 = 2 000 mL = 2 L.",
     "explicacao_erro": "Somamos 2 000 mL e dividimos por 1 000: 2 L.",
     "explicacao_alternativas": {
-      "A": "1,5 L não confere: faltou 500 mL.",
-      "C": "2,5 L não confere: passou 500 mL.",
-      "D": "3 L não confere: soma incorreta."
+      "A": "Faltou 500 mL.",
+      "C": "Passou 500 mL.",
+      "D": "Soma incorreta."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -498,7 +498,7 @@
     "explicacao_alternativas": {
       "A": "Multiplicou por 10.",
       "B": "Multiplicou por 1 000.",
-      "D": "0,08 cm não confere: dividiu por 10."
+      "D": "Dividiu por 10."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -585,7 +585,7 @@
     "explicacao_acerto": "Correto! 25% de 60 min = 60 ÷ 4 = 15 min.",
     "explicacao_erro": "1/4 de hora equivale a 15 minutos.",
     "explicacao_alternativas": {
-      "B": "10 min não confere: erro de fração.",
+      "B": "Erro de fração.",
       "C": "20 min é 1/3 de hora.",
       "D": "Confundiu % com minutos."
     },
@@ -756,7 +756,7 @@
     "explicacao_erro": "50 cm divididos por 100 resultam em 0,5 m.",
     "explicacao_alternativas": {
       "A": "Não converteu cm para m.",
-      "C": "Multiplicou errado.",
+      "C": "Multiplicou 5 × 10 sem converter cm para m.",
       "D": "Dividiu por 1 000."
     },
     "figura": {
@@ -813,9 +813,9 @@
     "explicacao_acerto": "Correto! 4 × 60 = 240 s.",
     "explicacao_erro": "Multiplicando 4 minutos por 60 segundos obtemos 240 s.",
     "explicacao_alternativas": {
-      "A": "120 s não confere: 2 min.",
-      "B": "180 s não confere: 3 min.",
-      "D": "300 s não confere: 5 min."
+      "A": "2 min.",
+      "B": "3 min.",
+      "D": "5 min."
     }
   },
   {
@@ -841,8 +841,8 @@
     "explicacao_erro": "Para passar de g para kg dividimos por 1 000: 0,75 kg.",
     "explicacao_alternativas": {
       "A": "Dividiu por 10 000.",
-      "C": "7,5 kg não confere: dividiu por 100.",
-      "B": "75 kg não confere: dividiu por 10."
+      "C": "Dividiu por 100.",
+      "B": "Dividiu por 10."
     }
   },
   {
@@ -867,9 +867,9 @@
     "explicacao_acerto": "Correto! 3,2 × 100 = 320 cm.",
     "explicacao_erro": "1 m = 100 cm, logo 3,2 m = 320 cm.",
     "explicacao_alternativas": {
-      "B": "32 cm não confere: × 10.",
-      "C": "3 200 cm não confere: × 1 000.",
-      "D": "0,32 cm não confere: ÷ 10."
+      "B": "× 10.",
+      "C": "× 1 000.",
+      "D": "÷ 10."
     }
   },
   {
@@ -894,9 +894,9 @@
     "explicacao_acerto": "Correto! 1 t = 1 000 kg; 2,5 × 1 000 = 2 500 kg.",
     "explicacao_erro": "Multiplicando por 1 000 obtemos 2 500 kg.",
     "explicacao_alternativas": {
-      "A": "250 kg não confere: × 100.",
-      "C": "25 000 kg não confere: × 10 000.",
-      "D": "25 kg não confere: × 10."
+      "A": "× 100.",
+      "C": "× 10 000.",
+      "D": "× 10."
     }
   },
   {
@@ -921,9 +921,9 @@
     "explicacao_acerto": "Correto! 180 ÷ 60 = 3 h.",
     "explicacao_erro": "Dividindo os minutos por 60 obtemos 3 horas.",
     "explicacao_alternativas": {
-      "A": "2 h não confere: 120 min.",
-      "B": "4 h não confere: 240 min.",
-      "D": "5 h não confere: 300 min."
+      "A": "120 min.",
+      "B": "240 min.",
+      "D": "300 min."
     }
   },
   {
@@ -1024,9 +1024,9 @@
     "explicacao_acerto": "Correto! 20 ÷ 10 = 2 cm.",
     "explicacao_erro": "Como 1 cm = 10 mm, dividimos 20 por 10: 2 cm.",
     "explicacao_alternativas": {
-      "A": "0,2 cm não confere: dividiu por 100.",
+      "A": "Dividiu por 100.",
       "C": "Multiplicou por 10.",
-      "B": "20 cm não confere: não converteu."
+      "B": "Não converteu."
     }
   },
   {
@@ -1051,9 +1051,9 @@
     "explicacao_acerto": "Correto! 1 m³ = 1 000 L; 2,5 × 1 000 = 2 500 L.",
     "explicacao_erro": "Multiplicando metros cúbicos por 1 000 obtemos 2 500 L.",
     "explicacao_alternativas": {
-      "C": "25 L não confere: × 10.",
-      "B": "250 L não confere: × 100.",
-      "D": "25 000 L não confere: × 10 000."
+      "C": "× 10.",
+      "B": "× 100.",
+      "D": "× 10 000."
     },
     "figura": {
       "molde": "tabela",
@@ -1098,9 +1098,9 @@
     "explicacao_acerto": "Correto! 1 200 + 1 500 + 1 300 = 4 000 m = 4 km.",
     "explicacao_erro": "Somando 4 000 m e dividindo por 1 000 obtemos 4 km.",
     "explicacao_alternativas": {
-      "A": "3 km não confere: soma incorreta.",
-      "C": "3,5 km não confere: soma incorreta.",
-      "D": "4,5 km não confere: soma incorreta."
+      "A": "A soma dos três dias é 1 200 + 1 500 + 1 300 = 4 000 m = 4 km.",
+      "C": "A soma dos três dias é 1 200 + 1 500 + 1 300 = 4 000 m = 4 km.",
+      "D": "A soma dos três dias é 1 200 + 1 500 + 1 300 = 4 000 m = 4 km."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1146,7 +1146,7 @@
     "explicacao_acerto": "Correto! 3 − 2,75 = 0,25 km = 250 m.",
     "explicacao_erro": "A resposta correta é 250 m (3 − 2,75 = 0,25 km = 250 m).",
     "explicacao_alternativas": {
-      "A": "25 m não confere: esqueceu um zero.",
+      "A": "Esqueceu um zero.",
       "B": "Calculou 3 − 2,25.",
       "D": "Respondeu o valor atual."
     },
@@ -1324,9 +1324,9 @@
     "explicacao_acerto": "Correto! 2 000 ÷ 250 = 8 copos.",
     "explicacao_erro": "Convertendo 2 L em 2 000 mL e dividindo por 250 mL: 8 copos.",
     "explicacao_alternativas": {
-      "C": "4 não confere: para 1 L.",
-      "B": "6 não confere: para 1,5 L.",
-      "D": "10 não confere: para 2,5 L."
+      "C": "Para 1 L.",
+      "B": "Para 1,5 L.",
+      "D": "Para 2,5 L."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1412,9 +1412,9 @@
     "explicacao_acerto": "Correto! 0,05 × 1 000 000 = 50 000 m².",
     "explicacao_erro": "Deslocamos a vírgula 6 casas à direita: 50 000 m².",
     "explicacao_alternativas": {
-      "A": "Errou o fator de conversão.",
+      "A": "Multiplicou por 10 000 em vez de 1 000 000.",
       "C": "Multiplicou por 100 000.",
-      "D": "500 000 m² não confere: um zero a mais."
+      "D": "Um zero a mais."
     },
     "figura": {
       "molde": "tabela",
@@ -1459,9 +1459,9 @@
     "explicacao_acerto": "Correto! 1 h = 3 600 s; 3 600 × 2 mL = 7 200 mL = 7,2 L.",
     "explicacao_erro": "7 200 mL divididos por 1 000 resultam em 7,2 L.",
     "explicacao_alternativas": {
-      "A": "0,72 L não confere: dividiu errado.",
+      "A": "0,72 L equivale a apenas 360 s (6 min), não 1 hora.",
       "B": "Calculou para meia hora.",
-      "D": "72 L não confere: um zero a mais."
+      "D": "Um zero a mais."
     },
     "figura": {
       "molde": "tabela",
@@ -1506,8 +1506,8 @@
     "explicacao_acerto": "Correto! 10 × 3,6 = 36 km/h.",
     "explicacao_erro": "De m/s para km/h multiplicamos por 3,6: 36 km/h.",
     "explicacao_alternativas": {
-      "A": "Erro de multiplicação.",
-      "B": "Erro de multiplicação.",
+      "A": "10 × 3,6 = 36 km/h.",
+      "B": "10 × 3,6 = 36 km/h.",
       "C": "Arredondou para cima."
     },
     "figura": {
@@ -1590,9 +1590,9 @@
     "explicacao_acerto": "Correto! Lado = 2 m = 200 cm; área = 200 × 200 = 40 000 cm².",
     "explicacao_erro": "4 m² × 10 000 cm²/m² = 40 000 cm².",
     "explicacao_alternativas": {
-      "C": "400 cm² não confere: 200 cm × 2 cm.",
-      "B": "4 000 cm² não confere: faltou um zero.",
-      "D": "400 000 cm² não confere: sobrou um zero."
+      "C": "200 cm × 2 cm.",
+      "B": "Faltou um zero.",
+      "D": "Sobrou um zero."
     },
     "figura": {
       "molde": "malha_quadriculada",

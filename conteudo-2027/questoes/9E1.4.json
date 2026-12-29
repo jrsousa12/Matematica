@@ -456,9 +456,9 @@
     "explicacao_acerto": "Correto! Maior (30) − menor (24) = 6 °C.",
     "explicacao_erro": "Amplitude = máximo − mínimo = 30 − 24 = 6 °C.",
     "explicacao_alternativas": {
-      "A": "Erro de subtração.",
-      "C": "Erro de subtração.",
-      "D": "Erro de subtração."
+      "A": "30 − 24 = 6 °C.",
+      "C": "30 − 24 = 6 °C.",
+      "D": "30 − 24 = 6 °C."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -504,9 +504,9 @@
     "explicacao_acerto": "Correto! A mediana é o termo central de uma lista ordenada.",
     "explicacao_erro": "Na reta, a mediana separa a metade inferior da metade superior.",
     "explicacao_alternativas": {
-      "A": "Moda não confere: mais frequente.",
+      "A": "Mais frequente.",
       "B": "Diferença entre extremos.",
-      "D": "Frequência não confere: contagem."
+      "D": "Contagem."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -546,9 +546,9 @@
     "explicacao_acerto": "Correto! O valor 2 aparece duas vezes (maior frequência).",
     "explicacao_erro": "Observando a lista {0, 1, 2, 2, 3}, a moda é 2.",
     "explicacao_alternativas": {
-      "A": "0 não confere: aparece 1 vez.",
-      "B": "1 não confere: aparece 1 vez.",
-      "C": "3 não confere: aparece 1 vez."
+      "A": "Aparece 1 vez.",
+      "B": "Aparece 1 vez.",
+      "C": "Aparece 1 vez."
     },
     "figura": {
       "molde": "tabela",
@@ -866,7 +866,7 @@
     "explicacao_alternativas": {
       "B": "Ninguém calça número 38,4.",
       "A": "Não informa o mais vendido.",
-      "D": "Menor valor não confere: ignora a demanda."
+      "D": "Ignora a demanda."
     }
   },
   {
@@ -1075,9 +1075,9 @@
     "explicacao_acerto": "Correto! A média nunca é menor que o mínimo nem maior que o máximo.",
     "explicacao_erro": "Exemplo: média de 4 e 7 é 5,5, entre 4 e 7.",
     "explicacao_alternativas": {
-      "B": "maior que o maior deles não confere: impossível.",
-      "C": "menor que o menor deles não confere: impossível.",
-      "A": "sempre inteiro não confere: pode ser decimal."
+      "B": "Impossível.",
+      "C": "Impossível.",
+      "A": "Pode ser decimal."
     }
   },
   {
@@ -1386,7 +1386,7 @@
     "explicacao_alternativas": {
       "B": "Não se faz média de palavras.",
       "C": "Não se subtrai categorias.",
-      "D": "Desvio não confere: só para números."
+      "D": "Só para números."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -1474,8 +1474,8 @@
     "explicacao_erro": "Média = 46 ÷ 4 = 11,5 s; mediana = 10,5 s.",
     "explicacao_alternativas": {
       "A": "(10 + 11) ÷ 2 = 10,5 s está correta.",
-      "C": "Porque 10 é maior que 15 não confere: falso.",
-      "D": "Porque faltou ordenar não confere: já está ordenado."
+      "C": "10 é menor que 15; o tempo alto (15 s) é que eleva a média.",
+      "D": "Já está ordenado."
     },
     "figura": {
       "molde": "tabela",
@@ -1579,9 +1579,9 @@
     "explicacao_acerto": "Correto! Soma anterior = 4 × 7 = 28; nova soma = 28 + 2 = 30; nova média = 30 ÷ 5 = 6,0.",
     "explicacao_erro": "Dividindo a nova soma (30) por 5 alunos: 6,0.",
     "explicacao_alternativas": {
-      "B": "6,5 não confere: erro de divisão.",
-      "C": "5,0 não confere: erro de soma.",
-      "A": "4,5 não confere: erro de soma."
+      "B": "Nova soma: 28 + 2 = 30; nova média: 30 ÷ 5 = 6,0.",
+      "C": "Nova soma: 28 + 2 = 30; nova média: 30 ÷ 5 = 6,0.",
+      "A": "Nova soma: 28 + 2 = 30; nova média: 30 ÷ 5 = 6,0."
     },
     "figura": {
       "molde": "tabela",

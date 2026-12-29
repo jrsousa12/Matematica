@@ -401,9 +401,9 @@
     "explicacao_acerto": "Correto! Pelo princípio multiplicativo: 4 × 3 = 12 combinações.",
     "explicacao_erro": "Multiplicamos as opções: 4 sanduíches × 3 sucos = 12.",
     "explicacao_alternativas": {
-      "D": "6 não confere: somou 3 + 3.",
-      "B": "Erro de multiplicação.",
-      "C": "9 não confere: calculou 3 × 3."
+      "D": "Somou 3 + 3.",
+      "B": "4 × 3 = 12, não 8.",
+      "C": "Calculou 3 × 3."
     },
     "figura": {
       "molde": "tabela",
@@ -448,9 +448,9 @@
     "explicacao_acerto": "Correto! 4 camisetas × 3 calças = 12 conjuntos.",
     "explicacao_erro": "Usando o princípio multiplicativo: 4 × 3 = 12.",
     "explicacao_alternativas": {
-      "A": "7 não confere: somou 4 + 3.",
-      "C": "Erro de multiplicação.",
-      "D": "15 não confere: calculou 5 × 3."
+      "A": "Somou 4 + 3.",
+      "C": "4 × 3 = 12, não 10.",
+      "D": "Calculou 5 × 3."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -494,9 +494,9 @@
     "explicacao_acerto": "Correto! 2 × 3 = 6 caminhos diferentes.",
     "explicacao_erro": "Multiplicamos as escolhas de cada etapa: 2 × 3 = 6.",
     "explicacao_alternativas": {
-      "A": "5 não confere: somou 2 + 3.",
-      "B": "8 não confere: erro de cálculo.",
-      "D": "9 não confere: 3 × 3."
+      "A": "Somou 2 + 3.",
+      "B": "2 × 3 = 6, não 8.",
+      "D": "3 × 3."
     },
     "figura": {
       "molde": "tabela",
@@ -541,9 +541,9 @@
     "explicacao_acerto": "Correto! 3 × 2 = 6 quadradinhos.",
     "explicacao_erro": "Multiplicando largura pela altura: 3 × 2 = 6.",
     "explicacao_alternativas": {
-      "A": "5 não confere: somou 3 + 2.",
-      "C": "8 não confere: erro de contagem.",
-      "B": "10 não confere: erro de contagem."
+      "A": "Somou 3 + 2.",
+      "C": "3 × 2 = 6 quadradinhos.",
+      "B": "3 × 2 = 6 quadradinhos."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -599,9 +599,9 @@
     "explicacao_acerto": "Correto! 3 × 5 = 15 pizzas.",
     "explicacao_erro": "Pelo princípio multiplicativo: 3 × 5 = 15.",
     "explicacao_alternativas": {
-      "C": "8 não confere: somou 3 + 5.",
-      "B": "12 não confere: erro de tabuada.",
-      "D": "18 não confere: erro de tabuada."
+      "C": "Somou 3 + 5.",
+      "B": "3 × 5 = 15 pizzas.",
+      "D": "3 × 5 = 15 pizzas."
     },
     "figura": {
       "molde": "tabela",
@@ -800,7 +800,7 @@
     "explicacao_acerto": "Correto! 2 × 2 = 4 uniformes diferentes.",
     "explicacao_erro": "Aplicando o princípio multiplicativo: 2 × 2 = 4.",
     "explicacao_alternativas": {
-      "A": "2 não confere: apenas 2 opções.",
+      "A": "Apenas 2 opções.",
       "C": "Somou em vez de multiplicar.",
       "D": "Multiplicou por 2 a mais."
     },
@@ -844,9 +844,9 @@
     "explicacao_acerto": "Correto! 4 escolhas para entrar × 3 portas restantes para sair = 12.",
     "explicacao_erro": "Para não repetir a porta: 4 × 3 = 12.",
     "explicacao_alternativas": {
-      "A": "8 não confere: somou 4 + 4.",
+      "A": "Somou 4 + 4.",
       "B": "Permitiu sair pela mesma porta (4 × 4).",
-      "D": "20 não confere: calculou 4 × 5."
+      "D": "Calculou 4 × 5."
     }
   },
   {
@@ -871,7 +871,7 @@
     "explicacao_acerto": "Correto! 3 × 2 = 6 números.",
     "explicacao_erro": "Para o 1º algarismo há 3 opções e para o 2º restam 2: 6.",
     "explicacao_alternativas": {
-      "A": "3 não confere: apenas 3.",
+      "A": "Apenas 3.",
       "C": "Permitiu repetição (3 × 3).",
       "B": "Excedeu as possibilidades."
     }
@@ -898,9 +898,9 @@
     "explicacao_acerto": "Correto! 5 × 2 = 10 formas.",
     "explicacao_erro": "Multiplicando as escolhas: 5 × 2 = 10.",
     "explicacao_alternativas": {
-      "B": "7 não confere: somou 5 + 2.",
-      "C": "Erro de multiplicação.",
-      "D": "25 não confere: 5 × 5."
+      "B": "Somou 5 + 2.",
+      "C": "5 × 2 = 10 formas, não 12.",
+      "D": "5 × 5."
     }
   },
   {
@@ -925,9 +925,9 @@
     "explicacao_acerto": "Correto! 6 × 2 = 12 resultados.",
     "explicacao_erro": "Dado (6) × moeda (2) = 12.",
     "explicacao_alternativas": {
-      "A": "8 não confere: somou 6 + 2.",
-      "C": "10 não confere: erro de cálculo.",
-      "D": "18 não confere: 6 × 3."
+      "A": "Somou 6 + 2.",
+      "C": "6 × 2 = 12 resultados, não 10.",
+      "D": "6 × 3."
     }
   },
   {
@@ -954,7 +954,7 @@
     "explicacao_alternativas": {
       "A": "Apenas o número de questões.",
       "B": "Multiplicou 3 × 2.",
-      "D": "9 não confere: 3²."
+      "D": "3²."
     }
   },
   {
@@ -1056,8 +1056,8 @@
     "explicacao_erro": "Multiplicando as três etapas: 2 × 2 × 2 = 8.",
     "explicacao_alternativas": {
       "A": "Multiplicou apenas dois fatores.",
-      "B": "6 não confere: somou 2 + 2 + 2.",
-      "C": "12 não confere: erro de cálculo."
+      "B": "Somou 2 + 2 + 2.",
+      "C": "2 × 2 × 2 = 8 pratos, não 12."
     }
   },
   {
@@ -1082,9 +1082,9 @@
     "explicacao_acerto": "Correto! 3 × 2 × 4 = 24 configurações.",
     "explicacao_erro": "Multiplicamos todas as etapas: 3 × 2 × 4 = 24.",
     "explicacao_alternativas": {
-      "C": "9 não confere: somou 3 + 2 + 4.",
-      "B": "Erro de multiplicação.",
-      "D": "27 não confere: 3³."
+      "C": "Somou 3 + 2 + 4.",
+      "B": "3 × 2 × 4 = 24 configurações, não 18.",
+      "D": "3³."
     },
     "figura": {
       "molde": "tabela",
@@ -1180,8 +1180,8 @@
     "explicacao_acerto": "Correto! 2 × 3 × 5 = 30 trios diferentes.",
     "explicacao_erro": "Pelo princípio multiplicativo: 2 × 3 × 5 = 30.",
     "explicacao_alternativas": {
-      "A": "10 não confere: somou 2 + 3 + 5.",
-      "B": "24 não confere: erro de cálculo.",
+      "A": "Somou 2 + 3 + 5.",
+      "B": "2 × 3 × 5 = 30 trios, não 24.",
       "D": "Calculou 3 × 3 × 4."
     },
     "figura": {
@@ -1274,9 +1274,9 @@
     "explicacao_acerto": "Correto! 3 × 2 × 4 = 24 rotas.",
     "explicacao_erro": "Multiplicamos as escolhas dos três trechos: 3 × 2 × 4 = 24.",
     "explicacao_alternativas": {
-      "A": "9 não confere: somou 3 + 2 + 4.",
-      "B": "12 não confere: 3 × 4.",
-      "C": "Erro de multiplicação."
+      "A": "Somou 3 + 2 + 4.",
+      "B": "3 × 4.",
+      "C": "3 × 2 × 4 = 24 rotas, não 18."
     },
     "figura": {
       "molde": "tabela",
@@ -1362,7 +1362,7 @@
     "explicacao_alternativas": {
       "B": "Faltou um caminho.",
       "C": "Contou caminho que não é mais curto.",
-      "D": "6 não confere: calculou 3!."
+      "D": "Calculou 3!."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1505,9 +1505,9 @@
     "explicacao_acerto": "Correto! 5 × 5 × 10 × 10 = 2500 placas.",
     "explicacao_erro": "25 pares de letras × 100 pares de dígitos = 2500.",
     "explicacao_alternativas": {
-      "A": "250 não confere: 25 × 10.",
-      "B": "500 não confere: 5 × 100.",
-      "D": "5000 não confere: dobrou o total."
+      "A": "25 × 10.",
+      "B": "5 × 100.",
+      "D": "Dobrou o total."
     },
     "figura": {
       "molde": "tabela",
@@ -1562,7 +1562,7 @@
     "explicacao_alternativas": {
       "B": "Permitiu o zero na centena (5 × 4 × 3).",
       "C": "Permitiu repetição na dezena e unidade.",
-      "A": "100 não confere: 4 × 5 × 5."
+      "A": "4 × 5 × 5."
     },
     "figura": {
       "molde": "tabela",
@@ -1655,7 +1655,7 @@
     "explicacao_erro": "Existem 6 sequências diferentes com 2 passos D e 2 passos C.",
     "explicacao_alternativas": {
       "B": "Faltaram 2 caminhos.",
-      "C": "8 não confere: contou repetidos.",
+      "C": "Contou repetidos.",
       "D": "Não considerou ordens iguais."
     },
     "figura": {

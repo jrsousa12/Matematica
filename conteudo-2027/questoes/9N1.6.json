@@ -401,9 +401,9 @@
     "explicacao_acerto": "Correto! 2⁴ = 2 × 2 × 2 × 2 = 16.",
     "explicacao_erro": "Multiplicando o 2 por ele mesmo 4 vezes obtemos 16.",
     "explicacao_alternativas": {
-      "C": "8 não confere: 8 = 2³.",
+      "C": "8 = 2³.",
       "B": "12 = 2 × 6 (não é potência de 2).",
-      "D": "32 não confere: 32 = 2⁵."
+      "D": "32 = 2⁵."
     },
     "figura": {
       "molde": "tabela",
@@ -456,9 +456,9 @@
     "explicacao_acerto": "Correto! √9 = 3.",
     "explicacao_erro": "O ponto P está exatamente sobre o número 3, pois 3² = 9.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 2² = 4.",
-      "C": "4 não confere: 4² = 16.",
-      "D": "4,5 não confere: dividiu 9 por 2."
+      "A": "2² = 4.",
+      "C": "4² = 16.",
+      "D": "Dividiu 9 por 2."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -498,8 +498,8 @@
     "explicacao_acerto": "Correto! O lado mede √9 = 3 unidades.",
     "explicacao_erro": "Contando os quadradinhos ao longo do lado do quadrado Q, temos 3.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 2 × 2 = 4.",
-      "B": "4 não confere: 4 × 4 = 16.",
+      "A": "2 × 2 = 4.",
+      "B": "4 × 4 = 16.",
       "D": "9 é a área, não o lado."
     },
     "figura": {
@@ -556,9 +556,9 @@
     "explicacao_acerto": "Correto! 3³ = 3 × 3 × 3 = 27.",
     "explicacao_erro": "A terceira coluna (3³) atinge o valor 27.",
     "explicacao_alternativas": {
-      "A": "6 não confere: 6 = 3 × 2.",
-      "B": "9 não confere: 9 = 3².",
-      "C": "18 não confere: 18 = 2 × 9."
+      "A": "6 = 3 × 2.",
+      "B": "9 = 3².",
+      "C": "18 = 2 × 9."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -604,7 +604,7 @@
     "explicacao_acerto": "Correto! √(1/4) = √1 / √4 = 1/2.",
     "explicacao_erro": "Extraímos a raiz do numerador e do denominador: 1/2.",
     "explicacao_alternativas": {
-      "B": "Dividiu o denominador por 2 ao contrário (multiplicou).",
+      "B": "Multiplicou o denominador por 2 em vez de extrair a raiz quadrada.",
       "C": "Elevou ao quadrado em vez de extrair a raiz.",
       "D": "Inverteu a fração."
     },
@@ -808,9 +808,9 @@
     "explicacao_acerto": "Correto! 2⁴ = 16, que corresponde ao setor de 16%.",
     "explicacao_erro": "Calculando 2⁴ = 16%, encontramos o menor setor do gráfico.",
     "explicacao_alternativas": {
-      "A": "8% não confere: 8% = 2³.",
+      "A": "8 = 2³ (2⁴ = 16).",
       "C": "12% não é potência de 2.",
-      "D": "32% não confere: 32% = 2⁵."
+      "D": "32 = 2⁵ (2⁴ = 16)."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -856,9 +856,9 @@
     "explicacao_acerto": "Correto! 3⁴ ÷ 3² = 3⁴⁻² = 3² = 9.",
     "explicacao_erro": "Na divisão de potências de mesma base, subtraímos os expoentes: 3² = 9.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 3¹ = 3.",
+      "A": "3¹ = 3.",
       "B": "Multiplicou 3 × 2.",
-      "D": "27 não confere: 3³ = 27."
+      "D": "3³ = 27."
     }
   },
   {
@@ -937,9 +937,9 @@
     "explicacao_acerto": "Correto! 9 × 9 = 81.",
     "explicacao_erro": "A raiz quadrada de 81 é 9.",
     "explicacao_alternativas": {
-      "A": "7 não confere: 7² = 49.",
-      "C": "8 não confere: 8² = 64.",
-      "D": "40,5 não confere: dividiu por 2."
+      "A": "7² = 49.",
+      "C": "8² = 64.",
+      "D": "Dividiu por 2."
     }
   },
   {
@@ -964,9 +964,9 @@
     "explicacao_acerto": "Correto! 10³ = 10 × 10 × 10 = 1000.",
     "explicacao_erro": "O expoente 3 indica três zeros após o 1: 1000.",
     "explicacao_alternativas": {
-      "A": "30 não confere: 10 × 3 = 30.",
-      "B": "100 não confere: 10² = 100.",
-      "D": "10000 não confere: 10⁴ = 10000."
+      "A": "10 × 3 = 30.",
+      "B": "10² = 100.",
+      "D": "10⁴ = 10000."
     }
   },
   {
@@ -1068,8 +1068,8 @@
     "explicacao_erro": "Extraímos cada raiz antes de somar: 10 + 5 = 15.",
     "explicacao_alternativas": {
       "B": "10 + 15 = 25 (errou √25).",
-      "C": "35 não confere: erro de soma.",
-      "A": "50 não confere: 10 × 5 = 50."
+      "C": "Erro de soma.",
+      "A": "10 × 5 = 50."
     }
   },
   {
@@ -1096,7 +1096,7 @@
     "explicacao_alternativas": {
       "C": "Confundiu sinal do expoente com sinal da base.",
       "B": "Inverteu mas manteve o sinal negativo.",
-      "D": "1/2 não confere: 1/2 = 2⁻¹."
+      "D": "1/2 = 2⁻¹."
     },
     "figura": {
       "molde": "tabela",
@@ -1145,9 +1145,9 @@
     "explicacao_acerto": "Correto! √121 = 11 e √49 = 7; 11 − 7 = 4.",
     "explicacao_erro": "Calculando as raízes: 11 − 7 = 4.",
     "explicacao_alternativas": {
-      "A": "2 não confere: errado.",
-      "C": "3 não confere: errado.",
-      "D": "5 não confere: errado."
+      "A": "√121 − √49 = 11 − 7 = 4.",
+      "C": "√121 − √49 = 11 − 7 = 4.",
+      "D": "√121 − √49 = 11 − 7 = 4."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -1189,7 +1189,7 @@
     "explicacao_alternativas": {
       "A": "Dobrou a área em vez do lado.",
       "B": "Erro de multiplicação.",
-      "D": "80 não confere: excedeu 8²."
+      "D": "Excedeu 8²."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1288,9 +1288,9 @@
     "explicacao_acerto": "Correto! √25 = 5 e ∛8 = 2; 5 + 2 = 7.",
     "explicacao_erro": "Como 5² = 25 e 2³ = 8, a soma é 5 + 2 = 7.",
     "explicacao_alternativas": {
-      "A": "6 não confere: 5 + 1 = 6.",
-      "C": "8 não confere: 5 + 3 = 8.",
-      "B": "9 não confere: 5 + 4 = 9."
+      "A": "5 + 1 = 6.",
+      "C": "5 + 3 = 8.",
+      "B": "5 + 4 = 9."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -1366,9 +1366,9 @@
     "explicacao_acerto": "Correto! √50 = √(25 × 2) = 5√2.",
     "explicacao_erro": "Fatorando 50 = 25 × 2, tiramos √25 = 5 para fora da raiz: 5√2.",
     "explicacao_alternativas": {
-      "B": "2√5 não confere: 2² × 5 = 20.",
-      "C": "10√5 não confere: 10² × 5 = 500.",
-      "D": "25√2 não confere: 25² × 2 = 1250."
+      "B": "2² × 5 = 20.",
+      "C": "10² × 5 = 500.",
+      "D": "25² × 2 = 1250."
     },
     "figura": {
       "molde": "tabela",
@@ -1460,7 +1460,7 @@
     "explicacao_alternativas": {
       "A": "Dividiu 16 por 2 em vez de tirar a raiz.",
       "C": "Tirou a raiz apenas do denominador.",
-      "D": "<span class=\"frac\"><span>1</span><span>2</span></span> não confere: errado."
+      "D": "(1/2)² = 1/4, e não 9/16."
     },
     "figura": {
       "molde": "fracao_barra",
@@ -1540,7 +1540,7 @@
     "explicacao_erro": "Simplificando cada radical para a base √3: 2√3 + 3√3 = 5√3.",
     "explicacao_alternativas": {
       "A": "Não se pode somar radicandos diretamente.",
-      "C": "6√3 não confere: 2 + 3 = 5, não 6.",
+      "C": "2 + 3 = 5, não 6.",
       "B": "Inverteu o coeficiente e o radicando."
     },
     "figura": {
@@ -1628,8 +1628,8 @@
     "explicacao_acerto": "Correto! 1/8 + 1/4 = 1/8 + 2/8 = 3/8 = 0,375.",
     "explicacao_erro": "Convertendo 1/4 para 2/8 e somando 1/8 obtemos 3/8.",
     "explicacao_alternativas": {
-      "C": "1/8 não confere: apenas 2⁻³.",
-      "B": "2/8 não confere: apenas 2⁻².",
+      "C": "Apenas 2⁻³.",
+      "B": "Apenas 2⁻².",
       "D": "Erro na soma de frações."
     },
     "figura": {

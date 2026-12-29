@@ -572,9 +572,9 @@
     "explicacao_acerto": "Correto! x = 12 − 7 = 5.",
     "explicacao_erro": "Subtraindo 7 dos dois lados: x = 5.",
     "explicacao_alternativas": {
-      "C": "3 não confere: 3 + 7 = 10.",
-      "B": "4 não confere: 4 + 7 = 11.",
-      "D": "6 não confere: 6 + 7 = 13."
+      "C": "3 + 7 = 10.",
+      "B": "4 + 7 = 11.",
+      "D": "6 + 7 = 13."
     },
     "figura": {
       "molde": "tabela",
@@ -615,9 +615,9 @@
     "explicacao_acerto": "Correto! x = 18 ÷ 3 = 6.",
     "explicacao_erro": "Dividindo ambos os lados por 3: x = 6.",
     "explicacao_alternativas": {
-      "A": "4 não confere: 3 × 4 = 12.",
-      "C": "5 não confere: 3 × 5 = 15.",
-      "D": "9 não confere: 3 × 9 = 27."
+      "A": "3 × 4 = 12.",
+      "C": "3 × 5 = 15.",
+      "D": "3 × 9 = 27."
     },
     "figura": {
       "molde": "tabela",
@@ -658,9 +658,9 @@
     "explicacao_acerto": "Correto! x = 1 + 4 = 5.",
     "explicacao_erro": "Somando 4 aos dois lados: x = 5.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 3 − 4 = −1.",
-      "B": "4 não confere: 4 − 4 = 0.",
-      "D": "6 não confere: 6 − 4 = 2."
+      "A": "3 − 4 = −1.",
+      "B": "4 − 4 = 0.",
+      "D": "6 − 4 = 2."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -700,8 +700,8 @@
     "explicacao_acerto": "Correto! 2x = 8 ⇒ x = 4.",
     "explicacao_erro": "Subtraímos 1 (8) e dividimos por 2: x = 4.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 2×3+1 = 7.",
-      "C": "5 não confere: 2×5+1 = 11.",
+      "A": "2×3+1 = 7.",
+      "C": "2×5+1 = 11.",
       "B": "Não dividiu por 2."
     },
     "figura": {
@@ -749,8 +749,8 @@
     "explicacao_erro": "Multiplicando ambos os lados por 2: x = 12.",
     "explicacao_alternativas": {
       "D": "Dividiu em vez de multiplicar.",
-      "B": "8 não confere: somou.",
-      "C": "10 não confere: erro de tabuada."
+      "B": "Somou.",
+      "C": "10 ÷ 2 = 5, não 6 (6 × 2 = 12)."
     },
     "figura": {
       "molde": "tabela",
@@ -930,9 +930,9 @@
     "explicacao_acerto": "Correto! 5x = 25 ⇒ x = 5.",
     "explicacao_erro": "Somando 5 (25) e dividindo por 5: x = 5.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 5×3−5 = 10.",
-      "C": "4 não confere: 5×4−5 = 15.",
-      "D": "6 não confere: 5×6−5 = 25."
+      "A": "5×3−5 = 10.",
+      "C": "5×4−5 = 15.",
+      "D": "5×6−5 = 25."
     },
     "figura": {
       "molde": "tabela",
@@ -973,8 +973,8 @@
     "explicacao_acerto": "Correto! x = 20 − 8 = 12.",
     "explicacao_erro": "A resposta correta é 12 (x = 20 − 8 = 12).",
     "explicacao_alternativas": {
-      "A": "10 não confere: erro de conta.",
-      "B": "14 não confere: erro de conta.",
+      "A": "10 + 8 = 18, não 20.",
+      "B": "14 + 8 = 22, não 20.",
       "D": "Somou em vez de subtrair."
     },
     "arquivo": "questoes/9A1.1.json",
@@ -1016,9 +1016,9 @@
     "explicacao_acerto": "Correto! x = 36 ÷ 4 = 9.",
     "explicacao_erro": "A resposta correta é 9 (x = 36 ÷ 4 = 9).",
     "explicacao_alternativas": {
-      "A": "6 não confere: 4×6=24.",
-      "B": "8 não confere: 4×8=32.",
-      "C": "32 não confere: subtraindo 4."
+      "A": "4×6=24.",
+      "B": "4×8=32.",
+      "C": "Subtraindo 4."
     },
     "arquivo": "questoes/9A1.1.json",
     "habilidadeDoArquivo": "9A1.1",
@@ -1061,9 +1061,9 @@
     "explicacao_acerto": "Correto! x = 10 + 7 = 17.",
     "explicacao_erro": "A resposta correta é 17 (x = 10 + 7 = 17).",
     "explicacao_alternativas": {
-      "C": "3 não confere: subtraiu.",
-      "B": "13 não confere: erro de conta.",
-      "D": "70 não confere: multiplicou."
+      "C": "Subtraiu.",
+      "B": "13 − 7 = 6, não 10.",
+      "D": "Multiplicou."
     }
   },
   {
@@ -1088,9 +1088,9 @@
     "explicacao_acerto": "Correto! 2x = 10 ⇒ x = 5.",
     "explicacao_erro": "A resposta correta é 5 (2x = 10 ⇒ x = 5).",
     "explicacao_alternativas": {
-      "A": "4 não confere: 14.",
-      "C": "6 não confere: 18.",
-      "D": "11 não confere: somou 6 ao 16."
+      "A": "14.",
+      "C": "18.",
+      "D": "Somou 6 ao 16."
     },
     "arquivo": "questoes/9A1.1.json",
     "habilidadeDoArquivo": "9A1.1",
@@ -1132,8 +1132,8 @@
     "explicacao_acerto": "Correto! 3x = 9 ⇒ x = 3.",
     "explicacao_erro": "A resposta correta é 3 (3x = 9 ⇒ x = 3).",
     "explicacao_alternativas": {
-      "A": "2 não confere: 5.",
-      "B": "4 não confere: 11.",
+      "A": "5.",
+      "B": "11.",
       "D": "Não dividiu por 3."
     }
   },
@@ -1211,7 +1211,7 @@
     "enunciado": "Em 2x = 0, a única solução é x = 0.",
     "correta": true,
     "explicacao_acerto": "Correto! 0 ÷ 2 = 0.",
-    "explicacao_erro": "A afirmação é verdadeiro (0 ÷ 2 = 0)."
+    "explicacao_erro": "A afirmação é verdadeira (0 ÷ 2 = 0)."
   },
   {
     "id": "9A1.1_q069",
@@ -1227,7 +1227,7 @@
     "enunciado": "A solução de x − 3 = −5 é x = 2.",
     "correta": false,
     "explicacao_acerto": "Correto! x = −5 + 3 = −2 (não 2).",
-    "explicacao_erro": "A afirmação é falso (x = −5 + 3 = −2 (não 2))."
+    "explicacao_erro": "A afirmação é falsa (x = −5 + 3 = −2, não 2)."
   },
   {
     "id": "9A1.1_q070",
@@ -1251,9 +1251,9 @@
     "explicacao_acerto": "Correto! x = 10 ÷ (−2) = −5.",
     "explicacao_erro": "Divisão de sinais opostos dá negativo: −5.",
     "explicacao_alternativas": {
-      "B": "−8 não confere: erro.",
-      "C": "5 não confere: esqueceu o sinal.",
-      "A": "8 não confere: erro."
+      "B": "−2·8 = −16 e −2·(−8) = 16; o correto é x = 10 ÷ (−2) = −5.",
+      "C": "Esqueceu o sinal.",
+      "A": "−2·8 = −16 e −2·(−8) = 16; o correto é x = 10 ÷ (−2) = −5."
     }
   },
   {
@@ -1278,9 +1278,9 @@
     "explicacao_acerto": "Correto! 5x − 2x = 8 + 4 ⇒ 3x = 12 ⇒ x = 4.",
     "explicacao_erro": "Isolando x: 3x = 12 ⇒ x = 4.",
     "explicacao_alternativas": {
-      "C": "2 não confere: 6 ≠ 12.",
-      "B": "3 não confere: 11 ≠ 14.",
-      "D": "5 não confere: 21 ≠ 18."
+      "C": "6 ≠ 12.",
+      "B": "11 ≠ 14.",
+      "D": "21 ≠ 18."
     },
     "figura": {
       "molde": "tabela",
@@ -1321,9 +1321,9 @@
     "explicacao_acerto": "Correto! x − 2 = 5 ⇒ x = 7.",
     "explicacao_erro": "Dividindo por 3 e somando 2: x = 7.",
     "explicacao_alternativas": {
-      "A": "5 não confere: 3(3)=9.",
-      "C": "6 não confere: 3(4)=12.",
-      "D": "8 não confere: 3(6)=18."
+      "A": "3(3)=9.",
+      "C": "3(4)=12.",
+      "D": "3(6)=18."
     },
     "figura": {
       "molde": "tabela",
@@ -1364,9 +1364,9 @@
     "explicacao_acerto": "Correto! 2x = −8 ⇒ x = −4.",
     "explicacao_erro": "4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4.",
     "explicacao_alternativas": {
-      "B": "−2 não confere: erro de sinal.",
-      "A": "2 não confere: erro de sinal.",
-      "D": "4 não confere: erro de sinal."
+      "B": "4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4.",
+      "A": "4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4.",
+      "D": "4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -1444,9 +1444,9 @@
     "explicacao_acerto": "Correto! x/3 = 3 ⇒ x = 9.",
     "explicacao_erro": "Subtraímos 2 (3) e multiplicamos por 3: x = 9.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 1+2=3.",
-      "B": "6 não confere: 2+2=4.",
-      "C": "15 não confere: 5+2=7."
+      "A": "1+2=3.",
+      "B": "2+2=4.",
+      "C": "5+2=7."
     },
     "figura": {
       "molde": "tabela",
@@ -1519,9 +1519,9 @@
     "explicacao_acerto": "Correto! 20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas.",
     "explicacao_erro": "A resposta correta é 3 (20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas).",
     "explicacao_alternativas": {
-      "B": "2 não confere: 80.",
-      "C": "4 não confere: 140.",
-      "D": "5 não confere: 170."
+      "B": "80.",
+      "C": "140.",
+      "D": "170."
     },
     "figura": {
       "molde": "tabela",
@@ -1651,9 +1651,9 @@
     "explicacao_acerto": "Correto! x = (3 × 8) ÷ 4 = 6.",
     "explicacao_erro": "A resposta correta é 6 (x = (3 × 8) ÷ 4 = 6).",
     "explicacao_alternativas": {
-      "A": "4 não confere: 1/2.",
-      "C": "5 não confere: erro.",
-      "D": "7 não confere: erro."
+      "A": "1/2.",
+      "C": "5/8 e 7/8 não equivalem a 3/4 (6/8 = 3/4).",
+      "D": "5/8 e 7/8 não equivalem a 3/4 (6/8 = 3/4)."
     },
     "figura": {
       "molde": "fracao_barra",
@@ -1685,9 +1685,9 @@
     "explicacao_acerto": "Correto! MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12.",
     "explicacao_erro": "A resposta correta é 12 (MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12).",
     "explicacao_alternativas": {
-      "A": "10 não confere: 8,3.",
-      "B": "15 não confere: 12,5.",
-      "D": "20 não confere: 16,7."
+      "A": "8,3.",
+      "B": "12,5.",
+      "D": "16,7."
     },
     "figura": {
       "molde": "tabela",
@@ -1728,9 +1728,9 @@
     "explicacao_acerto": "Correto! 3x − 3 − 2x + 8 = 9 ⇒ x + 5 = 9 ⇒ x = 4.",
     "explicacao_erro": "Atenção ao sinal de −2 × (−4) = +8: x = 4.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 7.",
-      "C": "6 não confere: 11.",
-      "B": "8 não confere: 13."
+      "A": "7.",
+      "C": "11.",
+      "B": "13."
     },
     "figura": {
       "molde": "tabela",
@@ -1809,9 +1809,9 @@
     "explicacao_acerto": "Correto! 0,3x = 1,5 ⇒ x = 5.",
     "explicacao_erro": "Multiplicando tudo por 10: 5x + 15 = 2x + 30 ⇒ 3x = 15 ⇒ x = 5.",
     "explicacao_alternativas": {
-      "C": "x = 3 não confere: 3 ≠ 3,6.",
-      "B": "x = 4 não confere: 3,5 ≠ 3,8.",
-      "D": "x = 6 não confere: 4,5 ≠ 4,2."
+      "C": "3 ≠ 3,6.",
+      "B": "3,5 ≠ 3,8.",
+      "D": "4,5 ≠ 4,2."
     },
     "figura": {
       "molde": "tabela",

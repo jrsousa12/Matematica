@@ -402,7 +402,7 @@
     "explicacao_erro": "Substitua x por 4, multiplique por 3 e some 5.",
     "explicacao_alternativas": {
       "B": "Esqueceu de somar 5.",
-      "C": "Calculou 3 + 4 + 8.",
+      "C": "O valor correto é 3·4 + 5 = 17, não 15.",
       "D": "Multiplicou 5 por 4."
     },
     "figura": {
@@ -470,7 +470,7 @@
     "enunciado": "Para <strong>x = 0</strong>, a expressão <strong>5x + 9</strong> vale <strong>9</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 5·0 + 9 = 9.",
-    "explicacao_erro": "A afirmação é verdadeiro (5·0 + 9 = 9)."
+    "explicacao_erro": "A afirmação é verdadeira (5·0 + 9 = 9)."
   },
   {
     "id": "9A2.2_q054",
@@ -494,7 +494,7 @@
     "explicacao_acerto": "Isso! 5² − 1 = 25 − 1 = 24.",
     "explicacao_erro": "Eleve 5 ao quadrado e subtraia 1.",
     "explicacao_alternativas": {
-      "A": "9 não confere: calculou 2·5 − 1.",
+      "A": "Calculou 2·5 − 1.",
       "C": "Esqueceu de subtrair 1.",
       "D": "Somou 1 em vez de subtrair."
     },
@@ -567,9 +567,9 @@
     "explicacao_acerto": "Exato! 6² = 36 m².",
     "explicacao_erro": "A resposta correta é 36 m² (6² = 36 m²).",
     "explicacao_alternativas": {
-      "A": "12 m² não confere: calculou 2·6.",
+      "A": "Calculou 2·6.",
       "B": "24 m é o perímetro.",
-      "D": "48 m² não confere: calculou 8·6."
+      "D": "Calculou 8·6."
     },
     "figura": {
       "molde": "retangulo",
@@ -641,8 +641,8 @@
     "explicacao_acerto": "Certo! 2 + 2·4 = 2 + 8 = 10.",
     "explicacao_erro": "Multiplique y por 2 antes de somar x.",
     "explicacao_alternativas": {
-      "A": "6 não confere: calculou x + y.",
-      "B": "8 não confere: calculou 2x + y.",
+      "A": "Calculou x + y.",
+      "B": "Calculou 2x + y.",
       "C": "Calculou 2(x + y)."
     },
     "figura": {
@@ -678,7 +678,7 @@
     "enunciado": "Para <strong>k = 1</strong>, a expressão <strong>4k + 6</strong> vale <strong>10</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 4·1 + 6 = 10.",
-    "explicacao_erro": "A afirmação é verdadeiro (4·1 + 6 = 10)."
+    "explicacao_erro": "A afirmação é verdadeira (4·1 + 6 = 10)."
   },
   {
     "id": "9A2.2_q061",
@@ -748,9 +748,9 @@
     "explicacao_acerto": "Muito bem! 10 − 2·3 = 10 − 6 = 4.",
     "explicacao_erro": "Faça primeiro a multiplicação 2·3.",
     "explicacao_alternativas": {
-      "B": "2 não confere: calculou 10 − 8.",
+      "B": "Calculou 10 − 8.",
       "C": "Somou em vez de subtrair.",
-      "D": "24 não confere: fez (10 − 2)·3."
+      "D": "Fez (10 − 2)·3."
     }
   },
   {
@@ -827,9 +827,9 @@
     "explicacao_acerto": "Correto! 8/2 + 3 = 4 + 3 = 7.",
     "explicacao_erro": "Divida 8 por 2 e depois some 3.",
     "explicacao_alternativas": {
-      "A": "5 não confere: calculou 8/4 + 3.",
+      "A": "Calculou 8/4 + 3.",
       "C": "Não dividiu 8 por 2.",
-      "D": "19 não confere: calculou 8·2 + 3."
+      "D": "Calculou 8·2 + 3."
     },
     "figura": {
       "molde": "tabela",
@@ -900,7 +900,7 @@
     "explicacao_acerto": "Isso! (10·4)/2 = 20.",
     "explicacao_erro": "Multiplique base por altura e divida por 2.",
     "explicacao_alternativas": {
-      "A": "14 não confere: somou b + h.",
+      "A": "Somou b + h.",
       "B": "Esqueceu de dividir por 2.",
       "D": "Dividiu a soma por 2."
     },
@@ -965,9 +965,9 @@
     "explicacao_acerto": "Exato! 2·2 − 5 = 4 − 5 = −1.",
     "explicacao_erro": "Cuidado com o sinal: 4 − 5 = −1.",
     "explicacao_alternativas": {
-      "B": "1 não confere: calculou 5 − 4.",
+      "B": "Calculou 5 − 4.",
       "C": "Somou em vez de subtrair.",
-      "A": "9 não confere: fez 2·2 + 5."
+      "A": "Fez 2·2 + 5."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -1320,9 +1320,9 @@
     "explicacao_acerto": "Correto! (−2)² − 4 = 4 − 4 = 0.",
     "explicacao_erro": "Substitua x = −2 em cada opção.",
     "explicacao_alternativas": {
-      "A": "x² + 4 não confere: (−2)² + 4 = 8.",
-      "C": "x − 2 não confere: −2 − 2 = −4.",
-      "B": "2x + 2 não confere: 2(−2) + 2 = −2."
+      "A": "(−2)² + 4 = 8.",
+      "C": "−2 − 2 = −4.",
+      "B": "2(−2) + 2 = −2."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1419,8 +1419,8 @@
     "explicacao_erro": "Fatore a² − b² = (a + b)(a − b) para simplificar.",
     "explicacao_alternativas": {
       "B": "30 é a + b, não a − b.",
-      "C": "17 não confere: não é apenas a.",
-      "D": "13 não confere: não é apenas b."
+      "C": "Não é apenas a.",
+      "D": "Não é apenas b."
     },
     "figura": {
       "molde": "tabela",
@@ -1608,7 +1608,7 @@
     "explicacao_erro": "Calcule numerador e denominador e divida.",
     "explicacao_alternativas": {
       "A": "Esqueceu o termo xy.",
-      "B": "9 não confere: calculou 3².",
+      "B": "Calculou 3².",
       "D": "26 é apenas x³ − y³, faltou dividir por 2."
     },
     "figura": {

@@ -401,9 +401,9 @@
     "explicacao_acerto": "Correto! A sequência soma 2 a cada passo: 5, 7, 9, 11, 13.",
     "explicacao_erro": "Padrão: +2 em cada termo.",
     "explicacao_alternativas": {
-      "C": "11 não confere: 4º termo.",
-      "B": "12 não confere: somou 1.",
-      "D": "14 não confere: somou 3."
+      "C": "4º termo.",
+      "B": "Somou 1.",
+      "D": "Somou 3."
     },
     "figura": {
       "molde": "tabela",
@@ -460,9 +460,9 @@
     "explicacao_acerto": "Correto! 5, 10, 15, 20, 25.",
     "explicacao_erro": "A resposta correta é 25 (5, 10, 15, 20, 25).",
     "explicacao_alternativas": {
-      "A": "20 não confere: 4º termo.",
-      "C": "30 não confere: 6º termo.",
-      "D": "35 não confere: 7º termo."
+      "A": "4º termo.",
+      "C": "6º termo.",
+      "D": "7º termo."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -510,9 +510,9 @@
     "explicacao_acerto": "Correto! 3, 6, 12, 24.",
     "explicacao_erro": "Multiplicando por 2: 12 × 2 = 24.",
     "explicacao_alternativas": {
-      "A": "12 não confere: somou 6.",
-      "B": "16 não confere: erro.",
-      "D": "20 não confere: erro."
+      "A": "Somou 6.",
+      "B": "O 4º termo é o dobro de 12: 12 × 2 = 24.",
+      "D": "O 4º termo é o dobro de 12: 12 × 2 = 24."
     },
     "figura": {
       "molde": "tabela",
@@ -565,9 +565,9 @@
     "explicacao_acerto": "Correto! 2, 5, 8, 11, 14.",
     "explicacao_erro": "A resposta correta é 14 (2, 5, 8, 11, 14).",
     "explicacao_alternativas": {
-      "A": "13 não confere: 11+2.",
-      "C": "15 não confere: 11+4.",
-      "B": "16 não confere: 11+5."
+      "A": "11+2.",
+      "C": "11+4.",
+      "B": "11+5."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -619,9 +619,9 @@
     "explicacao_acerto": "Correto! 2(1)=2, 2(2)=4, 2(3)=6, 2(4)=8.",
     "explicacao_erro": "Cada termo é o dobro da posição: 2n.",
     "explicacao_alternativas": {
-      "B": "n + 1 não confere: para n=2 daria 3.",
-      "C": "2n + 1 não confere: para n=1 daria 3.",
-      "D": "3n não confere: para n=1 daria 3."
+      "B": "Para n=2 daria 3.",
+      "C": "Para n=1 daria 3.",
+      "D": "Para n=1 daria 3."
     },
     "figura": {
       "molde": "tabela",
@@ -856,9 +856,9 @@
     "explicacao_acerto": "Correto! 16 × 2 = 32 (2⁵).",
     "explicacao_erro": "Dobramos o termo anterior: 32.",
     "explicacao_alternativas": {
-      "A": "24 não confere: somou 8.",
-      "D": "28 não confere: erro.",
-      "C": "30 não confere: erro."
+      "A": "Somou 8.",
+      "D": "A sequência dobra a cada termo: 16 × 2 = 32.",
+      "C": "A sequência dobra a cada termo: 16 × 2 = 32."
     },
     "figura": {
       "molde": "tabela",
@@ -911,9 +911,9 @@
     "explicacao_acerto": "Correto! Soma 4: 16 + 4 = 20.",
     "explicacao_erro": "A resposta correta é 20 (Soma 4: 16 + 4 = 20).",
     "explicacao_alternativas": {
-      "A": "18 não confere: +2.",
-      "B": "22 não confere: +6.",
-      "D": "24 não confere: +8."
+      "A": "+2.",
+      "B": "+6.",
+      "D": "+8."
     }
   },
   {
@@ -938,9 +938,9 @@
     "explicacao_acerto": "Correto! Padrão +10: 30.",
     "explicacao_erro": "A resposta correta é 30 (Padrão +10: 30).",
     "explicacao_alternativas": {
-      "A": "25 não confere: erro.",
-      "C": "35 não confere: erro.",
-      "B": "32 não confere: erro."
+      "A": "A sequência soma 10 a cada termo: 20 + 10 = 30.",
+      "C": "A sequência soma 10 a cada termo: 20 + 10 = 30.",
+      "B": "A sequência soma 10 a cada termo: 20 + 10 = 30."
     }
   },
   {
@@ -965,9 +965,9 @@
     "explicacao_acerto": "Correto! 2(6) − 1 = 11.",
     "explicacao_erro": "A resposta correta é 11 (2(6) − 1 = 11).",
     "explicacao_alternativas": {
-      "B": "9 não confere: 5º termo.",
-      "C": "13 não confere: 7º termo.",
-      "D": "15 não confere: 8º termo."
+      "B": "5º termo.",
+      "C": "7º termo.",
+      "D": "8º termo."
     }
   },
   {
@@ -992,9 +992,9 @@
     "explicacao_acerto": "Correto! Subtrai 10: 60.",
     "explicacao_erro": "A resposta correta é 60 (Subtrai 10: 60).",
     "explicacao_alternativas": {
-      "A": "65 não confere: −5.",
-      "C": "55 não confere: −15.",
-      "D": "50 não confere: −20."
+      "A": "−5.",
+      "C": "−15.",
+      "D": "−20."
     }
   },
   {
@@ -1019,9 +1019,9 @@
     "explicacao_acerto": "Correto! 2(1)−1=1, 2(2)−1=3, 2(3)−1=5.",
     "explicacao_erro": "Regra dos ímpares: 2n − 1.",
     "explicacao_alternativas": {
-      "B": "2n não confere: pares.",
-      "A": "n + 2 não confere: dá 3, 4, 5.",
-      "D": "n² não confere: quadrados."
+      "B": "Pares.",
+      "A": "Dá 3, 4, 5.",
+      "D": "Quadrados."
     }
   },
   {
@@ -1098,7 +1098,7 @@
     "enunciado": "Na sequência de Fibonacci (1, 1, 2, 3, 5, ...), o próximo termo é 7.",
     "correta": false,
     "explicacao_acerto": "Correto! Cada termo é a soma dos dois anteriores: 3 + 5 = 8.",
-    "explicacao_erro": "A afirmação é falso (Cada termo é a soma dos dois anteriores: 3 + 5 = 8)."
+    "explicacao_erro": "A afirmação é falsa (cada termo é a soma dos dois anteriores: 3 + 5 = 8)."
   },
   {
     "id": "9A1.3_q070",
@@ -1122,9 +1122,9 @@
     "explicacao_acerto": "Correto! Sempre somamos 6.",
     "explicacao_erro": "A resposta correta é Somar 6 ao anterior (Sempre somamos 6).",
     "explicacao_alternativas": {
-      "B": "Multiplicar o anterior por 2 não confere: daria 6, 12, 24.",
-      "C": "Somar 12 ao anterior não confere: daria 6, 18.",
-      "A": "Subtrair 6 não confere: diminuiria."
+      "B": "Daria 6, 12, 24.",
+      "C": "Daria 6, 18.",
+      "A": "Diminuiria."
     }
   },
   {
@@ -1149,9 +1149,9 @@
     "explicacao_acerto": "Correto! 3(1)−1=2, 3(2)−1=5, 3(3)−1=8, 3(4)−1=11.",
     "explicacao_erro": "A razão é 3 (coeficiente de n); ajustando para n=1 dar 2: 3n − 1.",
     "explicacao_alternativas": {
-      "B": "2n + 1 não confere: para n=2 dá 5.",
-      "C": "n + 3 não confere: para n=1 dá 4.",
-      "D": "2n + 2 não confere: para n=1 dá 4."
+      "B": "Para n=2 dá 5.",
+      "C": "Para n=1 dá 4.",
+      "D": "Para n=1 dá 4."
     },
     "figura": {
       "molde": "tabela",
@@ -1204,9 +1204,9 @@
     "explicacao_acerto": "Correto! 7² = 49.",
     "explicacao_erro": "Termo geral n² ⇒ 7² = 49.",
     "explicacao_alternativas": {
-      "A": "36 não confere: 6².",
-      "C": "42 não confere: erro.",
-      "D": "64 não confere: 8²."
+      "A": "6².",
+      "C": "7² = 7 × 7 = 49, não 42 (6 × 7).",
+      "D": "8²."
     },
     "figura": {
       "molde": "tabela",
@@ -1259,9 +1259,9 @@
     "explicacao_acerto": "Correto! Fórmula 3n + 1 ⇒ 3(10) + 1 = 31 palitos.",
     "explicacao_erro": "Cada nova figura acrescenta 3 palitos: 3n + 1.",
     "explicacao_alternativas": {
-      "A": "28 não confere: 3×9+1.",
-      "B": "30 não confere: 3×10.",
-      "D": "34 não confere: 3×11+1."
+      "A": "3×9+1.",
+      "B": "3×10.",
+      "D": "3×11+1."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1353,9 +1353,9 @@
     "explicacao_acerto": "Correto! 7,5 + 2,5 = 10.",
     "explicacao_erro": "A resposta correta é 10 (7,5 + 2,5 = 10).",
     "explicacao_alternativas": {
-      "A": "9,5 não confere: +2.",
-      "C": "10,5 não confere: +3.",
-      "B": "11 não confere: +3,5."
+      "A": "+2.",
+      "C": "+3.",
+      "B": "+3,5."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -1447,9 +1447,9 @@
     "explicacao_acerto": "Correto! 5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10.",
     "explicacao_erro": "A resposta correta é 10 (5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10).",
     "explicacao_alternativas": {
-      "C": "8 não confere: 38.",
-      "B": "9 não confere: 43.",
-      "D": "11 não confere: 53."
+      "C": "38.",
+      "B": "43.",
+      "D": "53."
     },
     "figura": {
       "molde": "tabela",
@@ -1540,9 +1540,9 @@
     "explicacao_acerto": "Correto! 1²+1=2, 2²+1=5, 3²+1=10.",
     "explicacao_erro": "Cada termo é o quadrado da posição mais 1.",
     "explicacao_alternativas": {
-      "A": "2n + 1 não confere: para n=3 daria 7.",
-      "C": "n + 2 não confere: para n=3 daria 5.",
-      "D": "3n não confere: para n=1 daria 3."
+      "A": "Para n=3 daria 7.",
+      "C": "Para n=3 daria 5.",
+      "D": "Para n=1 daria 3."
     },
     "figura": {
       "molde": "tabela",
@@ -1591,9 +1591,9 @@
     "explicacao_acerto": "Correto! Fórmula da borda: 4n − 4. Para n = 10: 40 − 4 = 36.",
     "explicacao_erro": "Subtraímos os 4 cantos contados em dobro: 4(10) − 4 = 36.",
     "explicacao_alternativas": {
-      "A": "32 não confere: erro.",
+      "A": "A borda tem 4·10 − 4 = 36 quadradinhos.",
       "B": "Contou os 4 cantos duas vezes.",
-      "D": "44 não confere: erro."
+      "D": "A borda tem 4·10 − 4 = 36 quadradinhos."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1649,9 +1649,9 @@
     "explicacao_acerto": "Correto! Termos: 2, 5, 8, 11, 14. Soma = 2+5+8+11+14 = 40.",
     "explicacao_erro": "PA: (2 + 14) × 5 ÷ 2 = 40.",
     "explicacao_alternativas": {
-      "A": "35 não confere: erro de soma.",
-      "C": "45 não confere: erro de soma.",
-      "B": "50 não confere: erro de soma."
+      "A": "A soma é 2 + 5 + 8 + 11 + 14 = 40.",
+      "C": "A soma é 2 + 5 + 8 + 11 + 14 = 40.",
+      "B": "A soma é 2 + 5 + 8 + 11 + 14 = 40."
     },
     "figura": {
       "molde": "tabela",
@@ -1751,8 +1751,8 @@
     "explicacao_erro": "6º termo = 16 × (−2) = −32.",
     "explicacao_alternativas": {
       "B": "5º termo invertido.",
-      "C": "16 não confere: 5º termo.",
-      "D": "32 não confere: errou o sinal."
+      "C": "5º termo.",
+      "D": "Errou o sinal."
     },
     "figura": {
       "molde": "tabela",

@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.1 e painel 1.22.1 (`teste`):** revisão dos textos do 2º bimestre com o Gemini (15 habilidades, 163 correções e 446 retornos limpos; `materiais/lotes/revisao-2bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.0 (`teste`):** app em todos os tipos de tela (`css/telas-tipos.css`): menu na lateral no celular deitado, questão em 2 colunas, monitor grande, celular mini e giro do app instalado liberado. https://claude.ai/artifact/TErFFjGRtw9JuuWzmL7yLo
 - **29/12, app 3.2.0 e painel 1.22.0 (`main`):** revisão dos textos com o Gemini (12 correções em laboratórios, passo a passo e atividades abertas); os dois pilotos publicados. Passagem ao principal por ordem do professor. Anterior: `8e7b4c4`.
 - **28/12, app 3.1.0 (`main`):** 36 medalhas novas das conquistas, V3.3 do professor (`js/ui/medalhas/`, `ferramentas/gerar-medalhas.mjs`; saíram `conquistas-pecas.js` e `conquistas-simbolos.js`). https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc
