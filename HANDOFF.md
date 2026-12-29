@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste`: app 3.3.29** (a mais: fala do astronauta temporária, por cima dos outros itens). **`main`: app 3.3.28 e painel 1.22.25** (tela Início ajustada e figura da `9N1.3_q005`), passados em 29/12/2026 por ordem do professor (`b2ce3b2`; 81 de 81 testes de tela, 28.008 de 28.008 linhas). Para voltar o `main`: `3edd971` (app 3.3.26 e painel 1.22.24). No principal só aparece o visual Constelação. |
+| App do aluno | **`main` e `teste` iguais: app 3.3.29 e painel 1.22.25** (fala do astronauta temporária, por cima dos outros itens), passados em 29/12/2026 por ordem do professor (`239031a`; 81 de 81 testes de tela, 28.005 de 28.005 linhas). Para voltar o `main`: `b2ce3b2` (app 3.3.28 e painel 1.22.25). No principal só aparece o visual Constelação. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). **2º bimestre: revisado com o Gemini e aplicado em 29/12** (`materiais/lotes/revisao-2bim-pacote-2026-12-20.md`, app 3.3.1 no `teste`). **3º bimestre: idem, em 29/12** (`materiais/lotes/revisao-3bim-pacote-2026-12-20.md`, app 3.3.2 no `teste`). **4º bimestre: textos e 77 figuras aplicados em 29/12** (`materiais/lotes/revisao-4bim-pacote-2026-12-20.md`, app 3.3.4 no `teste`). Contas de todo o banco conferidas em 23/12. **Toda revisão é do professor com o Gemini**: fila em `materiais/planejamento-2027.md`. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **as 59 cumprem** (a última, 9N1.3, chegou a 25 de 50 em 29/12, com a figura da `9N1.3_q005`, app 3.3.27). |
@@ -79,7 +79,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 3.3.12 e painel 1.22.12, 29/12/2026, no `teste`): lote 7 da revisão das lições**, as antigas `b05`, `b07`, `b08` e `b09` da 9N1.5 (48 trechos), aprovadas pelo professor: as lições do 1º bimestre estão todas revisadas. **Ícones novos (opção B do professor)** no mesmo envio: 18 grandes, 17 pequenos e 7 dos stories, com a linha mais fina; o contorno dos pequenos ficou 20% mais grosso que o do pacote. Prévia em `materiais/pranchas-icones-b/`. **Defeito corrigido no mesmo envio (achado pelo professor):** o celular que já tinha conteúdo não recebia as lições e questões corrigidas, porque a `content_version` de `conteudo-2027/indice.json` ficou parada em 2027.0.4; a tela dizia "Lição em breve". Agora o `publicar-conteudo` grava uma **marca** calculada pelo texto e o app troca o conteúdo quando ela muda, sem depender de número subido à mão. O `main` (3.2.0) ainda tem o defeito e se conserta na próxima passagem.
 
-**Feito (app 3.3.29, 29/12/2026, no `teste`): fala do astronauta temporária**, a pedido do professor (prévia aprovada: https://claude.ai/artifact/KFw2WzdEBCT2ABujGYhtx3): passa por cima dos outros itens por 5 s em qualquer ponto da trilha, sem espaço reservado; a trilha sobe e o toque atravessa a fala.
+**Feito (app 3.3.29, 29/12/2026, no `main`): fala do astronauta temporária**, a pedido do professor (prévia aprovada: https://claude.ai/artifact/KFw2WzdEBCT2ABujGYhtx3): passa por cima dos outros itens por 5 s em qualquer ponto da trilha, sem espaço reservado; a trilha sobe e o toque atravessa a fala.
 
 **Feito (app 3.3.28, 29/12/2026, no `main`): tela Início ajustada**, a partir de duas fotos do professor (prévia aprovada: https://claude.ai/artifact/GWGc8RSBshKpdv6tSpuqkV). A barra de cima para abaixo da faixa de teste (`--alto-faixa`, posta por `ambiente.js`), a faixa cabe em uma linha, o nível aparece uma vez só, ao lado do XP, os dias ficam junto do aviso da sequência, os stories vão para o centro quando são poucos, "Continue de onde parou" tem o botão Continuar e o vazio da fala do astronauta foi ocupado (refeito na 3.3.29). Teste: `tests/e2e-inicio.mjs`.
 
@@ -218,7 +218,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
-00000000zzz. **Tela Início ajustada (app 3.3.28; fala do astronauta na 3.3.29, `teste`):** olhar no celular, no alto e rolando.
+00000000zzz. **Tela Início ajustada (app 3.3.28; fala do astronauta na 3.3.29):** olhar no celular, no alto e rolando.
 00000000zz. **Figuras das lições do 3º e do 4º bimestre (app 3.3.26):** abrir no celular algumas lições, como a 9G1.6, a 9G1.1 e a 9A1.8, e olhar a primeira tela.
 000000000z. **Passo a passo e atividades abertas (app 3.2.0):** abrir no celular uma questão da 9N1.5, tocar em "Ver passo a passo" na correção, e responder uma atividade em "Explicar".
 000000000y. **Medalhas novas (app 3.1.0):** olhar no celular, no Perfil > Conquistas (claro e escuro).

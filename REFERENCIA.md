@@ -297,6 +297,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.29 passado ao `main` (`239031a`), por ordem do professor:** 81 de 81 testes de tela e 100% de cobertura.
 - **29/12, app 3.3.29 (`teste`):** a fala do astronauta volta a ser temporária (5 s) e pode passar por cima dos outros itens, sem espaço reservado; decisão do professor.
 - **29/12, app 3.3.28 e painel 1.22.25 passados ao `main` (`b2ce3b2`), por ordem do professor:** 81 de 81 testes de tela e 100% de cobertura.
 - **29/12, app 3.3.28 (`teste`):** sete ajustes na tela Início (barra de cima sob a faixa de teste, nível repetido, stories, botão Continuar no cartão e vazio da fala do astronauta), aprovados pelo professor; teste novo `e2e-inicio.mjs`.
