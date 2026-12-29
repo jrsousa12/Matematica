@@ -426,7 +426,7 @@
     "enunciado": "Todo triângulo <strong>equilátero</strong> possui os três ângulos internos iguais a 60°.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Lados iguais opõem-se a ângulos iguais.",
-    "explicacao_erro": "A afirmação é verdadeiro. Lados iguais opõem-se a ângulos iguais.",
+    "explicacao_erro": "A afirmação é verdadeira. Lados iguais opõem-se a ângulos iguais.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -542,7 +542,7 @@
     "enunciado": "Todo <strong>quadrado</strong> é também um retângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! O quadrado possui os 4 ângulos retos, que é a definição de retângulo.",
-    "explicacao_erro": "A afirmação é verdadeiro. O quadrado possui os 4 ângulos retos, que é a definição de retângulo."
+    "explicacao_erro": "A afirmação é verdadeira. O quadrado possui os 4 ângulos retos, que é a definição de retângulo."
   },
   {
     "id": "9G1.6_q057",
@@ -665,7 +665,7 @@
     "explicacao_acerto": "Certo! Todos os três ângulos são menores que 90°.",
     "explicacao_erro": "Compare cada ângulo com 90°.",
     "explicacao_alternativas": {
-      "B": "retângulo não confere: não tem 90°.",
+      "B": "Não tem 90°.",
       "C": "Não tem ângulo > 90°.",
       "D": "Os ângulos não são iguais."
     },
@@ -810,7 +810,7 @@
     "explicacao_alternativas": {
       "A": "Um lado mede 8 cm (diferente de 5).",
       "B": "Dois lados são iguais.",
-      "D": "quadrilátero não confere: tem apenas 3 lados."
+      "D": "Tem apenas 3 lados."
     },
     "figura": {
       "molde": "triangulo",
@@ -848,7 +848,7 @@
     "explicacao_alternativas": {
       "A": "Perpendiculares ocorrem no trapézio retângulo.",
       "C": "Eles não são paralelos.",
-      "B": "nulos não confere: impossível."
+      "B": "Impossível."
     }
   },
   {
@@ -1077,7 +1077,7 @@
     "explicacao_erro": "Triângulo retângulo isósceles.",
     "explicacao_alternativas": {
       "A": "Nesse os catetos são diferentes.",
-      "C": "40° e 50° não confere: não são iguais.",
+      "C": "Não são iguais.",
       "B": "Não fecha 180° com 90°."
     },
     "figura": {
@@ -1119,9 +1119,9 @@
     "explicacao_acerto": "Excelente! Como 4² + 5² = 41 < 49 = 7², o maior ângulo é obtuso (> 90°).",
     "explicacao_erro": "Use a regra: a² + b² < c² → obtusângulo.",
     "explicacao_alternativas": {
-      "C": "acutângulo não confere: 16 + 25 = 41 < 49.",
-      "B": "retângulo não confere: não dá igualdade.",
-      "D": "equilátero não confere: lados diferentes."
+      "C": "16 + 25 = 41 < 49.",
+      "B": "Não dá igualdade.",
+      "D": "Lados diferentes."
     },
     "figura": {
       "molde": "triangulo",
@@ -1269,8 +1269,8 @@
     "explicacao_acerto": "Muito bem! 5² + 6² = 61 > 49 = 7² → acutângulo.",
     "explicacao_erro": "Se a² + b² > c², o triângulo é acutângulo.",
     "explicacao_alternativas": {
-      "B": "retângulo não confere: 25 + 36 = 61 ≠ 49.",
-      "A": "obtusângulo não confere: 61 > 49, não menor.",
+      "B": "25 + 36 = 61 ≠ 49.",
+      "A": "61 > 49, não menor.",
       "D": "Todos os lados são diferentes."
     },
     "figura": {

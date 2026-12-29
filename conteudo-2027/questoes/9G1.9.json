@@ -464,7 +464,7 @@
     "enunciado": "Os lados opostos de um <strong>retângulo</strong> são segmentos paralelos.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! E os lados adjacentes são perpendiculares.",
-    "explicacao_erro": "A afirmação é verdadeiro. E os lados adjacentes são perpendiculares.",
+    "explicacao_erro": "A afirmação é verdadeira. E os lados adjacentes são perpendiculares.",
     "figura": {
       "molde": "retangulo",
       "dados": {
@@ -497,7 +497,7 @@
     "explicacao_alternativas": {
       "B": "Ambas são verticais, logo não se cruzam.",
       "A": "Têm posições diferentes.",
-      "D": "oblíquas não confere: não se cruzam."
+      "D": "Não se cruzam."
     }
   },
   {
@@ -623,7 +623,7 @@
     "explicacao_erro": "A resposta correta é perpendiculares (Uma reta horizontal e uma vertical formam 90°).",
     "explicacao_alternativas": {
       "B": "Uma é horizontal e a outra vertical.",
-      "C": "coincidentes não confere: são diferentes.",
+      "C": "São diferentes.",
       "D": "Cruzam-se em (3, 2)."
     },
     "figura": {
@@ -989,9 +989,9 @@
     "explicacao_acerto": "Muito bem! Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.",
     "explicacao_erro": "A resposta correta é 30°. Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.",
     "explicacao_alternativas": {
-      "A": "20° não confere: 2·20 = 40 ≠ 50.",
-      "B": "45° não confere: 2·45 = 90 ≠ 75.",
-      "D": "60° não confere: 2·60 = 120 ≠ 90."
+      "A": "2·20 = 40 ≠ 50.",
+      "B": "2·45 = 90 ≠ 75.",
+      "D": "2·60 = 120 ≠ 90."
     },
     "figura": {
       "molde": "angulo",
@@ -1029,7 +1029,7 @@
     "explicacao_alternativas": {
       "A": "Faltou uma aresta paralela.",
       "C": "Contou a própria aresta.",
-      "B": "6 não confere: incorreto."
+      "B": "Um cubo tem 12 arestas (4 em cada direção); além da escolhida, há 3 paralelas."
     },
     "figura": {
       "molde": "solido",
@@ -1103,11 +1103,11 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Brilhante! m · 2 = −1 → m = −1/2 (−0,5).",
-    "explicacao_erro": "A resposta correta é −0,5 (m · 2 = −1 → m = −1/2 (−0,5)).",
+    "explicacao_erro": "A resposta correta é −0,5 (m · 2 = −1 → m = −1/2 = −0,5).",
     "explicacao_alternativas": {
-      "B": "−2 não confere: (−2)·2 = −4 ≠ −1.",
-      "C": "0,5 não confere: 0,5·2 = +1 ≠ −1.",
-      "D": "2 não confere: seria paralela."
+      "B": "(−2)·2 = −4 ≠ −1.",
+      "C": "0,5·2 = +1 ≠ −1.",
+      "D": "Seria paralela."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1214,7 +1214,7 @@
     "explicacao_erro": "Pense na geometria euclidiana plana.",
     "explicacao_alternativas": {
       "A": "Existe uma reta paralela.",
-      "C": "Duas não confere: apenas uma.",
+      "C": "Apenas uma.",
       "D": "Infinitas passam por P, mas só uma é paralela."
     },
     "figura": {
@@ -1246,7 +1246,7 @@
     "explicacao_acerto": "Muito bem! Razões iguais entre os coeficientes de x e y garantem mesma inclinação.",
     "explicacao_erro": "Reescreva na forma y = mx + n.",
     "explicacao_alternativas": {
-      "B": "a·d = b·e não confere: incorreto.",
+      "B": "A condição de paralelismo é a·e = b·d (ou a/d = b/e), não a·d = b·e.",
       "A": "Não garante mesma inclinação.",
       "D": "c e f apenas deslocam a reta."
     },

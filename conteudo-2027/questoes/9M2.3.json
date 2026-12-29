@@ -401,7 +401,7 @@
     "explicacao_acerto": "Correto! A = 4 × 2 = 8 cm².",
     "explicacao_erro": "Multiplicando base (4) pela altura (2): 8 cm².",
     "explicacao_alternativas": {
-      "B": "6 cm² não confere: erro de contagem.",
+      "B": "Erro de contagem.",
       "C": "Erro de multiplicação.",
       "D": "Calculou o perímetro."
     },
@@ -461,7 +461,7 @@
     "explicacao_alternativas": {
       "A": "Erro de multiplicação.",
       "C": "Calculou o perímetro.",
-      "D": "16 m² não confere: usou lado 4."
+      "D": "Usou lado 4."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -517,9 +517,9 @@
     "explicacao_acerto": "Correto! A = (6 × 5) ÷ 2 = 15 cm².",
     "explicacao_erro": "Área do triângulo = (base × altura) ÷ 2 = 15 cm².",
     "explicacao_alternativas": {
-      "B": "20 cm² não confere: erro de divisão.",
+      "B": "Erro de divisão.",
       "A": "Esqueceu de dividir por 2.",
-      "D": "40 cm² não confere: erro de cálculo."
+      "D": "Erro de cálculo."
     },
     "figura": {
       "molde": "tabela",
@@ -564,8 +564,8 @@
     "explicacao_acerto": "Correto! A = (4 × 3) ÷ 2 = 6 u².",
     "explicacao_erro": "Base 4 e altura 3: (4 × 3) ÷ 2 = 6 u².",
     "explicacao_alternativas": {
-      "A": "3 u² não confere: dividiu por 4.",
-      "C": "9 u² não confere: erro de cálculo.",
+      "A": "Dividiu por 4.",
+      "C": "Erro de cálculo.",
       "B": "Esqueceu de dividir por 2."
     },
     "figura": {
@@ -618,9 +618,9 @@
     "explicacao_acerto": "Correto! 20 + 18 + 12 = 50 m².",
     "explicacao_erro": "Somando as três colunas: 20 + 18 + 12 = 50 m².",
     "explicacao_alternativas": {
-      "C": "42 m² não confere: soma menor.",
-      "B": "46 m² não confere: soma menor.",
-      "D": "54 m² não confere: soma maior."
+      "C": "Soma menor.",
+      "B": "Soma menor.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -840,8 +840,8 @@
     "explicacao_acerto": "Correto! A = (6 + 4) × 4 ÷ 2 = 20 m².",
     "explicacao_erro": "Somando as bases (10), multiplicando pela altura (4) e dividindo por 2: 20 m².",
     "explicacao_alternativas": {
-      "A": "15 m² não confere: erro de soma.",
-      "C": "25 m² não confere: erro de cálculo.",
+      "A": "Erro de soma.",
+      "C": "Erro de cálculo.",
       "D": "Esqueceu de dividir por 2."
     },
     "figura": {
@@ -891,9 +891,9 @@
     "explicacao_acerto": "Correto! 8 × 8 = 64 m².",
     "explicacao_erro": "Área do quadrado = lado² = 64 m².",
     "explicacao_alternativas": {
-      "A": "16 m² não confere: 2 × 8.",
-      "B": "32 m² não confere: perímetro.",
-      "D": "80 m² não confere: erro de conta."
+      "A": "2 × 8.",
+      "B": "Perímetro.",
+      "D": "Erro de conta."
     }
   },
   {
@@ -918,9 +918,9 @@
     "explicacao_acerto": "Correto! 7 × 4 = 28 m².",
     "explicacao_erro": "A resposta correta é 28 m² (7 × 4 = 28 m²).",
     "explicacao_alternativas": {
-      "A": "11 m² não confere: somou.",
-      "B": "22 m² não confere: perímetro.",
-      "C": "32 m² não confere: erro de tabuada."
+      "A": "Somou.",
+      "B": "Perímetro.",
+      "C": "Erro de tabuada."
     }
   },
   {
@@ -945,8 +945,8 @@
     "explicacao_acerto": "Correto! (10 × 6) ÷ 2 = 30 cm².",
     "explicacao_erro": "Base × altura ÷ 2 = 30 cm².",
     "explicacao_alternativas": {
-      "B": "16 cm² não confere: somou.",
-      "C": "40 cm² não confere: erro de conta.",
+      "B": "Somou.",
+      "C": "Erro de conta.",
       "D": "Não dividiu por 2."
     }
   },
@@ -972,9 +972,9 @@
     "explicacao_acerto": "Correto! √49 = 7 cm.",
     "explicacao_erro": "Como 7 × 7 = 49, o lado mede 7 cm.",
     "explicacao_alternativas": {
-      "A": "6 cm não confere: 6² = 36.",
-      "C": "8 cm não confere: 8² = 64.",
-      "D": "12,25 cm não confere: dividiu por 4."
+      "A": "6² = 36.",
+      "C": "8² = 64.",
+      "D": "Dividiu por 4."
     }
   },
   {
@@ -999,9 +999,9 @@
     "explicacao_acerto": "Correto! 9 × 5 = 45 m².",
     "explicacao_erro": "Área do paralelogramo = base × altura = 45 m².",
     "explicacao_alternativas": {
-      "A": "14 m² não confere: somou.",
-      "B": "22,5 m² não confere: dividiu por 2.",
-      "D": "28 m² não confere: perímetro."
+      "A": "Somou.",
+      "B": "Dividiu por 2.",
+      "D": "Perímetro."
     }
   },
   {
@@ -1100,10 +1100,10 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! (8 + 2) × 6 ÷ 2 = 30 cm².",
-    "explicacao_erro": "A resposta correta é 30 cm² ((8 + 2) × 6 ÷ 2 = 30 cm²).",
+    "explicacao_erro": "A resposta correta é 30 cm²: (8 + 2) × 6 ÷ 2 = 30 cm².",
     "explicacao_alternativas": {
-      "A": "24 cm² não confere: erro de cálculo.",
-      "C": "48 cm² não confere: erro de cálculo.",
+      "A": "Erro de cálculo.",
+      "C": "Erro de cálculo.",
       "B": "Não dividiu por 2."
     }
   },
@@ -1130,8 +1130,8 @@
     "explicacao_erro": "Ou subtraindo do quadrado 4 × 4 o recorte 2 × 2: 16 − 4 = 12 m².",
     "explicacao_alternativas": {
       "C": "Contou menos quadradinhos.",
-      "B": "10 m² não confere: faltaram 2 m².",
-      "D": "14 m² não confere: contou a mais."
+      "B": "Faltaram 2 m².",
+      "D": "Contou a mais."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1381,7 +1381,7 @@
     "enunciado": "Um setor de 25% de um círculo de área 80 cm² (gráfico) tem área exata de 20 cm².",
     "correta": true,
     "explicacao_acerto": "Correto! 25% de 80 = 80 ÷ 4 = 20 cm².",
-    "explicacao_erro": "A afirmação é verdadeiro (25% de 80 = 80 ÷ 4 = 20 cm²).",
+    "explicacao_erro": "A afirmação é verdadeira (25% de 80 = 80 ÷ 4 = 20 cm²).",
     "figura": {
       "molde": "grafico_setores",
       "dados": {
@@ -1423,8 +1423,8 @@
     "explicacao_erro": "De (8 × h) ÷ 2 = 24, obtemos h = 6 cm.",
     "explicacao_alternativas": {
       "C": "Esqueceu de multiplicar a área por 2.",
-      "B": "4 cm não confere: erro de conta.",
-      "D": "8 cm não confere: erro de conta."
+      "B": "Erro de conta.",
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1530,9 +1530,9 @@
     "explicacao_acerto": "Correto! Área = 600 m²; 600 × 8 = R$ 4 800.",
     "explicacao_erro": "Multiplicando a área (600 m²) por R$ 8: R$ 4 800.",
     "explicacao_alternativas": {
-      "A": "R$ 400 não confere: usou perímetro.",
+      "A": "Usou perímetro.",
       "C": "Não multiplicou pelo preço.",
-      "D": "R$ 6 000 não confere: erro de conta."
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1629,7 +1629,7 @@
     "explicacao_erro": "Pelo teorema de Pitágoras, o lado é √(2² + 1²) = √5; logo a área é (√5)² = 5 u².",
     "explicacao_alternativas": {
       "A": "Subestimou a área.",
-      "C": "6 u² não confere: superestimou.",
+      "C": "Superestimou.",
       "B": "Área do quadrado envolvente 3 × 3."
     },
     "figura": {
@@ -1733,8 +1733,8 @@
     "explicacao_erro": "As dimensões aumentam 2 m em cada direção (1 m de cada lado): 96 − 60 = 36 m².",
     "explicacao_alternativas": {
       "B": "Esqueceu os 4 cantos.",
-      "C": "40 m² não confere: erro de conta.",
-      "D": "96 m² não confere: área total."
+      "C": "Erro de conta.",
+      "D": "Área total."
     },
     "figura": {
       "molde": "tabela",

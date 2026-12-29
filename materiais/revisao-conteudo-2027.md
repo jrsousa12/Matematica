@@ -16305,14 +16305,14 @@ Obs.: ____________________
     - Figura: retangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! E os lados adjacentes são perpendiculares.
-    - Erro: A afirmação é verdadeiro. E os lados adjacentes são perpendiculares.
+    - Erro: A afirmação é verdadeira. E os lados adjacentes são perpendiculares.
     - Obs.: ____________________
 
 - [ ] **9G1.9_q055** (múltipla escolha, fácil, fonte: ia) No plano cartesiano, as retas x = 1 e x = 4 são:
     - A) coincidentes (por que está errada: Têm posições diferentes.)
     - B) perpendiculares (por que está errada: Ambas são verticais, logo não se cruzam.)
     - C) paralelas  **(correta)**
-    - D) oblíquas (por que está errada: oblíquas não confere: não se cruzam.)
+    - D) oblíquas (por que está errada: Não se cruzam.)
     - Acerto: Isso! Ambas são retas verticais, portanto paralelas.
     - Erro: Retas verticais distintas são paralelas.
     - Obs.: ____________________
@@ -16352,7 +16352,7 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) perpendiculares  **(correta)**
     - B) paralelas (por que está errada: Uma é horizontal e a outra vertical.)
-    - C) coincidentes (por que está errada: coincidentes não confere: são diferentes.)
+    - C) coincidentes (por que está errada: São diferentes.)
     - D) sem interseção (por que está errada: Cruzam-se em (3, 2).)
     - Acerto: Certo! Uma reta horizontal e uma vertical formam 90°.
     - Erro: A resposta correta é perpendiculares (Uma reta horizontal e uma vertical formam 90°).
@@ -16446,10 +16446,10 @@ Obs.: ____________________
 
 - [ ] **9G1.9_q071** (múltipla escolha, média, fonte: ia) Duas retas concorrentes formam ângulos opostos pelo vértice 2x e x + 30°. Qual é o valor de x?
     - Figura: angulo
-    - A) 20° (por que está errada: 20° não confere: 2·20 = 40 ≠ 50.)
-    - B) 45° (por que está errada: 45° não confere: 2·45 = 90 ≠ 75.)
+    - A) 20° (por que está errada: 2·20 = 40 ≠ 50.)
+    - B) 45° (por que está errada: 2·45 = 90 ≠ 75.)
     - C) 30°  **(correta)**
-    - D) 60° (por que está errada: 60° não confere: 2·60 = 120 ≠ 90.)
+    - D) 60° (por que está errada: 2·60 = 120 ≠ 90.)
     - Acerto: Muito bem! Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.
     - Erro: A resposta correta é 30°. Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.
     - Obs.: ____________________
@@ -16457,7 +16457,7 @@ Obs.: ____________________
 - [ ] **9G1.9_q072** (múltipla escolha, média, fonte: ia) Em um cubo, quantas arestas são paralelas a uma determinada aresta (não contando ela própria)?
     - Figura: solido
     - A) 2 (por que está errada: Faltou uma aresta paralela.)
-    - B) 6 (por que está errada: 6 não confere: incorreto.)
+    - B) 6 (por que está errada: Um cubo tem 12 arestas (4 em cada direção); além da escolhida, há 3 paralelas.)
     - C) 4 (por que está errada: Contou a própria aresta.)
     - D) 3  **(correta)**
     - Acerto: Exato! Das 4 arestas de mesma direção, 3 são paralelas à aresta escolhida.
@@ -16475,11 +16475,11 @@ Obs.: ____________________
 - [ ] **9G1.9_q074** (múltipla escolha, difícil, fonte: ia) Para que y = mx + 1 seja perpendicular a y = 2x − 3, qual deve ser o valor de m?
     - Figura: plano_cartesiano
     - A) −0,5  **(correta)**
-    - B) −2 (por que está errada: −2 não confere: (−2)·2 = −4 ≠ −1.)
-    - C) 0,5 (por que está errada: 0,5 não confere: 0,5·2 = +1 ≠ −1.)
-    - D) 2 (por que está errada: 2 não confere: seria paralela.)
+    - B) −2 (por que está errada: (−2)·2 = −4 ≠ −1.)
+    - C) 0,5 (por que está errada: 0,5·2 = +1 ≠ −1.)
+    - D) 2 (por que está errada: Seria paralela.)
     - Acerto: Brilhante! m · 2 = −1 → m = −1/2 (−0,5).
-    - Erro: A resposta correta é −0,5 (m · 2 = −1 → m = −1/2 (−0,5)).
+    - Erro: A resposta correta é −0,5 (m · 2 = −1 → m = −1/2 = −0,5).
     - Obs.: ____________________
 
 - [ ] **9G1.9_q075** (numérica, difícil, fonte: ia) No plano cartesiano, qual é o número de pares de retas perpendiculares entre as 4 retas: x = 0, x = 2, y = 0, y = 3?
@@ -16494,7 +16494,7 @@ Obs.: ____________________
     - Figura: paralelas_transversal
     - A) Nenhuma (por que está errada: Existe uma reta paralela.)
     - B) Exatamente uma  **(correta)**
-    - C) Duas (por que está errada: Duas não confere: apenas uma.)
+    - C) Duas (por que está errada: Apenas uma.)
     - D) Infinitas (por que está errada: Infinitas passam por P, mas só uma é paralela.)
     - Acerto: Excelente! Esse é o postulado de Euclides (das paralelas).
     - Erro: Pense na geometria euclidiana plana.
@@ -16503,7 +16503,7 @@ Obs.: ____________________
 - [ ] **9G1.9_q077** (múltipla escolha, difícil, fonte: ia) Qual é a condição para que duas retas ax + by = c e dx + ey = f (não verticais) sejam paralelas?
     - Figura: tabela
     - A) a + d = 0 (por que está errada: Não garante mesma inclinação.)
-    - B) a·d = b·e (por que está errada: a·d = b·e não confere: incorreto.)
+    - B) a·d = b·e (por que está errada: A condição de paralelismo é a·e = b·d (ou a/d = b/e), não a·d = b·e.)
     - C) a/d = b/e  **(correta)**
     - D) c = f (por que está errada: c e f apenas deslocam a reta.)
     - Acerto: Muito bem! Razões iguais entre os coeficientes de x e y garantem mesma inclinação.
@@ -16797,15 +16797,15 @@ Obs.: ____________________
 - [ ] **9G1.10_q052** (verdadeiro ou falso, fácil, fonte: ia) Ângulos alternos internos entre duas paralelas cortadas por transversal têm a mesma medida.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Eles são congruentes.
-    - Erro: A afirmação é verdadeiro. Eles são congruentes.
+    - Erro: A afirmação é verdadeira. Eles são congruentes.
     - Obs.: ____________________
 
 - [ ] **9G1.10_q053** (múltipla escolha, fácil, fonte: ia) Se o ângulo 1 mede 70°, quanto mede o ângulo 2 (adjacente suplementar)?
     - Figura: paralelas_transversal
     - A) 110°  **(correta)**
-    - B) 90° (por que está errada: 90° não confere: incorreto.)
-    - C) 70° (por que está errada: 70° não confere: 70° é igual ao 1.)
-    - D) 140° (por que está errada: 140° não confere: incorreto.)
+    - B) 90° (por que está errada: 180° − 70° = 110°.)
+    - C) 70° (por que está errada: 70° é igual ao 1.)
+    - D) 140° (por que está errada: 180° − 70° = 110°.)
     - Acerto: Exato! 180° − 70° = 110°.
     - Erro: Ângulos 1 e 2 formam um ângulo raso.
     - Obs.: ____________________
@@ -16828,8 +16828,8 @@ Obs.: ____________________
     - Figura: paralelas_transversal
     - A) 65° (por que está errada: Colaterais internos somam 180°.)
     - B) 115°  **(correta)**
-    - C) 90° (por que está errada: 90° não confere: incorreto.)
-    - D) 130° (por que está errada: 130° não confere: 65 + 130 = 195.)
+    - C) 90° (por que está errada: 180° − 65° = 115°, não 90°.)
+    - D) 130° (por que está errada: 65 + 130 = 195.)
     - Acerto: Isso! 180° − 65° = 115°.
     - Erro: Colaterais internos são suplementares.
     - Obs.: ____________________
@@ -16850,10 +16850,10 @@ Obs.: ____________________
 
 - [ ] **9G1.10_q059** (múltipla escolha, fácil, fonte: ia) Se a transversal é perpendicular às paralelas, cada um dos 8 ângulos mede:
     - Figura: paralelas_transversal
-    - A) 45° (por que está errada: 45° não confere: incorreto.)
-    - B) 60° (por que está errada: 60° não confere: incorreto.)
+    - A) 45° (por que está errada: Uma reta perpendicular forma ângulos retos (90°).)
+    - B) 60° (por que está errada: Uma reta perpendicular forma ângulos retos (90°).)
     - C) 90°  **(correta)**
-    - D) 180° (por que está errada: 180° não confere: incorreto.)
+    - D) 180° (por que está errada: Uma reta perpendicular forma ângulos retos (90°).)
     - Acerto: Exato! Todos os 8 ângulos são retos (90°).
     - Erro: A resposta correta é 90° (Todos os 8 ângulos são retos (90°)).
     - Obs.: ____________________
@@ -16869,7 +16869,7 @@ Obs.: ____________________
 - [ ] **9G1.10_q061** (verdadeiro ou falso, fácil, fonte: ia) Dois ângulos alternos externos entre paralelas são congruentes.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Têm exatamente a mesma medida.
-    - Erro: A afirmação é verdadeiro. Têm exatamente a mesma medida.
+    - Erro: A afirmação é verdadeira. Têm exatamente a mesma medida.
     - Obs.: ____________________
 
 - [ ] **9G1.10_q062** (numérica, fácil, fonte: ia) Se o ângulo 2 mede 130°, quanto mede o ângulo 6 (correspondente)?
@@ -16881,9 +16881,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G1.10_q063** (múltipla escolha, fácil, fonte: ia) A soma de um ângulo agudo e um obtuso formados por duas paralelas e uma transversal é sempre:
-    - A) 90° (por que está errada: 90° não confere: incorreto.)
-    - B) 360° (por que está errada: 360° não confere: incorreto.)
-    - C) 270° (por que está errada: 270° não confere: incorreto.)
+    - A) 90° (por que está errada: Um ângulo agudo e um obtuso são suplementares (somam 180°).)
+    - B) 360° (por que está errada: Um ângulo agudo e um obtuso são suplementares (somam 180°).)
+    - C) 270° (por que está errada: Um ângulo agudo e um obtuso são suplementares (somam 180°).)
     - D) 180°  **(correta)**
     - Acerto: Isso! Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento.
     - Erro: A resposta correta é 180° (Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento).
@@ -16909,7 +16909,7 @@ Obs.: ____________________
     - A) correspondentes  **(correta)**
     - B) alternos internos (por que está errada: Alternos internos seriam 3 e 5.)
     - C) colaterais internos (por que está errada: Colaterais internos seriam 4 e 5.)
-    - D) opostos pelo vértice (por que está errada: opostos pelo vértice não confere: oPV seriam 1 e 3.)
+    - D) opostos pelo vértice (por que está errada: OPV seriam 1 e 3.)
     - Acerto: Correto! Ambos ficam acima e à direita.
     - Erro: Compare as posições nos dois cruzamentos.
     - Obs.: ____________________
@@ -16959,9 +16959,9 @@ Obs.: ____________________
 
 - [ ] **9G1.10_q072** (múltipla escolha, média, fonte: ia) Se um ângulo interno mede 2x + 10° e seu colateral interno mede x + 20°, qual é o valor de x?
     - Figura: paralelas_transversal
-    - A) 30° (por que está errada: 30° não confere: soma daria 120°.)
-    - B) 40° (por que está errada: 40° não confere: soma daria 150°.)
-    - C) 60° (por que está errada: 60° não confere: soma daria 210°.)
+    - A) 30° (por que está errada: Soma daria 120°.)
+    - B) 40° (por que está errada: Soma daria 150°.)
+    - C) 60° (por que está errada: Soma daria 210°.)
     - D) 50°  **(correta)**
     - Acerto: Isso! 3x + 30° = 180° → 3x = 150° → x = 50°.
     - Erro: A resposta correta é 50°. 3x + 30° = 180° → 3x = 150° → x = 50°.
@@ -16978,9 +16978,9 @@ Obs.: ____________________
 - [ ] **9G1.10_q074** (múltipla escolha, média, fonte: ia) Um ângulo colateral externo mede 3x e o outro mede x + 20°. Quanto mede o menor ângulo?
     - Figura: paralelas_transversal
     - A) 60°  **(correta)**
-    - B) 40° (por que está errada: 40° não confere: 40° é o valor de x.)
+    - B) 40° (por que está errada: 40° é o valor de x.)
     - C) 120° (por que está errada: 120° é o maior ângulo (3x).)
-    - D) 140° (por que está errada: 140° não confere: incorreto.)
+    - D) 140° (por que está errada: O menor ângulo é x + 20° = 60° (o maior é 120°).)
     - Acerto: Muito bem! 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.
     - Erro: A resposta correta é 60°. 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.
     - Obs.: ____________________
@@ -16997,7 +16997,7 @@ Obs.: ____________________
     - Figura: paralelas_transversal
     - A) 180° (por que está errada: 180° é a soma de um par.)
     - B) 360°  **(correta)**
-    - C) 540° (por que está errada: 540° não confere: incorreto.)
+    - C) 540° (por que está errada: Dois pares de colaterais internos somam 180° + 180° = 360°.)
     - D) 720° (por que está errada: 720° é a soma dos 8 ângulos.)
     - Acerto: Correto! Dois pares de colaterais internos: 180° + 180° = 360°.
     - Erro: A resposta correta é 360° (Dois pares de colaterais internos: 180° + 180° = 360°).
@@ -17014,7 +17014,7 @@ Obs.: ____________________
 
 - [ ] **9G1.10_q078** (múltipla escolha, difícil, fonte: ia) Dois ângulos colaterais internos estão na razão 2 : 3. Qual é a diferença entre o maior e o menor?
     - Figura: paralelas_transversal
-    - A) 18° (por que está errada: 18° não confere: incorreto.)
+    - A) 18° (por que está errada: Os ângulos são 72° e 108°; a diferença é 36°, não 18°.)
     - B) 72° (por que está errada: 72° é o menor ângulo.)
     - C) 36°  **(correta)**
     - D) 108° (por que está errada: 108° é o maior ângulo.)
@@ -17032,9 +17032,9 @@ Obs.: ____________________
 
 - [ ] **9G1.10_q080** (múltipla escolha, difícil, fonte: ia) As bissetrizes de dois ângulos colaterais internos entre paralelas formam sempre um ângulo de:
     - Figura: paralelas_transversal
-    - A) 45° (por que está errada: 45° não confere: incorreto.)
-    - B) 60° (por que está errada: 60° não confere: incorreto.)
-    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - A) 45° (por que está errada: As metades dos colaterais internos somam 180° ÷ 2 = 90°.)
+    - B) 60° (por que está errada: As metades dos colaterais internos somam 180° ÷ 2 = 90°.)
+    - C) 120° (por que está errada: As metades dos colaterais internos somam 180° ÷ 2 = 90°.)
     - D) 90°  **(correta)**
     - Acerto: Excelente! Metade de 180° é 90°, logo o triângulo formado fecha com 180° − 90° = 90°.
     - Erro: Use (α + β)/2 = 180°/2 = 90°.
@@ -17051,8 +17051,8 @@ Obs.: ____________________
 - [ ] **9G1.10_q082** (múltipla escolha, difícil, fonte: ia) Em um trapézio de bases paralelas, um ângulo da base maior mede 58° e o outro da base maior mede 72°. Quais são os dois ângulos da base menor?
     - Figura: poligono
     - A) 122° e 108°  **(correta)**
-    - B) 122° e 118° (por que está errada: 122° e 118° não confere: 180 − 72 = 108°.)
-    - C) 132° e 108° (por que está errada: 132° e 108° não confere: 180 − 58 = 122°.)
+    - B) 122° e 118° (por que está errada: 180 − 72 = 108°.)
+    - C) 132° e 108° (por que está errada: 180 − 58 = 122°.)
     - D) 58° e 72° (por que está errada: São suplementares, não iguais.)
     - Acerto: Muito bem! 180° − 58° = 122° e 180° − 72° = 108°.
     - Erro: Cada par lateral é colateral interno.
@@ -17301,7 +17301,7 @@ Obs.: ____________________
     - Figura: poligono
     - A) 180° (por que está errada: 180° é do triângulo.)
     - B) 360°  **(correta)**
-    - C) 270° (por que está errada: 270° não confere: incorreto.)
+    - C) 270° (por que está errada: Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.)
     - D) 540° (por que está errada: 540° é do pentágono.)
     - Acerto: Isso! Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.
     - Erro: Use (n − 2) × 180° com n = 4.
@@ -17318,15 +17318,15 @@ Obs.: ____________________
 - [ ] **9G1.5_q057** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo pode ter dois ângulos retos (90° cada).
     - Gabarito: **falso**
     - Acerto: Falso! Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.
-    - Erro: A afirmação é falso. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.
+    - Erro: A afirmação é falsa. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.
     - Obs.: ____________________
 
 - [ ] **9G1.5_q058** (múltipla escolha, fácil, fonte: ia) Qual é a medida do ângulo mostrado na figura?
     - Figura: angulo
     - A) obtuso (por que está errada: Obtuso é maior que 90°.)
-    - B) reto (por que está errada: reto não confere: reto mede 90°.)
+    - B) reto (por que está errada: Reto mede 90°.)
     - C) agudo  **(correta)**
-    - D) raso (por que está errada: raso não confere: raso mede 180°.)
+    - D) raso (por que está errada: Raso mede 180°.)
     - Acerto: Exato! 50° é menor que 90°, logo é um ângulo agudo.
     - Erro: A resposta correta é agudo. 50° é menor que 90°, logo é um ângulo agudo.
     - Obs.: ____________________
@@ -17340,9 +17340,9 @@ Obs.: ____________________
 
 - [ ] **9G1.5_q060** (múltipla escolha, fácil, fonte: ia) Em um quadrilátero, três ângulos medem 90°, 90° e 80°. Quanto mede o quarto ângulo?
     - Figura: poligono
-    - A) 80° (por que está errada: 80° não confere: soma daria 340°.)
-    - B) 90° (por que está errada: 90° não confere: soma daria 350°.)
-    - C) 110° (por que está errada: 110° não confere: soma daria 370°.)
+    - A) 80° (por que está errada: Soma daria 340°.)
+    - B) 90° (por que está errada: Soma daria 350°.)
+    - C) 110° (por que está errada: Soma daria 370°.)
     - D) 100°  **(correta)**
     - Acerto: Certo! 360° − 260° = 100°.
     - Erro: A resposta correta é 100°. 360° − 260° = 100°.
@@ -17351,7 +17351,7 @@ Obs.: ____________________
 - [ ] **9G1.5_q061** (verdadeiro ou falso, fácil, fonte: ia) O suplemento de um ângulo de 110° mede 70°.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 110° + 70° = 180°.
-    - Erro: A afirmação é verdadeiro. 110° + 70° = 180°.
+    - Erro: A afirmação é verdadeira. 110° + 70° = 180°.
     - Obs.: ____________________
 
 - [ ] **9G1.5_q062** (numérica, fácil, fonte: ia) Quanto mede o ângulo suplementar de 135°?
@@ -17365,9 +17365,9 @@ Obs.: ____________________
 - [ ] **9G1.5_q063** (múltipla escolha, fácil, fonte: ia) Um ângulo de 120° é classificado como:
     - Figura: angulo
     - A) obtuso  **(correta)**
-    - B) reto (por que está errada: reto não confere: reto é 90°.)
+    - B) reto (por que está errada: Reto é 90°.)
     - C) agudo (por que está errada: Agudo é menor que 90°.)
-    - D) nulo (por que está errada: nulo não confere: nulo é 0°.)
+    - D) nulo (por que está errada: Nulo é 0°.)
     - Acerto: Muito bem! Entre 90° e 180° é obtuso.
     - Erro: Compare 120° com 90° e 180°.
     - Obs.: ____________________
@@ -17389,8 +17389,8 @@ Obs.: ____________________
     - Figura: triangulo
     - A) 100° (por que está errada: 100° é o terceiro ângulo interno.)
     - B) 80°  **(correta)**
-    - C) 120° (por que está errada: 120° não confere: incorreto.)
-    - D) 150° (por que está errada: 150° não confere: incorreto.)
+    - C) 120° (por que está errada: O ângulo externo é a soma dos dois internos não adjacentes: 30° + 50° = 80°.)
+    - D) 150° (por que está errada: O ângulo externo é a soma dos dois internos não adjacentes: 30° + 50° = 80°.)
     - Acerto: Correto! 30° + 50° = 80°.
     - Erro: A resposta correta é 80°. 30° + 50° = 80°.
     - Obs.: ____________________
@@ -17404,7 +17404,7 @@ Obs.: ____________________
 
 - [ ] **9G1.5_q068** (múltipla escolha, fácil, fonte: ia) Quanto mede a soma dos ângulos internos de um triângulo obtusângulo?
     - A) 90° (por que está errada: 90° é apenas um ângulo reto.)
-    - B) 270° (por que está errada: 270° não confere: incorreto.)
+    - B) 270° (por que está errada: A soma dos ângulos internos de qualquer triângulo é 180°.)
     - C) 180°  **(correta)**
     - D) 360° (por que está errada: 360° é quadrilátero.)
     - Acerto: Isso! A soma é sempre 180° para qualquer triângulo.
@@ -17450,7 +17450,7 @@ Obs.: ____________________
     - Figura: poligono
     - A) 540°  **(correta)**
     - B) 360° (por que está errada: 360° é do quadrilátero.)
-    - C) 720° (por que está errada: 720° não confere: 720° é do hexágono.)
+    - C) 720° (por que está errada: 720° é do hexágono.)
     - D) 900° (por que está errada: 900° é do heptágono.)
     - Acerto: Isso! (5 − 2) × 180° = 540°.
     - Erro: A resposta correta é 540°. (5 − 2) × 180° = 540°.
@@ -17460,7 +17460,7 @@ Obs.: ____________________
     - Figura: poligono
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Como os lados opostos são paralelos, eles são colaterais internos.
-    - Erro: A afirmação é verdadeiro. Como os lados opostos são paralelos, eles são colaterais internos.
+    - Erro: A afirmação é verdadeira. Como os lados opostos são paralelos, eles são colaterais internos.
     - Obs.: ____________________
 
 - [ ] **9G1.5_q075** (múltipla escolha, média, fonte: ia) Um triângulo tem um ângulo externo de 125° e um dos ângulos internos não adjacentes mede 55°. Quanto mede o outro interno não adjacente?
@@ -17491,9 +17491,9 @@ Obs.: ____________________
 
 - [ ] **9G1.5_q078** (múltipla escolha, difícil, fonte: ia) Os ângulos internos de um quadrilátero são x, x + 20°, x + 40° e x + 60°. Quanto mede o maior ângulo?
     - Figura: poligono
-    - A) 60° (por que está errada: 60° não confere: 60° é o valor de x.)
-    - B) 90° (por que está errada: 90° não confere: 90° é x + 30°.)
-    - C) 140° (por que está errada: 140° não confere: errou a soma.)
+    - A) 60° (por que está errada: 60° é o valor de x.)
+    - B) 90° (por que está errada: 90° é x + 30°.)
+    - C) 140° (por que está errada: Com x = 60°, o maior ângulo é x + 60° = 120°, não 140°.)
     - D) 120°  **(correta)**
     - Acerto: Brilhante! 4x + 120° = 360° → x = 60°; maior = 60° + 60° = 120°.
     - Erro: Iguale a soma a 360° e calcule x + 60°.
@@ -17512,7 +17512,7 @@ Obs.: ____________________
     - A) 115°  **(correta)**
     - B) 65° (por que está errada: 65° é o ângulo interno B.)
     - C) 130° (por que está errada: 130° é o externo em A.)
-    - D) 145° (por que está errada: 145° não confere: incorreto.)
+    - D) 145° (por que está errada: B = 65°; o ângulo externo em B é 180° − 65° = 115°.)
     - Acerto: Excelente! B = (180° − 50°)/2 = 65° → ext(B) = 180° − 65° = 115°.
     - Erro: Ache B e depois calcule 180° − B.
     - Obs.: ____________________
@@ -17529,7 +17529,7 @@ Obs.: ____________________
     - Figura: triangulo
     - A) 70° (por que está errada: 70° é cada ângulo da base.)
     - B) 110°  **(correta)**
-    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - C) 120° (por que está errada: 180° − (35° + 35°) = 110°, não 120°.)
     - D) 140° (por que está errada: 140° é o suplemento de 40°.)
     - Acerto: Muito bem! Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°.
     - Erro: A resposta correta é 110° (Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°).
@@ -17767,7 +17767,7 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Lados iguais opõem-se a ângulos iguais.
-    - Erro: A afirmação é verdadeiro. Lados iguais opõem-se a ângulos iguais.
+    - Erro: A afirmação é verdadeira. Lados iguais opõem-se a ângulos iguais.
     - Obs.: ____________________
 
 - [ ] **9G1.6_q053** (múltipla escolha, fácil, fonte: ia) Um triângulo que possui um ângulo interno de 90° é classificado como:
@@ -17800,7 +17800,7 @@ Obs.: ____________________
 - [ ] **9G1.6_q056** (verdadeiro ou falso, fácil, fonte: ia) Todo quadrado é também um retângulo.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! O quadrado possui os 4 ângulos retos, que é a definição de retângulo.
-    - Erro: A afirmação é verdadeiro. O quadrado possui os 4 ângulos retos, que é a definição de retângulo.
+    - Erro: A afirmação é verdadeira. O quadrado possui os 4 ângulos retos, que é a definição de retângulo.
     - Obs.: ____________________
 
 - [ ] **9G1.6_q057** (numérica, fácil, fonte: ia) Quantos pares de lados paralelos possui um trapézio (propriamente dito)?
@@ -17837,7 +17837,7 @@ Obs.: ____________________
 - [ ] **9G1.6_q061** (múltipla escolha, fácil, fonte: ia) Um triângulo com ângulos 50°, 60° e 70° é:
     - Figura: triangulo
     - A) acutângulo  **(correta)**
-    - B) retângulo (por que está errada: retângulo não confere: não tem 90°.)
+    - B) retângulo (por que está errada: Não tem 90°.)
     - C) obtusângulo (por que está errada: Não tem ângulo > 90°.)
     - D) equilátero (por que está errada: Os ângulos não são iguais.)
     - Acerto: Certo! Todos os três ângulos são menores que 90°.
@@ -17880,14 +17880,14 @@ Obs.: ____________________
     - A) equilátero (por que está errada: Um lado mede 8 cm (diferente de 5).)
     - B) escaleno (por que está errada: Dois lados são iguais.)
     - C) isósceles  **(correta)**
-    - D) quadrilátero (por que está errada: quadrilátero não confere: tem apenas 3 lados.)
+    - D) quadrilátero (por que está errada: Tem apenas 3 lados.)
     - Acerto: Correto! Dois lados congruentes → isósceles.
     - Erro: Conte quantos lados têm a mesma medida.
     - Obs.: ____________________
 
 - [ ] **9G1.6_q067** (múltipla escolha, fácil, fonte: ia) Em um trapézio isósceles, os lados não paralelos são:
     - A) perpendiculares (por que está errada: Perpendiculares ocorrem no trapézio retângulo.)
-    - B) nulos (por que está errada: nulos não confere: impossível.)
+    - B) nulos (por que está errada: Impossível.)
     - C) paralelos (por que está errada: Eles não são paralelos.)
     - D) congruentes  **(correta)**
     - Acerto: Certo! Os dois lados oblíquos têm o mesmo comprimento.
@@ -17951,7 +17951,7 @@ Obs.: ____________________
     - Figura: triangulo
     - A) 30° e 60° (por que está errada: Nesse os catetos são diferentes.)
     - B) 60° e 60° (por que está errada: Não fecha 180° com 90°.)
-    - C) 40° e 50° (por que está errada: 40° e 50° não confere: não são iguais.)
+    - C) 40° e 50° (por que está errada: Não são iguais.)
     - D) 45° e 45°  **(correta)**
     - Acerto: Muito bem! (180° − 90°) ÷ 2 = 45°.
     - Erro: Triângulo retângulo isósceles.
@@ -17960,9 +17960,9 @@ Obs.: ____________________
 - [ ] **9G1.6_q075** (múltipla escolha, difícil, fonte: ia) Um triângulo tem lados 4 cm, 5 cm e 7 cm. Comparando 4² + 5² com 7², ele é:
     - Figura: triangulo
     - A) obtusângulo  **(correta)**
-    - B) retângulo (por que está errada: retângulo não confere: não dá igualdade.)
-    - C) acutângulo (por que está errada: acutângulo não confere: 16 + 25 = 41 < 49.)
-    - D) equilátero (por que está errada: equilátero não confere: lados diferentes.)
+    - B) retângulo (por que está errada: Não dá igualdade.)
+    - C) acutângulo (por que está errada: 16 + 25 = 41 < 49.)
+    - D) equilátero (por que está errada: Lados diferentes.)
     - Acerto: Excelente! Como 4² + 5² = 41  90°).
     - Erro: Use a regra: a² + b² < c² → obtusângulo.
     - Obs.: ____________________
@@ -17995,8 +17995,8 @@ Obs.: ____________________
 
 - [ ] **9G1.6_q079** (múltipla escolha, difícil, fonte: ia) Em um triângulo 5, 6 e 7, comparando 5² + 6² com 7², concluímos que ele é:
     - Figura: triangulo
-    - A) obtusângulo (por que está errada: obtusângulo não confere: 61 > 49, não menor.)
-    - B) retângulo (por que está errada: retângulo não confere: 25 + 36 = 61 ≠ 49.)
+    - A) obtusângulo (por que está errada: 61 > 49, não menor.)
+    - B) retângulo (por que está errada: 25 + 36 = 61 ≠ 49.)
     - C) acutângulo  **(correta)**
     - D) isósceles (por que está errada: Todos os lados são diferentes.)
     - Acerto: Muito bem! 5² + 6² = 61 > 49 = 7² → acutângulo.
@@ -18281,7 +18281,7 @@ Obs.: ____________________
     - A) 60° (por que está errada: 60° é do triângulo equilátero.)
     - B) 90°  **(correta)**
     - C) 108° (por que está errada: 108° é do pentágono.)
-    - D) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - D) 120° (por que está errada: 120° é do hexágono.)
     - Acerto: Isso! O quadrado tem 4 ângulos retos de 90°.
     - Erro: A resposta correta é 90° (O quadrado tem 4 ângulos retos de 90°).
     - Obs.: ____________________
@@ -18301,10 +18301,10 @@ Obs.: ____________________
 
 - [ ] **9G1.4_q058** (múltipla escolha, fácil, fonte: ia) Quantos lados tem um octógono regular?
     - Figura: poligono
-    - A) 6 (por que está errada: 6 não confere: 6 é hexágono.)
-    - B) 7 (por que está errada: 7 não confere: 7 é heptágono.)
+    - A) 6 (por que está errada: 6 é hexágono.)
+    - B) 7 (por que está errada: 7 é heptágono.)
     - C) 8  **(correta)**
-    - D) 9 (por que está errada: 9 não confere: 9 é eneágono.)
+    - D) 9 (por que está errada: 9 é eneágono.)
     - Acerto: Exato! O prefixo "octo-" indica 8 lados.
     - Erro: A resposta correta é 8 (O prefixo "octo-" indica 8 lados).
     - Obs.: ____________________
@@ -18325,7 +18325,7 @@ Obs.: ____________________
 
 - [ ] **9G1.4_q061** (múltipla escolha, fácil, fonte: ia) Qual é o ângulo externo de um triângulo equilátero?
     - A) 60° (por que está errada: 60° é o ângulo interno.)
-    - B) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - B) 90° (por que está errada: 90° é do quadrado.)
     - C) 180° (por que está errada: 180° é a soma interno + externo.)
     - D) 120°  **(correta)**
     - Acerto: Certo! 360° ÷ 3 = 120°.
@@ -18336,7 +18336,7 @@ Obs.: ____________________
     - Figura: poligono
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Eles são suplementares.
-    - Erro: A afirmação é verdadeiro. Eles são suplementares.
+    - Erro: A afirmação é verdadeira. Eles são suplementares.
     - Obs.: ____________________
 
 - [ ] **9G1.4_q063** (numérica, fácil, fonte: ia) Qual é o perímetro de um octógono regular de lado 3 cm?
@@ -18349,8 +18349,8 @@ Obs.: ____________________
 - [ ] **9G1.4_q064** (múltipla escolha, fácil, fonte: ia) Quantas diagonais possui um quadrado?
     - Figura: poligono
     - A) 2  **(correta)**
-    - B) 1 (por que está errada: 1 não confere: há duas diagonais.)
-    - C) 3 (por que está errada: 3 não confere: não é 3.)
+    - B) 1 (por que está errada: Há duas diagonais.)
+    - C) 3 (por que está errada: Um quadrado tem 4·(4 − 3)/2 = 2 diagonais, não 3.)
     - D) 4 (por que está errada: 4 é o número de lados.)
     - Acerto: Muito bem! n(n − 3)/2 = 4·1/2 = 2.
     - Erro: A resposta correta é 2 (n(n − 3)/2 = 4·1/2 = 2).
@@ -18372,9 +18372,9 @@ Obs.: ____________________
 
 - [ ] **9G1.4_q067** (múltipla escolha, fácil, fonte: ia) Qual é o ângulo central de um hexágono regular?
     - Figura: poligono
-    - A) 45° (por que está errada: 45° não confere: 45° é do octógono.)
+    - A) 45° (por que está errada: 45° é do octógono.)
     - B) 60°  **(correta)**
-    - C) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - C) 90° (por que está errada: 90° é do quadrado.)
     - D) 120° (por que está errada: 120° é o ângulo interno.)
     - Acerto: Correto! 360° ÷ 6 = 60°.
     - Erro: A resposta correta é 60°. 360° ÷ 6 = 60°.
@@ -18395,8 +18395,8 @@ Obs.: ____________________
 
 - [ ] **9G1.4_q070** (múltipla escolha, fácil, fonte: ia) Quantas diagonais saem de um vértice de um pentágono?
     - Figura: poligono
-    - A) 1 (por que está errada: 1 não confere: 5 − 3 = 2.)
-    - B) 3 (por que está errada: 3 não confere: 3 é do hexágono.)
+    - A) 1 (por que está errada: 5 − 3 = 2.)
+    - B) 3 (por que está errada: 3 é do hexágono.)
     - C) 2  **(correta)**
     - D) 5 (por que está errada: 5 é o total de diagonais.)
     - Acerto: Isso! 5 − 3 = 2 diagonais.
@@ -18414,8 +18414,8 @@ Obs.: ____________________
 - [ ] **9G1.4_q072** (múltipla escolha, média, fonte: ia) Quanto mede cada ângulo interno de um hexágono regular?
     - Figura: poligono
     - A) 108° (por que está errada: 108° é do pentágono.)
-    - B) 144° (por que está errada: 144° não confere: 144° é do decágono.)
-    - C) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - B) 144° (por que está errada: 144° é do decágono.)
+    - C) 135° (por que está errada: 135° é do octógono.)
     - D) 120°  **(correta)**
     - Acerto: Correto! Externo = 360°/6 = 60°; interno = 180° − 60° = 120°.
     - Erro: A resposta correta é 120° (Externo = 360°/6 = 60°; interno = 180° − 60° = 120°).
@@ -18432,9 +18432,9 @@ Obs.: ____________________
 - [ ] **9G1.4_q074** (múltipla escolha, média, fonte: ia) Quantas diagonais no total possui um hexágono?
     - Figura: poligono
     - A) 9  **(correta)**
-    - B) 8 (por que está errada: 8 não confere: incorreto.)
+    - B) 8 (por que está errada: Um hexágono tem 6·(6 − 3)/2 = 9 diagonais.)
     - C) 6 (por que está errada: 6 é o número de lados.)
-    - D) 12 (por que está errada: 12 não confere: incorreto.)
+    - D) 12 (por que está errada: Um hexágono tem 6·(6 − 3)/2 = 9 diagonais.)
     - Acerto: Isso! 6(6 − 3)/2 = 9 diagonais.
     - Erro: A resposta correta é 9. 6(6 − 3)/2 = 9 diagonais.
     - Obs.: ____________________
@@ -18451,15 +18451,15 @@ Obs.: ____________________
     - Resposta: **12**
     - Erro previsto 10: 360 ÷ 30 = 12. Releia o enunciado: a resposta correta é 12.
     - Acerto: Certo! n = 360° ÷ 30° = 12 (dodecágono).
-    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).
+    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12, dodecágono).
     - Obs.: ____________________
 
 - [ ] **9G1.4_q077** (múltipla escolha, média, fonte: ia) Qual é o ângulo interno de um octógono regular?
     - Figura: poligono
-    - A) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - A) 120° (por que está errada: 120° é do hexágono.)
     - B) 135°  **(correta)**
-    - C) 140° (por que está errada: 140° não confere: 140° é do eneágono.)
-    - D) 144° (por que está errada: 144° não confere: 144° é do decágono.)
+    - C) 140° (por que está errada: 140° é do eneágono.)
+    - D) 144° (por que está errada: 144° é do decágono.)
     - Acerto: Muito bem! 180° − 45° = 135°.
     - Erro: A resposta correta é 135°. 180° − 45° = 135°.
     - Obs.: ____________________
@@ -18474,10 +18474,10 @@ Obs.: ____________________
 
 - [ ] **9G1.4_q079** (múltipla escolha, média, fonte: ia) Qual polígono regular tem ângulo central igual a 40°?
     - Figura: poligono
-    - A) Octógono (por que está errada: Octógono não confere: 360°/8 = 45°.)
-    - B) Decágono (por que está errada: Decágono não confere: 360°/10 = 36°.)
+    - A) Octógono (por que está errada: 360°/8 = 45°.)
+    - B) Decágono (por que está errada: 360°/10 = 36°.)
     - C) Eneágono  **(correta)**
-    - D) Dodecágono (por que está errada: Dodecágono não confere: 360°/12 = 30°.)
+    - D) Dodecágono (por que está errada: 360°/12 = 30°.)
     - Acerto: Correto! 360° ÷ 40° = 9 lados (eneágono).
     - Erro: A resposta correta é Eneágono. 360° ÷ 40° = 9 lados (eneágono).
     - Obs.: ____________________
@@ -18511,9 +18511,9 @@ Obs.: ____________________
 - [ ] **9G1.4_q083** (múltipla escolha, difícil, fonte: ia) Qual é o único polígono regular cujo ângulo interno é igual ao seu ângulo externo?
     - Figura: poligono
     - A) Quadrado  **(correta)**
-    - B) Triângulo equilátero (por que está errada: Triângulo equilátero não confere: 60° ≠ 120°.)
-    - C) Pentágono (por que está errada: Pentágono não confere: 108° ≠ 72°.)
-    - D) Hexágono (por que está errada: Hexágono não confere: 120° ≠ 60°.)
+    - B) Triângulo equilátero (por que está errada: 60° ≠ 120°.)
+    - C) Pentágono (por que está errada: 108° ≠ 72°.)
+    - D) Hexágono (por que está errada: 120° ≠ 60°.)
     - Acerto: Excelente! i = e = 90° → n = 360°/90° = 4 (quadrado).
     - Erro: Se i + e = 180° e i = e, ambos valem 90°.
     - Obs.: ____________________
@@ -18710,7 +18710,7 @@ Obs.: ____________________
 - [ ] **9G2.3_q053** (múltipla escolha, fácil, fonte: ia) Qual é a fórmula da soma dos ângulos internos (Sᵢ) de um polígono convexo de n lados?
     - A) (n − 2) × 180°  **(correta)**
     - B) n × 180° (por que está errada: Esqueceu de subtrair 2 antes de multiplicar.)
-    - C) (n + 2) × 180° (por que está errada: (n + 2) × 180° não confere: sinal trocado no 2.)
+    - C) (n + 2) × 180° (por que está errada: Sinal trocado no 2.)
     - D) (n − 1) × 90° (por que está errada: Não corresponde à triangulação.)
     - Acerto: Correto! Dividimos o polígono em (n − 2) triângulos de 180° cada.
     - Erro: Conte quantos triângulos se formam a partir de um vértice.
@@ -18729,7 +18729,7 @@ Obs.: ____________________
     - Figura: triangulo
     - A) 45° (por que está errada: 3 × 45° = 135° ≠ 180°.)
     - B) 60°  **(correta)**
-    - C) 90° (por que está errada: 90° não confere: 3 × 90° = 270°.)
+    - C) 90° (por que está errada: 3 × 90° = 270°.)
     - D) 120° (por que está errada: 120° é o ângulo externo.)
     - Acerto: Certo! 180° ÷ 3 = 60°.
     - Erro: A resposta correta é 60°. 180° ÷ 3 = 60°.
@@ -18770,12 +18770,12 @@ Obs.: ____________________
     - Figura: poligono
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! (7 − 2) × 180° = 5 × 180° = 900°.
-    - Erro: A afirmação é verdadeiro. (7 − 2) × 180° = 5 × 180° = 900°.
+    - Erro: A afirmação é verdadeira. (7 − 2) × 180° = 5 × 180° = 900°.
     - Obs.: ____________________
 
 - [ ] **9G2.3_q061** (múltipla escolha, fácil, fonte: ia) Qual é a medida de cada ângulo interno de um pentágono regular?
     - Figura: poligono
-    - A) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - A) 90° (por que está errada: 90° é do quadrado.)
     - B) 135° (por que está errada: 135° é do octógono regular.)
     - C) 120° (por que está errada: 120° é do hexágono regular.)
     - D) 108°  **(correta)**
@@ -18793,9 +18793,9 @@ Obs.: ____________________
 
 - [ ] **9G2.3_q063** (múltipla escolha, fácil, fonte: ia) Quantos lados tem um polígono cuja soma dos ângulos internos é 540°?
     - A) 5  **(correta)**
-    - B) 4 (por que está errada: 4 não confere: 4 lados dão 360°.)
-    - C) 6 (por que está errada: 6 não confere: 6 lados dão 720°.)
-    - D) 7 (por que está errada: 7 não confere: 7 lados dão 900°.)
+    - B) 4 (por que está errada: 4 lados dão 360°.)
+    - C) 6 (por que está errada: 6 lados dão 720°.)
+    - D) 7 (por que está errada: 7 lados dão 900°.)
     - Acerto: Isso! (n − 2) = 540° ÷ 180° = 3 → n = 5 (pentágono).
     - Erro: Divida 540° por 180° e some 2.
     - Obs.: ____________________
@@ -18811,8 +18811,8 @@ Obs.: ____________________
     - Figura: poligono
     - A) 108° (por que está errada: 108° é do pentágono.)
     - B) 120°  **(correta)**
-    - C) 115° (por que está errada: 115° não confere: não é 720° ÷ 6.)
-    - D) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - C) 115° (por que está errada: Não é 720° ÷ 6.)
+    - D) 135° (por que está errada: 135° é do octógono.)
     - Acerto: Muito bem! 720° ÷ 6 = 120°.
     - Erro: A resposta correta é 120°. 720° ÷ 6 = 120°.
     - Obs.: ____________________
@@ -18825,10 +18825,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.3_q067** (múltipla escolha, fácil, fonte: ia) Qual é o nome do polígono convexo com 9 lados?
-    - A) Octógono (por que está errada: Octógono não confere: 8 lados.)
-    - B) Decágono (por que está errada: Decágono não confere: 10 lados.)
+    - A) Octógono (por que está errada: 8 lados.)
+    - B) Decágono (por que está errada: 10 lados.)
     - C) Eneágono  **(correta)**
-    - D) Heptágono (por que está errada: Heptágono não confere: 7 lados.)
+    - D) Heptágono (por que está errada: 7 lados.)
     - Acerto: Exato! 9 lados = eneágono.
     - Erro: Eneágono vem do grego para nove.
     - Obs.: ____________________
@@ -18843,9 +18843,9 @@ Obs.: ____________________
 
 - [ ] **9G2.3_q069** (múltipla escolha, média, fonte: ia) Um polígono convexo tem soma dos ângulos internos igual a 1260°. Quantos lados ele tem?
     - Figura: poligono
-    - A) 7 (por que está errada: 7 não confere: 7 lados dão 900°.)
-    - B) 8 (por que está errada: 8 não confere: 8 lados dão 1080°.)
-    - C) 10 (por que está errada: 10 não confere: 10 lados dão 1440°.)
+    - A) 7 (por que está errada: 7 lados dão 900°.)
+    - B) 8 (por que está errada: 8 lados dão 1080°.)
+    - C) 10 (por que está errada: 10 lados dão 1440°.)
     - D) 9  **(correta)**
     - Acerto: Isso! 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).
     - Erro: A resposta correta é 9. 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).
@@ -18856,7 +18856,7 @@ Obs.: ____________________
     - Resposta: **12**
     - Erro previsto 6: 360° ÷ 30° = 12. Releia o enunciado: a resposta correta é 12.
     - Acerto: Exato! n = 360° ÷ 30° = 12 (dodecágono).
-    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).
+    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12, dodecágono).
     - Obs.: ____________________
 
 - [ ] **9G2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na colmeia de abelhas, os favos têm formato de hexágonos regulares. Quantos hexágonos se encaixam perfeitamente em torno de um mesmo vértice?
@@ -18864,7 +18864,7 @@ Obs.: ____________________
     - A) 3  **(correta)**
     - B) 2 (por que está errada: 2 × 120° = 240° (sobra espaço).)
     - C) 4 (por que está errada: 4 × 120° = 480° (passa de 360°).)
-    - D) 6 (por que está errada: 6 não confere: 6 × 120° = 720°.)
+    - D) 6 (por que está errada: 6 × 120° = 720°.)
     - Acerto: Perfeito! 3 × 120° = 360°, fechando o ladrilhamento.
     - Erro: Divida 360° pelo ângulo interno do hexágono (120°).
     - Obs.: ____________________
@@ -18879,9 +18879,9 @@ Obs.: ____________________
 
 - [ ] **9G2.3_q073** (múltipla escolha, média, fonte: ia) Qual é o ângulo interno de um decágono regular (10 lados)?
     - Figura: poligono
-    - A) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - A) 120° (por que está errada: 120° é do hexágono.)
     - B) 144°  **(correta)**
-    - C) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - C) 135° (por que está errada: 135° é do octógono.)
     - D) 150° (por que está errada: 150° é do dodecágono.)
     - Acerto: Muito bem! Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.
     - Erro: A resposta correta é 144°. Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.
@@ -18905,9 +18905,9 @@ Obs.: ____________________
 - [ ] **9G2.3_q076** (múltipla escolha, média, fonte: ia) Em um polígono regular, o ângulo interno mede 150°. Qual é o número de lados desse polígono?
     - Figura: poligono
     - A) 10 (por que está errada: 10 lados têm ângulo interno 144°.)
-    - B) 15 (por que está errada: 15 não confere: 15 lados têm 156°.)
+    - B) 15 (por que está errada: 15 lados têm 156°.)
     - C) 12  **(correta)**
-    - D) 18 (por que está errada: 18 não confere: 18 lados têm 160°.)
+    - D) 18 (por que está errada: 18 lados têm 160°.)
     - Acerto: Correto! Externo = 180° − 150° = 30° → n = 360° ÷ 30° = 12.
     - Erro: Ache o ângulo externo primeiro.
     - Obs.: ____________________
@@ -19178,9 +19178,9 @@ Obs.: ____________________
 - [ ] **9M2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 cm, qual é o perímetro do retângulo R?
     - Figura: malha_quadriculada
     - A) 12 cm  **(correta)**
-    - B) 10 cm (por que está errada: 10 cm não confere: erro de soma.)
+    - B) 10 cm (por que está errada: Erro de soma.)
     - C) 8 cm (por que está errada: Calculou a área (4 × 2 = 8).)
-    - D) 14 cm (por que está errada: 14 cm não confere: erro de soma.)
+    - D) 14 cm (por que está errada: Erro de soma.)
     - Acerto: Correto! P = 2 × (4 + 2) = 12 cm.
     - Erro: Somando os 4 lados: 4 + 2 + 4 + 2 = 12 cm.
     - Obs.: ____________________
@@ -19190,26 +19190,26 @@ Obs.: ____________________
     - A) 9 m (por que está errada: Calculou a área (3 × 3 = 9).)
     - B) 12 m  **(correta)**
     - C) 15 m (por que está errada: Somou um lado a mais.)
-    - D) 16 m (por que está errada: 16 m não confere: usou lado 4.)
+    - D) 16 m (por que está errada: Usou lado 4.)
     - Acerto: Correto! P = 4 × 3 = 12 m.
     - Erro: O quadrado tem 4 lados de 3 m: 4 × 3 = 12 m.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz os lados de um triângulo. Qual é o seu perímetro?
     - Figura: tabela
-    - A) 12 cm (por que está errada: 12 cm não confere: faltou 3 cm.)
-    - B) 14 cm (por que está errada: 14 cm não confere: erro de soma.)
+    - A) 12 cm (por que está errada: Faltou 3 cm.)
+    - B) 14 cm (por que está errada: Erro de soma.)
     - C) 15 cm  **(correta)**
-    - D) 18 cm (por que está errada: 18 cm não confere: erro de soma.)
+    - D) 18 cm (por que está errada: Erro de soma.)
     - Acerto: Correto! 4 + 5 + 6 = 15 cm.
     - Erro: Perímetro é a soma de todos os lados: 4 + 5 + 6 = 15 cm.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra as medidas dos 4 lados de um terreno. Qual é o perímetro?
     - Figura: grafico_colunas
-    - A) 28 m (por que está errada: 28 m não confere: soma menor.)
-    - B) 30 m (por que está errada: 30 m não confere: soma menor.)
-    - C) 34 m (por que está errada: 34 m não confere: soma maior.)
+    - A) 28 m (por que está errada: Soma menor.)
+    - B) 30 m (por que está errada: Soma menor.)
+    - C) 34 m (por que está errada: Soma maior.)
     - D) 32 m  **(correta)**
     - Acerto: Correto! 6 + 10 + 7 + 9 = 32 m.
     - Erro: Somando as 4 colunas: 6 + 10 + 7 + 9 = 32 m.
@@ -19219,8 +19219,8 @@ Obs.: ____________________
     - Figura: malha_quadriculada
     - A) 12 u  **(correta)**
     - B) 6 u (por que está errada: Apenas meio perímetro.)
-    - C) 10 u (por que está errada: 10 u não confere: erro de soma.)
-    - D) 5 u (por que está errada: 5 u não confere: área.)
+    - C) 10 u (por que está errada: Erro de soma.)
+    - D) 5 u (por que está errada: Área.)
     - Acerto: Correto! 5 + 1 + 5 + 1 = 12 u.
     - Erro: Somando os 4 lados do retângulo: 12 u.
     - Obs.: ____________________
@@ -19259,25 +19259,25 @@ Obs.: ____________________
     - Figura: tabela
     - A) 30 m (por que está errada: Meio perímetro (20 + 10).)
     - B) 60 m  **(correta)**
-    - C) 45 m (por que está errada: 45 m não confere: erro de soma.)
+    - C) 45 m (por que está errada: Erro de soma.)
     - D) 200 m (por que está errada: Calculou a área (20 × 10).)
     - Acerto: Correto! 2 × (20 + 10) = 60 m.
     - Erro: Uma volta completa corresponde ao perímetro: 60 m.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o perímetro de um quadrado de lado 9 m?
-    - A) 18 m (por que está errada: 18 m não confere: 2 × 9.)
-    - B) 27 m (por que está errada: 27 m não confere: 3 × 9.)
+    - A) 18 m (por que está errada: 2 × 9.)
+    - B) 27 m (por que está errada: 3 × 9.)
     - C) 36 m  **(correta)**
-    - D) 81 m (por que está errada: 81 m não confere: área (9 × 9).)
+    - D) 81 m (por que está errada: Área (9 × 9).)
     - Acerto: Correto! 4 × 9 = 36 m.
     - Erro: O perímetro do quadrado é 4 vezes o lado: 36 m.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triângulo equilátero tem lado 11 cm. Qual é o seu perímetro?
-    - A) 22 cm (por que está errada: 22 cm não confere: 2 lados.)
-    - B) 55 cm (por que está errada: 55 cm não confere: 5 lados.)
-    - C) 44 cm (por que está errada: 44 cm não confere: 4 lados.)
+    - A) 22 cm (por que está errada: 2 lados.)
+    - B) 55 cm (por que está errada: 5 lados.)
+    - C) 44 cm (por que está errada: 4 lados.)
     - D) 33 cm  **(correta)**
     - Acerto: Correto! 3 × 11 = 33 cm.
     - Erro: Os 3 lados têm a mesma medida: 33 cm.
@@ -19285,27 +19285,27 @@ Obs.: ____________________
 
 - [ ] **9M2.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um terreno retangular mede 15 m por 8 m. Qual é o seu perímetro?
     - A) 46 m  **(correta)**
-    - B) 23 m (por que está errada: 23 m não confere: meio perímetro.)
-    - C) 60 m (por que está errada: 60 m não confere: erro de conta.)
-    - D) 120 m (por que está errada: 120 m não confere: área.)
+    - B) 23 m (por que está errada: Meio perímetro.)
+    - C) 60 m (por que está errada: Erro de conta.)
+    - D) 120 m (por que está errada: Área.)
     - Acerto: Correto! 2 × (15 + 8) = 46 m.
     - Erro: Somando os 4 lados: 15 + 8 + 15 + 8 = 46 m.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado tem perímetro 28 cm. Quanto mede cada lado?
-    - A) 4 cm (por que está errada: 4 cm não confere: erro de divisão.)
+    - A) 4 cm (por que está errada: Erro de divisão.)
     - B) 7 cm  **(correta)**
-    - C) 6 cm (por que está errada: 6 cm não confere: erro de divisão.)
-    - D) 14 cm (por que está errada: 14 cm não confere: dividiu por 2.)
+    - C) 6 cm (por que está errada: Erro de divisão.)
+    - D) 14 cm (por que está errada: Dividiu por 2.)
     - Acerto: Correto! 28 ÷ 4 = 7 cm.
     - Erro: Dividimos o perímetro por 4 lados iguais: 7 cm.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um octógono regular tem lado 3 m. Qual é o perímetro?
-    - A) 18 m (por que está errada: 18 m não confere: hexágono.)
-    - B) 21 m (por que está errada: 21 m não confere: heptágono.)
+    - A) 18 m (por que está errada: Hexágono.)
+    - B) 21 m (por que está errada: Heptágono.)
     - C) 24 m  **(correta)**
-    - D) 27 m (por que está errada: 27 m não confere: eneágono.)
+    - D) 27 m (por que está errada: Eneágono.)
     - Acerto: Correto! 8 × 3 = 24 m.
     - Erro: O octógono tem 8 lados: 8 × 3 = 24 m.
     - Obs.: ____________________
@@ -19337,9 +19337,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9M2.2_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Um jardim em forma de trapézio tem lados 10 m, 6 m, 5 m e 5 m. Qual é o perímetro?
-    - A) 20 m (por que está errada: 20 m não confere: faltou um lado.)
+    - A) 20 m (por que está errada: Faltou um lado.)
     - B) 21 m (por que está errada: Faltou um lado de 5 m.)
-    - C) 30 m (por que está errada: 30 m não confere: erro de soma.)
+    - C) 30 m (por que está errada: Erro de soma.)
     - D) 26 m  **(correta)**
     - Acerto: Correto! 10 + 6 + 5 + 5 = 26 m.
     - Erro: Somando os 4 lados: 26 m.
@@ -19350,17 +19350,17 @@ Obs.: ____________________
     - A) 16 m  **(correta)**
     - B) 14 m (por que está errada: Faltaram segmentos.)
     - C) 12 m (por que está errada: Faltaram segmentos.)
-    - D) 18 m (por que está errada: 18 m não confere: contou a mais.)
+    - D) 18 m (por que está errada: Contou a mais.)
     - Acerto: Correto! Percorrendo o contorno: 4 + 4 + 2 + 2 + 2 + 2 = 16 m.
     - Erro: Somando cada lado externo do polígono L obtemos 16 m.
     - Obs.: ____________________
 
 - [ ] **9M2.2_q072** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra as medidas de um terreno retangular. Se o dono der 3 voltas de arame farpado, quantos metros de arame usará?
     - Figura: tabela
-    - A) 50 m (por que está errada: 50 m não confere: meio perímetro.)
+    - A) 50 m (por que está errada: Meio perímetro.)
     - B) 300 m  **(correta)**
     - C) 150 m (por que está errada: Erro de multiplicação.)
-    - D) 100 m (por que está errada: 100 m não confere: 1 volta.)
+    - D) 100 m (por que está errada: 1 volta.)
     - Acerto: Correto! Perímetro = 2 × (30 + 20) = 100 m; 3 voltas = 3 × 100 = 300 m.
     - Erro: Multiplicando o perímetro (100 m) por 3 voltas: 300 m.
     - Obs.: ____________________
@@ -19370,7 +19370,7 @@ Obs.: ____________________
     - A) 15,7 cm (por que está errada: Esqueceu de multiplicar por 2.)
     - B) 62,8 cm (por que está errada: Dobrou a resposta.)
     - C) 31,4 cm  **(correta)**
-    - D) 78,5 cm (por que está errada: 78,5 cm não confere: calculou a área.)
+    - D) 78,5 cm (por que está errada: Calculou a área.)
     - Acerto: Correto! C = 2 × 3,14 × 5 = 31,4 cm.
     - Erro: Aplicando C = 2πr: 2 × 3,14 × 5 = 31,4 cm.
     - Obs.: ____________________
@@ -19385,9 +19385,9 @@ Obs.: ____________________
 
 - [ ] **9M2.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o perímetro de três polígonos regulares de lado 5 cm. Qual polígono tem perímetro 30 cm?
     - Figura: grafico_colunas
-    - A) Quadrado (por que está errada: Quadrado não confere: 4 × 5 = 20 cm.)
-    - B) Pentágono (por que está errada: Pentágono não confere: 5 × 5 = 25 cm.)
-    - C) Heptágono (por que está errada: Heptágono não confere: 7 × 5 = 35 cm.)
+    - A) Quadrado (por que está errada: 4 × 5 = 20 cm.)
+    - B) Pentágono (por que está errada: 5 × 5 = 25 cm.)
+    - C) Heptágono (por que está errada: 7 × 5 = 35 cm.)
     - D) Hexágono  **(correta)**
     - Acerto: Correto! 30 ÷ 5 = 6 lados (hexágono).
     - Erro: O hexágono tem 6 lados de 5 cm: 30 cm.
@@ -19400,12 +19400,12 @@ Obs.: ____________________
     - Erro: O perímetro é diretamente proporcional ao lado.
     - Obs.: ____________________
 
-- [ ] **9M2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz o comprimento e largura de um pôster. Uma moldura custa R$ 10 por metro. Quanto custará emoldurar todo o pôster?
+- [ ] **9M2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz o comprimento e a largura de um pôster. Uma moldura custa R$ 10 por metro. Quanto custará emoldurar todo o pôster?
     - Figura: tabela
     - A) R$ 40  **(correta)**
-    - B) R$ 30 (por que está errada: R$ 30 não confere: erro de soma.)
+    - B) R$ 30 (por que está errada: Erro de soma.)
     - C) R$ 20 (por que está errada: Apenas meio perímetro.)
-    - D) R$ 50 (por que está errada: R$ 50 não confere: erro de conta.)
+    - D) R$ 50 (por que está errada: Erro de conta.)
     - Acerto: Correto! P = 2 × (1,2 + 0,8) = 4 m; 4 × R$ 10 = R$ 40.
     - Erro: Perímetro de 4 m multiplicado por R$ 10/m = R$ 40.
     - Obs.: ____________________
@@ -19422,18 +19422,18 @@ Obs.: ____________________
     - Figura: tabela
     - A) 1,5 km (por que está errada: Erro no perímetro.)
     - B) 3 km  **(correta)**
-    - C) 2 km (por que está errada: 2 km não confere: erro de conta.)
-    - D) 3,5 km (por que está errada: 3,5 km não confere: erro de conta.)
+    - C) 2 km (por que está errada: Erro de conta.)
+    - D) 3,5 km (por que está errada: Erro de conta.)
     - Acerto: Correto! P = 2 × (200 + 100) = 600 m; 5 × 600 = 3 000 m = 3 km.
     - Erro: 5 voltas de 600 m somam 3 000 m (3 km).
     - Obs.: ____________________
 
 - [ ] **9M2.2_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pista circular tem diâmetro 20 m (tabela). Usando π = 3,14, qual é o comprimento de 2 voltas completas?
     - Figura: tabela
-    - A) 62,8 m (por que está errada: 62,8 m não confere: apenas 1 volta.)
+    - A) 62,8 m (por que está errada: Apenas 1 volta.)
     - B) 251,2 m (por que está errada: Usou diâmetro como raio.)
     - C) 125,6 m  **(correta)**
-    - D) 314 m (por que está errada: 314 m não confere: área.)
+    - D) 314 m (por que está errada: Área.)
     - Acerto: Correto! C = πd = 3,14 × 20 = 62,8 m; 2 voltas = 125,6 m.
     - Erro: Cada volta tem 62,8 m; logo 2 voltas = 125,6 m.
     - Obs.: ____________________
@@ -19441,8 +19441,8 @@ Obs.: ____________________
 - [ ] **9M2.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (lado 1 u), o retângulo A (5 × 3) teve um recorte quadrado (1 × 1) removido no canto superior direito. Qual é o perímetro da nova figura?
     - Figura: malha_quadriculada
     - A) 14 u (por que está errada: Subtraiu 2 u do perímetro sem perceber que o recorte cria 2 lados internos.)
-    - B) 15 u (por que está errada: 15 u não confere: erro de contagem.)
-    - C) 18 u (por que está errada: 18 u não confere: somou a mais.)
+    - B) 15 u (por que está errada: Erro de contagem.)
+    - C) 18 u (por que está errada: Somou a mais.)
     - D) 16 u  **(correta)**
     - Acerto: Correto! Recortar um canto de retângulo mantém o mesmo perímetro: 2 × (5 + 3) = 16 u.
     - Erro: Os lados que saíram são compensados exatamente pelos 2 novos lados internos: 16 u.
@@ -19459,14 +19459,14 @@ Obs.: ____________________
 - [ ] **9M2.2_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Dois quadrados idênticos de lado 4 cm são colados lado a lado formando um retângulo (malha). Qual é o perímetro do retângulo formado?
     - Figura: malha_quadriculada
     - A) 24 cm  **(correta)**
-    - B) 20 cm (por que está errada: 20 cm não confere: erro de soma.)
+    - B) 20 cm (por que está errada: Erro de soma.)
     - C) 16 cm (por que está errada: Apenas 1 quadrado.)
     - D) 32 cm (por que está errada: Somou 2 perímetros inteiros sem descontar os lados colados.)
     - Acerto: Correto! O retângulo mede 8 cm × 4 cm; P = 2 × (8 + 4) = 24 cm.
     - Erro: Ao unir os quadrados, 2 lados internos deixam de ser borda: 32 − 8 = 24 cm.
     - Obs.: ____________________
 
-- [ ] **9M2.2_q084** (numérica, difícil, contextualizada, fonte: ia) Um pátio tem formato de triângulo isósceles com base 10 m e perímetro 34 m (tabela). Quanto mede cada um dos dois lados iguais?
+- [ ] **9M2.2_q084** (numérica, difícil, contextualizada, fonte: ia) Um pátio tem formato de triângulo isósceles com base 10 m e perímetro 34 m (tabela). Quanto mede cada um dos dois lados iguais (em m)?
     - Figura: tabela
     - Resposta: **12**
     - Erro previsto 24: Esqueceu de dividir por 2.
@@ -19641,7 +19641,7 @@ Obs.: ____________________
 - [ ] **9M2.3_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 cm, qual é a área do retângulo R?
     - Figura: malha_quadriculada
     - A) 8 cm²  **(correta)**
-    - B) 6 cm² (por que está errada: 6 cm² não confere: erro de contagem.)
+    - B) 6 cm² (por que está errada: Erro de contagem.)
     - C) 10 cm² (por que está errada: Erro de multiplicação.)
     - D) 12 cm² (por que está errada: Calculou o perímetro.)
     - Acerto: Correto! A = 4 × 2 = 8 cm².
@@ -19653,7 +19653,7 @@ Obs.: ____________________
     - A) 6 m² (por que está errada: Erro de multiplicação.)
     - B) 9 m²  **(correta)**
     - C) 12 m² (por que está errada: Calculou o perímetro.)
-    - D) 16 m² (por que está errada: 16 m² não confere: usou lado 4.)
+    - D) 16 m² (por que está errada: Usou lado 4.)
     - Acerto: Correto! A = 3 × 3 = 9 m².
     - Erro: Área do quadrado = lado × lado = 9 m².
     - Obs.: ____________________
@@ -19661,18 +19661,18 @@ Obs.: ____________________
 - [ ] **9M2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz base e altura de um triângulo. Qual é a sua área?
     - Figura: tabela
     - A) 30 cm² (por que está errada: Esqueceu de dividir por 2.)
-    - B) 20 cm² (por que está errada: 20 cm² não confere: erro de divisão.)
+    - B) 20 cm² (por que está errada: Erro de divisão.)
     - C) 15 cm²  **(correta)**
-    - D) 40 cm² (por que está errada: 40 cm² não confere: erro de cálculo.)
+    - D) 40 cm² (por que está errada: Erro de cálculo.)
     - Acerto: Correto! A = (6 × 5) ÷ 2 = 15 cm².
     - Erro: Área do triângulo = (base × altura) ÷ 2 = 15 cm².
     - Obs.: ____________________
 
 - [ ] **9M2.3_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 u, qual é a área do triângulo T?
     - Figura: malha_quadriculada
-    - A) 3 u² (por que está errada: 3 u² não confere: dividiu por 4.)
+    - A) 3 u² (por que está errada: Dividiu por 4.)
     - B) 12 u² (por que está errada: Esqueceu de dividir por 2.)
-    - C) 9 u² (por que está errada: 9 u² não confere: erro de cálculo.)
+    - C) 9 u² (por que está errada: Erro de cálculo.)
     - D) 6 u²  **(correta)**
     - Acerto: Correto! A = (4 × 3) ÷ 2 = 6 u².
     - Erro: Base 4 e altura 3: (4 × 3) ÷ 2 = 6 u².
@@ -19681,9 +19681,9 @@ Obs.: ____________________
 - [ ] **9M2.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra as áreas (em m²) de três cômodos. Qual é a área total?
     - Figura: grafico_colunas
     - A) 50 m²  **(correta)**
-    - B) 46 m² (por que está errada: 46 m² não confere: soma menor.)
-    - C) 42 m² (por que está errada: 42 m² não confere: soma menor.)
-    - D) 54 m² (por que está errada: 54 m² não confere: soma maior.)
+    - B) 46 m² (por que está errada: Soma menor.)
+    - C) 42 m² (por que está errada: Soma menor.)
+    - D) 54 m² (por que está errada: Soma maior.)
     - Acerto: Correto! 20 + 18 + 12 = 50 m².
     - Erro: Somando as três colunas: 20 + 18 + 12 = 50 m².
     - Obs.: ____________________
@@ -19720,27 +19720,27 @@ Obs.: ____________________
 
 - [ ] **9M2.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra base maior, base menor e altura de um trapézio. Qual é a sua área?
     - Figura: tabela
-    - A) 15 m² (por que está errada: 15 m² não confere: erro de soma.)
+    - A) 15 m² (por que está errada: Erro de soma.)
     - B) 20 m²  **(correta)**
-    - C) 25 m² (por que está errada: 25 m² não confere: erro de cálculo.)
+    - C) 25 m² (por que está errada: Erro de cálculo.)
     - D) 40 m² (por que está errada: Esqueceu de dividir por 2.)
     - Acerto: Correto! A = (6 + 4) × 4 ÷ 2 = 20 m².
     - Erro: Somando as bases (10), multiplicando pela altura (4) e dividindo por 2: 20 m².
     - Obs.: ____________________
 
 - [ ] **9M2.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a área de um quadrado de lado 8 m?
-    - A) 16 m² (por que está errada: 16 m² não confere: 2 × 8.)
-    - B) 32 m² (por que está errada: 32 m² não confere: perímetro.)
+    - A) 16 m² (por que está errada: 2 × 8.)
+    - B) 32 m² (por que está errada: Perímetro.)
     - C) 64 m²  **(correta)**
-    - D) 80 m² (por que está errada: 80 m² não confere: erro de conta.)
+    - D) 80 m² (por que está errada: Erro de conta.)
     - Acerto: Correto! 8 × 8 = 64 m².
     - Erro: Área do quadrado = lado² = 64 m².
     - Obs.: ____________________
 
 - [ ] **9M2.3_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma sala retangular mede 7 m por 4 m. Qual é a sua área?
-    - A) 11 m² (por que está errada: 11 m² não confere: somou.)
-    - B) 22 m² (por que está errada: 22 m² não confere: perímetro.)
-    - C) 32 m² (por que está errada: 32 m² não confere: erro de tabuada.)
+    - A) 11 m² (por que está errada: Somou.)
+    - B) 22 m² (por que está errada: Perímetro.)
+    - C) 32 m² (por que está errada: Erro de tabuada.)
     - D) 28 m²  **(correta)**
     - Acerto: Correto! 7 × 4 = 28 m².
     - Erro: A resposta correta é 28 m² (7 × 4 = 28 m²).
@@ -19748,27 +19748,27 @@ Obs.: ____________________
 
 - [ ] **9M2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triângulo tem base 10 cm e altura 6 cm. Qual é a sua área?
     - A) 30 cm²  **(correta)**
-    - B) 16 cm² (por que está errada: 16 cm² não confere: somou.)
-    - C) 40 cm² (por que está errada: 40 cm² não confere: erro de conta.)
+    - B) 16 cm² (por que está errada: Somou.)
+    - C) 40 cm² (por que está errada: Erro de conta.)
     - D) 60 cm² (por que está errada: Não dividiu por 2.)
     - Acerto: Correto! (10 × 6) ÷ 2 = 30 cm².
     - Erro: Base × altura ÷ 2 = 30 cm².
     - Obs.: ____________________
 
 - [ ] **9M2.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado tem área 49 cm². Quanto mede o lado?
-    - A) 6 cm (por que está errada: 6 cm não confere: 6² = 36.)
+    - A) 6 cm (por que está errada: 6² = 36.)
     - B) 7 cm  **(correta)**
-    - C) 8 cm (por que está errada: 8 cm não confere: 8² = 64.)
-    - D) 12,25 cm (por que está errada: 12,25 cm não confere: dividiu por 4.)
+    - C) 8 cm (por que está errada: 8² = 64.)
+    - D) 12,25 cm (por que está errada: Dividiu por 4.)
     - Acerto: Correto! √49 = 7 cm.
     - Erro: Como 7 × 7 = 49, o lado mede 7 cm.
     - Obs.: ____________________
 
 - [ ] **9M2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um paralelogramo tem base 9 m e altura 5 m. Qual é a área?
-    - A) 14 m² (por que está errada: 14 m² não confere: somou.)
-    - B) 22,5 m² (por que está errada: 22,5 m² não confere: dividiu por 2.)
+    - A) 14 m² (por que está errada: Somou.)
+    - B) 22,5 m² (por que está errada: Dividiu por 2.)
     - C) 45 m²  **(correta)**
-    - D) 28 m² (por que está errada: 28 m² não confere: perímetro.)
+    - D) 28 m² (por que está errada: Perímetro.)
     - Acerto: Correto! 9 × 5 = 45 m².
     - Erro: Área do paralelogramo = base × altura = 45 m².
     - Obs.: ____________________
@@ -19800,20 +19800,20 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9M2.3_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a área de um trapézio com bases 8 cm e 2 cm e altura 6 cm?
-    - A) 24 cm² (por que está errada: 24 cm² não confere: erro de cálculo.)
+    - A) 24 cm² (por que está errada: Erro de cálculo.)
     - B) 60 cm² (por que está errada: Não dividiu por 2.)
-    - C) 48 cm² (por que está errada: 48 cm² não confere: erro de cálculo.)
+    - C) 48 cm² (por que está errada: Erro de cálculo.)
     - D) 30 cm²  **(correta)**
     - Acerto: Correto! (8 + 2) × 6 ÷ 2 = 30 cm².
-    - Erro: A resposta correta é 30 cm² ((8 + 2) × 6 ÷ 2 = 30 cm²).
+    - Erro: A resposta correta é 30 cm²: (8 + 2) × 6 ÷ 2 = 30 cm².
     - Obs.: ____________________
 
 - [ ] **9M2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (lado 1 m), qual é a área do polígono em forma de "L"?
     - Figura: malha_quadriculada
     - A) 12 m²  **(correta)**
-    - B) 10 m² (por que está errada: 10 m² não confere: faltaram 2 m².)
+    - B) 10 m² (por que está errada: Faltaram 2 m².)
     - C) 8 m² (por que está errada: Contou menos quadradinhos.)
-    - D) 14 m² (por que está errada: 14 m² não confere: contou a mais.)
+    - D) 14 m² (por que está errada: Contou a mais.)
     - Acerto: Correto! Dividindo em dois retângulos: (4 × 2) + (2 × 2) = 8 + 4 = 12 m².
     - Erro: Ou subtraindo do quadrado 4 × 4 o recorte 2 × 2: 16 − 4 = 12 m².
     - Obs.: ____________________
@@ -19860,15 +19860,15 @@ Obs.: ____________________
     - Figura: grafico_setores
     - Gabarito: **verdadeiro**
     - Acerto: Correto! 25% de 80 = 80 ÷ 4 = 20 cm².
-    - Erro: A afirmação é verdadeiro (25% de 80 = 80 ÷ 4 = 20 cm²).
+    - Erro: A afirmação é verdadeira (25% de 80 = 80 ÷ 4 = 20 cm²).
     - Obs.: ____________________
 
 - [ ] **9M2.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um triângulo tem área 24 cm² e base 8 cm (tabela). Qual é a sua altura?
     - Figura: tabela
     - A) 6 cm  **(correta)**
-    - B) 4 cm (por que está errada: 4 cm não confere: erro de conta.)
+    - B) 4 cm (por que está errada: Erro de conta.)
     - C) 3 cm (por que está errada: Esqueceu de multiplicar a área por 2.)
-    - D) 8 cm (por que está errada: 8 cm não confere: erro de conta.)
+    - D) 8 cm (por que está errada: Erro de conta.)
     - Acerto: Correto! h = (2 × 24) ÷ 8 = 48 ÷ 8 = 6 cm.
     - Erro: De (8 × h) ÷ 2 = 24, obtemos h = 6 cm.
     - Obs.: ____________________
@@ -19883,10 +19883,10 @@ Obs.: ____________________
 
 - [ ] **9M2.3_q079** (múltipla escolha, média, contextualizada, fonte: ia) Uma quadra mede 30 m × 20 m (tabela). Pintar cada m² custa R$ 8. Qual é o custo total?
     - Figura: tabela
-    - A) R$ 400 (por que está errada: R$ 400 não confere: usou perímetro.)
+    - A) R$ 400 (por que está errada: Usou perímetro.)
     - B) R$ 4 800  **(correta)**
     - C) R$ 600 (por que está errada: Não multiplicou pelo preço.)
-    - D) R$ 6 000 (por que está errada: R$ 6 000 não confere: erro de conta.)
+    - D) R$ 6 000 (por que está errada: Erro de conta.)
     - Acerto: Correto! Área = 600 m²; 600 × 8 = R$ 4 800.
     - Erro: Multiplicando a área (600 m²) por R$ 8: R$ 4 800.
     - Obs.: ____________________
@@ -19905,7 +19905,7 @@ Obs.: ____________________
     - Figura: malha_quadriculada
     - A) 4 u² (por que está errada: Subestimou a área.)
     - B) 9 u² (por que está errada: Área do quadrado envolvente 3 × 3.)
-    - C) 6 u² (por que está errada: 6 u² não confere: superestimou.)
+    - C) 6 u² (por que está errada: Superestimou.)
     - D) 5 u²  **(correta)**
     - Acerto: Correto! Envolvemos em um quadrado 3 × 3 (área 9) e tiramos 4 triângulos de área 1 cada: 9 − 4 = 5 u².
     - Erro: Pelo teorema de Pitágoras, o lado é √(2² + 1²) = √5; logo a área é (√5)² = 5 u².
@@ -19923,8 +19923,8 @@ Obs.: ____________________
     - Figura: tabela
     - A) 36 m²  **(correta)**
     - B) 32 m² (por que está errada: Esqueceu os 4 cantos.)
-    - C) 40 m² (por que está errada: 40 m² não confere: erro de conta.)
-    - D) 96 m² (por que está errada: 96 m² não confere: área total.)
+    - C) 40 m² (por que está errada: Erro de conta.)
+    - D) 96 m² (por que está errada: Área total.)
     - Acerto: Correto! Total com calçada: 12 × 8 = 96 m². Calçada = 96 − 60 = 36 m².
     - Erro: As dimensões aumentam 2 m em cada direção (1 m de cada lado): 96 − 60 = 36 m².
     - Obs.: ____________________
@@ -20127,7 +20127,7 @@ Obs.: ____________________
 
 - [ ] **9G1.7_q053** (múltipla escolha, fácil, fonte: ia) Qual é o caso de semelhança que exige apenas dois ângulos correspondentes congruentes?
     - A) AA  **(correta)**
-    - B) LLL (por que está errada: LLL não confere: lLL usa os 3 lados.)
+    - B) LLL (por que está errada: LLL usa os 3 lados.)
     - C) LAL (por que está errada: LAL usa 2 lados e o ângulo entre eles.)
     - D) ALA (por que está errada: ALA é caso de congruência.)
     - Acerto: Exato! O caso AA (Ângulo-Ângulo) já garante semelhança em triângulos.
@@ -20145,7 +20145,7 @@ Obs.: ____________________
 - [ ] **9G1.7_q055** (verdadeiro ou falso, fácil, fonte: ia) Dois triângulos congruentes são sempre semelhantes com razão k = 1.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Congruência é o caso especial de semelhança em que os tamanhos são iguais.
-    - Erro: A afirmação é verdadeiro. Congruência é o caso especial de semelhança em que os tamanhos são iguais.
+    - Erro: A afirmação é verdadeira. Congruência é o caso especial de semelhança em que os tamanhos são iguais.
     - Obs.: ____________________
 
 - [ ] **9G1.7_q056** (múltipla escolha, fácil, fonte: ia) Dois quadrados quaisquer são sempre:
@@ -20153,7 +20153,7 @@ Obs.: ____________________
     - A) congruentes (por que está errada: Só são congruentes se tiverem o mesmo lado.)
     - B) semelhantes  **(correta)**
     - C) diferentes em ângulos (por que está errada: Todos têm ângulos de 90°.)
-    - D) triângulos (por que está errada: triângulos não confere: são quadriláteros.)
+    - D) triângulos (por que está errada: São quadriláteros.)
     - Acerto: Isso! Todos os quadrados têm a mesma forma (ângulos 90° e lados proporcionais).
     - Erro: Polígonos regulares com mesmo número de lados são sempre semelhantes.
     - Obs.: ____________________
@@ -20167,8 +20167,8 @@ Obs.: ____________________
 
 - [ ] **9G1.7_q058** (múltipla escolha, fácil, fonte: ia) Qual é o perímetro do triângulo maior sabendo que o menor tem perímetro 10 cm e razão k = 2?
     - Figura: semelhantes
-    - A) 12 cm (por que está errada: 12 cm não confere: somou 2.)
-    - B) 30 cm (por que está errada: 30 cm não confere: multiplicou por 3.)
+    - A) 12 cm (por que está errada: Somou 2.)
+    - B) 30 cm (por que está errada: Multiplicou por 3.)
     - C) 20 cm  **(correta)**
     - D) 40 cm (por que está errada: 40 é k² (isso vale para área).)
     - Acerto: Exato! O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm.
@@ -20190,7 +20190,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G1.7_q061** (múltipla escolha, fácil, fonte: ia) Duas figuras congruentes possuem:
-    - A) mesma forma e tamanhos diferentes (por que está errada: mesma forma e tamanhos diferentes não confere: isso é semelhança.)
+    - A) mesma forma e tamanhos diferentes (por que está errada: Isso é semelhança.)
     - B) lados proporcionais apenas (por que está errada: Os lados são iguais, não apenas proporcionais.)
     - C) ângulos diferentes (por que está errada: Congruentes têm ângulos iguais.)
     - D) mesma forma e mesmo tamanho  **(correta)**
@@ -20225,7 +20225,7 @@ Obs.: ____________________
 - [ ] **9G1.7_q065** (verdadeiro ou falso, fácil, fonte: ia) Na semelhança, a razão entre as áreas é igual a k².
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Se os lados dobram (k=2), a área quadruplica (k²=4).
-    - Erro: A afirmação é verdadeiro. Se os lados dobram (k=2), a área quadruplica (k²=4).
+    - Erro: A afirmação é verdadeira. Se os lados dobram (k=2), a área quadruplica (k²=4).
     - Obs.: ____________________
 
 - [ ] **9G1.7_q066** (numérica, fácil, fonte: ia) Se a razão entre os lados é k = 3, por qual número a área fica multiplicada?
@@ -20240,8 +20240,8 @@ Obs.: ____________________
     - Figura: circunferencia
     - A) congruentes (por que está errada: Têm raios diferentes.)
     - B) semelhantes  **(correta)**
-    - C) quadrados (por que está errada: quadrados não confere: não são quadrados.)
-    - D) polígonos (por que está errada: polígonos não confere: não são polígonos.)
+    - C) quadrados (por que está errada: Não são quadrados.)
+    - D) polígonos (por que está errada: Não são polígonos.)
     - Acerto: Correto! Dois círculos quaisquer diferem apenas pela escala do raio.
     - Erro: A resposta correta é semelhantes (Dois círculos quaisquer diferem apenas pela escala do raio).
     - Obs.: ____________________
@@ -20280,9 +20280,9 @@ Obs.: ____________________
 
 - [ ] **9G1.7_q072** (múltipla escolha, média, fonte: ia) Dois triângulos semelhantes têm áreas 10 cm² e 40 cm². Qual é a razão de semelhança k (maior ÷ menor) entre os lados?
     - Figura: semelhantes
-    - A) 16 (por que está errada: 16 não confere: incorreto.)
+    - A) 16 (por que está errada: k² = 40 ÷ 10 = 4, logo k = √4 = 2.)
     - B) 4 (por que está errada: 4 é a razão entre as áreas (k²).)
-    - C) 8 (por que está errada: 8 não confere: incorreto.)
+    - C) 8 (por que está errada: k² = 40 ÷ 10 = 4, logo k = √4 = 2.)
     - D) 2  **(correta)**
     - Acerto: Correto! k² = 40 ÷ 10 = 4 → k = √4 = 2.
     - Erro: Tire a raiz quadrada da razão das áreas.
@@ -20299,7 +20299,7 @@ Obs.: ____________________
 - [ ] **9G1.7_q074** (múltipla escolha, média, fonte: ia) Qual é o perímetro do triângulo maior se os lados do menor são 3, 4 e 5 e o maior lado do triângulo semelhante é 15?
     - Figura: semelhantes
     - A) 36  **(correta)**
-    - B) 30 (por que está errada: 30 não confere: incorreto.)
+    - B) 30 (por que está errada: Perímetro menor = 12 e k = 15 ÷ 5 = 3; logo 12 × 3 = 36.)
     - C) 24 (por que está errada: Razão k = 15/5 = 3; perímetro menor = 12.)
     - D) 48 (por que está errada: Multiplicou por 4 em vez de 3.)
     - Acerto: Isso! k = 15/5 = 3; perímetro = 12 × 3 = 36.
@@ -20334,10 +20334,10 @@ Obs.: ____________________
 
 - [ ] **9G1.7_q078** (múltipla escolha, média, fonte: ia) A planta de um apartamento está na escala 1:50. Um quarto de 4 m de comprimento na realidade mede quanto na planta?
     - Figura: tabela
-    - A) 4 cm (por que está errada: 4 cm não confere: 400 ÷ 50 = 8 cm.)
-    - B) 12 cm (por que está errada: 12 cm não confere: errou a divisão.)
+    - A) 4 cm (por que está errada: 400 ÷ 50 = 8 cm.)
+    - B) 12 cm (por que está errada: Errou a divisão.)
     - C) 8 cm  **(correta)**
-    - D) 20 cm (por que está errada: 20 cm não confere: errou a divisão.)
+    - D) 20 cm (por que está errada: Errou a divisão.)
     - Acerto: Correto! 400 cm ÷ 50 = 8 cm.
     - Erro: Converta 4 m para 400 cm e divida por 50.
     - Obs.: ____________________
@@ -20352,7 +20352,7 @@ Obs.: ____________________
 
 - [ ] **9G1.7_q080** (múltipla escolha, difícil, fonte: ia) A razão de semelhança entre dois triângulos é 2/3. Se a área do maior é 45 cm², qual é a área do menor?
     - Figura: semelhantes
-    - A) 15 cm² (por que está errada: 15 cm² não confere: dividiu por 3.)
+    - A) 15 cm² (por que está errada: Dividiu por 3.)
     - B) 67,5 cm² (por que está errada: Multiplicou pelo inverso.)
     - C) 30 cm² (por que está errada: Usou k em vez de k².)
     - D) 20 cm²  **(correta)**
@@ -20371,9 +20371,9 @@ Obs.: ____________________
 - [ ] **9G1.7_q082** (múltipla escolha, difícil, fonte: ia) Os lados de um triângulo medem 4, 6 e 8. Um triângulo semelhante tem o perímetro igual a 54. Quanto mede o seu maior lado?
     - Figura: semelhantes
     - A) 24  **(correta)**
-    - B) 18 (por que está errada: 18 não confere: 18 é o lado médio.)
-    - C) 12 (por que está errada: 12 não confere: 12 é o menor lado.)
-    - D) 32 (por que está errada: 32 não confere: incorreto.)
+    - B) 18 (por que está errada: 18 é o lado médio.)
+    - C) 12 (por que está errada: 12 é o menor lado.)
+    - D) 32 (por que está errada: Perímetro menor = 18 e k = 54 ÷ 18 = 3; o maior lado é 8 × 3 = 24.)
     - Acerto: Excelente! Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24.
     - Erro: A resposta correta é 24 (Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24).
     - Obs.: ____________________
@@ -20653,13 +20653,13 @@ Obs.: ____________________
     - Resposta: **3**
     - Erro previsto 4: Subtraiu em vez de dividir pela razão.
     - Acerto: Isso! A sombra caiu pela metade (2 → 1), então a altura cai pela metade (6 → 3 m).
-    - Erro: A resposta correta é 3 (A sombra caiu pela metade (2 → 1), então a altura cai pela metade (6 → 3 m)).
+    - Erro: A resposta correta é 3: a sombra caiu pela metade (2 → 1), então a altura cai pela metade (6 → 3 m).
     - Obs.: ____________________
 
 - [ ] **9G2.5_q057** (múltipla escolha, fácil, fonte: ia) Se o perímetro de um triângulo menor é 12 cm e a razão de semelhança para um maior é 2, o perímetro do maior é:
     - Figura: semelhantes
     - A) 14 cm (por que está errada: Somou 2 em vez de multiplicar.)
-    - B) 36 cm (por que está errada: 36 cm não confere: 24 × 1,5.)
+    - B) 36 cm (por que está errada: 24 × 1,5.)
     - C) 24 cm  **(correta)**
     - D) 48 cm (por que está errada: Multiplicou por 4 (razão de área).)
     - Acerto: Correto! Perímetro é comprimento linear, então multiplica por k = 2.
@@ -20708,7 +20708,7 @@ Obs.: ____________________
     - A) 4  **(correta)**
     - B) 5 (por que está errada: Incorreta: mantendo a razão de 1/2 (DE/AB = 3/6), EF = 8 ÷ 2 = 4, não 5.)
     - C) 16 (por que está errada: Multiplicou por 2 em vez de dividir.)
-    - D) 2 (por que está errada: 2 não confere: 8 ÷ 4 = 2.)
+    - D) 2 (por que está errada: 8 ÷ 4 = 2.)
     - Acerto: Exato! O triângulo DEF é metade do ABC → EF = 8 ÷ 2 = 4.
     - Erro: A resposta correta é 4 (O triângulo DEF é metade do ABC → EF = 8 ÷ 2 = 4).
     - Obs.: ____________________
@@ -20750,10 +20750,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.5_q069** (múltipla escolha, fácil, fonte: ia) Qual símbolo indica que o triângulo ABC é semelhante ao triângulo DEF?
-    - A) ABC ⊥ DEF (por que está errada: ABC ⊥ DEF não confere: perpendicularidade.)
-    - B) ABC = DEF (por que está errada: ABC = DEF não confere: igualdade simples.)
+    - A) ABC ⊥ DEF (por que está errada: Perpendicularidade.)
+    - B) ABC = DEF (por que está errada: Igualdade simples.)
     - C) ABC ∼ DEF  **(correta)**
-    - D) ABC ∥ DEF (por que está errada: ABC ∥ DEF não confere: paralelismo.)
+    - D) ABC ∥ DEF (por que está errada: Paralelismo.)
     - Acerto: Certo! O til (∼) indica semelhança.
     - Erro: Lembre da notação geométrica.
     - Obs.: ____________________
@@ -20769,14 +20769,14 @@ Obs.: ____________________
     - Resposta: **12**
     - Erro previsto 3: Inverteu a razão. Releia o enunciado: a resposta correta é 12.
     - Acerto: Correto! A altura é o dobro da sombra (1,8 / 0,9 = 2) → 2 × 6 = 12 m.
-    - Erro: A resposta correta é 12 (A altura é o dobro da sombra (1,8 / 0,9 = 2) → 2 × 6 = 12 m).
+    - Erro: A resposta correta é 12: a altura é o dobro da sombra (1,8 ÷ 0,9 = 2), logo 2 × 6 = 12 m.
     - Obs.: ____________________
 
 - [ ] **9G2.5_q072** (múltipla escolha, média, fonte: ia) Dois triângulos são semelhantes com razão de semelhança k = 3 (maior/menor). Se a área do menor é 10 cm², a área do maior é:
     - Figura: semelhantes
     - A) 30 cm² (por que está errada: Multiplicou por k em vez de k².)
-    - B) 60 cm² (por que está errada: 60 cm² não confere: 30 × 2.)
-    - C) 100 cm² (por que está errada: 100 cm² não confere: k² = 9, não 10.)
+    - B) 60 cm² (por que está errada: 30 × 2.)
+    - C) 100 cm² (por que está errada: k² = 9, não 10.)
     - D) 90 cm²  **(correta)**
     - Acerto: Isso! A₂ = k² · A₁ = 9 × 10 = 90 cm².
     - Erro: Use razão entre áreas igual a k².
@@ -20793,9 +20793,9 @@ Obs.: ____________________
 - [ ] **9G2.5_q074** (múltipla escolha, média, contextualizada, fonte: ia) Um prédio projeta sombra de 15 m no mesmo instante em que um bastão de 2 m projeta sombra de 1,5 m. Qual é a altura do prédio?
     - Figura: tabela
     - A) 20 m  **(correta)**
-    - B) 18 m (por que está errada: 18 m não confere: 15 × 1,2 = 18.)
-    - C) 22,5 m (por que está errada: 22,5 m não confere: inverteu a razão.)
-    - D) 30 m (por que está errada: 30 m não confere: multiplicou por 2.)
+    - B) 18 m (por que está errada: 15 × 1,2 = 18.)
+    - C) 22,5 m (por que está errada: Inverteu a razão.)
+    - D) 30 m (por que está errada: Multiplicou por 2.)
     - Acerto: Certo! h/15 = 2/1,5 → h = 30 ÷ 1,5 = 20 m.
     - Erro: A resposta correta é 20 m (h/15 = 2/1,5 → h = 30 ÷ 1,5 = 20 m).
     - Obs.: ____________________
@@ -20810,10 +20810,10 @@ Obs.: ____________________
 
 - [ ] **9G2.5_q076** (múltipla escolha, média, fonte: ia) Uma reta paralela ao lado BC de um triângulo ABC corta AB em D e AC em E. Se AD = 4, DB = 6 e AE = 6, quanto mede EC?
     - Figura: triangulo
-    - A) 8 (por que está errada: 8 não confere: 4/6 ≠ 6/8.)
+    - A) 8 (por que está errada: 4/6 ≠ 6/8.)
     - B) 9  **(correta)**
-    - C) 10 (por que está errada: 10 não confere: 4/6 ≠ 6/10.)
-    - D) 12 (por que está errada: 12 não confere: 4/6 ≠ 6/12.)
+    - C) 10 (por que está errada: 4/6 ≠ 6/10.)
+    - D) 12 (por que está errada: 4/6 ≠ 6/12.)
     - Acerto: Exato! 4/6 = 6/EC → 4·EC = 36 → EC = 9.
     - Erro: A resposta correta é 9. 4/6 = 6/EC → 4·EC = 36 → EC = 9.
     - Obs.: ____________________
@@ -20830,7 +20830,7 @@ Obs.: ____________________
     - Figura: semelhantes
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! k² = 4 → k = 2.
-    - Erro: A afirmação é verdadeiro. k² = 4 → k = 2.
+    - Erro: A afirmação é verdadeira. k² = 4 → k = 2.
     - Obs.: ____________________
 
 - [ ] **9G2.5_q079** (múltipla escolha, média, fonte: ia) Em dois triângulos semelhantes, as alturas correspondentes medem 3 cm e 9 cm. A razão entre as áreas (maior/menor) é:
@@ -20838,7 +20838,7 @@ Obs.: ____________________
     - A) 3 (por que está errada: 3 é a razão linear k.)
     - B) 6 (por que está errada: Dobrou em vez de elevar ao quadrado.)
     - C) 9  **(correta)**
-    - D) 27 (por que está errada: 27 não confere: 27 é k³ (volume).)
+    - D) 27 (por que está errada: 27 é k³ (volume).)
     - Acerto: Isso! k = 9/3 = 3 → razão de áreas = k² = 9.
     - Erro: Eleve a razão k ao quadrado.
     - Obs.: ____________________
@@ -20862,8 +20862,8 @@ Obs.: ____________________
 - [ ] **9G2.5_q082** (múltipla escolha, difícil, fonte: ia) Dois triângulos semelhantes têm perímetros 20 cm e 50 cm. Se a área do menor é 16 cm², qual é a área do maior?
     - Figura: semelhantes
     - A) 40 cm² (por que está errada: Multiplicou por 2,5 em vez de 2,5².)
-    - B) 64 cm² (por que está errada: 64 cm² não confere: 2² × 16.)
-    - C) 160 cm² (por que está errada: 160 cm² não confere: multiplicou por 10.)
+    - B) 64 cm² (por que está errada: 2² × 16.)
+    - C) 160 cm² (por que está errada: Multiplicou por 10.)
     - D) 100 cm²  **(correta)**
     - Acerto: Brilhante! k = 50/20 = 2,5 → k² = 6,25 → A₂ = 16 × 6,25 = 100 cm².
     - Erro: A resposta correta é 100 cm² (k = 50/20 = 2,5 → k² = 6,25 → A₂ = 16 × 6,25 = 100 cm²).
@@ -20880,9 +20880,9 @@ Obs.: ____________________
 - [ ] **9G2.5_q084** (múltipla escolha, difícil, fonte: ia) Dois triângulos semelhantes têm razão linear k = 2. Se o maior tem área 36 cm², a área do menor é:
     - Figura: semelhantes
     - A) 9 cm²  **(correta)**
-    - B) 12 cm² (por que está errada: 12 cm² não confere: dividiu por 3.)
+    - B) 12 cm² (por que está errada: Dividiu por 3.)
     - C) 18 cm² (por que está errada: Dividiu por 2 em vez de 4.)
-    - D) 6 cm² (por que está errada: 6 cm² não confere: 6 é √36.)
+    - D) 6 cm² (por que está errada: 6 é √36.)
     - Acerto: Exato! A₁ = A₂ ÷ k² = 36 ÷ 4 = 9 cm².
     - Erro: A resposta correta é 9 cm² (A₁ = A₂ ÷ k² = 36 ÷ 4 = 9 cm²).
     - Obs.: ____________________
@@ -21101,7 +21101,7 @@ Obs.: ____________________
     - Figura: paralelas_transversal
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! A razão é 1 : 1 em qualquer transversal.
-    - Erro: A afirmação é verdadeiro. A razão é 1 : 1 em qualquer transversal.
+    - Erro: A afirmação é verdadeira. A razão é 1 : 1 em qualquer transversal.
     - Obs.: ____________________
 
 - [ ] **9G2.6_q056** (numérica, fácil, fonte: ia) Na tabela de segmentos correspondentes de Tales, se 3/6 = 5/x, quanto vale x?
@@ -21114,10 +21114,10 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q057** (múltipla escolha, fácil, fonte: ia) Se uma transversal tem segmentos 4 e 8 e outra tem segmentos 3 e x, o valor de x é:
     - Figura: tabela
-    - A) 5 (por que está errada: 5 não confere: 4/8 ≠ 3/5.)
-    - B) 7 (por que está errada: 7 não confere: 4/8 ≠ 3/7.)
+    - A) 5 (por que está errada: 4/8 ≠ 3/5.)
+    - B) 7 (por que está errada: 4/8 ≠ 3/7.)
     - C) 6  **(correta)**
-    - D) 12 (por que está errada: 12 não confere: 12 é 4 × 3.)
+    - D) 12 (por que está errada: 12 é 4 × 3.)
     - Acerto: Correto! 8 é o dobro de 4 → x é o dobro de 3 → x = 6.
     - Erro: A resposta correta é 6. 8 é o dobro de 4 → x é o dobro de 3 → x = 6.
     - Obs.: ____________________
@@ -21138,9 +21138,9 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q060** (múltipla escolha, fácil, fonte: ia) Um feixe paralelo corta T1 em segmentos 6 e 9 e T2 em 4 e x. Qual é o valor de x?
     - Figura: tabela
-    - A) 5 (por que está errada: 5 não confere: 6/9 = 2/3 ≠ 4/5.)
-    - B) 8 (por que está errada: 8 não confere: 4/8 = 1/2.)
-    - C) 7 (por que está errada: 7 não confere: 4/7 ≠ 2/3.)
+    - A) 5 (por que está errada: 6/9 = 2/3 ≠ 4/5.)
+    - B) 8 (por que está errada: 4/8 = 1/2.)
+    - C) 7 (por que está errada: 4/7 ≠ 2/3.)
     - D) 6  **(correta)**
     - Acerto: Muito bem! 6x = 36 → x = 6.
     - Erro: Multiplique em cruz: 6·x = 9·4.
@@ -21156,9 +21156,9 @@ Obs.: ____________________
 - [ ] **9G2.6_q062** (múltipla escolha, fácil, fonte: ia) Se 2/5 = 6/x, então x vale:
     - Figura: tabela
     - A) 15  **(correta)**
-    - B) 12 (por que está errada: 12 não confere: 2 × 6 = 12.)
-    - C) 10 (por que está errada: 10 não confere: 2 × 5 = 10.)
-    - D) 18 (por que está errada: 18 não confere: 3 × 6 = 18.)
+    - B) 12 (por que está errada: 2 × 6 = 12.)
+    - C) 10 (por que está errada: 2 × 5 = 10.)
+    - D) 18 (por que está errada: 3 × 6 = 18.)
     - Acerto: Exato! 6 é 2 × 3 → x = 5 × 3 = 15.
     - Erro: A resposta correta é 15. 6 é 2 × 3 → x = 5 × 3 = 15.
     - Obs.: ____________________
@@ -21188,10 +21188,10 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q066** (múltipla escolha, fácil, fonte: ia) Em um triângulo, uma reta paralela à base divide um lado em segmentos de 5 e 10. Se o outro lado tem segmento superior 3, o inferior mede:
     - Figura: triangulo
-    - A) 5 (por que está errada: 5 não confere: 5/10 ≠ 3/5.)
-    - B) 8 (por que está errada: 8 não confere: 5/10 ≠ 3/8.)
+    - A) 5 (por que está errada: 5/10 ≠ 3/5.)
+    - B) 8 (por que está errada: 5/10 ≠ 3/8.)
     - C) 6  **(correta)**
-    - D) 9 (por que está errada: 9 não confere: 5/10 ≠ 3/9.)
+    - D) 9 (por que está errada: 5/10 ≠ 3/9.)
     - Acerto: Certo! 5/10 = 3/x → x = 6.
     - Erro: Pelo corolário de Tales no triângulo.
     - Obs.: ____________________
@@ -21206,9 +21206,9 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q068** (múltipla escolha, média, fonte: ia) Pelo Teorema de Tales, se x / 4 = (x + 3) / 6, qual é o valor de x?
     - Figura: tabela
-    - A) 4 (por que está errada: 4 não confere: 4/4 = 1 ≠ 7/6.)
-    - B) 5 (por que está errada: 5 não confere: 5/4 ≠ 8/6.)
-    - C) 8 (por que está errada: 8 não confere: 8/4 = 2 ≠ 11/6.)
+    - A) 4 (por que está errada: 4/4 = 1 ≠ 7/6.)
+    - B) 5 (por que está errada: 5/4 ≠ 8/6.)
+    - C) 8 (por que está errada: 8/4 = 2 ≠ 11/6.)
     - D) 6  **(correta)**
     - Acerto: Isso! 6x = 4x + 12 → 2x = 12 → x = 6.
     - Erro: A resposta correta é 6. 6x = 4x + 12 → 2x = 12 → x = 6.
@@ -21225,8 +21225,8 @@ Obs.: ____________________
 - [ ] **9G2.6_q070** (múltipla escolha, média, fonte: ia) Duas transversais são cortadas por três paralelas. Na primeira, os segmentos medem 4 e 6 (total 10). Na segunda, o comprimento total é 15. Qual é a medida do menor segmento na segunda?
     - Figura: tabela
     - A) 6  **(correta)**
-    - B) 5 (por que está errada: 5 não confere: 4/10 ≠ 5/15.)
-    - C) 7,5 (por que está errada: 7,5 não confere: 7,5 é metade de 15.)
+    - B) 5 (por que está errada: 4/10 ≠ 5/15.)
+    - C) 7,5 (por que está errada: 7,5 é metade de 15.)
     - D) 9 (por que está errada: 9 é o maior segmento.)
     - Acerto: Certo! 4/10 = x/15 → x = 60/10 = 6.
     - Erro: A resposta correta é 6. 4/10 = x/15 → x = 60/10 = 6.
@@ -21242,10 +21242,10 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q072** (múltipla escolha, média, fonte: ia) No Teorema de Tales, se (2x) / 8 = 3 / 4, qual é o valor de x?
     - Figura: tabela
-    - A) 2 (por que está errada: 2 não confere: 4/8 = 1/2.)
+    - A) 2 (por que está errada: 4/8 = 1/2.)
     - B) 3  **(correta)**
-    - C) 4 (por que está errada: 4 não confere: 8/8 = 1.)
-    - D) 6 (por que está errada: 6 não confere: 6 é o valor de 2x.)
+    - C) 4 (por que está errada: 8/8 = 1.)
+    - D) 6 (por que está errada: 6 é o valor de 2x.)
     - Acerto: Exato! 8x = 24 → x = 3.
     - Erro: Multiplique em cruz: 4·(2x) = 8·3.
     - Obs.: ____________________
@@ -21260,10 +21260,10 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q074** (múltipla escolha, média, fonte: ia) Na proporção (x − 1) / 3 = (x + 1) / 5, quanto vale x?
     - Figura: tabela
-    - A) 3 (por que está errada: 3 não confere: 2/3 ≠ 4/5.)
-    - B) 5 (por que está errada: 5 não confere: 4/3 ≠ 6/5.)
+    - A) 3 (por que está errada: 2/3 ≠ 4/5.)
+    - B) 5 (por que está errada: 4/3 ≠ 6/5.)
     - C) 4  **(correta)**
-    - D) 6 (por que está errada: 6 não confere: 5/3 ≠ 7/5.)
+    - D) 6 (por que está errada: 5/3 ≠ 7/5.)
     - Acerto: Isso! 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.
     - Erro: A resposta correta é 4. 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.
     - Obs.: ____________________
@@ -21286,9 +21286,9 @@ Obs.: ____________________
 
 - [ ] **9G2.6_q077** (múltipla escolha, difícil, fonte: ia) Em um triângulo ABC, a bissetriz interna do ângulo A corta BC no ponto D. Se AB = 6, AC = 9 e BC = 10, quanto mede BD?
     - Figura: triangulo
-    - A) 3 (por que está errada: 3 não confere: 3/7 ≠ 6/9.)
-    - B) 6 (por que está errada: 6 não confere: 6 é o valor de DC.)
-    - C) 5 (por que está errada: 5 não confere: 5/5 = 1 ≠ 2/3.)
+    - A) 3 (por que está errada: 3/7 ≠ 6/9.)
+    - B) 6 (por que está errada: 6 é o valor de DC.)
+    - C) 5 (por que está errada: 5/5 = 1 ≠ 2/3.)
     - D) 4  **(correta)**
     - Acerto: Brilhante! Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6.
     - Erro: A resposta correta é 4 (Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6).
@@ -21305,9 +21305,9 @@ Obs.: ____________________
 - [ ] **9G2.6_q079** (múltipla escolha, difícil, fonte: ia) Na proporção de Tales (x + 1) / 4 = (x + 5) / 6, qual é o valor de x?
     - Figura: tabela
     - A) 7  **(correta)**
-    - B) 6 (por que está errada: 6 não confere: 7/4 = 1,75 ≠ 11/6.)
-    - C) 5 (por que está errada: 5 não confere: 6/4 = 1,5 ≠ 10/6.)
-    - D) 8 (por que está errada: 8 não confere: 9/4 = 2,25 ≠ 13/6.)
+    - B) 6 (por que está errada: 7/4 = 1,75 ≠ 11/6.)
+    - C) 5 (por que está errada: 6/4 = 1,5 ≠ 10/6.)
+    - D) 8 (por que está errada: 9/4 = 2,25 ≠ 13/6.)
     - Acerto: Exato! 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.
     - Erro: A resposta correta é 7. 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.
     - Obs.: ____________________
@@ -21589,10 +21589,10 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q055** (múltipla escolha, fácil, fonte: ia) Qual trio abaixo é um terno pitagórico?
     - Figura: pitagoras
-    - A) 2, 3 e 4 (por que está errada: 2, 3 e 4 não confere: 4 + 9 = 13 ≠ 16.)
+    - A) 2, 3 e 4 (por que está errada: 4 + 9 = 13 ≠ 16.)
     - B) 5, 12 e 13  **(correta)**
-    - C) 4, 5 e 6 (por que está errada: 4, 5 e 6 não confere: 16 + 25 = 41 ≠ 36.)
-    - D) 6, 7 e 8 (por que está errada: 6, 7 e 8 não confere: 36 + 49 = 85 ≠ 64.)
+    - C) 4, 5 e 6 (por que está errada: 16 + 25 = 41 ≠ 36.)
+    - D) 6, 7 e 8 (por que está errada: 36 + 49 = 85 ≠ 64.)
     - Acerto: Certo! 5² + 12² = 25 + 144 = 169 = 13².
     - Erro: Verifique qual satisfaz a² + b² = c².
     - Obs.: ____________________
@@ -21613,7 +21613,7 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q058** (múltipla escolha, fácil, fonte: ia) Se os quadrados construídos sobre os catetos têm áreas 9 cm² e 16 cm², qual é a área do quadrado sobre a hipotenusa?
     - Figura: pitagoras
-    - A) 7 cm² (por que está errada: 7 cm² não confere: subtraiu as áreas.)
+    - A) 7 cm² (por que está errada: Subtraiu as áreas.)
     - B) 144 cm² (por que está errada: Multiplicou as áreas.)
     - C) 25 cm²  **(correta)**
     - D) 5 cm² (por que está errada: 5 cm é o lado da hipotenusa, não a área.)
@@ -21637,9 +21637,9 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma escada apoiada em uma parede vertical forma um triângulo retângulo com o chão. O pé da escada está a 6 m da parede e a parede tem 8 m de altura até o topo da escada. Qual é o comprimento da escada?
     - Figura: pitagoras
-    - A) 9 m (por que está errada: 9 m não confere: 9² = 81 ≠ 100.)
-    - B) 14 m (por que está errada: 14 m não confere: 14 é 6 + 8.)
-    - C) 12 m (por que está errada: 12 m não confere: 12² = 144 ≠ 100.)
+    - A) 9 m (por que está errada: 9² = 81 ≠ 100.)
+    - B) 14 m (por que está errada: 14 é 6 + 8.)
+    - C) 12 m (por que está errada: 12² = 144 ≠ 100.)
     - D) 10 m  **(correta)**
     - Acerto: Certo! √(6² + 8²) = √100 = 10 m.
     - Erro: A resposta correta é 10 m. √(6² + 8²) = √100 = 10 m.
@@ -21661,9 +21661,9 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q064** (múltipla escolha, fácil, fonte: ia) Em um triângulo retângulo com catetos a = 12 e b = 16, a hipotenusa vale:
     - A) 20  **(correta)**
-    - B) 18 (por que está errada: 18 não confere: 18² = 324 ≠ 400.)
-    - C) 24 (por que está errada: 24 não confere: 24² = 576.)
-    - D) 28 (por que está errada: 28 não confere: 28 = 12 + 16.)
+    - B) 18 (por que está errada: 18² = 324 ≠ 400.)
+    - C) 24 (por que está errada: 24² = 576.)
+    - D) 28 (por que está errada: 28 = 12 + 16.)
     - Acerto: Isso! 144 + 256 = 400 → √400 = 20.
     - Erro: Note que é o terno (3, 4, 5) multiplicado por 4.
     - Obs.: ____________________
@@ -21679,15 +21679,15 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **falso**
     - Acerto: Falso! 5² + 6² = 61 ≠ 49 = 7².
-    - Erro: A afirmação é falso. 5² + 6² = 61 ≠ 49 = 7².
+    - Erro: A afirmação é falsa. 5² + 6² = 61 ≠ 49 = 7².
     - Obs.: ____________________
 
 - [ ] **9G2.4_q067** (múltipla escolha, fácil, fonte: ia) A diagonal de um retângulo de lados 3 cm e 4 cm mede:
     - Figura: retangulo
-    - A) 6 cm (por que está errada: 6 cm não confere: 6² = 36 ≠ 25.)
+    - A) 6 cm (por que está errada: 6² = 36 ≠ 25.)
     - B) 5 cm  **(correta)**
-    - C) 7 cm (por que está errada: 7 cm não confere: 7 = 3 + 4.)
-    - D) 12 cm (por que está errada: 12 cm não confere: 12 é a área.)
+    - C) 7 cm (por que está errada: 7 = 3 + 4.)
+    - D) 12 cm (por que está errada: 12 é a área.)
     - Acerto: Muito bem! A diagonal é a hipotenusa: √(3² + 4²) = 5 cm.
     - Erro: Trace a diagonal do retângulo.
     - Obs.: ____________________
@@ -21702,14 +21702,14 @@ Obs.: ____________________
 - [ ] **9G2.4_q069** (verdadeiro ou falso, fácil, fonte: ia) Os lados 9, 12 e 15 formam um triângulo retângulo.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 81 + 144 = 225 = 15².
-    - Erro: A afirmação é verdadeiro. 81 + 144 = 225 = 15².
+    - Erro: A afirmação é verdadeira. 81 + 144 = 225 = 15².
     - Obs.: ____________________
 
 - [ ] **9G2.4_q070** (múltipla escolha, fácil, fonte: ia) Se um triângulo retângulo tem catetos iguais a 1 e 1, a hipotenusa mede:
-    - A) 2 (por que está errada: 2 não confere: 2 é c², não c.)
+    - A) 2 (por que está errada: 2 é c², não c.)
     - B) 1 (por que está errada: A hipotenusa é maior que o cateto.)
     - C) √2  **(correta)**
-    - D) √3 (por que está errada: √3 não confere: 1² + 1² = 2.)
+    - D) √3 (por que está errada: 1² + 1² = 2.)
     - Acerto: Exato! c² = 1² + 1² = 2 → c = √2.
     - Erro: Extraia a raiz quadrada de 2.
     - Obs.: ____________________
@@ -21747,7 +21747,7 @@ Obs.: ____________________
     - C) 9 cm (por que está errada: 9² + 6² = 117 ≠ 100.)
     - D) 10 cm (por que está errada: A altura é menor que o lado.)
     - Acerto: Certo! A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm.
-    - Erro: A resposta correta é 8 cm (A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm).
+    - Erro: A resposta correta é 8 cm: a altura divide a base ao meio (6 cm), então h = √(10² − 6²) = 8 cm.
     - Obs.: ____________________
 
 - [ ] **9G2.4_q075** (numérica, média, fonte: ia) Um triângulo retângulo tem hipotenusa 25 e um cateto 7. Quanto mede o outro cateto?
@@ -21760,9 +21760,9 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q076** (múltipla escolha, média, contextualizada, fonte: ia) Um ciclista anda 12 km para o leste e depois 5 km para o norte. Qual é a distância em linha reta até o ponto de partida?
     - Figura: pitagoras
-    - A) 15 km (por que está errada: 15 km não confere: 15² = 225 ≠ 169.)
+    - A) 15 km (por que está errada: 15² = 225 ≠ 169.)
     - B) 13 km  **(correta)**
-    - C) 17 km (por que está errada: 17 km não confere: 17 é a soma 12 + 5.)
+    - C) 17 km (por que está errada: 17 é a soma 12 + 5.)
     - D) 7 km (por que está errada: 7 é a diferença 12 − 5.)
     - Acerto: Exato! d = √(12² + 5²) = √169 = 13 km.
     - Erro: Os deslocamentos formam um ângulo reto.
@@ -21779,7 +21779,7 @@ Obs.: ____________________
 - [ ] **9G2.4_q078** (múltipla escolha, média, fonte: ia) Em um losango cujas diagonais medem 12 cm e 16 cm, quanto mede cada lado?
     - Figura: pitagoras
     - A) 8 cm (por que está errada: 8 cm é metade de uma diagonal.)
-    - B) 14 cm (por que está errada: 14 cm não confere: 14 cm = 6 + 8.)
+    - B) 14 cm (por que está errada: 14 cm = 6 + 8.)
     - C) 10 cm  **(correta)**
     - D) 20 cm (por que está errada: 20 cm usa diagonais inteiras.)
     - Acerto: Isso! Metades das diagonais: 6 e 8 cm → lado = √(6² + 8²) = 10 cm.
@@ -21804,7 +21804,7 @@ Obs.: ____________________
 
 - [ ] **9G2.4_q081** (múltipla escolha, difícil, fonte: ia) Os lados de um triângulo retângulo são expressos por x, x + 1 e x + 2 (com x > 0). Qual é o perímetro desse triângulo?
     - Figura: pitagoras
-    - A) 9 (por que está errada: 9 não confere: soma 3 + 3 + 3.)
+    - A) 9 (por que está errada: Soma 3 + 3 + 3.)
     - B) 18 (por que está errada: Terno 6, 8, 10 não é consecutivo.)
     - C) 15 (por que está errada: Terno 3, 4, 5 soma 12.)
     - D) 12  **(correta)**
@@ -21823,9 +21823,9 @@ Obs.: ____________________
 - [ ] **9G2.4_q083** (múltipla escolha, difícil, fonte: ia) Um trapézio retângulo tem bases 8 cm e 14 cm e altura 8 cm. Quanto mede o lado oblíquo?
     - Figura: pitagoras
     - A) 10 cm  **(correta)**
-    - B) 9 cm (por que está errada: 9 cm não confere: 9² = 81 ≠ 100.)
-    - C) 11 cm (por que está errada: 11 cm não confere: 11² = 121.)
-    - D) 12 cm (por que está errada: 12 cm não confere: 12² = 144.)
+    - B) 9 cm (por que está errada: 9² = 81 ≠ 100.)
+    - C) 11 cm (por que está errada: 11² = 121.)
+    - D) 12 cm (por que está errada: 12² = 144.)
     - Acerto: Exato! Diferença das bases = 14 − 8 = 6 cm. Lado = √(6² + 8²) = 10 cm.
     - Erro: Trace a altura formando um triângulo retângulo de catetos 6 e 8.
     - Obs.: ____________________
@@ -22114,7 +22114,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G1.8_q060** (múltipla escolha, fácil, fonte: ia) Uma semicircunferência corresponde a um arco de:
-    - A) 90° (por que está errada: 90° não confere: 90° é um quarto.)
+    - A) 90° (por que está errada: 90° é um quarto.)
     - B) 360° (por que está errada: 360° é a volta toda.)
     - C) 270° (por que está errada: 270° são três quartos.)
     - D) 180°  **(correta)**
@@ -22135,7 +22135,7 @@ Obs.: ____________________
     - A) no centro da circunferência  **(correta)**
     - B) sobre a circunferência (por que está errada: Sobre a circunferência é o ângulo inscrito.)
     - C) fora da circunferência (por que está errada: Fora é ângulo excêntrico externo.)
-    - D) no meio de uma corda (por que está errada: no meio de uma corda não confere: incorreto.)
+    - D) no meio de uma corda (por que está errada: Um ângulo central tem vértice no centro da circunferência, não no meio de uma corda.)
     - Acerto: Muito bem! É por isso que se chama ângulo central.
     - Erro: Observe o vértice no centro.
     - Obs.: ____________________
@@ -22150,18 +22150,18 @@ Obs.: ____________________
 
 - [ ] **9G1.8_q064** (múltipla escolha, fácil, fonte: ia) A reta tangente a uma circunferência forma com o raio no ponto de tangência um ângulo de:
     - Figura: circunferencia
-    - A) 45° (por que está errada: 45° não confere: incorreto.)
+    - A) 45° (por que está errada: O raio e a reta tangente no ponto de tangência são perpendiculares (90°).)
     - B) 90°  **(correta)**
-    - C) 60° (por que está errada: 60° não confere: incorreto.)
-    - D) 180° (por que está errada: 180° não confere: não é raso.)
+    - C) 60° (por que está errada: O raio e a reta tangente no ponto de tangência são perpendiculares (90°).)
+    - D) 180° (por que está errada: Não é raso.)
     - Acerto: Correto! Raio e tangente são sempre perpendiculares (90°).
-    - Erro: A resposta correta é 90° (Raio e tangente são sempre perpendiculares (90°)).
+    - Erro: A resposta correta é 90°: raio e tangente são sempre perpendiculares.
     - Obs.: ____________________
 
 - [ ] **9G1.8_q065** (verdadeiro ou falso, fácil, fonte: ia) O vértice de um ângulo inscrito fica fora da circunferência.
     - Gabarito: **falso**
     - Acerto: Falso! O vértice fica exatamente sobre a circunferência.
-    - Erro: A afirmação é falso. O vértice fica exatamente sobre a circunferência.
+    - Erro: A afirmação é falsa. O vértice fica exatamente sobre a circunferência.
     - Obs.: ____________________
 
 - [ ] **9G1.8_q066** (numérica, fácil, fonte: ia) Se um arco mede 100°, quanto mede o ângulo inscrito que enxerga esse arco?
@@ -22191,9 +22191,9 @@ Obs.: ____________________
 
 - [ ] **9G1.8_q069** (múltipla escolha, média, fonte: ia) Dois ângulos inscritos enxergam o mesmo arco de 96°. Quanto mede cada um deles?
     - Figura: circunferencia
-    - A) 24° (por que está errada: 24° não confere: dividiu por 4.)
-    - B) 192° (por que está errada: 192° não confere: dobrou.)
-    - C) 96° (por que está errada: 96° não confere: 96° é o central.)
+    - A) 24° (por que está errada: Dividiu por 4.)
+    - B) 192° (por que está errada: Dobrou.)
+    - C) 96° (por que está errada: 96° é o central.)
     - D) 48°  **(correta)**
     - Acerto: Correto! Ambos medem 96° ÷ 2 = 48°.
     - Erro: Ângulos inscritos no mesmo arco são iguais.
@@ -22245,10 +22245,10 @@ Obs.: ____________________
 
 - [ ] **9G1.8_q075** (múltipla escolha, média, fonte: ia) Qual é o ângulo central correspondente a 1/3 da circunferência?
     - Figura: circunferencia
-    - A) 90° (por que está errada: 90° não confere: 1/4.)
-    - B) 150° (por que está errada: 150° não confere: incorreto.)
+    - A) 90° (por que está errada: 1/4.)
+    - B) 150° (por que está errada: 360° ÷ 3 = 120°, não 150°.)
     - C) 120°  **(correta)**
-    - D) 180° (por que está errada: 180° não confere: 1/2.)
+    - D) 180° (por que está errada: 1/2.)
     - Acerto: Correto! 360° ÷ 3 = 120°.
     - Erro: A resposta correta é 120°. 360° ÷ 3 = 120°.
     - Obs.: ____________________
@@ -22263,9 +22263,9 @@ Obs.: ____________________
 
 - [ ] **9G1.8_q077** (múltipla escolha, difícil, fonte: ia) Em um círculo, um ângulo central vale 3x e o inscrito no mesmo arco vale x + 15°. Quanto vale o ângulo central?
     - Figura: circunferencia
-    - A) 30° (por que está errada: 30° não confere: 30° é o valor de x.)
+    - A) 30° (por que está errada: 30° é o valor de x.)
     - B) 45° (por que está errada: 45° é o ângulo inscrito.)
-    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - C) 120° (por que está errada: Com x = 30°, o ângulo central é 3 × 30° = 90°, não 120°.)
     - D) 90°  **(correta)**
     - Acerto: Brilhante! 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.
     - Erro: A resposta correta é 90°. 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.
@@ -22282,9 +22282,9 @@ Obs.: ____________________
 - [ ] **9G1.8_q079** (múltipla escolha, difícil, fonte: ia) Qual é a medida de um ângulo inscrito que enxerga um arco correspondente a 5/12 da circunferência?
     - Figura: circunferencia
     - A) 75°  **(correta)**
-    - B) 100° (por que está errada: 100° não confere: incorreto.)
+    - B) 100° (por que está errada: O arco mede (5/12) × 360° = 150°; o ângulo inscrito é metade: 75°.)
     - C) 150° (por que está errada: 150° é a medida do arco/central.)
-    - D) 180° (por que está errada: 180° não confere: incorreto.)
+    - D) 180° (por que está errada: O arco mede (5/12) × 360° = 150°; o ângulo inscrito é metade: 75°.)
     - Acerto: Excelente! Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°.
     - Erro: A resposta correta é 75° (Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°).
     - Obs.: ____________________
@@ -22558,10 +22558,10 @@ Obs.: ____________________
 
 - [ ] **9G2.7_q054** (múltipla escolha, fácil, fonte: ia) Usando π ≈ 3,14, qual é o comprimento de uma circunferência de diâmetro 10 cm?
     - Figura: circunferencia
-    - A) 15,7 cm (por que está errada: 15,7 cm não confere: usou raio 2,5.)
+    - A) 15,7 cm (por que está errada: Usou raio 2,5.)
     - B) 31,4 cm  **(correta)**
     - C) 62,8 cm (por que está errada: Multiplicou o diâmetro por 2 novamente.)
-    - D) 78,5 cm (por que está errada: 78,5 cm não confere: 78,5 cm² é a área.)
+    - D) 78,5 cm (por que está errada: 78,5 cm² é a área.)
     - Acerto: Certo! C = π · d = 3,14 × 10 = 31,4 cm.
     - Erro: A resposta correta é 31,4 cm (C = π · d = 3,14 × 10 = 31,4 cm).
     - Obs.: ____________________
@@ -22569,7 +22569,7 @@ Obs.: ____________________
 - [ ] **9G2.7_q055** (verdadeiro ou falso, fácil, fonte: ia) A razão entre o comprimento de qualquer circunferência e o seu diâmetro (C ÷ d) é sempre igual ao número π.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Essa é a definição de π ≈ 3,14159...
-    - Erro: A afirmação é verdadeiro. Essa é a definição de π ≈ 3,14159...
+    - Erro: A afirmação é verdadeira. Essa é a definição de π ≈ 3,14159...
     - Obs.: ____________________
 
 - [ ] **9G2.7_q056** (numérica, fácil, fonte: ia) Usando π = 3, qual é o comprimento (em cm) de uma circunferência de raio 4 cm?
@@ -22583,9 +22583,9 @@ Obs.: ____________________
 - [ ] **9G2.7_q057** (múltipla escolha, fácil, fonte: ia) Usando π = 3, qual é a área de um círculo de raio 5 cm?
     - Figura: circunferencia
     - A) 30 cm² (por que está errada: Calculou 2·π·r (comprimento).)
-    - B) 45 cm² (por que está errada: 45 cm² não confere: calculou 3 × 15.)
+    - B) 45 cm² (por que está errada: Calculou 3 × 15.)
     - C) 75 cm²  **(correta)**
-    - D) 150 cm² (por que está errada: 150 cm² não confere: dobrou a área.)
+    - D) 150 cm² (por que está errada: Dobrou a área.)
     - Acerto: Correto! A = π · r² = 3 × 25 = 75 cm².
     - Erro: Eleve o raio ao quadrado primeiro.
     - Obs.: ____________________
@@ -22602,7 +22602,7 @@ Obs.: ____________________
     - Figura: circunferencia
     - A) 3π m² (por que está errada: Esqueceu de elevar o raio ao quadrado.)
     - B) 6π m² (por que está errada: 6π m é o comprimento.)
-    - C) 12π m² (por que está errada: 12π m² não confere: 3² = 9, não 12.)
+    - C) 12π m² (por que está errada: 3² = 9, não 12.)
     - D) 9π m²  **(correta)**
     - Acerto: Muito bem! A = π · 3² = 9π m².
     - Erro: A resposta correta é 9π m² (A = π · 3² = 9π m²).
@@ -22618,7 +22618,7 @@ Obs.: ____________________
 
 - [ ] **9G2.7_q061** (múltipla escolha, fácil, fonte: ia) Um círculo tem área igual a 25π cm². Qual é o seu raio?
     - A) 5 cm  **(correta)**
-    - B) 12,5 cm (por que está errada: 12,5 cm não confere: dividiu 25 por 2.)
+    - B) 12,5 cm (por que está errada: Dividiu 25 por 2.)
     - C) 25 cm (por que está errada: Não extraiu a raiz quadrada.)
     - D) 50 cm (por que está errada: Multiplicou 25 por 2.)
     - Acerto: Exato! r² = 25 → r = √25 = 5 cm.
@@ -22628,7 +22628,7 @@ Obs.: ____________________
 - [ ] **9G2.7_q062** (verdadeiro ou falso, fácil, fonte: ia) Se o raio de um círculo dobra, sua área também apenas dobra.
     - Gabarito: **falso**
     - Acerto: Falso! A área quadruplica (2² = 4 vezes).
-    - Erro: A afirmação é falso. A área quadruplica (2² = 4 vezes).
+    - Erro: A afirmação é falsa. A área quadruplica (2² = 4 vezes).
     - Obs.: ____________________
 
 - [ ] **9G2.7_q063** (numérica, fácil, fonte: ia) Usando π = 3, qual é o comprimento (em m) de uma pista circular de raio 10 m?
@@ -22656,8 +22656,8 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.7_q066** (múltipla escolha, fácil, fonte: ia) O valor aproximado de π com duas casas decimais é:
-    - A) 3,12 (por que está errada: 3,12 não confere: valor incorreto.)
-    - B) 3,16 (por que está errada: 3,16 não confere: valor incorreto.)
+    - A) 3,12 (por que está errada: Valor incorreto.)
+    - B) 3,16 (por que está errada: Valor incorreto.)
     - C) 3,14  **(correta)**
     - D) 3,41 (por que está errada: Inverteu os algarismos decimais.)
     - Acerto: Exato! π ≈ 3,14.
@@ -22675,7 +22675,7 @@ Obs.: ____________________
 - [ ] **9G2.7_q068** (múltipla escolha, média, contextualizada, fonte: ia) Uma praça circular tem diâmetro de 20 m. Usando π = 3,14, qual é a sua área total?
     - Figura: circunferencia
     - A) 62,8 m² (por que está errada: 62,8 m é o comprimento.)
-    - B) 157 m² (por que está errada: 157 m² não confere: metade da área.)
+    - B) 157 m² (por que está errada: Metade da área.)
     - C) 1256 m² (por que está errada: Usou d = 20 no lugar do raio r = 10.)
     - D) 314 m²  **(correta)**
     - Acerto: Isso! r = 20 ÷ 2 = 10 m → A = 3,14 × 10² = 314 m².
@@ -22693,7 +22693,7 @@ Obs.: ____________________
 - [ ] **9G2.7_q070** (múltipla escolha, média, fonte: ia) Qual é a área de um semicírculo de raio 6 cm (usando π = 3)?
     - Figura: circunferencia
     - A) 54 cm²  **(correta)**
-    - B) 36 cm² (por que está errada: 36 cm² não confere: 36 é 6².)
+    - B) 36 cm² (por que está errada: 36 é 6².)
     - C) 18 cm² (por que está errada: 18 cm é o comprimento do arco.)
     - D) 108 cm² (por que está errada: 108 cm² é o círculo inteiro.)
     - Acerto: Certo! Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm².
@@ -22712,8 +22712,8 @@ Obs.: ____________________
     - Figura: circunferencia
     - A) 9 cm² (por que está errada: 60° é 1/6 de 360°, não 1/12.)
     - B) 18 cm²  **(correta)**
-    - C) 36 cm² (por que está errada: 36 cm² não confere: 1/3 da área.)
-    - D) 54 cm² (por que está errada: 54 cm² não confere: 1/2 da área.)
+    - C) 36 cm² (por que está errada: 1/3 da área.)
+    - D) 54 cm² (por que está errada: 1/2 da área.)
     - Acerto: Exato! Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².
     - Erro: A resposta correta é 18 cm². Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².
     - Obs.: ____________________
@@ -22728,10 +22728,10 @@ Obs.: ____________________
 
 - [ ] **9G2.7_q074** (múltipla escolha, média, fonte: ia) Um círculo tem área 144π cm². Qual é o comprimento da circunferência que o limita?
     - Figura: circunferencia
-    - A) 12π cm (por que está errada: 12π cm não confere: 12 cm é o raio.)
-    - B) 36π cm (por que está errada: 36π cm não confere: 36π ≠ 2π·12.)
+    - A) 12π cm (por que está errada: 12 cm é o raio.)
+    - B) 36π cm (por que está errada: 36π ≠ 2π·12.)
     - C) 24π cm  **(correta)**
-    - D) 48π cm (por que está errada: 48π cm não confere: 48π é 4π·12.)
+    - D) 48π cm (por que está errada: 48π é 4π·12.)
     - Acerto: Isso! r² = 144 → r = 12 cm → C = 2π(12) = 24π cm.
     - Erro: Ache r primeiro e depois calcule 2πr.
     - Obs.: ____________________
@@ -22759,7 +22759,7 @@ Obs.: ____________________
     - C) 31,4 cm² (por que está errada: 31,4 cm é a circunferência.)
     - D) 21,5 cm²  **(correta)**
     - Acerto: Brilhante! Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm².
-    - Erro: A resposta correta é 21,5 cm² (Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm²).
+    - Erro: A resposta correta é 21,5 cm²: quadrado = 100 cm², círculo (r = 5) = 78,5 cm² e diferença = 21,5 cm².
     - Obs.: ____________________
 
 - [ ] **9G2.7_q078** (numérica, difícil, contextualizada, fonte: ia) Um carro tem rodas de raio 0,5 m (use π = 3). Quantas voltas completas cada roda dá para percorrer 300 m?
@@ -23058,7 +23058,7 @@ Obs.: ____________________
 
 - [ ] **9G1.2_q055** (múltipla escolha, fácil, fonte: ia) Qual dos sólidos abaixo é um corpo redondo?
     - Figura: solido
-    - A) cubo (por que está errada: cubo não confere: cubo é poliedro.)
+    - A) cubo (por que está errada: Cubo é poliedro.)
     - B) esfera  **(correta)**
     - C) paralelepípedo (por que está errada: Paralelepípedo é poliedro.)
     - D) pirâmide (por que está errada: Pirâmide é poliedro.)
@@ -23100,7 +23100,7 @@ Obs.: ____________________
     - Figura: solido
     - A) 3 (por que está errada: Pentágono tem 5 lados.)
     - B) 4 (por que está errada: 5 lados geram 5 faces laterais.)
-    - C) 6 (por que está errada: 6 não confere: 6 inclui uma base.)
+    - C) 6 (por que está errada: 6 inclui uma base.)
     - D) 5  **(correta)**
     - Acerto: Certo! Cada lado da base pentagonal gera 1 face lateral.
     - Erro: O número de faces laterais é igual ao número de lados da base.
@@ -23140,7 +23140,7 @@ Obs.: ____________________
 - [ ] **9G1.2_q065** (verdadeiro ou falso, fácil, fonte: ia) O cilindro é um poliedro.
     - Gabarito: **falso**
     - Acerto: Falso! Poliedros têm apenas faces planas; o cilindro tem superfície curva.
-    - Erro: A afirmação é falso. Poliedros têm apenas faces planas; o cilindro tem superfície curva.
+    - Erro: A afirmação é falsa. Poliedros têm apenas faces planas; o cilindro tem superfície curva.
     - Obs.: ____________________
 
 - [ ] **9G1.2_q066** (múltipla escolha, fácil, fonte: ia) Qual é a forma das faces laterais de uma pirâmide?
@@ -23164,15 +23164,15 @@ Obs.: ____________________
     - Figura: solido
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 4 em cima e 4 embaixo.
-    - Erro: A afirmação é verdadeiro. 4 em cima e 4 embaixo.
+    - Erro: A afirmação é verdadeira. 4 em cima e 4 embaixo.
     - Obs.: ____________________
 
 - [ ] **9G1.2_q069** (múltipla escolha, fácil, fonte: ia) Quantas bases tem um cilindro?
     - Figura: solido
-    - A) 0 (por que está errada: 0 não confere: 0 é da esfera.)
-    - B) 1 (por que está errada: 1 não confere: 1 é do cone.)
+    - A) 0 (por que está errada: 0 é da esfera.)
+    - B) 1 (por que está errada: 1 é do cone.)
     - C) 2  **(correta)**
-    - D) 3 (por que está errada: 3 não confere: apenas 2 bases.)
+    - D) 3 (por que está errada: Apenas 2 bases.)
     - Acerto: Isso! A tampa e o fundo circulares.
     - Erro: Observe a parte de cima e a de baixo do cilindro.
     - Obs.: ____________________
@@ -23214,8 +23214,8 @@ Obs.: ____________________
     - Figura: solido
     - A) 14  **(correta)**
     - B) 12 (por que está errada: V = 7 e F = 7 → 7 + 7 = 14.)
-    - C) 16 (por que está errada: 16 não confere: errou a soma.)
-    - D) 18 (por que está errada: 18 não confere: arestas é 12.)
+    - C) 16 (por que está errada: Errou a soma.)
+    - D) 18 (por que está errada: Arestas é 12.)
     - Acerto: Isso! V = 7, F = 7 e A = 12; V + F = 14 (= A + 2).
     - Erro: Conte vértices (6+1) e faces (6+1).
     - Obs.: ____________________
@@ -23239,7 +23239,7 @@ Obs.: ____________________
     - Figura: solido
     - A) 16 cm³ (por que está errada: 16 é a área de uma face.)
     - B) 64 cm³  **(correta)**
-    - C) 32 cm³ (por que está errada: 32 cm³ não confere: 32 é 2×16.)
+    - C) 32 cm³ (por que está errada: 32 é 2×16.)
     - D) 96 cm³ (por que está errada: 96 cm² é a área total.)
     - Acerto: Muito bem! V = 4³ = 64 cm³.
     - Erro: A resposta correta é 64 cm³ (V = 4³ = 64 cm³).
@@ -23255,10 +23255,10 @@ Obs.: ____________________
 
 - [ ] **9G1.2_q079** (múltipla escolha, média, fonte: ia) Um poliedro convexo tem V = 12 e F = 8. Ele pode ser qual prisma?
     - Figura: solido
-    - A) Prisma triangular (por que está errada: Prisma triangular não confere: v = 6, F = 5.)
-    - B) Prisma quadrangular (por que está errada: Prisma quadrangular não confere: v = 8, F = 6.)
+    - A) Prisma triangular (por que está errada: V = 6, F = 5.)
+    - B) Prisma quadrangular (por que está errada: V = 8, F = 6.)
     - C) Prisma hexagonal  **(correta)**
-    - D) Prisma pentagonal (por que está errada: Prisma pentagonal não confere: v = 10, F = 7.)
+    - D) Prisma pentagonal (por que está errada: V = 10, F = 7.)
     - Acerto: Correto! No prisma hexagonal: V = 12, F = 8 e A = 18.
     - Erro: A resposta correta é Prisma hexagonal (No prisma hexagonal: V = 12, F = 8 e A = 18).
     - Obs.: ____________________
@@ -23275,7 +23275,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) 20 (por que está errada: 20 é o número de faces.)
     - B) 60 (por que está errada: 60 é 20×3 sem dividir por 2.)
-    - C) 40 (por que está errada: 40 não confere: não é 40.)
+    - C) 40 (por que está errada: Cada aresta pertence a 2 faces: A = (20 × 3) ÷ 2 = 30, não 40.)
     - D) 30  **(correta)**
     - Acerto: Brilhante! Cada aresta pertence a 2 faces: A = (20 × 3)/2 = 30.
     - Erro: A resposta correta é 30 (Cada aresta pertence a 2 faces: A = (20 × 3)/2 = 30).
@@ -23292,7 +23292,7 @@ Obs.: ____________________
 - [ ] **9G1.2_q083** (múltipla escolha, difícil, fonte: ia) Um dodecaedro regular tem 12 faces pentagonais. Quantos vértices ele possui?
     - Figura: tabela
     - A) 20  **(correta)**
-    - B) 16 (por que está errada: 16 não confere: incorreto.)
+    - B) 16 (por que está errada: A = (12 × 5) ÷ 2 = 30; por Euler, V = 30 − 12 + 2 = 20.)
     - C) 12 (por que está errada: 12 é o número de faces.)
     - D) 30 (por que está errada: 30 é o número de arestas.)
     - Acerto: Excelente! A = (12 × 5)/2 = 30; V = 30 − 12 + 2 = 20.
@@ -23530,7 +23530,7 @@ Obs.: ____________________
 - [ ] **9G1.3_q052** (verdadeiro ou falso, fácil, fonte: ia) A planificação de um cilindro é formada por 1 retângulo e 2 círculos.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! O retângulo forma a lateral curva e os 2 círculos são as bases.
-    - Erro: A afirmação é verdadeiro. O retângulo forma a lateral curva e os 2 círculos são as bases.
+    - Erro: A afirmação é verdadeira. O retângulo forma a lateral curva e os 2 círculos são as bases.
     - Obs.: ____________________
 
 - [ ] **9G1.3_q053** (múltipla escolha, fácil, fonte: ia) Qual sólido é formado por esta planificação?
@@ -23553,9 +23553,9 @@ Obs.: ____________________
 - [ ] **9G1.3_q055** (múltipla escolha, fácil, fonte: ia) A planificação de um cone é formada por:
     - Figura: planificacao
     - A) 4 triângulos e 1 quadrado (por que está errada: Essa é da pirâmide quadrada.)
-    - B) 2 círculos e 1 retângulo (por que está errada: 2 círculos e 1 retângulo não confere: essa é do cilindro.)
+    - B) 2 círculos e 1 retângulo (por que está errada: Essa é do cilindro.)
     - C) 1 círculo e 1 setor circular  **(correta)**
-    - D) 6 quadrados (por que está errada: 6 quadrados não confere: essa é do cubo.)
+    - D) 6 quadrados (por que está errada: Essa é do cubo.)
     - Acerto: Isso! Uma base circular e a lateral em forma de setor circular.
     - Erro: Veja a imagem de um cone aberto.
     - Obs.: ____________________
@@ -23587,7 +23587,7 @@ Obs.: ____________________
 - [ ] **9G1.3_q059** (verdadeiro ou falso, fácil, fonte: ia) A esfera possui uma planificação exata formada apenas por polígonos.
     - Gabarito: **falso**
     - Acerto: Falso! A esfera não pode ser planificada sem distorção.
-    - Erro: A afirmação é falso. A esfera não pode ser planificada sem distorção.
+    - Erro: A afirmação é falsa. A esfera não pode ser planificada sem distorção.
     - Obs.: ____________________
 
 - [ ] **9G1.3_q060** (numérica, fácil, fonte: ia) Quantos triângulos existem na planificação de uma pirâmide de base pentagonal?
@@ -23625,7 +23625,7 @@ Obs.: ____________________
     - Figura: planificacao
     - A) cubo (por que está errada: Cubo tem 6 quadrados.)
     - B) prisma triangular  **(correta)**
-    - C) cone (por que está errada: cone não confere: cone tem círculo.)
+    - C) cone (por que está errada: Cone tem círculo.)
     - D) cilindro (por que está errada: Cilindro tem retângulo e círculos.)
     - Acerto: Muito bem! 2 triângulos e 3 retângulos.
     - Erro: Identifique as 2 bases triangulares.
@@ -23646,10 +23646,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G1.3_q067** (múltipla escolha, fácil, contextualizada, fonte: ia) Ao abrir uma caixa de pizza quadrada (com tampa e fundo), o que vemos mais se aproxima da planificação de um:
-    - A) cilindro (por que está errada: cilindro não confere: cilindro é redondo.)
-    - B) cone (por que está errada: cone não confere: cone é pontudo.)
+    - A) cilindro (por que está errada: Cilindro é redondo.)
+    - B) cone (por que está errada: Cone é pontudo.)
     - C) paralelepípedo  **(correta)**
-    - D) esfera (por que está errada: esfera não confere: esfera é redonda.)
+    - D) esfera (por que está errada: Esfera é redonda.)
     - Acerto: Correto! Caixa retangular aberta lembra um paralelepípedo.
     - Erro: Observe as faces retangulares.
     - Obs.: ____________________
@@ -23681,8 +23681,8 @@ Obs.: ____________________
 - [ ] **9G1.3_q071** (múltipla escolha, média, fonte: ia) A planificação alternativa mostrada abaixo fecha corretamente formando um:
     - Figura: planificacao
     - A) cubo  **(correta)**
-    - B) pirâmide (por que está errada: pirâmide não confere: não há triângulos.)
-    - C) prisma triangular (por que está errada: prisma triangular não confere: não há triângulos.)
+    - B) pirâmide (por que está errada: Não há triângulos.)
+    - C) prisma triangular (por que está errada: Não há triângulos.)
     - D) paralelepípedo (por que está errada: Todas as 6 faces são quadrados iguais.)
     - Acerto: Perfeito! Essa é uma das 11 planificações válidas do cubo.
     - Erro: Confira se os 6 quadrados dobram sem sobreposição.
@@ -23698,9 +23698,9 @@ Obs.: ____________________
 
 - [ ] **9G1.3_q073** (múltipla escolha, média, fonte: ia) Em uma planificação de cubo, uma face fica sempre oposta a outra após dobrar. No total, quantos pares de faces opostas existem no cubo?
     - Figura: planificacao
-    - A) 2 (por que está errada: 2 não confere: 6 ÷ 2 = 3 pares.)
+    - A) 2 (por que está errada: 6 ÷ 2 = 3 pares.)
     - B) 3  **(correta)**
-    - C) 4 (por que está errada: 4 não confere: 6 ÷ 2 = 3 pares.)
+    - C) 4 (por que está errada: 6 ÷ 2 = 3 pares.)
     - D) 6 (por que está errada: 6 é o total de faces.)
     - Acerto: Correto! Frente/trás, esquerda/direita e cima/baixo.
     - Erro: A resposta correta é 3 (Frente/trás, esquerda/direita e cima/baixo).
@@ -23726,7 +23726,7 @@ Obs.: ____________________
     - A) 12 cm² (por que está errada: Calculou 6×2 em vez de 6×2².)
     - B) 36 cm² (por que está errada: Errou a área do quadrado.)
     - C) 24 cm²  **(correta)**
-    - D) 48 cm² (por que está errada: 48 cm² não confere: dobrou o resultado.)
+    - D) 48 cm² (por que está errada: Dobrou o resultado.)
     - Acerto: Certo! Cada quadrado tem 4 cm²; 6 × 4 = 24 cm².
     - Erro: A resposta correta é 24 cm² (Cada quadrado tem 4 cm²; 6 × 4 = 24 cm²).
     - Obs.: ____________________
@@ -23743,7 +23743,7 @@ Obs.: ____________________
     - Figura: planificacao
     - A) 17 cm² (por que está errada: Somou em vez de multiplicar.)
     - B) 30 cm² (por que está errada: Dividiu por 2 sem motivo.)
-    - C) 120 cm² (por que está errada: 120 cm² não confere: dobrou a área.)
+    - C) 120 cm² (por que está errada: Dobrou a área.)
     - D) 60 cm²  **(correta)**
     - Acerto: Exato! Área do retângulo = 12 × 5 = 60 cm².
     - Erro: A resposta correta é 60 cm². Área do retângulo = 12 × 5 = 60 cm².
@@ -23753,7 +23753,7 @@ Obs.: ____________________
     - Figura: planificacao
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Forma uma pirâmide quadrada, não um cubo.
-    - Erro: A afirmação é verdadeiro. Forma uma pirâmide quadrada, não um cubo.
+    - Erro: A afirmação é verdadeira. Forma uma pirâmide quadrada, não um cubo.
     - Obs.: ____________________
 
 - [ ] **9G1.3_q080** (múltipla escolha, média, fonte: ia) A soma das áreas de todas as figuras de uma planificação é chamada de:
@@ -23778,7 +23778,7 @@ Obs.: ____________________
     - Figura: planificacao
     - A) 6 (por que está errada: 6 é o número de faces.)
     - B) 11  **(correta)**
-    - C) 8 (por que está errada: 8 não confere: existem mais de 8.)
+    - C) 8 (por que está errada: Existem mais de 8.)
     - D) 12 (por que está errada: 12 é o número de arestas.)
     - Acerto: Brilhante! Existem exatamente 11 planificações distintas do cubo.
     - Erro: São 11 arranjos clássicos de 6 quadrados (hexaminós).
@@ -23794,10 +23794,10 @@ Obs.: ____________________
 
 - [ ] **9G1.3_q084** (múltipla escolha, difícil, fonte: ia) Um paralelepípedo tem dimensões 2 × 3 × 4 cm. Qual é a área total de sua planificação?
     - Figura: solido
-    - A) 24 cm² (por que está errada: 24 cm² não confere: 24 é o volume.)
+    - A) 24 cm² (por que está errada: 24 é o volume.)
     - B) 26 cm² (por que está errada: 26 é apenas metade da área total.)
     - C) 52 cm²  **(correta)**
-    - D) 72 cm² (por que está errada: 72 cm² não confere: incorreto.)
+    - D) 72 cm² (por que está errada: 2(2·3 + 2·4 + 3·4) = 2 × 26 = 52 cm², não 72 cm².)
     - Acerto: Excelente! 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².
     - Erro: A resposta correta é 52 cm². 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².
     - Obs.: ____________________
@@ -23980,7 +23980,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) 30 cm³  **(correta)**
     - B) 24 cm³ (por que está errada: Erro de multiplicação.)
-    - C) 10 cm³ (por que está errada: 10 cm³ não confere: somou 5 + 3 + 2.)
+    - C) 10 cm³ (por que está errada: Somou 5 + 3 + 2.)
     - D) 36 cm³ (por que está errada: Erro de multiplicação.)
     - Acerto: Correto! V = 5 × 3 × 2 = 30 cm³.
     - Erro: Multiplicando as 3 dimensões: 5 × 3 × 2 = 30 cm³.
@@ -23988,29 +23988,29 @@ Obs.: ____________________
 
 - [ ] **9M2.4_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela dá a aresta de um cubo. Qual é o seu volume?
     - Figura: tabela
-    - A) 12 cm³ (por que está errada: 12 cm³ não confere: 3 × 4.)
+    - A) 12 cm³ (por que está errada: 3 × 4.)
     - B) 64 cm³  **(correta)**
-    - C) 32 cm³ (por que está errada: 32 cm³ não confere: erro de cálculo.)
-    - D) 16 cm³ (por que está errada: 16 cm³ não confere: área de uma face.)
+    - C) 32 cm³ (por que está errada: Erro de cálculo.)
+    - D) 16 cm³ (por que está errada: Área de uma face.)
     - Acerto: Correto! V = 4³ = 4 × 4 × 4 = 64 cm³.
     - Erro: Volume do cubo = aresta³ = 64 cm³.
     - Obs.: ____________________
 
 - [ ] **9M2.4_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra o volume (em litros) de três aquários. Qual é o volume total?
     - Figura: grafico_colunas
-    - A) 140 L (por que está errada: 140 L não confere: soma menor.)
-    - B) 150 L (por que está errada: 150 L não confere: soma menor.)
+    - A) 140 L (por que está errada: Soma menor.)
+    - B) 150 L (por que está errada: Soma menor.)
     - C) 160 L  **(correta)**
-    - D) 170 L (por que está errada: 170 L não confere: soma maior.)
+    - D) 170 L (por que está errada: Soma maior.)
     - Acerto: Correto! 40 + 70 + 50 = 160 L.
     - Erro: Somando as três barras: 160 L.
     - Obs.: ____________________
 
 - [ ] **9M2.4_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz a área da base e a altura de um prisma. Qual é o volume (V = Ab × h)?
     - Figura: tabela
-    - A) 22 cm³ (por que está errada: 22 cm³ não confere: somou.)
-    - B) 80 cm³ (por que está errada: 80 cm³ não confere: erro de conta.)
-    - C) 96 cm³ (por que está errada: 96 cm³ não confere: erro de conta.)
+    - A) 22 cm³ (por que está errada: Somou.)
+    - B) 80 cm³ (por que está errada: Erro de conta.)
+    - C) 96 cm³ (por que está errada: Erro de conta.)
     - D) 120 cm³  **(correta)**
     - Acerto: Correto! V = 15 × 8 = 120 cm³.
     - Erro: Multiplicando área da base pela altura: 15 × 8 = 120 cm³.
@@ -24019,9 +24019,9 @@ Obs.: ____________________
 - [ ] **9M2.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A barra representa uma caixa-d’água de 1 000 L. Se ela está 3/4 cheia, quantos litros há nela?
     - Figura: fracao_barra
     - A) 750 L  **(correta)**
-    - B) 500 L (por que está errada: 500 L não confere: metade.)
-    - C) 250 L (por que está errada: 250 L não confere: parte vazia.)
-    - D) 900 L (por que está errada: 900 L não confere: erro de fração.)
+    - B) 500 L (por que está errada: Metade.)
+    - C) 250 L (por que está errada: Parte vazia.)
+    - D) 900 L (por que está errada: Erro de fração.)
     - Acerto: Correto! 3/4 de 1 000 L = 750 L.
     - Erro: Cada parte vale 250 L; 3 × 250 = 750 L.
     - Obs.: ____________________
@@ -24053,32 +24053,32 @@ Obs.: ____________________
     - Figura: tabela
     - Gabarito: **falso**
     - Acerto: Correto! V = 2³ = 8 cm³, não 6 cm³.
-    - Erro: A afirmação é falso (V = 2³ = 8 cm³, não 6 cm³).
+    - Erro: A afirmação é falsa (V = 2³ = 8 cm³, não 6 cm³).
     - Obs.: ____________________
 
 - [ ] **9M2.4_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Um cilindro tem área da base 10 cm² e altura 7 cm (tabela). Qual é o seu volume?
     - Figura: tabela
-    - A) 17 cm³ (por que está errada: 17 cm³ não confere: somou.)
+    - A) 17 cm³ (por que está errada: Somou.)
     - B) 70 cm³  **(correta)**
-    - C) 35 cm³ (por que está errada: 35 cm³ não confere: dividiu por 2.)
-    - D) 140 cm³ (por que está errada: 140 cm³ não confere: dobrou.)
+    - C) 35 cm³ (por que está errada: Dividiu por 2.)
+    - D) 140 cm³ (por que está errada: Dobrou.)
     - Acerto: Correto! V = Ab × h = 10 × 7 = 70 cm³.
     - Erro: Multiplicamos área da base pela altura: 70 cm³.
     - Obs.: ____________________
 
 - [ ] **9M2.4_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o volume de um paralelepípedo de 4 cm × 4 cm × 2 cm?
-    - A) 10 cm³ (por que está errada: 10 cm³ não confere: somou.)
-    - B) 16 cm³ (por que está errada: 16 cm³ não confere: base.)
+    - A) 10 cm³ (por que está errada: Somou.)
+    - B) 16 cm³ (por que está errada: Base.)
     - C) 32 cm³  **(correta)**
-    - D) 24 cm³ (por que está errada: 24 cm³ não confere: erro de conta.)
+    - D) 24 cm³ (por que está errada: Erro de conta.)
     - Acerto: Correto! 4 × 4 × 2 = 32 cm³.
     - Erro: A resposta correta é 32 cm³ (4 × 4 × 2 = 32 cm³).
     - Obs.: ____________________
 
 - [ ] **9M2.4_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Quantos cubinhos de 1 cm de aresta cabem em um cubo de 3 cm de aresta?
-    - A) 9 (por que está errada: 9 não confere: área de uma face.)
-    - B) 18 (por que está errada: 18 não confere: 2 camadas.)
-    - C) 36 (por que está errada: 36 não confere: erro de conta.)
+    - A) 9 (por que está errada: Área de uma face.)
+    - B) 18 (por que está errada: 2 camadas.)
+    - C) 36 (por que está errada: Erro de conta.)
     - D) 27  **(correta)**
     - Acerto: Correto! 3³ = 27 cubinhos.
     - Erro: Volume = 27 cm³ → 27 cubinhos.
@@ -24086,27 +24086,27 @@ Obs.: ____________________
 
 - [ ] **9M2.4_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma piscina tem 5 m de comprimento, 3 m de largura e 2 m de profundidade. Qual é o volume em m³?
     - A) 30 m³  **(correta)**
-    - B) 15 m³ (por que está errada: 15 m³ não confere: base.)
-    - C) 25 m³ (por que está errada: 25 m³ não confere: erro de conta.)
-    - D) 10 m³ (por que está errada: 10 m³ não confere: somou.)
+    - B) 15 m³ (por que está errada: Base.)
+    - C) 25 m³ (por que está errada: Erro de conta.)
+    - D) 10 m³ (por que está errada: Somou.)
     - Acerto: Correto! 5 × 3 × 2 = 30 m³.
     - Erro: A resposta correta é 30 m³ (5 × 3 × 2 = 30 m³).
     - Obs.: ____________________
 
 - [ ] **9M2.4_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um prisma reto tem base quadrada de lado 3 cm e altura 10 cm. Qual é o volume?
-    - A) 30 cm³ (por que está errada: 30 cm³ não confere: usou 3 × 10.)
+    - A) 30 cm³ (por que está errada: Usou 3 × 10.)
     - B) 90 cm³  **(correta)**
-    - C) 60 cm³ (por que está errada: 60 cm³ não confere: erro de conta.)
-    - D) 120 cm³ (por que está errada: 120 cm³ não confere: erro de conta.)
+    - C) 60 cm³ (por que está errada: Erro de conta.)
+    - D) 120 cm³ (por que está errada: Erro de conta.)
     - Acerto: Correto! Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³.
     - Erro: A resposta correta é 90 cm³ (Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³).
     - Obs.: ____________________
 
 - [ ] **9M2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a capacidade em litros de um tanque de 0,5 m³?
-    - A) 5 L (por que está errada: 5 L não confere: × 10.)
-    - B) 50 L (por que está errada: 50 L não confere: × 100.)
+    - A) 5 L (por que está errada: × 10.)
+    - B) 50 L (por que está errada: × 100.)
     - C) 500 L  **(correta)**
-    - D) 5 000 L (por que está errada: 5 000 L não confere: × 10 000.)
+    - D) 5 000 L (por que está errada: × 10 000.)
     - Acerto: Correto! 0,5 × 1 000 = 500 L.
     - Erro: 1 m³ = 1 000 L; logo 0,5 m³ = 500 L.
     - Obs.: ____________________
@@ -24128,7 +24128,7 @@ Obs.: ____________________
 - [ ] **9M2.4_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A fórmula do volume de qualquer prisma reto ou cilindro é V = Área da base × altura.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Tanto prismas quanto cilindros têm volume igual a Ab × h.
-    - Erro: A afirmação é verdadeiro (Tanto prismas quanto cilindros têm volume igual a Ab × h).
+    - Erro: A afirmação é verdadeira (tanto prismas quanto cilindros têm volume igual a Ab × h).
     - Obs.: ____________________
 
 - [ ] **9M2.4_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) 1 dm³ corresponde a exatamente 10 litros.
@@ -24138,9 +24138,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9M2.4_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Um cubo tem volume 8 cm³. Qual é a medida da aresta?
-    - A) 1 cm (por que está errada: 1 cm não confere: 1³ = 1.)
-    - B) 4 cm (por que está errada: 4 cm não confere: 4³ = 64.)
-    - C) 3 cm (por que está errada: 3 cm não confere: 3³ = 27.)
+    - A) 1 cm (por que está errada: 1³ = 1.)
+    - B) 4 cm (por que está errada: 4³ = 64.)
+    - C) 3 cm (por que está errada: 3³ = 27.)
     - D) 2 cm  **(correta)**
     - Acerto: Correto! ∛8 = 2 cm.
     - Erro: Como 2³ = 8, a aresta mede 2 cm.
@@ -24151,7 +24151,7 @@ Obs.: ____________________
     - A) 125,6 cm³  **(correta)**
     - B) 62,8 cm³ (por que está errada: Calculou 2πrh (área lateral).)
     - C) 31,4 cm³ (por que está errada: Usou r = 2 sem elevar e sem multiplicar por 2.)
-    - D) 251,2 cm³ (por que está errada: 251,2 cm³ não confere: dobrou.)
+    - D) 251,2 cm³ (por que está errada: Dobrou.)
     - Acerto: Correto! V = 3,14 × 2² × 10 = 3,14 × 40 = 125,6 cm³.
     - Erro: πr²h = 3,14 × 4 × 10 = 125,6 cm³.
     - Obs.: ____________________
@@ -24160,18 +24160,18 @@ Obs.: ____________________
     - Figura: tabela
     - A) 54 cm³ (por que está errada: Dividiu por 2 sem necessidade (a base já está calculada).)
     - B) 108 cm³  **(correta)**
-    - C) 96 cm³ (por que está errada: 96 cm³ não confere: erro de conta.)
-    - D) 120 cm³ (por que está errada: 120 cm³ não confere: erro de conta.)
+    - C) 96 cm³ (por que está errada: Erro de conta.)
+    - D) 120 cm³ (por que está errada: Erro de conta.)
     - Acerto: Correto! V = 12 × 9 = 108 cm³.
     - Erro: Multiplicando a área da base (12) pela altura (9): 108 cm³.
     - Obs.: ____________________
 
 - [ ] **9M2.4_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma caixa-d’água cúbica de aresta 2 m (tabela) está cheia pela metade. Quantos litros há nela?
     - Figura: tabela
-    - A) 1 000 L (por que está errada: 1 000 L não confere: 1 m³.)
-    - B) 2 000 L (por que está errada: 2 000 L não confere: 1/4 da caixa.)
+    - A) 1 000 L (por que está errada: 1 m³.)
+    - B) 2 000 L (por que está errada: 1/4 da caixa.)
     - C) 4 000 L  **(correta)**
-    - D) 8 000 L (por que está errada: 8 000 L não confere: caixa cheia.)
+    - D) 8 000 L (por que está errada: Caixa cheia.)
     - Acerto: Correto! V = 2³ = 8 m³ = 8 000 L; metade = 4 000 L.
     - Erro: Metade de 8 000 L é 4 000 L.
     - Obs.: ____________________
@@ -24187,7 +24187,7 @@ Obs.: ____________________
 - [ ] **9M2.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o volume de água (em m³) de três reservatórios. Quantos litros cabem no maior deles?
     - Figura: grafico_colunas
     - A) 3 000 L (por que está errada: Menor reservatório.)
-    - B) 4 500 L (por que está errada: 4 500 L não confere: valor incorreto.)
+    - B) 4 500 L (por que está errada: Valor incorreto.)
     - C) 6 000 L (por que está errada: Maior que o gráfico.)
     - D) 5 000 L  **(correta)**
     - Acerto: Correto! O maior tem 5 m³ = 5 000 L.
@@ -24204,9 +24204,9 @@ Obs.: ____________________
 - [ ] **9M2.4_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um cilindro tem raio 3 cm e altura 5 cm. Usando π = 3,14, qual é o seu volume?
     - Figura: tabela
     - A) 141,3 cm³  **(correta)**
-    - B) 94,2 cm³ (por que está errada: 94,2 cm³ não confere: calculou 2πrh.)
+    - B) 94,2 cm³ (por que está errada: Calculou 2πrh.)
     - C) 47,1 cm³ (por que está errada: Não elevou o raio ao quadrado.)
-    - D) 188,4 cm³ (por que está errada: 188,4 cm³ não confere: erro de conta.)
+    - D) 188,4 cm³ (por que está errada: Erro de conta.)
     - Acerto: Correto! V = 3,14 × 9 × 5 = 3,14 × 45 = 141,3 cm³.
     - Erro: 3,14 × 3² × 5 = 141,3 cm³.
     - Obs.: ____________________
@@ -24221,10 +24221,10 @@ Obs.: ____________________
 
 - [ ] **9M2.4_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um cubo tem aresta 5 cm (tabela). Qual é a área total das suas 6 faces?
     - Figura: tabela
-    - A) 25 cm² (por que está errada: 25 cm² não confere: 1 face.)
+    - A) 25 cm² (por que está errada: 1 face.)
     - B) 150 cm²  **(correta)**
     - C) 125 cm² (por que está errada: Calculou o volume (5³).)
-    - D) 100 cm² (por que está errada: 100 cm² não confere: 4 faces.)
+    - D) 100 cm² (por que está errada: 4 faces.)
     - Acerto: Correto! 6 × 5² = 6 × 25 = 150 cm².
     - Erro: Cada face tem 25 cm²; 6 faces somam 150 cm².
     - Obs.: ____________________
@@ -24242,15 +24242,15 @@ Obs.: ____________________
     - A) 2 (por que está errada: Multiplicou por 2.)
     - B) 4 (por que está errada: Área multiplica por 4.)
     - C) 8  **(correta)**
-    - D) 6 (por que está errada: 6 não confere: número de faces.)
+    - D) 6 (por que está errada: Número de faces.)
     - Acerto: Correto! (2a)³ = 8a³: multiplicado por 8.
     - Erro: O volume varia com o cubo da razão: 2³ = 8.
     - Obs.: ____________________
 
 - [ ] **9M2.4_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma lata cilíndrica tem diâmetro 10 cm e altura 10 cm (tabela). Usando π = 3,14, qual é o volume em mL (1 cm³ = 1 mL)?
     - Figura: tabela
-    - A) 314 mL (por que está errada: 314 mL não confere: erro de fórmula.)
-    - B) 628 mL (por que está errada: 628 mL não confere: erro de fórmula.)
+    - A) 314 mL (por que está errada: Erro de fórmula.)
+    - B) 628 mL (por que está errada: Erro de fórmula.)
     - C) 3 140 mL (por que está errada: Usou o diâmetro como raio.)
     - D) 785 mL  **(correta)**
     - Acerto: Correto! Raio r = 5 cm; V = 3,14 × 5² × 10 = 785 cm³ = 785 mL.
@@ -24270,7 +24270,7 @@ Obs.: ____________________
     - A) 6 000 cm³  **(correta)**
     - B) 4 000 cm³ (por que está errada: Erro de multiplicação.)
     - C) 2 000 cm³ (por que está errada: Apenas a área da base.)
-    - D) 8 000 cm³ (por que está errada: 8 000 cm³ não confere: subiu 4 cm.)
+    - D) 8 000 cm³ (por que está errada: Subiu 4 cm.)
     - Acerto: Correto! V = 50 × 40 × 3 = 6 000 cm³ (6 L).
     - Erro: O volume deslocado é o volume da pedra: 6 000 cm³.
     - Obs.: ____________________

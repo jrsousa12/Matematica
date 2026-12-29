@@ -530,7 +530,7 @@
     "explicacao_acerto": "Isso! A esfera tem superfície curva e não tem faces planas.",
     "explicacao_erro": "Corpos redondos rolam facilmente.",
     "explicacao_alternativas": {
-      "A": "cubo não confere: cubo é poliedro.",
+      "A": "Cubo é poliedro.",
       "C": "Paralelepípedo é poliedro.",
       "D": "Pirâmide é poliedro."
     },
@@ -659,7 +659,7 @@
     "explicacao_alternativas": {
       "A": "Pentágono tem 5 lados.",
       "B": "5 lados geram 5 faces laterais.",
-      "C": "6 não confere: 6 inclui uma base."
+      "C": "6 inclui uma base."
     },
     "figura": {
       "molde": "solido",
@@ -784,7 +784,7 @@
     "enunciado": "O <strong>cilindro</strong> é um poliedro.",
     "correta": false,
     "explicacao_acerto": "Falso! Poliedros têm apenas faces planas; o cilindro tem superfície curva.",
-    "explicacao_erro": "A afirmação é falso. Poliedros têm apenas faces planas; o cilindro tem superfície curva."
+    "explicacao_erro": "A afirmação é falsa. Poliedros têm apenas faces planas; o cilindro tem superfície curva."
   },
   {
     "id": "9G1.2_q066",
@@ -856,7 +856,7 @@
     "enunciado": "O cubo tem 8 vértices.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 4 em cima e 4 embaixo.",
-    "explicacao_erro": "A afirmação é verdadeiro. 4 em cima e 4 embaixo.",
+    "explicacao_erro": "A afirmação é verdadeira. 4 em cima e 4 embaixo.",
     "figura": {
       "molde": "solido",
       "dados": {
@@ -886,9 +886,9 @@
     "explicacao_acerto": "Isso! A tampa e o fundo circulares.",
     "explicacao_erro": "Observe a parte de cima e a de baixo do cilindro.",
     "explicacao_alternativas": {
-      "A": "0 não confere: 0 é da esfera.",
-      "B": "1 não confere: 1 é do cone.",
-      "D": "3 não confere: apenas 2 bases."
+      "A": "0 é da esfera.",
+      "B": "1 é do cone.",
+      "D": "Apenas 2 bases."
     },
     "figura": {
       "molde": "solido",
@@ -1045,8 +1045,8 @@
     "explicacao_erro": "Conte vértices (6+1) e faces (6+1).",
     "explicacao_alternativas": {
       "B": "V = 7 e F = 7 → 7 + 7 = 14.",
-      "C": "16 não confere: errou a soma.",
-      "D": "18 não confere: arestas é 12."
+      "C": "Errou a soma.",
+      "D": "Arestas é 12."
     },
     "figura": {
       "molde": "solido",
@@ -1131,7 +1131,7 @@
     "explicacao_erro": "A resposta correta é 64 cm³ (V = 4³ = 64 cm³).",
     "explicacao_alternativas": {
       "A": "16 é a área de uma face.",
-      "C": "32 cm³ não confere: 32 é 2×16.",
+      "C": "32 é 2×16.",
       "D": "96 cm² é a área total."
     },
     "figura": {
@@ -1197,9 +1197,9 @@
     "explicacao_acerto": "Correto! No prisma hexagonal: V = 12, F = 8 e A = 18.",
     "explicacao_erro": "A resposta correta é Prisma hexagonal (No prisma hexagonal: V = 12, F = 8 e A = 18).",
     "explicacao_alternativas": {
-      "A": "Prisma triangular não confere: v = 6, F = 5.",
-      "B": "Prisma quadrangular não confere: v = 8, F = 6.",
-      "D": "Prisma pentagonal não confere: v = 10, F = 7."
+      "A": "V = 6, F = 5.",
+      "B": "V = 8, F = 6.",
+      "D": "V = 10, F = 7."
     },
     "figura": {
       "molde": "solido",
@@ -1277,7 +1277,7 @@
     "explicacao_erro": "A resposta correta é 30 (Cada aresta pertence a 2 faces: A = (20 × 3)/2 = 30).",
     "explicacao_alternativas": {
       "A": "20 é o número de faces.",
-      "C": "40 não confere: não é 40.",
+      "C": "Cada aresta pertence a 2 faces: A = (20 × 3) ÷ 2 = 30, não 40.",
       "B": "60 é 20×3 sem dividir por 2."
     },
     "figura": {
@@ -1362,7 +1362,7 @@
     "explicacao_erro": "A resposta correta é 20 (A = (12 × 5)/2 = 30; V = 30 − 12 + 2 = 20).",
     "explicacao_alternativas": {
       "C": "12 é o número de faces.",
-      "B": "16 não confere: incorreto.",
+      "B": "A = (12 × 5) ÷ 2 = 30; por Euler, V = 30 − 12 + 2 = 20.",
       "D": "30 é o número de arestas."
     },
     "figura": {

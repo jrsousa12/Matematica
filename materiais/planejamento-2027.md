@@ -221,7 +221,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
-| Fichas do pacote de 20/12 dos bimestres 3 e 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
+| Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
+| Fichas do pacote de 20/12 do 4º bimestre | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 

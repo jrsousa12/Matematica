@@ -516,9 +516,9 @@
     "explicacao_acerto": "Certo! C = π · d = 3,14 × 10 = 31,4 cm.",
     "explicacao_erro": "A resposta correta é 31,4 cm (C = π · d = 3,14 × 10 = 31,4 cm).",
     "explicacao_alternativas": {
-      "A": "15,7 cm não confere: usou raio 2,5.",
+      "A": "Usou raio 2,5.",
       "C": "Multiplicou o diâmetro por 2 novamente.",
-      "D": "78,5 cm não confere: 78,5 cm² é a área."
+      "D": "78,5 cm² é a área."
     },
     "figura": {
       "molde": "circunferencia",
@@ -543,7 +543,7 @@
     "enunciado": "A razão entre o comprimento de qualquer circunferência e o seu diâmetro (C ÷ d) é sempre igual ao número <strong>π</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Essa é a definição de π ≈ 3,14159...",
-    "explicacao_erro": "A afirmação é verdadeiro. Essa é a definição de π ≈ 3,14159..."
+    "explicacao_erro": "A afirmação é verdadeira. Essa é a definição de π ≈ 3,14159..."
   },
   {
     "id": "9G2.7_q056",
@@ -598,8 +598,8 @@
     "explicacao_erro": "Eleve o raio ao quadrado primeiro.",
     "explicacao_alternativas": {
       "A": "Calculou 2·π·r (comprimento).",
-      "B": "45 cm² não confere: calculou 3 × 15.",
-      "D": "150 cm² não confere: dobrou a área."
+      "B": "Calculou 3 × 15.",
+      "D": "Dobrou a área."
     },
     "figura": {
       "molde": "circunferencia",
@@ -664,7 +664,7 @@
     "explicacao_alternativas": {
       "A": "Esqueceu de elevar o raio ao quadrado.",
       "B": "6π m é o comprimento.",
-      "C": "12π m² não confere: 3² = 9, não 12."
+      "C": "3² = 9, não 12."
     },
     "figura": {
       "molde": "circunferencia",
@@ -727,7 +727,7 @@
     "explicacao_acerto": "Exato! r² = 25 → r = √25 = 5 cm.",
     "explicacao_erro": "Extraia a raiz quadrada de 25.",
     "explicacao_alternativas": {
-      "B": "12,5 cm não confere: dividiu 25 por 2.",
+      "B": "Dividiu 25 por 2.",
       "C": "Não extraiu a raiz quadrada.",
       "D": "Multiplicou 25 por 2."
     }
@@ -746,7 +746,7 @@
     "enunciado": "Se o raio de um círculo <strong>dobra</strong>, sua área também apenas <strong>dobra</strong>.",
     "correta": false,
     "explicacao_acerto": "Falso! A área quadruplica (2² = 4 vezes).",
-    "explicacao_erro": "A afirmação é falso. A área quadruplica (2² = 4 vezes)."
+    "explicacao_erro": "A afirmação é falsa. A área quadruplica (2² = 4 vezes)."
   },
   {
     "id": "9G2.7_q063",
@@ -849,8 +849,8 @@
     "explicacao_acerto": "Exato! π ≈ 3,14.",
     "explicacao_erro": "A resposta correta é 3,14. π ≈ 3,14.",
     "explicacao_alternativas": {
-      "A": "3,12 não confere: valor incorreto.",
-      "B": "3,16 não confere: valor incorreto.",
+      "A": "Valor incorreto.",
+      "B": "Valor incorreto.",
       "D": "Inverteu os algarismos decimais."
     }
   },
@@ -908,7 +908,7 @@
     "explicacao_erro": "Ache o raio antes de elevar ao quadrado.",
     "explicacao_alternativas": {
       "A": "62,8 m é o comprimento.",
-      "B": "157 m² não confere: metade da área.",
+      "B": "Metade da área.",
       "C": "Usou d = 20 no lugar do raio r = 10."
     },
     "figura": {
@@ -973,7 +973,7 @@
     "explicacao_erro": "A resposta correta é 54 cm² (Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm²).",
     "explicacao_alternativas": {
       "C": "18 cm é o comprimento do arco.",
-      "B": "36 cm² não confere: 36 é 6².",
+      "B": "36 é 6².",
       "D": "108 cm² é o círculo inteiro."
     },
     "figura": {
@@ -1039,8 +1039,8 @@
     "explicacao_erro": "A resposta correta é 18 cm². Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².",
     "explicacao_alternativas": {
       "A": "60° é 1/6 de 360°, não 1/12.",
-      "C": "36 cm² não confere: 1/3 da área.",
-      "D": "54 cm² não confere: 1/2 da área."
+      "C": "1/3 da área.",
+      "D": "1/2 da área."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1118,9 +1118,9 @@
     "explicacao_acerto": "Isso! r² = 144 → r = 12 cm → C = 2π(12) = 24π cm.",
     "explicacao_erro": "Ache r primeiro e depois calcule 2πr.",
     "explicacao_alternativas": {
-      "A": "12π cm não confere: 12 cm é o raio.",
-      "B": "36π cm não confere: 36π ≠ 2π·12.",
-      "D": "48π cm não confere: 48π é 4π·12."
+      "A": "12 cm é o raio.",
+      "B": "36π ≠ 2π·12.",
+      "D": "48π é 4π·12."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1228,7 +1228,7 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Brilhante! Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm².",
-    "explicacao_erro": "A resposta correta é 21,5 cm² (Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm²).",
+    "explicacao_erro": "A resposta correta é 21,5 cm²: quadrado = 100 cm², círculo (r = 5) = 78,5 cm² e diferença = 21,5 cm².",
     "explicacao_alternativas": {
       "A": "Metade da diferença.",
       "C": "31,4 cm é a circunferência.",

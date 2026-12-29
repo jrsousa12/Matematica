@@ -485,7 +485,7 @@
     "explicacao_acerto": "Exato! O caso AA (Ângulo-Ângulo) já garante semelhança em triângulos.",
     "explicacao_erro": "Se dois ângulos são iguais, o terceiro também é.",
     "explicacao_alternativas": {
-      "B": "LLL não confere: lLL usa os 3 lados.",
+      "B": "LLL usa os 3 lados.",
       "C": "LAL usa 2 lados e o ângulo entre eles.",
       "D": "ALA é caso de congruência."
     }
@@ -547,7 +547,7 @@
     "enunciado": "Dois triângulos <strong>congruentes</strong> são sempre semelhantes com razão k = 1.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Congruência é o caso especial de semelhança em que os tamanhos são iguais.",
-    "explicacao_erro": "A afirmação é verdadeiro. Congruência é o caso especial de semelhança em que os tamanhos são iguais."
+    "explicacao_erro": "A afirmação é verdadeira. Congruência é o caso especial de semelhança em que os tamanhos são iguais."
   },
   {
     "id": "9G1.7_q056",
@@ -573,7 +573,7 @@
     "explicacao_alternativas": {
       "A": "Só são congruentes se tiverem o mesmo lado.",
       "C": "Todos têm ângulos de 90°.",
-      "D": "triângulos não confere: são quadriláteros."
+      "D": "São quadriláteros."
     },
     "figura": {
       "molde": "poligono",
@@ -627,8 +627,8 @@
     "explicacao_acerto": "Exato! O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm.",
     "explicacao_erro": "A resposta correta é 20 cm (O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm).",
     "explicacao_alternativas": {
-      "A": "12 cm não confere: somou 2.",
-      "B": "30 cm não confere: multiplicou por 3.",
+      "A": "Somou 2.",
+      "B": "Multiplicou por 3.",
       "D": "40 é k² (isso vale para área)."
     },
     "figura": {
@@ -724,7 +724,7 @@
     "explicacao_acerto": "Certo! Congruentes = exatamente sobreponíveis.",
     "explicacao_erro": "Mesma forma e mesmas medidas.",
     "explicacao_alternativas": {
-      "A": "mesma forma e tamanhos diferentes não confere: isso é semelhança.",
+      "A": "Isso é semelhança.",
       "C": "Congruentes têm ângulos iguais.",
       "B": "Os lados são iguais, não apenas proporcionais."
     }
@@ -850,7 +850,7 @@
     "enunciado": "Na semelhança, a razão entre as <strong>áreas</strong> é igual a <strong>k²</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Se os lados dobram (k=2), a área quadruplica (k²=4).",
-    "explicacao_erro": "A afirmação é verdadeiro. Se os lados dobram (k=2), a área quadruplica (k²=4)."
+    "explicacao_erro": "A afirmação é verdadeira. Se os lados dobram (k=2), a área quadruplica (k²=4)."
   },
   {
     "id": "9G1.7_q066",
@@ -901,8 +901,8 @@
     "explicacao_erro": "A resposta correta é semelhantes (Dois círculos quaisquer diferem apenas pela escala do raio).",
     "explicacao_alternativas": {
       "A": "Têm raios diferentes.",
-      "C": "quadrados não confere: não são quadrados.",
-      "D": "polígonos não confere: não são polígonos."
+      "C": "Não são quadrados.",
+      "D": "Não são polígonos."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1078,8 +1078,8 @@
     "explicacao_erro": "Tire a raiz quadrada da razão das áreas.",
     "explicacao_alternativas": {
       "B": "4 é a razão entre as áreas (k²).",
-      "C": "8 não confere: incorreto.",
-      "A": "16 não confere: incorreto."
+      "C": "k² = 40 ÷ 10 = 4, logo k = √4 = 2.",
+      "A": "k² = 40 ÷ 10 = 4, logo k = √4 = 2."
     },
     "figura": {
       "molde": "semelhantes",
@@ -1159,7 +1159,7 @@
     "explicacao_erro": "Ache k = 15 ÷ 5 e multiplique pelo perímetro 12.",
     "explicacao_alternativas": {
       "C": "Razão k = 15/5 = 3; perímetro menor = 12.",
-      "B": "30 não confere: incorreto.",
+      "B": "Perímetro menor = 12 e k = 15 ÷ 5 = 3; logo 12 × 3 = 36.",
       "D": "Multiplicou por 4 em vez de 3."
     },
     "figura": {
@@ -1316,9 +1316,9 @@
     "explicacao_acerto": "Correto! 400 cm ÷ 50 = 8 cm.",
     "explicacao_erro": "Converta 4 m para 400 cm e divida por 50.",
     "explicacao_alternativas": {
-      "A": "4 cm não confere: 400 ÷ 50 = 8 cm.",
-      "B": "12 cm não confere: errou a divisão.",
-      "D": "20 cm não confere: errou a divisão."
+      "A": "400 ÷ 50 = 8 cm.",
+      "B": "Errou a divisão.",
+      "D": "Errou a divisão."
     },
     "figura": {
       "molde": "tabela",
@@ -1407,7 +1407,7 @@
     "explicacao_acerto": "Brilhante! (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².",
     "explicacao_erro": "A resposta correta é 20 cm². (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².",
     "explicacao_alternativas": {
-      "A": "15 cm² não confere: dividiu por 3.",
+      "A": "Dividiu por 3.",
       "C": "Usou k em vez de k².",
       "B": "Multiplicou pelo inverso."
     },
@@ -1485,9 +1485,9 @@
     "explicacao_acerto": "Excelente! Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24.",
     "explicacao_erro": "A resposta correta é 24 (Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24).",
     "explicacao_alternativas": {
-      "C": "12 não confere: 12 é o menor lado.",
-      "B": "18 não confere: 18 é o lado médio.",
-      "D": "32 não confere: incorreto."
+      "C": "12 é o menor lado.",
+      "B": "18 é o lado médio.",
+      "D": "Perímetro menor = 18 e k = 54 ÷ 18 = 3; o maior lado é 8 × 3 = 24."
     },
     "figura": {
       "molde": "semelhantes",

@@ -425,7 +425,7 @@
     "enunciado": "Ângulos <strong>alternos internos</strong> entre duas paralelas cortadas por transversal têm a mesma medida.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Eles são congruentes.",
-    "explicacao_erro": "A afirmação é verdadeiro. Eles são congruentes."
+    "explicacao_erro": "A afirmação é verdadeira. Eles são congruentes."
   },
   {
     "id": "9G1.10_q053",
@@ -449,9 +449,9 @@
     "explicacao_acerto": "Exato! 180° − 70° = 110°.",
     "explicacao_erro": "Ângulos 1 e 2 formam um ângulo raso.",
     "explicacao_alternativas": {
-      "C": "70° não confere: 70° é igual ao 1.",
-      "B": "90° não confere: incorreto.",
-      "D": "140° não confere: incorreto."
+      "C": "70° é igual ao 1.",
+      "B": "180° − 70° = 110°.",
+      "D": "180° − 70° = 110°."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -535,8 +535,8 @@
     "explicacao_erro": "Colaterais internos são suplementares.",
     "explicacao_alternativas": {
       "A": "Colaterais internos somam 180°.",
-      "C": "90° não confere: incorreto.",
-      "D": "130° não confere: 65 + 130 = 195."
+      "C": "180° − 65° = 115°, não 90°.",
+      "D": "65 + 130 = 195."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -619,9 +619,9 @@
     "explicacao_acerto": "Exato! Todos os 8 ângulos são retos (90°).",
     "explicacao_erro": "A resposta correta é 90° (Todos os 8 ângulos são retos (90°)).",
     "explicacao_alternativas": {
-      "A": "45° não confere: incorreto.",
-      "B": "60° não confere: incorreto.",
-      "D": "180° não confere: incorreto."
+      "A": "Uma reta perpendicular forma ângulos retos (90°).",
+      "B": "Uma reta perpendicular forma ângulos retos (90°).",
+      "D": "Uma reta perpendicular forma ângulos retos (90°)."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -676,7 +676,7 @@
     "enunciado": "Dois ângulos alternos externos entre paralelas são congruentes.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Têm exatamente a mesma medida.",
-    "explicacao_erro": "A afirmação é verdadeiro. Têm exatamente a mesma medida."
+    "explicacao_erro": "A afirmação é verdadeira. Têm exatamente a mesma medida."
   },
   {
     "id": "9G1.10_q062",
@@ -732,9 +732,9 @@
     "explicacao_acerto": "Isso! Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento.",
     "explicacao_erro": "A resposta correta é 180° (Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento).",
     "explicacao_alternativas": {
-      "A": "90° não confere: incorreto.",
-      "C": "270° não confere: incorreto.",
-      "B": "360° não confere: incorreto."
+      "A": "Um ângulo agudo e um obtuso são suplementares (somam 180°).",
+      "C": "Um ângulo agudo e um obtuso são suplementares (somam 180°).",
+      "B": "Um ângulo agudo e um obtuso são suplementares (somam 180°)."
     }
   },
   {
@@ -825,7 +825,7 @@
     "explicacao_alternativas": {
       "B": "Alternos internos seriam 3 e 5.",
       "C": "Colaterais internos seriam 4 e 5.",
-      "D": "opostos pelo vértice não confere: oPV seriam 1 e 3."
+      "D": "OPV seriam 1 e 3."
     }
   },
   {
@@ -1010,9 +1010,9 @@
     "explicacao_acerto": "Isso! 3x + 30° = 180° → 3x = 150° → x = 50°.",
     "explicacao_erro": "A resposta correta é 50°. 3x + 30° = 180° → 3x = 150° → x = 50°.",
     "explicacao_alternativas": {
-      "A": "30° não confere: soma daria 120°.",
-      "B": "40° não confere: soma daria 150°.",
-      "C": "60° não confere: soma daria 210°."
+      "A": "Soma daria 120°.",
+      "B": "Soma daria 150°.",
+      "C": "Soma daria 210°."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -1076,9 +1076,9 @@
     "explicacao_acerto": "Muito bem! 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.",
     "explicacao_erro": "A resposta correta é 60°. 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.",
     "explicacao_alternativas": {
-      "B": "40° não confere: 40° é o valor de x.",
+      "B": "40° é o valor de x.",
       "C": "120° é o maior ângulo (3x).",
-      "D": "140° não confere: incorreto."
+      "D": "O menor ângulo é x + 20° = 60° (o maior é 120°)."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -1146,7 +1146,7 @@
     "explicacao_erro": "A resposta correta é 360° (Dois pares de colaterais internos: 180° + 180° = 360°).",
     "explicacao_alternativas": {
       "A": "180° é a soma de um par.",
-      "C": "540° não confere: incorreto.",
+      "C": "Dois pares de colaterais internos somam 180° + 180° = 360°.",
       "D": "720° é a soma dos 8 ângulos."
     },
     "figura": {
@@ -1214,7 +1214,7 @@
     "explicacao_acerto": "Brilhante! 2k + 3k = 180° → k = 36° → diferença = 3k − 2k = 36°.",
     "explicacao_erro": "A resposta correta é 36°. 2k + 3k = 180° → k = 36° → diferença = 3k − 2k = 36°.",
     "explicacao_alternativas": {
-      "A": "18° não confere: incorreto.",
+      "A": "Os ângulos são 72° e 108°; a diferença é 36°, não 18°.",
       "B": "72° é o menor ângulo.",
       "D": "108° é o maior ângulo."
     },
@@ -1283,9 +1283,9 @@
     "explicacao_acerto": "Excelente! Metade de 180° é 90°, logo o triângulo formado fecha com 180° − 90° = 90°.",
     "explicacao_erro": "Use (α + β)/2 = 180°/2 = 90°.",
     "explicacao_alternativas": {
-      "A": "45° não confere: incorreto.",
-      "B": "60° não confere: incorreto.",
-      "C": "120° não confere: incorreto."
+      "A": "As metades dos colaterais internos somam 180° ÷ 2 = 90°.",
+      "B": "As metades dos colaterais internos somam 180° ÷ 2 = 90°.",
+      "C": "As metades dos colaterais internos somam 180° ÷ 2 = 90°."
     },
     "figura": {
       "molde": "paralelas_transversal",
@@ -1344,8 +1344,8 @@
     "explicacao_acerto": "Muito bem! 180° − 58° = 122° e 180° − 72° = 108°.",
     "explicacao_erro": "Cada par lateral é colateral interno.",
     "explicacao_alternativas": {
-      "B": "122° e 118° não confere: 180 − 72 = 108°.",
-      "C": "132° e 108° não confere: 180 − 58 = 122°.",
+      "B": "180 − 72 = 108°.",
+      "C": "180 − 58 = 122°.",
       "D": "São suplementares, não iguais."
     },
     "figura": {
