@@ -231,7 +231,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos das 4 lições da 9N2.3 e da 9N2.4 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N2.3.md` e `revisao-licoes-9N2.4.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.10, `teste`) |
 | Textos das lições antigas b01 a b04 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-1.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.11, `teste`) |
 | Textos das lições antigas b05, b07, b08 e b09 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-2.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.13, `teste`) |
-| Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13) em aprovação; faltam Medidas, Geometria e Estatística |
+| Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13), Medidas (4), Geometria (18) e Estatística (9) ✅ aprovados em 29/12 (app 3.3.14, `teste`) |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
