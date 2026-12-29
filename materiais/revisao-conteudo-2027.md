@@ -4788,29 +4788,29 @@ Obs.: ____________________
 
 Coloque em ordem crescente (do menor para o maior): 1,7; 1,65; 1,702.
 
-- Complete com zeros para todos terem 3 casas: [[1,700]]; [[1,650]]; [[1,702]].
-- As partes inteiras são iguais. Compare o que vem depois da vírgula: [[650 < 700 < 702]].
+- Primeiro complete com zeros, para todos terem 3 casas decimais: [[1,700]]; [[1,650]]; [[1,702]].
+- As partes inteiras são iguais, então compare as partes decimais: [[650 < 700 < 702]].
 - Resposta: 1,65 < 1,7 < 1,702.
 
 **Exemplo 2: comparar frações**
 
 Qual é maior: (3/5) ou (5/8)?
 
-- Transforme em decimal, dividindo o de cima pelo de baixo: (3/5) = 3 ÷ 5 = [[0,6]].
-- Faça o mesmo com a outra: (5/8) = 5 ÷ 8 = [[0,625]].
-- Complete com zeros e compare: 0,600 < 0,625.
+- Comece transformando a primeira fração em decimal, dividindo o numerador pelo denominador: (3/5) = 3 ÷ 5 = [[0,6]].
+- Agora faça o mesmo com a segunda: (5/8) = 5 ÷ 8 = [[0,625]].
+- Por fim, complete com zeros e compare: 0,600 < 0,625.
 - Resposta: (5/8) é maior.
 
-**Exercício guiado:** Qual destes números é o maior? (dica: Todos são negativos. Qual deles está mais perto do zero?)
+**Exercício guiado:** Qual destes números é o maior? (dica: Pense comigo: todos são negativos. Qual deles está mais perto do zero?)
 
 **Exemplo 3: problema (SAEB)**
 
 As temperaturas em quatro cidades foram −4,5 °C, 2 °C, −1 °C e −4,8 °C. Escreva da mais fria para a mais quente.
 
-- A mais fria é a menor temperatura. Comece pelos negativos.
-- O mais longe do zero é o menor: [[−4,8]], depois [[−4,5]], depois [[−1]].
-- O positivo é o maior de todos: [[2]].
-- Resposta: −4,8 °C; −4,5 °C; −1 °C; 2 °C.
+- A cidade mais fria tem a menor temperatura, então comece pelos números negativos.
+- Entre os negativos, o menor é o que está mais longe do zero: [[−4,8]], depois [[−4,5]] e depois [[−1]].
+- Por fim vem o número positivo, que é o maior de todos: [[2]].
+- Resposta: −4,8 °C; −4,5 °C; −1 °C; 2 °C.
 
 Obs.: ____________________
 
@@ -4822,32 +4822,32 @@ Obs.: ____________________
 
 Qual é maior: √20 ou 4,5?
 
-- Os dois são positivos. Então podemos comparar os seus quadrados.
+- Como os dois números são positivos, podemos comparar os seus quadrados: o maior quadrado vem do maior número.
 - O quadrado de √20 é [[20]].
-- O quadrado de 4,5 é 4,5 × 4,5 = [[20,25]].
-- Como 20 < 20,25, então √20 < 4,5.
+- Agora o quadrado de 4,5: 4,5 × 4,5 = [[20,25]].
+- Compare: como 20 < 20,25, então √20 < 4,5.
 - Resposta: 4,5 é maior.
 
 **Exemplo 2: aproximar**
 
 Aproxime 6372 para a centena mais próxima.
 
-- O algarismo das centenas é o [[3]]. O número está entre 6300 e 6400.
-- Olhe o algarismo logo à direita, o das dezenas: [[7]].
-- De 0 a 4, a centena fica igual. De 5 a 9, ela aumenta 1. Como é 7, o 3 vira [[4]].
-- Troque por zero o que vem depois.
+- Encontre o algarismo das centenas: é o [[3]]. O número está entre 6300 e 6400.
+- Agora olhe o algarismo logo à direita, o das dezenas: [[7]].
+- De 0 a 4, a centena fica igual; de 5 a 9, ela aumenta 1. Como é 7, o 3 vira [[4]].
+- Por fim, troque por zero os algarismos que vêm depois da centena.
 - Resposta: 6400.
 
-**Exercício guiado:** Aproxime 768 para a centena mais próxima. (dica: O número 768 está entre 700 e 800. De qual ele está mais perto?)
+**Exercício guiado:** Aproxime 768 para a centena mais próxima. (dica: Pense comigo: 768 está entre 700 e 800. De qual dos dois ele está mais perto?)
 
 **Exemplo 3: problema (SAEB)**
 
 Um show teve 12 480 pessoas. O jornal vai publicar o público aproximado para o milhar mais próximo. Que número vai aparecer?
 
-- O algarismo dos milhares é o [[2]]. O número está entre 12 000 e 13 000.
-- O algarismo logo à direita, o das centenas, é [[4]].
-- De 0 a 4, o milhar fica igual.
-- Resposta: 12 000 pessoas.
+- Encontre o algarismo dos milhares: é o [[2]]. O número está entre 12 000 e 13 000.
+- Agora olhe o algarismo logo à direita, o das centenas: [[4]].
+- Como ele está entre 0 e 4, o milhar fica igual, e os algarismos depois dele viram zero.
+- Resposta: 12 000 pessoas.
 
 Obs.: ____________________
 

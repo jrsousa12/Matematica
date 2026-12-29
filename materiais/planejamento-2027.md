@@ -224,7 +224,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
 | Fichas do pacote de 20/12 do 4º bimestre (14 habilidades) | `materiais/lotes/revisao-4bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (textos e 77 figuras, app 3.3.4, `teste`) |
 | Textos das lições: 9N1.1 e 9N1.2 (as outras, só se o professor quiser) | `materiais/lotes/licao-9N1.1_l01.md` e `licao-9N1.2_l01.md` | sem prazo | ✅ revisadas e aplicadas em 29/12 (app 3.3.5, `teste`) |
-| Textos das lições da 9N1.4 (amostra revisada pelo Claude, a pedido do professor em 29/12) | `materiais/lotes/revisao-licoes-9N1.4.md` | sem prazo | esperando o professor aprovar |
+| Textos das lições da 9N1.4 (revisados pelo Claude, a pedido do professor) | `materiais/lotes/revisao-licoes-9N1.4.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.6, `teste`) |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
