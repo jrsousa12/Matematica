@@ -40,7 +40,7 @@ export const DESAFIOS = [
   { texto: 'Gaste exatamente R$ 50, levando pelo menos 3 produtos diferentes.', comeco: { orcamento: 50, ...vazio() },
     ok: (p) => gasto(p) === 50 && p.q.filter(Boolean).length >= 3,
     certo: (p) => `${conta(p)}. Há outras compras certas.`,
-    errado: (p) => (gasto(p) !== 50 ? `${conta(p)}. ${fraseSaldo(p)}` : `Deu R$ 50, mas com ${plural(p.q.filter(Boolean).length, 'produto', 'produtos')}. Precisa de 3 diferentes.`) },
+    errado: (p) => (gasto(p) !== 50 ? `${conta(p)}. ${fraseSaldo(p)}` : `Deu R$ 50, mas com ${plural(p.q.filter(Boolean).length, 'produto', 'produtos')}. Precisa de pelo menos 3 diferentes.`) },
   { texto: 'Um kit tem 1 lápis e 1 régua. Com R$ 70, monte o maior número de kits.', comeco: { orcamento: 70, ...vazio() },
     ok: (p) => p.q.join() === '0,5,5,0',
     certo: () => 'Cada kit custa 4 + 8 = 12. 70 ÷ 12 dá 5 kits e sobram R$ 10.',

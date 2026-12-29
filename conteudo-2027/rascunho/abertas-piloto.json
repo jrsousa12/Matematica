@@ -25,7 +25,7 @@
     "titulo": "Um quarto ou não?",
     "enunciado": "Um retângulo foi dividido em 4 partes de tamanhos diferentes, e uma delas foi pintada. Rui disse que a parte pintada é 1/4 do retângulo. Dá para ter certeza? Explique e diga como a divisão deveria ser.",
     "esperada": "Não dá para ter certeza. Para cada parte valer 1/4, as 4 partes precisam ter o mesmo tamanho. Com tamanhos diferentes, a parte pintada pode ser maior ou menor que 1/4.",
-    "criterios": ["Disse que não dá para ter certeza.", "Explicou que as partes precisam ter o mesmo tamanho.", "Mostrou como dividir em 4 partes iguais."],
+    "criterios": ["Disse que não dá para ter certeza.", "Explicou que as partes precisam ter o mesmo tamanho.", "Explicou que a divisão deve ser em 4 partes de mesmo tamanho (ou mesma área)."],
     "pronto": "As partes têm o mesmo tamanho?"
   },
   {
@@ -34,7 +34,7 @@
     "titulo": "Quem tem razão?",
     "enunciado": "Bia disse que 2/3 e 6/9 são a mesma quantidade. Davi disse que 6/9 é maior, porque 6 e 9 são maiores que 2 e 3. Quem tem razão? Mostre com uma conta ou descreva um desenho.",
     "esperada": "Bia. Multiplicando o numerador e o denominador de 2/3 por 3, chegamos a 6/9. São mais pedaços, só que menores, e a quantidade é a mesma.",
-    "criterios": ["Disse que Bia tem razão.", "Multiplicou ou dividiu os dois números pelo mesmo valor.", "Explicou por que números maiores não fazem uma fração maior."],
+    "criterios": ["Disse que Bia tem razão.", "Multiplicou ou dividiu os dois números pelo mesmo valor, ou descreveu no desenho que as partes cobrem a mesma quantidade.", "Explicou por que números maiores não fazem uma fração maior."],
     "pronto": "Compare os pedaços nas duas frações.",
     "contas": ["6/9 = 2/3"]
   },

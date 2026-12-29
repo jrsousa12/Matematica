@@ -121,7 +121,7 @@ Depois, responda ao Claude, por exemplo: "aprovado", "aprovado menos 9N1.5_q051"
 - Passo 3: Subtraia 4x dos dois lados. **2x − 3 = 20**
 - Passo 4: Some 3 aos dois lados. **2x = 23**
 - Passo 5: Divida os dois lados por 2. A raiz pode ter vírgula. **x = 11,5**
-- Passo 6: Confira com x igual a 11,5: o lado esquerdo dá 22 dividido por 4, e o direito dá 16,5 dividido por 3. **22 ÷ 4 = 16,5 ÷ 3**
+- Passo 6: Confira com x igual a 11,5: o lado esquerdo dá 22 ÷ 4 = 5,5, e o direito dá 16,5 ÷ 3 = 5,5. **5,5 = 5,5**
 
 ## 9A1.1_q077
 
@@ -129,7 +129,7 @@ Depois, responda ao Claude, por exemplo: "aprovado", "aprovado menos 9N1.5_q051"
 
 **Resposta:** A) 3
 
-- Passo 1: A taxa fixa é paga uma vez só. Os R$ 30 são pagos em cada hora, e x é o número de horas. **20 + 30x = 110** [figura `tabela`: Tabela do serviço: taxa fixa de 20 reais, 30 reais por hora e total de 110 reais.]
+- Passo 1: A taxa fixa de R$ 20 é paga uma vez só. Os R$ 30 são pagos em cada hora, e x é o número de horas. **20 + 30x = 110** [figura `tabela`: Tabela do serviço: taxa fixa de 20 reais, 30 reais por hora e total de 110 reais.]
 - Passo 2: Tire a taxa fixa dos dois lados. Sobra só o que foi pago pelas horas. **30x = 90**
 - Passo 3: Divida os dois lados por 30. O serviço durou 3 horas. **x = 3**
 - Passo 4: Confira: a taxa mais 3 horas de serviço. **20 + 30 × 3 = 110**

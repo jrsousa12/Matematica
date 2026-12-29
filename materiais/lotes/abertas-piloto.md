@@ -53,7 +53,7 @@ Depois, responda ao Claude, por exemplo: "aprovado", "aprovado menos 9N2.3_a01" 
 
 - Disse que não dá para ter certeza.
 - Explicou que as partes precisam ter o mesmo tamanho.
-- Mostrou como dividir em 4 partes iguais.
+- Explicou que a divisão deve ser em 4 partes de mesmo tamanho (ou mesma área).
 
 **Comentário pronto:** As partes têm o mesmo tamanho?
 
@@ -68,7 +68,7 @@ Depois, responda ao Claude, por exemplo: "aprovado", "aprovado menos 9N2.3_a01" 
 **O que observar:**
 
 - Disse que Bia tem razão.
-- Multiplicou ou dividiu os dois números pelo mesmo valor.
+- Multiplicou ou dividiu os dois números pelo mesmo valor, ou descreveu no desenho que as partes cobrem a mesma quantidade.
 - Explicou por que números maiores não fazem uma fração maior.
 
 **Comentário pronto:** Compare os pedaços nas duas frações.

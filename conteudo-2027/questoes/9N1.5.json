@@ -2287,7 +2287,50 @@
         ]
       },
       "descricao": "Tabela da viagem: 485 quilômetros na segunda e 267 quilômetros na terça."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Ao todo quer dizer juntar os dois dias: some 485 e 267.",
+        "conta": "485 + 267",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Viagem",
+            "cabecalho": [
+              "Dia",
+              "Quilômetros"
+            ],
+            "linhas": [
+              [
+                "Segunda",
+                "485"
+              ],
+              [
+                "Terça",
+                "267"
+              ]
+            ]
+          },
+          "descricao": "Tabela da viagem: 485 quilômetros na segunda e 267 quilômetros na terça."
+        }
+      },
+      {
+        "texto": "Unidades: 12 unidades são 1 dezena e 2 unidades. Escreva 2 e leve 1 dezena.",
+        "conta": "5 + 7 = 12"
+      },
+      {
+        "texto": "Dezenas: some também a que foi levada. 15 dezenas são 1 centena e 5 dezenas. Escreva 5 e leve 1 centena.",
+        "conta": "8 + 6 + 1 = 15"
+      },
+      {
+        "texto": "Centenas: some também a que foi levada.",
+        "conta": "4 + 2 + 1 = 7"
+      },
+      {
+        "texto": "Junte 7 centenas, 5 dezenas e 2 unidades. Ela percorreu 752 quilômetros.",
+        "conta": "485 + 267 = 752"
+      }
+    ]
   },
   {
     "id": "9N1.5_q052",
@@ -2688,7 +2731,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Dividir por um número com vírgula atrapalha. Vamos trocar por uma divisão de números inteiros.",
+        "conta": "9,6 ÷ 0,8"
+      },
+      {
+        "texto": "Multiplique os dois números por 10. O resultado da divisão não muda.",
+        "conta": "9,6 × 10 = 96"
+      },
+      {
+        "texto": "Faça o mesmo com o número que divide.",
+        "conta": "0,8 × 10 = 8"
+      },
+      {
+        "texto": "Agora divida os números inteiros.",
+        "conta": "96 ÷ 8 = 12"
+      },
+      {
+        "texto": "Confira pela multiplicação: o resultado vezes 0,8 volta para 9,6.",
+        "conta": "12 × 0,8 = 9,6"
+      }
+    ]
   },
   {
     "id": "9N1.5_q062",
@@ -2742,7 +2807,78 @@
         }
       },
       "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 8 partes iguais, com 3 pintadas. Barra B: dividida em 4 partes iguais, com 1 pintada."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Leia as barras. A tem 3 de 8 partes pintadas. B tem 1 de 4 partes pintadas.",
+        "conta": "<span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "empilhado": true,
+            "rotuloEsquerda": "Barra A",
+            "rotuloDireita": "Barra B",
+            "esquerda": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 8,
+                "pintadas": 3
+              }
+            },
+            "direita": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 4,
+                "pintadas": 1
+              }
+            }
+          },
+          "descricao": "Barra A: 8 partes iguais, 3 pintadas. Barra B: 4 partes iguais, 1 pintada."
+        }
+      },
+      {
+        "texto": "As partes têm tamanhos diferentes. Corte cada parte de B em duas: 1 de 4 vira 2 de 8.",
+        "conta": "<span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>2</span><span>8</span></span>",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "empilhado": true,
+            "rotuloEsquerda": "Barra A",
+            "rotuloDireita": "Barra B",
+            "esquerda": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 8,
+                "pintadas": 3
+              }
+            },
+            "direita": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 8,
+                "pintadas": 2
+              }
+            }
+          },
+          "descricao": "Barra A: 8 partes iguais, 3 pintadas. Barra B: 8 partes iguais, 2 pintadas."
+        }
+      },
+      {
+        "texto": "Com partes do mesmo tamanho, some só as pintadas e repita o denominador.",
+        "conta": "<span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>5</span><span>8</span></span>",
+        "figura": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 8,
+            "pintadas": 5
+          },
+          "descricao": "Uma barra com 8 partes iguais, 5 pintadas."
+        }
+      },
+      {
+        "texto": "Dá para simplificar? Só o 1 divide 5 e 8 ao mesmo tempo. A fração já é irredutível."
+      }
+    ]
   },
   {
     "id": "9N1.5_q063",
@@ -2869,7 +3005,25 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "A multiplicação vem antes da adição. Comece por ela.",
+        "conta": "<span class=\"frac\"><span>3</span><span>4</span></span> × (−<span class=\"frac\"><span>2</span><span>3</span></span>)"
+      },
+      {
+        "texto": "Multiplique numerador com numerador e denominador com denominador. Positivo vezes negativo dá negativo.",
+        "conta": "<span class=\"frac\"><span>3</span><span>4</span></span> × (−<span class=\"frac\"><span>2</span><span>3</span></span>) = −<span class=\"frac\"><span>6</span><span>12</span></span>"
+      },
+      {
+        "texto": "Simplifique: divida o 6 e o 12 por 6.",
+        "conta": "−<span class=\"frac\"><span>6</span><span>12</span></span> = −<span class=\"frac\"><span>1</span><span>2</span></span>"
+      },
+      {
+        "texto": "Agora faça a adição. Duas metades negativas formam um inteiro negativo.",
+        "conta": "−<span class=\"frac\"><span>1</span><span>2</span></span> + (−<span class=\"frac\"><span>1</span><span>2</span></span>) = −1"
+      }
+    ]
   },
   {
     "id": "9N1.5_q067",
@@ -2921,7 +3075,45 @@
         ]
       },
       "descricao": "Tabela do tanque: 20 litros no início e 4,5 litros retirados pela manhã."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "O tanque começou com 20 litros e perdeu 4,5 litros de manhã.",
+        "conta": "20 − 4,5 = 15,5",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Tanque",
+            "cabecalho": [
+              "Momento",
+              "Água"
+            ],
+            "linhas": [
+              [
+                "No início",
+                "20 litros"
+              ],
+              [
+                "Retirada pela manhã",
+                "4,5 litros"
+              ]
+            ]
+          },
+          "descricao": "Tabela do tanque: 20 litros no início e 4,5 litros retirados pela manhã."
+        }
+      },
+      {
+        "texto": "À tarde colocaram o dobro da quantidade retirada, e não o dobro do que sobrou.",
+        "conta": "2 × 4,5 = 9"
+      },
+      {
+        "texto": "Some o que sobrou de manhã com o que entrou à tarde.",
+        "conta": "15,5 + 9 = 24,5"
+      },
+      {
+        "texto": "O tanque ficou com 24,5 litros. Faz sentido: entrou mais água do que saiu, então ele tem mais de 20 litros."
+      }
+    ]
   },
   {
     "id": "9N1.5_q068",

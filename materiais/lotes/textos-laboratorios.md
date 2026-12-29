@@ -30,7 +30,7 @@ Subtítulo na lista: Frações e equivalência.
 | lab-pizza.js:68 | Monte uma fração igual a 2/3, com 12 fatias no total. |
 | lab-pizza.js:70 | 2/3 = 8/12: multiplicou em cima e embaixo por 4. A quantidade de pizza é a mesma. |
 | lab-pizza.js:71 | O total está em […]. Deixe em 12 fatias. |
-| lab-pizza.js:71 | […] é [menos \| mais] que 2/3. De 3 para 12 multiplicou por 4: faça o mesmo com o 2. |
+| lab-pizza.js:71 | […] é [menos \| mais] que 2/3. Por quanto o 3 foi multiplicado para virar 12? Faça o mesmo com o 2. |
 | lab-pizza.js:72 | Monte uma fração maior que 1/2 e menor que 3/4. |
 | lab-pizza.js:74 | […] fica entre 50% e 75%. Há outras respostas certas. |
 | lab-pizza.js:75 | […] é […]. Precisa ficar entre 50% e 75%, sem ser igual a nenhum dos dois. |
@@ -96,7 +96,7 @@ Subtítulo na lista: Orçamento e as quatro operações.
 | lab-mercadinho.js:38 | Você pôs […]. O pedido é de 2. |
 | lab-mercadinho.js:39 | Com […], a conta dá […]. […] |
 | lab-mercadinho.js:40 | Gaste exatamente R$ 50, levando pelo menos 3 produtos diferentes. |
-| lab-mercadinho.js:43 | Deu R$ 50, mas com […]. Precisa de 3 diferentes. |
+| lab-mercadinho.js:43 | Deu R$ 50, mas com […]. Precisa de pelo menos 3 diferentes. |
 | lab-mercadinho.js:44 | Um kit tem 1 lápis e 1 régua. Com R$ 70, monte o maior número de kits. |
 | lab-mercadinho.js:46 | Cada kit custa 4 + 8 = 12. 70 ÷ 12 dá 5 kits e sobram R$ 10. |
 | lab-mercadinho.js:47 | O kit só tem lápis e régua. |
@@ -126,13 +126,13 @@ Subtítulo na lista: Conversões e notação científica.
 | lab-medidas.js:68 | Digite a resposta com um número, como 2,4 ou 150. |
 | lab-medidas.js:70 | Você repetiu o número do enunciado. Mudando a unidade, o número também muda. |
 | lab-medidas.js:73 | Em […], o número tem de ficar [menor \| maior]: a unidade é [maior \| menor]. |
-| lab-medidas.js:74 | A ideia está certa, mas confira quantas casas a vírgula anda: a conta é […]. |
+| lab-medidas.js:74 | A ideia está certa, mas confira quantas casas a vírgula anda. |
 | lab-medidas.js:79 | Uma caminhada tem 3,5 km. Quantos metros são? |
 | lab-medidas.js:80 | 1 km tem 1.000 m: 3,5 × 1.000 = 3.500 m. |
-| lab-medidas.js:80 | 350 é 3,5 × 100. De km para m, multiplica por 1.000. |
+| lab-medidas.js:80 | 350 é 3,5 × 100. Quantos metros há em 1 km? |
 | lab-medidas.js:81 | Uma garrafa tem 750 mL. Quantos litros são? |
 | lab-medidas.js:82 | 1 L tem 1.000 mL: 750 ÷ 1.000 = 0,75 L. |
-| lab-medidas.js:82 | 7,5 é 750 ÷ 100. De mL para L, divide por 1.000. |
+| lab-medidas.js:82 | 7,5 é 750 ÷ 100. Quantos mililitros há em 1 litro? |
 | lab-medidas.js:83 | Um tapete tem 2 m². Quantos cm² são? |
 | lab-medidas.js:84 | Um quadrado de 1 m tem 100 cm por 100 cm, ou 10.000 cm². Então 2 × 10.000 = 20.000 cm². |
 | lab-medidas.js:84 | 1 m tem 100 cm, mas 1 m² é um quadrado de 100 cm por 100 cm. Quantos cm² cabem nele? |
@@ -184,7 +184,7 @@ Subtítulo na lista: 1º e 2º grau.
 | lab-equacao.js:60 | x = […]. […] Prova: […][…]. |
 | lab-equacao.js:65 | Primeiro saiu o 5, depois o 3. |
 | lab-equacao.js:66 | O x ficou de um lado só. |
-| lab-equacao.js:67 | Para tirar o − 7, somou 7. |
+| lab-equacao.js:67 | Para tirar o −7, somou 7. |
 | equacao.js:10 | Escolha um número e uma operação. Ela vale para os dois lados. |
 | equacao.js:59 | Operação nos dois lados |
 | equacao.js:59 | Desfazer |
@@ -194,7 +194,7 @@ Subtítulo na lista: 1º e 2º grau.
 | equacao.js:87 | Voltou para […]. |
 | equacao.js:93 | Nova equação: […]. |
 | lab-segundo-grau.js:13 | Δ = 0: as duas raízes são iguais, x = […]. A curva só encosta no eixo. |
-| lab-segundo-grau.js:14 | Soma: […], o contrário do b. Produto: […], igual ao c. Δ = […], positivo: duas raízes. |
+| lab-segundo-grau.js:14 | Com a = 1, a soma é […], o contrário do b, e o produto é […], igual ao c. Δ = […], positivo: duas raízes. |
 | segundo-grau.js:10 | Arraste as raízes no eixo x e veja a equação mudar. |
 | segundo-grau.js:19 | Parábola que corta o eixo x em […] e […] |
 
@@ -276,7 +276,7 @@ Subtítulo na lista: Reta e parábola.
 | lab-funcao.js:55 | Monte a reta que corta o eixo y em 3 e desce 2 a cada passo para a direita. |
 | lab-funcao.js:57 | f(x) = −2x + 3. O b é onde corta o eixo y, e o a diz quanto sobe ou desce. |
 | lab-funcao.js:58 | A sua reta corta o eixo y em […]. |
-| lab-funcao.js:58 | A sua reta [fica deitada] a cada passo. |
+| lab-funcao.js:58 | A sua reta [sobe […] a cada passo \| desce […] a cada passo \| fica deitada]. |
 | lab-funcao.js:59 | Monte a reta que passa pelos pontos (0, −1) e (2, 5). |
 | lab-funcao.js:61 | De x = 0 a x = 2, o y subiu 6: são 3 por passo. f(x) = 3x − 1. |
 | lab-funcao.js:62 | Em x = 0, a sua reta está em […], e devia estar em −1. |

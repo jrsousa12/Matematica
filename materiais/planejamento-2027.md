@@ -209,17 +209,17 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Decisão do professor (27/12/2026): todas as revisões são feitas por ele com o Gemini.** O que precisar de revisão entra nesta tabela; revisado, o professor avisa, o Claude aplica as mudanças e marca aqui. As mensagens prontas estão em `materiais/para-gemini/LEIA.md`, seção 11. **Modelo para aplicar as correções: Sonnet** (edição simples).
 
-**Depois do piloto do passo a passo aprovado:** publicar os 10 no `teste` e preparar o pedido para o Gemini escrever os passos das outras questões.
+**Piloto do passo a passo no `teste` desde 28/12 (app 3.2.0).** Falta, quando o professor pedir: preparar o pedido para o Gemini escrever os passos das outras questões.
 
 | O que revisar | Onde está | Prazo | Situação |
 | :--- | :--- | :--- | :---: |
-| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | já no `main` desde 28/12 | pendente |
-| Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | já no `main` desde 28/12 | pendente |
-| Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | já no `main` desde 28/12 | pendente |
-| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | já no `main` desde 28/12 | pendente |
-| Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | pendente |
-| Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | pendente |
-| Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | pendente |
+| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
+| Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
 | Fichas do pacote de 20/12 dos bimestres 2 a 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
@@ -257,7 +257,9 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.
 
 **25/12:** miniaturas V2.1 dos jogos e laboratórios no `teste` (app 2.37.0), aguardando o professor olhar no celular.
-**28/12:** 36 medalhas novas das conquistas, V3.3 do professor (app 3.1.0, no `teste`), esperando ele olhar no celular.
+**28/12:** revisão dos textos com o Gemini aplicada (`materiais/revisoes/revisao-gemini-2026-12-28.md`); passo a passo (10 questões) e atividades abertas (8) ligados no `teste` (app 3.2.0, painel 1.22.0).
+
+**28/12:** 36 medalhas novas das conquistas, V3.3 do professor (app 3.1.0), no `main` por ordem dele.
 
 **27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE). Aprovadas a resolução passo a passo (F10.2, código no `teste`, app 2.66.0; piloto em revisão) e as atividades abertas (F10.4, código no `teste`, app 2.67.0 e painel 1.21.0; 8 atividades em revisão); editor de questões excluído (`materiais/plano-ideias-futuras.md`). Contorno fino em todos os botões: feito (app 2.68.0, no `teste`). Linhas finas e escuras também nos desenhos dos ícones: feito (app 2.69.0). **App 3.0.0 e painel 1.21.1 passados ao principal em 28/12** (`antes-do-main`: PODE).
 

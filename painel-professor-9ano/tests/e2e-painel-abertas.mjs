@@ -19,6 +19,7 @@ const irAba = async () => { await rota('abertas'); await page.waitForSelector('.
 
 try {
   // ---------- Nada publicado
+  await ctx.route('**/js/data/2027/abertas.json', (r) => r.fulfill({ contentType: 'application/json', body: '[]' }));
   await abrir('abertas'); ok(/Nenhuma atividade publicada ainda/.test(await texto('main')), 'sem atividade publicada, a aba explica');
   await ctx.route('**/js/data/2027/abertas.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(LISTA) }));
   await abrir('abertas'); ok(/Nenhuma resposta ainda/.test(await texto('main')) && await page.locator('#sel-aberta option').count() === LISTA.length, 'sem respostas, a lista fica vazia');

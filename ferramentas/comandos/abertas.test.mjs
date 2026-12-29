@@ -10,6 +10,7 @@ const BANCO = 'conteudo-2027/abertas.json';
 const boa = (hab, n = '01') => ({ id: `${hab}_a${n}`, habilidade: hab, titulo: 'Título curto', enunciado: 'Ana fez 2 + 2 e achou 5. Ela acertou? Explique.',
   esperada: 'Não. O certo é 4.', criterios: ['Achou 4.', 'Explicou.'], contas: ['2 + 2 = 4'] });
 const publicado = (onde) => caixa.lerJson(`${onde}/js/data/2027/abertas.json`);
+caixa.apagar(BANCO); // começa sem nenhuma atividade aprovada
 
 test('sem arquivo, mostra o uso', () => {
   const r = caixa.rodar([CMD]);

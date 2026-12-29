@@ -11,5 +11,5 @@ export const equacao = (p) => `${lei(coeficientes(p)).replace('f(x) = ', '')} = 
 export function fraseRaizes(p) {
   const f = coeficientes(p); const d = delta(f);
   if (p.r === p.s) return `Δ = 0: as duas raízes são iguais, x = ${numero(p.r)}. A curva só encosta no eixo.`;
-  return `Soma: ${numero(p.r + p.s)}, o contrário do b. Produto: ${numero(p.r * p.s || 0)}, igual ao c. Δ = ${d}, positivo: duas raízes.`;
+  return `Com a = 1, a soma é ${numero(p.r + p.s)}, o contrário do b, e o produto é ${numero(p.r * p.s || 0)}, igual ao c. Δ = ${d}, positivo: duas raízes.`;
 }

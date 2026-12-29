@@ -68,7 +68,7 @@ export const DESAFIOS = [
   { texto: 'Monte uma fração igual a 2/3, com 12 fatias no total.', comeco: COMECO,
     ok: (p) => p.n === 8 && p.d === 12,
     certo: () => '2/3 = 8/12: multiplicou em cima e embaixo por 4. A quantidade de pizza é a mesma.',
-    errado: (p) => (p.d !== 12 ? `O total está em ${p.d}. Deixe em 12 fatias.` : `${fracao(p)} é ${p.n < 8 ? 'menos' : 'mais'} que 2/3. De 3 para 12 multiplicou por 4: faça o mesmo com o 2.`) },
+    errado: (p) => (p.d !== 12 ? `O total está em ${p.d}. Deixe em 12 fatias.` : `${fracao(p)} é ${p.n < 8 ? 'menos' : 'mais'} que 2/3. Por quanto o 3 foi multiplicado para virar 12? Faça o mesmo com o 2.`) },
   { texto: 'Monte uma fração maior que 1/2 e menor que 3/4.', comeco: COMECO,
     ok: (p) => p.n * 2 > p.d && p.n * 4 < p.d * 3,
     certo: (p) => `${fracao(p)} fica entre 50% e 75%. Há outras respostas certas.`,
