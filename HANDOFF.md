@@ -67,6 +67,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 3.3.6 e painel 1.22.6, 29/12/2026, no `teste`): textos das 2 lições da 9N1.4** (53 trechos), revisados pelo Claude e aprovados pelo professor. Seguem as outras lições do 1º bimestre no mesmo padrão, uma ou duas habilidades por vez, sempre com o antes e depois para ele aprovar (`materiais/lotes/revisao-licoes-<hab>.md`).
 
+**Esperando o professor (29/12/2026): lote 2 da revisão das lições**, `9N1.5_l01` (23 trechos) e `9N1.7_l01` (28). Antes e depois em `materiais/lotes/revisao-licoes-9N1.5.md` e `revisao-licoes-9N1.7.md`; rascunhos em `conteudo-2027/rascunho/licao-9N1.5.json` (arquivo inteiro da habilidade; as lições b01 a b09 não mudaram) e `licao-9N1.7.json`. Faltam no 1º bimestre: 9N1.8, 9N1.9, 9N1.11, 9N2.1, 9N2.3, 9N2.4 e as provisórias da 9N1.5.
+
 **Feito (app 3.3.3 e painel 1.22.3, 29/12/2026, no `teste`): revisão do 4º bimestre (14 habilidades).** Textos aplicados e 259 retornos sem o começo "… não confere:"; nenhum gabarito mudou. Duas linhas não se aplicam, porque o enunciado no banco já era outro (`9G2.1_q060` e `9A2.4_q061`). **31 figuras deixaram de mostrar a resposta** (marcador retirado, "?" no lugar do valor ou coluna trocada) e continuam na questão. As outras 46, que a revisão mandava remover, foram trocadas na 3.3.4.
 
 **Feito (app 3.3.2 e painel 1.22.2, 29/12/2026, no `teste`): revisão do 3º bimestre (17 habilidades).** As 70 linhas da revisão entraram, e 332 retornos perderam o começo "… não confere:"; 220 questões mexidas, nenhum gabarito mudou. Muitos retornos de `9M2.2`, `9M2.3` e `9M2.4` dizem só "Erro de conta." ou "Erro de soma.": a revisão não tratou deles, e o professor decide se quer melhorar.

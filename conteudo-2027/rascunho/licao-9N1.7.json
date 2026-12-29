@@ -1,0 +1,110 @@
+[
+ {
+  "id": "9N1.7_l01",
+  "habilidade": "9N1.7",
+  "titulo": "Frações em figuras",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "A fração representa partes de um inteiro dividido em partes iguais. O denominador, embaixo, diz em quantas partes ele foi dividido. O numerador, em cima, diz quantas partes pegamos. Na figura, são 3 das 4 partes.",
+    "figura": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 4,
+      "pintadas": 3
+     },
+     "descricao": "Uma barra dividida em 4 partes iguais, com 3 pintadas."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: ler a figura",
+    "enunciado": "Uma pizza foi cortada em 8 fatias iguais e 5 foram comidas. Que fração foi comida? E que fração sobrou?",
+    "passos": [
+     "Comece pelo inteiro: a pizza toda tem [[8]] fatias. Esse é o denominador.",
+     "Foram comidas 5 fatias, então o numerador é 5: <span class=\"frac\"><span>5</span><span>8</span></span>.",
+     "Agora veja quantas fatias sobraram: 8 − 5 = [[3]].",
+     "Resposta: foram comidos <span class=\"frac\"><span>5</span><span>8</span></span> da pizza e sobraram <span class=\"frac\"><span>3</span><span>8</span></span>."
+    ]
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Quando o numerador é maior que o denominador, a fração passa de um inteiro. Veja <span class=\"frac\"><span>7</span><span>4</span></span>: são 4 partes, que formam um inteiro, e mais 3 partes, que são <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "figura": {
+     "molde": "fracao_pizza",
+     "dados": {
+      "partes": 4,
+      "pintadas": 7
+     },
+     "descricao": "Dois círculos divididos em 4 partes iguais: o primeiro todo pintado e o segundo com 3 partes pintadas."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: mais de um inteiro",
+    "enunciado": "Duas barras iguais têm 5 partes cada. Há 8 partes pintadas ao todo. Que fração de barra está pintada?",
+    "passos": [
+     "Comece pelo inteiro: cada barra tem [[5]] partes. Então o denominador é 5.",
+     "O numerador é o total de partes pintadas: [[8]].",
+     "Agora separe o inteiro: 8 partes são 5 partes (1 barra) e mais [[3]] partes.",
+     "Resposta: <span class=\"frac\"><span>8</span><span>5</span></span>, ou seja, 1 barra e <span class=\"frac\"><span>3</span><span>5</span></span>."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Em duas barras de 4 partes, com 7 partes pintadas, contar as 8 partes das duas barras e responder sete oitavos.",
+    "certo": "O denominador é a quantidade de partes de um único inteiro. Cada barra tem 4 partes, então a resposta é sete quartos."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Uma barra foi dividida em 5 partes iguais e 2 foram pintadas. Que fração da barra ficou sem pintar?",
+     "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! A barra tem 5 partes iguais e 3 delas ficaram sem pintar.",
+     "explicacao_erro": "Descubra primeiro quantas partes ficaram sem pintar: 5 − 2 = 3. Como a barra tem 5 partes ao todo, a fração é <span class=\"frac\"><span>3</span><span>5</span></span>.",
+     "explicacao_alternativas": {
+      "A": "Essa é a fração pintada, mas a pergunta é sobre a parte sem pintar.",
+      "C": "Aqui você comparou as partes pintadas com as não pintadas. O denominador é o total de partes da barra: 5.",
+      "D": "O numerador 3 está certo, mas o denominador é o total de partes da barra, 5, e não as 2 pintadas."
+     }
+    },
+    "dica": "Pense comigo: quantas partes ficaram sem pintar? E quantas partes a barra tem ao todo?"
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: problema (SAEB)",
+    "enunciado": "Numa lanchonete, cada torta é cortada em 6 fatias iguais. Foram vendidas 11 fatias. Que fração de torta foi vendida?",
+    "passos": [
+     "Comece pelo inteiro: uma torta tem [[6]] fatias. Então o denominador é 6.",
+     "Foram vendidas [[11]] fatias, então o numerador é 11.",
+     "Agora separe o inteiro: 11 fatias são 6 fatias (1 torta) e mais [[5]] fatias.",
+     "Resposta: <span class=\"frac\"><span>11</span><span>6</span></span> de torta, ou seja, 1 torta e <span class=\"frac\"><span>5</span><span>6</span></span>."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Denominador (embaixo): em quantas partes iguais o inteiro foi dividido.",
+    "Numerador (em cima): quantas partes pegamos.",
+    "Numerador menor que o denominador: a fração é menor que um inteiro.",
+    "Numerador maior que o denominador: a fração é maior que um inteiro."
+   ],
+   "exemplo": {
+    "enunciado": "11 fatias, com 6 em cada torta",
+    "resposta": "<span class=\"frac\"><span>11</span><span>6</span></span> de torta"
+   },
+   "cuidado": "As partes precisam ser iguais, e o denominador conta as partes de um inteiro só, mesmo quando há mais de uma figura."
+  },
+  "leia_mais": [
+   "Uma fração maior que um inteiro pode ser escrita como número misto, que junta uma parte inteira e uma fração. Para escrever <span class=\"frac\"><span>17</span><span>6</span></span>, divida 17 por 6: dá 2 e sobram 5. Então <span class=\"frac\"><span>17</span><span>6</span></span> são 2 inteiros e <span class=\"frac\"><span>5</span><span>6</span></span>.",
+   "Frações diferentes podem representar o mesmo pedaço: são as frações equivalentes. Pinte <span class=\"frac\"><span>1</span><span>2</span></span> de uma barra e corte cada parte ao meio: agora são <span class=\"frac\"><span>2</span><span>4</span></span> pintados, mas a parte pintada é a mesma."
+  ]
+ }
+]
