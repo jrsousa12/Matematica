@@ -1,0 +1,79 @@
+[
+ {
+  "id": "9A1.6_l01",
+  "habilidade": "9A1.6",
+  "titulo": "Montar equação do 2º grau",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Montar uma equação é passar um problema para a Matemática. A equação é do 2º grau quando o maior expoente do x é 2. A forma reduzida é ax² + bx + c = 0, com a ≠ 0."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Traduzindo área de retângulo",
+    "enunciado": "Um retângulo tem comprimento (x + 3) m e largura x m. Sabendo que sua área é 40 m², monte a equação do 2º grau na forma reduzida.",
+    "passos": [
+     "A área do retângulo é comprimento × largura: (x + 3) · x = 40.",
+     "Multiplique o x por cada termo dos parênteses: x² + [[3x]] = 40.",
+     "Para um dos lados ficar zero, tire 40 dos dois lados: x² + 3x − [[40]] = 0.",
+     "Resposta: x² + 3x − 40 = 0."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Identificando coeficientes",
+    "enunciado": "Reduza a equação 2x(x − 1) = 5x − 3 à forma ax² + bx + c = 0 e identifique a, b e c.",
+    "passos": [
+     "Multiplique o 2x por cada termo dos parênteses: 2x² − 2x = 5x − 3.",
+     "Para o lado direito ficar zero, tire 5x e some 3 dos dois lados: 2x² − 2x − 5x + 3 = 0.",
+     "Junte os termos com x: −2x − 5x = −7x. Fica 2x² − [[7x]] + 3 = 0.",
+     "Resposta: 2x² − 7x + 3 = 0, com a = 2, b = −7 e c = 3."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Ler a, b e c antes de deixar um dos lados igual a zero, ou esquecer o sinal de menos.",
+    "certo": "Deixe a equação na forma ax² + bx + c = 0 e só depois leia a, b e c. O sinal faz parte do número: em 2x² − 7x + 3 = 0, b = −7."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "O quadrado de um número x somado ao seu quádruplo é igual a 21. Qual equação do 2º grau na forma reduzida representa essa frase?",
+     "alternativas": [
+      "x² + 4x + 21 = 0",
+      "x² + 4x − 21 = 0",
+      "2x + 4x − 21 = 0",
+      "x² − 4x − 21 = 0"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! O quadrado é x² e o quádruplo é 4x: x² + 4x = 21. Tirando 21 dos dois lados, x² + 4x − 21 = 0.",
+     "explicacao_erro": "O quadrado de x é x², e o quádruplo é 4x. A soma é 21: x² + 4x = 21. Tire 21 dos dois lados: x² + 4x − 21 = 0.",
+     "explicacao_alternativas": {
+      "A": "Confira o sinal do 21. De x² + 4x = 21, tire 21 dos dois lados: fica − 21.",
+      "C": "2x é o dobro de x. O quadrado de x é x · x = x².",
+      "D": "O problema diz “somado ao seu quádruplo”, então é + 4x."
+     }
+    },
+    "dica": "Pense comigo: como se escreve o quadrado de x? E o quádruplo de x? Depois, o que falta para um lado ficar zero?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Forma reduzida: ax² + bx + c = 0, com a ≠ 0.",
+    "Completa: b e c são diferentes de zero. Incompleta: b = 0 ou c = 0.",
+    "Quadrado da soma, que ajuda a montar: (x + k)² = x² + 2kx + k².",
+    "Dois números inteiros consecutivos: x e x + 1."
+   ],
+   "exemplo": {
+    "enunciado": "Produto de dois inteiros positivos consecutivos é 72. Qual a equação?",
+    "resposta": "x(x + 1) = 72 => x² + x − 72 = 0."
+   },
+   "cuidado": "O quadrado de um número é x². O dobro de um número é 2x."
+  },
+  "leia_mais": [
+   "Há quase 4 mil anos, os babilônios já resolviam problemas como o do retângulo, com áreas e medidas de lados. Eles escreviam em placas de argila, sem usar letras: as contas eram explicadas com palavras.",
+   "Uma equação bem montada já é boa parte do problema. Na forma ax² + bx + c = 0, você escolhe como resolver: isolar o x, fatorar ou usar a fórmula de Bhaskara."
+  ]
+ }
+]
