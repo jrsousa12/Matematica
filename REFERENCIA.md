@@ -296,7 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **29/12, app 3.3.4 e painel 1.22.4 (`teste`):** 46 figuras que mostravam a resposta trocadas por outras (9G2.2, 9A1.7, 9A2.4, 9E2.3, 9A1.8), aprovadas pelo professor; curiosidades de 22 para 60.
+- **29/12, app 3.3.4 e painel 1.22.4 (`teste`):** 46 figuras que mostravam a resposta trocadas por outras (9G2.2, 9A1.7, 9A2.4, 9E2.3, 9A1.8), aprovadas pelo professor; curiosidades de 22 para 60, também aprovadas por ele (com os ajustes em `c26`, `c39` e `c47`).
 - **29/12, app 3.3.3 e painel 1.22.3 (`teste`):** revisão dos textos do 4º bimestre com o Gemini (14 habilidades, 259 retornos limpos) e 31 figuras que não mostram mais a resposta; 46 figuras que mostravam a resposta serão trocadas, por decisão do professor, com ficha para aprovar (modo `--trocar` do `figura-em-existente`) (`materiais/lotes/revisao-4bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.2 e painel 1.22.2 (`teste`):** revisão dos textos do 3º bimestre com o Gemini (17 habilidades, 70 linhas e 332 retornos limpos; `materiais/lotes/revisao-3bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.1 e painel 1.22.1 (`teste`):** revisão dos textos do 2º bimestre com o Gemini (15 habilidades, 163 correções e 446 retornos limpos; `materiais/lotes/revisao-2bim-pacote-2026-12-20.md`).
