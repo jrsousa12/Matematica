@@ -313,29 +313,29 @@ Obs.: ____________________
 
 Calcule −8 + 3.
 
-- Os sinais são diferentes: −8 é negativo e 3 é positivo.
-- Subtraia o menor número (sem o sinal) do maior: 8 − 3 = [[5]].
-- O maior número, sem o sinal, é o 8, e ele é negativo. Então o resultado é [[negativo]].
+- Primeiro observe os sinais: −8 é negativo e 3 é positivo, então são diferentes.
+- Agora subtraia o menor valor (sem o sinal) do maior: 8 − 3 = [[5]].
+- Por fim, escolha o sinal. O maior valor, sem o sinal, é o 8, que vem do −8. Então o resultado é [[negativo]].
 - Resposta: −5.
 
 **Exemplo 2: números com vírgula**
 
 Calcule 12,5 − 4,75.
 
-- Complete com zero para os dois terem as mesmas casas: 12,5 = [[12,50]].
-- Alinhe vírgula embaixo de vírgula e subtraia como se não houvesse vírgula: 1250 − 475 = [[775]].
-- Volte a vírgula para o mesmo lugar: com duas casas decimais, [[7,75]].
+- Comece completando com zero, para os dois terem o mesmo número de casas decimais: 12,5 = [[12,50]].
+- Agora alinhe vírgula embaixo de vírgula e subtraia como se fossem números inteiros: 1250 − 475 = [[775]].
+- Por fim, recoloque a vírgula, com duas casas decimais: [[7,75]].
 - Resposta: 7,75.
 
-**Exercício guiado:** Calcule −6 + 10 − 9. (dica: Faça uma conta de cada vez, da esquerda para a direita. Comece por −6 + 10.)
+**Exercício guiado:** Calcule −6 + 10 − 9. (dica: Pense comigo: resolva uma conta de cada vez, da esquerda para a direita. Quanto dá −6 + 10?)
 
 **Exemplo 3: problema (SAEB)**
 
 Em uma cidade, a temperatura era −3 °C de manhã e subiu 7 °C até a tarde. Qual era a temperatura à tarde?
 
-- Subir 7 °C é somar 7: a conta é −3 + 7.
-- Os sinais são diferentes: 7 − 3 = [[4]].
-- O maior número, sem o sinal, é o 7, e ele é positivo. Então o resultado é [[positivo]].
+- Subir 7 °C é somar 7, então a conta é −3 + 7.
+- Os sinais são diferentes, então subtraia os valores: 7 − 3 = [[4]].
+- O maior valor, sem o sinal, é o 7, que é positivo. Então o resultado é [[positivo]].
 - Resposta: 4 °C.
 
 Obs.: ____________________
@@ -3152,30 +3152,30 @@ Obs.: ____________________
 
 Uma pizza foi cortada em 8 fatias iguais e 5 foram comidas. Que fração foi comida? E que fração sobrou?
 
-- A pizza inteira tem [[8]] fatias. Esse é o número de baixo.
-- Foram comidas 5 fatias: (5/8).
-- Sobraram 8 − 5 = [[3]] fatias.
-- Resposta: comeram (5/8) e sobraram (3/8).
+- Comece pelo inteiro: a pizza toda tem [[8]] fatias. Esse é o denominador.
+- Foram comidas 5 fatias, então o numerador é 5: (5/8).
+- Agora veja quantas fatias sobraram: 8 − 5 = [[3]].
+- Resposta: foram comidos (5/8) da pizza e sobraram (3/8).
 
 **Exemplo 2: mais de um inteiro**
 
 Duas barras iguais têm 5 partes cada. Há 8 partes pintadas ao todo. Que fração de barra está pintada?
 
-- Cada barra inteira tem [[5]] partes. O número de baixo é 5.
-- O número de cima é o total de partes pintadas: [[8]].
-- 8 partes são 5 partes (1 barra) e mais [[3]] partes.
+- Comece pelo inteiro: cada barra tem [[5]] partes. Então o denominador é 5.
+- O numerador é o total de partes pintadas: [[8]].
+- Agora separe o inteiro: 8 partes são 5 partes (1 barra) e mais [[3]] partes.
 - Resposta: (8/5), ou seja, 1 barra e (3/5).
 
-**Exercício guiado:** Uma barra foi dividida em 5 partes iguais e 2 foram pintadas. Que fração da barra ficou sem pintar? (dica: Quantas partes ficaram sem pintar? E quantas partes a barra tem ao todo?)
+**Exercício guiado:** Uma barra foi dividida em 5 partes iguais e 2 foram pintadas. Que fração da barra ficou sem pintar? (dica: Pense comigo: quantas partes ficaram sem pintar? E quantas partes a barra tem ao todo?)
 
 **Exemplo 3: problema (SAEB)**
 
 Numa lanchonete, cada torta é cortada em 6 fatias iguais. Foram vendidas 11 fatias. Que fração de torta foi vendida?
 
-- Uma torta inteira tem [[6]] fatias.
-- Foram vendidas [[11]] fatias, então o número de cima é 11.
-- 11 fatias são 6 fatias (1 torta) e mais [[5]] fatias.
-- Resposta: (11/6) de torta, ou 1 torta e (5/6).
+- Comece pelo inteiro: uma torta tem [[6]] fatias. Então o denominador é 6.
+- Foram vendidas [[11]] fatias, então o numerador é 11.
+- Agora separe o inteiro: 11 fatias são 6 fatias (1 torta) e mais [[5]] fatias.
+- Resposta: (11/6) de torta, ou seja, 1 torta e (5/6).
 
 Obs.: ____________________
 

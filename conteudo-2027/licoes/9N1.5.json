@@ -739,7 +739,7 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Na reta numérica, somar é andar para a direita e subtrair é andar para a esquerda. Saindo do −3 e andando 5 casas para a direita, chegamos ao [[2]].",
+        "texto": "Na reta numérica, somar um número positivo é andar para a direita, e subtrair é andar para a esquerda. Saindo do −3 e andando 5 casas para a direita, chegamos ao [[2]]: −3 + 5 = 2.",
         "figura": {
           "molde": "reta_numerica",
           "dados": {
@@ -762,32 +762,32 @@
       },
       {
         "tipo": "ideia",
-        "texto": "Sinais iguais: some os valores e mantenha o sinal. Sinais diferentes: subtraia o menor número (sem o sinal) do maior e fique com o sinal de quem tem o maior número sem o sinal."
+        "texto": "Ao somar números com sinais iguais, some os valores e mantenha o sinal. Com sinais diferentes, subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1: sinais diferentes",
         "enunciado": "Calcule −8 + 3.",
         "passos": [
-          "Os sinais são diferentes: −8 é negativo e 3 é positivo.",
-          "Subtraia o menor número (sem o sinal) do maior: 8 − 3 = [[5]].",
-          "O maior número, sem o sinal, é o 8, e ele é negativo. Então o resultado é [[negativo]].",
+          "Primeiro observe os sinais: −8 é negativo e 3 é positivo, então são diferentes.",
+          "Agora subtraia o menor valor (sem o sinal) do maior: 8 − 3 = [[5]].",
+          "Por fim, escolha o sinal. O maior valor, sem o sinal, é o 8, que vem do −8. Então o resultado é [[negativo]].",
           "Resposta: −5."
         ]
       },
       {
         "tipo": "atencao",
-        "erro": "Em 5 − (−2), muita gente ignora os dois sinais de menos e faz 5 − 2 = 3.",
-        "certo": "Subtrair um número negativo é somar o seu oposto: 5 − (−2) = 5 + 2 = 7."
+        "erro": "Em 5 − (−2), ignorar um dos sinais de menos e fazer 5 − 2 = 3.",
+        "certo": "Subtrair um número negativo é o mesmo que somar o seu oposto. O oposto de −2 é 2, então 5 − (−2) = 5 + 2 = 7."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 2: números com vírgula",
         "enunciado": "Calcule 12,5 − 4,75.",
         "passos": [
-          "Complete com zero para os dois terem as mesmas casas: 12,5 = [[12,50]].",
-          "Alinhe vírgula embaixo de vírgula e subtraia como se não houvesse vírgula: 1250 − 475 = [[775]].",
-          "Volte a vírgula para o mesmo lugar: com duas casas decimais, [[7,75]].",
+          "Comece completando com zero, para os dois terem o mesmo número de casas decimais: 12,5 = [[12,50]].",
+          "Agora alinhe vírgula embaixo de vírgula e subtraia como se fossem números inteiros: 1250 − 475 = [[775]].",
+          "Por fim, recoloque a vírgula, com duas casas decimais: [[7,75]].",
           "Resposta: 7,75."
         ]
       },
@@ -797,49 +797,49 @@
           "tipo": "numerica",
           "enunciado": "Calcule −6 + 10 − 9.",
           "resposta": "-5",
-          "explicacao_acerto": "Isso! Da esquerda para a direita: −6 + 10 = 4 e 4 − 9 = −5.",
-          "explicacao_erro": "Faça uma conta de cada vez, da esquerda para a direita: −6 + 10 = 4 e depois 4 − 9 = −5.",
+          "explicacao_acerto": "Isso mesmo! Da esquerda para a direita, temos −6 + 10 = 4 e depois 4 − 9 = −5.",
+          "explicacao_erro": "Resolva uma conta de cada vez, da esquerda para a direita: −6 + 10 = 4 e depois 4 − 9 = −5.",
           "erros_previstos": [
             {
               "resposta": "5",
-              "motivo": "Na última conta, 4 − 9 dá negativo: o 9 é maior e está sendo tirado."
+              "motivo": "Na última conta, 4 − 9 dá negativo: estamos tirando 9 de 4, que é menor."
             },
             {
               "resposta": "-25",
-              "motivo": "O 10 é positivo: ele soma, não tira. Some só os números com o mesmo sinal."
+              "motivo": "O 10 é positivo, então ele soma, e não tira: −6 + 10 = 4. Só depois tiramos 9."
             },
             {
               "resposta": "-13",
-              "motivo": "Na primeira conta, −6 + 10 dá 4 positivo, e não −4."
+              "motivo": "Na primeira conta, −6 + 10 dá 4 positivo, e não −4, porque o maior valor é o 10."
             }
           ]
         },
-        "dica": "Faça uma conta de cada vez, da esquerda para a direita. Comece por −6 + 10."
+        "dica": "Pense comigo: resolva uma conta de cada vez, da esquerda para a direita. Quanto dá −6 + 10?"
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 3: problema (SAEB)",
         "enunciado": "Em uma cidade, a temperatura era −3 °C de manhã e subiu 7 °C até a tarde. Qual era a temperatura à tarde?",
         "passos": [
-          "Subir 7 °C é somar 7: a conta é −3 + 7.",
-          "Os sinais são diferentes: 7 − 3 = [[4]].",
-          "O maior número, sem o sinal, é o 7, e ele é positivo. Então o resultado é [[positivo]].",
+          "Subir 7 °C é somar 7, então a conta é −3 + 7.",
+          "Os sinais são diferentes, então subtraia os valores: 7 − 3 = [[4]].",
+          "O maior valor, sem o sinal, é o 7, que é positivo. Então o resultado é [[positivo]].",
           "Resposta: 4 °C."
         ]
       }
     ],
     "ficha": {
       "topicos": [
-        "Sinais iguais: some os valores e mantenha o sinal.",
-        "Sinais diferentes: subtraia o menor número (sem o sinal) do maior e fique com o sinal de quem tem o maior número sem o sinal.",
+        "Somar com sinais iguais: some os valores e mantenha o sinal.",
+        "Somar com sinais diferentes: subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor.",
         "Subtrair um número negativo é somar o seu oposto: 5 − (−2) = 5 + 2.",
-        "Com vírgula: complete com zeros e alinhe vírgula embaixo de vírgula."
+        "Com decimais: complete com zeros e alinhe vírgula embaixo de vírgula."
       ],
       "exemplo": {
         "enunciado": "−8 + 3",
         "resposta": "−5"
       },
-      "cuidado": "5 − (−2) não é 3. Os dois sinais de menos viram mais, e o resultado é 7."
+      "cuidado": "5 − (−2) não é 3. Subtrair −2 é o mesmo que somar 2, e o resultado é 7."
     }
   }
 ]

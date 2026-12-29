@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.7 e painel 1.22.7 (`teste`):** textos das lições 9N1.5_l01 e 9N1.7_l01 revisados pelo Claude e aprovados pelo professor.
 - **29/12, app 3.3.6 e painel 1.22.6 (`teste`):** textos das 2 lições da 9N1.4 revisados pelo Claude, a pedido do professor, e aprovados por ele.
 - **29/12, app 3.3.5 e painel 1.22.5 (`teste`):** textos das lições 9N1.1 e 9N1.2 revisados pelo professor (só texto; limites de palavras respeitados).
 - **29/12, app 3.3.4 e painel 1.22.4 (`teste`):** 46 figuras que mostravam a resposta trocadas por outras (9G2.2, 9A1.7, 9A2.4, 9E2.3, 9A1.8), aprovadas pelo professor; curiosidades de 22 para 60, também aprovadas por ele (com os ajustes em `c26`, `c39` e `c47`).

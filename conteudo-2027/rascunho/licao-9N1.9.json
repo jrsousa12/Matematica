@@ -1,0 +1,103 @@
+[
+ {
+  "id": "9N1.9_l01",
+  "habilidade": "9N1.9",
+  "titulo": "Fração, decimal e porcentagem",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Fração, decimal e porcentagem podem ser três jeitos de escrever o mesmo número. Na figura, metade da barra está pintada: <span class=\"frac\"><span>1</span><span>2</span></span> = 0,5 = 50%.",
+    "figura": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 2,
+      "pintadas": 1
+     },
+     "descricao": "Uma barra dividida em 2 partes iguais, com 1 pintada: metade, 0,5 ou 50%."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: fração para decimal e porcentagem",
+    "enunciado": "Escreva <span class=\"frac\"><span>3</span><span>5</span></span> como decimal e como porcentagem.",
+    "passos": [
+     "Comece pelo decimal, dividindo o numerador pelo denominador: 3 ÷ 5 = [[0,6]].",
+     "Agora a porcentagem, que quer dizer “de cada 100”: 0,6 = 0,60, ou seja, [[60]] em cada 100.",
+     "Resposta: 0,6 e 60%."
+    ]
+   },
+   {
+    "tipo": "ideia",
+    "texto": "A porcentagem é uma fração de denominador 100. Por isso, 35% é o mesmo que <span class=\"frac\"><span>35</span><span>100</span></span>, que se lê trinta e cinco centésimos. Na forma decimal, fica 0,35."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: decimal para fração",
+    "enunciado": "Escreva 0,125 como fração irredutível.",
+    "passos": [
+     "Conte as casas decimais: 0,125 tem 3, então são [[125]] milésimos: <span class=\"frac\"><span>125</span><span>1000</span></span>.",
+     "Agora simplifique, dividindo o numerador e o denominador por 125: 125 ÷ 125 = 1 e 1000 ÷ 125 = 8.",
+     "Resposta: <span class=\"frac\"><span>1</span><span>8</span></span>."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Escrever 0,07 como 70%, esquecendo o zero que ocupa a casa dos décimos.",
+    "certo": "O número 0,07 são 7 centésimos, ou seja, 7%. Para passar de decimal para porcentagem, multiplique por 100: 0,07 × 100 = 7."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Escreva <span class=\"frac\"><span>9</span><span>20</span></span> como porcentagem. Responda só o número.",
+     "resposta": "45",
+     "explicacao_acerto": "Isso mesmo! Dividindo o numerador pelo denominador, 9 ÷ 20 = 0,45, que é 45%.",
+     "explicacao_erro": "Procure a fração equivalente de denominador 100. Multiplicando o numerador e o denominador por 5, <span class=\"frac\"><span>9</span><span>20</span></span> = <span class=\"frac\"><span>45</span><span>100</span></span>, que é 45%.",
+     "erros_previstos": [
+      {
+       "resposta": "9",
+       "motivo": "O 9 é só o numerador: são 9 em cada 20. A porcentagem diz quantos seriam em cada 100."
+      },
+      {
+       "resposta": "0,45",
+       "motivo": "Esse é o decimal, e está certo. Para chegar à porcentagem, falta multiplicar por 100."
+      },
+      {
+       "resposta": "29",
+       "motivo": "Aqui você somou o numerador com o denominador. Divida 9 por 20 e depois multiplique por 100."
+      }
+     ]
+    },
+    "dica": "Pense comigo: por quanto é preciso multiplicar o 20 para chegar a 100? Faça o mesmo com o 9."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: problema (SAEB)",
+    "enunciado": "Numa turma, <span class=\"frac\"><span>3</span><span>8</span></span> dos alunos preferem futebol e 35% preferem vôlei. Qual esporte tem mais preferência?",
+    "passos": [
+     "Para comparar, os dois valores precisam estar escritos do mesmo jeito. Vamos usar a porcentagem.",
+     "Transforme a fração: 3 ÷ 8 = [[0,375]], que é 37,5%.",
+     "Agora compare: 37,5% é maior que 35%.",
+     "Resposta: o futebol."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Fração para decimal: divida o numerador pelo denominador.",
+    "Decimal para porcentagem: multiplique por 100.",
+    "Porcentagem para fração: escreva o número sobre 100 e simplifique.",
+    "Decimal para fração: veja o nome da última casa decimal (décimos, centésimos, milésimos), monte a fração e simplifique."
+   ],
+   "exemplo": {
+    "enunciado": "<span class=\"frac\"><span>3</span><span>8</span></span> em porcentagem",
+    "resposta": "37,5%"
+   },
+   "cuidado": "O zero logo depois da vírgula muda o valor: 0,7 é 70%, mas 0,07 é 7%."
+  },
+  "leia_mais": [
+   "Algumas divisões nunca acabam. Para escrever <span class=\"frac\"><span>1</span><span>3</span></span> como decimal, fazemos 1 ÷ 3 = 0,333..., e o 3 se repete para sempre. Esse número se chama dízima periódica.",
+   "Também dá para voltar da dízima para a fração, quando a repetição começa logo depois da vírgula e a parte inteira é zero. Se um algarismo se repete, use 9 no denominador: 0,444... = <span class=\"frac\"><span>4</span><span>9</span></span>. Se dois se repetem, use 99: 0,151515... = <span class=\"frac\"><span>15</span><span>99</span></span> = <span class=\"frac\"><span>5</span><span>33</span></span>."
+  ]
+ }
+]
