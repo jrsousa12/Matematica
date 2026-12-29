@@ -1,0 +1,105 @@
+[
+ {
+  "id": "9E1.5_l01",
+  "habilidade": "9E1.5",
+  "titulo": "Calcular média, moda e mediana",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Estas três medidas resumem um conjunto de dados. A média divide o total em partes iguais. A moda é o valor que mais aparece. A mediana é o valor do meio, com os dados em ordem.",
+    "figura": {
+     "molde": "grafico_colunas",
+     "dados": {
+      "titulo": "Notas de cinco provas",
+      "categorias": [
+       "1ª",
+       "2ª",
+       "3ª",
+       "4ª",
+       "5ª"
+      ],
+      "series": [
+       {
+        "nome": "Nota",
+        "valores": [
+         6,
+         8,
+         5,
+         8,
+         8
+        ]
+       }
+      ]
+     },
+     "descricao": "Gráfico de colunas com as notas 6, 8, 5, 8 e 8."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Conjunto com quantidade ímpar de dados",
+    "enunciado": "Calcule a média, a moda e a mediana das notas: 6, 8, 5, 8, 8.",
+    "passos": [
+     "Para a média, some as notas e divida pela quantidade delas, 5: (6 + 8 + 5 + 8 + 8) ÷ 5 = 35 ÷ 5 = [[7]].",
+     "Para a moda, veja qual nota mais aparece: [[8]], que aparece 3 vezes.",
+     "Para a mediana, ponha as notas em ordem: 5, 6, [[8]], 8, 8. A do meio é a terceira: [[8]].",
+     "Resposta: média 7, moda 8 e mediana 8."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Mediana com quantidade par de dados",
+    "enunciado": "Determine a mediana das idades: 14, 11, 15, 12, 18, 13.",
+    "passos": [
+     "Ponha as idades em ordem, da menor para a maior: 11, 12, [[13]], [[14]], 15, 18.",
+     "São 6 idades, uma quantidade par. Por isso, duas ficam no meio: 13 e 14.",
+     "A mediana é a média dessas duas: (13 + 14) ÷ 2 = [[13,5]].",
+     "Resposta: a mediana é 13,5."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Pegar o número do meio da lista sem colocar os dados em ordem.",
+    "certo": "Ponha os dados em ordem antes de procurar o meio. Em 6, 8, 5, 8, 8, o do meio é 5. Em ordem, 5, 6, 8, 8, 8, é 8."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "As temperaturas mínimas registradas em 4 dias foram <strong>18 °C, 22 °C, 16 °C e 20 °C</strong>. Qual é a <strong>mediana</strong> dessas temperaturas?",
+     "alternativas": [
+      "19 °C",
+      "20 °C",
+      "18 °C",
+      "17 °C"
+     ],
+     "correta": "A",
+     "explicacao_acerto": "Isso mesmo! Em ordem: 16, 18, 20, 22. As duas do meio são 18 e 20, e a média delas é 19 °C.",
+     "explicacao_erro": "Ponha em ordem: 16, 18, 20, 22. São 4 valores, então há dois no meio, 18 e 20. A mediana é (18 + 20) ÷ 2 = 19 °C.",
+     "explicacao_alternativas": {
+      "B": "O 20 é só um dos dois valores do meio. Com 4 valores, faça a média dos dois: 18 e 20.",
+      "C": "O 18 é só um dos dois valores do meio. Com 4 valores, faça a média dos dois: 18 e 20.",
+      "D": "O 17 é a média de 16 e 18. Em ordem, 16, 18, 20, 22, os dois do meio são 18 e 20."
+     }
+    },
+    "dica": "Pense comigo: como ficam as quatro temperaturas em ordem? Quais são as duas do meio?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Média: some todos os valores e divida pela quantidade deles.",
+    "Média ponderada: some cada valor vezes o seu peso e divida pela soma dos pesos.",
+    "Moda: o valor que mais aparece. Pode não existir ou haver mais de uma.",
+    "Mediana: em ordem, o valor do meio ou, se houver dois, a média deles."
+   ],
+   "exemplo": {
+    "enunciado": "Calcule a média de 4, 7 e 10.",
+    "resposta": "(4 + 7 + 10) ÷ 3 = 21 ÷ 3 = 7."
+   },
+   "cuidado": "Na média ponderada, divida pela soma dos pesos, e não pela quantidade de valores."
+  },
+  "leia_mais": [
+   "Nem todo conjunto tem moda. Em 2, 5, 7 e 9, nenhum número se repete: o conjunto é amodal. Em 3, 3, 5, 8 e 8, há duas modas, o 3 e o 8: ele é bimodal.",
+   "E quando os valores se repetem muito? Se a nota 7 aparece 4 vezes e a nota 9 aparece 6 vezes, multiplique antes de somar: (7 × 4 + 9 × 6) ÷ (4 + 6) = 82 ÷ 10 = 8,2."
+  ]
+ }
+]
