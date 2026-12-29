@@ -26,7 +26,7 @@ ok(ids.length > 10 && ids.every((i) => /^m\d+-/.test(i)) && new Set(ids).size ==
 const grande = await botao.boundingBox();
 ok(grande.width >= 90 && grande.height >= 90, 'o astronauta tem o tamanho da prévia');
 
-// ---- Balão: nome, frase; no começo da trilha a fala fica; no meio dela, some em 5 s e volta ao tocar
+// ---- Balão: nome, frase, 5 s, volta ao tocar
 const fala = page.locator('.fala');
 const texto = (await fala.innerText()).replace(/\s+/g, ' ');
 ok(/^Bom dia, Ana!/.test(texto), `o balão cumprimenta pelo primeiro nome e pela hora (${texto})`);
@@ -35,15 +35,7 @@ ok(await fala.evaluate((e) => getComputedStyle(e).opacity) === '1', 'ao abrir, o
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'o balão não cria rolagem lateral');
 if (fotos) await page.screenshot({ path: pasta + 'inicio-balao.png' });
 await page.waitForTimeout(5600);
-ok(await fala.evaluate((e) => getComputedStyle(e).opacity) === '1', 'no começo da trilha, a fala continua na tela depois de 5 s');
-await page.evaluate(async () => { // bolinha de agora no meio da trilha: põe outra antes dela e liga de novo
-  const linha = document.querySelector('.no-linha:has(.trilha-mascote)'), antes = document.querySelectorAll('.no-linha')[1];
-  linha.before(antes);
-  const velho = document.querySelector('.trilha-mascote'); velho.replaceWith(velho.cloneNode(true));
-  (await import('./js/ui/home-mascote.js')).ligarMascote(document.querySelector('.inicio-trilha'));
-});
-await page.waitForTimeout(5600);
-ok(await fala.evaluate((e) => getComputedStyle(e).opacity) === '0', 'no meio da trilha, depois de 5 s o balão some');
+ok(await fala.evaluate((e) => getComputedStyle(e).opacity) === '0', 'depois de 5 s o balão some');
 await botao.click({ force: true }); // o astronauta flutua o tempo todo: o Playwright nunca o acha parado
 ok(await fala.evaluate((e) => e.classList.contains('fala--aberta')), 'tocar no astronauta mostra o balão de novo');
 await page.waitForTimeout(5600);

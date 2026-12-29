@@ -9,8 +9,8 @@
 :root[data-leve="on"] .mascote--respira svg, :root[data-leve="on"] .mascote--respira svg * { animation: none; }
 @media (prefers-reduced-motion: reduce) { .mascote--respira svg, .mascote--respira svg * { animation: none; } }
 
-/* Balão de fala: com a bolinha de agora no começo da trilha, tem lugar próprio e fica na tela; no meio dela, cobriria
-   as outras bolinhas, então some em 5 s (js/ui/home-mascote.js). Não pega o toque; aparece e some só pela opacidade.
+/* Balão de fala: fica por cima dos outros itens por 5 s, sem empurrar nada, e some (js/ui/home-mascote.js).
+   Não pega o toque; aparece e some só pela opacidade.
    Do lado do astronauta que olha para o centro da tela, para nunca sair dela. */
 .fala {
   position: absolute; bottom: calc(100% + 38px); width: 188px; padding: 8px 12px; border-radius: 16px; background: var(--balao-fundo); color: var(--balao-texto);
@@ -18,7 +18,7 @@
 }
 .fala b { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-sm); }
 .fala--aberta { opacity: 1; }
-.trilha-nos:has(> .no-linha:first-child .trilha-mascote) { padding-top: calc(var(--alto-fala, 78px) + 47px); }
+.trilha-nos:has(> .no-linha:first-child .trilha-mascote) { padding-top: 32px; } /* o botão COMEÇAR não encosta nas missões */
 .trilha-mascote--esquerda .fala { left: -4px; }
 .trilha-mascote--direita .fala { right: -4px; }
 .fala::after { content: ""; position: absolute; top: 100%; border: 9px solid transparent; border-top: 18px solid #fff; border-bottom: 0; }

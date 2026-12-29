@@ -28,12 +28,12 @@ ok(await cartao.locator('.missoes-pontos i').count() === 3 && await cartao.locat
 ok(await cartao.locator('.bau-mini').count() === 1, 'baú pequeno desenhado no cartão');
 const caixa = await cartao.boundingBox();
 ok(caixa.height >= 44, `o cartão tem área de toque de pelo menos 44 px (${Math.round(caixa.height)})`);
-const sobre = await page.evaluate(() => {
-  const a = document.querySelector('[data-missoes]').getBoundingClientRect();
-  const f = document.querySelector('.fala')?.getBoundingClientRect();
-  return f ? f.bottom > a.top && f.top < a.bottom && f.right > a.left && f.left < a.right : false;
+const debaixo = await page.evaluate(() => { // a fala passa por cima do cartão por 5 s: o toque atravessa
+  const f = document.querySelector('.fala').getBoundingClientRect(), c = document.querySelector('[data-missoes]').getBoundingClientRect();
+  const x = f.left + f.width / 2, y = (Math.max(f.top, c.top) + Math.min(f.bottom, c.bottom)) / 2;
+  return f.bottom > c.top && Boolean(document.elementFromPoint(x, y)?.closest('[data-missoes]'));
 });
-ok(!sobre, 'o balão do astronauta não cobre o cartão das missões');
+ok(debaixo, 'com a fala por cima, o toque chega ao cartão das missões');
 if (fotos) await page.screenshot({ path: pasta + 'inicio.png' });
 
 // ---- Folha das missões
