@@ -19031,20 +19031,20 @@ Obs.: ____________________
 
 Calcule o perímetro de um campo retangular de 80 m por 45 m e de um hexágono regular de lado 6 cm.
 
-- No retângulo, somamos os 4 lados: 80 + 45 + 80 + 45 = 2·(80 + 45) = [[250]] m.
-- No hexágono regular, todos os 6 lados medem 6 cm: 6 × 6 = [[36]] cm.
+- O retângulo tem 4 lados, iguais de dois em dois: 80 + 45 + 80 + 45 = 2·(80 + 45) = [[250]] m.
+- O hexágono regular tem 6 lados iguais, de 6 cm cada: 6 × 6 = [[36]] cm.
 - Resposta: 250 m e 36 cm.
 
 **Exemplo 2 — Figura em L (lados faltantes)**
 
 Uma sala em formato de L tem largura total de 10 m, altura total de 7 m e um recorte retangular de 4 m por 3 m em um dos cantos. Qual é o seu perímetro?
 
-- Os degraus horizontais internos e externos somam juntos a largura total: [[10]] m embaixo e [[10]] m em cima.
-- Os degraus verticais somam juntos a altura total: [[7]] m à esquerda e [[7]] m à direita.
-- Perímetro total = 10 + 10 + 7 + 7 = [[34]] m.
+- Olhe os lados horizontais. O de baixo mede [[10]] m. Os de cima, juntos, cobrem a mesma largura: [[10]] m.
+- Agora os verticais. De um lado, a altura é [[7]] m. Do outro, os dois pedaços juntos também dão [[7]] m.
+- Some tudo: 10 + 10 + 7 + 7 = [[34]] m. O recorte no canto não mudou o perímetro.
 - Resposta: 34 m.
 
-**Exercício guiado:** Um terreno retangular tem 24 m de comprimento e 15 m de largura. Quantos metros de tela são necessários para cercá-lo dando 2 voltas completas? (dica: Calcule primeiro o perímetro de 1 volta completa e depois multiplique por 2.)
+**Exercício guiado:** Um terreno retangular tem 24 m de comprimento e 15 m de largura. Quantos metros de tela são necessários para cercá-lo dando 2 voltas completas? (dica: Pense comigo: quantos metros de tela são usados em uma volta? E em duas?)
 
 Obs.: ____________________
 
@@ -19494,20 +19494,20 @@ Obs.: ____________________
 
 Calcule a área de um triângulo de base 10 cm e altura 6 cm, e de um trapézio de bases 12 cm e 8 cm com altura 5 cm.
 
-- Área do triângulo: (base × altura) ÷ 2 = (10 × 6) ÷ 2 = [[30]] cm².
-- Área do trapézio: ((B + b) × h) ÷ 2 = ((12 + 8) × 5) ÷ 2 = (20 × 5) ÷ 2 = [[50]] cm².
+- O triângulo é metade de um paralelogramo de mesma base e mesma altura, por isso dividimos por 2: (10 × 6) ÷ 2 = [[30]] cm².
+- No trapézio, some as duas bases, multiplique pela altura e divida por 2: ((12 + 8) × 5) ÷ 2 = (20 × 5) ÷ 2 = [[50]] cm².
 - Resposta: 30 cm² e 50 cm².
 
 **Exemplo 2 — Área de figura composta por decomposição**
 
 De um retângulo de 12 m por 8 m retira-se um quadrado de lado 3 m no canto. Qual é a área restante?
 
-- Área do retângulo inteiro: 12 × 8 = [[96]] m².
-- Área do quadrado retirado: 3 × 3 = [[9]] m².
-- Subtraímos: 96 − 9 = [[87]] m².
+- Calcule a área do retângulo inteiro: 12 × 8 = [[96]] m².
+- Calcule a área do quadrado que saiu: 3 × 3 = [[9]] m².
+- Tire do retângulo a parte que saiu: 96 − 9 = [[87]] m².
 - Resposta: 87 m².
 
-**Exercício guiado:** Um losango tem diagonais medindo 14 cm e 10 cm. Qual é a sua área? (dica: Multiplique as duas diagonais e divida o resultado por 2.)
+**Exercício guiado:** Um losango tem diagonais medindo 14 cm e 10 cm. Qual é a sua área? (dica: Pense comigo: um retângulo de 14 cm por 10 cm, em volta do losango, tem que área? Que parte dele o losango ocupa?)
 
 Obs.: ____________________
 
@@ -19957,21 +19957,21 @@ Obs.: ____________________
 
 Um retângulo A mede 4 cm por 6 cm e um retângulo B mede 8 cm por 12 cm. Eles são semelhantes?
 
-- Os dois retângulos têm todos os ângulos internos iguais a [[90°]].
-- Calculamos a razão entre os lados correspondentes: 8 ÷ 4 = [[2]] e 12 ÷ 6 = [[2]].
-- Como a razão k = 2 é constante e os ângulos são iguais, os polígonos são semelhantes.
-- Resposta: Sim, são semelhantes com razão de semelhança k = 2.
+- Compare os ângulos. Nos dois retângulos, todos medem [[90°]].
+- Compare os lados, dividindo cada medida de B pela correspondente de A: 8 ÷ 4 = [[2]] e 12 ÷ 6 = [[2]].
+- As divisões deram o mesmo número, então os lados são proporcionais. Esse número é a razão de semelhança: k = 2.
+- Resposta: sim, são semelhantes, com razão k = 2.
 
 **Exemplo 2 — Caso especial dos triângulos (AA)**
 
 Um triângulo tem ângulos de 40° e 70°. Outro triângulo tem ângulos de 40° e 70°. Eles são semelhantes?
 
-- Em qualquer triângulo, a soma dos ângulos internos é 180°, então o terceiro ângulo mede 180° − 40° − 70° = [[70°]].
-- Pelo critério Ângulo-Ângulo ([[AA]]), basta ter dois ângulos correspondentes iguais para os triângulos serem semelhantes.
-- Logo, os lados correspondentes serão automaticamente proporcionais.
-- Resposta: Sim, os dois triângulos são semelhantes pelo critério AA.
+- Os três ângulos somam 180°. Nos dois triângulos, o terceiro mede 180° − 40° − 70° = [[70°]].
+- Em triângulos, basta ter dois ângulos iguais aos do outro. É o critério Ângulo-Ângulo ([[AA]]).
+- Com os ângulos iguais, os lados correspondentes são sempre proporcionais.
+- Resposta: sim, são semelhantes pelo critério AA.
 
-**Exercício guiado:** Qual par de figuras é sempre semelhante entre si, independentemente do tamanho? (dica: Procure a figura em que todos os ângulos são fixos e todos os lados têm a mesma medida.)
+**Exercício guiado:** Qual par de figuras é sempre semelhante entre si, independentemente do tamanho? (dica: Pense comigo: em qual dessas figuras os ângulos são sempre os mesmos e todos os lados são iguais?)
 
 Obs.: ____________________
 
@@ -20452,22 +20452,22 @@ Obs.: ____________________
 
 Um poste projeta uma sombra de 6 m no mesmo instante em que uma estaca de 1,5 m projeta sombra de 2 m. Qual é a altura do poste?
 
-- Os raios solares formam triângulos retângulos semelhantes.
-- Montamos a proporção altura / sombra: h / 6 = 1,5 / [[2]].
-- Multiplicamos cruzado: 2·h = 6 × 1,5 = [[9]].
-- Dividimos: h = 9 ÷ 2 = [[4,5]] m.
-- Resposta: A altura do poste é 4,5 m.
+- No mesmo instante, os raios do Sol chegam com a mesma inclinação. Por isso, o poste e a estaca formam triângulos semelhantes com as sombras.
+- Monte a proporção altura / sombra, primeiro a do poste e depois a da estaca: h / 6 = 1,5 / [[2]].
+- Multiplique cruzado: 2·h = 6 × 1,5 = [[9]].
+- Divida por 2: h = 9 ÷ 2 = [[4,5]] m.
+- Resposta: o poste tem 4,5 m de altura.
 
 **Exemplo 2 — Razão entre áreas**
 
 Dois triângulos são semelhantes e os lados do maior são o triplo (k = 3) dos lados do menor. Se a área do menor é 10 cm², qual é a área do maior?
 
-- A razão de semelhança entre os lados é k = [[3]].
-- A razão entre as áreas é k² = 3² = [[9]].
-- Multiplicamos a área menor por 9: A_maior = 10 × 9 = [[90]] cm².
+- Cada lado do maior é o triplo do lado do menor, então k = [[3]].
+- A área cresce no comprimento e na largura, por isso multiplique por k duas vezes: k² = 3² = [[9]].
+- A área do maior é 9 vezes a do menor: 10 × 9 = [[90]] cm².
 - Resposta: 90 cm².
 
-**Exercício guiado:** Uma maquete foi construída na escala 1 : 50. Se uma parede real tem 10 m de comprimento, quanto ela mede na maquete em centímetros? (dica: Converta 10 m para centímetros (10 × 100) antes de dividir por 50.)
+**Exercício guiado:** Uma maquete foi construída na escala 1 : 50. Se uma parede real tem 10 m de comprimento, quanto ela mede na maquete em centímetros? (dica: Pense comigo: quantos centímetros tem a parede de 10 m? Na escala 1 : 50, a maquete é quantas vezes menor?)
 
 Obs.: ____________________
 
@@ -20908,22 +20908,22 @@ Obs.: ____________________
 
 Três retas paralelas são cortadas por duas transversais. Na primeira transversal os segmentos medem 4 cm e 6 cm; na segunda medem x e 9 cm. Calcule x.
 
-- Montamos a proporção com os segmentos correspondentes: 4 / 6 = x / [[9]].
-- Multiplicamos cruzado: 6·x = 4 × 9 = [[36]].
-- Dividimos por 6: x = 36 ÷ 6 = [[6]] cm.
+- Os segmentos entre as mesmas paralelas são correspondentes: 4 com x, e 6 com 9. Monte a proporção: 4 / 6 = x / [[9]].
+- Multiplique cruzado: 6·x = 4 × 9 = [[36]].
+- Divida por 6: x = 36 ÷ 6 = [[6]] cm.
 - Resposta: x = 6 cm.
 
 **Exemplo 2 — Tales no triângulo**
 
 Em um triângulo ABC, uma reta paralela ao lado BC corta AB em M e AC em N. Se AM = 5, MB = 10 e AN = 4, quanto mede NC?
 
-- Como MN é paralelo a BC, vale o Teorema de Tales: AM / MB = AN / [[NC]].
-- Substituímos os valores: 5 / 10 = 4 / NC.
-- Multiplicamos cruzado: 5·NC = 10 × 4 = [[40]].
-- Calculamos: NC = 40 ÷ 5 = [[8]].
-- Resposta: NC = 8.
+- A reta MN é paralela a BC, então ela divide os lados AB e AC em partes proporcionais: AM / MB = AN / [[NC]].
+- Troque as letras pelos valores: 5 / 10 = 4 / NC.
+- Multiplique cruzado: 5·NC = 10 × 4 = [[40]].
+- Divida por 5: NC = 40 ÷ 5 = [[8]].
+- Resposta: NC = 8. Confira: MB é o dobro de AM, e NC é o dobro de AN.
 
-**Exercício guiado:** Três ruas paralelas são cortadas por duas avenidas transversais. Na avenida 1, dois quarteirões seguidos medem 30 m e 50 m. Na avenida 2, o quarteirão correspondente ao de 30 m mede 45 m. Quanto mede o outro quarteirão da avenida 2? (dica: Monte a fração 30/50 = 45/x e multiplique em cruz.)
+**Exercício guiado:** Três ruas paralelas são cortadas por duas avenidas transversais. Na avenida 1, dois quarteirões seguidos medem 30 m e 50 m. Na avenida 2, o quarteirão correspondente ao de 30 m mede 45 m. Quanto mede o outro quarteirão da avenida 2? (dica: Pense comigo: o quarteirão de 30 m corresponde ao de 45 m. Qual corresponde ao de 50 m? Que proporção dá para montar?)
 
 Obs.: ____________________
 
@@ -21400,22 +21400,22 @@ Obs.: ____________________
 
 Um triângulo retângulo tem catetos medindo 6 cm e 8 cm. Quanto mede a hipotenusa?
 
-- Aplicamos o Teorema de Pitágoras: a² = b² + c².
-- Substituímos os catetos: a² = 6² + 8² = 36 + [[64]].
-- Somamos: a² = [[100]].
-- Extraímos a raiz quadrada: a = √100 = [[10]] cm.
-- Resposta: A hipotenusa mede 10 cm.
+- Os catetos são 6 cm e 8 cm, e falta a hipotenusa. Use o Teorema de Pitágoras: a² = b² + c².
+- Troque as letras pelos valores: a² = 6² + 8² = 36 + [[64]].
+- Some: a² = [[100]].
+- Que número positivo vezes ele mesmo dá 100? a = √100 = [[10]] cm.
+- Resposta: a hipotenusa mede 10 cm.
 
 **Exemplo 2 — Altura relativa à hipotenusa**
 
 Em um triângulo retângulo, as projeções dos catetos sobre a hipotenusa medem m = 4 cm e n = 9 cm. Qual é a altura h relativa à hipotenusa?
 
-- Pela relação métrica da altura, h² = m · n.
-- Substituímos os valores: h² = 4 × 9 = [[36]].
-- Extraímos a raiz: h = √36 = [[6]] cm.
-- Resposta: A altura h mede 6 cm.
+- A altura h divide a hipotenusa em dois pedaços, as projeções m e n. A relação entre eles é h² = m · n.
+- Troque as letras pelos valores: h² = 4 × 9 = [[36]].
+- Tire a raiz quadrada: h = √36 = [[6]] cm.
+- Resposta: a altura mede 6 cm.
 
-**Exercício guiado:** Uma escada de 5 m está apoiada em um muro vertical, com a base a 3 m do muro. A que altura do chão a escada toca o muro? (dica: A escada inclinada é a hipotenusa (5 m); o chão (3 m) e o muro (h) são os catetos.)
+**Exercício guiado:** Uma escada de 5 m está apoiada em um muro vertical, com a base a 3 m do muro. A que altura do chão a escada toca o muro? (dica: Pense comigo: a escada, o chão e o muro formam um triângulo retângulo. Qual dos três fica de frente para o ângulo de 90°?)
 
 Obs.: ____________________
 
