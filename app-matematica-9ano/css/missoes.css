@@ -7,7 +7,6 @@
   border-radius: 14px; border: 1.5px solid var(--ceu-vidro-borda, var(--cor-borda)); background: var(--ceu-vidro, var(--cor-superficie));
   color: var(--ceu-texto, var(--cor-texto)); font: inherit; text-align: left; cursor: pointer; min-height: 48px;
 }
-.missoes-cartao:has(+ .trilha-nos > .no-linha:first-child .trilha-mascote) { margin-bottom: 96px; } /* o balão do astronauta não cobre o cartão */
 .missoes-cartao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
 .missoes-cartao__txt { flex: 1; font-weight: 700; font-size: var(--texto-sm); }
 .missoes-cartao__txt small { display: block; font-weight: 400; font-size: var(--texto-xs); color: var(--ceu-texto-suave, var(--cor-texto-suave)); }

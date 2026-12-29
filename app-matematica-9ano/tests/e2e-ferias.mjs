@@ -32,6 +32,7 @@ ok(sessao.tipo === 'ferias' && sessao.plano.length === 8, 'a sessão é de féri
 // Sai no meio: a Início oferece continuar.
 await P.abrir('#/home');
 await page.waitForSelector('#cartao-ferias [data-acao="continuar"]');
+ok(await page.locator('.trilha-momento [data-acao="continuar"]').count() === 0, 'um só cartão com o botão Continuar: o das férias');
 await page.click('#cartao-ferias [data-acao="continuar"]');
 await page.waitForSelector('[data-formato]');
 

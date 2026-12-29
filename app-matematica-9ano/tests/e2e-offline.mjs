@@ -52,7 +52,7 @@ ok(antes && antes.itens && antes.itens.length >= 2, `sessao salva a cada respost
 await page.reload(); await chegou('[data-formato], [data-acao=continuar]'); // equivale a fechar e reabrir o navegador, ainda offline
 const depois = await lerSessao();
 ok(depois && depois.itens.length === antes.itens.length, 'sessao continua salva apos recarregar offline');
-ok((await page.locator('[data-formato]').count()) === 1 || (await page.locator('[data-acao=continuar]').count()) === 1,
+ok((await page.locator('[data-formato]').count()) === 1 || (await page.locator('.trilha-momento [data-acao=continuar]').count()) === 1,
   'app volta a uma tela utilizavel (questao ou botao de retomar)');
 await page.goto(URL + 'index.html#/mapa');
 ok(await chegou('a[data-habilidade]', 11), 'mapa do ano abre offline, com o calendário guardado');

@@ -7466,7 +7466,8 @@ Obs.: ____________________
     - Erro: A resposta certa é irracional, pois suas casas decimais são infinitas e não formam período.
     - Obs.: ____________________
 
-- [ ] **9N1.3_q005** (múltipla escolha, média, contextualizada, fonte: ia) Um terreno quadrado tem área de 20 m². A medida do lado desse terreno, em metros, é representada por um número:
+- [ ] **9N1.3_q005** (múltipla escolha, média, contextualizada, fonte: ia) A figura mostra um terreno quadrado, com a sua área. A medida do lado desse terreno, em metros, é representada por um número:
+    - Figura: raizes
     - A) irracional, entre 4 e 5.  **(correta)**
     - B) racional inteiro, igual a 10. (por que está errada: 10 × 10 = 100 m², não 20 m².)
     - C) racional decimal exato, igual a 4,5. (por que está errada: 4,5² = 20,25, que é maior que 20.)

@@ -36,23 +36,24 @@ export function htmlTopoTrilha(r) {
   const p = r.progresso;
   return `<section class="trilha-topo" aria-label="Seus números">
     <div class="trilha-topo__linha">
-      <span class="pilula pilula--chama">${ICONES.chama}<b>${p.streak_atual}</b> ${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></span>
-      <span class="pilula pilula--xp">${ICONES.estrela}<b>${formatarNumero(p.xp_total)}</b> XP</span>
       <span class="pilula pilula--nivel">Nível ${r.nivel.nivel} · ${nomeDoNivel(r.nivel.nivel)}</span>
+      <span class="pilula pilula--xp">${ICONES.estrela}<b>${formatarNumero(p.xp_total)}</b> XP</span>
     </div>
     <div class="barra-progresso" role="progressbar" aria-label="Progresso do nível" aria-valuemin="0" aria-valuemax="100"
       aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>
-    <p class="trilha-topo__nota">${textoStreak(r)} ${r.freezeDisponivel ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
+    <p class="trilha-topo__nota"><span class="pilula pilula--chama">${ICONES.chama}<b>${p.streak_atual}</b> ${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></span>${textoStreak(r)} ${r.freezeDisponivel ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
   </section>`;
 }
 
 // Aviso do momento (sem liberação, sem questões, sessão em andamento): aparece quando a bolinha de agora não tem botão
-// ou quando há uma sessão aberta (o botão CONTINUAR fica no balão da bolinha, o aviso só diz qual é).
-export function htmlMomento(r, botao) {
+// ou quando há uma sessão aberta (com o botão Continuar no próprio cartão: o balão da bolinha pode estar fora da tela).
+// jaTemContinuar: o cartão das férias já traz o botão da mesma sessão.
+export function htmlMomento(r, botao, jaTemContinuar = false) {
   const andamento = r.sessaoEmAndamento && r.sessaoEmAndamento.tipo !== 'desafio';
   if (botao && !andamento) return '';
   const p = planoContinuar(r);
-  const b = p.botao?.href ? `<a class="botao" href="${p.botao.href}">${esc(p.botao.texto)}</a>` : '';
+  const b = p.botao?.href ? `<a class="botao" href="${p.botao.href}">${esc(p.botao.texto)}</a>`
+    : andamento && !jaTemContinuar ? '<button type="button" class="botao" data-acao="continuar">Continuar</button>' : '';
   return `<section class="card trilha-momento pilha-sm"><span class="rotulo">${esc(p.rotulo)}</span>
     ${p.titulo ? `<h2>${esc(p.titulo)}</h2>` : ''}<p>${esc(p.texto)}</p>${b}</section>`;
 }

@@ -71,7 +71,7 @@ sup, sub {
 /* Estrutura do app */
 .app-topo {
   position: sticky;
-  top: 0;
+  top: var(--alto-faixa, 0px); /* abaixo da faixa do app de teste; no principal não há faixa */
   z-index: 5;
   display: flex;
   align-items: center;

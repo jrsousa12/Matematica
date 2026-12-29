@@ -87,7 +87,6 @@ export async function render(container, params, { navegar }) {
     novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem()
   };
   if (container.isConnected === false) return; // outra tela já abriu por cima
-  document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
   const balao = trilha.agora ? botaoAgora(r) : null;
   const par = (await situacaoPar().catch(() => ({ ativo: null }))).ativo;
@@ -97,7 +96,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);
-  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
+  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao, ferias.includes('data-acao="continuar"'))}${htmlTrilha(trilha, balao, mascote)}`;
 
   // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
   // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).
