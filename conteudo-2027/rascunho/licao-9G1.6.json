@@ -1,0 +1,78 @@
+[
+ {
+  "id": "9G1.6_l01",
+  "habilidade": "9G1.6",
+  "titulo": "Classificar triângulos e quadriláteros",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Olhe para os lados e para os ângulos. Os triângulos recebem um nome pelos lados e outro pelos ângulos. Nos quadriláteros, veja também quantos pares de lados são paralelos."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Triângulos por lados e ângulos",
+    "enunciado": "Um triângulo tem dois lados de 5 cm e seus ângulos são 45°, 45° e 90°. Como ele se classifica?",
+    "passos": [
+     "Olhe os lados. Dois são iguais (5 cm e 5 cm), então ele é [[isósceles]].",
+     "Agora olhe os ângulos. Um deles é reto ([[90°]]), então ele é [[retângulo]].",
+     "Resposta: é um triângulo isósceles e retângulo."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Diferenciando quadriláteros",
+    "enunciado": "Qual é a diferença entre losango, retângulo e quadrado?",
+    "passos": [
+     "O [[losango]] tem os 4 lados iguais. Os ângulos dele não precisam ser de 90°.",
+     "O [[retângulo]] tem os 4 ângulos de 90°. Os lados vizinhos dele podem ser diferentes.",
+     "O [[quadrado]] tem as duas coisas: 4 lados iguais e 4 ângulos de 90°.",
+     "Resposta: por isso, todo quadrado é também um retângulo e um losango."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Achar que o quadrado não é um retângulo, ou que o trapézio tem dois pares de lados paralelos.",
+    "certo": "O quadrado tem 4 ângulos de 90°, então é um retângulo. O trapézio tem só um par de lados paralelos, as bases. Quem tem dois pares é o paralelogramo."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Um triângulo tem ângulos internos medindo <strong>35°, 45° e 100°</strong> e todos os três lados com medidas diferentes. Como ele é classificado?",
+     "alternativas": [
+      "Equilátero e acutângulo",
+      "Isósceles e retângulo",
+      "Escaleno e obtusângulo",
+      "Escaleno e acutângulo"
+     ],
+     "correta": "C",
+     "explicacao_acerto": "Isso mesmo! Três lados diferentes: escaleno. Um ângulo maior que 90°, o de 100°: obtusângulo.",
+     "explicacao_erro": "Pelos lados, todos diferentes, ele é escaleno. Pelos ângulos, um deles passa de 90° (100°), então é obtusângulo.",
+     "explicacao_alternativas": {
+      "A": "O equilátero tem os 3 lados iguais e 3 ângulos de 60°. Aqui os lados são diferentes.",
+      "B": "O isósceles tem 2 lados iguais, e o retângulo tem um ângulo de 90°. Este não tem nenhum dos dois.",
+      "D": "Escaleno está certo. Mas, no acutângulo, os três ângulos são menores que 90°, e aqui há um de 100°."
+     }
+    },
+    "dica": "Pense comigo: os três lados são diferentes. Que nome isso dá? E o ângulo de 100° é maior ou menor que o reto?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Triângulos, pelos lados: equilátero (3 iguais), isósceles (2 iguais) e escaleno (3 diferentes).",
+    "Triângulos, pelos ângulos: acutângulo (todos < 90°), retângulo (um = 90°) e obtusângulo (um > 90°).",
+    "Paralelogramos têm 2 pares de lados paralelos. O retângulo, o losango e o quadrado são paralelogramos.",
+    "Trapézio: só 1 par de lados paralelos."
+   ],
+   "exemplo": {
+    "enunciado": "Quanto mede cada ângulo de um triângulo equilátero?",
+    "resposta": "180° ÷ 3 = 60° cada."
+   },
+   "cuidado": "Nos triângulos, os ângulos internos somam 180°. Nos quadriláteros, somam 360°."
+  },
+  "leia_mais": [
+   "No triângulo isósceles, os dois ângulos que ficam de frente para os lados iguais também são iguais. No equilátero, os três lados são iguais, e os três ângulos medem 60°.",
+   "As diagonais também dão pistas. No retângulo, elas têm o mesmo tamanho. No losango, elas se cruzam formando 90°. No quadrado, acontecem as duas coisas."
+  ]
+ }
+]
