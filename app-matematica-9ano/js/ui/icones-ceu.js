@@ -1,35 +1,153 @@
-// Ícones pequenos (18 a 40 px) do visual Constelação (U5 da beleza uniforme, 28/12/2026), da mesma família dos ilustrados:
-// contorno escuro, sombra embaixo à direita e brilho em cima. Toda peça tem cor própria (nada só de contorno), para aparecer
-// também no céu escuro. Mesmos nomes de js/ui/icones.js. As cores vêm dos tokens (--ic-*). Quadro de 24 x 24.
+// Ícones pequenos (18 a 40 px) do visual Constelação — Opção B (Cartoon Moderno, traço fino, 24 x 24).
+// Mesma família visual dos 25 ícones ilustrados v3: contorno fino, sombra suave e brilho leve.
+// Mesmos nomes de js/ui/icones.js. As cores vêm dos tokens (--ic-*) e respeitam traco-fino.js.
 import { afinar } from './traco-fino.js';
 
-const C = { am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)', co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', k: 'var(--ic-contorno)' };
+const C = {
+  am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)',
+  ve: 'var(--ic-verde)', co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)',
+  mo: 'var(--ic-moeda-2)', k: 'var(--ic-contorno)'
+};
 const L = 'stroke-linejoin="round" stroke-linecap="round"';
-const f = (d, c) => `<path d="${d}" fill="${C[c]}" stroke="${C.k}" stroke-width="1.8" ${L}/>`;
-const s = (d, o = 0.2) => `<path d="${d}" fill="${C.k}" fill-opacity="${o}"/>`;
-const r = (d, c, w) => `<path d="${d}" fill="none" stroke="${C[c]}" stroke-width="${w}" ${L}/>`;
-const dois = (d, c, w = 2.4) => r(d, 'k', w + 2.8) + r(d, c, w); // risco com cor e contorno
-const b = (d, w = 1.5) => `<path d="${d}" fill="none" stroke="${C.br}" stroke-opacity=".8" stroke-width="${w}" ${L}/>`;
-const o = (x, y, q, c, w = 1.8) => `<circle cx="${x}" cy="${y}" r="${q}" fill="${C[c]}" stroke="${C.k}" stroke-width="${w}"/>`;
-const lua = 'M22 12A10 10 0 0 1 4.500 18.600C13 20 19 13 18.600 4.500A10 10 0 0 1 22 12z';
+// Contorno 20% mais grosso que o do pacote (escolha do professor, 29/12/2026): no fundo branco os pequenos ficavam apagados.
+const contorno = (w) => Number((w * 1.2).toFixed(2));
+const f = (d, c, w = 1.35) => `<path d="${d}" fill="${C[c]}" stroke="${C.k}" stroke-width="${contorno(w)}" ${L}/>`;
+const s = (d, o = 0.14) => `<path d="${d}" fill="${C.k}" fill-opacity="${o}"/>`;
+const r = (d, c, w = 1.35) => `<path d="${d}" fill="none" stroke="${C[c]}" stroke-width="${w}" ${L}/>`;
+const dois = (d, c, w = 1.9, borda = 2.2) => r(d, 'k', w + contorno(borda)) + r(d, c, w);
+const b = (d, w = 1.15, o = 0.85) => `<path d="${d}" fill="none" stroke="${C.br}" stroke-opacity="${o}" stroke-width="${w}" ${L}/>`;
+const o = (x, y, q, c, w = 1.35) => `<circle cx="${x}" cy="${y}" r="${q}" fill="${C[c]}" stroke="${C.k}" stroke-width="${contorno(w)}"/>`;
+const lua = 'M21.5 12A9.5 9.5 0 0 1 5.3 18.7C13 19.6 18.6 13 18.2 4.8A9.5 9.5 0 0 1 21.5 12z';
+
+const estrelaPath = (cx, cy, R, rInt) => Array.from({ length: 10 }, (_, i) => {
+  const a = -Math.PI / 2 + (i * Math.PI) / 5;
+  const rad = i % 2 ? rInt : R;
+  return `${(cx + rad * Math.cos(a)).toFixed(1)} ${(cy + rad * Math.sin(a)).toFixed(1)}`;
+}).join('L');
+
+const engrenagemPath = (cx, cy, rOut, rIn, dentes = 8) => {
+  const pts = [];
+  const passo = (Math.PI * 2) / dentes;
+  for (let i = 0; i < dentes; i++) {
+    const a0 = i * passo - passo * 0.5;
+    const a1 = a0 + passo * 0.2;
+    const a2 = a0 + passo * 0.34;
+    const a3 = a0 + passo * 0.66;
+    const a4 = a0 + passo * 0.8;
+    const p = (r, a) => `${(cx + r * Math.cos(a)).toFixed(1)} ${(cy + r * Math.sin(a)).toFixed(1)}`;
+    pts.push(p(rIn, a1), p(rOut, a2), p(rOut, a3), p(rIn, a4));
+  }
+  return `M${pts.join('L')}Z`;
+};
+
 const DESENHOS = {
-  cadeado: dois('M7.500 11.500V8a4.500 4.500 0 0 1 9 0v3.500', 'cz', 2.2) + f('M6 10.500h12a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7.500a2 2 0 0 1 2-2z', 'am') + s('M16 11.400h2a1.200 1.200 0 0 1 1.100 1.200V20a1.200 1.200 0 0 1-1.100 1.100h-7c4-1.500 5.500-5 5-9.700z') + r('M12 15v2.600', 'k', 2.6) + b('M6.500 13h3'),
-  moeda: o(12, 12, 10, 'am') + s(lua, 0.22) + o(12, 12, 5.800, 'mo', 0) + `<path d="M12 7.600l1.300 2.800 3 .3-2.300 2 .7 3-2.700-1.600-2.700 1.600.7-3-2.300-2 3-.3z" fill="${C.am}"/>` + b('M5.200 9.500a7.500 7.500 0 0 1 3-3.600'),
-  estrela: f('M12 1.800l3 6.400 7 .8-5.200 4.800 1.400 7L12 17.300l-6.200 3.500 1.400-7L2 9l7-.8z', 'am') + s('M22 9l-5.200 4.800 1.400 7L12 17.300c5-1 7-4.500 6-8.800z', 0.18) + b('M9.700 9.900L6 10.400'),
-  chama: f('M12.500 1.500c.8 4.500 7 6.500 7 13A7.500 7.500 0 0 1 4.500 14.500c0-3.500 2-5.700 3.300-7.200.4 1.800 1.200 2.900 2.500 3.200.2-3.500.4-6 2.200-9z', 'la') + s('M19 12c.4 5.500-2.500 9-7 9.500 4-2 5.800-6 5-11.500z') + `<path d="M12.200 12.500c.5 2 3 3 3 5.500a3.200 3.200 0 0 1-6.400 0c0-2.300 2.600-3.200 3.400-5.500z" fill="${C.am}"/>` + b('M7 13.500c0-1 .3-2 .8-2.700'),
-  raio: f('M14.500 1.500L4 13.500h6l-2 9 12-13.500h-6.500z', 'am') + s('M20 9L8 22.500l1.700-7.500 6-4.200h-3l.8-1.800z', 0.18) + b('M12.500 5L7.500 11'),
-  certo: o(12, 12, 10, 've') + s(lua) + r('M7 12.500l3.500 3.500L17 8.500', 'br', 3.2),
-  errado: o(12, 12, 10, 'co') + s(lua) + r('M8 8l8 8M16 8l-8 8', 'br', 3.2),
-  dica: f('M12 1.500a7.800 7.800 0 0 1 4.500 14.200V18h-9v-2.300A7.800 7.800 0 0 1 12 1.500z', 'am') + s('M17.500 5c2.500 4 1.500 8-1 10.400V18h-4c3-3 5.500-8 5-13z', 0.18) + f('M8.200 18h7.600v2.600a2 2 0 0 1-2 2h-3.600a2 2 0 0 1-2-2z', 'cz') + b('M7.500 9.500A4.800 4.800 0 0 1 10 5.600'),
-  som: '<g transform="translate(-.6 .7) scale(.94)">' + dois('M17 8.500a5 5 0 0 1 0 7M19.800 5.500a9.200 9.200 0 0 1 0 13', 'am', 1.8) + f('M2 8.500h4.500L13 3.200v17.600l-6.500-5.300H2z', 'ci') + s('M13 9v11.800l-6.500-5.300H4C8 15 11.500 13 13 9z') + b('M4 11h3l3-2.500') + '</g>',
-  cuidado: f('M10.500 2.800a1.800 1.800 0 0 1 3 0l9 16a1.700 1.700 0 0 1-1.500 2.700H3a1.700 1.700 0 0 1-1.500-2.700z', 'la') + s('M13.500 2.800l9 16a1.700 1.700 0 0 1-1.500 2.700h-9c5-3 5-11 1.500-18.700z', 0.16) + r('M12 9v5M12 17.700v.1', 'br', 2.8),
-  escudo: f('M12 1.500l8.500 3v7c0 5.500-3.500 9-8.500 11-5-2-8.500-5.500-8.500-11v-7z', 'ci') + s('M12 1.500l8.500 3v7c0 5.500-3.500 9-8.500 11z') + r('M8.500 11.500l2.700 2.800 4.500-5', 'br', 2.6) + b('M6 6.700l3-1.100'),
-  medalha: f('M7.500 13L4.500 22.300l4-1.300 2.500 1.500 1-5 1 5 2.500-1.500 4 1.300-3-9.300z', 'ro') + o(12, 9, 7.500, 'am') + s('M19.500 9A7.500 7.500 0 0 1 6.600 14.200C13 15 17 10 16.700 3.200A7.500 7.500 0 0 1 19.500 9z') + `<path d="M12 5l1.200 2.600 2.800.3-2.100 1.900.6 2.800-2.500-1.400-2.500 1.400.6-2.800L8 7.900l2.800-.3z" fill="${C.br}"/>`,
-  alvo: o(12, 12, 10, 'br') + o(12, 12, 6, 'co', 1.6) + s(lua, 0.16) + o(12, 12, 2.200, 'br', 1.4),
-  refazer: dois('M19.500 12A7.500 7.500 0 1 1 16.500 6', 'ci', 2.6) + f('M14 1.500l7 4-6.500 4.500z', 'ci'),
-  lapis: f('M2.500 21.500l1.500-6L15.500 4a2.800 2.800 0 0 1 4 0l.5.5a2.800 2.800 0 0 1 0 4L8.500 20z', 'am') + f('M2.500 21.500l1.500-6L8.500 20z', 'br') + f('M14 5.500L15.500 4a2.800 2.800 0 0 1 4 0l.5.5a2.800 2.800 0 0 1 0 4L18.500 10z', 'co') + b('M7.500 14L13 8.500'),
-  engrenagem: `<g fill="${C.cz}" stroke="${C.k}" stroke-width="1.8" stroke-linejoin="round"><path d="M10 1.700h4l.6 2.800 1.900.8 2.400-1.500 2.800 2.800-1.500 2.400.8 1.900 2.800.6v1l-2.800 2.500-.8 1.900 1.500 2.400-2.800 2.800-2.400-1.500-1.900.8-.6 2.800h-4l-.6-2.800-1.900-.8-2.400 1.500-2.800-2.800 1.500-2.400-.8-1.900L.8 14v-4l2.200-.6.8-1.900L2.300 6.600l2.800-2.800 2.400 1.500 1.900-.8z" transform="translate(1.200 1.200) scale(.9)"/></g>` + o(12, 12, 3.800, 'ro'),
-  livro: f('M12 5C9 3 5.500 2.800 2 3.800v15c3.500-1 7-.8 10 1.400 3-2.200 6.500-2.400 10-1.400v-15c-3.500-1-7-.8-10 1.200z', 'br') + `<path d="M12 5C9 3 5.500 2.800 2.900 4.500v13.200c3.400-.6 6.500-.3 9.100 1.500z" fill="${C.ci}"/>` + r('M12 5v15', 'k', 1.6) + r('M15 9c1.400-.6 2.800-.8 4-.7M15 12.500c1.400-.6 2.800-.8 4-.7', 'cz', 1.6)
+  cadeado:
+    dois('M7.8 11.2V8a4.2 4.2 0 0 1 8.4 0v3.2', 'cz', 1.8, 2.2) +
+    f('M6.2 10.5h11.6a2.2 2.2 0 0 1 2.2 2.2v6.6a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 19.3v-6.6a2.2 2.2 0 0 1 2.2-2.2z', 'am') +
+    s('M16.2 11.2h1.6a1.4 1.4 0 0 1 1.4 1.4v6.6a1.4 1.4 0 0 1-1.4 1.4h-6.8c3.8-1.4 5.4-4.8 5.2-9.4z') +
+    `<circle cx="12" cy="15" r="1.4" fill="${C.k}"/>` +
+    r('M12 15.8v2.2', 'k', 1.5) +
+    b('M6.6 13h3'),
+
+  moeda:
+    o(12, 12, 9.5, 'am') +
+    s(lua, 0.16) +
+    o(12, 12, 5.9, 'mo', 0) +
+    `<path d="M${estrelaPath(12, 12, 4.4, 2.1)}Z" fill="${C.am}"/>` +
+    b('M5.6 9.3a7.2 7.2 0 0 1 3.1-3.4'),
+
+  estrela:
+    f(`M${estrelaPath(12, 12.4, 10, 4.8)}Z`, 'am') +
+    s('M12 18.2l5.8 3.2-1.3-6.6 4.9-4.5-4.3-.6c.5 4.2-1.4 7-5.1 8.5z', 0.14) +
+    b('M10.8 6.8L9.3 9.7l-2.7.5'),
+
+  chama:
+    f('M12.4 2c.8 4.2 6.8 6.2 6.8 12.4A7.2 7.2 0 0 1 4.8 14.4c0-3.3 1.9-5.3 3.2-6.8.4 1.6 1.2 2.7 2.4 3 .2-3.3.4-5.7 2-8.6z', 'la') +
+    s('M18.6 12.2c.4 5.2-2.4 8.5-6.6 9 3.8-1.9 5.5-5.6 4.8-10.8z', 0.15) +
+    `<path d="M12.1 12.4c.5 1.8 2.9 2.9 2.9 5.2a3 3 0 0 1-6 0c0-2.1 2.4-3 3.1-5.2z" fill="${C.am}"/>` +
+    b('M7.2 13.8c0-1 .3-2 .8-2.6'),
+
+  raio:
+    f('M14.4 2L4.6 13.2h5.7l-1.9 8.8 11-12.5h-5.8z', 'am') +
+    s('M18.6 10.2L9.2 21l1.5-6.6 5.4-4.2h-2.5l1-1.5z', 0.14) +
+    b('M12.4 5.6L7.9 11'),
+
+  certo:
+    o(12, 12, 9.5, 've') +
+    s(lua, 0.15) +
+    r('M7.4 12.3l3.1 3.1L16.6 9', 'br', 2.4),
+
+  errado:
+    o(12, 12, 9.5, 'co') +
+    s(lua, 0.15) +
+    r('M8.4 8.4l7.2 7.2M15.6 8.4l-7.2 7.2', 'br', 2.4),
+
+  dica:
+    f('M12 2a7.2 7.2 0 0 1 4.2 13v2.5H7.8V15A7.2 7.2 0 0 1 12 2z', 'am') +
+    s('M16.9 5.2c2.2 3.6 1.4 7.3-.9 9.5v2.2h-3.6c2.7-2.7 5-7.2 4.5-11.7z', 0.14) +
+    f('M8.5 17.5h7v2.3a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2z', 'cz', 1.25) +
+    r('M9.4 19.6h5.2', 'k', 1) +
+    b('M7.8 9.2A4.4 4.4 0 0 1 10.2 5.6'),
+
+  som:
+    '<g transform="translate(-.4 .4) scale(.96)">' +
+    dois('M16.6 8.8a4.6 4.6 0 0 1 0 6.4M19.3 6a8.6 8.6 0 0 1 0 12', 'am', 1.45, 2) +
+    f('M2.6 8.8h4.2l5.8-4.8v16l-5.8-4.8H2.6a.8.8 0 0 1-.8-.8V9.6a.8.8 0 0 1 .8-.8z', 'ci') +
+    s('M12.6 9v11l-5.8-4.8H4.2C7.8 14.6 11 12.6 12.6 9z', 0.14) +
+    b('M4 11h2.8l2.8-2.3') +
+    '</g>',
+
+  cuidado:
+    f('M10.4 3.4a1.8 1.8 0 0 1 3.2 0l8.2 14.8A1.8 1.8 0 0 1 20.2 21H3.8a1.8 1.8 0 0 1-1.6-2.8z', 'la') +
+    s('M13.6 3.4l8.2 14.8A1.8 1.8 0 0 1 20.2 21h-8.4c4.6-2.8 4.6-10.2 1.8-17.6z', 0.13) +
+    r('M12 9.2v4.6', 'br', 2.2) +
+    `<circle cx="12" cy="17.2" r="1.2" fill="${C.br}"/>` +
+    b('M9.2 7.6L5.8 13.8', 1.05, 0.55),
+
+  escudo:
+    f('M12 2l8 2.8v6.6c0 5.3-3.3 8.6-8 10.6-4.7-2-8-5.3-8-10.6V4.8z', 'ci') +
+    s('M12 2l8 2.8v6.6c0 5.3-3.3 8.6-8 10.6z', 0.14) +
+    r('M8.5 11.6l2.6 2.6 4.4-4.8', 'br', 2.2) +
+    b('M6.3 6.8l2.8-1'),
+
+  medalha:
+    f('M7.8 12.8L4.8 21.8l3.8-1.2 2.4 1.4 1-4.5 1 4.5 2.4-1.4 3.8 1.2-3-9z', 'ro', 1.25) +
+    o(12, 9.2, 7.2, 'am') +
+    s('M19.2 9.2a7.2 7.2 0 0 1-12.4 5c6.2.7 10-4.2 9.8-10.6a7.2 7.2 0 0 1 2.6 5.6z', 0.14) +
+    `<path d="M${estrelaPath(12, 9.2, 4.1, 1.9)}Z" fill="${C.br}"/>` +
+    b('M7.2 7.2a5.2 5.2 0 0 1 2.2-2.2', 1.05),
+
+  alvo:
+    o(12, 12, 9.5, 'br') +
+    o(12, 12, 6.2, 'co', 1.25) +
+    o(12, 12, 3.1, 'am', 1.15) +
+    `<circle cx="12" cy="12" r="1.1" fill="${C.br}"/>` +
+    s(lua, 0.1),
+
+  refazer:
+    dois('M18.8 12a6.8 6.8 0 1 1-2.5-5.3', 'ci', 2.1, 2.2) +
+    f('M14 2.4l6.2 3.8-5.8 3.6z', 'ci', 1.25),
+
+  lapis:
+    f('M3 21l1.5-5.8L15.6 4.1a2.6 2.6 0 0 1 3.7 0l.6.6a2.6 2.6 0 0 1 0 3.7L8.8 19.5z', 'am') +
+    s('M17.2 9.8L19.8 12.4 8.8 19.5 6.2 16.9z', 0.13) +
+    f('M14.2 5.5l1.4-1.4a2.6 2.6 0 0 1 3.7 0l.6.6a2.6 2.6 0 0 1 0 3.7l-1.4 1.4z', 'co', 1.25) +
+    f('M3 21l1.5-5.8 4.3 4.3z', 'br', 1.2) +
+    f('M3 21l.8-2.9 2.1 2.1z', 'k', 1) +
+    b('M7.8 13.6l5.4-5.4', 1.15),
+
+  engrenagem:
+    f(engrenagemPath(12, 12, 9.5, 6.8, 8), 'cz', 1.35) +
+    s('M17.5 14.5a6.5 6.5 0 0 1-9 5c5.5-.5 8.5-4.5 9-9.5z', 0.12) +
+    o(12, 12, 3.6, 'ro', 1.3) +
+    o(12, 12, 1.5, 'br', 0),
+
+  livro:
+    f('M12 5.4C9.2 3.6 5.8 3.2 2.4 4.4v14.2c3.4-1.2 6.8-.8 9.6 1 2.8-1.8 6.2-2.2 9.6-1V4.4c-3.4-1.2-6.8-.8-9.6 1z', 'br') +
+    `<path d="M12 5.4C9.2 3.6 6 3.3 3.1 4.6v12.8c3.1-.7 6.3-.4 8.9 1.4z" fill="${C.ci}" fill-opacity=".85"/>` +
+    r('M12 5.4v14.2', 'k', 1.15) +
+    r('M14.8 9.4c1.3-.5 2.7-.7 4-.6M14.8 12.8c1.3-.5 2.7-.7 4-.6', 'cz', 1.25) +
+    f('M15 3.6h3v5.8l-1.5-1.3-1.5 1.3z', 'co', 1)
 };
 
 export const ICONES_CEU = Object.fromEntries(Object.entries(DESENHOS).map(([nome, corpo]) =>

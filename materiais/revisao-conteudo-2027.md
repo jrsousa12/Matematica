@@ -161,37 +161,37 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Para resolver uma expressão numérica sem errar, precisamos respeitar a hierarquia das operações, e não simplesmente fazer as contas da esquerda para a direita.
+Numa expressão numérica, nem sempre fazemos as contas da esquerda para a direita. Existe uma ordem combinada para as operações, e é ela que garante que todos cheguem ao mesmo resultado.
 
-Primeiro resolvemos o que está dentro dos parênteses ( ), depois colchetes [ ] e chaves { }. Dentro de cada sinal de associação, fazemos primeiro multiplicações e divisões (na ordem em que aparecem) e por último adições e subtrações. [figura: tabela]
+Resolva primeiro os parênteses ( ), depois os colchetes [ ] e as chaves { }. Em cada parte, faça antes as multiplicações e divisões, na ordem em que aparecem, e depois as adições e subtrações, também na ordem. [figura: tabela]
 
-Um erro muito comum é somar antes de multiplicar: em 2 + 3 × 4, primeiro calculamos 3 × 4 = 12 e só depois somamos 2, chegando a 14. [figura: resolucao]
+Um erro comum é somar antes de multiplicar. Em 2 + 3 × 4, a multiplicação vem primeiro: 3 × 4 = 12. Só depois somamos o 2: 2 + 12 = 14. [figura: resolucao]
 
 **Exemplo 1 — Prioridade da multiplicação**
 
 Calcule 20 − 3 × 4 + 2.
 
-- Passo 1: Fazemos primeiro a multiplicação 3 × 4 = 12.
-- Passo 2: A expressão fica 20 − 12 + 2.
-- Passo 3: Resolvemos da esquerda para a direita: 20 − 12 = 8, e 8 + 2 = 10.
+- Comece pela multiplicação: 3 × 4 = 12.
+- Agora reescreva a expressão: 20 − 12 + 2.
+- Só restam subtração e adição, então siga da esquerda para a direita: 20 − 12 = 8 e 8 + 2 = 10.
 - Resposta: 10.
 
 **Exemplo 2 — Uso de parênteses**
 
 Calcule (15 − 7) × 3 − 10 ÷ 2.
 
-- Passo 1: Resolvemos os parênteses: 15 − 7 = 8.
-- Passo 2: Fazemos a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.
-- Passo 3: Subtraímos: 24 − 5 = 19.
+- Comece pelos parênteses: 15 − 7 = 8. A expressão fica 8 × 3 − 10 ÷ 2.
+- Agora faça a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.
+- Por fim, subtraia: 24 − 5 = 19.
 - Resposta: 19.
 
 **Exemplo 3 — Problema contextualizado (SAEB)**
 
 Em um jogo, cada resposta errada vale −4 pontos. Rafael errou 5 respostas. Depois, uma penalidade de −18 pontos foi dividida igualmente entre 3 jogadores. Qual é a pontuação de Rafael, somando seus erros e a parte dele na penalidade?
 
-- Passo 1: Multiplicação dos erros: 5 × (−4) = −20.
-- Passo 2: Divisão da penalidade: (−18) ÷ 3 = −6.
-- Passo 3: Somamos os dois resultados: −20 + (−6) = −26.
+- Comece pelos erros de Rafael: 5 × (−4) = −20.
+- Agora calcule a parte dele na penalidade: (−18) ÷ 3 = −6.
+- Por fim, some os dois resultados: −20 + (−6) = −26.
 - Resposta: −26 pontos.
 
 Obs.: ____________________
@@ -200,35 +200,35 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Quando duas frações têm o mesmo denominador, somar ou subtrair é simples: mantemos o denominador e operamos apenas os numeradores. [figura: fracao_barra]
+Quando duas frações têm o mesmo denominador, as partes são do mesmo tamanho. Então mantenha o denominador e some ou subtraia só os numeradores. Na figura, 2 sétimos mais 3 sétimos são 5 sétimos. [figura: fracao_barra]
 
-Quando os denominadores são diferentes, NÃO podemos somar cima com cima e baixo com baixo. Primeiro precisamos encontrar frações equivalentes com o mesmo denominador (usando o MMC ou multiplicando os denominadores). [figura: lado_a_lado]
+Com denominadores diferentes, as partes têm tamanhos diferentes. Antes de somar ou subtrair, escreva frações equivalentes com o mesmo denominador. Para isso, use o MMC dos denominadores ou o produto deles. [figura: lado_a_lado]
 
-Sempre que possível, simplifique o resultado final até obter uma fração irredutível.
+No fim, veja se dá para simplificar o resultado: divida o numerador e o denominador pelo mesmo número até chegar a uma fração irredutível.
 
 **Exemplo 1 — Denominadores iguais**
 
 Calcule (3/8) + (1/8).
 
-- Passo 1: Como os denominadores são iguais a 8, repetimos o 8 embaixo e somamos os numeradores: (3 + 1/8) = (4/8).
-- Passo 2: Simplificamos (4/8) dividindo cima e baixo por 4: (1/2).
+- Os denominadores são iguais, então mantenha o 8 e some os numeradores: (3 + 1/8) = (4/8).
+- Agora simplifique, dividindo o numerador e o denominador por 4: (4/8) = (1/2).
 - Resposta: (1/2).
 
 **Exemplo 2 — Denominadores diferentes**
 
 Calcule (2/3) + (1/4).
 
-- Passo 1: O MMC entre 3 e 4 é 12. Transformamos as frações: (2/3) = (8/12) e (1/4) = (3/12).
-- Passo 2: Agora somamos os numeradores: (8/12) + (3/12) = (11/12).
+- Comece igualando os denominadores. O MMC de 3 e 4 é 12: (2/3) = (8/12) e (1/4) = (3/12).
+- Agora mantenha o 12 e some os numeradores: (8/12) + (3/12) = (11/12).
 - Resposta: (11/12).
 
 **Exemplo 3 — Problema contextualizado (SAEB)**
 
 Carlos gastou (1/3) do seu salário com aluguel e (1/6) com alimentação. Que fração do salário ele gastou ao todo?
 
-- Passo 1: Somamos os gastos: (1/3) + (1/6).
-- Passo 2: Como 6 é múltiplo de 3, trocamos (1/3) por (2/6). Assim, (2/6) + (1/6) = (3/6).
-- Passo 3: Simplificando (3/6) por 3, obtemos (1/2).
+- “Ao todo” pede para juntar os dois gastos: (1/3) + (1/6).
+- Iguale os denominadores. Como 6 é múltiplo de 3, troque (1/3) por (2/6): (2/6) + (1/6) = (3/6).
+- Por fim, simplifique, dividindo o numerador e o denominador por 3: (3/6) = (1/2).
 - Resposta: (1/2) (metade do salário).
 
 Obs.: ____________________
@@ -237,34 +237,34 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Na multiplicação de frações, não precisamos tirar MMC: multiplicamos numerador com numerador e denominador com denominador.
+Na multiplicação de frações, os denominadores não precisam ser iguais, então não é preciso usar o MMC. Multiplique numerador por numerador e denominador por denominador.
 
-Para calcular uma fração de uma quantidade (como (2/5) de 30), basta multiplicar a fração pelo número: dividimos pelo de baixo e multiplicamos pelo de cima. [figura: fracao_barra]
+Para calcular uma fração de uma quantidade, divida a quantidade pelo denominador e multiplique o resultado pelo numerador. Na figura, (2/5) de 30: 30 ÷ 5 = 6 e 6 × 2 = 12. [figura: fracao_barra]
 
-Na divisão de frações, mantemos a primeira fração como está e multiplicamos pelo inverso da segunda fração (trocando numerador e denominador de lugar).
+Na divisão de frações, mantenha a primeira fração e multiplique pelo inverso da segunda. Para achar o inverso, troque o numerador e o denominador de lugar.
 
 **Exemplo 1 — Multiplicação de frações**
 
 Calcule ((2/5)) × ((3/4)).
 
-- Passo 1: Multiplicamos os numeradores (2 × 3 = 6) e os denominadores (5 × 4 = 20), formando (6/20).
-- Passo 2: Simplificamos (6/20) por 2, chegando a (3/10).
+- Multiplique os numeradores, 2 × 3 = 6, e os denominadores, 5 × 4 = 20. O resultado é (6/20).
+- Agora simplifique, dividindo o numerador e o denominador por 2: (6/20) = (3/10).
 - Resposta: (3/10).
 
 **Exemplo 2 — Divisão de frações**
 
 Calcule ((3/5)) ÷ ((2/3)).
 
-- Passo 1: Mantemos a primeira fração ((3/5)) e invertemos a segunda ((2/3) vira (3/2)).
-- Passo 2: Multiplicamos: ((3/5)) × ((3/2)) = (9/10).
+- Mantenha a primeira fração, (3/5), e troque a segunda pelo inverso: (2/3) vira (3/2).
+- Agora multiplique: (3/5) × (3/2) = (9/10).
 - Resposta: (9/10).
 
 **Exemplo 3 — Fração de quantidade (SAEB)**
 
 Em uma sala com 36 alunos, (3/4) vão participar da feira de ciências. Quantos alunos vão participar?
 
-- Passo 1: Calculamos (3/4) de 36: primeiro dividimos 36 por 4, que dá 9.
-- Passo 2: Depois multiplicamos 9 por 3, que dá 27.
+- Comece por uma parte: (1/4) de 36 é 36 ÷ 4 = 9 alunos.
+- Como são (3/4), multiplique por 3: 9 × 3 = 27.
 - Resposta: 27 alunos.
 
 Obs.: ____________________
@@ -273,34 +273,34 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Na adição e na subtração de números decimais, a regra de ouro é alinhar vírgula embaixo de vírgula. Se faltar alguma casa decimal, completamos com zeros à direita. [figura: tabela]
+Para somar ou subtrair decimais, alinhe vírgula embaixo de vírgula. Se um número tiver menos casas decimais, complete com zeros à direita: 12,5 vira 12,50, e o valor não muda. [figura: tabela]
 
-Na multiplicação de decimais, fazemos a conta normalmente ignorando as vírgulas. No final, contamos o total de casas decimais dos dois fatores e colocamos a vírgula no resultado.
+Para multiplicar decimais, faça a conta como se não houvesse vírgulas. Depois some as casas decimais dos dois fatores: esse é o número de casas decimais do resultado.
 
-Para multiplicar por 10, 100 ou 1.000, deslocamos a vírgula para a direita 1, 2 ou 3 casas. Para dividir por 10, 100 ou 1.000, deslocamos a vírgula para a esquerda. [figura: tabela]
+Para multiplicar por 10, 100 ou 1.000, desloque a vírgula 1, 2 ou 3 casas para a direita. Para dividir, desloque a vírgula para a esquerda, o mesmo número de casas. [figura: tabela]
 
 **Exemplo 1 — Adição e subtração com vírgula**
 
 Calcule 12,5 − 4,75.
 
-- Passo 1: Igualamos as casas decimais escrevendo 12,50 − 4,75 com vírgula sob vírgula.
-- Passo 2: Subtraímos normalmente: 12,50 − 4,75 = 7,75.
+- Comece igualando as casas decimais e alinhando as vírgulas: 12,50 − 4,75.
+- Agora subtraia como se fossem números inteiros, 1250 − 475 = 775, e recoloque a vírgula, com 2 casas decimais: 7,75.
 - Resposta: 7,75.
 
 **Exemplo 2 — Multiplicação de decimais**
 
 Calcule 2,4 × 1,5.
 
-- Passo 1: Multiplicamos sem vírgula: 24 × 15 = 360.
-- Passo 2: Como 2,4 tem 1 casa decimal e 1,5 tem 1 casa decimal, o resultado terá 2 casas decimais: 3,60 (ou 3,6).
+- Comece multiplicando sem as vírgulas: 24 × 15 = 360.
+- Agora conte as casas decimais: 1 do 2,4 e 1 do 1,5 são 2 casas. O resultado é 3,60, que é igual a 3,6.
 - Resposta: 3,6.
 
 **Exemplo 3 — Compras e troco (SAEB)**
 
 Fernanda comprou 3 cadernos que custavam R$ 8,40 cada e pagou com uma nota de R$ 50,00. Quanto recebeu de troco?
 
-- Passo 1: Multiplicamos 3 × 8,40 = 25,20 reais gastos.
-- Passo 2: Subtraímos do valor pago: 50,00 − 25,20 = 24,80.
+- Primeiro descubra quanto Fernanda gastou: 3 × 8,40 = 25,20 reais.
+- Agora tire o gasto do valor que ela entregou: 50,00 − 25,20 = 24,80.
 - Resposta: R$ 24,80.
 
 Obs.: ____________________
