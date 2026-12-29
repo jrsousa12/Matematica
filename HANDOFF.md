@@ -47,7 +47,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 8 | Cartas mais lentas (opção A: a coleção dura o ano) | ✅ app 2.54.0 (`teste`) |
 | 9 | Aviso de privacidade com o banco de dados | ✅ app 2.54.0 (`teste`) |
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
-| 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
+| 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular (textos revisados com o Gemini em 28/12) |
 
 **Feito (app 3.2.0 e painel 1.22.0, 29/12/2026, no `main`): revisão dos textos com o Gemini aplicada.** 7 fichas revisadas pelo professor (`materiais/revisoes/revisao-gemini-2026-12-28.md`): 12 das 13 correções entraram (a do enunciado de 9A1.1_q010 não precisa, o app já mostra as frações em pé). Notas opcionais não aplicadas. Com isso, "Ver passo a passo" (10 questões da 9N1.5 e da 9A1.1) e "Explicar" (8 atividades do 1º bimestre) aparecem para os alunos. A correção só volta pela nuvem depois que o Firebase for ligado, em fevereiro; até lá, vale a exportação e a aula.
 
@@ -64,6 +64,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 **Feito (app 3.3.4 e painel 1.22.4, 29/12/2026, no `teste`): 46 figuras trocadas e curiosidades de 22 para 60.** O professor aprovou as 46 trocas do 4º bimestre (nenhuma figura do pacote mostra mais a resposta) e as curiosidades `c23` a `c60` (`c54` na versão corrigida por ele; em `c47` saiu a palavra "regular", porque todo pentágono tem 5 diagonais; `c26` foi para a 9N1.6 e `c39` para o 3º bimestre, onde estão a raiz e os sólidos). Os três ajustes (`c26`, `c39` e `c47`) foram confirmados por ele em 29/12/2026. **Próximo passo:** o professor olhar a 3.3.5 no app de teste e pedir a passagem ao `main`.
 
 **Feito (app 3.3.5 e painel 1.22.5, 29/12/2026, no `teste`): lições 9N1.1 e 9N1.2 com os textos revisados pelo professor** (5 trechos encurtados para caber no limite de palavras, aprovados por ele). Números, respostas e figuras não mudaram.
+
+**Esperando o professor (29/12/2026): amostra da revisão das lições feita aqui, a pedido dele** (9N1.4, 2 lições, 53 trechos). Antes e depois: `materiais/lotes/revisao-licoes-9N1.4.md`; rascunho em `conteudo-2027/rascunho/licao-9N1.4.json`. Aprovada: mover para `conteudo-2027/licoes/9N1.4.json`, `publicar-conteudo`, subir as versões, testar e publicar no `teste`; depois, seguir com as outras lições do 1º bimestre no mesmo padrão.
 
 **Feito (app 3.3.3 e painel 1.22.3, 29/12/2026, no `teste`): revisão do 4º bimestre (14 habilidades).** Textos aplicados e 259 retornos sem o começo "… não confere:"; nenhum gabarito mudou. Duas linhas não se aplicam, porque o enunciado no banco já era outro (`9G2.1_q060` e `9A2.4_q061`). **31 figuras deixaram de mostrar a resposta** (marcador retirado, "?" no lugar do valor ou coluna trocada) e continuam na questão. As outras 46, que a revisão mandava remover, foram trocadas na 3.3.4.
 
