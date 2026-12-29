@@ -1,6 +1,6 @@
 # O que você pode fazer agora (28/12/2026)
 
-App dos alunos: 3.1.0. App de teste: 3.2.0, com os textos revisados, o passo a passo e as atividades abertas. Nada daqui é urgente: a turma começa em 2027.
+App dos alunos e app de teste: 3.2.0, com os textos revisados, o passo a passo e as atividades abertas. Nada daqui é urgente: a turma começa em 2027.
 Marque o que fizer e conte o resultado ao Claude.
 
 ## 1. Revisões com o Gemini
@@ -14,7 +14,7 @@ As 7 fichas de passo a passo, atividades abertas, laboratórios e jogos já fora
 ## 2. Testes no celular (app principal)
 
 - [ ] Medalhas novas das conquistas (Perfil > Conquistas)
-- [ ] App de teste: "Ver passo a passo" numa questão da 9N1.5 e uma atividade em "Explicar"; dizer se passam ao principal
+- [ ] "Ver passo a passo" numa questão da 9N1.5 e uma atividade em "Explicar"
 - [ ] Contorno fino nos botões e nos desenhos dos ícones, claro e escuro
 - [ ] Cartas, Álbum, Configurações e ícones pequenos
 - [ ] Extras, Glossário, Tabelas, Simulado e uma habilidade (símbolos em `materiais/glossario-simbolos.md`)

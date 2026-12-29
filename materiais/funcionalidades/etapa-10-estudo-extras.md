@@ -12,7 +12,7 @@ Modelo geral: **Sonnet**; animações (F10.2) pedem **Opus** no plano.
 
 ### F10.2 Animações de resolução passo a passo
 
-**Situação:** ✅ código no `teste` em 28/12/2026 (app 2.66.0); piloto revisado e no `teste` na 3.2.0; faltam as outras questões (`materiais/plano-ideias-futuras.md`).
+**Situação:** ✅ código no `teste` em 28/12/2026 (app 2.66.0); piloto revisado e no `main` na 3.2.0; faltam as outras questões (`materiais/plano-ideias-futuras.md`).
 - **O que é:** a explicação vira uma animação com legendas, pausar e ver de novo.
 - **Onde ver:** FIS `figuras-anim*.js`, `app-animacao.js`; 8A `extras.js` (ciclos animados).
 - **No 9º ano:** sobre o motor de figuras (já tem `--animado` em `figura.mjs ver`).
