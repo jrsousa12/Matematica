@@ -16,6 +16,10 @@ export function ajustesManuais(questoes, hab, manuais) {
   return { ajustes: lista.filter((q) => manuais[q.id]).map((q) => ({ id: q.id, ...manuais[q.id] })), sem: lista.filter((q) => !manuais[q.id]).map((q) => q.id) };
 }
 
+// Troca de figura (a de hoje mostra a resposta): { id: figura } vira ajustes; o enunciado não muda.
+export const trocasManuais = (questoes, trocas) => ({ sem: [],
+  ajustes: questoes.filter((q) => q.ativa && trocas[q.id]).map((q) => ({ id: q.id, figura: trocas[q.id] })) });
+
 // Figuras prontas para as listas escritas à mão.
 export const tab = (titulo, cabecalho, linhas, descricao) => ({ molde: 'tabela', dados: { titulo, cabecalho, linhas }, descricao });
 export const reta = (inicio, fim, passo, pontos, descricao, extra = {}) => ({ molde: 'reta_numerica',
@@ -24,3 +28,14 @@ export const barra = (pintadas, partes, descricao) => ({ molde: 'fracao_barra', 
 // Duas barras, uma embaixo da outra: cada uma é [rótulo, partes pintadas, partes].
 export const barras = ([r1, p1, n1], [r2, p2, n2], descricao) => ({ molde: 'lado_a_lado', dados: { empilhado: true, rotuloEsquerda: r1, rotuloDireita: r2,
   esquerda: { molde: 'fracao_barra', dados: { partes: n1, pintadas: p1 } }, direita: { molde: 'fracao_barra', dados: { partes: n2, pintadas: p2 } } }, descricao });
+// Coluna de valores a preencher pelo aluno: cada linha termina com "?".
+export const paraPreencher = (titulo, cabecalho, linhas, descricao) => tab(titulo, cabecalho, linhas.map((l) => [...l, ...Array(cabecalho.length - l.length).fill('?')]), descricao);
+// Triângulo só com rótulos: "lados" é o desenho [AB, BC, CA] e não precisa ser a medida pedida.
+export const triangulo = (lados, rotulosLados, descricao) => ({ molde: 'triangulo', dados: { lados, nomes: [], rotulosLados }, descricao });
+// Ripas em escala na malha, uma embaixo da outra, todas começando na mesma linha: [comprimento, rótulo].
+export const ripas = (lista, descricao) => { const linhas = lista.length * 2 + 1;
+  return { molde: 'malha_quadriculada', dados: { colunas: Math.max(...lista.map(([n]) => n)) + 2, linhas,
+    figuras: lista.map(([n, rotulo], i) => { const y = linhas - 2 - i * 2; return { pontos: [[1, y], [1 + n, y], [1 + n, y + 1], [1, y + 1]], rotulo }; }) }, descricao }; };
+// Quadrado com a área escrita dentro e o lado embaixo ("u" = unidade qualquer, nas equações sem medida).
+export const quadrado = (medida, lado, descricao, unidade = 'u') => ({ molde: 'raizes', dados: { itens: [{ tipo: 'quadrado', medida, unidade, lado }] }, descricao });
+export const balanca = (esquerda, direita, descricao) => ({ molde: 'balanca', dados: { esquerda, direita }, descricao });

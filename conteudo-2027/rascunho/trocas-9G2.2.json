@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "9G2.2_q051",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um marceneiro tem três ripas de madeira e quer montar uma moldura triangular sem cortá-las. Qual trio de medidas <strong>permite</strong> fechar o triângulo?",
+    "alternativas": [
+      "3, 4 e 5",
+      "1, 2 e 5",
+      "2, 2 e 5",
+      "1, 3 e 4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3 + 4 = 7 > 5.",
+    "explicacao_erro": "A soma dos dois menores lados deve ser maior que o maior lado.",
+    "explicacao_alternativas": {
+      "B": "1 + 2 = 3 < 5.",
+      "C": "2 + 2 = 4 < 5.",
+      "D": "1 + 3 = 4 (não é estritamente maior)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Teste das ripas",
+        "cabecalho": [
+          "Trio",
+          "Maior",
+          "Soma das outras"
+        ],
+        "linhas": [
+          [
+            "3, 4 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "1, 2 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "2, 2 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "1, 3 e 4",
+            "4",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela para preencher: a soma das duas menores ripas de cada trio."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q057",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual trio <strong>NÃO</strong> forma um triângulo?",
+    "alternativas": [
+      "5, 5 e 5",
+      "6, 8 e 10",
+      "2, 4 e 7",
+      "4, 5 e 6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! 2 + 4 = 6 < 7.",
+    "explicacao_erro": "A resposta correta é 2, 4 e 7. 2 + 4 = 6 < 7.",
+    "explicacao_alternativas": {
+      "A": "5 + 5 > 5.",
+      "B": "6 + 8 > 10.",
+      "D": "4 + 5 > 6."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Teste dos trios",
+        "cabecalho": [
+          "Trio",
+          "Maior",
+          "Soma dos outros"
+        ],
+        "linhas": [
+          [
+            "5, 5 e 5",
+            "?",
+            "?"
+          ],
+          [
+            "6, 8 e 10",
+            "?",
+            "?"
+          ],
+          [
+            "2, 4 e 7",
+            "?",
+            "?"
+          ],
+          [
+            "4, 5 e 6",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela para preencher: o maior lado de cada trio e a soma dos outros dois."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q060",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O conjunto <strong>7, 7 e 10</strong> forma um triângulo?",
+    "alternativas": [
+      "Sim, retângulo",
+      "Sim, equilátero",
+      "Não forma",
+      "Sim, isósceles"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 7 + 7 > 10 e dois lados são iguais.",
+    "explicacao_erro": "Verifique a desigualdade triangular.",
+    "explicacao_alternativas": {
+      "B": "10 ≠ 7.",
+      "C": "7 + 7 = 14 > 10.",
+      "A": "49 + 49 ≠ 100."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 12,
+        "linhas": 7,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "10"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "7"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "7"
+          }
+        ]
+      },
+      "descricao": "Três ripas em escala na malha: 10, 7 e 7 quadradinhos."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q062",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um triângulo tem lados <strong>2, 5 e x</strong>, qual é o <strong>maior</strong> valor inteiro possível para <strong>x</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Com x = 7, 2 + 5 = 7 não fecha."
+      }
+    ],
+    "explicacao_acerto": "Certo! x < 2 + 5 = 7 → maior inteiro é 6.",
+    "explicacao_erro": "A resposta correta é 6 (x < 2 + 5 = 7 → maior inteiro é 6).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          5,
+          4,
+          2
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "5",
+          "x",
+          "2"
+        ]
+      },
+      "descricao": "Triângulo de lados 2, 5 e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q063",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "É possível formar um triângulo com lados <strong>10, 4 e 4</strong>?",
+    "alternativas": [
+      "Não",
+      "Sim",
+      "Apenas se for retângulo",
+      "Apenas se for equilátero"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! 4 + 4 = 8 < 10, não alcançam um ao outro.",
+    "explicacao_erro": "A resposta correta é Não. 4 + 4 = 8 < 10, não alcançam um ao outro.",
+    "explicacao_alternativas": {
+      "B": "4 + 4 = 8 < 10.",
+      "C": "Não fecha.",
+      "D": "Lados são diferentes."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 12,
+        "linhas": 7,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "10"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "4"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "4"
+          }
+        ]
+      },
+      "descricao": "Três ripas em escala na malha: 10, 4 e 4 quadradinhos."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q068",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com lados <strong>5, 5 e x</strong> (inteiro), qual é o <strong>maior</strong> valor possível para <strong>x</strong>?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "10 = 5 + 5 não fecha triângulo."
+      }
+    ],
+    "explicacao_acerto": "Correto! x < 10 → maior inteiro é 9.",
+    "explicacao_erro": "A resposta correta é 9 (x < 10 → maior inteiro é 9).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          5,
+          5,
+          6
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "5",
+          "5",
+          "x"
+        ]
+      },
+      "descricao": "Triângulo de lados 5, 5 e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q071",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois lados de um triângulo medem <strong>5 cm e 9 cm</strong>. Qual intervalo contém todas as medidas possíveis do terceiro lado <strong>x</strong>?",
+    "alternativas": [
+      "4 ≤ x ≤ 14",
+      "5 < x < 9",
+      "0 < x < 14",
+      "4 < x < 14"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Perfeito! |9 − 5| < x < 9 + 5 → 4 < x < 14.",
+    "explicacao_erro": "A resposta correta é 4 < x < 14. |9 − 5| < x < 9 + 5 → 4 < x < 14.",
+    "explicacao_alternativas": {
+      "B": "x pode ser maior que 9 (ex.: 10).",
+      "C": "x precisa ser maior que 9 − 5 = 4.",
+      "A": "A desigualdade é estrita (<), não ≤."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          9,
+          5,
+          7
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "9",
+          "5",
+          "x"
+        ]
+      },
+      "descricao": "Triângulo de lados 9 cm, 5 cm e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q072",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos valores <strong>inteiros</strong> pode assumir o terceiro lado <strong>x</strong> de um triângulo com outros dois lados medindo <strong>4 e 7</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "O intervalo é aberto: 4, 5, 6, 7, 8, 9, 10 (7 valores)."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3 < x < 11 → x ∈ {4, 5, 6, 7, 8, 9, 10}: 7 valores.",
+    "explicacao_erro": "Conte os inteiros entre 3 e 11 (excluindo extremos).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 1,
+        "fim": 13,
+        "passo": 1
+      },
+      "descricao": "Reta numérica de 1 a 13, de 1 em 1, sem nenhum ponto marcado."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q073",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se os lados de um triângulo são <strong>x, 6 e 10</strong>, qual dos valores abaixo <strong>não</strong> pode ser x?",
+    "alternativas": [
+      "17",
+      "8",
+      "15",
+      "5"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! Com x = 17, 6 + 10 = 16 < 17.",
+    "explicacao_erro": "O intervalo válido é 4 < x < 16.",
+    "explicacao_alternativas": {
+      "D": "Com x = 5, temos 5 + 6 = 11 > 10 (forma triângulo).",
+      "B": "Com x = 8, temos 6 + 8 = 14 > 10 (forma triângulo).",
+      "C": "Com x = 15, temos 6 + 10 = 16 > 15 (forma triângulo)."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          9,
+          6
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "10",
+          "x",
+          "6"
+        ]
+      },
+      "descricao": "Triângulo de lados 6, 10 e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q074",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles, dois lados medem <strong>3 cm e 7 cm</strong>. Qual deve ser o <strong>perímetro</strong> desse triângulo?",
+    "resposta": "17",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "3, 3 e 7 não formam triângulo (3 + 3 = 6 < 7)."
+      }
+    ],
+    "explicacao_acerto": "Certo! Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm.",
+    "explicacao_erro": "A resposta correta é 17 (Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Possibilidades",
+        "cabecalho": [
+          "Lados (cm)",
+          "Forma triângulo?",
+          "Perímetro"
+        ],
+        "linhas": [
+          [
+            "3, 3 e 7",
+            "?",
+            "?"
+          ],
+          [
+            "3, 7 e 7",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela para preencher: os trios 3, 3 e 7 e 3, 7 e 7; faltam dizer se formam triângulo e o perímetro."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q076",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem dois lados medindo <strong>6 cm e 10 cm</strong>. Qual é o <strong>maior perímetro inteiro</strong> possível para esse triângulo?",
+    "resposta": "31",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "Com lado 16, não fecha triângulo."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Maior x inteiro = 15 → perímetro = 6 + 10 + 15 = 31 cm.",
+    "explicacao_erro": "Ache o maior x < 16 e some os três lados.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          6,
+          7
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "10",
+          "6",
+          "x"
+        ]
+      },
+      "descricao": "Triângulo de lados 6 cm, 10 cm e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q077",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o <strong>menor perímetro inteiro</strong> possível de um triângulo cujos dois lados medem <strong>5 e 8</strong>?",
+    "alternativas": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! Menor x inteiro = 4 → perímetro = 5 + 8 + 4 = 17.",
+    "explicacao_erro": "x > 8 − 5 = 3 → mínimo inteiro é 4.",
+    "explicacao_alternativas": {
+      "A": "Se x = 3, 5 + 3 = 8 não fecha.",
+      "C": "x = 4 já fecha.",
+      "D": "Não é o menor."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          8,
+          6,
+          5
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "8",
+          "x",
+          "5"
+        ]
+      },
+      "descricao": "Triângulo de lados 5, 8 e x. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q078",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles de lados <strong>2 e 6</strong>, quanto mede obrigatoriamente o terceiro lado?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "2, 2 e 6 não fecham triângulo."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.",
+    "explicacao_erro": "A resposta correta é 6. 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 8,
+        "linhas": 5,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "6"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "2"
+          }
+        ]
+      },
+      "descricao": "Duas ripas em escala na malha: 6 e 2 quadradinhos."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q079",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um arame de <strong>12 cm</strong> será dobrado para formar um triângulo de lados inteiros. Qual trio abaixo funciona?",
+    "alternativas": [
+      "1, 5 e 6",
+      "2, 4 e 6",
+      "3, 4 e 5",
+      "2, 2 e 8"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 3 + 4 + 5 = 12 e 3 + 4 > 5.",
+    "explicacao_erro": "Confira soma = 12 e desigualdade triangular.",
+    "explicacao_alternativas": {
+      "A": "1 + 5 = 6.",
+      "B": "2 + 4 = 6.",
+      "D": "2 + 2 = 4 < 8."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 14,
+        "linhas": 3,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "12 cm"
+          }
+        ]
+      },
+      "descricao": "Um arame de 12 cm, em escala na malha: 12 quadradinhos."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q080",
+    "habilidade": "9G2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, nenhum lado pode medir metade ou mais do perímetro.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Pois se um lado ≥ P/2, os outros dois somam ≤ P/2.",
+    "explicacao_erro": "Ex.: com P = 12, lado deve ser < 6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Três exemplos",
+        "cabecalho": [
+          "Lados",
+          "Perímetro",
+          "Forma triângulo?"
+        ],
+        "linhas": [
+          [
+            "5, 4 e 3",
+            "12",
+            "?"
+          ],
+          [
+            "6, 4 e 2",
+            "12",
+            "?"
+          ],
+          [
+            "7, 3 e 2",
+            "12",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela para preencher: três trios de perímetro 12 (5, 4 e 3; 6, 4 e 2; 7, 3 e 2); falta dizer quais formam triângulo."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q081",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos valores inteiros existem para o lado <strong>x</strong> de um triângulo de lados <strong>x, 2x e 12</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "O intervalo válido é 4 < x < 12 → 5, 6, 7, 8, 9, 10, 11 (7 valores)."
+      }
+    ],
+    "explicacao_acerto": "Excelente! x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores).",
+    "explicacao_erro": "A resposta correta é 7 (x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores)).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          14,
+          12,
+          7
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "2x",
+          "12",
+          "x"
+        ]
+      },
+      "descricao": "Triângulo de lados x, 2x e 12. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q083",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos triângulos <strong>não congruentes</strong> de lados inteiros têm perímetro igual a <strong>7</strong>?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Apenas (3, 3, 1) e (3, 2, 2) fecham; (5, 1, 1) e (4, 2, 1) não fecham."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Lado máximo < 3,5 → trios válidos: (3, 3, 1) e (3, 2, 2).",
+    "explicacao_erro": "Liste todos os trios com soma 7 e maior lado ≤ 3.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 9,
+        "linhas": 3,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "7"
+          }
+        ]
+      },
+      "descricao": "Uma tira de 7 quadradinhos, em escala na malha: o perímetro."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q084",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com segmentos de medidas <strong>2, 4, 6 e 9</strong>, quantos triângulos distintos é possível formar escolhendo 3 deles?",
+    "alternativas": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! Apenas (4, 6, 9) satisfaz 4 + 6 > 9.",
+    "explicacao_erro": "A resposta correta é 1 (Apenas (4, 6, 9) satisfaz 4 + 6 > 9).",
+    "explicacao_alternativas": {
+      "B": "O trio (4, 6, 9) fecha pois 4 + 6 = 10 > 9.",
+      "C": "(2, 4, 6), (2, 4, 9) e (2, 6, 9) falham.",
+      "D": "Apenas 1 trio fecha."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 11,
+        "linhas": 9,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                7
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "rotulo": "9"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "6"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "4"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "2"
+          }
+        ]
+      },
+      "descricao": "Quatro segmentos em escala na malha: 9, 6, 4 e 2 quadradinhos."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  },
+  {
+    "id": "9G2.2_q085",
+    "habilidade": "9G2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo de lados <strong>a = 5</strong> e <strong>b = 12</strong>, qual é o <strong>maior</strong> valor inteiro de <strong>c</strong> para que o triângulo seja válido?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "5 + 12 = 17 não fecha."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! c < 5 + 12 = 17 → maior inteiro é 16.",
+    "explicacao_erro": "A resposta correta é 16 (c < 5 + 12 = 17 → maior inteiro é 16).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          12,
+          5,
+          10
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "12",
+          "5",
+          "c"
+        ]
+      },
+      "descricao": "Triângulo de lados a = 5, b = 12 e c. O desenho não está em escala."
+    },
+    "arquivo": "questoes/9G2.2.json",
+    "habilidadeDoArquivo": "9G2.2"
+  }
+]

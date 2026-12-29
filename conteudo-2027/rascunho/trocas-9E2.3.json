@@ -1,0 +1,157 @@
+[
+  {
+    "id": "9E2.3_q055",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a ÚLTIMA etapa de uma pesquisa estatística responsável?",
+    "alternativas": [
+      "Comunicar conclusões e fonte",
+      "Apagar os dados",
+      "Definir a pergunta",
+      "Trocar a amostra"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Divulgar resultados claros com metodologia e fonte encerra o ciclo.",
+    "explicacao_erro": "Conclusões bem fundamentadas devem ser comunicadas com transparência.",
+    "explicacao_alternativas": {
+      "B": "Prejudica a transparência.",
+      "C": "É a primeira etapa.",
+      "D": "Altera a coleta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etapas da pesquisa",
+        "cabecalho": [
+          "Ordem",
+          "Etapa"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "Definir a pergunta"
+          ],
+          [
+            "2ª",
+            "Coletar os dados"
+          ],
+          [
+            "3ª",
+            "Organizar em tabelas"
+          ],
+          [
+            "4ª",
+            "Analisar"
+          ],
+          [
+            "Última",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela das etapas: 1ª definir a pergunta, 2ª coletar os dados, 3ª organizar em tabelas, 4ª analisar; falta a última."
+    },
+    "arquivo": "questoes/9E2.3.json",
+    "habilidadeDoArquivo": "9E2.3"
+  },
+  {
+    "id": "9E2.3_q058",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A coleta de dados deve acontecer ANTES da definição das perguntas do questionário.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Primeiro elaboramos as perguntas; depois coletamos as respostas.",
+    "explicacao_erro": "Definir o instrumento precede a coleta.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Qual vem primeiro?",
+        "cabecalho": [
+          "Etapa",
+          "Ordem"
+        ],
+        "linhas": [
+          [
+            "Coletar os dados",
+            "?"
+          ],
+          [
+            "Definir as perguntas",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela para preencher: a ordem das etapas coletar os dados e definir as perguntas."
+    },
+    "arquivo": "questoes/9E2.3.json",
+    "habilidadeDoArquivo": "9E2.3"
+  },
+  {
+    "id": "9E2.3_q080",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um projeto escolar (tabela), um grupo pulou a etapa de tabulação e desenhou o gráfico direto das folhas soltas. Qual é o risco?",
+    "alternativas": [
+      "Aumento automático da amostra",
+      "Nenhum risco",
+      "Erros de contagem e dados repetidos ou esquecidos",
+      "Eliminação de viés"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Sem tabular e conferir, facilmente ocorrem erros nos gráficos.",
+    "explicacao_erro": "A tabulação é a ponte confiável entre a coleta e o gráfico.",
+    "explicacao_alternativas": {
+      "B": "Risco alto de erro.",
+      "A": "Não aumenta a amostra.",
+      "D": "Não elimina viés."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "O que o grupo fez",
+        "cabecalho": [
+          "Etapa",
+          "Fez?"
+        ],
+        "linhas": [
+          [
+            "Coletar os dados",
+            "Sim"
+          ],
+          [
+            "Tabular os dados",
+            "Não"
+          ],
+          [
+            "Desenhar o gráfico",
+            "Sim"
+          ]
+        ]
+      },
+      "descricao": "Tabela do projeto: coletar os dados, sim; tabular os dados, não; desenhar o gráfico, sim."
+    },
+    "arquivo": "questoes/9E2.3.json",
+    "habilidadeDoArquivo": "9E2.3"
+  }
+]

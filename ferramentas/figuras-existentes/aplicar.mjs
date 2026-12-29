@@ -4,7 +4,8 @@
 import { validar as validarFigura } from '../../app-matematica-9ano/js/figuras/figuras.js';
 import { conferirQuestao } from '../conteudo/regras-questao.mjs';
 
-export function aplicarAjustes(questoes, ajustes, habilidades) {
+// { trocar: true } (29/12/2026): a questão JÁ tem figura e ganha outra no lugar; o enunciado pode continuar igual.
+export function aplicarAjustes(questoes, ajustes, habilidades, { trocar = false } = {}) {
   const novas = [], problemas = [], vistos = new Set();
   for (const a of ajustes) {
     const q = questoes.find((x) => x.id === a.id);
@@ -12,11 +13,13 @@ export function aplicarAjustes(questoes, ajustes, habilidades) {
     if (vistos.has(a.id)) { problemas.push(`${a.id}: ajuste repetido`); continue; }
     vistos.add(a.id);
     if (!q.ativa) { problemas.push(`${a.id}: a questão está desativada`); continue; }
-    if (q.figura || q.imagem) { problemas.push(`${a.id}: a questão já tem figura ou imagem`); continue; }
-    if (!a.enunciado || a.enunciado === q.enunciado) { problemas.push(`${a.id}: o enunciado precisa mudar (os dados passam para a figura)`); continue; }
+    if (trocar && !q.figura) { problemas.push(`${a.id}: não há figura para trocar`); continue; }
+    if (trocar && JSON.stringify(q.figura) === JSON.stringify(a.figura)) { problemas.push(`${a.id}: a figura nova é igual à de hoje`); continue; }
+    if (!trocar && (q.figura || q.imagem)) { problemas.push(`${a.id}: a questão já tem figura ou imagem`); continue; }
+    if (!trocar && (!a.enunciado || a.enunciado === q.enunciado)) { problemas.push(`${a.id}: o enunciado precisa mudar (os dados passam para a figura)`); continue; }
     const erros = validarFigura(a.figura);
     if (erros.length) { problemas.push(`${a.id}: figura: ${erros.join('; ')}`); continue; }
-    const nova = { ...q, enunciado: a.enunciado, figura: a.figura, contextualizada: a.contextualizada ?? q.contextualizada };
+    const nova = { ...q, enunciado: a.enunciado ?? q.enunciado, figura: a.figura, contextualizada: a.contextualizada ?? q.contextualizada };
     const conf = conferirQuestao(nova, { habilidades });
     if (conf.length) { problemas.push(`${a.id}: ${conf.join('; ')}`); continue; }
     novas.push(nova);
@@ -25,14 +28,15 @@ export function aplicarAjustes(questoes, ajustes, habilidades) {
 }
 
 // Aprovação: troca, no banco, as questões do rascunho pelo mesmo ID. Devolve { banco, trocadas, problemas }; "menos" = IDs que o professor não aprovou.
-export function trocarNoBanco(banco, rascunho, menos = []) {
+export function trocarNoBanco(banco, rascunho, menos = [], { trocar = false } = {}) {
   const sai = new Set(menos), trocadas = [], problemas = [];
   const ids = new Set(banco.map((q) => q.id));
   const resultado = banco.map((q) => {
     const nova = rascunho.find((r) => r.id === q.id && !sai.has(r.id));
     if (!nova) return q;
-    if (q.figura || q.imagem) { problemas.push(`${q.id}: já tem figura no banco`); return q; }
-    trocadas.push(q.id); return nova;
+    if (!trocar && (q.figura || q.imagem)) { problemas.push(`${q.id}: já tem figura no banco`); return q; }
+    const { arquivo: _a, habilidadeDoArquivo: _h, ...limpa } = nova;   // campos que só o leitor usa não vão para o banco
+    trocadas.push(q.id); return limpa;
   });
   rascunho.filter((r) => !sai.has(r.id) && !ids.has(r.id)).forEach((r) => problemas.push(`${r.id}: não está no banco desta habilidade`));
   return { banco: resultado, trocadas, problemas };
