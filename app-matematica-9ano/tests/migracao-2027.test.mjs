@@ -63,6 +63,34 @@ test('carga: guarda habilidades, questões e lições do 2027 e marca as respost
   f.mock.restore();
 });
 
+test('correção publicada chega ao celular que já tem conteúdo, mesmo sem subir a content_version', async () => {
+  const indice = JSON.parse(readFileSync(new URL('js/data/2027/indice.json', raiz), 'utf8'));
+  const f = instalarFetch();
+  // Celular de antes da correção: mesma content_version, lição velha e sem a marca do conteúdo.
+  await db.meta.put({ key: 'content_version_2027', value: indice.content_version });
+  await db.meta.put({ key: 'marca_conteudo_2027', value: 'marca-velha' });
+  await db.licoes_hab.put({ id: '9N2.1_l01', habilidade: '9N2.1', titulo: 'Texto velho', telas: [] });
+  assert.equal((await carregarConteudo2027()).atualizado, true);
+  assert.notEqual((await db.licoes_hab.get('9N2.1_l01')).titulo, 'Texto velho');
+  assert.equal((await db.meta.get('marca_conteudo_2027')).value, indice.marca);
+  f.mock.restore();
+});
+
+test('índice novo com bimestre velho (cópia da internet): guarda, mas tenta de novo na próxima abertura', async () => {
+  await db.meta.put({ key: 'marca_conteudo_2027', value: 'marca-velha' });
+  const f = mock.method(globalThis, 'fetch', async (url) => {
+    const dados = JSON.parse(readFileSync(new URL(String(url).replace('js/data/2027/../', 'js/data/'), raiz), 'utf8'));
+    return { ok: true, json: async () => (dados.bimestre === 1 ? { ...dados, marca: 'velha' } : dados) };
+  });
+  assert.equal((await carregarConteudo2027()).atualizado, true);
+  assert.equal((await db.meta.get('marca_conteudo_2027')).value, 'marca-velha');
+  f.mock.restore();
+  const g = instalarFetch();
+  assert.equal((await carregarConteudo2027()).atualizado, true);
+  assert.equal((await carregarConteudo2027()).atualizado, false);
+  g.mock.restore();
+});
+
 test('carga sem rede: não trava e mantém o que já estava', async () => {
   const f = mock.method(globalThis, 'fetch', async () => { throw new Error('offline'); });
   const r = await carregarConteudo2027();

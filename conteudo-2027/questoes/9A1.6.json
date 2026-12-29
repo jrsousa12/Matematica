@@ -464,7 +464,7 @@
     "explicacao_alternativas": {
       "A": "Esqueceu o sinal negativo de b.",
       "C": "a multiplica x², não x.",
-      "D": "a = 3, b = 2, c = −5 não confere: inverteu b e c."
+      "D": "Inverteu b e c."
     }
   },
   {
@@ -652,7 +652,7 @@
           ],
           [
             "−3x",
-            "menos o triplo de x"
+            "?"
           ],
           [
             "= 0",
@@ -866,7 +866,7 @@
     "explicacao_alternativas": {
       "B": "Ao passar 6 para a esquerda, ele vira −6.",
       "A": "O termo x·(−5) é −5x.",
-      "D": "2x − 5 = 6 não confere: x·x é x², não 2x."
+      "D": "x·x é x², não 2x."
     }
   },
   {
@@ -1213,7 +1213,7 @@
     "explicacao_erro": "Traga todos os termos para o lado esquerdo invertendo o sinal.",
     "explicacao_alternativas": {
       "B": "5x passa negativo.",
-      "C": "2x² − 5x + 4 = 0 não confere: 3 − 1 = 2, não 4.",
+      "C": "3 − 1 = 2, não 4.",
       "A": "3 − 1 = +2, não −2."
     },
     "figura": {
@@ -1228,8 +1228,8 @@
         "linhas": [
           [
             "2",
-            "−5",
-            "3 − 1"
+            "?",
+            "?"
           ]
         ]
       }
@@ -1337,8 +1337,8 @@
       "dados": {
         "base": 10,
         "altura": 10,
-        "rotuloBase": "x + 2",
-        "rotuloAltura": "x + 2"
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
       }
     }
   },
@@ -1383,7 +1383,7 @@
           ],
           [
             "Expansão",
-            "2x² + 2x + 1 = 61"
+            "?"
           ]
         ]
       }
@@ -1504,7 +1504,7 @@
           ],
           [
             "Anular x²",
-            "m − 2 = 0"
+            "?"
           ]
         ]
       }

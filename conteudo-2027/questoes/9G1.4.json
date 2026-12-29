@@ -504,7 +504,7 @@
     "explicacao_alternativas": {
       "A": "60° é do triângulo equilátero.",
       "C": "108° é do pentágono.",
-      "D": "120° não confere: 120° é do hexágono."
+      "D": "120° é do hexágono."
     },
     "figura": {
       "molde": "poligono",
@@ -574,9 +574,9 @@
     "explicacao_acerto": "Exato! O prefixo \"octo-\" indica 8 lados.",
     "explicacao_erro": "A resposta correta é 8 (O prefixo \"octo-\" indica 8 lados).",
     "explicacao_alternativas": {
-      "A": "6 não confere: 6 é hexágono.",
-      "B": "7 não confere: 7 é heptágono.",
-      "D": "9 não confere: 9 é eneágono."
+      "A": "6 é hexágono.",
+      "B": "7 é heptágono.",
+      "D": "9 é eneágono."
     },
     "figura": {
       "molde": "poligono",
@@ -655,7 +655,7 @@
     "explicacao_erro": "A resposta correta é 120°. 360° ÷ 3 = 120°.",
     "explicacao_alternativas": {
       "A": "60° é o ângulo interno.",
-      "B": "90° não confere: 90° é do quadrado.",
+      "B": "90° é do quadrado.",
       "C": "180° é a soma interno + externo."
     }
   },
@@ -673,7 +673,7 @@
     "enunciado": "Em todo polígono regular, o ângulo interno mais o externo no mesmo vértice somam <strong>180°</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Eles são suplementares.",
-    "explicacao_erro": "A afirmação é verdadeiro. Eles são suplementares.",
+    "explicacao_erro": "A afirmação é verdadeira. Eles são suplementares.",
     "figura": {
       "molde": "poligono",
       "dados": {
@@ -726,8 +726,8 @@
     "explicacao_acerto": "Muito bem! n(n − 3)/2 = 4·1/2 = 2.",
     "explicacao_erro": "A resposta correta é 2 (n(n − 3)/2 = 4·1/2 = 2).",
     "explicacao_alternativas": {
-      "B": "1 não confere: há duas diagonais.",
-      "C": "3 não confere: não é 3.",
+      "B": "Há duas diagonais.",
+      "C": "Um quadrado tem 4·(4 − 3)/2 = 2 diagonais, não 3.",
       "D": "4 é o número de lados."
     },
     "figura": {
@@ -806,8 +806,8 @@
     "explicacao_acerto": "Correto! 360° ÷ 6 = 60°.",
     "explicacao_erro": "A resposta correta é 60°. 360° ÷ 6 = 60°.",
     "explicacao_alternativas": {
-      "A": "45° não confere: 45° é do octógono.",
-      "C": "90° não confere: 90° é do quadrado.",
+      "A": "45° é do octógono.",
+      "C": "90° é do quadrado.",
       "D": "120° é o ângulo interno."
     },
     "figura": {
@@ -878,8 +878,8 @@
     "explicacao_acerto": "Isso! 5 − 3 = 2 diagonais.",
     "explicacao_erro": "A resposta correta é 2. 5 − 3 = 2 diagonais.",
     "explicacao_alternativas": {
-      "A": "1 não confere: 5 − 3 = 2.",
-      "B": "3 não confere: 3 é do hexágono.",
+      "A": "5 − 3 = 2.",
+      "B": "3 é do hexágono.",
       "D": "5 é o total de diagonais."
     },
     "figura": {
@@ -943,8 +943,8 @@
     "explicacao_erro": "A resposta correta é 120° (Externo = 360°/6 = 60°; interno = 180° − 60° = 120°).",
     "explicacao_alternativas": {
       "A": "108° é do pentágono.",
-      "C": "135° não confere: 135° é do octógono.",
-      "B": "144° não confere: 144° é do decágono."
+      "C": "135° é do octógono.",
+      "B": "144° é do decágono."
     },
     "figura": {
       "molde": "poligono",
@@ -1006,8 +1006,8 @@
     "explicacao_erro": "A resposta correta é 9. 6(6 − 3)/2 = 9 diagonais.",
     "explicacao_alternativas": {
       "C": "6 é o número de lados.",
-      "B": "8 não confere: incorreto.",
-      "D": "12 não confere: incorreto."
+      "B": "Um hexágono tem 6·(6 − 3)/2 = 9 diagonais.",
+      "D": "Um hexágono tem 6·(6 − 3)/2 = 9 diagonais."
     },
     "figura": {
       "molde": "poligono",
@@ -1061,7 +1061,7 @@
       }
     ],
     "explicacao_acerto": "Certo! n = 360° ÷ 30° = 12 (dodecágono).",
-    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).",
+    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12, dodecágono).",
     "figura": {
       "molde": "poligono",
       "dados": {
@@ -1092,9 +1092,9 @@
     "explicacao_acerto": "Muito bem! 180° − 45° = 135°.",
     "explicacao_erro": "A resposta correta é 135°. 180° − 45° = 135°.",
     "explicacao_alternativas": {
-      "A": "120° não confere: 120° é do hexágono.",
-      "C": "140° não confere: 140° é do eneágono.",
-      "D": "144° não confere: 144° é do decágono."
+      "A": "120° é do hexágono.",
+      "C": "140° é do eneágono.",
+      "D": "144° é do decágono."
     },
     "figura": {
       "molde": "poligono",
@@ -1155,9 +1155,9 @@
     "explicacao_acerto": "Correto! 360° ÷ 40° = 9 lados (eneágono).",
     "explicacao_erro": "A resposta correta é Eneágono. 360° ÷ 40° = 9 lados (eneágono).",
     "explicacao_alternativas": {
-      "A": "Octógono não confere: 360°/8 = 45°.",
-      "B": "Decágono não confere: 360°/10 = 36°.",
-      "D": "Dodecágono não confere: 360°/12 = 30°."
+      "A": "360°/8 = 45°.",
+      "B": "360°/10 = 36°.",
+      "D": "360°/12 = 30°."
     },
     "figura": {
       "molde": "poligono",
@@ -1281,9 +1281,9 @@
     "explicacao_acerto": "Excelente! i = e = 90° → n = 360°/90° = 4 (quadrado).",
     "explicacao_erro": "Se i + e = 180° e i = e, ambos valem 90°.",
     "explicacao_alternativas": {
-      "B": "Triângulo equilátero não confere: 60° ≠ 120°.",
-      "C": "Pentágono não confere: 108° ≠ 72°.",
-      "D": "Hexágono não confere: 120° ≠ 60°."
+      "B": "60° ≠ 120°.",
+      "C": "108° ≠ 72°.",
+      "D": "120° ≠ 60°."
     },
     "figura": {
       "molde": "poligono",

@@ -426,7 +426,7 @@
     "explicacao_acerto": "Correto! V = 5 × 3 × 2 = 30 cm³.",
     "explicacao_erro": "Multiplicando as 3 dimensões: 5 × 3 × 2 = 30 cm³.",
     "explicacao_alternativas": {
-      "C": "10 cm³ não confere: somou 5 + 3 + 2.",
+      "C": "Somou 5 + 3 + 2.",
       "B": "Erro de multiplicação.",
       "D": "Erro de multiplicação."
     },
@@ -477,9 +477,9 @@
     "explicacao_acerto": "Correto! V = 4³ = 4 × 4 × 4 = 64 cm³.",
     "explicacao_erro": "Volume do cubo = aresta³ = 64 cm³.",
     "explicacao_alternativas": {
-      "A": "12 cm³ não confere: 3 × 4.",
-      "D": "16 cm³ não confere: área de uma face.",
-      "C": "32 cm³ não confere: erro de cálculo."
+      "A": "3 × 4.",
+      "D": "Área de uma face.",
+      "C": "Erro de cálculo."
     },
     "figura": {
       "molde": "tabela",
@@ -520,9 +520,9 @@
     "explicacao_acerto": "Correto! 40 + 70 + 50 = 160 L.",
     "explicacao_erro": "Somando as três barras: 160 L.",
     "explicacao_alternativas": {
-      "A": "140 L não confere: soma menor.",
-      "B": "150 L não confere: soma menor.",
-      "D": "170 L não confere: soma maior."
+      "A": "Soma menor.",
+      "B": "Soma menor.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -568,9 +568,9 @@
     "explicacao_acerto": "Correto! V = 15 × 8 = 120 cm³.",
     "explicacao_erro": "Multiplicando área da base pela altura: 15 × 8 = 120 cm³.",
     "explicacao_alternativas": {
-      "A": "22 cm³ não confere: somou.",
-      "B": "80 cm³ não confere: erro de conta.",
-      "C": "96 cm³ não confere: erro de conta."
+      "A": "Somou.",
+      "B": "Erro de conta.",
+      "C": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -615,9 +615,9 @@
     "explicacao_acerto": "Correto! 3/4 de 1 000 L = 750 L.",
     "explicacao_erro": "Cada parte vale 250 L; 3 × 250 = 750 L.",
     "explicacao_alternativas": {
-      "C": "250 L não confere: parte vazia.",
-      "B": "500 L não confere: metade.",
-      "D": "900 L não confere: erro de fração."
+      "C": "Parte vazia.",
+      "B": "Metade.",
+      "D": "Erro de fração."
     },
     "figura": {
       "molde": "fracao_barra",
@@ -772,7 +772,7 @@
     "enunciado": "Um cubo de aresta 2 cm tem volume igual a 6 cm³.",
     "correta": false,
     "explicacao_acerto": "Correto! V = 2³ = 8 cm³, não 6 cm³.",
-    "explicacao_erro": "A afirmação é falso (V = 2³ = 8 cm³, não 6 cm³).",
+    "explicacao_erro": "A afirmação é falsa (V = 2³ = 8 cm³, não 6 cm³).",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -812,9 +812,9 @@
     "explicacao_acerto": "Correto! V = Ab × h = 10 × 7 = 70 cm³.",
     "explicacao_erro": "Multiplicamos área da base pela altura: 70 cm³.",
     "explicacao_alternativas": {
-      "A": "17 cm³ não confere: somou.",
-      "C": "35 cm³ não confere: dividiu por 2.",
-      "D": "140 cm³ não confere: dobrou."
+      "A": "Somou.",
+      "C": "Dividiu por 2.",
+      "D": "Dobrou."
     },
     "figura": {
       "molde": "tabela",
@@ -859,9 +859,9 @@
     "explicacao_acerto": "Correto! 4 × 4 × 2 = 32 cm³.",
     "explicacao_erro": "A resposta correta é 32 cm³ (4 × 4 × 2 = 32 cm³).",
     "explicacao_alternativas": {
-      "A": "10 cm³ não confere: somou.",
-      "B": "16 cm³ não confere: base.",
-      "D": "24 cm³ não confere: erro de conta."
+      "A": "Somou.",
+      "B": "Base.",
+      "D": "Erro de conta."
     }
   },
   {
@@ -886,9 +886,9 @@
     "explicacao_acerto": "Correto! 3³ = 27 cubinhos.",
     "explicacao_erro": "Volume = 27 cm³ → 27 cubinhos.",
     "explicacao_alternativas": {
-      "A": "9 não confere: área de uma face.",
-      "B": "18 não confere: 2 camadas.",
-      "C": "36 não confere: erro de conta."
+      "A": "Área de uma face.",
+      "B": "2 camadas.",
+      "C": "Erro de conta."
     }
   },
   {
@@ -913,9 +913,9 @@
     "explicacao_acerto": "Correto! 5 × 3 × 2 = 30 m³.",
     "explicacao_erro": "A resposta correta é 30 m³ (5 × 3 × 2 = 30 m³).",
     "explicacao_alternativas": {
-      "D": "10 m³ não confere: somou.",
-      "B": "15 m³ não confere: base.",
-      "C": "25 m³ não confere: erro de conta."
+      "D": "Somou.",
+      "B": "Base.",
+      "C": "Erro de conta."
     }
   },
   {
@@ -940,9 +940,9 @@
     "explicacao_acerto": "Correto! Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³.",
     "explicacao_erro": "A resposta correta é 90 cm³ (Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³).",
     "explicacao_alternativas": {
-      "A": "30 cm³ não confere: usou 3 × 10.",
-      "C": "60 cm³ não confere: erro de conta.",
-      "D": "120 cm³ não confere: erro de conta."
+      "A": "Usou 3 × 10.",
+      "C": "Erro de conta.",
+      "D": "Erro de conta."
     }
   },
   {
@@ -967,9 +967,9 @@
     "explicacao_acerto": "Correto! 0,5 × 1 000 = 500 L.",
     "explicacao_erro": "1 m³ = 1 000 L; logo 0,5 m³ = 500 L.",
     "explicacao_alternativas": {
-      "A": "5 L não confere: × 10.",
-      "B": "50 L não confere: × 100.",
-      "D": "5 000 L não confere: × 10 000."
+      "A": "× 10.",
+      "B": "× 100.",
+      "D": "× 10 000."
     }
   },
   {
@@ -1030,7 +1030,7 @@
     "enunciado": "A fórmula do volume de qualquer prisma reto ou cilindro é V = Área da base × altura.",
     "correta": true,
     "explicacao_acerto": "Correto! Tanto prismas quanto cilindros têm volume igual a Ab × h.",
-    "explicacao_erro": "A afirmação é verdadeiro (Tanto prismas quanto cilindros têm volume igual a Ab × h)."
+    "explicacao_erro": "A afirmação é verdadeira (tanto prismas quanto cilindros têm volume igual a Ab × h)."
   },
   {
     "id": "9M2.4_q069",
@@ -1070,9 +1070,9 @@
     "explicacao_acerto": "Correto! ∛8 = 2 cm.",
     "explicacao_erro": "Como 2³ = 8, a aresta mede 2 cm.",
     "explicacao_alternativas": {
-      "A": "1 cm não confere: 1³ = 1.",
-      "C": "3 cm não confere: 3³ = 27.",
-      "B": "4 cm não confere: 4³ = 64."
+      "A": "1³ = 1.",
+      "C": "3³ = 27.",
+      "B": "4³ = 64."
     }
   },
   {
@@ -1099,7 +1099,7 @@
     "explicacao_alternativas": {
       "C": "Usou r = 2 sem elevar e sem multiplicar por 2.",
       "B": "Calculou 2πrh (área lateral).",
-      "D": "251,2 cm³ não confere: dobrou."
+      "D": "Dobrou."
     },
     "figura": {
       "molde": "tabela",
@@ -1149,8 +1149,8 @@
     "explicacao_erro": "Multiplicando a área da base (12) pela altura (9): 108 cm³.",
     "explicacao_alternativas": {
       "A": "Dividiu por 2 sem necessidade (a base já está calculada).",
-      "C": "96 cm³ não confere: erro de conta.",
-      "D": "120 cm³ não confere: erro de conta."
+      "C": "Erro de conta.",
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1195,9 +1195,9 @@
     "explicacao_acerto": "Correto! V = 2³ = 8 m³ = 8 000 L; metade = 4 000 L.",
     "explicacao_erro": "Metade de 8 000 L é 4 000 L.",
     "explicacao_alternativas": {
-      "A": "1 000 L não confere: 1 m³.",
-      "B": "2 000 L não confere: 1/4 da caixa.",
-      "D": "8 000 L não confere: caixa cheia."
+      "A": "1 m³.",
+      "B": "1/4 da caixa.",
+      "D": "Caixa cheia."
     },
     "figura": {
       "molde": "tabela",
@@ -1285,7 +1285,7 @@
     "explicacao_erro": "A resposta correta é 5 000 L (O maior tem 5 m³ = 5 000 L).",
     "explicacao_alternativas": {
       "A": "Menor reservatório.",
-      "B": "4 500 L não confere: valor incorreto.",
+      "B": "Valor incorreto.",
       "C": "Maior que o gráfico."
     },
     "figura": {
@@ -1369,8 +1369,8 @@
     "explicacao_erro": "3,14 × 3² × 5 = 141,3 cm³.",
     "explicacao_alternativas": {
       "C": "Não elevou o raio ao quadrado.",
-      "B": "94,2 cm³ não confere: calculou 2πrh.",
-      "D": "188,4 cm³ não confere: erro de conta."
+      "B": "Calculou 2πrh.",
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1472,8 +1472,8 @@
     "explicacao_acerto": "Correto! 6 × 5² = 6 × 25 = 150 cm².",
     "explicacao_erro": "Cada face tem 25 cm²; 6 faces somam 150 cm².",
     "explicacao_alternativas": {
-      "A": "25 cm² não confere: 1 face.",
-      "D": "100 cm² não confere: 4 faces.",
+      "A": "1 face.",
+      "D": "4 faces.",
       "C": "Calculou o volume (5³)."
     },
     "figura": {
@@ -1570,7 +1570,7 @@
     "explicacao_alternativas": {
       "A": "Multiplicou por 2.",
       "B": "Área multiplica por 4.",
-      "D": "6 não confere: número de faces."
+      "D": "Número de faces."
     },
     "figura": {
       "molde": "tabela",
@@ -1615,8 +1615,8 @@
     "explicacao_acerto": "Correto! Raio r = 5 cm; V = 3,14 × 5² × 10 = 785 cm³ = 785 mL.",
     "explicacao_erro": "Dividindo o diâmetro por 2 (r = 5): 3,14 × 25 × 10 = 785 mL.",
     "explicacao_alternativas": {
-      "A": "314 mL não confere: erro de fórmula.",
-      "B": "628 mL não confere: erro de fórmula.",
+      "A": "Erro de fórmula.",
+      "B": "Erro de fórmula.",
       "C": "Usou o diâmetro como raio."
     },
     "figura": {
@@ -1710,7 +1710,7 @@
     "explicacao_alternativas": {
       "C": "Apenas a área da base.",
       "B": "Erro de multiplicação.",
-      "D": "8 000 cm³ não confere: subiu 4 cm."
+      "D": "Subiu 4 cm."
     },
     "figura": {
       "molde": "tabela",

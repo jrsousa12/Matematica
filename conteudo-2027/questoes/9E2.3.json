@@ -428,7 +428,7 @@
     "explicacao_alternativas": {
       "B": "Vem após o planejamento.",
       "C": "Vem após a organização.",
-      "D": "Publicar a conclusão não confere: é a etapa final."
+      "D": "É a etapa final."
     },
     "figura": {
       "molde": "tabela",
@@ -482,7 +482,7 @@
     "explicacao_erro": "Tabulação prepara os dados para cálculo e gráficos.",
     "explicacao_alternativas": {
       "A": "Vem antes da coleta.",
-      "C": "Ignorar os dados não confere: inválido.",
+      "C": "Inválido.",
       "D": "Faz parte da amostragem (antes)."
     },
     "figura": {
@@ -536,9 +536,9 @@
     "explicacao_acerto": "Correto! Gráficos tornam os resultados fáceis de visualizar e apresentar.",
     "explicacao_erro": "Representação visual pertence à etapa de apresentação/análise.",
     "explicacao_alternativas": {
-      "B": "Escolha da população não confere: planejamento.",
-      "A": "Redação do questionário não confere: instrumento.",
-      "D": "Coleta de campo não confere: execução."
+      "B": "Planejamento.",
+      "A": "Instrumento.",
+      "D": "Execução."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -633,31 +633,40 @@
     "explicacao_alternativas": {
       "B": "Prejudica a transparência.",
       "C": "É a primeira etapa.",
-      "D": "Trocar a amostra não confere: altera a coleta."
+      "D": "Altera a coleta."
     },
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Fechamento",
+        "titulo": "Etapas da pesquisa",
         "cabecalho": [
-          "Item",
-          "Presente?"
+          "Ordem",
+          "Etapa"
         ],
         "linhas": [
           [
-            "Conclusão",
-            "Sim"
+            "1ª",
+            "Definir a pergunta"
           ],
           [
-            "Fonte/data",
-            "Sim"
+            "2ª",
+            "Coletar os dados"
           ],
           [
-            "Tamanho amostral",
-            "Sim"
+            "3ª",
+            "Organizar em tabelas"
+          ],
+          [
+            "4ª",
+            "Analisar"
+          ],
+          [
+            "Última",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela das etapas: 1ª definir a pergunta, 2ª coletar os dados, 3ª organizar em tabelas, 4ª analisar; falta a última."
     }
   },
   {
@@ -782,22 +791,23 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Ordem lógica",
+        "titulo": "Qual vem primeiro?",
         "cabecalho": [
-          "Passo",
-          "Descrição"
+          "Etapa",
+          "Ordem"
         ],
         "linhas": [
           [
-            "1º",
-            "Perguntas"
+            "Coletar os dados",
+            "?"
           ],
           [
-            "2º",
-            "Coleta"
+            "Definir as perguntas",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: a ordem das etapas coletar os dados e definir as perguntas."
     }
   },
   {
@@ -855,9 +865,9 @@
     "explicacao_acerto": "Correto! Cálculos estatísticos compõem a análise dos dados.",
     "explicacao_erro": "Na análise transformamos números brutos em informação.",
     "explicacao_alternativas": {
-      "A": "Escolha do tema não confere: início.",
-      "C": "Impressão de panfletos não confere: sem relação.",
-      "D": "Sorteio de prêmios não confere: sem relação."
+      "A": "Início.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
     },
     "figura": {
       "molde": "tabela",
@@ -902,9 +912,9 @@
     "explicacao_acerto": "Correto! Essa é a ordem padrão do método estatístico.",
     "explicacao_erro": "Cada etapa prepara a próxima de forma lógica.",
     "explicacao_alternativas": {
-      "B": "Conclusão → Coleta → Objetivo não confere: ordem invertida.",
-      "A": "Gráfico → Coleta → Pergunta não confere: ordem errada.",
-      "D": "Análise → Pergunta → Coleta não confere: ordem errada."
+      "B": "Ordem invertida.",
+      "A": "Ordem errada.",
+      "D": "Ordem errada."
     }
   },
   {
@@ -956,9 +966,9 @@
     "explicacao_acerto": "Correto! Definir população e amostra faz parte do planejamento.",
     "explicacao_erro": "Planejamento define como e quem será pesquisado.",
     "explicacao_alternativas": {
-      "B": "conclusão não confere: final.",
-      "C": "desenho do gráfico não confere: apresentação.",
-      "D": "arquivamento não confere: após término."
+      "B": "Final.",
+      "C": "Apresentação.",
+      "D": "Após término."
     }
   },
   {
@@ -983,9 +993,9 @@
     "explicacao_acerto": "Correto! Neutralidade e respeito garantem dados éticos e confiáveis.",
     "explicacao_erro": "Perguntas neutras preservam a veracidade das respostas.",
     "explicacao_alternativas": {
-      "A": "Induzir a resposta desejada não confere: gera viés.",
-      "C": "Alterar o que a pessoa disse não confere: fraude.",
-      "D": "Ignorar respostas que não agradam não confere: manipulação."
+      "A": "Gera viés.",
+      "C": "Fraude.",
+      "D": "Manipulação."
     }
   },
   {
@@ -1010,9 +1020,9 @@
     "explicacao_acerto": "Correto! Tabular significa contar e dispor as respostas em tabelas.",
     "explicacao_erro": "Tabulação facilita a leitura e os cálculos.",
     "explicacao_alternativas": {
-      "B": "Jogar os dados fora não confere: errado.",
-      "A": "Inventar novos dados não confere: errado.",
-      "D": "Fazer propaganda não confere: errado."
+      "B": "Errado.",
+      "A": "Errado.",
+      "D": "Errado."
     }
   },
   {
@@ -1140,9 +1150,9 @@
     "explicacao_acerto": "Correto! 2 + 4 + 2 + 2 = 10 dias.",
     "explicacao_erro": "Somando as durações das 4 fases: 10 dias.",
     "explicacao_alternativas": {
-      "B": "8 não confere: soma menor.",
-      "C": "12 não confere: soma maior.",
-      "D": "14 não confere: soma maior."
+      "B": "Soma menor.",
+      "C": "Soma maior.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "tabela",
@@ -1195,8 +1205,8 @@
     "explicacao_acerto": "Correto! Válidos = 46; 46 ÷ 50 = 0,92 = 92%.",
     "explicacao_erro": "A resposta correta é 92% (Válidos = 46; 46 ÷ 50 = 0,92 = 92%).",
     "explicacao_alternativas": {
-      "A": "88% não confere: erro de conta.",
-      "C": "90% não confere: erro de conta.",
+      "A": "Erro de conta.",
+      "C": "Erro de conta.",
       "D": "Seria 2 inválidos."
     },
     "figura": {
@@ -1242,9 +1252,9 @@
     "explicacao_acerto": "Correto! Coleta = 10 h, que é metade das 20 h.",
     "explicacao_erro": "A resposta correta é Coleta (Coleta = 10 h, que é metade das 20 h).",
     "explicacao_alternativas": {
-      "A": "Planejamento não confere: 4 h (20%).",
-      "B": "Análise não confere: 4 h (20%).",
-      "D": "Apresentação não confere: 2 h (10%)."
+      "A": "4 h (20%).",
+      "B": "4 h (20%).",
+      "D": "2 h (10%)."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1331,7 +1341,7 @@
     "explicacao_erro": "Opções inclusivas evitam respostas aleatórias.",
     "explicacao_alternativas": {
       "B": "É fácil tabular essas opções.",
-      "C": "Dispensa análise não confere: ainda se analisa.",
+      "C": "Ainda se analisa.",
       "A": "Amostra continua necessária."
     },
     "figura": {
@@ -1421,7 +1431,7 @@
     "explicacao_acerto": "Correto! Categorias padronizadas agilizam a contagem e os gráficos.",
     "explicacao_erro": "Respostas abertas exigem leitura e categorização manual.",
     "explicacao_alternativas": {
-      "B": "Porque são sempre menores não confere: nem sempre.",
+      "B": "Nem sempre.",
       "C": "Ainda exigem revisão.",
       "D": "Facilitam porcentagens."
     },
@@ -1509,7 +1519,7 @@
     "explicacao_alternativas": {
       "A": "Pelo contrário, melhora o rigor.",
       "C": "Aumenta a transparência.",
-      "D": "Para evitar gráficos não confere: sem relação."
+      "D": "Sem relação."
     },
     "figura": {
       "molde": "tabela",
@@ -1556,23 +1566,32 @@
     "explicacao_alternativas": {
       "B": "Risco alto de erro.",
       "A": "Não aumenta a amostra.",
-      "D": "Eliminação de viés não confere: não elimina viés."
+      "D": "Não elimina viés."
     },
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Risco",
+        "titulo": "O que o grupo fez",
         "cabecalho": [
-          "Ação",
-          "Consequência"
+          "Etapa",
+          "Fez?"
         ],
         "linhas": [
           [
-            "Pular tabulação",
-            "Erro de contagem"
+            "Coletar os dados",
+            "Sim"
+          ],
+          [
+            "Tabular os dados",
+            "Não"
+          ],
+          [
+            "Desenhar o gráfico",
+            "Sim"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela do projeto: coletar os dados, sim; tabular os dados, não; desenhar o gráfico, sim."
     }
   },
   {
@@ -1606,21 +1625,21 @@
       "dados": {
         "titulo": "Amostragem",
         "cabecalho": [
-          "Método",
-          "Risco de viés"
+          "Nº",
+          "Método"
         ],
         "linhas": [
           [
-            "Sorteio geral",
-            "Baixo"
+            "1",
+            "Sorteio geral"
           ],
           [
-            "Amigos",
-            "Alto"
+            "2",
+            "Amigos"
           ],
           [
-            "Voluntários",
-            "Alto"
+            "3",
+            "Voluntários"
           ]
         ]
       }
@@ -1648,8 +1667,8 @@
     "explicacao_acerto": "Correto! 30 ÷ 150 = 0,2 = 20%.",
     "explicacao_erro": "Uma taxa de resposta baixa também pode gerar viés.",
     "explicacao_alternativas": {
-      "B": "15% não confere: erro de fração.",
-      "C": "25% não confere: erro de fração.",
+      "B": "Erro de fração.",
+      "C": "Erro de fração.",
       "D": "Repetiu o número absoluto."
     },
     "figura": {
@@ -1737,8 +1756,8 @@
     "explicacao_acerto": "Correto! Transparência sobre limitações é essencial na ciência e estatística.",
     "explicacao_erro": "Reconhecer lacunas preserva a credibilidade do estudo.",
     "explicacao_alternativas": {
-      "A": "Esconder a falha e publicar assim mesmo não confere: falta de ética.",
-      "C": "Inventar respostas para o turno da noite não confere: fraude de dados.",
+      "A": "Falta de ética.",
+      "C": "Fraude de dados.",
       "D": "Distorce o resultado."
     },
     "figura": {

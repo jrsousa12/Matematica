@@ -449,9 +449,9 @@
     "explicacao_acerto": "Correto! 100% − (45% + 25%) = 30%.",
     "explicacao_erro": "A soma de todos os setores em um gráfico de pizza é 100%.",
     "explicacao_alternativas": {
-      "A": "20% não confere: 100 − 70 = 30.",
-      "C": "Erro de subtração.",
-      "D": "35% não confere: passa de 100%."
+      "A": "100 − 70 = 30.",
+      "C": "100% − 70% = 30%, não 25%.",
+      "D": "Passa de 100%."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -497,9 +497,9 @@
     "explicacao_acerto": "Correto! 12 + 10 + 8 = 30 votos.",
     "explicacao_erro": "Somando as frequências absolutas: 12 + 10 + 8 = 30.",
     "explicacao_alternativas": {
-      "A": "25 não confere: soma menor.",
-      "B": "35 não confere: soma maior.",
-      "D": "40 não confere: soma maior."
+      "A": "Soma menor.",
+      "B": "Soma maior.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "tabela",
@@ -539,9 +539,9 @@
     "ativa": true,
     "enunciado": "Em um gráfico de colunas, o eixo vertical (dos valores) deve sempre começar em:",
     "alternativas": [
-      "em um número negativo",
+      "um número negativo",
       "10",
-      "no maior valor",
+      "o maior valor",
       "0"
     ],
     "correta": "D",
@@ -594,9 +594,9 @@
     "explicacao_acerto": "Correto! 10 ÷ 20 = 0,5 = 50%.",
     "explicacao_erro": "Metade dos 20 alunos usa ônibus: 50%.",
     "explicacao_alternativas": {
-      "D": "20% não confere: 4 alunos.",
-      "B": "30% não confere: 6 alunos.",
-      "C": "40% não confere: 8 alunos."
+      "D": "4 alunos.",
+      "B": "6 alunos.",
+      "C": "8 alunos."
     },
     "figura": {
       "molde": "tabela",
@@ -807,9 +807,9 @@
     "explicacao_acerto": "Correto! 50% de 360° = 180° (meio círculo).",
     "explicacao_erro": "Metade do círculo corresponde a 180°.",
     "explicacao_alternativas": {
-      "A": "90° não confere: 90° = 25%.",
-      "C": "120° não confere: 120° = 1/3.",
-      "D": "270° não confere: 270° = 75%."
+      "A": "90° = 25%.",
+      "C": "120° = 1/3.",
+      "D": "270° = 75%."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -853,7 +853,7 @@
     "explicacao_alternativas": {
       "B": "Setores não destaca evolução no tempo.",
       "A": "Usado para contagens lúdicas.",
-      "D": "Tabela simples não confere: não é gráfico."
+      "D": "Não é gráfico."
     }
   },
   {
@@ -905,9 +905,9 @@
     "explicacao_acerto": "Correto! 25% de 360° = 360° ÷ 4 = 90°.",
     "explicacao_erro": "A resposta correta é 90° (25% de 360° = 360° ÷ 4 = 90°).",
     "explicacao_alternativas": {
-      "B": "45° não confere: 12,5%.",
-      "C": "120° não confere: 33,3%.",
-      "D": "180° não confere: 50%."
+      "B": "12,5%.",
+      "C": "120° corresponde a 33,3...% (1/3), não 25%.",
+      "D": "50%."
     }
   },
   {
@@ -932,8 +932,8 @@
     "explicacao_acerto": "Correto! O total percentual é sempre 100%.",
     "explicacao_erro": "Todas as categorias juntas completam 100%.",
     "explicacao_alternativas": {
-      "A": "10% não confere: incompleto.",
-      "C": "50% não confere: apenas metade.",
+      "A": "Incompleto.",
+      "C": "Apenas metade.",
       "D": "360° é a soma dos ângulos."
     }
   },
@@ -960,8 +960,8 @@
     "explicacao_erro": "Multiplicando 5/25 por 100%: 20%.",
     "explicacao_alternativas": {
       "A": "Repetiu o número absoluto.",
-      "B": "15% não confere: erro de conta.",
-      "D": "25% não confere: seria 5 de 20."
+      "B": "5 ÷ 25 = 0,20 = 20%, não 15%.",
+      "D": "Seria 5 de 20."
     }
   },
   {
@@ -1063,7 +1063,7 @@
     "explicacao_erro": "Contar quantas vezes cada valor aparece fornece a frequência absoluta.",
     "explicacao_alternativas": {
       "A": "Essa é a frequência relativa.",
-      "C": "O ângulo no gráfico não confere: ângulo central.",
+      "C": "Ângulo central.",
       "B": "Medida de tendência central."
     }
   },
@@ -1089,9 +1089,9 @@
     "explicacao_acerto": "Correto! 8 ÷ 40 = 0,2 (20%); 20% de 360° = 72°.",
     "explicacao_erro": "Fração 8/40 = 1/5; 360° ÷ 5 = 72°.",
     "explicacao_alternativas": {
-      "B": "36° não confere: 10%.",
-      "C": "90° não confere: 25%.",
-      "D": "144° não confere: 40%."
+      "B": "10%.",
+      "C": "25%.",
+      "D": "40%."
     },
     "figura": {
       "molde": "tabela",
@@ -1140,9 +1140,9 @@
     "explicacao_acerto": "Correto! Total = 15 + 10 + 15 = 40; Ciências = 10/40 = 25%.",
     "explicacao_erro": "10 livros de 40 correspondem a 25%.",
     "explicacao_alternativas": {
-      "A": "20% não confere: 10/50.",
-      "C": "30% não confere: 15/50.",
-      "D": "40% não confere: 20/50."
+      "A": "20% seria 8/40.",
+      "C": "30% seria 12/40.",
+      "D": "40% seria 16/40."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1188,9 +1188,9 @@
     "explicacao_acerto": "Correto! 15% de 200 = 30 pessoas.",
     "explicacao_erro": "A resposta correta é 30 (15% de 200 = 30 pessoas).",
     "explicacao_alternativas": {
-      "A": "15 não confere: repetiu o %.",
-      "B": "25 não confere: erro de conta.",
-      "D": "45 não confere: erro de conta."
+      "A": "Repetiu o %.",
+      "B": "15% de 200 = 0,15 × 200 = 30.",
+      "D": "15% de 200 = 0,15 × 200 = 30."
     },
     "figura": {
       "molde": "tabela",
@@ -1278,9 +1278,9 @@
     "explicacao_acerto": "Correto! Cruzando a linha 9º B com a coluna Vôlei encontramos 12.",
     "explicacao_erro": "Na linha do 9º B e coluna Vôlei o valor é 12.",
     "explicacao_alternativas": {
-      "A": "8 não confere: outro cruzamento.",
-      "B": "10 não confere: outro cruzamento.",
-      "C": "14 não confere: outro cruzamento."
+      "A": "Outro cruzamento.",
+      "B": "Outro cruzamento.",
+      "C": "Outro cruzamento."
     },
     "figura": {
       "molde": "tabela",
@@ -1320,7 +1320,7 @@
     "enunciado": "No gráfico de colunas apresentado, a diferença entre a maior e a menor barra é igual a 20 unidades.",
     "correta": true,
     "explicacao_acerto": "Correto! Maior (35) − menor (15) = 20.",
-    "explicacao_erro": "A afirmação é verdadeiro (Maior (35) − menor (15) = 20).",
+    "explicacao_erro": "A afirmação é verdadeira (maior: 35; menor: 15; diferença: 20).",
     "figura": {
       "molde": "grafico_colunas",
       "dados": {
@@ -1365,9 +1365,9 @@
     "explicacao_acerto": "Correto! 20 + 15 = 35; 35 ÷ 50 = 70%.",
     "explicacao_erro": "A resposta correta é 70% (20 + 15 = 35; 35 ÷ 50 = 70%).",
     "explicacao_alternativas": {
-      "C": "50% não confere: 25/50.",
-      "B": "60% não confere: 30/50.",
-      "D": "80% não confere: 40/50."
+      "C": "25/50.",
+      "B": "30/50.",
+      "D": "40/50."
     },
     "figura": {
       "molde": "tabela",
@@ -1463,8 +1463,8 @@
     "explicacao_erro": "A barra de 84 pareceria ter o dobro da altura da de 82.",
     "explicacao_alternativas": {
       "A": "Não afeta o título.",
-      "C": "Transforma em pizza não confere: não muda o tipo.",
-      "D": "Torna os números negativos não confere: não muda o sinal."
+      "C": "Não muda o tipo.",
+      "D": "Não muda o sinal."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1508,9 +1508,9 @@
     "explicacao_acerto": "Correto! 25% de 120 = 120 ÷ 4 = 30 pessoas.",
     "explicacao_erro": "A resposta correta é 30 (25% de 120 = 120 ÷ 4 = 30 pessoas).",
     "explicacao_alternativas": {
-      "A": "20 não confere: erro de fração.",
-      "B": "25 não confere: repetiu o %.",
-      "D": "45 não confere: 37,5%."
+      "A": "25% = 1/4, e 120 ÷ 4 = 30, não 20.",
+      "B": "Repetiu o %.",
+      "D": "37,5%."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -1556,9 +1556,9 @@
     "explicacao_acerto": "Correto! Meninas em Ciências = 16; total = 80; 16 ÷ 80 = 0,20 = 20%.",
     "explicacao_erro": "16 de 80 alunos equivalem a 20%.",
     "explicacao_alternativas": {
-      "A": "15% não confere: 12/80.",
-      "C": "25% não confere: 20/80.",
-      "B": "30% não confere: 24/80."
+      "A": "12/80.",
+      "C": "20/80.",
+      "B": "24/80."
     },
     "figura": {
       "molde": "tabela",
@@ -1648,9 +1648,9 @@
     "explicacao_acerto": "Correto! 20% + 30% + 25% = 75%.",
     "explicacao_erro": "Somando as três primeiras porcentagens: 75%.",
     "explicacao_alternativas": {
-      "C": "50% não confere: até a 2ª classe.",
-      "B": "65% não confere: erro de soma.",
-      "D": "80% não confere: erro de soma."
+      "C": "Até a 2ª classe.",
+      "B": "20% + 30% + 25% = 75%.",
+      "D": "20% + 30% + 25% = 75%."
     },
     "figura": {
       "molde": "tabela",

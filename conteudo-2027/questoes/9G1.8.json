@@ -690,7 +690,7 @@
     "explicacao_acerto": "Certo! Metade de 360° é 180°.",
     "explicacao_erro": "A resposta correta é 180° (Metade de 360° é 180°).",
     "explicacao_alternativas": {
-      "A": "90° não confere: 90° é um quarto.",
+      "A": "90° é um quarto.",
       "C": "270° são três quartos.",
       "B": "360° é a volta toda."
     }
@@ -753,7 +753,7 @@
     "explicacao_alternativas": {
       "B": "Sobre a circunferência é o ângulo inscrito.",
       "C": "Fora é ângulo excêntrico externo.",
-      "D": "no meio de uma corda não confere: incorreto."
+      "D": "Um ângulo central tem vértice no centro da circunferência, não no meio de uma corda."
     },
     "figura": {
       "molde": "circunferencia",
@@ -818,11 +818,11 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Raio e tangente são sempre perpendiculares (90°).",
-    "explicacao_erro": "A resposta correta é 90° (Raio e tangente são sempre perpendiculares (90°)).",
+    "explicacao_erro": "A resposta correta é 90°: raio e tangente são sempre perpendiculares.",
     "explicacao_alternativas": {
-      "A": "45° não confere: incorreto.",
-      "C": "60° não confere: incorreto.",
-      "D": "180° não confere: não é raso."
+      "A": "O raio e a reta tangente no ponto de tangência são perpendiculares (90°).",
+      "C": "O raio e a reta tangente no ponto de tangência são perpendiculares (90°).",
+      "D": "Não é raso."
     },
     "figura": {
       "molde": "circunferencia",
@@ -848,7 +848,7 @@
     "enunciado": "O vértice de um <strong>ângulo inscrito</strong> fica fora da circunferência.",
     "correta": false,
     "explicacao_acerto": "Falso! O vértice fica exatamente sobre a circunferência.",
-    "explicacao_erro": "A afirmação é falso. O vértice fica exatamente sobre a circunferência."
+    "explicacao_erro": "A afirmação é falsa. O vértice fica exatamente sobre a circunferência."
   },
   {
     "id": "9G1.8_q066",
@@ -968,9 +968,9 @@
     "explicacao_acerto": "Correto! Ambos medem 96° ÷ 2 = 48°.",
     "explicacao_erro": "Ângulos inscritos no mesmo arco são iguais.",
     "explicacao_alternativas": {
-      "A": "24° não confere: dividiu por 4.",
-      "C": "96° não confere: 96° é o central.",
-      "B": "192° não confere: dobrou."
+      "A": "Dividiu por 4.",
+      "C": "96° é o central.",
+      "B": "Dobrou."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1181,9 +1181,9 @@
     "explicacao_acerto": "Correto! 360° ÷ 3 = 120°.",
     "explicacao_erro": "A resposta correta é 120°. 360° ÷ 3 = 120°.",
     "explicacao_alternativas": {
-      "A": "90° não confere: 1/4.",
-      "B": "150° não confere: incorreto.",
-      "D": "180° não confere: 1/2."
+      "A": "1/4.",
+      "B": "360° ÷ 3 = 120°, não 150°.",
+      "D": "1/2."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1255,9 +1255,9 @@
     "explicacao_acerto": "Brilhante! 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.",
     "explicacao_erro": "A resposta correta é 90°. 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.",
     "explicacao_alternativas": {
-      "A": "30° não confere: 30° é o valor de x.",
+      "A": "30° é o valor de x.",
       "B": "45° é o ângulo inscrito.",
-      "C": "120° não confere: incorreto."
+      "C": "Com x = 30°, o ângulo central é 3 × 30° = 90°, não 120°."
     },
     "figura": {
       "molde": "circunferencia",
@@ -1329,9 +1329,9 @@
     "explicacao_acerto": "Excelente! Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°.",
     "explicacao_erro": "A resposta correta é 75° (Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°).",
     "explicacao_alternativas": {
-      "B": "100° não confere: incorreto.",
+      "B": "O arco mede (5/12) × 360° = 150°; o ângulo inscrito é metade: 75°.",
       "C": "150° é a medida do arco/central.",
-      "D": "180° não confere: incorreto."
+      "D": "O arco mede (5/12) × 360° = 150°; o ângulo inscrito é metade: 75°."
     },
     "figura": {
       "molde": "circunferencia",

@@ -470,9 +470,9 @@
     "explicacao_acerto": "Correto! Dobro de x é 2x; somando 5 temos 2x + 5 = 17.",
     "explicacao_erro": "Traduzindo passo a passo: 2x + 5 = 17.",
     "explicacao_alternativas": {
-      "B": "x + 2 = 17 não confere: faltou o dobro.",
+      "B": "Faltou o dobro.",
       "C": "Seria o dobro da soma.",
-      "D": "5x + 2 = 17 não confere: inverteu 2 e 5."
+      "D": "Inverteu 2 e 5."
     },
     "figura": {
       "molde": "tabela",
@@ -517,9 +517,9 @@
     "explicacao_acerto": "Correto! \"No mínimo 18\" significa maior ou igual a 18 (x ≥ 18).",
     "explicacao_erro": "Inclui o valor 18 e todos acima: x ≥ 18.",
     "explicacao_alternativas": {
-      "A": "x < 18 não confere: menor que 18.",
-      "D": "x ≤ 18 não confere: no máximo 18.",
-      "C": "x > 18 não confere: exclui o 18."
+      "A": "Menor que 18.",
+      "D": "No máximo 18.",
+      "C": "Exclui o 18."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -560,8 +560,8 @@
     "explicacao_erro": "3 cadernos a x reais custam 3x.",
     "explicacao_alternativas": {
       "A": "Somou em vez de multiplicar.",
-      "B": "x/3 = 36 não confere: dividiu.",
-      "D": "36x = 3 não confere: inverteu."
+      "B": "Dividiu.",
+      "D": "Inverteu."
     },
     "figura": {
       "molde": "tabela",
@@ -606,7 +606,7 @@
     "explicacao_alternativas": {
       "B": "Inverteu os valores.",
       "C": "Produto em vez de soma.",
-      "A": "Equações incorretas."
+      "A": "2x + y não representa a soma simples, e x = 4 não é a diferença entre x e y."
     },
     "figura": {
       "molde": "tabela",
@@ -651,8 +651,8 @@
     "explicacao_acerto": "Correto! \"No máximo 500\" equivale a c ≤ 500.",
     "explicacao_erro": "Pode ser menor ou igual a 500 kg.",
     "explicacao_alternativas": {
-      "C": "c ≥ 500 não confere: mínimo 500.",
-      "B": "c > 500 não confere: acima de 500.",
+      "C": "Mínimo 500.",
+      "B": "Acima de 500.",
       "D": "Apenas exatamente 500."
     },
     "figura": {
@@ -845,7 +845,7 @@
     "explicacao_alternativas": {
       "A": "Inverteu fixa e variável.",
       "C": "Somou taxas diferentes.",
-      "D": "P = 6x − 2 não confere: subtraiu."
+      "D": "Subtraiu."
     },
     "figura": {
       "molde": "tabela",
@@ -890,9 +890,9 @@
     "explicacao_acerto": "Correto! Metade é dividir por 2: x/2 = 9.",
     "explicacao_erro": "A resposta correta é x/2 = 9 (Metade é dividir por 2: x/2 = 9).",
     "explicacao_alternativas": {
-      "B": "2x = 9 não confere: dobro.",
-      "A": "x − 2 = 9 não confere: subtraiu 2.",
-      "D": "x + 2 = 9 não confere: somou 2."
+      "B": "Dobro.",
+      "A": "Subtraiu 2.",
+      "D": "Somou 2."
     }
   },
   {
@@ -917,9 +917,9 @@
     "explicacao_acerto": "Correto! Consecutivo de x é x + 1.",
     "explicacao_erro": "A resposta correta é x + (x + 1) = 25 (Consecutivo de x é x + 1).",
     "explicacao_alternativas": {
-      "B": "x + 2x = 25 não confere: dobro.",
-      "C": "x − (x + 1) = 25 não confere: diferença.",
-      "A": "2x = 25 não confere: faltou o +1."
+      "B": "Dobro.",
+      "C": "Diferença.",
+      "A": "Faltou o +1."
     }
   },
   {
@@ -945,8 +945,8 @@
     "explicacao_erro": "Somando as duas idades: 2x + 3 = 27.",
     "explicacao_alternativas": {
       "B": "Faltou a idade de Ana.",
-      "C": "3x = 27 não confere: triplo.",
-      "D": "x − 3 = 27 não confere: subtraiu."
+      "C": "Triplo.",
+      "D": "Subtraiu."
     }
   },
   {
@@ -971,9 +971,9 @@
     "explicacao_acerto": "Correto! 30q > 300.",
     "explicacao_erro": "Mais de R$ 300 significa estritamente maior (>).",
     "explicacao_alternativas": {
-      "A": "30q < 300 não confere: menos de 300.",
-      "C": "q + 30 > 300 não confere: somou.",
-      "D": "30q = 300 não confere: exatamente 300."
+      "A": "Menos de 300.",
+      "C": "Somou.",
+      "D": "Exatamente 300."
     }
   },
   {
@@ -998,9 +998,9 @@
     "explicacao_acerto": "Correto! x − 10 = 4.",
     "explicacao_erro": "A resposta correta é x − 10 = 4 (x − 10 = 4).",
     "explicacao_alternativas": {
-      "B": "x + 10 = 4 não confere: soma.",
-      "A": "10x = 4 não confere: produto.",
-      "D": "x/10 = 4 não confere: divisão."
+      "B": "Soma.",
+      "A": "Produto.",
+      "D": "Divisão."
     }
   },
   {
@@ -1074,7 +1074,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "A equação x + y = 10 tem apenas uma única solução real.",
+    "enunciado": "A equação x + y = 10 tem uma única solução real.",
     "correta": false,
     "explicacao_acerto": "Correto! Uma equação linear com duas variáveis tem infinitas soluções (ex.: 5+5, 6+4, 3+7...).",
     "explicacao_erro": "Para solução única precisamos de um sistema."
@@ -1101,9 +1101,9 @@
     "explicacao_acerto": "Correto! Perímetro = 4L = 20.",
     "explicacao_erro": "A resposta correta é 4L = 20 (Perímetro = 4L = 20).",
     "explicacao_alternativas": {
-      "B": "L² = 20 não confere: área.",
-      "C": "2L = 20 não confere: dois lados.",
-      "A": "L + 4 = 20 não confere: somou."
+      "B": "Área.",
+      "C": "Dois lados.",
+      "A": "Somou."
     }
   },
   {
@@ -1128,9 +1128,9 @@
     "explicacao_acerto": "Correto! Compra 1: 2c + l = 22; Compra 2: c + 2l = 14.",
     "explicacao_erro": "Cada linha da tabela gera uma equação.",
     "explicacao_alternativas": {
-      "B": "Não bate com a tabela.",
-      "C": "2c + 2l = 22 e c + l = 14 não confere: não bate.",
-      "D": "c + l = 36 e c = l não confere: não bate."
+      "B": "Os coeficientes não correspondem às quantidades da compra 1 (2c + l = 22) e da compra 2 (c + 2l = 14).",
+      "C": "Os coeficientes não correspondem às quantidades da compra 1 (2c + l = 22) e da compra 2 (c + 2l = 14).",
+      "D": "Os coeficientes não correspondem às quantidades da compra 1 (2c + l = 22) e da compra 2 (c + 2l = 14)."
     },
     "figura": {
       "molde": "tabela",
@@ -1178,7 +1178,7 @@
     "explicacao_acerto": "Correto! 400 + 50x ≤ 900.",
     "explicacao_erro": "\"Sem ultrapassar\" significa menor ou igual (≤).",
     "explicacao_alternativas": {
-      "A": "400 + 50x ≥ 900 não confere: pelo menos 900.",
+      "A": "Pelo menos 900.",
       "C": "Inverteu fixo e variável.",
       "D": "Somou indevidamente."
     },
@@ -1229,9 +1229,9 @@
     "explicacao_acerto": "Correto! P = 2 × (x + 3 + x) = 2(2x + 3) = 26.",
     "explicacao_erro": "Perímetro = dobro da soma dos lados.",
     "explicacao_alternativas": {
-      "B": "x(x + 3) = 26 não confere: modela a área.",
+      "B": "Modela a área.",
       "A": "Apenas meio perímetro.",
-      "D": "x + 3 = 26 não confere: apenas um lado."
+      "D": "Apenas um lado."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1325,9 +1325,9 @@
     "explicacao_acerto": "Correto! Igualando os custos: 50 + 80x = 110 + 60x.",
     "explicacao_erro": "Fixo + mensalidade × meses em cada plano.",
     "explicacao_alternativas": {
-      "B": "50x + 80 = 110x + 60 não confere: inverteu taxas.",
+      "B": "Inverteu taxas.",
       "C": "Somou fixo e mensal.",
-      "A": "80 − 60 = 50 não confere: incompleta."
+      "A": "Falta a variável x e a expressão não iguala os custos dos dois planos."
     },
     "figura": {
       "molde": "tabela",
@@ -1415,7 +1415,7 @@
     "explicacao_acerto": "Correto! Veículos: c + m = 15; Rodas: 4c + 2m = 44.",
     "explicacao_erro": "Cada carro tem 4 rodas e cada moto tem 2.",
     "explicacao_alternativas": {
-      "B": "c + m = 44 e 4c + 2m = 15 não confere: trocou os totais.",
+      "B": "Trocou os totais.",
       "C": "Trocou o nº de rodas.",
       "D": "Sinais incorretos."
     },
@@ -1508,9 +1508,9 @@
     "explicacao_acerto": "Correto! x + x/3 = 20.",
     "explicacao_erro": "A resposta correta é x + x/3 = 20 (x + x/3 = 20).",
     "explicacao_alternativas": {
-      "A": "3x + x = 20 não confere: triplo.",
-      "C": "x − x/3 = 20 não confere: subtraído.",
-      "D": "x/3 = 20 não confere: faltou somar x."
+      "A": "Triplo.",
+      "C": "Subtraído.",
+      "D": "Faltou somar x."
     },
     "figura": {
       "molde": "tabela",
@@ -1555,9 +1555,9 @@
     "explicacao_acerto": "Correto! Quantidade: i + m = 100; Receita: 40i + 20m = 3200.",
     "explicacao_erro": "Cada tipo multiplica seu respectivo preço.",
     "explicacao_alternativas": {
-      "B": "i + m = 3200 e 40i + 20m = 100 não confere: trocou totais.",
-      "A": "20i + 40m = 3200 e i + m = 100 não confere: trocou preços.",
-      "D": "i − m = 100 e 40i + 20m = 3200 não confere: subtração errada."
+      "B": "Trocou totais.",
+      "A": "Trocou preços.",
+      "D": "Subtração errada."
     },
     "figura": {
       "molde": "tabela",
@@ -1603,7 +1603,7 @@
     "explicacao_erro": "Volume restante = inicial − vazão × tempo.",
     "explicacao_alternativas": {
       "B": "Enchendo em vez de esvaziando.",
-      "C": "1000 − 20t > 400 não confere: mais de 400 L.",
+      "C": "Mais de 400 L.",
       "A": "Ignorou o volume inicial."
     },
     "figura": {
@@ -1697,7 +1697,7 @@
     "explicacao_alternativas": {
       "B": "Apenas a soma dos algarismos.",
       "C": "Inverteu dezena e unidade.",
-      "D": "du não confere: produto."
+      "D": "Produto."
     },
     "figura": {
       "molde": "tabela",
@@ -1731,7 +1731,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um vendedor recebe R$ 1 200 fixos + R$ 50 por venda (tabela). Quantas vendas mínimas (x) ele precisa fazer para ganhar exatamente R$ 2 000?",
+    "enunciado": "Um vendedor recebe R$ 1 200 fixos + R$ 50 por venda (tabela). Quantas vendas (x) ele precisa fazer para ganhar exatamente R$ 2 000?",
     "resposta": "16",
     "erros_previstos": [
       {

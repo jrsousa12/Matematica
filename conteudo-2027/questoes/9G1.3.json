@@ -451,7 +451,7 @@
     "enunciado": "A planificação de um <strong>cilindro</strong> é formada por 1 retângulo e 2 círculos.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! O retângulo forma a lateral curva e os 2 círculos são as bases.",
-    "explicacao_erro": "A afirmação é verdadeiro. O retângulo forma a lateral curva e os 2 círculos são as bases."
+    "explicacao_erro": "A afirmação é verdadeira. O retângulo forma a lateral curva e os 2 círculos são as bases."
   },
   {
     "id": "9G1.3_q053",
@@ -530,9 +530,9 @@
     "explicacao_acerto": "Isso! Uma base circular e a lateral em forma de setor circular.",
     "explicacao_erro": "Veja a imagem de um cone aberto.",
     "explicacao_alternativas": {
-      "B": "2 círculos e 1 retângulo não confere: essa é do cilindro.",
+      "B": "Essa é do cilindro.",
       "A": "Essa é da pirâmide quadrada.",
-      "D": "6 quadrados não confere: essa é do cubo."
+      "D": "Essa é do cubo."
     },
     "figura": {
       "molde": "planificacao",
@@ -632,7 +632,7 @@
     "enunciado": "A <strong>esfera</strong> possui uma planificação exata formada apenas por polígonos.",
     "correta": false,
     "explicacao_acerto": "Falso! A esfera não pode ser planificada sem distorção.",
-    "explicacao_erro": "A afirmação é falso. A esfera não pode ser planificada sem distorção."
+    "explicacao_erro": "A afirmação é falsa. A esfera não pode ser planificada sem distorção."
   },
   {
     "id": "9G1.3_q060",
@@ -757,7 +757,7 @@
     "explicacao_erro": "Identifique as 2 bases triangulares.",
     "explicacao_alternativas": {
       "A": "Cubo tem 6 quadrados.",
-      "C": "cone não confere: cone tem círculo.",
+      "C": "Cone tem círculo.",
       "D": "Cilindro tem retângulo e círculos."
     },
     "figura": {
@@ -833,9 +833,9 @@
     "explicacao_acerto": "Correto! Caixa retangular aberta lembra um paralelepípedo.",
     "explicacao_erro": "Observe as faces retangulares.",
     "explicacao_alternativas": {
-      "B": "cone não confere: cone é pontudo.",
-      "A": "cilindro não confere: cilindro é redondo.",
-      "D": "esfera não confere: esfera é redonda."
+      "B": "Cone é pontudo.",
+      "A": "Cilindro é redondo.",
+      "D": "Esfera é redonda."
     }
   },
   {
@@ -938,8 +938,8 @@
     "explicacao_acerto": "Perfeito! Essa é uma das 11 planificações válidas do cubo.",
     "explicacao_erro": "Confira se os 6 quadrados dobram sem sobreposição.",
     "explicacao_alternativas": {
-      "B": "pirâmide não confere: não há triângulos.",
-      "C": "prisma triangular não confere: não há triângulos.",
+      "B": "Não há triângulos.",
+      "C": "Não há triângulos.",
       "D": "Todas as 6 faces são quadrados iguais."
     },
     "figura": {
@@ -1025,8 +1025,8 @@
     "explicacao_acerto": "Correto! Frente/trás, esquerda/direita e cima/baixo.",
     "explicacao_erro": "A resposta correta é 3 (Frente/trás, esquerda/direita e cima/baixo).",
     "explicacao_alternativas": {
-      "A": "2 não confere: 6 ÷ 2 = 3 pares.",
-      "C": "4 não confere: 6 ÷ 2 = 3 pares.",
+      "A": "6 ÷ 2 = 3 pares.",
+      "C": "6 ÷ 2 = 3 pares.",
       "D": "6 é o total de faces."
     },
     "figura": {
@@ -1111,7 +1111,7 @@
     "explicacao_alternativas": {
       "A": "Calculou 6×2 em vez de 6×2².",
       "B": "Errou a área do quadrado.",
-      "D": "48 cm² não confere: dobrou o resultado."
+      "D": "Dobrou o resultado."
     },
     "figura": {
       "molde": "planificacao",
@@ -1172,7 +1172,7 @@
     "explicacao_alternativas": {
       "A": "Somou em vez de multiplicar.",
       "B": "Dividiu por 2 sem motivo.",
-      "C": "120 cm² não confere: dobrou a área."
+      "C": "Dobrou a área."
     },
     "figura": {
       "molde": "planificacao",
@@ -1195,7 +1195,7 @@
     "enunciado": "Se uma planificação tem <strong>1 quadrado e 4 triângulos</strong>, ela nunca forma um cubo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Forma uma pirâmide quadrada, não um cubo.",
-    "explicacao_erro": "A afirmação é verdadeiro. Forma uma pirâmide quadrada, não um cubo.",
+    "explicacao_erro": "A afirmação é verdadeira. Forma uma pirâmide quadrada, não um cubo.",
     "figura": {
       "molde": "planificacao",
       "dados": {
@@ -1287,7 +1287,7 @@
     "explicacao_erro": "São 11 arranjos clássicos de 6 quadrados (hexaminós).",
     "explicacao_alternativas": {
       "A": "6 é o número de faces.",
-      "C": "8 não confere: existem mais de 8.",
+      "C": "Existem mais de 8.",
       "D": "12 é o número de arestas."
     },
     "figura": {
@@ -1347,9 +1347,9 @@
     "explicacao_acerto": "Excelente! 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².",
     "explicacao_erro": "A resposta correta é 52 cm². 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².",
     "explicacao_alternativas": {
-      "A": "24 cm² não confere: 24 é o volume.",
+      "A": "24 é o volume.",
       "B": "26 é apenas metade da área total.",
-      "D": "72 cm² não confere: incorreto."
+      "D": "2(2·3 + 2·4 + 3·4) = 2 × 26 = 52 cm², não 72 cm²."
     },
     "figura": {
       "molde": "solido",

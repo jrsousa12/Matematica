@@ -552,9 +552,9 @@
     "explicacao_acerto": "Certo! 5² + 12² = 25 + 144 = 169 = 13².",
     "explicacao_erro": "Verifique qual satisfaz a² + b² = c².",
     "explicacao_alternativas": {
-      "A": "2, 3 e 4 não confere: 4 + 9 = 13 ≠ 16.",
-      "C": "4, 5 e 6 não confere: 16 + 25 = 41 ≠ 36.",
-      "D": "6, 7 e 8 não confere: 36 + 49 = 85 ≠ 64."
+      "A": "4 + 9 = 13 ≠ 16.",
+      "C": "16 + 25 = 41 ≠ 36.",
+      "D": "36 + 49 = 85 ≠ 64."
     },
     "figura": {
       "molde": "pitagoras",
@@ -643,7 +643,7 @@
     "explicacao_acerto": "Correto! 9 + 16 = 25 cm².",
     "explicacao_erro": "A resposta correta é 25 cm². 9 + 16 = 25 cm².",
     "explicacao_alternativas": {
-      "A": "7 cm² não confere: subtraiu as áreas.",
+      "A": "Subtraiu as áreas.",
       "B": "Multiplicou as áreas.",
       "D": "5 cm é o lado da hipotenusa, não a área."
     },
@@ -729,9 +729,9 @@
     "explicacao_acerto": "Certo! √(6² + 8²) = √100 = 10 m.",
     "explicacao_erro": "A resposta correta é 10 m. √(6² + 8²) = √100 = 10 m.",
     "explicacao_alternativas": {
-      "A": "9 m não confere: 9² = 81 ≠ 100.",
-      "C": "12 m não confere: 12² = 144 ≠ 100.",
-      "B": "14 m não confere: 14 é 6 + 8."
+      "A": "9² = 81 ≠ 100.",
+      "C": "12² = 144 ≠ 100.",
+      "B": "14 é 6 + 8."
     },
     "figura": {
       "molde": "pitagoras",
@@ -820,9 +820,9 @@
     "explicacao_acerto": "Isso! 144 + 256 = 400 → √400 = 20.",
     "explicacao_erro": "Note que é o terno (3, 4, 5) multiplicado por 4.",
     "explicacao_alternativas": {
-      "B": "18 não confere: 18² = 324 ≠ 400.",
-      "C": "24 não confere: 24² = 576.",
-      "D": "28 não confere: 28 = 12 + 16."
+      "B": "18² = 324 ≠ 400.",
+      "C": "24² = 576.",
+      "D": "28 = 12 + 16."
     }
   },
   {
@@ -861,7 +861,7 @@
     "enunciado": "Um triângulo de lados <strong>5, 6 e 7</strong> é retângulo.",
     "correta": false,
     "explicacao_acerto": "Falso! 5² + 6² = 61 ≠ 49 = 7².",
-    "explicacao_erro": "A afirmação é falso. 5² + 6² = 61 ≠ 49 = 7².",
+    "explicacao_erro": "A afirmação é falsa. 5² + 6² = 61 ≠ 49 = 7².",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -900,9 +900,9 @@
     "explicacao_acerto": "Muito bem! A diagonal é a hipotenusa: √(3² + 4²) = 5 cm.",
     "explicacao_erro": "Trace a diagonal do retângulo.",
     "explicacao_alternativas": {
-      "A": "6 cm não confere: 6² = 36 ≠ 25.",
-      "C": "7 cm não confere: 7 = 3 + 4.",
-      "D": "12 cm não confere: 12 é a área."
+      "A": "6² = 36 ≠ 25.",
+      "C": "7 = 3 + 4.",
+      "D": "12 é a área."
     },
     "figura": {
       "molde": "retangulo",
@@ -950,7 +950,7 @@
     "enunciado": "Os lados <strong>9, 12 e 15</strong> formam um triângulo retângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 81 + 144 = 225 = 15².",
-    "explicacao_erro": "A afirmação é verdadeiro. 81 + 144 = 225 = 15²."
+    "explicacao_erro": "A afirmação é verdadeira. 81 + 144 = 225 = 15²."
   },
   {
     "id": "9G2.4_q070",
@@ -974,9 +974,9 @@
     "explicacao_acerto": "Exato! c² = 1² + 1² = 2 → c = √2.",
     "explicacao_erro": "Extraia a raiz quadrada de 2.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 2 é c², não c.",
+      "A": "2 é c², não c.",
       "B": "A hipotenusa é maior que o cateto.",
-      "D": "√3 não confere: 1² + 1² = 2."
+      "D": "1² + 1² = 2."
     }
   },
   {
@@ -1103,7 +1103,7 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Certo! A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm.",
-    "explicacao_erro": "A resposta correta é 8 cm (A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm).",
+    "explicacao_erro": "A resposta correta é 8 cm: a altura divide a base ao meio (6 cm), então h = √(10² − 6²) = 8 cm.",
     "explicacao_alternativas": {
       "B": "6 cm é metade da base.",
       "C": "9² + 6² = 117 ≠ 100.",
@@ -1182,8 +1182,8 @@
     "explicacao_acerto": "Exato! d = √(12² + 5²) = √169 = 13 km.",
     "explicacao_erro": "Os deslocamentos formam um ângulo reto.",
     "explicacao_alternativas": {
-      "A": "15 km não confere: 15² = 225 ≠ 169.",
-      "C": "17 km não confere: 17 é a soma 12 + 5.",
+      "A": "15² = 225 ≠ 169.",
+      "C": "17 é a soma 12 + 5.",
       "D": "7 é a diferença 12 − 5."
     },
     "figura": {
@@ -1258,7 +1258,7 @@
     "explicacao_erro": "As diagonais do losango se cruzam em 90° no ponto médio.",
     "explicacao_alternativas": {
       "A": "8 cm é metade de uma diagonal.",
-      "B": "14 cm não confere: 14 cm = 6 + 8.",
+      "B": "14 cm = 6 + 8.",
       "D": "20 cm usa diagonais inteiras."
     },
     "figura": {
@@ -1364,7 +1364,7 @@
     "explicacao_acerto": "Brilhante! x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12.",
     "explicacao_erro": "A resposta correta é 12 (x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12).",
     "explicacao_alternativas": {
-      "A": "9 não confere: soma 3 + 3 + 3.",
+      "A": "Soma 3 + 3 + 3.",
       "C": "Terno 3, 4, 5 soma 12.",
       "B": "Terno 6, 8, 10 não é consecutivo."
     },
@@ -1435,9 +1435,9 @@
     "explicacao_acerto": "Exato! Diferença das bases = 14 − 8 = 6 cm. Lado = √(6² + 8²) = 10 cm.",
     "explicacao_erro": "Trace a altura formando um triângulo retângulo de catetos 6 e 8.",
     "explicacao_alternativas": {
-      "B": "9 cm não confere: 9² = 81 ≠ 100.",
-      "C": "11 cm não confere: 11² = 121.",
-      "D": "12 cm não confere: 12² = 144."
+      "B": "9² = 81 ≠ 100.",
+      "C": "11² = 121.",
+      "D": "12² = 144."
     },
     "figura": {
       "molde": "pitagoras",

@@ -1,47 +1,47 @@
 # Lição 9G1.5: Propriedades do triângulo
 
-Arquivo: `conteudo-2027/licoes/9G1.5.json`. Números entre ** ** aparecem destacados na cor do bimestre.
+Arquivo: `conteudo-2027/rascunho/licao-9G1.5.json`. Números entre ** ** aparecem destacados na cor do bimestre.
 
 ## Tela 1: Ideia
 
-Em todo triângulo, a soma dos três ângulos internos é sempre 180°, e cada lado deve ser menor que a soma dos outros dois lados (condição de existência).
+Todo triângulo segue duas regras. A soma dos três ângulos internos é sempre 180°. E cada lado é menor que a soma dos outros dois; se não for, os lados não se encontram para fechar o triângulo.
 
 ## Tela 2: Exemplo resolvido
 
 **Exemplo 1 — Soma dos ângulos internos.** Um triângulo tem dois ângulos internos medindo 48° e 72°. Quanto mede o terceiro ângulo?
 
-1. Somamos os dois ângulos conhecidos: 48° + 72° = **120°**.
-2. Subtraímos de 180°: 180° − 120° = **60°**.
+1. Some os dois ângulos que você já conhece: 48° + 72° = **120°**.
+2. Os três juntos dão 180°. Veja quanto falta: 180° − 120° = **60°**.
 3. Resposta: 60°.
 
 ## Tela 3: Exemplo resolvido
 
 **Exemplo 2 — Condição de existência.** É possível construir um triângulo com lados medindo 4 cm, 5 cm e 10 cm?
 
-1. Testamos se o maior lado é menor que a soma dos outros dois.
-2. Soma dos menores: 4 + 5 = **9** cm.
-3. Como 10 cm é **maior** que 9 cm, os lados menores não alcançam para fechar o triângulo.
-4. Resposta: Não é possível formar um triângulo.
+1. Compare o maior lado, 10 cm, com a soma dos outros dois.
+2. Some os dois menores: 4 + 5 = **9** cm.
+3. O lado de 10 cm é **maior** que 9 cm. Mesmo esticados em linha reta, os dois menores não chegam de uma ponta à outra.
+4. Resposta: não é possível formar um triângulo.
 
 ## Tela 4: Atenção
 
-- **Erro comum:** Achar que lados como 3 cm, 4 cm e 7 cm formam triângulo (porque 3 + 4 = 7).
-- **Jeito certo:** A soma de dois lados precisa ser ESTRITAMENTE MAIOR que o terceiro lado (3 + 4 = 7 fica apenas uma linha reta, não fecha triângulo).
+- **Erro comum:** Achar que lados de 3 cm, 4 cm e 7 cm formam um triângulo, porque 3 + 4 = 7.
+- **Jeito certo:** A soma precisa ser maior que o terceiro lado. Se for igual, os dois lados menores ficam deitados sobre o maior, e o triângulo não se abre.
 
 ## Tela 5: Agora é você
 
 Qual dos conjuntos de medidas abaixo pode formar um triângulo?
 
 - Resposta: C
-- Dica: Some os dois menores lados e veja se o resultado é estritamente maior que o maior lado.
+- Dica: Pense comigo: em cada opção, some os dois lados menores. Em qual delas a soma passa do lado maior?
 
 ## Ficha-resumo (também é a última tela)
 
-- Soma dos ângulos internos de qualquer triângulo = 180°.
-- Teorema do ângulo externo: um ângulo externo equivale à soma dos dois internos não adjacentes.
-- Desigualdade triangular: qualquer lado é menor que a soma dos outros dois (a < b + c).
-- Ao maior lado opõe-se o maior ângulo (e vice-versa).
+- Em qualquer triângulo, os três ângulos internos somam 180°.
+- Um ângulo externo é igual à soma dos dois internos que não são vizinhos dele.
+- Cada lado é menor que a soma dos outros dois (a < b + c).
+- O maior ângulo fica de frente para o maior lado.
 
 **Exemplo:** Os ângulos de um triângulo são x, 2x e 3x. Qual é o valor de x? = x + 2x + 3x = 180° → 6x = 180° → x = 30°.
 
-**Cuidado com:** Se a soma de dois lados der exatamente igual ao terceiro, não há triângulo.
+**Cuidado com:** Se a soma de dois lados der igual ao terceiro, não há triângulo.

@@ -459,7 +459,7 @@
     "explicacao_erro": "Conte quantos triângulos se formam a partir de um vértice.",
     "explicacao_alternativas": {
       "B": "Esqueceu de subtrair 2 antes de multiplicar.",
-      "C": "(n + 2) × 180° não confere: sinal trocado no 2.",
+      "C": "Sinal trocado no 2.",
       "D": "Não corresponde à triangulação."
     }
   },
@@ -519,7 +519,7 @@
     "explicacao_erro": "A resposta correta é 60°. 180° ÷ 3 = 60°.",
     "explicacao_alternativas": {
       "A": "3 × 45° = 135° ≠ 180°.",
-      "C": "90° não confere: 3 × 90° = 270°.",
+      "C": "3 × 90° = 270°.",
       "D": "120° é o ângulo externo."
     },
     "figura": {
@@ -648,7 +648,7 @@
     "enunciado": "A soma dos ângulos internos de um <strong>heptágono</strong> (7 lados) é <strong>900°</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! (7 − 2) × 180° = 5 × 180° = 900°.",
-    "explicacao_erro": "A afirmação é verdadeiro. (7 − 2) × 180° = 5 × 180° = 900°.",
+    "explicacao_erro": "A afirmação é verdadeira. (7 − 2) × 180° = 5 × 180° = 900°.",
     "figura": {
       "molde": "poligono",
       "dados": {
@@ -679,7 +679,7 @@
     "explicacao_acerto": "Certo! 540° ÷ 5 = 108°.",
     "explicacao_erro": "A resposta correta é 108°. 540° ÷ 5 = 108°.",
     "explicacao_alternativas": {
-      "A": "90° não confere: 90° é do quadrado.",
+      "A": "90° é do quadrado.",
       "C": "120° é do hexágono regular.",
       "B": "135° é do octógono regular."
     },
@@ -755,9 +755,9 @@
     "explicacao_acerto": "Isso! (n − 2) = 540° ÷ 180° = 3 → n = 5 (pentágono).",
     "explicacao_erro": "Divida 540° por 180° e some 2.",
     "explicacao_alternativas": {
-      "B": "4 não confere: 4 lados dão 360°.",
-      "C": "6 não confere: 6 lados dão 720°.",
-      "D": "7 não confere: 7 lados dão 900°."
+      "B": "4 lados dão 360°.",
+      "C": "6 lados dão 720°.",
+      "D": "7 lados dão 900°."
     }
   },
   {
@@ -805,8 +805,8 @@
     "explicacao_erro": "A resposta correta é 120°. 720° ÷ 6 = 120°.",
     "explicacao_alternativas": {
       "A": "108° é do pentágono.",
-      "C": "115° não confere: não é 720° ÷ 6.",
-      "D": "135° não confere: 135° é do octógono."
+      "C": "Não é 720° ÷ 6.",
+      "D": "135° é do octógono."
     },
     "figura": {
       "molde": "poligono",
@@ -860,9 +860,9 @@
     "explicacao_acerto": "Exato! 9 lados = eneágono.",
     "explicacao_erro": "Eneágono vem do grego para nove.",
     "explicacao_alternativas": {
-      "A": "Octógono não confere: 8 lados.",
-      "B": "Decágono não confere: 10 lados.",
-      "D": "Heptágono não confere: 7 lados."
+      "A": "8 lados.",
+      "B": "10 lados.",
+      "D": "7 lados."
     }
   },
   {
@@ -916,9 +916,9 @@
     "explicacao_acerto": "Isso! 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).",
     "explicacao_erro": "A resposta correta é 9. 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).",
     "explicacao_alternativas": {
-      "A": "7 não confere: 7 lados dão 900°.",
-      "B": "8 não confere: 8 lados dão 1080°.",
-      "C": "10 não confere: 10 lados dão 1440°."
+      "A": "7 lados dão 900°.",
+      "B": "8 lados dão 1080°.",
+      "C": "10 lados dão 1440°."
     },
     "figura": {
       "molde": "poligono",
@@ -948,7 +948,7 @@
       }
     ],
     "explicacao_acerto": "Exato! n = 360° ÷ 30° = 12 (dodecágono).",
-    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).",
+    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12, dodecágono).",
     "figura": {
       "molde": "poligono",
       "dados": {
@@ -981,7 +981,7 @@
     "explicacao_alternativas": {
       "B": "2 × 120° = 240° (sobra espaço).",
       "C": "4 × 120° = 480° (passa de 360°).",
-      "D": "6 não confere: 6 × 120° = 720°."
+      "D": "6 × 120° = 720°."
     },
     "figura": {
       "molde": "poligono",
@@ -1057,8 +1057,8 @@
     "explicacao_acerto": "Muito bem! Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.",
     "explicacao_erro": "A resposta correta é 144°. Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.",
     "explicacao_alternativas": {
-      "A": "120° não confere: 120° é do hexágono.",
-      "C": "135° não confere: 135° é do octógono.",
+      "A": "120° é do hexágono.",
+      "C": "135° é do octógono.",
       "D": "150° é do dodecágono."
     },
     "figura": {
@@ -1144,8 +1144,8 @@
     "explicacao_erro": "Ache o ângulo externo primeiro.",
     "explicacao_alternativas": {
       "A": "10 lados têm ângulo interno 144°.",
-      "B": "15 não confere: 15 lados têm 156°.",
-      "D": "18 não confere: 18 lados têm 160°."
+      "B": "15 lados têm 156°.",
+      "D": "18 lados têm 160°."
     },
     "figura": {
       "molde": "poligono",

@@ -474,9 +474,9 @@
     "explicacao_acerto": "Correto! Ana evoluiu 6 → 7 → 8.",
     "explicacao_erro": "Apenas Ana teve aumento em todos os bimestres.",
     "explicacao_alternativas": {
-      "A": "Beto não confere: caiu do 1º ao 3º.",
-      "C": "Caio não confere: oscilou.",
-      "D": "Nenhum não confere: ana subiu sempre."
+      "A": "Caiu do 1º ao 3º.",
+      "C": "Oscilou.",
+      "D": "Ana subiu sempre."
     },
     "figura": {
       "molde": "tabela",
@@ -579,7 +579,7 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! De 4 para 8 faltas houve duplicação exata.",
-    "explicacao_erro": "A resposta correta é verdadeiro (De 4 para 8 faltas houve duplicação exata).",
+    "explicacao_erro": "A resposta correta é verdadeiro (de 4 para 8 faltas houve duplicação exata).",
     "explicacao_alternativas": {
       "B": "2 × 4 = 8 (dobrou).",
       "C": "Aumentaram de 4 para 8.",
@@ -629,7 +629,7 @@
     "explicacao_erro": "A queda nas temperaturas costuma acompanhar menor procura por sorvete.",
     "explicacao_alternativas": {
       "B": "Inverno é a menor barra.",
-      "C": "Não há diferença entre estações não confere: varia de 20 a 80.",
+      "C": "Varia de 20 a 80.",
       "D": "Verão é a maior barra."
     },
     "figura": {
@@ -833,8 +833,8 @@
     "explicacao_acerto": "Correto! A Loja B registrou 30 em todos os períodos.",
     "explicacao_erro": "Constância significa valores iguais ao longo do tempo.",
     "explicacao_alternativas": {
-      "A": "Loja A não confere: variou.",
-      "C": "Loja C não confere: variou.",
+      "A": "Variou.",
+      "C": "Variou.",
       "D": "Loja B foi constante (30)."
     },
     "figura": {
@@ -892,9 +892,9 @@
     "explicacao_acerto": "Correto! De 1 para 2 também \"dobra\", mas o impacto é pequeno.",
     "explicacao_erro": "Percentuais sem base absoluta podem enganar.",
     "explicacao_alternativas": {
-      "B": "a cor das bicicletas não confere: irrelevante.",
-      "A": "o nome da rua não confere: irrelevante.",
-      "D": "a marca do capacete não confere: irrelevante."
+      "B": "Irrelevante.",
+      "A": "Irrelevante.",
+      "D": "Irrelevante."
     }
   },
   {
@@ -973,8 +973,8 @@
     "explicacao_acerto": "Correto! Resultados consistentes aumentam a confiança na conclusão.",
     "explicacao_erro": "Convergência de evidências fortalece um argumento.",
     "explicacao_alternativas": {
-      "A": "prova que uma copiou a outra não confere: não prova plágio.",
-      "C": "anula ambas não confere: não anula.",
+      "A": "Não prova plágio.",
+      "C": "Não anula.",
       "D": "Reprodutibilidade é positiva."
     }
   },
@@ -1000,9 +1000,9 @@
     "explicacao_acerto": "Correto! A média resume o conjunto sem descrever cada caso individual.",
     "explicacao_erro": "Há famílias com 0, 1, 2, 3 ou mais filhos.",
     "explicacao_alternativas": {
-      "B": "toda família tem exatamente 2 filhos não confere: falso.",
-      "A": "ninguém tem 1 filho não confere: falso.",
-      "D": "ninguém tem 3 filhos não confere: falso."
+      "B": "Falso.",
+      "A": "Falso.",
+      "D": "Falso."
     }
   },
   {
@@ -1130,9 +1130,9 @@
     "explicacao_acerto": "Correto! X: 80/200 = 40%; Y: 60/75 = 80%.",
     "explicacao_erro": "Comparar absolutos sem considerar o total induz ao erro.",
     "explicacao_alternativas": {
-      "B": "X tem o dobro de alunos.",
-      "C": "Porque 60 > 80 não confere: falso.",
-      "D": "Porque tabelas não mostram aprovação não confere: mostram."
+      "B": "X tem mais alunos (200 contra 75).",
+      "C": "Falso.",
+      "D": "Mostram."
     },
     "figura": {
       "molde": "tabela",
@@ -1373,7 +1373,7 @@
     "enunciado": "Pelo gráfico de colunas, é correto concluir que a diferença entre a maior e a menor turma é inferior a 15 alunos.",
     "correta": true,
     "explicacao_acerto": "Correto! 32 − 20 = 12 alunos (< 15).",
-    "explicacao_erro": "A afirmação é verdadeiro (32 − 20 = 12 alunos (< 15)).",
+    "explicacao_erro": "A afirmação é verdadeira (32 − 20 = 12 alunos, menor que 15).",
     "figura": {
       "molde": "grafico_colunas",
       "dados": {
@@ -1407,7 +1407,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "A tabela mostra o salário de dois grupos. Qual argumento é enganoso?",
+    "enunciado": "A tabela mostra os salários de uma equipe. Qual argumento é enganoso?",
     "alternativas": [
       "Dizer que todos ganham R$ 4 000",
       "Dizer que a moda é R$ 2 000",
@@ -1420,7 +1420,7 @@
     "explicacao_alternativas": {
       "B": "Verdadeiro (4 de 5).",
       "C": "12 000 − 2 000 = 10 000.",
-      "D": "Dizer que a mediana é R$ 2 000 não confere: verdadeiro."
+      "D": "Afirmação correta: ordenando os 5 salários, o valor central é R$ 2 000."
     },
     "figura": {
       "molde": "tabela",
@@ -1513,9 +1513,9 @@
     "explicacao_acerto": "Correto! Dois meses não provam o comportamento dos outros dez meses.",
     "explicacao_erro": "Amostras temporais curtas não sustentam conclusões anuais.",
     "explicacao_alternativas": {
-      "A": "usar barras verticais não confere: tipo adequado.",
-      "C": "mostrar vendas positivas não confere: sem problema.",
-      "D": "usar números inteiros não confere: sem problema."
+      "A": "Tipo adequado.",
+      "C": "Sem problema.",
+      "D": "Sem problema."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1603,7 +1603,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "O gráfico mostra aumento no número absoluto de casos e na população. O que é necessário calcular para saber se a situação realmente piorou?",
+    "enunciado": "A tabela mostra aumento no número absoluto de casos e na população. O que é necessário calcular para saber se a situação realmente piorou?",
     "alternativas": [
       "A moda dos nomes",
       "A soma dos anos",
@@ -1614,9 +1614,9 @@
     "explicacao_acerto": "Correto! Se a população cresceu proporcionalmente mais que os casos, a taxa caiu.",
     "explicacao_erro": "Comparar taxas relativas corrige o efeito do crescimento populacional.",
     "explicacao_alternativas": {
-      "B": "A soma dos anos não confere: não mede risco.",
-      "C": "O produto dos valores não confere: sem sentido.",
-      "A": "A moda dos nomes não confere: sem sentido."
+      "B": "Não mede risco.",
+      "C": "Sem sentido.",
+      "A": "Sem sentido."
     },
     "figura": {
       "molde": "tabela",
@@ -1665,8 +1665,8 @@
     "explicacao_erro": "Apesar do aumento absoluto, a incidência proporcional caiu.",
     "explicacao_alternativas": {
       "B": "Não dividiu pela nova população.",
-      "C": "manteve-se em 1% não confere: mudou.",
-      "D": "dobrou não confere: diminuiu."
+      "C": "Mudou.",
+      "D": "Diminuiu."
     },
     "figura": {
       "molde": "tabela",

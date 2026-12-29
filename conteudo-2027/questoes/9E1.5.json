@@ -401,9 +401,9 @@
     "explicacao_acerto": "Correto! (6 + 7 + 8) ÷ 3 = 21 ÷ 3 = 7.",
     "explicacao_erro": "Somando as 3 notas (21) e dividindo por 3: média 7.",
     "explicacao_alternativas": {
-      "B": "6 não confere: erro de divisão.",
-      "C": "8 não confere: erro de soma.",
-      "D": "9 não confere: maior nota."
+      "B": "(6 + 7 + 8) ÷ 3 = 21 ÷ 3 = 7.",
+      "C": "(6 + 7 + 8) ÷ 3 = 21 ÷ 3 = 7.",
+      "D": "Maior nota."
     },
     "figura": {
       "molde": "tabela",
@@ -452,9 +452,9 @@
     "explicacao_acerto": "Correto! (8 + 12 + 6 + 14) ÷ 4 = 40 ÷ 4 = 10.",
     "explicacao_erro": "A soma é 40; dividindo por 4 partidas: 10.",
     "explicacao_alternativas": {
-      "A": "8 não confere: erro de soma.",
-      "C": "9 não confere: erro de soma.",
-      "D": "11 não confere: erro de divisão."
+      "A": "(8 + 12 + 6 + 14) ÷ 4 = 40 ÷ 4 = 10.",
+      "C": "(8 + 12 + 6 + 14) ÷ 4 = 40 ÷ 4 = 10.",
+      "D": "(8 + 12 + 6 + 14) ÷ 4 = 40 ÷ 4 = 10."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -502,9 +502,9 @@
     "explicacao_acerto": "Correto! O valor 12 aparece duas vezes.",
     "explicacao_erro": "Moda é o valor com maior frequência: 12.",
     "explicacao_alternativas": {
-      "A": "10 não confere: aparece 1 vez.",
-      "B": "15 não confere: aparece 1 vez.",
-      "D": "20 não confere: aparece 1 vez."
+      "A": "Aparece 1 vez.",
+      "B": "Aparece 1 vez.",
+      "D": "Aparece 1 vez."
     },
     "figura": {
       "molde": "tabela",
@@ -561,9 +561,9 @@
     "explicacao_acerto": "Correto! Em 5 termos ordenados, o 3º é a mediana: 14.",
     "explicacao_erro": "O termo central da tabela é 14 min.",
     "explicacao_alternativas": {
-      "A": "10 não confere: valor mínimo.",
-      "C": "16 não confere: valor próximo.",
-      "B": "20 não confere: valor máximo."
+      "A": "Valor mínimo.",
+      "C": "Valor próximo.",
+      "B": "Valor máximo."
     },
     "figura": {
       "molde": "tabela",
@@ -620,8 +620,8 @@
     "explicacao_acerto": "Correto! (18 + 24) ÷ 2 = 42 ÷ 2 = 21 °C.",
     "explicacao_erro": "A média entre dois valores é o ponto médio: 21 °C.",
     "explicacao_alternativas": {
-      "B": "20 °C não confere: erro de soma.",
-      "C": "22 °C não confere: erro de divisão.",
+      "B": "(18 + 24) ÷ 2 = 42 ÷ 2 = 21 °C.",
+      "C": "(18 + 24) ÷ 2 = 42 ÷ 2 = 21 °C.",
       "D": "Muito próximo de 24."
     },
     "figura": {
@@ -843,9 +843,9 @@
     "explicacao_acerto": "Correto! 10 + 20 + 30 = 60 (e a média é 60 ÷ 3 = 20).",
     "explicacao_erro": "Primeiro somamos todos os valores: 60.",
     "explicacao_alternativas": {
-      "A": "30 não confere: falta dividir.",
-      "C": "50 não confere: erro de soma.",
-      "D": "90 não confere: erro de soma."
+      "A": "30 é apenas o último mês (ou 10 + 20); a soma dos três é 60.",
+      "C": "10 + 20 + 30 = 60.",
+      "D": "10 + 20 + 30 = 60."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -891,9 +891,9 @@
     "explicacao_acerto": "Correto! (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6.",
     "explicacao_erro": "A resposta correta é 6 ((4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6).",
     "explicacao_alternativas": {
-      "A": "5 não confere: erro de soma.",
-      "B": "7 não confere: erro de divisão.",
-      "D": "8 não confere: valor máximo."
+      "A": "(4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6.",
+      "B": "(4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6.",
+      "D": "Valor máximo."
     }
   },
   {
@@ -918,9 +918,9 @@
     "explicacao_acerto": "Correto! O número 4 aparece 3 vezes.",
     "explicacao_erro": "A resposta correta é 4 (O número 4 aparece 3 vezes).",
     "explicacao_alternativas": {
-      "A": "2 não confere: aparece 2 vezes.",
-      "C": "6 não confere: 1 vez.",
-      "B": "8 não confere: 1 vez."
+      "A": "Aparece 2 vezes.",
+      "C": "1 vez.",
+      "B": "1 vez."
     }
   },
   {
@@ -946,8 +946,8 @@
     "explicacao_erro": "Após ordenar, o valor do meio é 5.",
     "explicacao_alternativas": {
       "B": "2º termo após ordenar.",
-      "C": "7 não confere: 4º termo.",
-      "D": "9 não confere: último."
+      "C": "4º termo.",
+      "D": "Último."
     }
   },
   {
@@ -972,9 +972,9 @@
     "explicacao_acerto": "Correto! (5 + 9) ÷ 2 = 14 ÷ 2 = 7.",
     "explicacao_erro": "A resposta correta é 7 ((5 + 9) ÷ 2 = 14 ÷ 2 = 7).",
     "explicacao_alternativas": {
-      "A": "6 não confere: erro de soma.",
-      "C": "6,5 não confere: erro de divisão.",
-      "D": "7,5 não confere: erro de divisão."
+      "A": "(5 + 9) ÷ 2 = 14 ÷ 2 = 7.",
+      "C": "(5 + 9) ÷ 2 = 14 ÷ 2 = 7.",
+      "D": "(5 + 9) ÷ 2 = 14 ÷ 2 = 7."
     }
   },
   {
@@ -999,9 +999,9 @@
     "explicacao_acerto": "Correto! 100 ÷ 4 = 25.",
     "explicacao_erro": "A soma é 100 e 100 ÷ 4 = 25.",
     "explicacao_alternativas": {
-      "A": "20 não confere: erro de soma.",
-      "B": "30 não confere: erro de soma.",
-      "D": "35 não confere: erro de divisão."
+      "A": "(10 + 20 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25.",
+      "B": "(10 + 20 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25.",
+      "D": "(10 + 20 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25."
     }
   },
   {
@@ -1102,9 +1102,9 @@
     "explicacao_acerto": "Correto! 4 aparece 3 vezes.",
     "explicacao_erro": "O número mais frequente é 4.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 1 vez.",
-      "C": "5 não confere: não aparece.",
-      "B": "6 não confere: 1 vez."
+      "A": "1 vez.",
+      "C": "Não aparece.",
+      "B": "1 vez."
     }
   },
   {
@@ -1129,9 +1129,9 @@
     "explicacao_acerto": "Correto! (6×2 + 8×3) ÷ (2 + 3) = (12 + 24) ÷ 5 = 36 ÷ 5 = 7,2.",
     "explicacao_erro": "36 dividido pela soma dos pesos (5) = 7,2.",
     "explicacao_alternativas": {
-      "B": "6,8 não confere: erro de conta.",
+      "B": "(6×2 + 8×3) ÷ 5 = 36 ÷ 5 = 7,2.",
       "C": "Fez média simples.",
-      "D": "8,0 não confere: apenas P2."
+      "D": "Apenas P2."
     },
     "figura": {
       "molde": "tabela",
@@ -1179,9 +1179,9 @@
     "explicacao_acerto": "Correto! A nota 7 teve a maior frequência (9 alunos).",
     "explicacao_erro": "Procuramos a nota associada à maior contagem: 7.",
     "explicacao_alternativas": {
-      "A": "6 não confere: 4 alunos.",
-      "C": "8 não confere: 5 alunos.",
-      "D": "9 não confere: 2 alunos."
+      "A": "4 alunos.",
+      "C": "5 alunos.",
+      "D": "2 alunos."
     },
     "figura": {
       "molde": "tabela",
@@ -1234,9 +1234,9 @@
     "explicacao_acerto": "Correto! Ordenando: {8, 10, 14, 16, 20}; termo do meio = 14.",
     "explicacao_erro": "O 3º valor ordenado é 14.",
     "explicacao_alternativas": {
-      "A": "10 não confere: 2º valor.",
-      "B": "16 não confere: 4º valor.",
-      "D": "20 não confere: máximo."
+      "A": "2º valor.",
+      "B": "4º valor.",
+      "D": "Máximo."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1332,9 +1332,9 @@
     "explicacao_acerto": "Correto! (2000 + 2000 + 2000 + 2000 + 4000) ÷ 5 = 12 000 ÷ 5 = R$ 2 400.",
     "explicacao_erro": "A resposta correta é R$ 2 400 ((2000 + 2000 + 2000 + 2000 + 4000) ÷ 5 = 12 000 ÷ 5 = R$ 2 400).",
     "explicacao_alternativas": {
-      "A": "R$ 2 000 não confere: moda.",
-      "C": "R$ 2 800 não confere: erro de soma.",
-      "B": "R$ 3 000 não confere: erro de divisão."
+      "A": "Moda.",
+      "C": "12 000 ÷ 5 = R$ 2 400.",
+      "B": "12 000 ÷ 5 = R$ 2 400."
     },
     "figura": {
       "molde": "tabela",
@@ -1418,9 +1418,9 @@
     "explicacao_acerto": "Correto! Soma = 0×2 + 1×3 + 2×3 + 3×2 = 0 + 3 + 6 + 6 = 15; média = 15 ÷ 10 = 1,5.",
     "explicacao_erro": "Total de irmãos (15) dividido por 10 alunos = 1,5.",
     "explicacao_alternativas": {
-      "B": "1,2 não confere: erro de soma.",
-      "C": "1,8 não confere: erro de soma.",
-      "D": "2,0 não confere: erro de divisão."
+      "B": "Soma = 15; média = 15 ÷ 10 = 1,5.",
+      "C": "Soma = 15; média = 15 ÷ 10 = 1,5.",
+      "D": "Soma = 15; média = 15 ÷ 10 = 1,5."
     },
     "figura": {
       "molde": "tabela",
@@ -1523,9 +1523,9 @@
     "explicacao_acerto": "Correto! Soma necessária = 3 × 5,0 = 15,0; 15,0 − (4,5 + 5,2) = 5,3 m.",
     "explicacao_erro": "A resposta correta é 5,3 m (Soma necessária = 3 × 5,0 = 15,0; 15,0 − (4,5 + 5,2) = 5,3 m).",
     "explicacao_alternativas": {
-      "A": "5,1 m não confere: soma menor.",
-      "C": "5,2 m não confere: soma menor.",
-      "D": "5,5 m não confere: soma maior."
+      "A": "Soma menor.",
+      "C": "Soma menor.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "tabela",
@@ -1574,9 +1574,9 @@
     "explicacao_acerto": "Correto! (5×1 + 7×2 + 8×2) ÷ (1+2+2) = (5 + 14 + 16) ÷ 5 = 35 ÷ 5 = 7,0.",
     "explicacao_erro": "Soma ponderada = 35; soma dos pesos = 5; média = 7,0.",
     "explicacao_alternativas": {
-      "A": "6,5 não confere: erro de peso.",
-      "B": "6,8 não confere: erro de conta.",
-      "D": "7,4 não confere: erro de conta."
+      "A": "(5×1 + 7×2 + 8×2) ÷ 5 = 35 ÷ 5 = 7,0.",
+      "B": "(5×1 + 7×2 + 8×2) ÷ 5 = 35 ÷ 5 = 7,0.",
+      "D": "(5×1 + 7×2 + 8×2) ÷ 5 = 35 ÷ 5 = 7,0."
     },
     "figura": {
       "molde": "tabela",
@@ -1630,7 +1630,7 @@
     "explicacao_erro": "Frequência acumulada atinge 5 na linha do valor 20.",
     "explicacao_alternativas": {
       "A": "2 primeiros valores.",
-      "C": "30 não confere: últimos valores.",
+      "C": "Últimos valores.",
       "B": "Não está na lista."
     },
     "figura": {
@@ -1726,9 +1726,9 @@
     "explicacao_acerto": "Correto! Soma = 5 × 12 = 60. Os três maiores são 12, 15, 15 (soma 42). Logo a + b = 60 − 42 = 18.",
     "explicacao_erro": "60 − (12 + 15 + 15) = 18.",
     "explicacao_alternativas": {
-      "B": "Soma total errada.",
-      "C": "Soma total errada.",
-      "D": "Soma total errada."
+      "B": "Soma total = 60; 60 − (12 + 15 + 15) = 18.",
+      "C": "Soma total = 60; 60 − (12 + 15 + 15) = 18.",
+      "D": "Soma total = 60; 60 − (12 + 15 + 15) = 18."
     },
     "figura": {
       "molde": "tabela",

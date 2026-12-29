@@ -101,7 +101,9 @@ await C.gravar('config', [{ key: 'sessao_atual', value: { id: 's_teclado', tipo:
   corrente: plano[0], habilidade_atual: plano[0].habilidade, xp_ganho: 0, moedas_ganhas: 0, dominadas: [], medalhas: [], exibida_em: Date.now() } }]);
 await C.abrir('#/pratica');
 const larguraLeitura = await C.page.evaluate(() => document.getElementById('conteudo').getBoundingClientRect().width);
-ok(larguraLeitura <= 761, `computador, questão: coluna de leitura de no máximo 760 px (tem ${Math.round(larguraLeitura)})`);
+const comFigura = await C.page.locator('.card--questao > .figura').count() > 0; // com figura: 2 colunas (telas-tipos.css)
+const limite = comFigura ? 1080 : 760;
+ok(larguraLeitura <= limite + 1, `computador, questão ${comFigura ? 'com' : 'sem'} figura: no máximo ${limite} px (tem ${Math.round(larguraLeitura)})`);
 ok(await C.page.locator('.dica-teclado').isVisible(), 'computador: aparece a dica das teclas A, B, C e D');
 await C.page.keyboard.press(multipla.correta.toLowerCase());
 await C.page.waitForSelector('#proxima');

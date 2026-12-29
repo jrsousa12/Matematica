@@ -7,7 +7,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na adição e na subtração, o segredo é alinhar sempre unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena.",
+        "texto": "Para armar uma adição ou uma subtração, alinhe os algarismos pela casa: unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena. Veja na tabela como ficam o 387 e o 245.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -34,11 +34,11 @@
       },
       {
         "tipo": "texto",
-        "texto": "Quando a soma de uma coluna passa de 9, agrupamos 10 unidades na ordem seguinte (o famoso 'vai um'). Na subtração, se o algarismo de cima é menor, trocamos 1 unidade da ordem à esquerda por 10 na ordem atual."
+        "texto": "Na adição, quando uma coluna passa de 9, trocamos 10 unidades por 1 da casa à esquerda: é o “vai um”. Na subtração, se o algarismo de cima é menor, trocamos 1 da casa à esquerda por 10."
       },
       {
         "tipo": "texto",
-        "texto": "Em problemas do dia a dia, palavras como juntar, acrescentar e total indicam adição. Já diferença, quanto falta, troco e retirar indicam subtração.",
+        "texto": "Leia o problema e pense na situação. Em geral, juntar, acrescentar e achar o total pedem adição. Já retirar, achar a diferença, o troco ou quanto falta pedem subtração.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -73,9 +73,9 @@
         "titulo": "Exemplo 1 — Adição com reagrupamento",
         "enunciado": "Calcule 387 + 245.",
         "passos": [
-          "Passo 1: Nas unidades, 7 + 5 = 12. Fica 2 na unidade e vai 1 para a dezena.",
-          "Passo 2: Nas dezenas, 1 + 8 + 4 = 13. Fica 3 na dezena e vai 1 para a centena.",
-          "Passo 3: Nas centenas, 1 + 3 + 2 = 6.",
+          "Comece pelas unidades: 7 + 5 = 12. Fica 2 nas unidades e vai 1 para as dezenas.",
+          "Agora as dezenas, com o 1 que veio: 1 + 8 + 4 = 13. Fica 3 nas dezenas e vai 1 para as centenas.",
+          "Por fim, as centenas: 1 + 3 + 2 = 6.",
           "Resposta: 632."
         ]
       },
@@ -84,8 +84,8 @@
         "titulo": "Exemplo 2 — Subtração com troca",
         "enunciado": "Calcule 504 − 168.",
         "passos": [
-          "Passo 1: Na unidade, 4 é menor que 8. Como a dezena é 0, trocamos 1 centena (5 vira 4) por 10 dezenas, e depois 1 dezena (10 vira 9) por 10 unidades (4 vira 14).",
-          "Passo 2: Unidades: 14 − 8 = 6. Dezenas: 9 − 6 = 3. Centenas: 4 − 1 = 3.",
+          "Comece pelas unidades: não dá para tirar 8 de 4, e a casa das dezenas tem 0. Troque 1 centena por 10 dezenas (o 5 vira 4) e, depois, 1 dezena por 10 unidades (as 10 dezenas viram 9, e o 4 vira 14).",
+          "Agora subtraia casa por casa. Unidades: 14 − 8 = 6. Dezenas: 9 − 6 = 3. Centenas: 4 − 1 = 3.",
           "Resposta: 336."
         ]
       },
@@ -94,15 +94,15 @@
         "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
         "enunciado": "Uma escola recebeu 420 livros novos e passou a ter 1.150 livros na biblioteca. Quantos livros já existiam antes?",
         "passos": [
-          "Passo 1: Queremos saber a quantidade inicial antes do acréscimo, então fazemos 1.150 − 420.",
-          "Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena formam 11 centenas; 11 − 4 = 7.",
+          "Antes dos livros novos havia menos livros. Então tire os 420 que chegaram do total: 1.150 − 420.",
+          "Agora subtraia casa por casa. Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena são 11 centenas, e 11 − 4 = 7.",
           "Resposta: Já existiam 730 livros."
         ]
       }
     ],
     "leia_mais": [
-      "Quando você soma de cabeça, vale quebrar os números em partes fáceis: 47 + 38 = 47 + 3 + 35 = 50 + 35 = 85. Isso funciona porque a adição pode ser feita em qualquer ordem e agrupada como quisermos.",
-      "A subtração não tem essa liberdade: 10 − 3 não é o mesmo que 3 − 10. Um jeito seguro de conferir uma subtração é fazer a [[operação inversa]]: se 85 − 38 = 47, então 47 + 38 precisa dar 85."
+      "Para somar de cabeça, vale quebrar os números em partes fáceis: 47 + 38 = 47 + 3 + 35 = 50 + 35 = 85. Isso funciona porque, na adição, podemos trocar a ordem das parcelas e agrupá-las como quisermos.",
+      "A subtração não tem essa liberdade: 10 − 3 não é o mesmo que 3 − 10. Um jeito seguro de conferir uma subtração é fazer a [[operação inversa]], que é a adição: se 85 − 38 = 47, então 47 + 38 precisa dar 85."
     ]
   },
   {
@@ -113,7 +113,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "A multiplicação é uma soma de parcelas iguais. Ao armar a conta com dois algarismos no multiplicador, desloque a segunda linha uma casa para a esquerda (ou coloque um zero na unidade), pois multiplicamos por dezenas.",
+        "texto": "Multiplicar é somar parcelas iguais: na figura, 3 × 6 = 6 + 6 + 6 = 18. Ao multiplicar por um número de dois algarismos, a segunda linha da conta termina em zero, porque ali multiplicamos por dezenas.",
         "figura": {
           "molde": "retangulo",
           "dados": {
@@ -126,7 +126,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "A divisão reparte uma quantidade em partes iguais. O dividendo é igual ao divisor vezes o quociente mais o resto. Atenção: o resto sempre precisa ser menor que o divisor!",
+        "texto": "Dividir é repartir uma quantidade em partes iguais. O que não dá para repartir é o resto, sempre menor que o divisor. Para conferir a conta: dividendo = divisor × quociente + resto.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -158,16 +158,16 @@
       },
       {
         "tipo": "texto",
-        "texto": "Quando 'baixamos' um algarismo do dividendo e o número formado ainda é menor que o divisor, colocamos um 0 no quociente antes de baixar o próximo algarismo."
+        "texto": "Na divisão, depois de baixar um algarismo, o número formado pode ser menor que o divisor. Nesse caso, coloque 0 no quociente e só então baixe o próximo algarismo."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1 — Multiplicação por dois algarismos",
         "enunciado": "Calcule 146 × 23.",
         "passos": [
-          "Passo 1: Multiplicamos 146 por 3 (unidades): 146 × 3 = 438.",
-          "Passo 2: Multiplicamos 146 por 20 (dezenas): 146 × 20 = 2.920.",
-          "Passo 3: Somamos os dois resultados: 438 + 2.920 = 3.358.",
+          "Comece pelas 3 unidades do 23: 146 × 3 = 438.",
+          "Agora as 2 dezenas do 23, que valem 20: 146 × 20 = 2.920.",
+          "Por fim, some os dois resultados: 438 + 2.920 = 3.358.",
           "Resposta: 3.358."
         ]
       },
@@ -176,9 +176,9 @@
         "titulo": "Exemplo 2 — Divisão com zero intercalado no quociente",
         "enunciado": "Calcule 824 ÷ 4.",
         "passos": [
-          "Passo 1: Dividimos 8 centenas por 4, que dá 2 (resto 0).",
-          "Passo 2: Baixamos o 2. Como 2 é menor que 4, colocamos 0 no quociente e baixamos o 4, formando 24.",
-          "Passo 3: Dividimos 24 por 4, que dá 6 (resto 0).",
+          "Comece pelas centenas: 8 ÷ 4 = 2, com resto 0.",
+          "Agora baixe o 2 das dezenas. Como 2 é menor que 4, coloque 0 no quociente e baixe o 4, formando 24.",
+          "Por fim, divida 24 por 4: dá 6, com resto 0.",
           "Resposta: 206."
         ]
       },
@@ -187,16 +187,16 @@
         "titulo": "Exemplo 3 — Problema com resto (SAEB)",
         "enunciado": "Uma escola vai levar 142 alunos em vans que comportam no máximo 15 passageiros cada. Quantas vans serão necessárias para levar todos?",
         "passos": [
-          "Passo 1: Dividimos 142 por 15: 15 × 9 = 135, sobrando resto 7.",
-          "Passo 2: 9 vans levam 135 alunos, mas ainda sobram 7 alunos sem transporte.",
-          "Passo 3: Precisamos de mais 1 van para esses 7 alunos.",
+          "Descubra quantas vans ficam cheias, dividindo 142 por 15: como 15 × 9 = 135, são 9 vans, e o resto é 7.",
+          "Agora olhe para o resto: 9 vans levam 135 alunos, e 7 alunos ainda ficam sem transporte.",
+          "Esses 7 alunos também precisam ir, então é necessária mais 1 van: 9 + 1 = 10.",
           "Resposta: Serão necessárias 10 vans."
         ]
       }
     ],
     "leia_mais": [
-      "A multiplicação também pode ser quebrada em partes: 12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = 180. Essa ideia se chama [[propriedade distributiva]] e é a mesma que você vai usar mais tarde na álgebra.",
-      "Na divisão, confira sempre com a multiplicação: dividendo = divisor × quociente + resto. Em 47 ÷ 5 dá 9 e sobra 2, porque 5 × 9 + 2 = 47. O resto precisa ser sempre menor que o divisor."
+      "A multiplicação também pode ser quebrada em partes: 12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = 180. Essa ideia se chama [[propriedade distributiva]], e você vai usá-la também na álgebra.",
+      "Para conferir uma divisão, use a multiplicação: dividendo = divisor × quociente + resto. Por exemplo, 47 ÷ 5 dá 9 e sobra 2, porque 5 × 9 + 2 = 47. Se o resto for igual ao divisor ou maior que ele, ainda dá para continuar a divisão."
     ]
   },
   {
@@ -207,7 +207,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Os números inteiros incluem os positivos (+), os negativos (−) e o zero. Na reta numérica, os negativos ficam à esquerda do zero e representam dívidas, temperaturas abaixo de zero ou profundidade.",
+        "texto": "Os números inteiros são os positivos, os negativos e o zero. Na reta numérica, os negativos ficam à esquerda do zero. Eles aparecem em dívidas, em temperaturas abaixo de zero e em profundidades.",
         "figura": {
           "molde": "reta_numerica",
           "dados": {
@@ -230,7 +230,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "Na adição de inteiros: se os sinais são iguais, somamos os valores e mantemos o sinal. Se os sinais são diferentes, subtraímos o menor valor do maior e ficamos com o sinal do número de maior valor absoluto.",
+        "texto": "Para somar inteiros, observe os sinais. Sinais iguais: some os valores e mantenha o sinal. Sinais diferentes: subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -262,15 +262,15 @@
       },
       {
         "tipo": "texto",
-        "texto": "Na subtração de inteiros, tirar uma dívida equivale a ganhar: dois sinais de menos seguidos viram mais, ou seja, − (−5) = +5."
+        "texto": "Subtrair um número inteiro é somar o seu oposto. O oposto de −5 é 5, então − (−5) = +5. Pense em dinheiro: se alguém cancela uma dívida sua de 5 reais, você fica com 5 reais a mais."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1 — Sinais iguais e sinais diferentes",
         "enunciado": "Calcule (−8) + (−5) e (−12) + 7.",
         "passos": [
-          "Passo 1: Em (−8) + (−5), temos duas dívidas: somamos 8 + 5 = 13 e mantemos o sinal negativo: −13.",
-          "Passo 2: Em (−12) + 7, os sinais são diferentes: subtraímos 12 − 7 = 5. Como 12 tem maior módulo e é negativo, fica −5.",
+          "Em (−8) + (−5), os sinais são iguais: some os valores, 8 + 5 = 13, e mantenha o sinal negativo. O resultado é −13.",
+          "Em (−12) + 7, os sinais são diferentes: subtraia os valores, 12 − 7 = 5. O maior valor, sem o sinal, é o 12, que vem do −12. O resultado é −5.",
           "Resposta: −13 e −5."
         ]
       },
@@ -279,8 +279,8 @@
         "titulo": "Exemplo 2 — Subtração de número negativo",
         "enunciado": "Calcule 6 − (−9).",
         "passos": [
-          "Passo 1: Eliminamos os parênteses aplicando o oposto: − (−9) transforma-se em +9.",
-          "Passo 2: A expressão vira 6 + 9 = 15.",
+          "Troque a subtração pela soma do oposto. O oposto de −9 é 9, então − (−9) vira + 9.",
+          "Agora some: 6 + 9 = 15.",
           "Resposta: 15."
         ]
       },
@@ -289,15 +289,15 @@
         "titulo": "Exemplo 3 — Variação de temperatura (SAEB)",
         "enunciado": "De madrugada, a temperatura em uma cidade era de −3 °C. À tarde, subiu 11 °C. Qual temperatura foi registrada à tarde?",
         "passos": [
-          "Passo 1: Partimos de −3 e somamos +11: (−3) + 11.",
-          "Passo 2: Sinais diferentes: 11 − 3 = 8. Como 11 é maior e positivo, o resultado é +8.",
+          "Subir 11 °C é somar 11 à temperatura da madrugada: (−3) + 11.",
+          "Os sinais são diferentes, então subtraia os valores: 11 − 3 = 8. O maior valor, sem o sinal, é o 11, que é positivo. O resultado é +8.",
           "Resposta: 8 °C."
         ]
       }
     ],
     "leia_mais": [
-      "Os números negativos aparecem no termômetro, no saldo bancário e na altitude abaixo do nível do mar. Na reta numérica, somar um positivo é andar para a direita e somar um negativo é andar para a esquerda.",
-      "Subtrair um número é o mesmo que somar o seu [[oposto]]: 5 − (−3) = 5 + 3 = 8. Pense na temperatura: de −3 °C para 5 °C, ela subiu 8 graus."
+      "Os números negativos aparecem no termômetro, no saldo bancário e nas altitudes abaixo do nível do mar. Na reta numérica, somar um número positivo é andar para a direita, e somar um negativo é andar para a esquerda.",
+      "Subtrair um número é o mesmo que somar o seu [[oposto]]: 5 − (−3) = 5 + 3 = 8. Pense na temperatura: se ela passou de −3 °C para 5 °C, subiu 8 graus."
     ]
   },
   {
@@ -308,7 +308,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na multiplicação e na divisão de números inteiros, a regra de sinais é bem direta: sinais iguais dão resultado positivo (+), e sinais diferentes dão resultado negativo (−).",
+        "texto": "Para multiplicar ou dividir dois números inteiros, faça a conta com os valores, sem o sinal, e depois decida o sinal: sinais iguais dão resultado positivo, e sinais diferentes dão resultado negativo.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -340,19 +340,19 @@
       },
       {
         "tipo": "texto",
-        "texto": "Cuidado para não confundir com a adição! Na soma, (−3) + (−2) = −5 (juntamos dívidas). Já na multiplicação, (−3) × (−2) = +6 (sinais iguais dão positivo)."
+        "texto": "Cuidado para não usar essa regra na adição! Na soma, (−3) + (−2) = −5: juntamos duas dívidas. Já na multiplicação, (−3) × (−2) = +6: os sinais são iguais, então o resultado é positivo."
       },
       {
         "tipo": "texto",
-        "texto": "Essa mesma regra vale para a divisão exata: (−20) ÷ (−4) = +5, enquanto (−20) ÷ 4 = −5 e 20 ÷ (−4) = −5."
+        "texto": "Na divisão, a regra é a mesma. Com sinais iguais, (−20) ÷ (−4) = +5. Com sinais diferentes, o resultado é negativo: (−20) ÷ 4 = −5 e 20 ÷ (−4) = −5."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1 — Sinais iguais e sinais diferentes",
         "enunciado": "Calcule (−6) × (−4) e (−7) × 5.",
         "passos": [
-          "Passo 1: Em (−6) × (−4), os sinais são iguais (ambos negativos), então o resultado é positivo: +24.",
-          "Passo 2: Em (−7) × 5, os sinais são diferentes (negativo e positivo), então o resultado é negativo: −35.",
+          "Em (−6) × (−4), multiplique os valores: 6 × 4 = 24. Os sinais são iguais, então o resultado é positivo: +24.",
+          "Em (−7) × 5, faça o mesmo: 7 × 5 = 35. Os sinais são diferentes, então o resultado é negativo: −35.",
           "Resposta: 24 e −35."
         ]
       },
@@ -361,8 +361,8 @@
         "titulo": "Exemplo 2 — Divisão com inteiros",
         "enunciado": "Calcule (−48) ÷ 6 e (−36) ÷ (−9).",
         "passos": [
-          "Passo 1: Em (−48) ÷ 6, sinais diferentes dão negativo: 48 ÷ 6 = 8, logo −8.",
-          "Passo 2: Em (−36) ÷ (−9), sinais iguais dão positivo: 36 ÷ 9 = 4, logo +4.",
+          "Em (−48) ÷ 6, divida os valores: 48 ÷ 6 = 8. Os sinais são diferentes, então o resultado é negativo: −8.",
+          "Em (−36) ÷ (−9), faça o mesmo: 36 ÷ 9 = 4. Os sinais são iguais, então o resultado é positivo: +4.",
           "Resposta: −8 e 4."
         ]
       },
@@ -371,15 +371,15 @@
         "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
         "enunciado": "Um mergulhador desce 4 metros a cada minuto. Qual será sua profundidade em relação ao nível do mar após 7 minutos de descida?",
         "passos": [
-          "Passo 1: Cada minuto representa −4 metros. Em 7 minutos, fazemos 7 × (−4).",
-          "Passo 2: Sinais diferentes dão negativo: 7 × 4 = 28, logo −28.",
+          "Descer 4 metros é uma variação de −4 metros por minuto. Em 7 minutos, são 7 × (−4).",
+          "Agora multiplique os valores: 7 × 4 = 28. Os sinais são diferentes, então o resultado é negativo: −28.",
           "Resposta: −28 metros (28 metros de profundidade)."
         ]
       }
     ],
     "leia_mais": [
-      "A regra dos sinais na multiplicação vem de uma ideia simples: multiplicar por −1 troca o número de lado na reta. Trocar de lado duas vezes devolve ao lado de partida, por isso (−1) × (−1) = 1.",
-      "Atenção à potência: (−2)² = (−2) × (−2) = 4, mas −2² = −(2 × 2) = −4. O parêntese decide se o sinal também é elevado. Com expoente ímpar, a base negativa continua negativa: (−2)³ = −8."
+      "A regra dos sinais vem de uma ideia simples: multiplicar por −1 leva o número para o outro lado do zero na reta, à mesma distância. Fazer isso duas vezes devolve ao lado de partida. Por isso, (−1) × (−1) = 1.",
+      "Atenção à potência: (−2)² = (−2) × (−2) = 4, mas −2² = −(2 × 2) = −4. Os parênteses mostram se o sinal também é elevado. Quando a base é negativa e o expoente é ímpar, o resultado é negativo: (−2)³ = −8."
     ]
   },
   {
@@ -390,11 +390,11 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Para resolver uma expressão numérica sem errar, precisamos respeitar a hierarquia das operações, e não simplesmente fazer as contas da esquerda para a direita."
+        "texto": "Numa expressão numérica, nem sempre fazemos as contas da esquerda para a direita. Existe uma ordem combinada para as operações, e é ela que garante que todos cheguem ao mesmo resultado."
       },
       {
         "tipo": "texto",
-        "texto": "Primeiro resolvemos o que está dentro dos parênteses ( ), depois colchetes [ ] e chaves { }. Dentro de cada sinal de associação, fazemos primeiro multiplicações e divisões (na ordem em que aparecem) e por último adições e subtrações.",
+        "texto": "Resolva primeiro os parênteses ( ), depois os colchetes [ ] e as chaves { }. Em cada parte, faça antes as multiplicações e divisões, na ordem em que aparecem, e depois as adições e subtrações, também na ordem.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -422,7 +422,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "Um erro muito comum é somar antes de multiplicar: em 2 + 3 × 4, primeiro calculamos 3 × 4 = 12 e só depois somamos 2, chegando a 14.",
+        "texto": "Um erro comum é somar antes de multiplicar. Em 2 + 3 × 4, a multiplicação vem primeiro: 3 × 4 = 12. Só depois somamos o 2: 2 + 12 = 14.",
         "figura": {
           "molde": "resolucao",
           "dados": {
@@ -443,9 +443,9 @@
         "titulo": "Exemplo 1 — Prioridade da multiplicação",
         "enunciado": "Calcule 20 − 3 × 4 + 2.",
         "passos": [
-          "Passo 1: Fazemos primeiro a multiplicação 3 × 4 = 12.",
-          "Passo 2: A expressão fica 20 − 12 + 2.",
-          "Passo 3: Resolvemos da esquerda para a direita: 20 − 12 = 8, e 8 + 2 = 10.",
+          "Comece pela multiplicação: 3 × 4 = 12.",
+          "Agora reescreva a expressão: 20 − 12 + 2.",
+          "Só restam subtração e adição, então siga da esquerda para a direita: 20 − 12 = 8 e 8 + 2 = 10.",
           "Resposta: 10."
         ]
       },
@@ -454,9 +454,9 @@
         "titulo": "Exemplo 2 — Uso de parênteses",
         "enunciado": "Calcule (15 − 7) × 3 − 10 ÷ 2.",
         "passos": [
-          "Passo 1: Resolvemos os parênteses: 15 − 7 = 8.",
-          "Passo 2: Fazemos a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.",
-          "Passo 3: Subtraímos: 24 − 5 = 19.",
+          "Comece pelos parênteses: 15 − 7 = 8. A expressão fica 8 × 3 − 10 ÷ 2.",
+          "Agora faça a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.",
+          "Por fim, subtraia: 24 − 5 = 19.",
           "Resposta: 19."
         ]
       },
@@ -465,16 +465,16 @@
         "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
         "enunciado": "Em um jogo, cada resposta errada vale −4 pontos. Rafael errou 5 respostas. Depois, uma penalidade de −18 pontos foi dividida igualmente entre 3 jogadores. Qual é a pontuação de Rafael, somando seus erros e a parte dele na penalidade?",
         "passos": [
-          "Passo 1: Multiplicação dos erros: 5 × (−4) = −20.",
-          "Passo 2: Divisão da penalidade: (−18) ÷ 3 = −6.",
-          "Passo 3: Somamos os dois resultados: −20 + (−6) = −26.",
+          "Comece pelos erros de Rafael: 5 × (−4) = −20.",
+          "Agora calcule a parte dele na penalidade: (−18) ÷ 3 = −6.",
+          "Por fim, some os dois resultados: −20 + (−6) = −26.",
           "Resposta: −26 pontos."
         ]
       }
     ],
     "leia_mais": [
-      "A ordem das operações é um combinado mundial para que todos cheguem ao mesmo resultado: primeiro parênteses, depois potências e raízes, depois multiplicações e divisões (da esquerda para a direita) e, por fim, adições e subtrações.",
-      "Calculadoras simples fazem as contas na ordem em que você digita, então 2 + 3 × 4 pode aparecer como 20. A conta certa é 2 + 12 = [[14]]. Na dúvida, use parênteses para deixar a ordem clara."
+      "A ordem das operações é um combinado usado no mundo todo: primeiro os parênteses, depois as potências e raízes, depois as multiplicações e divisões e, por fim, as adições e subtrações. Entre operações do mesmo grupo, siga da esquerda para a direita.",
+      "Calculadoras simples fazem as contas na ordem em que você digita, então 2 + 3 × 4 pode aparecer como 20. O resultado certo é 2 + 12 = [[14]]. Na dúvida, use parênteses para deixar a ordem clara."
     ]
   },
   {
@@ -485,7 +485,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Quando duas frações têm o mesmo denominador, somar ou subtrair é simples: mantemos o denominador e operamos apenas os numeradores.",
+        "texto": "Quando duas frações têm o mesmo denominador, as partes são do mesmo tamanho. Então mantenha o denominador e some ou subtraia só os numeradores. Na figura, 2 sétimos mais 3 sétimos são 5 sétimos.",
         "figura": {
           "molde": "fracao_barra",
           "dados": {
@@ -497,7 +497,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "Quando os denominadores são diferentes, NÃO podemos somar cima com cima e baixo com baixo. Primeiro precisamos encontrar frações equivalentes com o mesmo denominador (usando o MMC ou multiplicando os denominadores).",
+        "texto": "Com denominadores diferentes, as partes têm tamanhos diferentes. Antes de somar ou subtrair, escreva frações equivalentes com o mesmo denominador. Para isso, use o MMC dos denominadores ou o produto deles.",
         "figura": {
           "molde": "lado_a_lado",
           "dados": {
@@ -524,15 +524,15 @@
       },
       {
         "tipo": "texto",
-        "texto": "Sempre que possível, simplifique o resultado final até obter uma fração irredutível."
+        "texto": "No fim, veja se dá para simplificar o resultado: divida o numerador e o denominador pelo mesmo número até chegar a uma fração irredutível."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1 — Denominadores iguais",
         "enunciado": "Calcule <span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>1</span><span>8</span></span>.",
         "passos": [
-          "Passo 1: Como os denominadores são iguais a 8, repetimos o 8 embaixo e somamos os numeradores: <span class=\"frac\"><span>3 + 1</span><span>8</span></span> = <span class=\"frac\"><span>4</span><span>8</span></span>.",
-          "Passo 2: Simplificamos <span class=\"frac\"><span>4</span><span>8</span></span> dividindo cima e baixo por 4: <span class=\"frac\"><span>1</span><span>2</span></span>.",
+          "Os denominadores são iguais, então mantenha o 8 e some os numeradores: <span class=\"frac\"><span>3 + 1</span><span>8</span></span> = <span class=\"frac\"><span>4</span><span>8</span></span>.",
+          "Agora simplifique, dividindo o numerador e o denominador por 4: <span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
           "Resposta: <span class=\"frac\"><span>1</span><span>2</span></span>."
         ]
       },
@@ -541,8 +541,8 @@
         "titulo": "Exemplo 2 — Denominadores diferentes",
         "enunciado": "Calcule <span class=\"frac\"><span>2</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>.",
         "passos": [
-          "Passo 1: O MMC entre 3 e 4 é 12. Transformamos as frações: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span>.",
-          "Passo 2: Agora somamos os numeradores: <span class=\"frac\"><span>8</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>.",
+          "Comece igualando os denominadores. O MMC de 3 e 4 é 12: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span>.",
+          "Agora mantenha o 12 e some os numeradores: <span class=\"frac\"><span>8</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>.",
           "Resposta: <span class=\"frac\"><span>11</span><span>12</span></span>."
         ]
       },
@@ -551,16 +551,16 @@
         "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
         "enunciado": "Carlos gastou <span class=\"frac\"><span>1</span><span>3</span></span> do seu salário com aluguel e <span class=\"frac\"><span>1</span><span>6</span></span> com alimentação. Que fração do salário ele gastou ao todo?",
         "passos": [
-          "Passo 1: Somamos os gastos: <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span>.",
-          "Passo 2: Como 6 é múltiplo de 3, trocamos <span class=\"frac\"><span>1</span><span>3</span></span> por <span class=\"frac\"><span>2</span><span>6</span></span>. Assim, <span class=\"frac\"><span>2</span><span>6</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span>.",
-          "Passo 3: Simplificando <span class=\"frac\"><span>3</span><span>6</span></span> por 3, obtemos <span class=\"frac\"><span>1</span><span>2</span></span>.",
+          "“Ao todo” pede para juntar os dois gastos: <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span>.",
+          "Iguale os denominadores. Como 6 é múltiplo de 3, troque <span class=\"frac\"><span>1</span><span>3</span></span> por <span class=\"frac\"><span>2</span><span>6</span></span>: <span class=\"frac\"><span>2</span><span>6</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span>.",
+          "Por fim, simplifique, dividindo o numerador e o denominador por 3: <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
           "Resposta: <span class=\"frac\"><span>1</span><span>2</span></span> (metade do salário)."
         ]
       }
     ],
     "leia_mais": [
-      "Somar frações é como somar objetos: só dá para juntar o que é do mesmo tipo. Por isso, terços e quartos precisam virar a mesma unidade, os doze avos: <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>7</span><span>12</span></span>.",
-      "O erro mais comum é somar os numeradores e também os denominadores: <span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span> daria <span class=\"frac\"><span>2</span><span>4</span></span>, que é só metade, e não o inteiro. Desconfie de todo resultado menor do que uma das parcelas."
+      "Somar frações é como somar objetos: só dá para juntar o que é do mesmo tipo. Por isso, terços e quartos precisam virar partes do mesmo tamanho, os doze avos: <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>7</span><span>12</span></span>.",
+      "O erro mais comum é somar os numeradores e também os denominadores. Assim, <span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span> daria <span class=\"frac\"><span>2</span><span>4</span></span>, que é só metade, e não o inteiro. Ao somar frações positivas, desconfie de um resultado menor que uma das parcelas."
     ]
   },
   {
@@ -571,11 +571,11 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na multiplicação de frações, não precisamos tirar MMC: multiplicamos numerador com numerador e denominador com denominador."
+        "texto": "Na multiplicação de frações, os denominadores não precisam ser iguais, então não é preciso usar o MMC. Multiplique numerador por numerador e denominador por denominador."
       },
       {
         "tipo": "texto",
-        "texto": "Para calcular uma fração de uma quantidade (como <span class=\"frac\"><span>2</span><span>5</span></span> de 30), basta multiplicar a fração pelo número: dividimos pelo de baixo e multiplicamos pelo de cima.",
+        "texto": "Para calcular uma fração de uma quantidade, divida a quantidade pelo denominador e multiplique o resultado pelo numerador. Na figura, <span class=\"frac\"><span>2</span><span>5</span></span> de 30: 30 ÷ 5 = 6 e 6 × 2 = 12.",
         "figura": {
           "molde": "fracao_barra",
           "dados": {
@@ -587,15 +587,15 @@
       },
       {
         "tipo": "texto",
-        "texto": "Na divisão de frações, mantemos a primeira fração como está e multiplicamos pelo inverso da segunda fração (trocando numerador e denominador de lugar)."
+        "texto": "Na divisão de frações, mantenha a primeira fração e multiplique pelo inverso da segunda. Para achar o inverso, troque o numerador e o denominador de lugar."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1 — Multiplicação de frações",
         "enunciado": "Calcule (<span class=\"frac\"><span>2</span><span>5</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>).",
         "passos": [
-          "Passo 1: Multiplicamos os numeradores (2 × 3 = 6) e os denominadores (5 × 4 = 20), formando <span class=\"frac\"><span>6</span><span>20</span></span>.",
-          "Passo 2: Simplificamos <span class=\"frac\"><span>6</span><span>20</span></span> por 2, chegando a <span class=\"frac\"><span>3</span><span>10</span></span>.",
+          "Multiplique os numeradores, 2 × 3 = 6, e os denominadores, 5 × 4 = 20. O resultado é <span class=\"frac\"><span>6</span><span>20</span></span>.",
+          "Agora simplifique, dividindo o numerador e o denominador por 2: <span class=\"frac\"><span>6</span><span>20</span></span> = <span class=\"frac\"><span>3</span><span>10</span></span>.",
           "Resposta: <span class=\"frac\"><span>3</span><span>10</span></span>."
         ]
       },
@@ -604,8 +604,8 @@
         "titulo": "Exemplo 2 — Divisão de frações",
         "enunciado": "Calcule (<span class=\"frac\"><span>3</span><span>5</span></span>) ÷ (<span class=\"frac\"><span>2</span><span>3</span></span>).",
         "passos": [
-          "Passo 1: Mantemos a primeira fração (<span class=\"frac\"><span>3</span><span>5</span></span>) e invertemos a segunda (<span class=\"frac\"><span>2</span><span>3</span></span> vira <span class=\"frac\"><span>3</span><span>2</span></span>).",
-          "Passo 2: Multiplicamos: (<span class=\"frac\"><span>3</span><span>5</span></span>) × (<span class=\"frac\"><span>3</span><span>2</span></span>) = <span class=\"frac\"><span>9</span><span>10</span></span>.",
+          "Mantenha a primeira fração, <span class=\"frac\"><span>3</span><span>5</span></span>, e troque a segunda pelo inverso: <span class=\"frac\"><span>2</span><span>3</span></span> vira <span class=\"frac\"><span>3</span><span>2</span></span>.",
+          "Agora multiplique: <span class=\"frac\"><span>3</span><span>5</span></span> × <span class=\"frac\"><span>3</span><span>2</span></span> = <span class=\"frac\"><span>9</span><span>10</span></span>.",
           "Resposta: <span class=\"frac\"><span>9</span><span>10</span></span>."
         ]
       },
@@ -614,15 +614,15 @@
         "titulo": "Exemplo 3 — Fração de quantidade (SAEB)",
         "enunciado": "Em uma sala com 36 alunos, <span class=\"frac\"><span>3</span><span>4</span></span> vão participar da feira de ciências. Quantos alunos vão participar?",
         "passos": [
-          "Passo 1: Calculamos <span class=\"frac\"><span>3</span><span>4</span></span> de 36: primeiro dividimos 36 por 4, que dá 9.",
-          "Passo 2: Depois multiplicamos 9 por 3, que dá 27.",
+          "Comece por uma parte: <span class=\"frac\"><span>1</span><span>4</span></span> de 36 é 36 ÷ 4 = 9 alunos.",
+          "Como são <span class=\"frac\"><span>3</span><span>4</span></span>, multiplique por 3: 9 × 3 = 27.",
           "Resposta: 27 alunos."
         ]
       }
     ],
     "leia_mais": [
-      "Multiplicar por uma fração é calcular uma parte: <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> é a metade de três quartos, ou seja, <span class=\"frac\"><span>3</span><span>8</span></span>. Por isso, multiplicar por uma fração menor que 1 deixa o número menor.",
-      "Dividir por uma fração é perguntar quantas vezes ela cabe: 3 ÷ <span class=\"frac\"><span>1</span><span>2</span></span> = 6, porque meio cabe seis vezes em 3. Daí vem a regra de multiplicar pelo [[inverso]]: 3 × <span class=\"frac\"><span>2</span><span>1</span></span> = 6."
+      "Multiplicar por uma fração é calcular uma parte: <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> é a metade de três quartos, ou seja, <span class=\"frac\"><span>3</span><span>8</span></span>. Por isso, quando multiplicamos um número positivo por uma fração entre 0 e 1, o resultado fica menor que ele.",
+      "Dividir por uma fração é perguntar quantas vezes ela cabe: 3 ÷ <span class=\"frac\"><span>1</span><span>2</span></span> = 6, porque a metade cabe seis vezes em 3. Daí vem a regra de multiplicar pelo [[inverso]]: 3 × <span class=\"frac\"><span>2</span><span>1</span></span> = 6."
     ]
   },
   {
@@ -633,7 +633,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na adição e na subtração de números decimais, a regra de ouro é alinhar vírgula embaixo de vírgula. Se faltar alguma casa decimal, completamos com zeros à direita.",
+        "texto": "Para somar ou subtrair decimais, alinhe vírgula embaixo de vírgula. Se um número tiver menos casas decimais, complete com zeros à direita: 12,5 vira 12,50, e o valor não muda.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -666,11 +666,11 @@
       },
       {
         "tipo": "texto",
-        "texto": "Na multiplicação de decimais, fazemos a conta normalmente ignorando as vírgulas. No final, contamos o total de casas decimais dos dois fatores e colocamos a vírgula no resultado."
+        "texto": "Para multiplicar decimais, faça a conta como se não houvesse vírgulas. Depois some as casas decimais dos dois fatores: esse é o número de casas decimais do resultado."
       },
       {
         "tipo": "texto",
-        "texto": "Para multiplicar por 10, 100 ou 1.000, deslocamos a vírgula para a direita 1, 2 ou 3 casas. Para dividir por 10, 100 ou 1.000, deslocamos a vírgula para a esquerda.",
+        "texto": "Para multiplicar por 10, 100 ou 1.000, desloque a vírgula 1, 2 ou 3 casas para a direita. Para dividir, desloque a vírgula para a esquerda, o mesmo número de casas.",
         "figura": {
           "molde": "tabela",
           "dados": {
@@ -701,8 +701,8 @@
         "titulo": "Exemplo 1 — Adição e subtração com vírgula",
         "enunciado": "Calcule 12,5 − 4,75.",
         "passos": [
-          "Passo 1: Igualamos as casas decimais escrevendo 12,50 − 4,75 com vírgula sob vírgula.",
-          "Passo 2: Subtraímos normalmente: 12,50 − 4,75 = 7,75.",
+          "Comece igualando as casas decimais e alinhando as vírgulas: 12,50 − 4,75.",
+          "Agora subtraia como se fossem números inteiros, 1250 − 475 = 775, e recoloque a vírgula, com 2 casas decimais: 7,75.",
           "Resposta: 7,75."
         ]
       },
@@ -711,8 +711,8 @@
         "titulo": "Exemplo 2 — Multiplicação de decimais",
         "enunciado": "Calcule 2,4 × 1,5.",
         "passos": [
-          "Passo 1: Multiplicamos sem vírgula: 24 × 15 = 360.",
-          "Passo 2: Como 2,4 tem 1 casa decimal e 1,5 tem 1 casa decimal, o resultado terá 2 casas decimais: 3,60 (ou 3,6).",
+          "Comece multiplicando sem as vírgulas: 24 × 15 = 360.",
+          "Agora conte as casas decimais: 1 do 2,4 e 1 do 1,5 são 2 casas. O resultado é 3,60, que é igual a 3,6.",
           "Resposta: 3,6."
         ]
       },
@@ -721,15 +721,15 @@
         "titulo": "Exemplo 3 — Compras e troco (SAEB)",
         "enunciado": "Fernanda comprou 3 cadernos que custavam R$ 8,40 cada e pagou com uma nota de R$ 50,00. Quanto recebeu de troco?",
         "passos": [
-          "Passo 1: Multiplicamos 3 × 8,40 = 25,20 reais gastos.",
-          "Passo 2: Subtraímos do valor pago: 50,00 − 25,20 = 24,80.",
+          "Primeiro descubra quanto Fernanda gastou: 3 × 8,40 = 25,20 reais.",
+          "Agora tire o gasto do valor que ela entregou: 50,00 − 25,20 = 24,80.",
           "Resposta: R$ 24,80."
         ]
       }
     ],
     "leia_mais": [
-      "Os decimais são frações de denominador 10, 100, 1000...: 0,25 = <span class=\"frac\"><span>25</span><span>100</span></span>. Por isso, no dinheiro, R$ 0,25 são 25 centavos de um real.",
-      "Antes de calcular, faça uma estimativa: 3,9 × 2,1 dá perto de 4 × 2 = 8. Se a conta der 81,9 ou 0,819, a vírgula está no lugar errado. Na multiplicação, o resultado tem tantas casas decimais quanto as dos dois fatores juntos."
+      "Os decimais como 0,25 são outra forma de escrever frações de denominador 10, 100, 1000...: 0,25 = <span class=\"frac\"><span>25</span><span>100</span></span>. É por isso que R$ 0,25 são 25 centavos, ou seja, 25 centésimos de um real.",
+      "Antes de calcular, faça uma estimativa: 3,9 × 2,1 dá perto de 4 × 2 = 8. Se a sua conta der 81,9 ou 0,819, a vírgula está no lugar errado: o certo é 8,19, com 2 casas decimais."
     ]
   },
   {
@@ -739,7 +739,7 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Na reta numérica, somar é andar para a direita e subtrair é andar para a esquerda. Saindo do −3 e andando 5 casas para a direita, chegamos ao [[2]].",
+        "texto": "Na reta numérica, somar um número positivo é andar para a direita, e subtrair é andar para a esquerda. Saindo do −3 e andando 5 casas para a direita, chegamos ao [[2]]: −3 + 5 = 2.",
         "figura": {
           "molde": "reta_numerica",
           "dados": {
@@ -762,32 +762,32 @@
       },
       {
         "tipo": "ideia",
-        "texto": "Sinais iguais: some os valores e mantenha o sinal. Sinais diferentes: subtraia o menor número (sem o sinal) do maior e fique com o sinal de quem tem o maior número sem o sinal."
+        "texto": "Ao somar números com sinais iguais, some os valores e mantenha o sinal. Com sinais diferentes, subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 1: sinais diferentes",
         "enunciado": "Calcule −8 + 3.",
         "passos": [
-          "Os sinais são diferentes: −8 é negativo e 3 é positivo.",
-          "Subtraia o menor número (sem o sinal) do maior: 8 − 3 = [[5]].",
-          "O maior número, sem o sinal, é o 8, e ele é negativo. Então o resultado é [[negativo]].",
+          "Primeiro observe os sinais: −8 é negativo e 3 é positivo, então são diferentes.",
+          "Agora subtraia o menor valor (sem o sinal) do maior: 8 − 3 = [[5]].",
+          "Por fim, escolha o sinal. O maior valor, sem o sinal, é o 8, que vem do −8. Então o resultado é [[negativo]].",
           "Resposta: −5."
         ]
       },
       {
         "tipo": "atencao",
-        "erro": "Em 5 − (−2), muita gente ignora os dois sinais de menos e faz 5 − 2 = 3.",
-        "certo": "Subtrair um número negativo é somar o seu oposto: 5 − (−2) = 5 + 2 = 7."
+        "erro": "Em 5 − (−2), ignorar um dos sinais de menos e fazer 5 − 2 = 3.",
+        "certo": "Subtrair um número negativo é o mesmo que somar o seu oposto. O oposto de −2 é 2, então 5 − (−2) = 5 + 2 = 7."
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 2: números com vírgula",
         "enunciado": "Calcule 12,5 − 4,75.",
         "passos": [
-          "Complete com zero para os dois terem as mesmas casas: 12,5 = [[12,50]].",
-          "Alinhe vírgula embaixo de vírgula e subtraia como se não houvesse vírgula: 1250 − 475 = [[775]].",
-          "Volte a vírgula para o mesmo lugar: com duas casas decimais, [[7,75]].",
+          "Comece completando com zero, para os dois terem o mesmo número de casas decimais: 12,5 = [[12,50]].",
+          "Agora alinhe vírgula embaixo de vírgula e subtraia como se fossem números inteiros: 1250 − 475 = [[775]].",
+          "Por fim, recoloque a vírgula, com duas casas decimais: [[7,75]].",
           "Resposta: 7,75."
         ]
       },
@@ -797,49 +797,49 @@
           "tipo": "numerica",
           "enunciado": "Calcule −6 + 10 − 9.",
           "resposta": "-5",
-          "explicacao_acerto": "Isso! Da esquerda para a direita: −6 + 10 = 4 e 4 − 9 = −5.",
-          "explicacao_erro": "Faça uma conta de cada vez, da esquerda para a direita: −6 + 10 = 4 e depois 4 − 9 = −5.",
+          "explicacao_acerto": "Isso mesmo! Da esquerda para a direita, temos −6 + 10 = 4 e depois 4 − 9 = −5.",
+          "explicacao_erro": "Resolva uma conta de cada vez, da esquerda para a direita: −6 + 10 = 4 e depois 4 − 9 = −5.",
           "erros_previstos": [
             {
               "resposta": "5",
-              "motivo": "Na última conta, 4 − 9 dá negativo: o 9 é maior e está sendo tirado."
+              "motivo": "Na última conta, 4 − 9 dá negativo: estamos tirando 9 de 4, que é menor."
             },
             {
               "resposta": "-25",
-              "motivo": "O 10 é positivo: ele soma, não tira. Some só os números com o mesmo sinal."
+              "motivo": "O 10 é positivo, então ele soma, e não tira: −6 + 10 = 4. Só depois tiramos 9."
             },
             {
               "resposta": "-13",
-              "motivo": "Na primeira conta, −6 + 10 dá 4 positivo, e não −4."
+              "motivo": "Na primeira conta, −6 + 10 dá 4 positivo, e não −4, porque o maior valor é o 10."
             }
           ]
         },
-        "dica": "Faça uma conta de cada vez, da esquerda para a direita. Comece por −6 + 10."
+        "dica": "Pense comigo: resolva uma conta de cada vez, da esquerda para a direita. Quanto dá −6 + 10?"
       },
       {
         "tipo": "exemplo",
         "titulo": "Exemplo 3: problema (SAEB)",
         "enunciado": "Em uma cidade, a temperatura era −3 °C de manhã e subiu 7 °C até a tarde. Qual era a temperatura à tarde?",
         "passos": [
-          "Subir 7 °C é somar 7: a conta é −3 + 7.",
-          "Os sinais são diferentes: 7 − 3 = [[4]].",
-          "O maior número, sem o sinal, é o 7, e ele é positivo. Então o resultado é [[positivo]].",
+          "Subir 7 °C é somar 7, então a conta é −3 + 7.",
+          "Os sinais são diferentes, então subtraia os valores: 7 − 3 = [[4]].",
+          "O maior valor, sem o sinal, é o 7, que é positivo. Então o resultado é [[positivo]].",
           "Resposta: 4 °C."
         ]
       }
     ],
     "ficha": {
       "topicos": [
-        "Sinais iguais: some os valores e mantenha o sinal.",
-        "Sinais diferentes: subtraia o menor número (sem o sinal) do maior e fique com o sinal de quem tem o maior número sem o sinal.",
+        "Somar com sinais iguais: some os valores e mantenha o sinal.",
+        "Somar com sinais diferentes: subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor.",
         "Subtrair um número negativo é somar o seu oposto: 5 − (−2) = 5 + 2.",
-        "Com vírgula: complete com zeros e alinhe vírgula embaixo de vírgula."
+        "Com decimais: complete com zeros e alinhe vírgula embaixo de vírgula."
       ],
       "exemplo": {
         "enunciado": "−8 + 3",
         "resposta": "−5"
       },
-      "cuidado": "5 − (−2) não é 3. Os dois sinais de menos viram mais, e o resultado é 7."
+      "cuidado": "5 − (−2) não é 3. Subtrair −2 é o mesmo que somar 2, e o resultado é 7."
     }
   }
 ]

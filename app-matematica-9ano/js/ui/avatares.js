@@ -13,7 +13,7 @@ const DESENHOS = {
     <circle cx="50" cy="38" r="6" fill="${cor('ciano')}" ${T}/>
     <path d="M38 52l-10 14 12-4zM62 52l10 14-12-4z" fill="${cor('coral')}" ${T}/>
     <path d="M44 66h12l-6 14z" fill="${cor('laranja')}" ${T}/>`,
-  lua: () => `<path d="M62 18a32 32 0 1 0 0 64 26 26 0 0 1 0-64z" fill="${cor('amarelo')}" ${T}/>
+  lua: () => `<path d="M60 17a34 34 0 1 0 23 45A28 28 0 0 1 60 17z" fill="${cor('amarelo')}" ${T}/>
     ${estrela(74, 34, 7)}`,
   planeta: () => `<circle cx="50" cy="50" r="22" fill="${cor('roxo')}" ${T}/>
     <ellipse cx="50" cy="52" rx="38" ry="10" fill="none" stroke="${cor('amarelo')}" stroke-width="5" transform="rotate(-18 50 52)"/>`,

@@ -402,8 +402,8 @@
     "explicacao_erro": "A resposta correta é 8x (Somamos os coeficientes: 3x + 5x = 8x).",
     "explicacao_alternativas": {
       "B": "Não se soma expoente na adição.",
-      "C": "15x não confere: multiplicou.",
-      "D": "15x² não confere: multiplicou tudo."
+      "C": "Multiplicou.",
+      "D": "Multiplicou tudo."
     },
     "figura": {
       "molde": "tabela",
@@ -445,7 +445,7 @@
     "explicacao_erro": "Aplicando a propriedade distributiva: 2x + 8.",
     "explicacao_alternativas": {
       "A": "Não multiplicou o 4.",
-      "C": "2x + 6 não confere: somou 2 + 4.",
+      "C": "Somou 2 + 4.",
       "D": "Não multiplicou o x."
     },
     "figura": {
@@ -489,7 +489,7 @@
     "explicacao_alternativas": {
       "A": "Esqueceu de multiplicar o 2.",
       "B": "Esqueceu de multiplicar o x.",
-      "D": "3x + 5 não confere: somou 3 + 2."
+      "D": "Somou 3 + 2."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -547,7 +547,7 @@
     "explicacao_alternativas": {
       "A": "Perdeu a variável a.",
       "C": "Somou em vez de subtrair.",
-      "B": "5a² não confere: expoente errado."
+      "B": "Expoente errado."
     },
     "figura": {
       "molde": "tabela",
@@ -590,7 +590,7 @@
     "explicacao_alternativas": {
       "B": "Não se somam x e y.",
       "C": "Não se somam x e y.",
-      "D": "2x + 4y não confere: somou errado."
+      "D": "Somou o x com 3y em vez de juntar 2x + x = 3x."
     },
     "figura": {
       "molde": "tabela",
@@ -790,8 +790,8 @@
     "explicacao_acerto": "Correto! Multiplicar x por x dá x².",
     "explicacao_erro": "A resposta correta é x² (Multiplicar x por x dá x²).",
     "explicacao_alternativas": {
-      "A": "2x não confere: x + x = 2x.",
-      "C": "x + 2 não confere: não é soma.",
+      "A": "x + x = 2x.",
+      "C": "Não é soma.",
       "D": "Multiplicou por 2 sem necessidade."
     },
     "figura": {
@@ -833,9 +833,9 @@
     "explicacao_acerto": "Correto! 5y − 10.",
     "explicacao_erro": "Distributiva: 5·y − 5·2 = 5y − 10.",
     "explicacao_alternativas": {
-      "A": "5y − 2 não confere: não distribuiu.",
-      "B": "5y + 10 não confere: sinal errado.",
-      "D": "y − 10 não confere: esqueceu 5y."
+      "A": "Não distribuiu.",
+      "B": "Sinal errado.",
+      "D": "Esqueceu 5y."
     }
   },
   {
@@ -860,9 +860,9 @@
     "explicacao_acerto": "Correto! 7m − 1m = 6m.",
     "explicacao_erro": "O coeficiente de −m é −1.",
     "explicacao_alternativas": {
-      "A": "6 não confere: perdeu m.",
-      "C": "Subtraiu m errado.",
-      "B": "8m não confere: somou."
+      "A": "Perdeu m.",
+      "C": "7m − 1m = 6m, não 7.",
+      "B": "Somou."
     }
   },
   {
@@ -887,7 +887,7 @@
     "explicacao_acerto": "Correto! (2×3)(x·x) = 6x².",
     "explicacao_erro": "Multiplicamos coeficientes e somamos expoentes.",
     "explicacao_alternativas": {
-      "D": "5x não confere: somou.",
+      "D": "Somou.",
       "B": "Somou coeficientes.",
       "C": "Esqueceu o expoente."
     }
@@ -914,9 +914,9 @@
     "explicacao_acerto": "Correto! 10 − 4 = 6 ⇒ 6 + 2x.",
     "explicacao_erro": "Reduzimos os termos constantes: 6 + 2x.",
     "explicacao_alternativas": {
-      "A": "14 + 2x não confere: somou 10+4.",
-      "C": "8x não confere: juntou com x.",
-      "D": "12x não confere: juntou com x."
+      "A": "Somou 10+4.",
+      "C": "Juntou com x.",
+      "D": "Juntou com x."
     }
   },
   {
@@ -941,9 +941,9 @@
     "explicacao_acerto": "Correto! 4(x + 2) = 4x + 8.",
     "explicacao_erro": "Colocando o fator comum 4 em evidência: 4(x + 2).",
     "explicacao_alternativas": {
-      "B": "4(x + 8) não confere: daria 4x + 32.",
-      "A": "2(x + 4) não confere: daria 2x + 8.",
-      "D": "8(x + 1) não confere: daria 8x + 8."
+      "B": "Daria 4x + 32.",
+      "A": "Daria 2x + 8.",
+      "D": "Daria 8x + 8."
     }
   },
   {
@@ -1044,8 +1044,8 @@
     "explicacao_acerto": "Correto! 2(a + b) = 2a + 2b.",
     "explicacao_erro": "P = a + b + a + b = 2a + 2b.",
     "explicacao_alternativas": {
-      "A": "ab não confere: área.",
-      "B": "a + b não confere: meio perímetro.",
+      "A": "Área.",
+      "B": "Meio perímetro.",
       "C": "Soma de quadrados."
     }
   },
@@ -1114,9 +1114,9 @@
     "explicacao_acerto": "Correto! Diferença de quadrados: x² − 2² = x² − 4.",
     "explicacao_erro": "(a + b)(a − b) = a² − b².",
     "explicacao_alternativas": {
-      "A": "x² + 4 não confere: sinal errado.",
+      "A": "Sinal errado.",
       "C": "Não cancelou +2x e −2x.",
-      "D": "2x não confere: erro."
+      "D": "(x + 2)(x − 2) = x² − 4; o termo +2x cancela com −2x."
     },
     "figura": {
       "molde": "tabela",
@@ -1157,8 +1157,8 @@
     "explicacao_acerto": "Correto! x(x + 5) = x² + 5x.",
     "explicacao_erro": "Colocando x em evidência: x(x + 5).",
     "explicacao_alternativas": {
-      "B": "5(x + 1) não confere: daria 5x + 5.",
-      "A": "x²(5) não confere: daria 5x².",
+      "B": "Daria 5x + 5.",
+      "A": "Daria 5x².",
       "D": "Daria x² + 10x + 25."
     },
     "figura": {
@@ -1254,8 +1254,8 @@
     "explicacao_erro": "Atenção ao sinal de −(x + 1) = −x − 1.",
     "explicacao_alternativas": {
       "B": "Não distribuiu o sinal negativo.",
-      "C": "4x + 5 não confere: somou x.",
-      "A": "Erro no constante."
+      "C": "Somou x.",
+      "A": "Erro no termo constante: 6 − 1 = 5, não 1."
     },
     "figura": {
       "molde": "tabela",
@@ -1288,7 +1288,7 @@
     "enunciado": "Fatorando x² − 9 (tabela), obtemos exatamente (x + 3)(x − 3).",
     "correta": true,
     "explicacao_acerto": "Correto! Diferença de quadrados: x² − 3² = (x + 3)(x − 3).",
-    "explicacao_erro": "A afirmação é verdadeiro (Diferença de quadrados: x² − 3² = (x + 3)(x − 3)).",
+    "explicacao_erro": "A afirmação é verdadeira (diferença de quadrados: x² − 3² = (x + 3)(x − 3)).",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -1328,8 +1328,8 @@
     "explicacao_acerto": "Correto! x² + 4x + x + 4 = x² + 5x + 4.",
     "explicacao_erro": "Distributiva dupla: x² + 5x + 4.",
     "explicacao_alternativas": {
-      "B": "x² + 4x + 4 não confere: 1+4=5.",
-      "C": "x² + 5x + 5 não confere: 1×4=4.",
+      "B": "1+4=5.",
+      "C": "1×4=4.",
       "D": "Somou em vez de multiplicar."
     },
     "figura": {
@@ -1411,7 +1411,7 @@
     "explicacao_alternativas": {
       "A": "Faltou colocar a em evidência.",
       "C": "Faltou colocar 3 em evidência.",
-      "D": "6a(a + 3) não confere: daria 6a² + 18a."
+      "D": "Daria 6a² + 18a."
     },
     "figura": {
       "molde": "tabela",
@@ -1453,8 +1453,8 @@
     "explicacao_erro": "Fatorando o numerador e simplificando (x − 2): x + 2.",
     "explicacao_alternativas": {
       "B": "Cancelou o fator errado.",
-      "A": "x² − 2 não confere: erro.",
-      "D": "2 não confere: erro."
+      "A": "Fatorando o numerador: (x + 2)(x − 2)/(x − 2) = x + 2.",
+      "D": "Fatorando o numerador: (x + 2)(x − 2)/(x − 2) = x + 2."
     },
     "figura": {
       "molde": "tabela",
@@ -1497,7 +1497,7 @@
     "explicacao_alternativas": {
       "B": "Faltou multiplicar o meio por 2.",
       "C": "Esqueceu o termo central.",
-      "A": "2x² − 12x + 9 não confere: não elevou o 2."
+      "A": "Não elevou o 2."
     },
     "figura": {
       "molde": "tabela",
@@ -1576,9 +1576,9 @@
     "explicacao_acerto": "Correto! 2 + 3 = 5 e 2 × 3 = 6.",
     "explicacao_erro": "(x + 2)(x + 3) = x² + 5x + 6.",
     "explicacao_alternativas": {
-      "B": "(x + 1)(x + 6) não confere: soma = 7.",
-      "C": "(x − 2)(x − 3) não confere: soma = −5.",
-      "D": "(x + 5)(x + 1) não confere: produto = 5."
+      "B": "Soma = 7.",
+      "C": "Soma = −5.",
+      "D": "Produto = 5."
     },
     "figura": {
       "molde": "tabela",

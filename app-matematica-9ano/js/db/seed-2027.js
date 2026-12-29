@@ -1,6 +1,6 @@
 // Conteúdo 2027 (habilidades) no banco do celular, SEM apagar progresso, e passagem dos dados de 2026.
 // Os arquivos vêm de js/data/2027/ (gerados por ferramentas/publicar-conteudo.mjs a partir de conteudo-2027/).
-// Recarrega só quando a content_version 2027 muda. Falha aqui não trava o app: as telas de hoje usam os blocos.
+// Recarrega só quando a marca do conteúdo muda (o publicar-conteudo calcula pelo texto; não depende de subir versão à mão). Falha aqui não trava o app: as telas de hoje usam os blocos.
 
 import { db } from './schema.js';
 import * as hab from './hab-repo.js';
@@ -11,6 +11,7 @@ import { novoErro } from '../motor/revisao.js';
 const PREVIA = typeof location !== 'undefined' && new URLSearchParams(location.search).get('previa') === '1';
 const BASE = PREVIA ? '../conteudo-2027/rascunho/' : 'js/data/2027/';
 const CHAVE_VERSAO = 'content_version_2027';
+const CHAVE_MARCA = 'marca_conteudo_2027';
 
 async function lerJson(arquivo) {
   const resp = await fetch(BASE + arquivo, { cache: 'no-cache' });
@@ -20,9 +21,9 @@ async function lerJson(arquivo) {
 
 async function baixar(aoAvancar) {
   const indice = await lerJson('indice.json');
-  const salvo = await db.meta.get(CHAVE_VERSAO);
+  const salvo = await db.meta.get(CHAVE_MARCA);
   const temHabilidades = (await db.habilidades.toArray()).length > 0;
-  if (!PREVIA && temHabilidades && salvo?.value === indice.content_version) return false;
+  if (!PREVIA && temHabilidades && indice.marca && salvo?.value === indice.marca) return false;
 
   const comConteudo = indice.bimestres.filter((b) => b.questoes + b.licoes > 0);
   let chegaram = 0;
@@ -31,6 +32,8 @@ async function baixar(aoAvancar) {
     aoAvancar(++chegaram / comConteudo.length);
     return pacote;
   }));
+  // Logo depois de publicar, a internet pode entregar o índice novo com um bimestre velho: guarda, mas tenta de novo na próxima abertura.
+  const completo = pacotes.every((p, i) => p.marca === comConteudo[i].marca);
   await db.transaction('rw', [db.meta, db.habilidades, db.questoes_hab, db.licoes_hab], async () => {
     await db.habilidades.bulkPut(indice.habilidades);
     for (const p of pacotes) {
@@ -38,6 +41,7 @@ async function baixar(aoAvancar) {
       await db.licoes_hab.bulkPut(p.licoes);
     }
     await db.meta.put({ key: CHAVE_VERSAO, value: indice.content_version });
+    if (completo) await db.meta.put({ key: CHAVE_MARCA, value: indice.marca });
   });
   return true;
 }

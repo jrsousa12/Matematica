@@ -7,19 +7,19 @@ Marque `[x]` quando revisar. Anote correções na linha "Obs.". Depois me passe 
 ### Lição
 - [ ] Lição revisada
 
-Na adição e na subtração, o segredo é alinhar sempre unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena.
+Para armar uma adição ou uma subtração, alinhe os algarismos pela casa: unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena. Veja na tabela como ficam o 387 e o 245.
 
-Quando a soma de uma coluna passa de 9, agrupamos 10 unidades na ordem seguinte (o famoso 'vai um'). Na subtração, se o algarismo de cima é menor, trocamos 1 unidade da ordem à esquerda por 10 na ordem atual.
+Na adição, quando uma coluna passa de 9, trocamos 10 unidades por 1 da casa à esquerda: é o “vai um”. Na subtração, se o algarismo de cima é menor, trocamos 1 da casa à esquerda por 10.
 
-Em problemas do dia a dia, palavras como juntar, acrescentar e total indicam adição. Já diferença, quanto falta, troco e retirar indicam subtração.
+Leia o problema e pense na situação. Em geral, juntar, acrescentar e achar o total pedem adição. Já retirar, achar a diferença, o troco ou quanto falta pedem subtração.
 
 **Exemplo 1 — Adição com reagrupamento**
 
 Calcule 387 + 245.
 
-- Passo 1: Nas unidades, 7 + 5 = 12. Fica 2 na unidade e vai 1 para a dezena.
-- Passo 2: Nas dezenas, 1 + 8 + 4 = 13. Fica 3 na dezena e vai 1 para a centena.
-- Passo 3: Nas centenas, 1 + 3 + 2 = 6.
+- Comece pelas unidades: 7 + 5 = 12. Fica 2 nas unidades e vai 1 para as dezenas.
+- Agora as dezenas, com o 1 que veio: 1 + 8 + 4 = 13. Fica 3 nas dezenas e vai 1 para as centenas.
+- Por fim, as centenas: 1 + 3 + 2 = 6.
 - Resposta: 632.
 
 
@@ -28,8 +28,8 @@ Calcule 387 + 245.
 
 Calcule 504 − 168.
 
-- Passo 1: Na unidade, 4 é menor que 8. Como a dezena é 0, trocamos 1 centena (5 vira 4) por 10 dezenas, e depois 1 dezena (10 vira 9) por 10 unidades (4 vira 14).
-- Passo 2: Unidades: 14 − 8 = 6. Dezenas: 9 − 6 = 3. Centenas: 4 − 1 = 3.
+- Comece pelas unidades: não dá para tirar 8 de 4, e a casa das dezenas tem 0. Troque 1 centena por 10 dezenas (o 5 vira 4) e, depois, 1 dezena por 10 unidades (as 10 dezenas viram 9, e o 4 vira 14).
+- Agora subtraia casa por casa. Unidades: 14 − 8 = 6. Dezenas: 9 − 6 = 3. Centenas: 4 − 1 = 3.
 - Resposta: 336.
 
 
@@ -38,8 +38,8 @@ Calcule 504 − 168.
 
 Uma escola recebeu 420 livros novos e passou a ter 1.150 livros na biblioteca. Quantos livros já existiam antes?
 
-- Passo 1: Queremos saber a quantidade inicial antes do acréscimo, então fazemos 1.150 − 420.
-- Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena formam 11 centenas; 11 − 4 = 7.
+- Antes dos livros novos havia menos livros. Então tire os 420 que chegaram do total: 1.150 − 420.
+- Agora subtraia casa por casa. Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena são 11 centenas, e 11 − 4 = 7.
 - Resposta: Já existiam 730 livros.
 
 
@@ -188,19 +188,19 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-A multiplicação é uma soma de parcelas iguais. Ao armar a conta com dois algarismos no multiplicador, desloque a segunda linha uma casa para a esquerda (ou coloque um zero na unidade), pois multiplicamos por dezenas.
+Multiplicar é somar parcelas iguais: na figura, 3 × 6 = 6 + 6 + 6 = 18. Ao multiplicar por um número de dois algarismos, a segunda linha da conta termina em zero, porque ali multiplicamos por dezenas.
 
-A divisão reparte uma quantidade em partes iguais. O dividendo é igual ao divisor vezes o quociente mais o resto. Atenção: o resto sempre precisa ser menor que o divisor!
+Dividir é repartir uma quantidade em partes iguais. O que não dá para repartir é o resto, sempre menor que o divisor. Para conferir a conta: dividendo = divisor × quociente + resto.
 
-Quando 'baixamos' um algarismo do dividendo e o número formado ainda é menor que o divisor, colocamos um 0 no quociente antes de baixar o próximo algarismo.
+Na divisão, depois de baixar um algarismo, o número formado pode ser menor que o divisor. Nesse caso, coloque 0 no quociente e só então baixe o próximo algarismo.
 
 **Exemplo 1 — Multiplicação por dois algarismos**
 
 Calcule 146 × 23.
 
-- Passo 1: Multiplicamos 146 por 3 (unidades): 146 × 3 = 438.
-- Passo 2: Multiplicamos 146 por 20 (dezenas): 146 × 20 = 2.920.
-- Passo 3: Somamos os dois resultados: 438 + 2.920 = 3.358.
+- Comece pelas 3 unidades do 23: 146 × 3 = 438.
+- Agora as 2 dezenas do 23, que valem 20: 146 × 20 = 2.920.
+- Por fim, some os dois resultados: 438 + 2.920 = 3.358.
 - Resposta: 3.358.
 
 
@@ -209,9 +209,9 @@ Calcule 146 × 23.
 
 Calcule 824 ÷ 4.
 
-- Passo 1: Dividimos 8 centenas por 4, que dá 2 (resto 0).
-- Passo 2: Baixamos o 2. Como 2 é menor que 4, colocamos 0 no quociente e baixamos o 4, formando 24.
-- Passo 3: Dividimos 24 por 4, que dá 6 (resto 0).
+- Comece pelas centenas: 8 ÷ 4 = 2, com resto 0.
+- Agora baixe o 2 das dezenas. Como 2 é menor que 4, coloque 0 no quociente e baixe o 4, formando 24.
+- Por fim, divida 24 por 4: dá 6, com resto 0.
 - Resposta: 206.
 
 
@@ -220,9 +220,9 @@ Calcule 824 ÷ 4.
 
 Uma escola vai levar 142 alunos em vans que comportam no máximo 15 passageiros cada. Quantas vans serão necessárias para levar todos?
 
-- Passo 1: Dividimos 142 por 15: 15 × 9 = 135, sobrando resto 7.
-- Passo 2: 9 vans levam 135 alunos, mas ainda sobram 7 alunos sem transporte.
-- Passo 3: Precisamos de mais 1 van para esses 7 alunos.
+- Descubra quantas vans ficam cheias, dividindo 142 por 15: como 15 × 9 = 135, são 9 vans, e o resto é 7.
+- Agora olhe para o resto: 9 vans levam 135 alunos, e 7 alunos ainda ficam sem transporte.
+- Esses 7 alunos também precisam ir, então é necessária mais 1 van: 9 + 1 = 10.
 - Resposta: Serão necessárias 10 vans.
 
 
@@ -371,18 +371,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Os números inteiros incluem os positivos (+), os negativos (−) e o zero. Na reta numérica, os negativos ficam à esquerda do zero e representam dívidas, temperaturas abaixo de zero ou profundidade.
+Os números inteiros são os positivos, os negativos e o zero. Na reta numérica, os negativos ficam à esquerda do zero. Eles aparecem em dívidas, em temperaturas abaixo de zero e em profundidades.
 
-Na adição de inteiros: se os sinais são iguais, somamos os valores e mantemos o sinal. Se os sinais são diferentes, subtraímos o menor valor do maior e ficamos com o sinal do número de maior valor absoluto.
+Para somar inteiros, observe os sinais. Sinais iguais: some os valores e mantenha o sinal. Sinais diferentes: subtraia o menor valor (sem o sinal) do maior e fique com o sinal do número de maior valor.
 
-Na subtração de inteiros, tirar uma dívida equivale a ganhar: dois sinais de menos seguidos viram mais, ou seja, − (−5) = +5.
+Subtrair um número inteiro é somar o seu oposto. O oposto de −5 é 5, então − (−5) = +5. Pense em dinheiro: se alguém cancela uma dívida sua de 5 reais, você fica com 5 reais a mais.
 
 **Exemplo 1 — Sinais iguais e sinais diferentes**
 
 Calcule (−8) + (−5) e (−12) + 7.
 
-- Passo 1: Em (−8) + (−5), temos duas dívidas: somamos 8 + 5 = 13 e mantemos o sinal negativo: −13.
-- Passo 2: Em (−12) + 7, os sinais são diferentes: subtraímos 12 − 7 = 5. Como 12 tem maior módulo e é negativo, fica −5.
+- Em (−8) + (−5), os sinais são iguais: some os valores, 8 + 5 = 13, e mantenha o sinal negativo. O resultado é −13.
+- Em (−12) + 7, os sinais são diferentes: subtraia os valores, 12 − 7 = 5. O maior valor, sem o sinal, é o 12, que vem do −12. O resultado é −5.
 - Resposta: −13 e −5.
 
 
@@ -391,8 +391,8 @@ Calcule (−8) + (−5) e (−12) + 7.
 
 Calcule 6 − (−9).
 
-- Passo 1: Eliminamos os parênteses aplicando o oposto: − (−9) transforma-se em +9.
-- Passo 2: A expressão vira 6 + 9 = 15.
+- Troque a subtração pela soma do oposto. O oposto de −9 é 9, então − (−9) vira + 9.
+- Agora some: 6 + 9 = 15.
 - Resposta: 15.
 
 
@@ -401,8 +401,8 @@ Calcule 6 − (−9).
 
 De madrugada, a temperatura em uma cidade era de −3 °C. À tarde, subiu 11 °C. Qual temperatura foi registrada à tarde?
 
-- Passo 1: Partimos de −3 e somamos +11: (−3) + 11.
-- Passo 2: Sinais diferentes: 11 − 3 = 8. Como 11 é maior e positivo, o resultado é +8.
+- Subir 11 °C é somar 11 à temperatura da madrugada: (−3) + 11.
+- Os sinais são diferentes, então subtraia os valores: 11 − 3 = 8. O maior valor, sem o sinal, é o 11, que é positivo. O resultado é +8.
 - Resposta: 8 °C.
 
 
@@ -551,18 +551,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Na multiplicação e na divisão de números inteiros, a regra de sinais é bem direta: sinais iguais dão resultado positivo (+), e sinais diferentes dão resultado negativo (−).
+Para multiplicar ou dividir dois números inteiros, faça a conta com os valores, sem o sinal, e depois decida o sinal: sinais iguais dão resultado positivo, e sinais diferentes dão resultado negativo.
 
-Cuidado para não confundir com a adição! Na soma, (−3) + (−2) = −5 (juntamos dívidas). Já na multiplicação, (−3) × (−2) = +6 (sinais iguais dão positivo).
+Cuidado para não usar essa regra na adição! Na soma, (−3) + (−2) = −5: juntamos duas dívidas. Já na multiplicação, (−3) × (−2) = +6: os sinais são iguais, então o resultado é positivo.
 
-Essa mesma regra vale para a divisão exata: (−20) ÷ (−4) = +5, enquanto (−20) ÷ 4 = −5 e 20 ÷ (−4) = −5.
+Na divisão, a regra é a mesma. Com sinais iguais, (−20) ÷ (−4) = +5. Com sinais diferentes, o resultado é negativo: (−20) ÷ 4 = −5 e 20 ÷ (−4) = −5.
 
 **Exemplo 1 — Sinais iguais e sinais diferentes**
 
 Calcule (−6) × (−4) e (−7) × 5.
 
-- Passo 1: Em (−6) × (−4), os sinais são iguais (ambos negativos), então o resultado é positivo: +24.
-- Passo 2: Em (−7) × 5, os sinais são diferentes (negativo e positivo), então o resultado é negativo: −35.
+- Em (−6) × (−4), multiplique os valores: 6 × 4 = 24. Os sinais são iguais, então o resultado é positivo: +24.
+- Em (−7) × 5, faça o mesmo: 7 × 5 = 35. Os sinais são diferentes, então o resultado é negativo: −35.
 - Resposta: 24 e −35.
 
 
@@ -571,8 +571,8 @@ Calcule (−6) × (−4) e (−7) × 5.
 
 Calcule (−48) ÷ 6 e (−36) ÷ (−9).
 
-- Passo 1: Em (−48) ÷ 6, sinais diferentes dão negativo: 48 ÷ 6 = 8, logo −8.
-- Passo 2: Em (−36) ÷ (−9), sinais iguais dão positivo: 36 ÷ 9 = 4, logo +4.
+- Em (−48) ÷ 6, divida os valores: 48 ÷ 6 = 8. Os sinais são diferentes, então o resultado é negativo: −8.
+- Em (−36) ÷ (−9), faça o mesmo: 36 ÷ 9 = 4. Os sinais são iguais, então o resultado é positivo: +4.
 - Resposta: −8 e 4.
 
 
@@ -581,8 +581,8 @@ Calcule (−48) ÷ 6 e (−36) ÷ (−9).
 
 Um mergulhador desce 4 metros a cada minuto. Qual será sua profundidade em relação ao nível do mar após 7 minutos de descida?
 
-- Passo 1: Cada minuto representa −4 metros. Em 7 minutos, fazemos 7 × (−4).
-- Passo 2: Sinais diferentes dão negativo: 7 × 4 = 28, logo −28.
+- Descer 4 metros é uma variação de −4 metros por minuto. Em 7 minutos, são 7 × (−4).
+- Agora multiplique os valores: 7 × 4 = 28. Os sinais são diferentes, então o resultado é negativo: −28.
 - Resposta: −28 metros (28 metros de profundidade).
 
 
@@ -731,19 +731,19 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Para resolver uma expressão numérica sem errar, precisamos respeitar a hierarquia das operações, e não simplesmente fazer as contas da esquerda para a direita.
+Numa expressão numérica, nem sempre fazemos as contas da esquerda para a direita. Existe uma ordem combinada para as operações, e é ela que garante que todos cheguem ao mesmo resultado.
 
-Primeiro resolvemos o que está dentro dos parênteses ( ), depois colchetes [ ] e chaves { }. Dentro de cada sinal de associação, fazemos primeiro multiplicações e divisões (na ordem em que aparecem) e por último adições e subtrações.
+Resolva primeiro os parênteses ( ), depois os colchetes [ ] e as chaves { }. Em cada parte, faça antes as multiplicações e divisões, na ordem em que aparecem, e depois as adições e subtrações, também na ordem.
 
-Um erro muito comum é somar antes de multiplicar: em 2 + 3 × 4, primeiro calculamos 3 × 4 = 12 e só depois somamos 2, chegando a 14.
+Um erro comum é somar antes de multiplicar. Em 2 + 3 × 4, a multiplicação vem primeiro: 3 × 4 = 12. Só depois somamos o 2: 2 + 12 = 14.
 
 **Exemplo 1 — Prioridade da multiplicação**
 
 Calcule 20 − 3 × 4 + 2.
 
-- Passo 1: Fazemos primeiro a multiplicação 3 × 4 = 12.
-- Passo 2: A expressão fica 20 − 12 + 2.
-- Passo 3: Resolvemos da esquerda para a direita: 20 − 12 = 8, e 8 + 2 = 10.
+- Comece pela multiplicação: 3 × 4 = 12.
+- Agora reescreva a expressão: 20 − 12 + 2.
+- Só restam subtração e adição, então siga da esquerda para a direita: 20 − 12 = 8 e 8 + 2 = 10.
 - Resposta: 10.
 
 
@@ -752,9 +752,9 @@ Calcule 20 − 3 × 4 + 2.
 
 Calcule (15 − 7) × 3 − 10 ÷ 2.
 
-- Passo 1: Resolvemos os parênteses: 15 − 7 = 8.
-- Passo 2: Fazemos a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.
-- Passo 3: Subtraímos: 24 − 5 = 19.
+- Comece pelos parênteses: 15 − 7 = 8. A expressão fica 8 × 3 − 10 ÷ 2.
+- Agora faça a multiplicação e a divisão: 8 × 3 = 24 e 10 ÷ 2 = 5.
+- Por fim, subtraia: 24 − 5 = 19.
 - Resposta: 19.
 
 
@@ -763,9 +763,9 @@ Calcule (15 − 7) × 3 − 10 ÷ 2.
 
 Em um jogo, cada resposta errada vale −4 pontos. Rafael errou 5 respostas. Depois, uma penalidade de −18 pontos foi dividida igualmente entre 3 jogadores. Qual é a pontuação de Rafael, somando seus erros e a parte dele na penalidade?
 
-- Passo 1: Multiplicação dos erros: 5 × (−4) = −20.
-- Passo 2: Divisão da penalidade: (−18) ÷ 3 = −6.
-- Passo 3: Somamos os dois resultados: −20 + (−6) = −26.
+- Comece pelos erros de Rafael: 5 × (−4) = −20.
+- Agora calcule a parte dele na penalidade: (−18) ÷ 3 = −6.
+- Por fim, some os dois resultados: −20 + (−6) = −26.
 - Resposta: −26 pontos.
 
 
@@ -914,18 +914,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos.
+A fração representa partes iguais de um inteiro. O denominador, embaixo, diz em quantas partes iguais o inteiro foi dividido. O numerador, em cima, diz quantas partes pegamos. Na figura, são 3 das 4 partes.
 
-Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação).
+Frações equivalentes representam a mesma quantidade com números diferentes. Para encontrá-las, multiplique ou divida o numerador e o denominador pelo mesmo número, diferente de zero. Quando dividimos os dois, estamos simplificando a fração.
 
-Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais.
+Para comparar frações com denominadores diferentes, há dois caminhos: escrever frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador e comparar os decimais. Na figura, 0,75 é maior que 0,6.
 
 **Exemplo 1 — Simplificação de fração**
 
 Encontre a fração irredutível equivalente a (18/24).
 
-- Passo 1: Dividimos numerador e denominador por 6 (maior divisor comum): 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
-- Passo 2: Como 3 e 4 não têm divisores comuns além de 1, (3/4) é irredutível.
+- Comece procurando o maior número que divide 18 e 24: é o 6. Divida os dois por ele: 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
+- Agora confira se ainda dá para simplificar: 3 e 4 só têm o 1 como divisor comum, então (3/4) é irredutível.
 - Resposta: (3/4).
 
 
@@ -934,9 +934,9 @@ Encontre a fração irredutível equivalente a (18/24).
 
 Qual fração é maior: (2/3) ou (3/5)?
 
-- Passo 1: Igualamos os denominadores para 15: (2/3) = (10/15) e (3/5) = (9/15).
-- Passo 2: Como (10/15) tem numerador maior que (9/15), (2/3) é maior.
-- Resposta: (2/3).
+- Primeiro escreva as duas com o mesmo denominador, 15: (2/3) = (10/15) e (3/5) = (9/15).
+- Agora compare os numeradores: 10 é maior que 9, então (10/15) é maior que (9/15).
+- Resposta: (2/3) é maior.
 
 
 
@@ -944,9 +944,9 @@ Qual fração é maior: (2/3) ou (3/5)?
 
 Em uma turma de 30 alunos, 18 praticam algum esporte. Que fração irredutível representa os alunos que praticam esporte?
 
-- Passo 1: Montamos a fração parte/todo: (18/30).
-- Passo 2: Simplificamos dividindo cima e baixo por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
-- Resposta: (3/5).
+- Comece montando a fração: 18 alunos praticam esporte (numerador), de um total de 30 (denominador). Fica (18/30).
+- Agora simplifique, dividindo o numerador e o denominador por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
+- Resposta: (3/5) dos alunos.
 
 
 
@@ -1094,18 +1094,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Quando duas frações têm o mesmo denominador, somar ou subtrair é simples: mantemos o denominador e operamos apenas os numeradores.
+Quando duas frações têm o mesmo denominador, as partes são do mesmo tamanho. Então mantenha o denominador e some ou subtraia só os numeradores. Na figura, 2 sétimos mais 3 sétimos são 5 sétimos.
 
-Quando os denominadores são diferentes, NÃO podemos somar cima com cima e baixo com baixo. Primeiro precisamos encontrar frações equivalentes com o mesmo denominador (usando o MMC ou multiplicando os denominadores).
+Com denominadores diferentes, as partes têm tamanhos diferentes. Antes de somar ou subtrair, escreva frações equivalentes com o mesmo denominador. Para isso, use o MMC dos denominadores ou o produto deles.
 
-Sempre que possível, simplifique o resultado final até obter uma fração irredutível.
+No fim, veja se dá para simplificar o resultado: divida o numerador e o denominador pelo mesmo número até chegar a uma fração irredutível.
 
 **Exemplo 1 — Denominadores iguais**
 
 Calcule (3/8) + (1/8).
 
-- Passo 1: Como os denominadores são iguais a 8, repetimos o 8 embaixo e somamos os numeradores: (3 + 1/8) = (4/8).
-- Passo 2: Simplificamos (4/8) dividindo cima e baixo por 4: (1/2).
+- Os denominadores são iguais, então mantenha o 8 e some os numeradores: (3 + 1/8) = (4/8).
+- Agora simplifique, dividindo o numerador e o denominador por 4: (4/8) = (1/2).
 - Resposta: (1/2).
 
 
@@ -1114,8 +1114,8 @@ Calcule (3/8) + (1/8).
 
 Calcule (2/3) + (1/4).
 
-- Passo 1: O MMC entre 3 e 4 é 12. Transformamos as frações: (2/3) = (8/12) e (1/4) = (3/12).
-- Passo 2: Agora somamos os numeradores: (8/12) + (3/12) = (11/12).
+- Comece igualando os denominadores. O MMC de 3 e 4 é 12: (2/3) = (8/12) e (1/4) = (3/12).
+- Agora mantenha o 12 e some os numeradores: (8/12) + (3/12) = (11/12).
 - Resposta: (11/12).
 
 
@@ -1124,9 +1124,9 @@ Calcule (2/3) + (1/4).
 
 Carlos gastou (1/3) do seu salário com aluguel e (1/6) com alimentação. Que fração do salário ele gastou ao todo?
 
-- Passo 1: Somamos os gastos: (1/3) + (1/6).
-- Passo 2: Como 6 é múltiplo de 3, trocamos (1/3) por (2/6). Assim, (2/6) + (1/6) = (3/6).
-- Passo 3: Simplificando (3/6) por 3, obtemos (1/2).
+- “Ao todo” pede para juntar os dois gastos: (1/3) + (1/6).
+- Iguale os denominadores. Como 6 é múltiplo de 3, troque (1/3) por (2/6): (2/6) + (1/6) = (3/6).
+- Por fim, simplifique, dividindo o numerador e o denominador por 3: (3/6) = (1/2).
 - Resposta: (1/2) (metade do salário).
 
 
@@ -1275,18 +1275,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Na multiplicação de frações, não precisamos tirar MMC: multiplicamos numerador com numerador e denominador com denominador.
+Na multiplicação de frações, os denominadores não precisam ser iguais, então não é preciso usar o MMC. Multiplique numerador por numerador e denominador por denominador.
 
-Para calcular uma fração de uma quantidade (como (2/5) de 30), basta multiplicar a fração pelo número: dividimos pelo de baixo e multiplicamos pelo de cima.
+Para calcular uma fração de uma quantidade, divida a quantidade pelo denominador e multiplique o resultado pelo numerador. Na figura, (2/5) de 30: 30 ÷ 5 = 6 e 6 × 2 = 12.
 
-Na divisão de frações, mantemos a primeira fração como está e multiplicamos pelo inverso da segunda fração (trocando numerador e denominador de lugar).
+Na divisão de frações, mantenha a primeira fração e multiplique pelo inverso da segunda. Para achar o inverso, troque o numerador e o denominador de lugar.
 
 **Exemplo 1 — Multiplicação de frações**
 
 Calcule ((2/5)) × ((3/4)).
 
-- Passo 1: Multiplicamos os numeradores (2 × 3 = 6) e os denominadores (5 × 4 = 20), formando (6/20).
-- Passo 2: Simplificamos (6/20) por 2, chegando a (3/10).
+- Multiplique os numeradores, 2 × 3 = 6, e os denominadores, 5 × 4 = 20. O resultado é (6/20).
+- Agora simplifique, dividindo o numerador e o denominador por 2: (6/20) = (3/10).
 - Resposta: (3/10).
 
 
@@ -1295,8 +1295,8 @@ Calcule ((2/5)) × ((3/4)).
 
 Calcule ((3/5)) ÷ ((2/3)).
 
-- Passo 1: Mantemos a primeira fração ((3/5)) e invertemos a segunda ((2/3) vira (3/2)).
-- Passo 2: Multiplicamos: ((3/5)) × ((3/2)) = (9/10).
+- Mantenha a primeira fração, (3/5), e troque a segunda pelo inverso: (2/3) vira (3/2).
+- Agora multiplique: (3/5) × (3/2) = (9/10).
 - Resposta: (9/10).
 
 
@@ -1305,8 +1305,8 @@ Calcule ((3/5)) ÷ ((2/3)).
 
 Em uma sala com 36 alunos, (3/4) vão participar da feira de ciências. Quantos alunos vão participar?
 
-- Passo 1: Calculamos (3/4) de 36: primeiro dividimos 36 por 4, que dá 9.
-- Passo 2: Depois multiplicamos 9 por 3, que dá 27.
+- Comece por uma parte: (1/4) de 36 é 36 ÷ 4 = 9 alunos.
+- Como são (3/4), multiplique por 3: 9 × 3 = 27.
 - Resposta: 27 alunos.
 
 
@@ -1455,18 +1455,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Na adição e na subtração de números decimais, a regra de ouro é alinhar vírgula embaixo de vírgula. Se faltar alguma casa decimal, completamos com zeros à direita.
+Para somar ou subtrair decimais, alinhe vírgula embaixo de vírgula. Se um número tiver menos casas decimais, complete com zeros à direita: 12,5 vira 12,50, e o valor não muda.
 
-Na multiplicação de decimais, fazemos a conta normalmente ignorando as vírgulas. No final, contamos o total de casas decimais dos dois fatores e colocamos a vírgula no resultado.
+Para multiplicar decimais, faça a conta como se não houvesse vírgulas. Depois some as casas decimais dos dois fatores: esse é o número de casas decimais do resultado.
 
-Para multiplicar por 10, 100 ou 1.000, deslocamos a vírgula para a direita 1, 2 ou 3 casas. Para dividir por 10, 100 ou 1.000, deslocamos a vírgula para a esquerda.
+Para multiplicar por 10, 100 ou 1.000, desloque a vírgula 1, 2 ou 3 casas para a direita. Para dividir, desloque a vírgula para a esquerda, o mesmo número de casas.
 
 **Exemplo 1 — Adição e subtração com vírgula**
 
 Calcule 12,5 − 4,75.
 
-- Passo 1: Igualamos as casas decimais escrevendo 12,50 − 4,75 com vírgula sob vírgula.
-- Passo 2: Subtraímos normalmente: 12,50 − 4,75 = 7,75.
+- Comece igualando as casas decimais e alinhando as vírgulas: 12,50 − 4,75.
+- Agora subtraia como se fossem números inteiros, 1250 − 475 = 775, e recoloque a vírgula, com 2 casas decimais: 7,75.
 - Resposta: 7,75.
 
 
@@ -1475,8 +1475,8 @@ Calcule 12,5 − 4,75.
 
 Calcule 2,4 × 1,5.
 
-- Passo 1: Multiplicamos sem vírgula: 24 × 15 = 360.
-- Passo 2: Como 2,4 tem 1 casa decimal e 1,5 tem 1 casa decimal, o resultado terá 2 casas decimais: 3,60 (ou 3,6).
+- Comece multiplicando sem as vírgulas: 24 × 15 = 360.
+- Agora conte as casas decimais: 1 do 2,4 e 1 do 1,5 são 2 casas. O resultado é 3,60, que é igual a 3,6.
 - Resposta: 3,6.
 
 
@@ -1485,8 +1485,8 @@ Calcule 2,4 × 1,5.
 
 Fernanda comprou 3 cadernos que custavam R$ 8,40 cada e pagou com uma nota de R$ 50,00. Quanto recebeu de troco?
 
-- Passo 1: Multiplicamos 3 × 8,40 = 25,20 reais gastos.
-- Passo 2: Subtraímos do valor pago: 50,00 − 25,20 = 24,80.
+- Primeiro descubra quanto Fernanda gastou: 3 × 8,40 = 25,20 reais.
+- Agora tire o gasto do valor que ela entregou: 50,00 − 25,20 = 24,80.
 - Resposta: R$ 24,80.
 
 
@@ -1635,18 +1635,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = (25/100) = 0,25.
+Porcentagem é uma razão de denominador 100: o símbolo % indica quantas partes tomamos de cada 100. Na figura, 25 dos 100 quadradinhos estão pintados: 25% = (25/100) = 0,25.
 
-Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100.
+Algumas porcentagens dá para calcular de cabeça. Para achar 50%, divida por 2 (metade); 25%, divida por 4 (um quarto); 10%, divida por 10 (a décima parte); e 1%, divida por 100.
 
-Em problemas de desconto, calculamos o valor da porcentagem e subtraímos do preço original. Em problemas de acréscimo ou juros, somamos ao valor inicial.
+Num desconto, calcule o valor da porcentagem e subtraia do preço original. Num acréscimo, como os juros, calcule o valor da porcentagem e some ao valor inicial.
 
 **Exemplo 1 — Cálculo direto de porcentagem**
 
 Calcule 20% de 150.
 
-- Passo 1: Sabemos que 10% de 150 é 150 ÷ 10 = 15.
-- Passo 2: Como 20% é o dobro de 10%, fazemos 15 × 2 = 30.
+- Comece por uma porcentagem fácil: 10% de 150 é 150 ÷ 10 = 15.
+- Agora use essa conta: 20% é o dobro de 10%, então 15 × 2 = 30.
 - Resposta: 30.
 
 
@@ -1655,8 +1655,8 @@ Calcule 20% de 150.
 
 Uma jaqueta de R$ 160,00 está com 25% de desconto à vista. Quanto custará a jaqueta com o desconto?
 
-- Passo 1: Calculamos 25% de 160 (um quarto de 160): 160 ÷ 4 = 40 reais de desconto.
-- Passo 2: Subtraímos o desconto do valor original: 160 − 40 = 120.
+- Comece pelo valor do desconto: 25% é um quarto, então 160 ÷ 4 = 40 reais.
+- Agora subtraia o desconto do preço original: 160 − 40 = 120.
 - Resposta: R$ 120,00.
 
 
@@ -1665,8 +1665,8 @@ Uma jaqueta de R$ 160,00 está com 25% de desconto à vista. Quanto custará a j
 
 Em uma prova de 25 questões, Lucas acertou 20. Qual foi sua porcentagem de acertos?
 
-- Passo 1: Montamos a fração de acertos: (20/25).
-- Passo 2: Multiplicamos cima e baixo por 4 para o denominador virar 100: (20 × 4/25 × 4) = (80/100).
+- Comece montando a fração: 20 acertos (numerador), de um total de 25 questões (denominador). Fica (20/25).
+- Agora multiplique o numerador e o denominador por 4, para o denominador virar 100: (20 × 4/25 × 4) = (80/100).
 - Resposta: 80%.
 
 

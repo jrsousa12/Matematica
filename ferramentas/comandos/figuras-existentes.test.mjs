@@ -134,3 +134,23 @@ test('9N1.5 e 9N2.1, 2ª parte: --lote guarda a ficha antiga, a página mostra t
     assert.equal(c.status, 0, `${script}: ${c.saida.slice(-400)}`);
   }
 });
+
+test('--trocar: a figura que mostrava a resposta dá lugar a outra; a recusada fica com a de hoje', () => {
+  ['conteudo-2027/rascunho/trocas-9E2.3.json', 'materiais/lotes/trocas-9E2.3.md', 'materiais/lotes/trocas-9E2.3'].forEach((a) => cx.apagar(a));
+  const rel = 'conteudo-2027/questoes/9E2.3.json', velha = { molde: 'tabela', dados: { cabecalho: ['a', 'b'], linhas: [['1', '2']] } }, ids = ['9E2.3_q055', '9E2.3_q058', '9E2.3_q080'];
+  cx.escrever(rel, cx.lerJson(rel).map((q) => (ids.includes(q.id) ? { ...q, figura: velha } : q)));   // vale antes e depois da aprovação de verdade
+  const antes = cx.lerJson(rel);
+  assert.match(cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', '9G1.1', '--trocar']).saida, /regras\/trocas-9G1\.1\.mjs/);
+  const r = cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', '9E2.3', '--trocar']);
+  assert.equal(r.status, 0, r.saida);
+  assert.deepEqual(cx.lerJson('conteudo-2027/rascunho/trocas-9E2.3.json').map((q) => q.id), ids);
+  assert.match(cx.ler('materiais/lotes/trocas-9E2.3.md'), /trocam a figura/);
+  const d = cx.rodar(['ferramentas/aprovar-figuras.mjs', 'trocas-9E2.3', '--menos', '9E2.3_q058']);
+  assert.equal(d.status, 0, d.saida);
+  assert.match(d.saida, /2 questões/);
+  assert.match(cx.ler('materiais/lotes/trocas-9E2.3.md'), /2 questões trocaram de figura; ficaram como estavam: 9E2\.3_q058/);
+  const depois = cx.lerJson(rel);
+  assert.deepEqual(depois.find((q) => q.id === '9E2.3_q058').figura, velha);
+  assert.equal(depois.find((q) => q.id === '9E2.3_q080').figura.dados.titulo, 'O que o grupo fez');
+  assert.deepEqual(depois.map(({ figura, ...q }) => q), antes.map(({ figura, arquivo, habilidadeDoArquivo, ...q }) => (ids.includes(q.id) && q.id !== '9E2.3_q058' ? q : { ...q, ...(arquivo && { arquivo }), ...(habilidadeDoArquivo && { habilidadeDoArquivo }) })), 'só a figura muda');
+});

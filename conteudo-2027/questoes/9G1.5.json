@@ -516,7 +516,7 @@
     "explicacao_erro": "Use (n − 2) × 180° com n = 4.",
     "explicacao_alternativas": {
       "A": "180° é do triângulo.",
-      "C": "270° não confere: incorreto.",
+      "C": "Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.",
       "D": "540° é do pentágono."
     },
     "figura": {
@@ -575,7 +575,7 @@
     "enunciado": "Um triângulo pode ter dois ângulos <strong>retos</strong> (90° cada).",
     "correta": false,
     "explicacao_acerto": "Falso! Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.",
-    "explicacao_erro": "A afirmação é falso. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro."
+    "explicacao_erro": "A afirmação é falsa. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro."
   },
   {
     "id": "9G1.5_q058",
@@ -599,9 +599,9 @@
     "explicacao_acerto": "Exato! 50° é menor que 90°, logo é um ângulo agudo.",
     "explicacao_erro": "A resposta correta é agudo. 50° é menor que 90°, logo é um ângulo agudo.",
     "explicacao_alternativas": {
-      "B": "reto não confere: reto mede 90°.",
+      "B": "Reto mede 90°.",
       "A": "Obtuso é maior que 90°.",
-      "D": "raso não confere: raso mede 180°."
+      "D": "Raso mede 180°."
     },
     "figura": {
       "molde": "angulo",
@@ -659,9 +659,9 @@
     "explicacao_acerto": "Certo! 360° − 260° = 100°.",
     "explicacao_erro": "A resposta correta é 100°. 360° − 260° = 100°.",
     "explicacao_alternativas": {
-      "A": "80° não confere: soma daria 340°.",
-      "B": "90° não confere: soma daria 350°.",
-      "C": "110° não confere: soma daria 370°."
+      "A": "Soma daria 340°.",
+      "B": "Soma daria 350°.",
+      "C": "Soma daria 370°."
     },
     "figura": {
       "molde": "poligono",
@@ -685,7 +685,7 @@
     "enunciado": "O suplemento de um ângulo de <strong>110°</strong> mede <strong>70°</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 110° + 70° = 180°.",
-    "explicacao_erro": "A afirmação é verdadeiro. 110° + 70° = 180°."
+    "explicacao_erro": "A afirmação é verdadeira. 110° + 70° = 180°."
   },
   {
     "id": "9G1.5_q062",
@@ -743,8 +743,8 @@
     "explicacao_erro": "Compare 120° com 90° e 180°.",
     "explicacao_alternativas": {
       "C": "Agudo é menor que 90°.",
-      "B": "reto não confere: reto é 90°.",
-      "D": "nulo não confere: nulo é 0°."
+      "B": "Reto é 90°.",
+      "D": "Nulo é 0°."
     },
     "figura": {
       "molde": "angulo",
@@ -819,8 +819,8 @@
     "explicacao_erro": "A resposta correta é 80°. 30° + 50° = 80°.",
     "explicacao_alternativas": {
       "A": "100° é o terceiro ângulo interno.",
-      "C": "120° não confere: incorreto.",
-      "D": "150° não confere: incorreto."
+      "C": "O ângulo externo é a soma dos dois internos não adjacentes: 30° + 50° = 80°.",
+      "D": "O ângulo externo é a soma dos dois internos não adjacentes: 30° + 50° = 80°."
     },
     "figura": {
       "molde": "triangulo",
@@ -879,7 +879,7 @@
     "explicacao_erro": "Não depende da classificação.",
     "explicacao_alternativas": {
       "A": "90° é apenas um ângulo reto.",
-      "B": "270° não confere: incorreto.",
+      "B": "A soma dos ângulos internos de qualquer triângulo é 180°.",
       "D": "360° é quadrilátero."
     }
   },
@@ -1047,7 +1047,7 @@
     "explicacao_erro": "A resposta correta é 540°. (5 − 2) × 180° = 540°.",
     "explicacao_alternativas": {
       "B": "360° é do quadrilátero.",
-      "C": "720° não confere: 720° é do hexágono.",
+      "C": "720° é do hexágono.",
       "D": "900° é do heptágono."
     },
     "figura": {
@@ -1073,7 +1073,7 @@
     "enunciado": "Em um paralelogramo, dois ângulos <strong>consecutivos</strong> são suplementares (somam 180°).",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Como os lados opostos são paralelos, eles são colaterais internos.",
-    "explicacao_erro": "A afirmação é verdadeiro. Como os lados opostos são paralelos, eles são colaterais internos.",
+    "explicacao_erro": "A afirmação é verdadeira. Como os lados opostos são paralelos, eles são colaterais internos.",
     "figura": {
       "molde": "poligono",
       "dados": {
@@ -1211,9 +1211,9 @@
     "explicacao_acerto": "Brilhante! 4x + 120° = 360° → x = 60°; maior = 60° + 60° = 120°.",
     "explicacao_erro": "Iguale a soma a 360° e calcule x + 60°.",
     "explicacao_alternativas": {
-      "A": "60° não confere: 60° é o valor de x.",
-      "B": "90° não confere: 90° é x + 30°.",
-      "C": "140° não confere: errou a soma."
+      "A": "60° é o valor de x.",
+      "B": "90° é x + 30°.",
+      "C": "Com x = 60°, o maior ângulo é x + 60° = 120°, não 140°."
     },
     "figura": {
       "molde": "poligono",
@@ -1276,7 +1276,7 @@
     "explicacao_alternativas": {
       "B": "65° é o ângulo interno B.",
       "C": "130° é o externo em A.",
-      "D": "145° não confere: incorreto."
+      "D": "B = 65°; o ângulo externo em B é 180° − 65° = 115°."
     },
     "figura": {
       "molde": "triangulo",
@@ -1342,7 +1342,7 @@
     "explicacao_erro": "A resposta correta é 110° (Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°).",
     "explicacao_alternativas": {
       "A": "70° é cada ângulo da base.",
-      "C": "120° não confere: incorreto.",
+      "C": "180° − (35° + 35°) = 110°, não 120°.",
       "D": "140° é o suplemento de 40°."
     },
     "figura": {

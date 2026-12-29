@@ -71,10 +71,11 @@ test('no app: a questão publicada mostra a imagem, o app guarda as imagens em s
     await page.goto(APP + 'index.html');
     await page.evaluate(() => navigator.serviceWorker.ready);
     const guardadas = () => page.evaluate(async () => (await (await caches.open('mat9-imagens')).keys()).length);
-    const esperar = async () => { for (let i = 0; i < 40 && (await guardadas()) < totalDoBimestre; i++) await page.waitForTimeout(250); };
-    await esperar();
+    // Para assim que chega ao esperado (na 1ª abertura, até 40); teto de 30 s para o computador cheio.
+    const esperar = async (quantas) => { for (let i = 0; i < 120 && (await guardadas()) < quantas; i++) await page.waitForTimeout(250); };
+    await esperar(Math.min(40, totalDoBimestre));
     // Uma abertura guarda no máximo 40 imagens (MAXIMO_POR_ABERTURA, para não pesar no celular): o resto vem na abertura seguinte.
-    if ((await guardadas()) < totalDoBimestre) { await page.reload(); await page.evaluate(() => navigator.serviceWorker.ready); await esperar(); }
+    if ((await guardadas()) < totalDoBimestre) { await page.reload(); await page.evaluate(() => navigator.serviceWorker.ready); await esperar(totalDoBimestre); }
     assert.equal(await guardadas(), totalDoBimestre, 'o app baixou, em silêncio, as imagens do bimestre da habilidade liberada');
 
     const mostrar = () => page.evaluate(async ([b, id]) => {

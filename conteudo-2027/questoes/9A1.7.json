@@ -431,22 +431,18 @@
       "D": "Faltou tirar a raiz quadrada."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "raizes",
       "dados": {
-        "inicio": -6,
-        "fim": 6,
-        "passo": 2,
-        "pontos": [
+        "itens": [
           {
-            "valor": -5,
-            "rotulo": "−5"
-          },
-          {
-            "valor": 5,
-            "rotulo": "5"
+            "tipo": "quadrado",
+            "medida": 25,
+            "unidade": "u",
+            "lado": "x"
           }
         ]
-      }
+      },
+      "descricao": "Quadrado de área 25 e lado x."
     }
   },
   {
@@ -504,25 +500,28 @@
     "explicacao_alternativas": {
       "A": "−5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.",
       "C": "Fatorando, sai x(x − 5) = 0.",
-      "D": "1 e 5 não confere: 1² − 5 = −4 ≠ 0."
+      "D": "1² − 5 = −4 ≠ 0."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": -2,
-        "fim": 6,
-        "passo": 1,
-        "pontos": [
-          {
-            "valor": 0,
-            "rotulo": "0"
-          },
-          {
-            "valor": 5,
-            "rotulo": "5"
-          }
+        "titulo": "Termos da equação",
+        "cabecalho": [
+          "Termo",
+          "Como produto"
+        ],
+        "linhas": [
+          [
+            "x²",
+            "x · x"
+          ],
+          [
+            "5x",
+            "5 · x"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela dos termos: x² é x vezes x; 5x é 5 vezes x."
     }
   },
   {
@@ -576,26 +575,23 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Análise de Δ",
+        "titulo": "Fórmula de Bhaskara",
         "cabecalho": [
-          "Valor de Δ",
-          "Raízes reais"
+          "Parte",
+          "Fórmula"
         ],
         "linhas": [
           [
-            "Δ > 0",
-            "2 distintas"
+            "Δ",
+            "b² − 4ac"
           ],
           [
-            "Δ = 0",
-            "1 dupla"
-          ],
-          [
-            "Δ < 0",
-            "nenhuma"
+            "x",
+            "(−b ± √Δ) ÷ 2a"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela com as fórmulas: delta é b² menos 4ac; x é menos b, mais ou menos a raiz de delta, dividido por 2a."
     }
   },
   {
@@ -647,22 +643,25 @@
       "B": "x − 2 = 0 dá x = 2."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": 0,
-        "fim": 8,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 2,
-            "rotulo": "2"
-          },
-          {
-            "valor": 7,
-            "rotulo": "7"
-          }
+        "titulo": "Produto igual a zero",
+        "cabecalho": [
+          "Fator",
+          "Valor de x que zera"
+        ],
+        "linhas": [
+          [
+            "x − 2",
+            "?"
+          ],
+          [
+            "x − 7",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: o valor de x que zera cada fator, x − 2 e x − 7."
     }
   },
   {
@@ -715,31 +714,20 @@
     "explicacao_alternativas": {
       "B": "Esqueceu de tirar a raiz quadrada de 9.",
       "C": "Faltou a raiz negativa −3.",
-      "D": "0 e 9 não confere: 2·9² = 162 ≠ 18."
+      "D": "2·9² = 162 ≠ 18."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "balanca",
       "dados": {
-        "titulo": "Resolução",
-        "cabecalho": [
-          "Passo",
-          "Equação"
+        "esquerda": [
+          "x²",
+          "x²"
         ],
-        "linhas": [
-          [
-            "1",
-            "2x² = 18"
-          ],
-          [
-            "2",
-            "x² = 9"
-          ],
-          [
-            "3",
-            "x = ±3"
-          ]
+        "direita": [
+          18
         ]
-      }
+      },
+      "descricao": "Balança em equilíbrio: dois pesos x² de um lado e 18 do outro."
     }
   },
   {
@@ -791,8 +779,8 @@
     "explicacao_erro": "Teste x = 1 e x = −1 nas opções.",
     "explicacao_alternativas": {
       "A": "Essa não tem raízes reais.",
-      "C": "x² − 2x = 0 não confere: raízes são 0 e 2.",
-      "D": "x² − 1 = 1 não confere: raízes são ±√2."
+      "C": "Raízes são 0 e 2.",
+      "D": "Raízes são ±√2."
     }
   },
   {
@@ -860,26 +848,22 @@
     "explicacao_erro": "Isole x² e extraia a raiz quadrada.",
     "explicacao_alternativas": {
       "B": "Dividiu por 2 em vez de tirar a raiz.",
-      "A": "0 e 10 não confere: 0 não é raiz.",
+      "A": "0 não é raiz.",
       "D": "Esqueceu a raiz negativa."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "raizes",
       "dados": {
-        "inicio": -12,
-        "fim": 12,
-        "passo": 4,
-        "pontos": [
+        "itens": [
           {
-            "valor": -10,
-            "rotulo": "−10"
-          },
-          {
-            "valor": 10,
-            "rotulo": "10"
+            "tipo": "quadrado",
+            "medida": 100,
+            "unidade": "u",
+            "lado": "x"
           }
         ]
-      }
+      },
+      "descricao": "Quadrado de área 100 e lado x."
     }
   },
   {
@@ -990,24 +974,28 @@
       "D": "Produto seria −6, não +6."
     },
     "figura": {
-      "molde": "plano_cartesiano",
+      "molde": "tabela",
       "dados": {
-        "x": [
-          -1,
-          6
+        "titulo": "Soma e produto das raízes",
+        "cabecalho": [
+          "Relação",
+          "Fórmula",
+          "Valor"
         ],
-        "y": [
-          -2,
-          6
-        ],
-        "funcoes": [
-          {
-            "a": 1,
-            "b": -5,
-            "c": 6
-          }
+        "linhas": [
+          [
+            "Soma",
+            "−b ÷ a",
+            "?"
+          ],
+          [
+            "Produto",
+            "c ÷ a",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: a soma das raízes é −b ÷ a e o produto é c ÷ a."
     }
   },
   {
@@ -1036,22 +1024,25 @@
     "explicacao_acerto": "Exato! Δ = 9 + 40 = 49; raízes (3 ± 7)/2 → 5 e −2.",
     "explicacao_erro": "Aplique Bhaskara ou soma/produto (S = 3, P = −10).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": -4,
-        "fim": 6,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": -2,
-            "rotulo": "−2"
-          },
-          {
-            "valor": 5,
-            "rotulo": "5"
-          }
+        "titulo": "Coeficientes",
+        "cabecalho": [
+          "a",
+          "b",
+          "c",
+          "Δ"
+        ],
+        "linhas": [
+          [
+            "1",
+            "−3",
+            "−10",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela dos coeficientes: a = 1, b = −3, c = −10; Δ para calcular."
     }
   },
   {
@@ -1076,9 +1067,9 @@
     "explicacao_acerto": "Muito bem! Δ = 4² − 4·1·5 = −4 < 0, sem raízes reais.",
     "explicacao_erro": "Calcule Δ = b² − 4ac e veja o sinal.",
     "explicacao_alternativas": {
-      "A": "1 não confere: δ não é zero.",
+      "A": "Δ não é zero.",
       "C": "Δ = 16 − 20 = −4 < 0.",
-      "D": "Infinitas não confere: não é identidade."
+      "D": "Não é identidade."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1158,27 +1149,30 @@
     "explicacao_acerto": "Isso! 2x(x − 3) = 0 → x = 0 ou x = 3.",
     "explicacao_erro": "A resposta correta é 0 e 3 (2x(x − 3) = 0 → x = 0 ou x = 3).",
     "explicacao_alternativas": {
-      "B": "0 e 6 não confere: 6 ÷ 2 = 3.",
+      "B": "6 ÷ 2 = 3.",
       "A": "2·(−3)² − 6·(−3) = 36 ≠ 0.",
       "D": "Fatore 2x(x − 3) = 0."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": -1,
-        "fim": 5,
-        "passo": 1,
-        "pontos": [
-          {
-            "valor": 0,
-            "rotulo": "0"
-          },
-          {
-            "valor": 3,
-            "rotulo": "3"
-          }
+        "titulo": "Termos da equação",
+        "cabecalho": [
+          "Termo",
+          "Como produto"
+        ],
+        "linhas": [
+          [
+            "2x²",
+            "2 · x · x"
+          ],
+          [
+            "6x",
+            "2 · 3 · x"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela dos termos: 2x² é 2 vezes x vezes x; 6x é 2 vezes 3 vezes x."
     }
   },
   {
@@ -1207,22 +1201,25 @@
     "explicacao_acerto": "Exato! Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4.",
     "explicacao_erro": "A resposta correta é -4 (Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": -5,
-        "fim": 3,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": -4,
-            "rotulo": "−4"
-          },
-          {
-            "valor": 2,
-            "rotulo": "2"
-          }
+        "titulo": "Coeficientes",
+        "cabecalho": [
+          "a",
+          "b",
+          "c",
+          "Δ"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2",
+            "−8",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela dos coeficientes: a = 1, b = 2, c = −8; Δ para calcular."
     }
   },
   {
@@ -1247,9 +1244,9 @@
     "explicacao_acerto": "Perfeito! 3 + 5 = 8 e 3·5 = 15.",
     "explicacao_erro": "Procure dois números cuja soma é 8 e o produto é 15.",
     "explicacao_alternativas": {
-      "B": "−3 e −5 não confere: soma seria −8.",
-      "C": "1 e 15 não confere: soma seria 16.",
-      "A": "2 e 6 não confere: produto seria 12."
+      "B": "Soma seria −8.",
+      "C": "Soma seria 16.",
+      "A": "Produto seria 12."
     },
     "figura": {
       "molde": "tabela",
@@ -1334,27 +1331,26 @@
     "explicacao_alternativas": {
       "B": "Faltou tirar a raiz quadrada de 4.",
       "C": "3·0² − 12 = −12 ≠ 0.",
-      "D": "−6 e 6 não confere: 3·6² = 108 ≠ 12."
+      "D": "3·6² = 108 ≠ 12."
     },
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Passo a passo",
+        "titulo": "Coeficientes",
         "cabecalho": [
-          "Etapa",
-          "Resultado"
+          "a",
+          "b",
+          "c"
         ],
         "linhas": [
           [
-            "3x² = 12",
-            "x² = 4"
-          ],
-          [
-            "Raiz",
-            "x = ±2"
+            "3",
+            "0",
+            "−12"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela dos coeficientes: a = 3, b = 0, c = −12."
     }
   },
   {
@@ -1437,24 +1433,27 @@
       "D": "Soma deve ser +2,5."
     },
     "figura": {
-      "molde": "plano_cartesiano",
+      "molde": "tabela",
       "dados": {
-        "x": [
-          -1,
-          3
+        "titulo": "Coeficientes",
+        "cabecalho": [
+          "a",
+          "b",
+          "c",
+          "Δ",
+          "2a"
         ],
-        "y": [
-          -2,
-          3
-        ],
-        "funcoes": [
-          {
-            "a": 2,
-            "b": -5,
-            "c": 2
-          }
+        "linhas": [
+          [
+            "2",
+            "−5",
+            "2",
+            "?",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela dos coeficientes: a = 2, b = −5, c = 2; Δ e 2a para calcular."
     }
   },
   {
@@ -1485,22 +1484,23 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Reconstrução",
+        "titulo": "Raízes",
         "cabecalho": [
+          "1ª raiz",
+          "2ª raiz",
           "Soma",
-          "Produto",
-          "b",
-          "c"
+          "Produto"
         ],
         "linhas": [
           [
-            "−3 + 5 = 2",
-            "(−3)(5) = −15",
-            "−2",
-            "−15"
+            "−3",
+            "5",
+            "?",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: raízes −3 e 5; faltam a soma e o produto."
     }
   },
   {
@@ -1530,22 +1530,18 @@
       "D": "Sinais invertidos."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "raizes",
       "dados": {
-        "inicio": -4,
-        "fim": 6,
-        "passo": 2,
-        "pontos": [
+        "itens": [
           {
-            "valor": -3,
-            "rotulo": "−3"
-          },
-          {
-            "valor": 5,
-            "rotulo": "5"
+            "tipo": "quadrado",
+            "medida": 16,
+            "unidade": "u",
+            "lado": "x − 1"
           }
         ]
-      }
+      },
+      "descricao": "Quadrado de área 16 e lado x − 1."
     }
   },
   {
@@ -1570,24 +1566,28 @@
     "explicacao_acerto": "Excelente! As raízes são 2 e 4; 2² + 4² = 4 + 16 = 20.",
     "explicacao_erro": "Ache as raízes, eleve cada uma ao quadrado e some.",
     "figura": {
-      "molde": "plano_cartesiano",
+      "molde": "tabela",
       "dados": {
-        "x": [
-          0,
-          6
+        "titulo": "Para organizar",
+        "cabecalho": [
+          "Raiz",
+          "Valor",
+          "Valor ao quadrado"
         ],
-        "y": [
-          -2,
-          6
-        ],
-        "funcoes": [
-          {
-            "a": 1,
-            "b": -6,
-            "c": 8
-          }
+        "linhas": [
+          [
+            "1ª raiz",
+            "?",
+            "?"
+          ],
+          [
+            "2ª raiz",
+            "?",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: o valor de cada raiz e o quadrado dele."
     }
   },
   {

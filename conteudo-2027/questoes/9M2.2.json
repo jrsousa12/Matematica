@@ -402,8 +402,8 @@
     "explicacao_erro": "Somando os 4 lados: 4 + 2 + 4 + 2 = 12 cm.",
     "explicacao_alternativas": {
       "C": "Calculou a área (4 × 2 = 8).",
-      "B": "10 cm não confere: erro de soma.",
-      "D": "14 cm não confere: erro de soma."
+      "B": "Erro de soma.",
+      "D": "Erro de soma."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -461,7 +461,7 @@
     "explicacao_alternativas": {
       "A": "Calculou a área (3 × 3 = 9).",
       "C": "Somou um lado a mais.",
-      "D": "16 m não confere: usou lado 4."
+      "D": "Usou lado 4."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -517,9 +517,9 @@
     "explicacao_acerto": "Correto! 4 + 5 + 6 = 15 cm.",
     "explicacao_erro": "Perímetro é a soma de todos os lados: 4 + 5 + 6 = 15 cm.",
     "explicacao_alternativas": {
-      "A": "12 cm não confere: faltou 3 cm.",
-      "B": "14 cm não confere: erro de soma.",
-      "D": "18 cm não confere: erro de soma."
+      "A": "Faltou 3 cm.",
+      "B": "Erro de soma.",
+      "D": "Erro de soma."
     },
     "figura": {
       "molde": "tabela",
@@ -568,9 +568,9 @@
     "explicacao_acerto": "Correto! 6 + 10 + 7 + 9 = 32 m.",
     "explicacao_erro": "Somando as 4 colunas: 6 + 10 + 7 + 9 = 32 m.",
     "explicacao_alternativas": {
-      "A": "28 m não confere: soma menor.",
-      "B": "30 m não confere: soma menor.",
-      "C": "34 m não confere: soma maior."
+      "A": "Soma menor.",
+      "B": "Soma menor.",
+      "C": "Soma maior."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -618,9 +618,9 @@
     "explicacao_acerto": "Correto! 5 + 1 + 5 + 1 = 12 u.",
     "explicacao_erro": "Somando os 4 lados do retângulo: 12 u.",
     "explicacao_alternativas": {
-      "D": "5 u não confere: área.",
+      "D": "Área.",
       "B": "Apenas meio perímetro.",
-      "C": "10 u não confere: erro de soma."
+      "C": "Erro de soma."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -851,7 +851,7 @@
     "explicacao_erro": "Uma volta completa corresponde ao perímetro: 60 m.",
     "explicacao_alternativas": {
       "A": "Meio perímetro (20 + 10).",
-      "C": "45 m não confere: erro de soma.",
+      "C": "Erro de soma.",
       "D": "Calculou a área (20 × 10)."
     },
     "figura": {
@@ -897,9 +897,9 @@
     "explicacao_acerto": "Correto! 4 × 9 = 36 m.",
     "explicacao_erro": "O perímetro do quadrado é 4 vezes o lado: 36 m.",
     "explicacao_alternativas": {
-      "A": "18 m não confere: 2 × 9.",
-      "B": "27 m não confere: 3 × 9.",
-      "D": "81 m não confere: área (9 × 9)."
+      "A": "2 × 9.",
+      "B": "3 × 9.",
+      "D": "Área (9 × 9)."
     }
   },
   {
@@ -924,9 +924,9 @@
     "explicacao_acerto": "Correto! 3 × 11 = 33 cm.",
     "explicacao_erro": "Os 3 lados têm a mesma medida: 33 cm.",
     "explicacao_alternativas": {
-      "A": "22 cm não confere: 2 lados.",
-      "C": "44 cm não confere: 4 lados.",
-      "B": "55 cm não confere: 5 lados."
+      "A": "2 lados.",
+      "C": "4 lados.",
+      "B": "5 lados."
     }
   },
   {
@@ -951,9 +951,9 @@
     "explicacao_acerto": "Correto! 2 × (15 + 8) = 46 m.",
     "explicacao_erro": "Somando os 4 lados: 15 + 8 + 15 + 8 = 46 m.",
     "explicacao_alternativas": {
-      "B": "23 m não confere: meio perímetro.",
-      "C": "60 m não confere: erro de conta.",
-      "D": "120 m não confere: área."
+      "B": "Meio perímetro.",
+      "C": "Erro de conta.",
+      "D": "Área."
     }
   },
   {
@@ -978,9 +978,9 @@
     "explicacao_acerto": "Correto! 28 ÷ 4 = 7 cm.",
     "explicacao_erro": "Dividimos o perímetro por 4 lados iguais: 7 cm.",
     "explicacao_alternativas": {
-      "A": "4 cm não confere: erro de divisão.",
-      "C": "6 cm não confere: erro de divisão.",
-      "D": "14 cm não confere: dividiu por 2."
+      "A": "Erro de divisão.",
+      "C": "Erro de divisão.",
+      "D": "Dividiu por 2."
     }
   },
   {
@@ -1005,9 +1005,9 @@
     "explicacao_acerto": "Correto! 8 × 3 = 24 m.",
     "explicacao_erro": "O octógono tem 8 lados: 8 × 3 = 24 m.",
     "explicacao_alternativas": {
-      "A": "18 m não confere: hexágono.",
-      "B": "21 m não confere: heptágono.",
-      "D": "27 m não confere: eneágono."
+      "A": "Hexágono.",
+      "B": "Heptágono.",
+      "D": "Eneágono."
     }
   },
   {
@@ -1108,9 +1108,9 @@
     "explicacao_acerto": "Correto! 10 + 6 + 5 + 5 = 26 m.",
     "explicacao_erro": "Somando os 4 lados: 26 m.",
     "explicacao_alternativas": {
-      "A": "20 m não confere: faltou um lado.",
+      "A": "Faltou um lado.",
       "B": "Faltou um lado de 5 m.",
-      "C": "30 m não confere: erro de soma."
+      "C": "Erro de soma."
     }
   },
   {
@@ -1137,7 +1137,7 @@
     "explicacao_alternativas": {
       "C": "Faltaram segmentos.",
       "B": "Faltaram segmentos.",
-      "D": "18 m não confere: contou a mais."
+      "D": "Contou a mais."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1201,8 +1201,8 @@
     "explicacao_acerto": "Correto! Perímetro = 2 × (30 + 20) = 100 m; 3 voltas = 3 × 100 = 300 m.",
     "explicacao_erro": "Multiplicando o perímetro (100 m) por 3 voltas: 300 m.",
     "explicacao_alternativas": {
-      "A": "50 m não confere: meio perímetro.",
-      "D": "100 m não confere: 1 volta.",
+      "A": "Meio perímetro.",
+      "D": "1 volta.",
       "C": "Erro de multiplicação."
     },
     "figura": {
@@ -1254,7 +1254,7 @@
     "explicacao_alternativas": {
       "A": "Esqueceu de multiplicar por 2.",
       "B": "Dobrou a resposta.",
-      "D": "78,5 cm não confere: calculou a área."
+      "D": "Calculou a área."
     },
     "figura": {
       "molde": "tabela",
@@ -1341,9 +1341,9 @@
     "explicacao_acerto": "Correto! 30 ÷ 5 = 6 lados (hexágono).",
     "explicacao_erro": "O hexágono tem 6 lados de 5 cm: 30 cm.",
     "explicacao_alternativas": {
-      "A": "Quadrado não confere: 4 × 5 = 20 cm.",
-      "B": "Pentágono não confere: 5 × 5 = 25 cm.",
-      "C": "Heptágono não confere: 7 × 5 = 35 cm."
+      "A": "4 × 5 = 20 cm.",
+      "B": "5 × 5 = 25 cm.",
+      "C": "7 × 5 = 35 cm."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1425,7 +1425,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "A tabela traz o comprimento e largura de um pôster. Uma moldura custa R$ 10 por metro. Quanto custará emoldurar todo o pôster?",
+    "enunciado": "A tabela traz o comprimento e a largura de um pôster. Uma moldura custa R$ 10 por metro. Quanto custará emoldurar todo o pôster?",
     "alternativas": [
       "R$ 40",
       "R$ 30",
@@ -1437,8 +1437,8 @@
     "explicacao_erro": "Perímetro de 4 m multiplicado por R$ 10/m = R$ 40.",
     "explicacao_alternativas": {
       "C": "Apenas meio perímetro.",
-      "B": "R$ 30 não confere: erro de soma.",
-      "D": "R$ 50 não confere: erro de conta."
+      "B": "Erro de soma.",
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1537,8 +1537,8 @@
     "explicacao_erro": "5 voltas de 600 m somam 3 000 m (3 km).",
     "explicacao_alternativas": {
       "A": "Erro no perímetro.",
-      "C": "2 km não confere: erro de conta.",
-      "D": "3,5 km não confere: erro de conta."
+      "C": "Erro de conta.",
+      "D": "Erro de conta."
     },
     "figura": {
       "molde": "tabela",
@@ -1587,9 +1587,9 @@
     "explicacao_acerto": "Correto! C = πd = 3,14 × 20 = 62,8 m; 2 voltas = 125,6 m.",
     "explicacao_erro": "Cada volta tem 62,8 m; logo 2 voltas = 125,6 m.",
     "explicacao_alternativas": {
-      "A": "62,8 m não confere: apenas 1 volta.",
+      "A": "Apenas 1 volta.",
       "B": "Usou diâmetro como raio.",
-      "D": "314 m não confere: área."
+      "D": "Área."
     },
     "figura": {
       "molde": "tabela",
@@ -1639,8 +1639,8 @@
     "explicacao_erro": "Os lados que saíram são compensados exatamente pelos 2 novos lados internos: 16 u.",
     "explicacao_alternativas": {
       "A": "Subtraiu 2 u do perímetro sem perceber que o recorte cria 2 lados internos.",
-      "B": "15 u não confere: erro de contagem.",
-      "C": "18 u não confere: somou a mais."
+      "B": "Erro de contagem.",
+      "C": "Somou a mais."
     },
     "figura": {
       "molde": "malha_quadriculada",
@@ -1751,7 +1751,7 @@
     "explicacao_erro": "Ao unir os quadrados, 2 lados internos deixam de ser borda: 32 − 8 = 24 cm.",
     "explicacao_alternativas": {
       "C": "Apenas 1 quadrado.",
-      "B": "20 cm não confere: erro de soma.",
+      "B": "Erro de soma.",
       "D": "Somou 2 perímetros inteiros sem descontar os lados colados."
     },
     "figura": {
@@ -1797,7 +1797,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um pátio tem formato de triângulo isósceles com base 10 m e perímetro 34 m (tabela). Quanto mede cada um dos dois lados iguais?",
+    "enunciado": "Um pátio tem formato de triângulo isósceles com base 10 m e perímetro 34 m (tabela). Quanto mede cada um dos dois lados iguais (em m)?",
     "resposta": "12",
     "erros_previstos": [
       {

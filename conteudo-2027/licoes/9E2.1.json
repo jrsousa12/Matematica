@@ -1,105 +1,105 @@
 [
-  {
-    "id": "9E2.1_l01",
-    "habilidade": "9E2.1",
-    "titulo": "Problemas com tabelas e gráficos",
-    "telas": [
-      {
-        "tipo": "ideia",
-        "texto": "Resolver problemas com tabelas e gráficos exige localizar corretamente os valores nos eixos ou colunas, observar as unidades de medida e aplicar as operações pedidas.",
-        "figura": {
-          "molde": "grafico_colunas",
-          "dados": {
-            "titulo": "Peças vendidas",
-            "categorias": [
-              "Jan",
-              "Fev"
-            ],
-            "series": [
-              {
-                "nome": "Camisas",
-                "valores": [
-                  40,
-                  55
-                ]
-              },
-              {
-                "nome": "Calças",
-                "valores": [
-                  25,
-                  30
-                ]
-              }
-            ]
-          },
-          "descricao": "Gráfico de colunas: camisas 40 em janeiro e 55 em fevereiro; calças 25 e 30."
-        }
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 1 — Lendo tabela de dupla entrada",
-        "enunciado": "Uma tabela mostra as vendas de uma loja: Janeiro (Camisas: 40, Calças: 25) e Fevereiro (Camisas: 55, Calças: 30). Qual foi o aumento percentual total de peças vendidas de janeiro para fevereiro?",
-        "passos": [
-          "Total de janeiro: 40 + 25 = [[65]] peças.",
-          "Total de fevereiro: 55 + 30 = [[85]] peças.",
-          "Aumento absoluto: 85 − 65 = [[20]] peças.",
-          "Resposta: O aumento foi de 20 peças (cerca de 30,8% em relação a janeiro)."
-        ]
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 2 — Gráfico com escala em milhares",
-        "enunciado": "Em um gráfico cujo eixo vertical indica 'Produção (em milhares de unidades)', o ano de 2025 marca 12 e o ano de 2026 marca 15,5. Qual foi a produção de 2026?",
-        "passos": [
-          "Lemos o valor na barra de 2026: [[15,5]].",
-          "Como o eixo está em milhares, multiplicamos por [[1.000]].",
-          "15,5 × 1.000 = [[15.500]] unidades.",
-          "Resposta: 15.500 unidades."
-        ]
-      },
-      {
-        "tipo": "atencao",
-        "erro": "Ler apenas os números do gráfico ignorando avisos como '(em milhares)', '(em milhões)' ou '(em %)' no título do eixo.",
-        "certo": "Leia sempre o título, a legenda e as unidades dos eixos antes de fazer qualquer conta."
-      },
-      {
-        "tipo": "guiado",
-        "questao": {
-          "tipo": "multipla_escolha",
-          "enunciado": "Em uma pesquisa com <strong>200 moradores</strong> representada em gráfico de setores, <strong>35%</strong> preferem transporte de ônibus, <strong>25%</strong> usam bicicleta e o restante vai a pé. Quantos moradores vão <strong>a pé</strong>?",
-          "alternativas": [
-            "40 moradores",
-            "70 moradores",
-            "80 moradores",
-            "120 moradores"
-          ],
-          "correta": "C",
-          "explicacao_acerto": "Correto! 35% + 25% = 60%, logo vão a pé 100% − 60% = 40%. E 40% de 200 = 0,40 × 200 = 80 moradores.",
-          "explicacao_erro": "A resposta certa é 80 moradores (40% de 200 = 80).",
-          "explicacao_alternativas": {
-            "A": "40 é a porcentagem (40%), não a quantidade de moradores.",
-            "B": "70 corresponde aos 35% que usam ônibus.",
-            "D": "120 corresponde aos 60% que usam ônibus ou bicicleta."
-          }
-        },
-        "dica": "Encontre primeiro a porcentagem restante (100% − 35% − 25%) e depois aplique sobre os 200 moradores."
-      }
-    ],
-    "ficha": {
-      "topicos": [
-        "Identifique primeiro o que cada linha, coluna ou cor da legenda representa.",
-        "Verifique a unidade do eixo (unidades, milhares, R$, %).",
-        "Em tabelas de dupla entrada, some linhas e colunas para conferir os totais."
+ {
+  "id": "9E2.1_l01",
+  "habilidade": "9E2.1",
+  "titulo": "Problemas com tabelas e gráficos",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Antes de fazer contas, leia o gráfico: o título, a legenda, os eixos e a unidade de medida. Depois, ache os valores de que você precisa. Neste, cada cor é um produto e cada grupo de colunas é um mês.",
+    "figura": {
+     "molde": "grafico_colunas",
+     "dados": {
+      "titulo": "Peças vendidas",
+      "categorias": [
+       "Jan",
+       "Fev"
       ],
-      "exemplo": {
-        "enunciado": "Se um gráfico em R$ milhões marca 2,4 no trimestre 1 e 3,1 no trimestre 2, qual foi a alta?",
-        "resposta": "3,1 − 2,4 = 0,7 milhão = R$ 700.000,00."
-      },
-      "cuidado": "Variação percentual se calcula sempre dividindo a diferença pelo valor INICIAL, nunca pelo final."
-    },
-    "leia_mais": [
-      "As questões de tratamento da informação estão entre as mais frequentes no SAEB e no ENEM. Elas raramente exigem fórmulas complexas, mas cobram atenção redobrada à leitura de legendas, escalas e porcentagens.",
-      "Quando um problema envolve dois gráficos ou uma tabela e um gráfico juntos, vale a pena anotar os valores retirados de cada um antes de começar a calcular."
+      "series": [
+       {
+        "nome": "Camisas",
+        "valores": [
+         40,
+         55
+        ]
+       },
+       {
+        "nome": "Calças",
+        "valores": [
+         25,
+         30
+        ]
+       }
+      ]
+     },
+     "descricao": "Gráfico de colunas: camisas 40 em janeiro e 55 em fevereiro; calças 25 e 30."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Lendo tabela de dupla entrada",
+    "enunciado": "Uma tabela mostra as vendas de uma loja: Janeiro (Camisas: 40, Calças: 25) e Fevereiro (Camisas: 55, Calças: 30). Qual foi o aumento percentual total de peças vendidas de janeiro para fevereiro?",
+    "passos": [
+     "Some as peças de janeiro: 40 + 25 = [[65]] peças.",
+     "Some as de fevereiro: 55 + 30 = [[85]] peças.",
+     "Veja quanto aumentou: 85 − 65 = [[20]] peças.",
+     "Para achar a porcentagem, divida o aumento pelo valor inicial: 20 ÷ 65 ≈ 0,308. Resposta: aumento de cerca de 30,8%."
     ]
-  }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Gráfico com escala em milhares",
+    "enunciado": "Em um gráfico cujo eixo vertical indica 'Produção (em milhares de unidades)', o ano de 2025 marca 12 e o ano de 2026 marca 15,5. Qual foi a produção de 2026?",
+    "passos": [
+     "Leia a marca do ano de 2026: [[15,5]].",
+     "O eixo está em milhares, então cada 1 do gráfico vale 1.000 unidades. Multiplique por [[1.000]].",
+     "Faça a conta: 15,5 × 1.000 = [[15.500]] unidades.",
+     "Resposta: 15.500 unidades."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Ler só o número do gráfico e não ver avisos como “em milhares”, “em milhões” ou “em %”.",
+    "certo": "Leia o título, a legenda e a unidade dos eixos antes de qualquer conta. Em um eixo “em milhares”, o 12 quer dizer 12.000."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Em uma pesquisa com <strong>200 moradores</strong> representada em gráfico de setores, <strong>35%</strong> preferem transporte de ônibus, <strong>25%</strong> usam bicicleta e o restante vai a pé. Quantos moradores vão <strong>a pé</strong>?",
+     "alternativas": [
+      "40 moradores",
+      "70 moradores",
+      "80 moradores",
+      "120 moradores"
+     ],
+     "correta": "C",
+     "explicacao_acerto": "Isso mesmo! Ônibus e bicicleta somam 60%, então 40% vão a pé. E 0,40 × 200 = 80 moradores.",
+     "explicacao_erro": "Some as partes conhecidas: 35% + 25% = 60%. Para 100%, faltam 40%. Agora calcule 40% de 200: 0,40 × 200 = 80 moradores.",
+     "explicacao_alternativas": {
+      "A": "O 40 é a porcentagem de quem vai a pé. Falta calcular quanto é 40% de 200 moradores.",
+      "B": "O 70 é o número de moradores que preferem ônibus: 35% de 200.",
+      "D": "O 120 é o número de moradores de ônibus e de bicicleta juntos: 60% de 200. A pergunta é sobre os outros."
+     }
+    },
+    "dica": "Pense comigo: o círculo todo vale 100%. Tirando ônibus e bicicleta, que porcentagem sobra? Quanto é isso de 200?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Veja primeiro o que cada linha, coluna ou cor representa.",
+    "Confira a unidade do eixo: unidades, milhares, reais ou %.",
+    "Na tabela de dupla entrada, some as linhas e as colunas para conferir os totais."
+   ],
+   "exemplo": {
+    "enunciado": "Se um gráfico em R$ milhões marca 2,4 no trimestre 1 e 3,1 no trimestre 2, qual foi a alta?",
+    "resposta": "3,1 − 2,4 = 0,7 milhão = R$ 700.000,00."
+   },
+   "cuidado": "Na variação percentual, divida a diferença pelo valor inicial, e não pelo final."
+  },
+  "leia_mais": [
+   "Questões com tabelas e gráficos aparecem muito no SAEB e no ENEM. As contas costumam ser simples. O que mais derruba é a pressa na leitura da legenda, da escala e das porcentagens.",
+   "Quando o problema traz dois gráficos, ou uma tabela e um gráfico, anote os valores de cada um antes de calcular. Assim você não troca um pelo outro."
+  ]
+ }
 ]

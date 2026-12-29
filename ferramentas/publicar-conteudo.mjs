@@ -9,6 +9,7 @@
 // F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar.
 import { writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { lerConteudo, RAIZ, PASTA } from './conteudo/leitor.mjs';
 import { lerImagens, listaDoBimestre, gravarImagens, DESTINO_IMAGENS, DESTINO_IMAGENS_PAINEL } from './conteudo/publicar-imagens.mjs';
 import { lerAbertas, paraOApp, paraOPainel, problemasDasAbertas } from './conteudo/regras-abertas.mjs';
@@ -20,6 +21,10 @@ export const BIMESTRES = [1, 2, 3, 4];
 
 // Tira os campos que o leitor acrescenta (de qual arquivo veio) e a "conta" (só serve ao conferir-calculo), que não fazem parte do app.
 const limpar = ({ arquivo: _a, habilidadeDoArquivo: _h, conta: _c, ...item }) => item;
+
+// Marca do conteúdo: muda sozinha quando qualquer texto muda. É por ela que o celular sabe que precisa trocar as lições e questões
+// guardadas (js/db/seed-2027.js). Vai em cada bimestre e no índice, para o celular notar se baixou um bimestre velho.
+const marcaDe = (texto) => createHash('sha256').update(texto).digest('hex').slice(0, 12);
 
 const lista = (itens) => (itens.length ? `[\n${itens.map((i) => JSON.stringify(i)).join(',\n')}\n]` : '[]');
 
@@ -36,9 +41,11 @@ export function gerarPublicacao(pasta) {
     const questoes = c.questoes.filter(doBim).map(limpar);
     const licoes = c.licoes.filter(doBim).map(limpar);
     const nome = `bimestre-${b}.json`;
-    arquivos[nome] = `{\n"bimestre": ${b},\n"questoes": ${lista(questoes)},\n"licoes": ${lista(licoes)}\n}\n`;
+    const corpo = `"questoes": ${lista(questoes)},\n"licoes": ${lista(licoes)}\n}\n`;
+    const marca = marcaDe(corpo);
+    arquivos[nome] = `{\n"bimestre": ${b},\n"marca": "${marca}",\n${corpo}`;
     const listaImagens = listaDoBimestre(imagens, questoes);
-    resumo.push({ numero: b, arquivo: nome, questoes: questoes.length, licoes: licoes.length, ...(listaImagens.length ? { imagens: listaImagens } : {}) });
+    resumo.push({ numero: b, arquivo: nome, questoes: questoes.length, licoes: licoes.length, marca, ...(listaImagens.length ? { imagens: listaImagens } : {}) });
   }
   const indice = {
     content_version: c.indice.content_version,
@@ -46,7 +53,8 @@ export function gerarPublicacao(pasta) {
     bimestres: resumo,
     habilidades: c.indice.habilidades.map(({ codigo, titulo, bimestre, ordem }) => ({ codigo, titulo, bimestre, ordem }))
   };
-  arquivos['indice.json'] = `{\n"content_version": ${JSON.stringify(indice.content_version)},\n"origem": ${JSON.stringify(indice.origem)},\n` +
+  const marca = marcaDe(JSON.stringify([indice.content_version, resumo.map((b) => b.marca), indice.habilidades]));
+  arquivos['indice.json'] = `{\n"content_version": ${JSON.stringify(indice.content_version)},\n"marca": "${marca}",\n"origem": ${JSON.stringify(indice.origem)},\n` +
     `"bimestres": ${lista(indice.bimestres)},\n"habilidades": ${lista(indice.habilidades)}\n}\n`;
   const abertas = lerAbertas(pasta ?? PASTA);
   arquivos['abertas.json'] = `${lista(abertas.map(paraOApp))}\n`;

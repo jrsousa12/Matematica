@@ -542,8 +542,8 @@
     "explicacao_acerto": "Certo! M = ((0+6)/2, (0+4)/2) = (3, 2).",
     "explicacao_erro": "A resposta correta é (3, 2). M = ((0+6)/2, (0+4)/2) = (3, 2).",
     "explicacao_alternativas": {
-      "A": "(2, 3) não confere: inverteu x e y.",
-      "C": "(6, 4) não confere: não dividiu por 2.",
+      "A": "Inverteu x e y.",
+      "C": "Não dividiu por 2.",
       "D": "Não dividiu y por 2."
     },
     "figura": {
@@ -658,9 +658,9 @@
     "explicacao_acerto": "Correto! (2 + 10) ÷ 2 = 6.",
     "explicacao_erro": "A resposta correta é 6. (2 + 10) ÷ 2 = 6.",
     "explicacao_alternativas": {
-      "A": "4 não confere: calculou (10−2)/2.",
-      "B": "5 não confere: 5 é média de 5 e 5.",
-      "D": "8 não confere: 8 é 10 − 2."
+      "A": "Calculou (10−2)/2.",
+      "B": "5 é média de 5 e 5.",
+      "D": "8 é 10 − 2."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -771,7 +771,7 @@
     "explicacao_alternativas": {
       "B": "Tales trata de paralelas.",
       "C": "AA trata de semelhança.",
-      "A": "Cálculo de volume não confere: volume é 3D."
+      "A": "Volume é 3D."
     }
   },
   {
@@ -849,7 +849,7 @@
     "explicacao_acerto": "Exato! ((−2+2)/2, (4+4)/2) = (0, 4).",
     "explicacao_erro": "Média de x = 0; média de y = 4.",
     "explicacao_alternativas": {
-      "B": "(2, 4) não confere: não somou −2 + 2.",
+      "B": "Não somou −2 + 2.",
       "C": "Dividiu y incorretamente.",
       "D": "Coordenadas erradas."
     },
@@ -965,8 +965,8 @@
     "explicacao_acerto": "Isso! ((4+8)/2, (2+6)/2) = (6, 4).",
     "explicacao_erro": "A resposta correta é (6, 4). ((4+8)/2, (2+6)/2) = (6, 4).",
     "explicacao_alternativas": {
-      "A": "(5, 3) não confere: errou a média.",
-      "C": "(6, 5) não confere: errou a média de y.",
+      "A": "Errou a média.",
+      "C": "Errou a média de y.",
       "D": "Esqueceu de dividir por 2."
     }
   },
@@ -1012,11 +1012,11 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Exato! M = (4, 4), com x > 0 e y > 0 (1º quadrante).",
-    "explicacao_erro": "A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0 (1º quadrante)).",
+    "explicacao_erro": "A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0).",
     "explicacao_alternativas": {
-      "B": "2º quadrante não confere: x seria negativo.",
+      "B": "X seria negativo.",
       "A": "x e y seriam negativos.",
-      "D": "4º quadrante não confere: y seria negativo."
+      "D": "Y seria negativo."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1131,7 +1131,7 @@
     "explicacao_erro": "A resposta correta é (8, 7). xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).",
     "explicacao_alternativas": {
       "A": "Subtraiu em vez de usar B = 2M − A.",
-      "B": "(7, 5) não confere: somou M + A.",
+      "B": "Somou M + A.",
       "C": "Multiplicou M por 2 sem subtrair A."
     },
     "figura": {
@@ -1247,7 +1247,7 @@
     "explicacao_erro": "A resposta correta é (−1, 2). ((−4+2)/2, (6−2)/2) = (−1, 2).",
     "explicacao_alternativas": {
       "B": "Subtraiu os valores.",
-      "C": "(1, 2) não confere: sinal trocado no x.",
+      "C": "Sinal trocado no x.",
       "D": "Esqueceu de dividir por 2."
     },
     "figura": {
@@ -1363,7 +1363,7 @@
     "explicacao_erro": "A resposta correta é 12 (Lados: AB = 4, AC = 3, BC = 5 → P = 12).",
     "explicacao_alternativas": {
       "A": "Esqueceu a hipotenusa.",
-      "C": "9 não confere: soma incorreta.",
+      "C": "Soma incorreta.",
       "D": "Perímetro é 4 + 3 + 5 = 12."
     },
     "figura": {
@@ -1491,9 +1491,9 @@
     "explicacao_acerto": "Isso! Δx = −8, Δy = 6 → d = √(64 + 36) = 10.",
     "explicacao_erro": "A resposta correta é 10 (Δx = −8, Δy = 6 → d = √(64 + 36) = 10).",
     "explicacao_alternativas": {
-      "A": "8 não confere: apenas Δx = 8.",
-      "B": "12 não confere: 12 ≠ √100.",
-      "D": "14 não confere: 14 = 8 + 6."
+      "A": "Apenas Δx = 8.",
+      "B": "12 ≠ √100.",
+      "D": "14 = 8 + 6."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1660,9 +1660,9 @@
     "explicacao_acerto": "Brilhante! r = d(C, P) = √((9−1)² + (8−2)²) = √(64 + 36) = 10.",
     "explicacao_erro": "O raio é a distância do centro ao ponto P.",
     "explicacao_alternativas": {
-      "A": "8 não confere: δx = 8 apenas.",
-      "C": "12 não confere: não é √100.",
-      "B": "14 não confere: 14 = 8 + 6."
+      "A": "Δx = 8 apenas.",
+      "C": "Não é √100.",
+      "B": "14 = 8 + 6."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1793,9 +1793,9 @@
     "explicacao_acerto": "Exato! O ponto médio de AB tem x = 3, logo (3, 0) está à mesma distância de A e B.",
     "explicacao_erro": "A abscissa deve ser a média entre 1 e 5.",
     "explicacao_alternativas": {
-      "B": "(2, 0) não confere: mais próximo de A.",
-      "C": "(4, 0) não confere: mais próximo de B.",
-      "D": "(0, 3) não confere: não está no eixo x."
+      "B": "Mais próximo de A.",
+      "C": "Mais próximo de B.",
+      "D": "Não está no eixo x."
     },
     "figura": {
       "molde": "plano_cartesiano",

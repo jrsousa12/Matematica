@@ -636,7 +636,7 @@
     "explicacao_erro": "Associe espelho a simetria de reflexão.",
     "explicacao_alternativas": {
       "A": "Não há apenas deslizamento.",
-      "B": "rotação não confere: não há giro.",
+      "B": "Não há giro.",
       "D": "O espelho plano não reduz."
     }
   },
@@ -686,7 +686,7 @@
     "explicacao_alternativas": {
       "B": "Isso é reflexão no eixo x.",
       "C": "Isso é rotação de 180°.",
-      "A": "(1, 4) não confere: isso troca x e y."
+      "A": "Isso troca x e y."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -954,8 +954,8 @@
     "explicacao_erro": "Associe deslizar a translação.",
     "explicacao_alternativas": {
       "B": "Não há espelhamento.",
-      "A": "rotação não confere: a gaveta não gira.",
-      "D": "redução não confere: o tamanho não muda."
+      "A": "A gaveta não gira.",
+      "D": "O tamanho não muda."
     }
   },
   {
@@ -982,7 +982,7 @@
     "explicacao_alternativas": {
       "B": "Isso é reflexão no eixo y.",
       "C": "Isso é rotação de 180°.",
-      "A": "(3, −2) não confere: isso troca x e y."
+      "A": "Isso troca x e y."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1128,7 +1128,7 @@
     "explicacao_alternativas": {
       "A": "Somou 2 em vez de multiplicar.",
       "C": "Elevou ao quadrado (isso vale para área).",
-      "D": "12 cm não confere: multiplicou por 4."
+      "D": "Multiplicou por 4."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1232,8 +1232,8 @@
     "explicacao_acerto": "Certo! Cada vértice avançou 3 em x e subiu 2 em y.",
     "explicacao_erro": "Compare o vértice (0, 0) com (3, 2).",
     "explicacao_alternativas": {
-      "B": "(+2, +3) não confere: inverteu Δx e Δy.",
-      "A": "(−3, −2) não confere: sinais invertidos.",
+      "B": "Inverteu Δx e Δy.",
+      "A": "Sinais invertidos.",
       "D": "Subiu em y (+2), não desceu."
     },
     "figura": {
@@ -1408,8 +1408,8 @@
     "explicacao_erro": "A resposta correta é 90 cm² (Nova área = 10 × 3² = 90 cm²).",
     "explicacao_alternativas": {
       "C": "Multiplicou por 3 em vez de 3².",
-      "B": "60 cm² não confere: multiplicou por 6.",
-      "D": "100 cm² não confere: não é 10²."
+      "B": "Multiplicou por 6.",
+      "D": "Não é 10²."
     },
     "figura": {
       "molde": "retangulo",
@@ -1490,9 +1490,9 @@
     "explicacao_acerto": "Brilhante! O número de eixos de simetria de um polígono regular é igual ao número de lados.",
     "explicacao_erro": "A resposta correta é Octógono regular (O número de eixos de simetria de um polígono regular é igual ao número de lados).",
     "explicacao_alternativas": {
-      "A": "Hexágono regular não confere: hexágono tem 6.",
-      "C": "Heptágono regular não confere: heptágono tem 7.",
-      "D": "Eneágono regular não confere: eneágono tem 9."
+      "A": "Hexágono tem 6.",
+      "C": "Heptágono tem 7.",
+      "D": "Eneágono tem 9."
     },
     "figura": {
       "molde": "poligono",
@@ -1579,8 +1579,8 @@
     "explicacao_erro": "Aplique Pitágoras ou dobre a distância até a origem (5 × 2 = 10).",
     "explicacao_alternativas": {
       "A": "5 é a distância até a origem.",
-      "B": "7 não confere: somou 3 + 4.",
-      "D": "14 não confere: somou Δx + Δy."
+      "B": "Somou 3 + 4.",
+      "D": "Somou Δx + Δy."
     },
     "figura": {
       "molde": "plano_cartesiano",

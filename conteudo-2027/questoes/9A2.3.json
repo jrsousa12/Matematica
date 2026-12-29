@@ -454,8 +454,8 @@
     "explicacao_erro": "Some as duas equações para eliminar y.",
     "explicacao_alternativas": {
       "B": "4 − 6 = −2, não +2.",
-      "C": "(7, 3) não confere: 7 − 3 = 4 ≠ 2.",
-      "D": "(5, 5) não confere: 5 − 5 = 0 ≠ 2."
+      "C": "7 − 3 = 4 ≠ 2.",
+      "D": "5 − 5 = 0 ≠ 2."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -681,7 +681,7 @@
     "explicacao_acerto": "Exato! As retas se cruzam no ponto (2, 3).",
     "explicacao_erro": "Localize o ponto onde as duas retas se cruzam.",
     "explicacao_alternativas": {
-      "B": "(3, 2) não confere: inverteu x e y.",
+      "B": "Inverteu x e y.",
       "A": "Não é o ponto de encontro.",
       "D": "É o corte no eixo y."
     },
@@ -760,8 +760,8 @@
     "explicacao_acerto": "Certo! 7 + y = 11 → y = 4.",
     "explicacao_erro": "Substitua x por 7 na primeira equação.",
     "explicacao_alternativas": {
-      "A": "3 não confere: 7 + 3 = 10.",
-      "C": "5 não confere: 7 + 5 = 12.",
+      "A": "7 + 3 = 10.",
+      "C": "7 + 5 = 12.",
       "B": "Somou em vez de subtrair."
     },
     "figura": {
@@ -860,8 +860,8 @@
     "explicacao_erro": "Multiplique quantidade pelo preço e some.",
     "explicacao_alternativas": {
       "B": "Esqueceu parte dos bilhetes.",
-      "C": "Errou a multiplicação.",
-      "D": "R$ 60 não confere: calculou 6·10."
+      "C": "3·10 + 4·5 = 30 + 20 = R$ 50, não R$ 55.",
+      "D": "Calculou 6·10."
     },
     "arquivo": "questoes/9A2.3.json",
     "habilidadeDoArquivo": "9A2.3",
@@ -944,7 +944,7 @@
     "enunciado": "A soma de dois números é 15 e eles são iguais; logo cada um vale <strong>7,5</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 2x = 15 → x = 7,5.",
-    "explicacao_erro": "A afirmação é verdadeiro (2x = 15 → x = 7,5)."
+    "explicacao_erro": "A afirmação é verdadeira (2x = 15 → x = 7,5)."
   },
   {
     "id": "9A2.3_q066",
@@ -968,9 +968,9 @@
     "explicacao_acerto": "Correto! 3 + 3 = 6 e 3 = 3.",
     "explicacao_erro": "Os dois valores devem ser iguais e somar 6.",
     "explicacao_alternativas": {
-      "A": "(2, 4) não confere: 2 ≠ 4.",
-      "C": "(4, 2) não confere: 4 ≠ 2.",
-      "D": "(0, 6) não confere: 0 ≠ 6."
+      "A": "2 ≠ 4.",
+      "C": "4 ≠ 2.",
+      "D": "0 ≠ 6."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1047,9 +1047,9 @@
     "explicacao_acerto": "Isso! x = 9 e y = 3.",
     "explicacao_erro": "Some para achar x = 9, depois substitua em x + y = 12.",
     "explicacao_alternativas": {
-      "A": "2 não confere: 9 − 2 = 7.",
+      "A": "9 − 2 = 7.",
       "B": "6 é a diferença x − y.",
-      "D": "9 não confere: 9 é o valor de x."
+      "D": "9 é o valor de x."
     },
     "figura": {
       "molde": "tabela",
@@ -1205,9 +1205,9 @@
     "explicacao_acerto": "Correto! a + e = 20 e 3a − e = 40 → 4a = 60 → a = 15.",
     "explicacao_erro": "Some as duas equações para eliminar e.",
     "explicacao_alternativas": {
-      "B": "12 não confere: 12·3 − 8 = 28.",
-      "C": "16 não confere: 16·3 − 4 = 44.",
-      "D": "18 não confere: 18·3 − 2 = 52."
+      "B": "12·3 − 8 = 28.",
+      "C": "16·3 − 4 = 44.",
+      "D": "18·3 − 2 = 52."
     },
     "figura": {
       "molde": "tabela",
@@ -1393,9 +1393,9 @@
     "explicacao_acerto": "Muito bem! Somando: 4x = 12 → x = 3 e y = 2.",
     "explicacao_erro": "Some as equações para eliminar y.",
     "explicacao_alternativas": {
-      "B": "(2, 3) não confere: 3·2 − 3 = 3 ≠ 7.",
-      "A": "(4, 1) não confere: 3·4 − 1 = 11 ≠ 7.",
-      "D": "(5, 0) não confere: 3·5 − 0 = 15 ≠ 7."
+      "B": "3·2 − 3 = 3 ≠ 7.",
+      "A": "3·4 − 1 = 11 ≠ 7.",
+      "D": "3·5 − 0 = 15 ≠ 7."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1500,9 +1500,9 @@
     "explicacao_acerto": "Correto! 3(2y) + y = 14 → 7y = 14 → y = 2, x = 4; logo x + y = 6.",
     "explicacao_erro": "Substitua x por 2y na segunda equação.",
     "explicacao_alternativas": {
-      "A": "4 não confere: 4 é apenas x.",
+      "A": "4 é apenas x.",
       "C": "Confira: x = 4, y = 2.",
-      "B": "10 não confere: soma incorreta."
+      "B": "x = 4 e y = 2; logo x + y = 6, não 10."
     },
     "figura": {
       "molde": "tabela",
@@ -1596,8 +1596,8 @@
     "explicacao_erro": "Use substituição com x = y − 1.",
     "explicacao_alternativas": {
       "B": "Verifique x = 2 e y = 3.",
-      "C": "8 não confere: 2·3 = 6, não 8.",
-      "D": "12 não confere: dobrou o produto."
+      "C": "2·3 = 6, não 8.",
+      "D": "Dobrou o produto."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1795,7 +1795,7 @@
     "explicacao_erro": "Resolva o sistema para achar y (altura) e use base 4.",
     "explicacao_alternativas": {
       "B": "Esqueceu de dividir por 2 ou usou altura errada.",
-      "A": "10 não confere: altura é y = 3.",
+      "A": "Altura é y = 3.",
       "D": "12 é base × altura sem dividir por 2."
     },
     "figura": {

@@ -209,22 +209,36 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Decisão do professor (27/12/2026): todas as revisões são feitas por ele com o Gemini.** O que precisar de revisão entra nesta tabela; revisado, o professor avisa, o Claude aplica as mudanças e marca aqui. As mensagens prontas estão em `materiais/para-gemini/LEIA.md`, seção 11. **Modelo para aplicar as correções: Sonnet** (edição simples).
 
-**Piloto do passo a passo no `teste` desde 28/12 (app 3.2.0).** Falta, quando o professor pedir: preparar o pedido para o Gemini escrever os passos das outras questões.
+**Piloto do passo a passo no `main` desde 29/12 (app 3.2.0).** Falta, quando o professor pedir: preparar o pedido para o Gemini escrever os passos das outras questões.
 
 | O que revisar | Onde está | Prazo | Situação |
 | :--- | :--- | :--- | :---: |
-| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, aplicada no `teste` (3.2.0) |
-| Fichas do pacote de 20/12 dos bimestres 2 a 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
+| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
+| Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
+| Fichas do pacote de 20/12 do 4º bimestre (14 habilidades) | `materiais/lotes/revisao-4bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (textos e 77 figuras, app 3.3.4, `teste`) |
+| Textos das lições: 9N1.1 e 9N1.2 (as outras, só se o professor quiser) | `materiais/lotes/licao-9N1.1_l01.md` e `licao-9N1.2_l01.md` | sem prazo | ✅ revisadas e aplicadas em 29/12 (app 3.3.5, `teste`) |
+| Textos das lições da 9N1.4 (revisados pelo Claude, a pedido do professor) | `materiais/lotes/revisao-licoes-9N1.4.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.6, `teste`) |
+| Textos das lições 9N1.5_l01 e 9N1.7_l01 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5.md` e `revisao-licoes-9N1.7.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.7, `teste`) |
+| Textos das lições b06 (9N1.8) e 9N1.9_l01 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.8.md` e `revisao-licoes-9N1.9.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.8, `teste`) |
+| Textos das 4 lições da 9N1.11 e da 9N2.1 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.11.md` e `revisao-licoes-9N2.1.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.9, `teste`) |
+| Textos das 4 lições da 9N2.3 e da 9N2.4 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N2.3.md` e `revisao-licoes-9N2.4.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.10, `teste`) |
+| Textos das lições antigas b01 a b04 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-1.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.11, `teste`) |
+| Textos das lições antigas b05, b07, b08 e b09 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-2.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.13, `teste`) |
+| Textos das lições do 2º ao 4º bimestre (50 lições: 19, 17 e 14; revisados pelo Claude, a pedido do professor em 29/12) | `materiais/lotes/revisao-licoes-2bim-lote-1.md` e `-2.md` | até 3 semanas antes de cada bimestre | lote 1 (9A2.2, 9A1.4, 9A1.3 e 9A1.1) ✅ em 29/12 (app 3.3.15, `teste`); lote 2 (9N1.3, 9N1.10, 9N1.6, 9M2.1 e 9A1.2) ✅ em 29/12 (app 3.3.16, `teste`); lote 3 (9A2.3, 9A2.1, 9N2.2 e 9E2.4) ✅ em 29/12 (app 3.3.17, `teste`); lote 4 (9E1.2, 9E2.1, 9E1.5 e 9E1.4, fecha o 2º bimestre) ✅ em 29/12 (app 3.3.18, `teste`); lote 5 (o 1º do 3º bimestre: 9G1.9, 9G1.10, 9G1.5, 9G1.6, 9G1.4 e 9G2.3) ✅ em 29/12 (app 3.3.19, `teste`); lote 6 (o 2º do 3º bimestre: 9M2.2, 9M2.3, 9G1.7, 9G2.5, 9G2.6 e 9G2.4) ✅ em 29/12 (app 3.3.20, `teste`); lote 7 (o último do 3º bimestre: 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4) ✅ em 29/12 (app 3.3.21, `teste`); lote 8 (o 1º do 4º bimestre: 9G2.8, 9G1.1, 9G2.1, 9A1.5 e 9A1.8) ✅ em 29/12 (app 3.3.22, `teste`); lote 9 (o 2º do 4º bimestre: 9A2.5, 9A1.6, 9A1.7, com o título do exemplo 1 corrigido, 9A2.4 e 9G2.2) ✅ em 29/12 (app 3.3.23, `teste`); lote 10 (o último do ano: 9E1.1, 9E1.3, 9E2.3 e 9E2.2) ✅ em 29/12 (app 3.3.24, `teste`); **concluído: as 50 lições** |
+| Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13), Medidas (4), Geometria (18) e Estatística (9) ✅ aprovados em 29/12 (app 3.3.14, `teste`) |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
+
+**App em todos os tipos de tela (29/12):** aprovado e feito no app 3.3.0 (`teste`); falta a passagem ao `main` (`materiais/plano-tipos-de-tela.md`).
 
 **Figurinhas e cartas V4 (25/12):** feitas no app 2.27.0 (`teste`), com 4 cartas novas. Acabamentos animados no 2.28.0 (`teste`).
 
@@ -257,7 +271,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.
 
 **25/12:** miniaturas V2.1 dos jogos e laboratórios no `teste` (app 2.37.0), aguardando o professor olhar no celular.
-**28/12:** revisão dos textos com o Gemini aplicada (`materiais/revisoes/revisao-gemini-2026-12-28.md`); passo a passo (10 questões) e atividades abertas (8) ligados no `teste` (app 3.2.0, painel 1.22.0).
+**28/12:** revisão dos textos com o Gemini aplicada (`materiais/revisoes/revisao-gemini-2026-12-28.md`); passo a passo (10 questões) e atividades abertas (8) ligados (app 3.2.0, painel 1.22.0), no `main` desde 29/12.
 
 **28/12:** 36 medalhas novas das conquistas, V3.3 do professor (app 3.1.0), no `main` por ordem dele.
 

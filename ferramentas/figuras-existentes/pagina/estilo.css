@@ -32,3 +32,4 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--amarelo);outline-of
  padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(5vw,16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .barra p{margin:0;font-size:15px;max-width:none}.barra b{color:var(--amarelo)}
 .copiar{font-family:'Lilita One',sans-serif;font-size:17px;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:14px;background:var(--amarelo);color:var(--borda);box-shadow:0 4px 0 #000;cursor:pointer}
+.hoje{border-top:2px dashed var(--linha);padding-top:8px;margin-top:auto;font-size:14px;color:var(--mut)}.hoje summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.hoje .fig{opacity:.75}

@@ -496,8 +496,8 @@
     "explicacao_erro": "Acompanhe os ponteiros do relógio.",
     "explicacao_alternativas": {
       "A": "Leste é 90° no sentido anti-horário.",
-      "B": "Norte não confere: norte é 180°.",
-      "D": "Sul não confere: sul é 0°."
+      "B": "Norte é 180°.",
+      "D": "Sul é 0°."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -703,9 +703,9 @@
     "explicacao_acerto": "Isso! 360° ÷ 45° = 8 → 1/8 de volta.",
     "explicacao_erro": "A resposta correta é 1/8. 360° ÷ 45° = 8 → 1/8 de volta.",
     "explicacao_alternativas": {
-      "C": "1/4 não confere: 1/4 = 90°.",
-      "B": "1/6 não confere: 1/6 = 60°.",
-      "D": "1/12 não confere: 1/12 = 30°."
+      "C": "1/4 = 90°.",
+      "B": "1/6 = 60°.",
+      "D": "1/12 = 30°."
     },
     "figura": {
       "molde": "angulo",
@@ -795,8 +795,8 @@
     "explicacao_erro": "A resposta correta é 90°. 1/4 de volta = 90°.",
     "explicacao_alternativas": {
       "A": "30° é apenas 1 hora.",
-      "C": "60° não confere: 60° são 2 horas.",
-      "D": "180° não confere: 180° são 6 horas."
+      "C": "60° são 2 horas.",
+      "D": "180° são 6 horas."
     }
   },
   {
@@ -1098,9 +1098,9 @@
     "explicacao_acerto": "Correto! (4 − 1, 5 − 1) = (+3, +4).",
     "explicacao_erro": "A resposta correta é +3 em x, +4 em y. (4 − 1, 5 − 1) = (+3, +4).",
     "explicacao_alternativas": {
-      "B": "+4 em x, +3 em y não confere: inverteu x e y.",
-      "A": "−3 em x, −4 em y não confere: sinais trocados.",
-      "D": "+3 em x, −4 em y não confere: subiu em y."
+      "B": "Inverteu x e y.",
+      "A": "Sinais trocados.",
+      "D": "Subiu em y."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1244,9 +1244,9 @@
     "explicacao_acerto": "Excelente! 360° ÷ 72° = 5 comandos.",
     "explicacao_erro": "A resposta correta é 5. 360° ÷ 72° = 5 comandos.",
     "explicacao_alternativas": {
-      "B": "4 não confere: 4 × 72° = 288°.",
-      "C": "6 não confere: 6 × 72° = 432°.",
-      "D": "8 não confere: 8 × 72° = 576°."
+      "B": "4 × 72° = 288°.",
+      "C": "6 × 72° = 432°.",
+      "D": "8 × 72° = 576°."
     },
     "figura": {
       "molde": "poligono",
@@ -1329,8 +1329,8 @@
     "explicacao_erro": "A resposta correta é Leste. 90° à direita do Norte é o Leste.",
     "explicacao_alternativas": {
       "A": "Oeste é 90° à esquerda.",
-      "C": "Sul não confere: sul é 180°.",
-      "D": "Norte não confere: norte é 0° ou 360°."
+      "C": "Sul é 180°.",
+      "D": "Norte é 0° ou 360°."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1369,7 +1369,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "De <strong>Norte</strong>, uma pessoa faz: +90° horário, +180° e −90° anti-horário. Para onde ela olha no final?",
+    "enunciado": "Partindo do <strong>Norte</strong>, uma pessoa gira 90° no sentido horário, depois 180° e por fim 90° no sentido anti-horário. Para onde ela olha no final?",
     "alternativas": [
       "Norte",
       "Leste",
@@ -1381,8 +1381,8 @@
     "explicacao_erro": "A resposta correta é Sul. 90° + 180° − 90° = 180° → Sul.",
     "explicacao_alternativas": {
       "A": "Soma líquida é 180°.",
-      "B": "Leste não confere: incorreto.",
-      "C": "Oeste não confere: incorreto."
+      "B": "O giro líquido é 90° + 180° − 90° = 180°; a partir do Norte, 180° leva ao Sul.",
+      "C": "O giro líquido é 90° + 180° − 90° = 180°; a partir do Norte, 180° leva ao Sul."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1433,8 +1433,8 @@
     "explicacao_erro": "270° horário equivale a 90° anti-horário.",
     "explicacao_alternativas": {
       "C": "Leste é 90° horário.",
-      "B": "Sul não confere: sul é 180°.",
-      "D": "Norte não confere: norte é 360°."
+      "B": "Sul é 180°.",
+      "D": "Norte é 360°."
     },
     "figura": {
       "molde": "plano_cartesiano",

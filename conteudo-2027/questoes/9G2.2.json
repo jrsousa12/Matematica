@@ -426,24 +426,43 @@
     "explicacao_acerto": "Correto! 3 + 4 = 7 > 5.",
     "explicacao_erro": "A soma dos dois menores lados deve ser maior que o maior lado.",
     "explicacao_alternativas": {
-      "B": "1, 2 e 5 não confere: 1 + 2 = 3 < 5.",
-      "C": "2, 2 e 5 não confere: 2 + 2 = 4 < 5.",
+      "B": "1 + 2 = 3 < 5.",
+      "C": "2 + 2 = 4 < 5.",
       "D": "1 + 3 = 4 (não é estritamente maior)."
     },
     "figura": {
-      "molde": "triangulo",
+      "molde": "tabela",
       "dados": {
-        "lados": [
-          5,
-          4,
-          3
+        "titulo": "Teste das ripas",
+        "cabecalho": [
+          "Trio",
+          "Maior",
+          "Soma das outras"
         ],
-        "rotulosLados": [
-          "5",
-          "4",
-          "3"
+        "linhas": [
+          [
+            "3, 4 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "1, 2 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "2, 2 e 5",
+            "5",
+            "?"
+          ],
+          [
+            "1, 3 e 4",
+            "4",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: a soma das duas menores ripas de cada trio."
     }
   },
   {
@@ -540,7 +559,7 @@
     "enunciado": "Com três palitos de <strong>5 cm cada</strong>, é sempre possível formar um triângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 5 + 5 = 10 > 5 (triângulo equilátero).",
-    "explicacao_erro": "A afirmação é verdadeiro. 5 + 5 = 10 > 5 (triângulo equilátero).",
+    "explicacao_erro": "A afirmação é verdadeira. 5 + 5 = 10 > 5 (triângulo equilátero).",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -597,32 +616,43 @@
     "explicacao_acerto": "Muito bem! 2 + 4 = 6 < 7.",
     "explicacao_erro": "A resposta correta é 2, 4 e 7. 2 + 4 = 6 < 7.",
     "explicacao_alternativas": {
-      "A": "5, 5 e 5 não confere: 5 + 5 > 5.",
-      "B": "6, 8 e 10 não confere: 6 + 8 > 10.",
-      "D": "4, 5 e 6 não confere: 4 + 5 > 6."
+      "A": "5 + 5 > 5.",
+      "B": "6 + 8 > 10.",
+      "D": "4 + 5 > 6."
     },
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Teste",
+        "titulo": "Teste dos trios",
         "cabecalho": [
           "Trio",
-          "Soma menores",
-          "Maior"
+          "Maior",
+          "Soma dos outros"
         ],
         "linhas": [
           [
-            "5, 5, 5",
-            "10",
-            "5"
+            "5, 5 e 5",
+            "?",
+            "?"
           ],
           [
-            "2, 4, 7",
-            "6",
-            "7"
+            "6, 8 e 10",
+            "?",
+            "?"
+          ],
+          [
+            "2, 4 e 7",
+            "?",
+            "?"
+          ],
+          [
+            "4, 5 e 6",
+            "?",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: o maior lado de cada trio e a soma dos outros dois."
     }
   },
   {
@@ -703,24 +733,82 @@
     "explicacao_acerto": "Correto! 7 + 7 > 10 e dois lados são iguais.",
     "explicacao_erro": "Verifique a desigualdade triangular.",
     "explicacao_alternativas": {
-      "B": "Sim, equilátero não confere: 10 ≠ 7.",
-      "C": "Não forma não confere: 7 + 7 = 14 > 10.",
-      "A": "Sim, retângulo não confere: 49 + 49 ≠ 100."
+      "B": "10 ≠ 7.",
+      "C": "7 + 7 = 14 > 10.",
+      "A": "49 + 49 ≠ 100."
     },
     "figura": {
-      "molde": "triangulo",
+      "molde": "malha_quadriculada",
       "dados": {
-        "lados": [
-          10,
-          7,
-          7
-        ],
-        "rotulosLados": [
-          "10",
-          "7",
-          "7"
+        "colunas": 12,
+        "linhas": 7,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "10"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "7"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "7"
+          }
         ]
-      }
+      },
+      "descricao": "Três ripas em escala na malha: 10, 7 e 7 quadradinhos."
     }
   },
   {
@@ -761,18 +849,21 @@
     "explicacao_acerto": "Certo! x < 2 + 5 = 7 → maior inteiro é 6.",
     "explicacao_erro": "A resposta correta é 6 (x < 2 + 5 = 7 → maior inteiro é 6).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "triangulo",
       "dados": {
-        "inicio": 2,
-        "fim": 8,
-        "passo": 1,
-        "pontos": [
-          {
-            "valor": 6,
-            "rotulo": "6"
-          }
+        "lados": [
+          5,
+          4,
+          2
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "5",
+          "x",
+          "2"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 2, 5 e x. O desenho não está em escala."
     }
   },
   {
@@ -797,27 +888,82 @@
     "explicacao_acerto": "Isso! 4 + 4 = 8 < 10, não alcançam um ao outro.",
     "explicacao_erro": "A resposta correta é Não. 4 + 4 = 8 < 10, não alcançam um ao outro.",
     "explicacao_alternativas": {
-      "B": "Sim não confere: 4 + 4 = 8 < 10.",
-      "C": "Apenas se for retângulo não confere: não fecha.",
+      "B": "4 + 4 = 8 < 10.",
+      "C": "Não fecha.",
       "D": "Lados são diferentes."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "malha_quadriculada",
       "dados": {
-        "titulo": "Verificação",
-        "cabecalho": [
-          "4 + 4",
-          "10",
-          "Fecha?"
-        ],
-        "linhas": [
-          [
-            "8",
-            "10",
-            "Não"
-          ]
+        "colunas": 12,
+        "linhas": 7,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "10"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "4"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "4"
+          }
         ]
-      }
+      },
+      "descricao": "Três ripas em escala na malha: 10, 4 e 4 quadradinhos."
     }
   },
   {
@@ -834,7 +980,7 @@
     "enunciado": "As medidas <strong>6, 6 e 11</strong> formam um triângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 6 + 6 = 12 > 11.",
-    "explicacao_erro": "A afirmação é verdadeiro. 6 + 6 = 12 > 11.",
+    "explicacao_erro": "A afirmação é verdadeira. 6 + 6 = 12 > 11.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -925,7 +1071,7 @@
     "enunciado": "Os lados <strong>1, 1 e 3</strong> formam um triângulo.",
     "correta": false,
     "explicacao_acerto": "Falso! 1 + 1 = 2 < 3.",
-    "explicacao_erro": "A afirmação é falso. 1 + 1 = 2 < 3."
+    "explicacao_erro": "A afirmação é falsa. 1 + 1 = 2 < 3."
   },
   {
     "id": "9G2.2_q068",
@@ -949,18 +1095,21 @@
     "explicacao_acerto": "Correto! x < 10 → maior inteiro é 9.",
     "explicacao_erro": "A resposta correta é 9 (x < 10 → maior inteiro é 9).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "triangulo",
       "dados": {
-        "inicio": 0,
-        "fim": 12,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 9,
-            "rotulo": "9"
-          }
+        "lados": [
+          5,
+          5,
+          6
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "5",
+          "5",
+          "x"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 5, 5 e x. O desenho não está em escala."
     }
   },
   {
@@ -985,9 +1134,9 @@
     "explicacao_acerto": "Certo! 4 + 7 = 11 > 10.",
     "explicacao_erro": "Confira a soma dos dois menores em cada opção.",
     "explicacao_alternativas": {
-      "A": "1, 5 e 7 não confere: 1 + 5 = 6 < 7.",
-      "B": "2, 6 e 9 não confere: 2 + 6 = 8 < 9.",
-      "D": "3, 3 e 8 não confere: 3 + 3 = 6 < 8."
+      "A": "1 + 5 = 6 < 7.",
+      "B": "2 + 6 = 8 < 9.",
+      "D": "3 + 3 = 6 < 8."
     }
   },
   {
@@ -1004,7 +1153,7 @@
     "enunciado": "Se os lados medem <strong>8, 8 e 8</strong>, o triângulo é válido e equilátero.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 8 + 8 = 16 > 8.",
-    "explicacao_erro": "A afirmação é verdadeiro. 8 + 8 = 16 > 8.",
+    "explicacao_erro": "A afirmação é verdadeira. 8 + 8 = 16 > 8.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -1044,22 +1193,21 @@
       "A": "A desigualdade é estrita (<), não ≤."
     },
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "triangulo",
       "dados": {
-        "inicio": 0,
-        "fim": 16,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 4,
-            "rotulo": "4"
-          },
-          {
-            "valor": 14,
-            "rotulo": "14"
-          }
+        "lados": [
+          9,
+          5,
+          7
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "9",
+          "5",
+          "x"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 9 cm, 5 cm e x. O desenho não está em escala."
     }
   },
   {
@@ -1086,20 +1234,11 @@
     "figura": {
       "molde": "reta_numerica",
       "dados": {
-        "inicio": 2,
-        "fim": 12,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 4,
-            "rotulo": "mín"
-          },
-          {
-            "valor": 10,
-            "rotulo": "máx"
-          }
-        ]
-      }
+        "inicio": 1,
+        "fim": 13,
+        "passo": 1
+      },
+      "descricao": "Reta numérica de 1 a 13, de 1 em 1, sem nenhum ponto marcado."
     }
   },
   {
@@ -1124,27 +1263,26 @@
     "explicacao_acerto": "Isso! Com x = 17, 6 + 10 = 16 < 17.",
     "explicacao_erro": "O intervalo válido é 4 < x < 16.",
     "explicacao_alternativas": {
-      "D": "5 não confere: 5 + 6 = 11 > 10.",
-      "B": "8 não confere: 6 + 8 = 14 > 10.",
-      "C": "15 não confere: 6 + 10 = 16 > 15."
+      "D": "Com x = 5, temos 5 + 6 = 11 > 10 (forma triângulo).",
+      "B": "Com x = 8, temos 6 + 8 = 14 > 10 (forma triângulo).",
+      "C": "Com x = 15, temos 6 + 10 = 16 > 15 (forma triângulo)."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "triangulo",
       "dados": {
-        "titulo": "Intervalo",
-        "cabecalho": [
-          "Mínimo",
-          "x",
-          "Máximo"
+        "lados": [
+          10,
+          9,
+          6
         ],
-        "linhas": [
-          [
-            "4 <",
-            "x",
-            "< 16"
-          ]
+        "nomes": [],
+        "rotulosLados": [
+          "10",
+          "x",
+          "6"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 6, 10 e x. O desenho não está em escala."
     }
   },
   {
@@ -1169,19 +1307,28 @@
     "explicacao_acerto": "Certo! Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm.",
     "explicacao_erro": "A resposta correta é 17 (Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm).",
     "figura": {
-      "molde": "triangulo",
+      "molde": "tabela",
       "dados": {
-        "lados": [
-          3,
-          7,
-          7
+        "titulo": "Possibilidades",
+        "cabecalho": [
+          "Lados (cm)",
+          "Forma triângulo?",
+          "Perímetro"
         ],
-        "rotulosLados": [
-          "3",
-          "7",
-          "7"
+        "linhas": [
+          [
+            "3, 3 e 7",
+            "?",
+            "?"
+          ],
+          [
+            "3, 7 e 7",
+            "?",
+            "?"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: os trios 3, 3 e 7 e 3, 7 e 7; faltam dizer se formam triângulo e o perímetro."
     }
   },
   {
@@ -1198,7 +1345,7 @@
     "enunciado": "Em um triângulo, se dois lados medem <strong>8 e 8</strong>, o terceiro lado pode medir <strong>15</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 8 + 8 = 16 > 15.",
-    "explicacao_erro": "A afirmação é verdadeiro. 8 + 8 = 16 > 15.",
+    "explicacao_erro": "A afirmação é verdadeira. 8 + 8 = 16 > 15.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -1237,22 +1384,21 @@
     "explicacao_acerto": "Muito bem! Maior x inteiro = 15 → perímetro = 6 + 10 + 15 = 31 cm.",
     "explicacao_erro": "Ache o maior x < 16 e some os três lados.",
     "figura": {
-      "molde": "tabela",
+      "molde": "triangulo",
       "dados": {
-        "titulo": "Maior perímetro",
-        "cabecalho": [
-          "Lado 1",
-          "Lado 2",
-          "x máx"
+        "lados": [
+          10,
+          6,
+          7
         ],
-        "linhas": [
-          [
-            "6",
-            "10",
-            "15"
-          ]
+        "nomes": [],
+        "rotulosLados": [
+          "10",
+          "6",
+          "x"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 6 cm, 10 cm e x. O desenho não está em escala."
     }
   },
   {
@@ -1278,23 +1424,25 @@
     "explicacao_erro": "x > 8 − 5 = 3 → mínimo inteiro é 4.",
     "explicacao_alternativas": {
       "A": "Se x = 3, 5 + 3 = 8 não fecha.",
-      "C": "18 não confere: x = 4 já fecha.",
-      "D": "19 não confere: não é o menor."
+      "C": "x = 4 já fecha.",
+      "D": "Não é o menor."
     },
     "figura": {
       "molde": "triangulo",
       "dados": {
         "lados": [
           8,
-          5,
-          4
+          6,
+          5
         ],
+        "nomes": [],
         "rotulosLados": [
           "8",
-          "5",
-          "4"
+          "x",
+          "5"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados 5, 8 e x. O desenho não está em escala."
     }
   },
   {
@@ -1319,19 +1467,56 @@
     "explicacao_acerto": "Correto! 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.",
     "explicacao_erro": "A resposta correta é 6. 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.",
     "figura": {
-      "molde": "triangulo",
+      "molde": "malha_quadriculada",
       "dados": {
-        "lados": [
-          2,
-          6,
-          6
-        ],
-        "rotulosLados": [
-          "2",
-          "6",
-          "6"
+        "colunas": 8,
+        "linhas": 5,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "6"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "2"
+          }
         ]
-      }
+      },
+      "descricao": "Duas ripas em escala na malha: 6 e 2 quadradinhos."
     }
   },
   {
@@ -1356,24 +1541,40 @@
     "explicacao_acerto": "Isso! 3 + 4 + 5 = 12 e 3 + 4 > 5.",
     "explicacao_erro": "Confira soma = 12 e desigualdade triangular.",
     "explicacao_alternativas": {
-      "A": "1, 5 e 6 não confere: 1 + 5 = 6.",
-      "B": "2, 4 e 6 não confere: 2 + 4 = 6.",
-      "D": "2, 2 e 8 não confere: 2 + 2 = 4 < 8."
+      "A": "1 + 5 = 6.",
+      "B": "2 + 4 = 6.",
+      "D": "2 + 2 = 4 < 8."
     },
     "figura": {
-      "molde": "triangulo",
+      "molde": "malha_quadriculada",
       "dados": {
-        "lados": [
-          5,
-          4,
-          3
-        ],
-        "rotulosLados": [
-          "5",
-          "4",
-          "3"
+        "colunas": 14,
+        "linhas": 3,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "12 cm"
+          }
         ]
-      }
+      },
+      "descricao": "Um arame de 12 cm, em escala na malha: 12 quadradinhos."
     }
   },
   {
@@ -1394,18 +1595,31 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Regra do perímetro",
+        "titulo": "Três exemplos",
         "cabecalho": [
-          "Condição",
-          "Exemplo P = 12"
+          "Lados",
+          "Perímetro",
+          "Forma triângulo?"
         ],
         "linhas": [
           [
-            "lado < P/2",
-            "lado < 6"
+            "5, 4 e 3",
+            "12",
+            "?"
+          ],
+          [
+            "6, 4 e 2",
+            "12",
+            "?"
+          ],
+          [
+            "7, 3 e 2",
+            "12",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: três trios de perímetro 12 (5, 4 e 3; 6, 4 e 2; 7, 3 e 2); falta dizer quais formam triângulo."
     }
   },
   {
@@ -1430,22 +1644,21 @@
     "explicacao_acerto": "Excelente! x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores).",
     "explicacao_erro": "A resposta correta é 7 (x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores)).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "triangulo",
       "dados": {
-        "inicio": 2,
-        "fim": 14,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 4,
-            "rotulo": "4"
-          },
-          {
-            "valor": 12,
-            "rotulo": "12"
-          }
+        "lados": [
+          14,
+          12,
+          7
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "2x",
+          "12",
+          "x"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados x, 2x e 12. O desenho não está em escala."
     }
   },
   {
@@ -1513,28 +1726,35 @@
     "explicacao_acerto": "Perfeito! Lado máximo < 3,5 → trios válidos: (3, 3, 1) e (3, 2, 2).",
     "explicacao_erro": "Liste todos os trios com soma 7 e maior lado ≤ 3.",
     "figura": {
-      "molde": "tabela",
+      "molde": "malha_quadriculada",
       "dados": {
-        "titulo": "Perímetro 7",
-        "cabecalho": [
-          "Trio",
-          "Válido?"
-        ],
-        "linhas": [
-          [
-            "3, 3, 1",
-            "Sim"
-          ],
-          [
-            "3, 2, 2",
-            "Sim"
-          ],
-          [
-            "4, 2, 1",
-            "Não"
-          ]
+        "colunas": 9,
+        "linhas": 3,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "7"
+          }
         ]
-      }
+      },
+      "descricao": "Uma tira de 7 quadradinhos, em escala na malha: o perímetro."
     }
   },
   {
@@ -1564,28 +1784,98 @@
       "D": "Apenas 1 trio fecha."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "malha_quadriculada",
       "dados": {
-        "titulo": "Combinações",
-        "cabecalho": [
-          "Trio",
-          "Fecha?"
-        ],
-        "linhas": [
-          [
-            "2, 4, 6",
-            "Não"
-          ],
-          [
-            "2, 6, 9",
-            "Não"
-          ],
-          [
-            "4, 6, 9",
-            "Sim"
-          ]
+        "colunas": 11,
+        "linhas": 9,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                7
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "rotulo": "9"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "rotulo": "6"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "4"
+          },
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "2"
+          }
         ]
-      }
+      },
+      "descricao": "Quatro segmentos em escala na malha: 9, 6, 4 e 2 quadradinhos."
     }
   },
   {
@@ -1610,18 +1900,21 @@
     "explicacao_acerto": "Muito bem! c < 5 + 12 = 17 → maior inteiro é 16.",
     "explicacao_erro": "A resposta correta é 16 (c < 5 + 12 = 17 → maior inteiro é 16).",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "triangulo",
       "dados": {
-        "inicio": 6,
-        "fim": 18,
-        "passo": 2,
-        "pontos": [
-          {
-            "valor": 16,
-            "rotulo": "16"
-          }
+        "lados": [
+          12,
+          5,
+          10
+        ],
+        "nomes": [],
+        "rotulosLados": [
+          "12",
+          "5",
+          "c"
         ]
-      }
+      },
+      "descricao": "Triângulo de lados a = 5, b = 12 e c. O desenho não está em escala."
     }
   }
 ]
