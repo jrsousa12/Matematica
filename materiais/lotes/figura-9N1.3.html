@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Figuras da 9N1.3</title>
+<meta name="claude:search" content="Revisão de 1 questões de matemática do 9º ano que ganham figura (9N1.3): enunciado antes e depois, figura, resposta e botão para tirar.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#14245a,#0b1233);--ceu2:light-dark(#2b4aa6,#18265e);--ink:#f3f6ff;--suave:#c9d4ff;--amarelo:#ffd23f;--borda:#1d2440;
+ --folha:light-dark(#fffdf7,#1a202d);--tinta:light-dark(#1d2440,#e9edf8);--sombra:light-dark(#1d2440,#05070d);--mut:light-dark(#5f6788,#a3acd0);--linha:light-dark(#d5dbef,#333c50);
+ --certa:light-dark(#1e7a46,#5fd08f);--coral:light-dark(#c2410c,#ff9a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(180deg,var(--ceu2),var(--bg) 380px) no-repeat;background-color:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+.band{padding-block:clamp(20px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1,h2{font-family:'Lilita One',Lexend,sans-serif;font-weight:400;line-height:1.08;margin:0 0 .35em}
+h1{font-size:clamp(32px,6vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+p{max-width:70ch}.mut{color:var(--suave);margin-top:0}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+nav a{font-family:'Lilita One',sans-serif;font-size:17px;color:var(--borda);background:#fff;border:3px solid var(--borda);border-radius:14px;box-shadow:0 4px 0 var(--borda);padding:8px 14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+nav a span{background:var(--amarelo);border-radius:8px;padding:0 7px;font-family:Lexend,sans-serif;font-size:14px;font-weight:600}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.cartao{background:var(--folha);color:var(--tinta);border:3px solid var(--borda);border-radius:20px;box-shadow:0 5px 0 var(--sombra);padding:16px;display:flex;flex-direction:column;gap:10px;
+ --fig-destaque:light-dark(#0a6f8f,#8ee3ff);--fig-preenche:light-dark(#8fdcf5,#2a6f8f);--fig-suave:light-dark(#e3f6fd,#1d2f5e);--fig-grade:light-dark(#c9d1e3,#333c50);--fig-fundo:light-dark(#fff,#1a202d);--fig-alerta:light-dark(#c2410c,#ff9a62)}
+.cartao.fora{opacity:.55;border-style:dashed}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.etq{font-size:13px;font-weight:600;color:var(--mut)}
+.tirar{font:600 14px Lexend,sans-serif;min-height:40px;padding:6px 12px;border:2px solid var(--coral);color:var(--coral);background:transparent;border-radius:12px;cursor:pointer;flex:none}
+.tirar[aria-pressed=true]{background:var(--coral);color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.antes{font-size:13.5px;color:var(--mut);border-left:3px solid var(--linha);padding-left:10px;margin:0}.antes span{font-weight:600}
+.enun{margin:0}
+.fig{display:flex;justify-content:center;overflow-x:auto}.fig svg{height:auto}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.alts li{border:2px solid var(--linha);border-radius:12px;padding:5px 10px;font-size:15px}
+.alts li.certa{border-color:var(--certa);color:var(--certa);font-weight:600}
+.gab{margin:0;color:var(--certa)}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.85em;line-height:1.1}.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 2px}
+.barra{position:fixed;left:0;right:0;bottom:0;background:var(--borda);color:#fff;border-top:3px solid var(--amarelo);
+ padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(5vw,16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.barra p{margin:0;font-size:15px;max-width:none}.barra b{color:var(--amarelo)}
+.copiar{font-family:'Lilita One',sans-serif;font-size:17px;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:14px;background:var(--amarelo);color:var(--borda);box-shadow:0 4px 0 #000;cursor:pointer}
+.hoje{border-top:2px dashed var(--linha);padding-top:8px;margin-top:auto;font-size:14px;color:var(--mut)}.hoje summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.hoje .fig{opacity:.75}
+</style>
+</head>
+<body data-chave="revisao-9N1.3-1">
+<div class="band"><h1>Figuras da 9N1.3</h1><p class="mut">1 questão ganha figura. O gabarito, as alternativas e as explicações não mudam; só o enunciado. Toque em “Tirar” no que não quiser e copie a resposta no fim da tela.</p>
+<nav><a href="#h9N1.3">9N1.3 <span>1</span></a></nav></div>
+<section class="band" id="h9N1.3"><h2>9N1.3</h2><p class="mut">Com figura: de 24 para 25 das 50 questões. A meta é 25.</p><div class="grade">
+<article class="cartao" data-id="9N1.3_q005"><div class="topo"><span class="etq">9N1.3_q005 · múltipla escolha · média</span><button class="tirar" type="button" aria-pressed="false">Tirar</button></div><p class="antes"><span>Antes:</span> Um terreno quadrado tem área de <strong>20 m²</strong>. A medida do lado desse terreno, em metros, é representada por um número:</p><p class="enun">A figura mostra um terreno quadrado, com a sua área. A medida do lado desse terreno, em metros, é representada por um número:</p><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="100%" style="max-width:476px" role="img" aria-label="Quadrado de área 20 m², com lado marcado como ?." class="fg" font-family="inherit"><title>Quadrado de área 20 m², com lado marcado como ?.</title><polygon points="100,12 240,12 240,152 100,152" fill="var(--fig-suave, #e3e9fb)" stroke-linejoin="round" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><text x="170" y="82" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700" dominant-baseline="central">20 m²</text><text x="170" y="176" font-size="18" text-anchor="middle" fill="var(--fig-destaque, #2a52be)" font-weight="700">?</text></svg></div><ul class="alts"><li class="certa">A) irracional, entre 4 e 5. (certa)</li><li>B) racional inteiro, igual a 10.</li><li>C) racional decimal exato, igual a 4,5.</li><li>D) irracional, entre 5 e 6.</li></ul></article>
+</div></section>
+<div class="barra" role="region" aria-label="Sua resposta">
+  <p>Sua resposta: <b id="resposta">aprovado</b></p>
+  <button class="copiar" id="copiar" type="button">Copiar resposta</button>
+</div>
+<script>
+// Botão Tirar e resposta pronta para copiar (vai dentro da página de revisão das figuras).
+{
+const CH=document.body.dataset.chave, fora=new Set();
+try{(JSON.parse(localStorage.getItem(CH))||[]).forEach(id=>fora.add(id))}catch(e){}
+const resp=document.getElementById('resposta'), btc=document.getElementById('copiar');
+function atualizar(){
+  document.querySelectorAll('.cartao').forEach(c=>{const f=fora.has(c.dataset.id);c.classList.toggle('fora',f);const b=c.querySelector('.tirar');b.setAttribute('aria-pressed',f);b.textContent=f?'Fica de fora':'Tirar'});
+  resp.textContent=fora.size?'aprovado menos '+[...fora].sort().join(', '):'aprovado';
+  try{localStorage.setItem(CH,JSON.stringify([...fora]))}catch(e){}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.tirar');if(!b)return;const id=b.closest('.cartao').dataset.id;fora.has(id)?fora.delete(id):fora.add(id);atualizar()});
+btc.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(resp.textContent);btc.textContent='Copiada'}catch(e){btc.textContent='Selecione o texto ao lado'}setTimeout(()=>btc.textContent='Copiar resposta',2200)});
+atualizar();
+}
+</script>
+</body>
+</html>
