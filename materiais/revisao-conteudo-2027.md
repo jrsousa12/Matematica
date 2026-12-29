@@ -21886,21 +21886,21 @@ Obs.: ____________________
 
 Uma roda de bicicleta tem diâmetro de 66 cm. Qual é a medida do seu raio?
 
-- O diâmetro é a maior corda da circunferência e passa pelo centro: d = 2·r.
-- Substituímos d = 66 cm: 66 = 2·[[r]].
-- Dividimos por 2: r = 66 ÷ 2 = [[33]] cm.
-- Resposta: O raio mede 33 cm.
+- O diâmetro atravessa a roda passando pelo centro. Ele vale dois raios: d = 2·r.
+- Troque d por 66: 66 = 2·[[r]].
+- Divida os dois lados por 2: r = 66 ÷ 2 = [[33]] cm.
+- Resposta: o raio mede 33 cm.
 
 **Exemplo 2 — Ângulo central e ângulo inscrito**
 
 Em uma circunferência, um ângulo central mede 80°. Quanto mede o ângulo inscrito que enxerga o mesmo arco?
 
-- O ângulo central tem vértice no centro e mede o mesmo que o arco: [[80°]].
-- O ângulo inscrito tem vértice na circunferência e vale a metade do ângulo central correspondente.
-- Calculamos: 80° ÷ 2 = [[40°]].
-- Resposta: O ângulo inscrito mede 40°.
+- O ângulo central tem o vértice no centro e a mesma medida do arco: [[80°]].
+- O ângulo inscrito tem o vértice na circunferência. Quando os dois enxergam o mesmo arco, ele é a metade do central.
+- Então divida por 2: 80° ÷ 2 = [[40°]].
+- Resposta: o ângulo inscrito mede 40°.
 
-**Exercício guiado:** Qual segmento liga o centro de uma circunferência a qualquer um de seus pontos? (dica: Pense na distância constante do centro até a borda.)
+**Exercício guiado:** Qual segmento liga o centro de uma circunferência a qualquer um de seus pontos? (dica: Pense comigo: o segmento começa no centro e termina no contorno. Ele atravessa a circunferência toda ou só a metade?)
 
 Obs.: ____________________
 
@@ -22377,21 +22377,21 @@ Obs.: ____________________
 
 Uma praça circular tem raio de 10 m. Quantos metros de cerca são necessários para contorná-la uma vez? (Use π = 3,14.)
 
-- Usamos a fórmula do comprimento: C = 2 · π · r.
-- Substituímos r = 10 e π = 3,14: C = 2 × 3,14 × [[10]].
-- Calculamos: C = 6,28 × 10 = [[62,8]] m.
-- Resposta: São necessários 62,8 m de cerca.
+- A cerca acompanha o contorno da praça, então calcule o comprimento: C = 2 · π · r.
+- Troque r por 10 e π por 3,14: C = 2 × 3,14 × [[10]].
+- Faça a conta: C = 6,28 × 10 = [[62,8]] m.
+- Resposta: são necessários 62,8 m de cerca.
 
 **Exemplo 2 — Área do círculo**
 
 Qual é a área de um tampo de mesa circular com 2 m de diâmetro? (Use π = 3,14.)
 
-- Primeiro encontramos o raio: r = d ÷ 2 = 2 ÷ 2 = [[1]] m.
-- Aplicamos a fórmula da área: A = π · r².
-- Substituímos r = 1: A = 3,14 × 1² = [[3,14]] m².
-- Resposta: A área é 3,14 m².
+- A fórmula da área usa o raio, e o problema deu o diâmetro. Divida por 2: r = d ÷ 2 = 2 ÷ 2 = [[1]] m.
+- Agora use a fórmula da área: A = π · r².
+- Troque r por 1: A = 3,14 × 1² = [[3,14]] m².
+- Resposta: a área é 3,14 m².
 
-**Exercício guiado:** Uma pista circular tem comprimento total de 314 m. Considerando π = 3,14, qual é o raio dessa pista? (dica: Lembre que 2 × 3,14 = 6,28 e divida o comprimento por 6,28.)
+**Exercício guiado:** Uma pista circular tem comprimento total de 314 m. Considerando π = 3,14, qual é o raio dessa pista? (dica: Pense comigo: o comprimento é 2 · π · r. Quanto dá 2 × 3,14? Que conta desfaz essa multiplicação para achar r?)
 
 Obs.: ____________________
 
@@ -22868,23 +22868,23 @@ Obs.: ____________________
 
 Quantos vértices (V), faces (F) e arestas (A) tem um prisma de base pentagonal (n = 5)?
 
-- No prisma de base de n lados: V = 2n, F = n + 2 e A = 3n.
-- Para n = 5: V = 2 × 5 = [[10]] vértices.
-- F = 5 + 2 = [[7]] faces (2 pentágonos + 5 retângulos).
-- A = 3 × 5 = [[15]] arestas. Conferindo Euler: 10 + 7 = 15 + 2 (17 = 17).
+- Pense nas duas bases. Se cada base tem n lados, V = 2n, F = n + 2 e A = 3n. Aqui, n = 5.
+- São 5 vértices em cada base: V = 2 × 5 = [[10]] vértices.
+- São 5 faces laterais e 2 bases: F = 5 + 2 = [[7]] faces.
+- São 5 arestas em cada base e 5 laterais: A = 3 × 5 = [[15]] arestas. Confira com Euler: 10 + 7 = 15 + 2.
 - Resposta: V = 10, F = 7 e A = 15.
 
 **Exemplo 2 — Contando elementos de uma pirâmide**
 
 Quantos vértices, faces e arestas tem uma pirâmide de base quadrada (n = 4)?
 
-- Na pirâmide de base de n lados: V = n + 1, F = n + 1 e A = 2n.
-- Para n = 4: V = 4 + 1 = [[5]] vértices (4 na base + 1 ápice).
-- F = 4 + 1 = [[5]] faces (1 base + 4 triângulos laterais).
-- A = 2 × 4 = [[8]] arestas. Conferindo Euler: 5 + 5 = 8 + 2 (10 = 10).
+- Agora há uma base só. Se ela tem n lados, V = n + 1, F = n + 1 e A = 2n. Aqui, n = 4.
+- São 4 vértices na base e 1 no topo: V = 4 + 1 = [[5]] vértices.
+- São 4 triângulos e 1 base: F = 4 + 1 = [[5]] faces.
+- São 4 arestas na base e 4 que sobem até o topo: A = 2 × 4 = [[8]] arestas. Confira com Euler: 5 + 5 = 8 + 2.
 - Resposta: V = 5, F = 5 e A = 8.
 
-**Exercício guiado:** Um poliedro convexo possui 6 faces e 12 arestas. Quantos vértices ele tem? (dica: Use V + F = A + 2 substituindo F = 6 e A = 12.)
+**Exercício guiado:** Um poliedro convexo possui 6 faces e 12 arestas. Quantos vértices ele tem? (dica: Pense comigo: na Relação de Euler, V + F = A + 2, que letras você já conhece? Quanto dá A + 2?)
 
 Obs.: ____________________
 
@@ -23364,20 +23364,20 @@ Obs.: ____________________
 
 Uma planificação é formada por 1 quadrado central e 4 triângulos isósceles presos aos seus quatro lados. Qual sólido ela forma ao ser montada?
 
-- Há apenas [[1]] base quadrada.
-- As 4 faces laterais são [[triângulos]] que se encontram em um único vértice (ápice).
-- Logo, trata-se de uma pirâmide de base quadrada.
-- Resposta: Pirâmide quadrangular.
+- Olhe a figura do centro. Há só [[1]] quadrado, que é a base.
+- As outras 4 faces são [[triângulos]]. Ao dobrar, eles se encontram em um mesmo ponto, no alto.
+- Uma base e triângulos que se juntam no topo formam uma pirâmide. A base é um quadrado.
+- Resposta: pirâmide quadrangular.
 
 **Exemplo 2 — Planificação de corpos redondos**
 
 Quais figuras planas compõem a planificação de um cilindro reto?
 
-- As duas bases do cilindro são [[círculos]] iguais.
-- Ao desenrolar a superfície lateral curva, obtemos um [[retângulo]] (cujo comprimento é 2·π·r).
+- Pense em uma lata. A tampa e o fundo são [[círculos]] iguais.
+- Agora pense no rótulo em volta da lata. Desenrolado, ele é um [[retângulo]]. O comprimento dele é o contorno da tampa: 2·π·r.
 - Resposta: 2 círculos e 1 retângulo.
 
-**Exercício guiado:** Olhando exatamente de cima (vista superior) para um cone reto apoiado com sua base circular no chão, qual figura plana observamos? (dica: Imagine um chapéu de aniversário apoiado na mesa e você olhando bem de cima.)
+**Exercício guiado:** Olhando exatamente de cima (vista superior) para um cone reto apoiado com sua base circular no chão, qual figura plana observamos? (dica: Pense comigo: imagine um chapéu de aniversário na mesa. Olhando bem de cima, que forma tem a borda? Onde fica a ponta?)
 
 Obs.: ____________________
 
@@ -23823,20 +23823,20 @@ Obs.: ____________________
 
 Uma caixa-d'água em formato de bloco retangular mede 2 m de comprimento, 1,5 m de largura e 1 m de altura. Quantos litros cabem nela?
 
-- Calculamos o volume em m³: V = 2 × 1,5 × 1 = [[3]] m³.
-- Como 1 m³ equivale a 1 000 litros, multiplicamos por 1 000.
-- 3 × 1 000 = [[3 000]] litros.
-- Resposta: Cabem 3 000 litros.
+- No bloco retangular, multiplique as três medidas: V = 2 × 1,5 × 1 = [[3]] m³.
+- A pergunta é em litros. Cada 1 m³ tem 1 000 litros, então multiplique por 1 000.
+- Faça a conta: 3 × 1 000 = [[3 000]] litros.
+- Resposta: cabem 3 000 litros.
 
 **Exemplo 2 — Volume de um cilindro**
 
 Calcule o volume de uma lata cilíndrica com raio da base de 5 cm e altura de 10 cm. (Use π = 3,14.)
 
-- Calculamos a área da base circular: A_base = π · r² = 3,14 × 5² = 3,14 × 25 = [[78,5]] cm².
-- Multiplicamos pela altura h = 10 cm: V = 78,5 × 10 = [[785]] cm³.
-- Resposta: O volume é 785 cm³ (ou 785 mL).
+- A base é um círculo. Calcule a área dela: A_base = π · r² = 3,14 × 5² = 3,14 × 25 = [[78,5]] cm².
+- Multiplique pela altura, que é 10 cm: V = 78,5 × 10 = [[785]] cm³.
+- Resposta: o volume é 785 cm³. Como 1 cm³ = 1 mL, cabem 785 mL.
 
-**Exercício guiado:** Um cubo tem aresta medindo 4 cm. Qual é o seu volume? (dica: Multiplique comprimento × largura × altura: 4 × 4 × 4.)
+**Exercício guiado:** Um cubo tem aresta medindo 4 cm. Qual é o seu volume? (dica: Pense comigo: no cubo, o comprimento, a largura e a altura são iguais. Que conta dá o volume?)
 
 Obs.: ____________________
 
