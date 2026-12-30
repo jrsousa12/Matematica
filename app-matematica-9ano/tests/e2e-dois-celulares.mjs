@@ -43,6 +43,16 @@ try {
   ok(iguais(a2, b2) && a2.sessoes === a1.sessoes + 2, `os dois celulares ficaram iguais ${JSON.stringify([a2, b2])}`);
   ok(JSON.parse((await noBanco(`${RAIZ}/dias/${HOJE}`)).sessoes.stringValue).length === 3, 'na nuvem, o dia tem as missões dos dois (antes, uma apagava a outra)');
 
+  // ---- Contas do dia (A4): um dia bom em cada celular, no mesmo degrau, faz subir nos dois; a rodada aberta continua
+  const treinou = (c, dia, rodada) => c.banco(async (_d, repo, x) => repo.definirConfig('contas', { rodada: x.rodada, treino: { degrau: 3, comecou: true, completo: false, voltam: [], ultimoDia: x.dia,
+    bons: [{ dia: x.dia, acertos: 9 }], dias: { [x.dia]: 3 }, erros: { [x.dia]: { 'vezes:sem_vai_um': 1 } } } }), { dia, rodada });
+  const contas = (c) => c.banco(async (_d, repo) => repo.obterConfig('contas'));
+  const aberta = { dia: HOJE, tipo: 'dia', numero: 1, ids: ['soma:47:38'], respostas: [], fim: null };
+  await treinou(A, local(-1), null); await treinou(B, HOJE, aberta); await A.enviar(); await B.enviar(); await A.enviar(); await B.enviar();
+  const [cA, cB] = [await contas(A), await contas(B)];
+  ok(iguais(cA.treino, cB.treino) && cA.treino.degrau === 4 && Object.keys(cA.treino.dias).length === 2 && Object.keys(cA.treino.erros).length === 2, `contas do dia: os dois celulares subiram juntos ${JSON.stringify(cA.treino)}`);
+  ok(iguais(cB.rodada, aberta), 'contas do dia: a rodada aberta não se perde');
+
   // ---- Envio ao mesmo tempo: A grava entre a leitura e a gravação de B; e a resposta de B se perde
   await B.missao(); await A.missao(); let vez = 0;
   B.rede.antes = async (u) => { if (u.endsWith(':commit') && !vez++) await A.enviar(); };

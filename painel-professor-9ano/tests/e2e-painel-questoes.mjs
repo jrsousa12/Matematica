@@ -25,7 +25,7 @@ try {
   // ---- Aba Documentos
   await page.goto('http://localhost:8083/#/documentos');
   await page.waitForSelector('.lista-documentos');
-  confere('aba Documentos aparece na barra (11 abas)', (await page.$$('.abas a')).length === 11 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
+  confere('aba Documentos aparece na barra (12 abas)', (await page.$$('.abas a')).length === 12 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
   const links = await page.$$eval('.lista-documentos a[target=_blank]', (as) => as.map((a) => a.getAttribute('href')));
   confere('aba Documentos lista 4 PDFs (termo, prova A, prova B e gabarito)', links.length === 4 && links.every((l) => l.endsWith('.pdf')), links.join(','));
   for (const l of links) {

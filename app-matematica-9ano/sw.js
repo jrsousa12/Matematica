@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v3.4.0';
+const VERSAO = 'mat9-v3.5.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -107,7 +107,7 @@ const ARQUIVOS = [
   'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js', 'js/motor/sessao-extra.js', 'js/motor/recomposicao.js',
   'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/acabamentos.js', 'js/db/acabamentos-repo.js', 'js/ui/acabamento-escolha.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
   'js/db/contas-repo.js', 'js/ui/contas.js', 'js/ui/contas-fazer.js', 'js/ui/contas-fim.js', 'js/ui/contas-desenho.js', 'css/contas.css',
-  'js/motor/contas.js', 'js/motor/contas-treino.js', 'js/motor/contas-numeros.js', 'js/motor/contas-colunas.js', 'js/motor/contas-inteiros.js', 'js/motor/contas-decimais.js', 'js/motor/contas-fracoes.js', 'js/motor/contas-sinais.js',
+  'js/motor/contas.js', 'js/motor/contas-treino.js', 'js/motor/contas-juntar.js', 'js/motor/contas-numeros.js', 'js/motor/contas-colunas.js', 'js/motor/contas-inteiros.js', 'js/motor/contas-decimais.js', 'js/motor/contas-fracoes.js', 'js/motor/contas-sinais.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
   'js/motor/resposta-numerica.js',

@@ -53,6 +53,7 @@ async function gravarArquivo(a, preferencias) {
   const { loja, desafios, selos, cartas_bau, acessorios, acabamentos, feitos } = b.config;
   const config = { loja, selos, cartas_bau, acessorios, acabamentos, feitos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
   for (const [chave, valor] of Object.entries(config)) await repo.definirConfig(chave, valor);
+  if (a.contas) await repo.definirConfig('contas', { ...await repo.obterConfig('contas'), treino: a.contas }); // a rodada de hoje continua a deste celular
   await gravarEnvios(b.config.abertas);
 }
 

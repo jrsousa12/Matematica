@@ -6,6 +6,7 @@ import * as hab from '../db/hab-repo.js';
 import { obterMeta } from '../db/seed.js';
 import { isoLocal, hoje } from '../util/datas.js';
 import { montarSnapshot2, SCHEMA_VERSION_2 } from './montador-2.js';
+import { normalizarTreino } from '../motor/contas-juntar.js';
 import { montarLiberacao } from '../motor/liberacao.js';
 import { listarDesafios } from '../db/desafio-repo.js';
 import { acessoriosGanhos, cartasDoBau } from '../db/bau-repo.js';
@@ -18,10 +19,10 @@ export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 // perfilNovo: só no celular que está recebendo o progresso da nuvem e ainda não tem cadastro (N4).
 export async function gerarSnapshot(perfilNovo = null) {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios, acabamentos, feitos, abertas] = await Promise.all([
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios, acabamentos, feitos, abertas, contas] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
     repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios(),
-    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos(), obterEscolhas(), obterFeitos(), obterEnvios()
+    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos(), obterEscolhas(), obterFeitos(), obterEnvios(), repo.obterConfig('contas')
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
@@ -42,7 +43,8 @@ export async function gerarSnapshot(perfilNovo = null) {
     bau: { cartas, acessorios },
     acabamentos,
     feitos,
-    abertas
+    abertas,
+    contas: normalizarTreino(contas?.treino)
   });
 }
 

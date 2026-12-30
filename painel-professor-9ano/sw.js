@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.22.25';
+const VERSAO = 'painel-v1.23.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -90,6 +90,11 @@ const ARQUIVOS = [
   'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
   'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
   'js/planejar/desafios.js',
+  'css/contas.css', 'js/ui/tab-contas.js', 'js/ui/contas-aluno.js', 'js/analytics/contas.js', 'js/analytics/contas-erros.js',
+  'js/compartilhado/motor/contas.js', 'js/compartilhado/motor/contas-numeros.js', 'js/compartilhado/motor/contas-colunas.js',
+  'js/compartilhado/motor/contas-inteiros.js', 'js/compartilhado/motor/contas-decimais.js', 'js/compartilhado/motor/contas-fracoes.js',
+  'js/compartilhado/motor/contas-sinais.js', 'js/compartilhado/motor/contas-treino.js', 'js/compartilhado/motor/contas-juntar.js',
+  'js/compartilhado/motor/embaralhar.js', 'js/compartilhado/motor/lab-numeros.js',
   'js/compartilhado/motor/desafio.js', 'js/compartilhado/motor/conquistas-lista.js',
   'js/util/datas.js',
   'manifest.webmanifest',

@@ -6,6 +6,7 @@ import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
 import { htmlTrilhaAdaptada, mostrarCodigoTrilha } from './trilha-adaptada.js';
 import { htmlSenhaAluno, mostrarCodigoSenha } from './senha-esquecida.js';
+import { htmlContasDoAluno } from './contas-aluno.js';
 import { esc, pilula, numeroBr, FAIXAS, SITUACAO_ABERTA } from './comum.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -51,6 +52,7 @@ function htmlDetalhe(d) {
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
     ${htmlDesafios(d.desafios)}
     ${htmlAbertas(d.abertas)}
+    ${htmlContasDoAluno(d.contas)}
     ${htmlTrilhaAdaptada(d.trilhaAdaptada)}
     ${htmlSenhaAluno(d.ra)}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}

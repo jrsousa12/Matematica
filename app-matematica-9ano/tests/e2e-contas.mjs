@@ -19,7 +19,7 @@ const roteiro = (P) => {
   const foto = async (nome) => { if (fotos) { await page.waitForTimeout(400); await page.screenshot({ path: `${pasta}${nome}.png` }); } };
   const tela = (id) => page.waitForSelector(`#${id}`, { timeout: 8000 });
   const cabe = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
-  const treino = (t) => P.gravar('config', [{ key: 'contas', value: { treino: { degrau: 1, comecou: true, bons: [], voltam: [], ultimoDia: '', completo: false, tipos: {}, erros: {}, ...t }, rodada: null } }]);
+  const treino = (t) => P.gravar('config', [{ key: 'contas', value: { treino: { degrau: 1, comecou: true, bons: [], voltam: [], ultimoDia: '', completo: false, dias: {}, erros: {}, ...t }, rodada: null } }]);
   // Responde a conta da vez (null = certa) e espera a correção
   const responder = async (texto = null) => { await tela('t-fazer-contas'); const c = await conta(); await page.fill('#digitado', texto ?? c.certa); await page.click('#conferir'); await page.waitForSelector('#proxima'); return c; };
   const proxima = async () => { const n = (await g()).rodada; await page.click('#proxima'); if (!n.fim) await page.waitForFunction((k) => document.querySelector('.contas-conta-n')?.textContent.startsWith(`Conta ${k}`), n.respostas.length + 1); };

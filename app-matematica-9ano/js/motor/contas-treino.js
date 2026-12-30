@@ -1,15 +1,19 @@
 // Contas do dia (A2): ponto de partida, as 10 contas de cada dia e a subida de degrau. Funções puras; quem grava é a tela (A3).
-// Treino: { degrau, comecou, bons: [{ dia, acertos }, só com 8 ou mais, no degrau atual], voltam: [códigos], ultimoDia, completo, tipos, erros }
+// Treino: { degrau, comecou, bons: [{ dia, acertos }, só com 8 ou mais, no degrau atual], voltam: [códigos], ultimoDia, completo,
+//   dias: { '2027-03-01': degrau treinado }, erros: { '2027-03-01': { 'soma:sem_vai_um': 2 } } (só os 28 últimos dias) }
 import { sorteioDe, embaralhar } from './embaralhar.js';
+import { somarDias } from '../util/datas.js';
 import { ULTIMO_DEGRAU, contaDe, novaConta, tiposDoDegrau } from './contas.js';
 
 export const CONTAS_POR_DIA = 10;
 export const MINIMO_BOM = 8;            // 8 de 10...
 export const DIAS_BONS = 2;             // ...em 2 dias diferentes, seguidos ou não
 export const MAXIMO_SONDAGEM = 12;
-const DOS_ANTERIORES = 3, VOLTAM_POR_DIA = 3, GUARDADAS = 12;
+export const GUARDADAS = 12;
+export const DIAS_DE_ERROS = 28;       // 4 semanas, o período que o painel mostra
+const DOS_ANTERIORES = 3, VOLTAM_POR_DIA = 3;
 
-export const treinoNovo = () => ({ degrau: 1, comecou: false, bons: [], voltam: [], ultimoDia: '', completo: false, tipos: {}, erros: {} });
+export const treinoNovo = () => ({ degrau: 1, comecou: false, bons: [], voltam: [], ultimoDia: '', completo: false, dias: {}, erros: {} });
 
 // ---- Ponto de partida: uma conta por degrau; errou (ou pulou), ganha outra do mesmo; duas erradas, começa ali.
 
@@ -59,22 +63,24 @@ export function contasDoDia(treino, dia, semente) {
 
 const contar = (mapa, chave, n = 1) => ({ ...mapa, [chave]: (mapa[chave] ?? 0) + n });
 
+// Com 2 dias bons, passa para o próximo degrau (ou completa o caminho)
+export const subirDegrau = (t) => (t.completo || t.bons.length < DIAS_BONS ? t
+  : { ...t, bons: [], ...(t.degrau === ULTIMO_DEGRAU ? { completo: true } : { degrau: t.degrau + 1 }) });
+
 // respostas: [{ id, certa, codigo }], codigo = erro reconhecido por corrigirConta(). Não muda o treino recebido.
 // dias = os dias bons que contaram, com o de hoje; degrau = o que o aluno treinou (antes de subir).
 // valeu = false quando o dia já tinha sido fechado: as contas a mais treinam, mas não dão dia bom nem moedas.
 export function fecharDia(treino, dia, respostas) {
   const acertos = respostas.filter((r) => r.certa).length, valeu = treino.ultimoDia !== dia, novo = { ...treino, ultimoDia: dia };
-  for (const r of respostas) {
-    const tipo = r.id.split(':')[0], t = novo.tipos[tipo] ?? { feitas: 0, certas: 0 };
-    novo.tipos = { ...novo.tipos, [tipo]: { feitas: t.feitas + 1, certas: t.certas + (r.certa ? 1 : 0) } };
-    if (!r.certa && r.codigo) novo.erros = contar(novo.erros, r.codigo);
-  }
+  if (valeu) novo.dias = { ...treino.dias, [dia]: treino.degrau };
+  const limite = somarDias(dia, -DIAS_DE_ERROS), errosDeHoje = respostas.filter((r) => !r.certa && r.codigo)
+    .reduce((m, r) => contar(m, `${r.id.split(':')[0]}:${r.codigo}`), treino.erros?.[dia] ?? {});
+  novo.erros = Object.fromEntries(Object.entries({ ...treino.erros, ...(Object.keys(errosDeHoje).length ? { [dia]: errosDeHoje } : {}) }).filter(([d]) => d > limite));
   const feitas = new Set(respostas.map((r) => r.id)), erradas = respostas.filter((r) => !r.certa).map((r) => r.id);
   novo.voltam = [...treino.voltam.filter((id) => !feitas.has(id)), ...new Set(erradas)].slice(-GUARDADAS);
   const bom = valeu && !treino.completo && acertos >= MINIMO_BOM;
   if (bom) novo.bons = [...treino.bons, { dia, acertos }];
   const dias = novo.bons;
   const subiu = novo.bons.length >= DIAS_BONS;
-  if (subiu) { novo.bons = []; if (treino.degrau === ULTIMO_DEGRAU) novo.completo = true; else novo.degrau = treino.degrau + 1; }
-  return { treino: novo, acertos, total: respostas.length, valeu, bom, subiu, dias, degrau: treino.degrau, faltamDias: novo.completo ? 0 : DIAS_BONS - novo.bons.length };
+  return { treino: subirDegrau(novo), acertos, total: respostas.length, valeu, bom, subiu, dias, degrau: treino.degrau, faltamDias: treino.completo || (subiu && treino.degrau === ULTIMO_DEGRAU) ? 0 : subiu ? DIAS_BONS : DIAS_BONS - dias.length };
 }

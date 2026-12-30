@@ -3,6 +3,7 @@
 // (arquivo 1.0 é convertido antes, em batch-processor.js).
 
 import { db } from './schema.js';
+import { normalizarTreino } from '../compartilhado/motor/contas-juntar.js';
 
 const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges', 'abertas'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
@@ -41,7 +42,7 @@ export function snapshotParaLinhas(s, importadoEm) {
     },
     progresso: { ...s.progresso, ra },
     export_log_aluno: s.export_log ? { ...s.export_log, ra } : null,
-    liberacao_aluno: { ...(s.liberacao ?? {}), preferencias: s.preferencias ?? null, desafios: s.desafios ?? [], ra },
+    liberacao_aluno: { ...(s.liberacao ?? {}), preferencias: s.preferencias ?? null, desafios: s.desafios ?? [], contas: normalizarTreino(s.contas), ra },
     sessoes: comRa(s.sessoes),
     respostas: comRa(s.respostas),
     dominio_habilidade: comRa(s.dominio_habilidade),

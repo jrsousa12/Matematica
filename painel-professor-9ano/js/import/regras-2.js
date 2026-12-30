@@ -23,7 +23,7 @@ export function estrutura2(s) {
   for (const lista of LISTAS_OPCIONAIS) {
     if (s[lista] !== undefined && !Array.isArray(s[lista])) erros.push(`"${lista}" deveria ser uma lista.`);
   }
-  for (const bloco of ['liberacao', 'preferencias']) {
+  for (const bloco of ['liberacao', 'preferencias', 'contas']) {
     if (s[bloco] !== undefined && !ehObjeto(s[bloco])) erros.push(`"${bloco}" deveria ser um objeto.`);
   }
   return erros;

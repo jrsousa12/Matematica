@@ -8,6 +8,7 @@ import { renderFim } from './contas-fim.js';
 import { toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
 import { ICONES } from './icones.js';
+import { enviarDepois } from '../nuvem/envio.js';
 
 const NUMERICA = { tipo: 'numerica' };
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
@@ -39,6 +40,7 @@ export async function render(container, params, ctx) {
   if (![6, 7, 8].includes(conta.degrau)) container.querySelector('#dica-digitada').remove(); // vírgula e barra só nos decimais e nas frações
   const seguir = (r) => {
     if (!container.isConnected) return; // saiu da tela enquanto gravava: a conta já está guardada
+    if (r.rodada.fim) enviarDepois(); // o professor vê o degrau; sem nuvem ligada, não faz nada
     if (!r.rodada.fim) { render(container, params, ctx).then(() => window.scrollTo(0, 0)); return; }
     ctx.navegar(sondagem ? 'contas' : 'fazer-contas/fim');
   };

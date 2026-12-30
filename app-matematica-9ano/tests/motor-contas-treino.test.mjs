@@ -76,17 +76,22 @@ test('fim do dia: 8 de 10 em dois dias, mesmo separados, sobe de degrau', () => 
 test('fim do dia: refazer no mesmo dia treina, mas não conta de novo', () => {
   const t = noDegrau(2), c = feito(T.contasDoDia(t, '2027-03-01', 'ana'), 10);
   const a = T.fecharDia(t, '2027-03-01', c), b = T.fecharDia(a.treino, '2027-03-01', c);
-  assert.deepEqual([b.valeu, b.bom, b.subiu, b.treino.bons, b.treino.tipos.tabuada.feitas], [false, false, false, [{ dia: '2027-03-01', acertos: 10 }], 14]);
+  assert.deepEqual([b.valeu, b.bom, b.subiu, b.treino.bons, b.treino.dias], [false, false, false, [{ dia: '2027-03-01', acertos: 10 }], { '2027-03-01': 2 }]);
 });
 
-test('fim do dia: erradas entram na volta, a certa sai, e o resumo guarda tipos e erros', () => {
+test('fim do dia: erradas entram na volta, a certa sai, e os erros ficam por dia e tipo de conta', () => {
   const t = noDegrau(1, { voltam: ['soma:47:38', 'soma:58:27', ...Array.from({ length: 11 }, (_, i) => `soma:${60 + i}:39`)] });
   const r = T.fecharDia(t, '2027-03-01', [{ id: 'soma:47:38', certa: true, codigo: '' }, { id: 'soma:19:19', certa: false, codigo: 'sem_vai_um' }, { id: 'menos:62:28', certa: false, codigo: '' }]);
   assert.equal(r.treino.voltam.length, 12);
   assert.ok(!r.treino.voltam.includes('soma:47:38'));
   assert.deepEqual(r.treino.voltam.slice(-2), ['soma:19:19', 'menos:62:28']);
-  assert.deepEqual(r.treino.tipos, { soma: { feitas: 2, certas: 1 }, menos: { feitas: 1, certas: 0 } });
-  assert.deepEqual(r.treino.erros, { sem_vai_um: 1 });
+  assert.deepEqual(r.treino.erros, { '2027-03-01': { 'soma:sem_vai_um': 1 } });
+  const errou = [{ id: 'dsoma:7:6,8', certa: false, codigo: 'sem_virgula' }, { id: 'soma:19:19', certa: false, codigo: 'sem_vai_um' }];
+  const b = T.fecharDia(r.treino, '2027-03-01', errou).treino;
+  assert.deepEqual([b.erros, b.dias], [{ '2027-03-01': { 'soma:sem_vai_um': 2, 'dsoma:sem_virgula': 1 } }, { '2027-03-01': 1 }]);
+  const c = T.fecharDia(b, '2027-03-28', errou.slice(1)).treino;
+  assert.deepEqual([Object.keys(c.erros), c.dias], [['2027-03-01', '2027-03-28'], { '2027-03-01': 1, '2027-03-28': 1 }]);
+  assert.deepEqual(Object.keys(T.fecharDia(c, '2027-03-29', []).treino.erros), ['2027-03-28'], 'só as 4 últimas semanas');
   assert.ok(contaDe('soma:19:19'));
 });
 
