@@ -2,7 +2,7 @@
 
 Este é o **único** arquivo de instruções. O pedido de cada habilidade (`materiais/pedidos-gemini/<habilidade>.md`) repete estas regras. Se algum dia divergirem, vale este arquivo, e o pedido é gerado de novo.
 
-Versão: 23/12/2026. O histórico do que já foi feito está na seção 9.
+Versão: 30/12/2026. O histórico do que já foi feito está na seção 9.
 
 ---
 
@@ -80,10 +80,10 @@ O arquivo é só desenho:
 
 ## 7. O que falta produzir (fila, em ordem)
 
-**Estado do banco (23/12/2026):** 3.240 questões; nenhuma habilidade abaixo de 50.
+**Estado do banco (30/12/2026):** 3.290 questões; nenhuma habilidade abaixo de 50.
 
-1. **Meta de 50 cumprida (23/12/2026):** todas as 59 habilidades têm 50 ou mais questões. Não há pedido de quantidade em aberto; o próximo foco é o apoio visual (item 4).
-2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 2.996 (0,7%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
+1. **Meta de 50 cumprida (23/12/2026):** todas as 59 habilidades têm 50 ou mais questões. Não há pedido de quantidade em aberto; o apoio visual (item 4) também está cumprido nas 59; o foco agora são os tipos novos (item 2).
+2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 3.290 (0,6%). **EM ABERTO (30/12/2026): 11 pedidos do 1º bimestre, só de tipos novos**, 12 questões por habilidade (2 de cada tipo, 6 com imagem), códigos `<habilidade>-L6-NN`: `9N1.1`, `9N1.2`, `9N1.4`, `9N1.5`, `9N1.7`, `9N1.8`, `9N1.9`, `9N1.11`, `9N2.1`, `9N2.3` e `9N2.4`, em `materiais/pedidos-gemini/<habilidade>.md`. Um pedido por conversa; o zip se chama `<habilidade>-lote-6.zip`. Comando: `--so-tipos-novos` (o `--tipos-novos` mistura com os tipos comuns); formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica: adiadas para fevereiro de 2027** (decisão do professor, 24/12/2026; não produzir antes) (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens: pelo menos metade de cada habilidade, em todas as unidades** (diretriz do professor, 19/12/2026, `materiais/diretriz-50-questoes.md`): cerca de 90% das difíceis, 70% das médias e as fáceis só quando dependem da imagem (localizar, identificar figura, ler mapa, tabela ou reta). Vale figura, malha ou plano com eixos e escala, mapa ou croqui, tabela, quadro, gráfico ou esquema, com as regras da seção 5; variar bem os contextos de localização e coordenadas. **Dificuldade: 50% fáceis, 30% médias e 20% difíceis** (25/15/10 em 50).
 0. **Mascotes (pedido à parte, 19/12/2026): ENTREGUES (v20)**, guardados em `materiais/mascotes-v20/` para a P4 da repaginação. Tatu-bola e astronauta em SVG por partes. Tudo está em `materiais/pedidos-gemini/mascotes.md` (com a imagem `mascotes-rascunho.png`); as regras de questões não se aplicam a ele.

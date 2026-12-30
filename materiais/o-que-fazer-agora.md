@@ -11,6 +11,22 @@ As 7 fichas de passo a passo, atividades abertas, laboratórios e jogos já fora
 
 - [ ] Questões do pacote de 20/12, bimestres 2 a 4: `materiais/lotes/*-pacote-2026-12-20.md` (até 3 semanas antes de cada bimestre)
 
+## 1b. Questões de tipos novos com o Gemini (30/12/2026)
+
+Um pedido por conversa: anexe o arquivo e escreva "Siga este pedido e me entregue o zip". Traga cada zip ao Claude.
+
+- [ ] `materiais/pedidos-gemini/9N1.7.md`
+- [ ] `materiais/pedidos-gemini/9N1.1.md`
+- [ ] `materiais/pedidos-gemini/9N1.2.md`
+- [ ] `materiais/pedidos-gemini/9N1.4.md`
+- [ ] `materiais/pedidos-gemini/9N1.5.md`
+- [ ] `materiais/pedidos-gemini/9N1.8.md`
+- [ ] `materiais/pedidos-gemini/9N1.9.md`
+- [ ] `materiais/pedidos-gemini/9N1.11.md`
+- [ ] `materiais/pedidos-gemini/9N2.1.md`
+- [ ] `materiais/pedidos-gemini/9N2.3.md`
+- [ ] `materiais/pedidos-gemini/9N2.4.md`
+
 ## 2. Testes no celular (app principal)
 
 - [ ] Medalhas novas das conquistas (Perfil > Conquistas)

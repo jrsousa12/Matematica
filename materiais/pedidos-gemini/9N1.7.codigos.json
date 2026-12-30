@@ -1,84 +1,84 @@
 [
   {
-    "codigo": "9N1.7-L2-01",
-    "tipo": "multipla_escolha",
+    "codigo": "9N1.7-L6-01",
+    "tipo": "lacuna",
     "dificuldade": "media",
-    "correta": "B",
-    "imagem": true
-  },
-  {
-    "codigo": "9N1.7-L2-02",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
     "correta": "D",
     "imagem": true
   },
   {
-    "codigo": "9N1.7-L2-03",
-    "tipo": "numerica",
-    "dificuldade": "facil",
-    "correta": null,
-    "imagem": true
-  },
-  {
-    "codigo": "9N1.7-L2-04",
-    "tipo": "multipla_escolha",
-    "dificuldade": "media",
-    "correta": "A",
-    "imagem": true
-  },
-  {
-    "codigo": "9N1.7-L2-05",
-    "tipo": "verdadeiro_falso",
-    "dificuldade": "dificil",
-    "correta": true,
-    "imagem": true
-  },
-  {
-    "codigo": "9N1.7-L2-06",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
-    "correta": "A",
-    "imagem": false
-  },
-  {
-    "codigo": "9N1.7-L2-07",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
-    "correta": "B",
-    "imagem": false
-  },
-  {
-    "codigo": "9N1.7-L2-08",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
-    "correta": "C",
-    "imagem": false
-  },
-  {
-    "codigo": "9N1.7-L2-09",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
-    "correta": "C",
-    "imagem": false
-  },
-  {
-    "codigo": "9N1.7-L2-10",
-    "tipo": "numerica",
+    "codigo": "9N1.7-L6-02",
+    "tipo": "calculo_guiado",
     "dificuldade": "dificil",
     "correta": null,
     "imagem": true
   },
   {
-    "codigo": "9N1.7-L2-11",
-    "tipo": "multipla_escolha",
+    "codigo": "9N1.7-L6-03",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L6-04",
+    "tipo": "ligar_pares",
     "dificuldade": "media",
-    "correta": "D",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L6-05",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L6-06",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L6-07",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "correta": "A",
     "imagem": false
   },
   {
-    "codigo": "9N1.7-L2-12",
-    "tipo": "numerica",
+    "codigo": "9N1.7-L6-08",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "correta": "B",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L6-09",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L6-10",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L6-11",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L6-12",
+    "tipo": "ordenar",
     "dificuldade": "facil",
     "correta": null,
     "imagem": false

@@ -297,6 +297,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, pedidos ao Gemini só de tipos novos (sem versão nova do app):** opção `--so-tipos-novos` no `gerar-pedido-ia` e 11 pedidos do 1º bimestre (132 questões, lote L6), escolha do professor. São 12 por habilidade, e não lotes de 50 com 30%, porque todas já têm 50 das comuns.
 - **29/12, app 3.3.29 passado ao `main` (`239031a`), por ordem do professor:** 81 de 81 testes de tela e 100% de cobertura.
 - **29/12, app 3.3.29 (`teste`):** a fala do astronauta volta a ser temporária (5 s) e pode passar por cima dos outros itens, sem espaço reservado; decisão do professor.
 - **29/12, app 3.3.28 e painel 1.22.25 passados ao `main` (`b2ce3b2`), por ordem do professor:** 81 de 81 testes de tela e 100% de cobertura.

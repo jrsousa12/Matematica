@@ -1,44 +1,86 @@
 [
   {
-    "codigo": "9N1.9-L3-01",
-    "tipo": "multipla_escolha",
+    "codigo": "9N1.9-L6-01",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.9-L6-02",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.9-L6-03",
+    "tipo": "lacuna",
     "dificuldade": "facil",
     "correta": "B",
     "imagem": true
   },
   {
-    "codigo": "9N1.9-L3-02",
-    "tipo": "multipla_escolha",
+    "codigo": "9N1.9-L6-04",
+    "tipo": "predicao",
     "dificuldade": "media",
-    "correta": "A",
+    "correta": "C",
     "imagem": true
   },
   {
-    "codigo": "9N1.9-L3-03",
-    "tipo": "numerica",
+    "codigo": "9N1.9-L6-05",
+    "tipo": "lacuna",
     "dificuldade": "facil",
-    "correta": null,
-    "imagem": false
-  },
-  {
-    "codigo": "9N1.9-L3-04",
-    "tipo": "multipla_escolha",
-    "dificuldade": "dificil",
     "correta": "D",
     "imagem": true
   },
   {
-    "codigo": "9N1.9-L3-05",
-    "tipo": "numerica",
+    "codigo": "9N1.9-L6-06",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "correta": "A",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.9-L6-07",
+    "tipo": "ligar_pares",
     "dificuldade": "facil",
     "correta": null,
     "imagem": false
   },
   {
-    "codigo": "9N1.9-L3-06",
-    "tipo": "multipla_escolha",
+    "codigo": "9N1.9-L6-08",
+    "tipo": "calculo_guiado",
     "dificuldade": "facil",
-    "correta": "C",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.9-L6-09",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.9-L6-10",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.9-L6-11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.9-L6-12",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "correta": null,
     "imagem": false
   }
 ]

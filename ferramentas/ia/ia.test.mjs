@@ -77,7 +77,7 @@ test('processarLote recusa enunciado que já existe no banco', () => {
 });
 
 // ---- Etapa 6: tipos novos no pedido e na recepção ----
-import { MODELO_NOVOS, TIPOS_NOVOS_PEDIDO } from './pedido-tipos-novos.mjs';
+import { MODELO_NOVOS, SO_NOVOS, TIPOS_NOVOS_PEDIDO } from './pedido-tipos-novos.mjs';
 
 test('pedido com --tipos-novos: ~30% dos tipos novos, regras e modelo no texto; sem a opção, nada muda', () => {
   const d = distribuicao(20, true);
@@ -91,6 +91,22 @@ test('pedido com --tipos-novos: ~30% dos tipos novos, regras e modelo no texto; 
   assert.match(com, /"tipo": "analise_erro"/);
   assert.match(com, /análise do erro: 1/);
   assert.doesNotMatch(montarPedido({ habilidade: hab, quantidade: 20 }), /Tipos novos/);
+});
+
+test('pedido só de tipos novos: 2 de cada, sem múltipla escolha, numérica nem V/F, e metade com imagem', () => {
+  const d = distribuicao(12, SO_NOVOS);
+  TIPOS_NOVOS_PEDIDO.forEach((t) => assert.equal(d.tipos[t], 2, t));
+  assert.equal(d.tipos.multipla_escolha + d.tipos.numerica + d.tipos.verdadeiro_falso, 0);
+  assert.deepEqual(d.letras, { A: 1, B: 1, C: 1, D: 1 });
+  assert.deepEqual(d.dificuldades, { facil: 7, media: 3, dificil: 2 });
+  const codigos = montarCodigos({ habilidade: '9N1.7', quantidade: 12, numero: 6, tiposNovos: SO_NOVOS });
+  assert.ok(codigos.every((c) => TIPOS_NOVOS_PEDIDO.includes(c.tipo)));
+  assert.equal(codigos.filter((c) => c.imagem).length, 6);
+  const t = montarPedido({ habilidade: { codigo: '9N1.7', texto: 'Ler.' }, quantidade: 12, tiposNovos: SO_NOVOS, codigos });
+  assert.doesNotMatch(t, /"tipo": "(multipla_escolha|numerica|verdadeiro_falso)"|erros_previstos|Verdadeiro ou falso|V\/F|undefined|: 0;/);
+  assert.equal(t.split('"tipo": "ordenar"').length, 2, 'o modelo aparece uma vez só');
+  assert.match(t, /nas questões de lacuna e predição: A: 1; B: 1/);
+  assert.match(t, /dois itens nunca têm o mesmo valor/);
 });
 
 test('o modelo de tipos novos do pedido é um JSON que o receptor aceita (cada tipo passa nos conferidores)', () => {

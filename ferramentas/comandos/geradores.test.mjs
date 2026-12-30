@@ -42,6 +42,9 @@ test('gerar-pedido-ia: pedido por habilidade e por bimestre', () => {
   assert.equal(r.status, 0, r.saida);
   r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--bimestre', '1', '--tipos-novos']);
   assert.equal(r.status, 0, r.saida);
+  r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.5', '--so-tipos-novos', '--numero', '6']);
+  assert.match(r.saida, /pedido de 12 questões .*só tipos novos/);
+  assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.5.codigos.json')[0].codigo, '9N1.5-L6-01');
   r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.11']);
   assert.match(r.saida, /pedido de 50 questões/, 'o padrão do lote é 50');
   assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.11.codigos.json').length, 50);

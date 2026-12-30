@@ -282,7 +282,10 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE). Aprovadas a resolução passo a passo (F10.2, código no `teste`, app 2.66.0; piloto em revisão) e as atividades abertas (F10.4, código no `teste`, app 2.67.0 e painel 1.21.0; 8 atividades em revisão); editor de questões excluído (`materiais/plano-ideias-futuras.md`). Contorno fino em todos os botões: feito (app 2.68.0, no `teste`). Linhas finas e escuras também nos desenhos dos ícones: feito (app 2.69.0). **App 3.0.0 e painel 1.21.1 passados ao principal em 28/12** (`antes-do-main`: PODE).
 
+**30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 132 questões; esperam o professor.
+
 **Falta, na ordem:**
+0. **Agora:** professor passa os 11 pedidos ao Gemini; Claude recebe, confere e monta as fichas. Depois, os pedidos do 2º ao 4º bimestre.
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
 3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).

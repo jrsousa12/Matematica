@@ -1,0 +1,86 @@
+[
+  {
+    "codigo": "9N1.5-L6-01",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-02",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-03",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "correta": "B",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-04",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-05",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-06",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.5-L6-07",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.5-L6-08",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.5-L6-09",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "correta": "A",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.5-L6-10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.5-L6-11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.5-L6-12",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "correta": "D",
+    "imagem": false
+  }
+]

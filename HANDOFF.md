@@ -4,7 +4,7 @@ Leia isto antes de mexer no código. A especificação completa (v3.0) está em 
 aqui estão o estado atual e o que falta.
 Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias futuras): `REFERENCIA.md`, só por trecho com `ferramentas/buscar.mjs`.
 
-## Panorama (atualizado em 29/12/2026; vale sobre tudo o que está abaixo; ler só esta seção antes de começar)
+## Panorama (atualizado em 30/12/2026; vale sobre tudo o que está abaixo; ler só esta seção antes de começar)
 
 **Regra anti-retrabalho:** o que está marcado como feito aqui não se refaz nem se relê. Quantitativo na hora: `node ferramentas/contar-questoes.mjs [--faltam]` (não contar à mão).
 
@@ -17,9 +17,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Proporção de dificuldade | As 5 habilidades com fáceis de menos ganharam 50 questões fáceis em 24/12; o conferidor não acusa mais nenhuma. |
 | Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). (O 1º bimestre já fechou com o lote L3.) |
 | Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Refinamento visual (24/12) feito:** selos, desenhos SVG próprios, astronauta nas telas, cartas, figurinhas e 8 acessórios. **Tudo no `main`.** Falas: revisadas pelo professor e no `main` (app 2.26.5). |
-| Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (**aprovadas em 28/12: F10.2, piloto de 10 questões revisado e no `main` na 3.2.0; F10.4, 8 atividades revisadas e no `main` na 3.2.0**), 12 (concluída; F12.1, editor de questões, e F12.5, relatório cifrado, ❌ excluídos pelo professor). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
+| Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.290: **11 pedidos do 1º bimestre prontos em 30/12**, 132 questões), 10 (**aprovadas em 28/12: F10.2, piloto de 10 questões revisado e no `main` na 3.2.0; F10.4, 8 atividades revisadas e no `main` na 3.2.0**), 12 (concluída; F12.1, editor de questões, e F12.5, relatório cifrado, ❌ excluídos pelo professor). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
-| Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
+| Pedidos ao Gemini | **Em aberto (30/12): 11 pedidos só de tipos novos, 1º bimestre**, 12 questões cada (2 de cada tipo, 6 com imagem), em `materiais/pedidos-gemini/9N*.md`, códigos `-L6-`. Esperam o professor passar ao Gemini. Quando a resposta voltar: `receber-lote.mjs <zip> --habilidade <hab> --lote <hab>-tipos-novos`. Nenhuma habilidade está abaixo de 50. |
 
 > **ATENÇÃO: NÃO APAGAR ESTE AVISO** (pedido do professor, 26/12/2026). Vale até o professor mandar tirar, mesmo ao limpar ou resumir este arquivo.
 >
@@ -218,6 +218,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
+00000000zzzz. **Questões de tipos novos (30/12/2026):** passar ao Gemini os 11 pedidos do 1º bimestre (`materiais/pedidos-gemini/`), um por conversa, começando pela 9N1.7, e trazer cada zip ao Claude.
 00000000zzz. **Tela Início ajustada (app 3.3.28; fala do astronauta na 3.3.29):** olhar no celular, no alto e rolando.
 00000000zz. **Figuras das lições do 3º e do 4º bimestre (app 3.3.26):** abrir no celular algumas lições, como a 9G1.6, a 9G1.1 e a 9A1.8, e olhar a primeira tela.
 000000000z. **Passo a passo e atividades abertas (app 3.2.0):** abrir no celular uma questão da 9N1.5, tocar em "Ver passo a passo" na correção, e responder uma atividade em "Explicar".
