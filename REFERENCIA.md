@@ -297,6 +297,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, sem versão nova: lote 1 da OLITEF (orçamento) recebido**, 50 questões aceitas e conferidas, alguns motivos ajustados; em rascunho, fora do app.
 - **30/12, sem versão nova: 5 pedidos de 50 questões da OLITEF ao Gemini** e plano de cobertura (`materiais/plano-olitef-cobertura.md`), a pedido do professor. "100%" é sobre os assuntos registrados no projeto, não sobre o conteúdo oficial de 2027 (fica para janeiro).
 - **30/12, app 3.8.1 e painel 1.24.3 (`teste`): revisão dos textos das "Contas do dia" (7 ajustes) e dos nomes de erros do painel (4).** Acerto na entrada: "1 casa para cada zero" só no singular; com 2 casas fica "São 2 casas, uma para cada zero".
 - **30/12, app 3.8.0 e painel 1.24.2 (`teste`): revisão das olimpíadas aplicada e 20 questões extras** enviadas pelo professor (10 da OBMEP e 10 da OLITEF). Decisão: `caderno: 3` (`SO_TREINO`) quer dizer só treino, fora dos simulados. Acertos na entrada: 3 motivos que não batiam com o número (`obmep_q42` C, `q44` E, `q47` C) e a resolução das `olitef_q49` e `q50` em 2 passos. `9A2.1_q111` com 12 h e 4 h. A `olitef_q47` fica, embora perto da `q38` (confirmado pelo professor em 30/12).

@@ -1,0 +1,2446 @@
+[
+ {
+  "id": "olitef_q51",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Lucas trabalha como vendedor e recebe todo mês R$ 1.800,00 fixos, além de comissão que varia conforme as vendas. Em um mês ele vendeu bem e ganhou R$ 450,00 de comissão. Qual foi a receita total de Lucas nesse mês?",
+  "alternativas": [
+   "R$ 2.250,00",
+   "R$ 1.350,00",
+   "R$ 1.800,00",
+   "R$ 2.700,00",
+   "R$ 450,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Subtraída a comissão do salário fixo (1.800 − 450), mas comissão entra na receita.",
+   "C": "Considerado apenas o salário fixo, deixando a comissão de fora.",
+   "D": "Somada a comissão duas vezes ao salário fixo (1.800 + 900).",
+   "E": "Informado apenas o valor da comissão, esquecendo o salário fixo."
+  },
+  "explicacao_acerto": "Certo! A receita total é a soma da renda fixa com a variável: R$ 2.250,00.",
+  "explicacao_erro": "Some o salário fixo com a comissão recebida no mês.",
+  "resolucao": [
+   {
+    "texto": "A receita total reúne a parte fixa e a parte variável (comissão)."
+   },
+   {
+    "texto": "Some o salário fixo com a comissão do mês.",
+    "conta": "1.800 + 450 = 2.250"
+   },
+   {
+    "texto": "A receita total de Lucas nesse mês foi de R$ 2.250,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q52",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra as fontes de renda da família de Carla em determinado mês. Qual foi a renda total dessa família?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Renda da família",
+    "cabecalho": [
+     "Fonte",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Salário da mãe",
+      "2.600"
+     ],
+     [
+      "Salário do pai",
+      "1.900"
+     ],
+     [
+      "Bicos de costura",
+      "350"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 4.500,00",
+   "R$ 4.850,00",
+   "R$ 4.150,00",
+   "R$ 5.200,00",
+   "R$ 2.950,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Somados apenas os dois salários fixos (2.600 + 1.900), sem os bicos.",
+   "C": "Subtraiu os R$ 350,00 dos bicos do total dos salários (4.500 − 350) em vez de somar.",
+   "D": "Somados os bicos duas vezes ao total dos salários (4.500 + 700).",
+   "E": "Somados apenas o salário da mãe e os bicos (2.600 + 350), esquecendo o pai."
+  },
+  "explicacao_acerto": "Exato! Somando todas as fontes de renda, a família recebeu R$ 4.850,00.",
+  "explicacao_erro": "Some os três valores da tabela para achar a renda total.",
+  "resolucao": [
+   {
+    "texto": "Some primeiro os dois salários fixos.",
+    "conta": "2.600 + 1.900 = 4.500"
+   },
+   {
+    "texto": "Agora acrescente o valor dos bicos de costura.",
+    "conta": "4.500 + 350 = 4.850"
+   },
+   {
+    "texto": "A renda total da família nesse mês foi de R$ 4.850,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q53",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual das situações abaixo representa uma renda extra (não garantida todo mês)?",
+  "alternativas": [
+   "O salário mensal fixo de uma professora contratada.",
+   "A aposentadoria recebida todo mês pelo avô.",
+   "O valor ganho ao vender um celular usado que estava parado.",
+   "A bolsa mensal fixa de um estágio de 12 meses.",
+   "O aluguel fixo recebido todo mês por um apartamento."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Salário fixo se repete todo mês com previsibilidade, sendo renda fixa.",
+   "B": "Aposentadoria é uma receita mensal regular, não uma renda extra.",
+   "D": "Bolsa mensal fixa tem valor certo durante o contrato.",
+   "E": "Aluguel fixo de contrato é uma renda recorrente mensal."
+  },
+  "explicacao_acerto": "Muito bem! A venda pontual de um item usado é uma renda extra e esporádica.",
+  "explicacao_erro": "Procure a opção que acontece só uma vez ou sem regularidade mensal.",
+  "resolucao": [
+   {
+    "texto": "Renda fixa entra todo mês com valor previsível, como salário ou aposentadoria."
+   },
+   {
+    "texto": "Vender um celular usado gera dinheiro apenas naquela ocasião, sendo renda extra."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q54",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Mateus faz entregas como trabalho complementar. O gráfico mostra quanto ele ganhou com entregas nos quatro primeiros meses do ano. Qual foi a média mensal dessas receitas?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Entregas (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar",
+     "Abr"
+    ],
+    "series": [
+     {
+      "nome": "Valor",
+      "valores": [
+       400,
+       600,
+       500,
+       700
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 2.200,00",
+   "R$ 500,00",
+   "R$ 600,00",
+   "R$ 550,00",
+   "R$ 440,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Foi encontrada apenas a soma dos quatro meses, sem dividir por 4.",
+   "B": "É o valor do mês de março, não a média dos quatro meses.",
+   "C": "É o valor do mês de fevereiro, não a média dos quatro meses.",
+   "E": "Dividiu a soma total (R$ 2.200,00) por 5 em vez de 4 meses."
+  },
+  "explicacao_acerto": "Correto! A soma de R$ 2.200,00 dividida por 4 meses dá média de R$ 550,00.",
+  "explicacao_erro": "Some os quatro valores do gráfico e divida o total por 4.",
+  "resolucao": [
+   {
+    "texto": "Some os ganhos de jan e fev, depois de mar e abr.",
+    "conta": "1.000 + 1.200 = 2.200"
+   },
+   {
+    "texto": "Divida o total pela quantidade de meses.",
+    "conta": "2.200 ÷ 4 = 550"
+   },
+   {
+    "texto": "A média mensal foi de R$ 550,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q55",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Bruna recebe R$ 1.500,00 fixos por mês mais 5% de comissão sobre o que vende acima de R$ 4.000,00. Em outubro ela vendeu R$ 12.000,00 e fez ainda R$ 200,00 de renda extra. Qual foi a receita total dela?",
+  "alternativas": [
+   "R$ 2.300,00",
+   "R$ 2.500,00",
+   "R$ 1.900,00",
+   "R$ 1.700,00",
+   "R$ 2.100,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculados 5% sobre os R$ 12.000,00 inteiros (R$ 600,00) em vez de apenas o excedente.",
+   "B": "Calculou 5% sobre R$ 16.000,00 (somou os 4.000 aos 12.000 em vez de subtrair).",
+   "C": "Somada apenas a comissão (R$ 400,00) ao fixo, sem a renda extra.",
+   "D": "Somada apenas a renda extra (R$ 200,00) ao fixo, sem a comissão."
+  },
+  "explicacao_acerto": "Isso! Ela ganhou R$ 400,00 de comissão sobre o excedente de R$ 8.000,00, totalizando R$ 2.100,00.",
+  "explicacao_erro": "Primeiro ache quanto passou de R$ 4.000,00, calcule 5% disso e some ao fixo e à renda extra.",
+  "resolucao": [
+   {
+    "texto": "Calcule o valor vendido acima de R$ 4.000,00.",
+    "conta": "12.000 − 4.000 = 8.000"
+   },
+   {
+    "texto": "Calcule 5% desse excedente para achar a comissão.",
+    "conta": "5/100 × 8.000 = 400"
+   },
+   {
+    "texto": "Some o salário fixo, a comissão e a renda extra.",
+    "conta": "1.500 + 400 + 200 = 2.100"
+   },
+   {
+    "texto": "A receita total de Bruna foi de R$ 2.100,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q56",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Num orçamento doméstico, despesas eventuais são aquelas que não acontecem todo mês. Qual destes gastos é uma despesa eventual?",
+  "alternativas": [
+   "Conta de energia elétrica.",
+   "Mensalidade do plano de internet.",
+   "Conserto inesperado da geladeira.",
+   "Compra mensal de supermercado.",
+   "Aluguel do apartamento."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "A conta de energia chega todo mês, sendo despesa variável.",
+   "B": "A mensalidade de internet se repete todo mês com o mesmo valor (fixa).",
+   "D": "O supermercado ocorre todo mês, variando conforme o consumo (variável).",
+   "E": "O aluguel é pago todo mês pelo mesmo valor contratado (fixa)."
+  },
+  "explicacao_acerto": "Certo! O conserto de um eletrodoméstico não ocorre todo mês, por isso é eventual.",
+  "explicacao_erro": "Identifique o gasto que aparece de vez em quando, sem se repetir mensalmente.",
+  "resolucao": [
+   {
+    "texto": "Aluguel e internet acontecem todo mês com valor igual (fixas)."
+   },
+   {
+    "texto": "Luz e mercado acontecem todo mês, mas mudam de valor (variáveis)."
+   },
+   {
+    "texto": "Conserto da geladeira é esporádico, portanto é despesa eventual."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q57",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela lista os gastos mensais de Helena classificados por tipo. Qual é o total apenas das despesas variáveis?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Gastos do mês",
+    "cabecalho": [
+     "Item",
+     "Tipo",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Aluguel",
+      "Fixa",
+      "1.000"
+     ],
+     [
+      "Internet",
+      "Fixa",
+      "100"
+     ],
+     [
+      "Mercado",
+      "Variável",
+      "650"
+     ],
+     [
+      "Energia",
+      "Variável",
+      "180"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.100,00",
+   "R$ 1.930,00",
+   "R$ 650,00",
+   "R$ 830,00",
+   "R$ 470,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esse é o total das despesas fixas (1.000 + 100), não das variáveis.",
+   "B": "Somou todas as despesas juntas, fixas e variáveis.",
+   "C": "Pegou apenas o mercado e esqueceu a energia.",
+   "E": "Subtraída a energia do mercado (650 − 180) em vez de somar."
+  },
+  "explicacao_acerto": "Isso! Mercado (R$ 650,00) mais energia (R$ 180,00) somam R$ 830,00.",
+  "explicacao_erro": "Filtre apenas as linhas marcadas como Variável e some os valores.",
+  "resolucao": [
+   {
+    "texto": "As despesas variáveis da tabela são Mercado e Energia."
+   },
+   {
+    "texto": "Some os dois valores.",
+    "conta": "650 + 180 = 830"
+   },
+   {
+    "texto": "O total das despesas variáveis é R$ 830,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q58",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família paga R$ 1.440,00 por ano no seguro da casa e R$ 960,00 por ano na manutenção do jardim. Se quiser guardar um valor igual todo mês para cobrir essas duas despesas anuais, quanto deve separar por mês?",
+  "alternativas": [
+   "R$ 120,00",
+   "R$ 80,00",
+   "R$ 240,00",
+   "R$ 400,00",
+   "R$ 200,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividiu apenas o seguro por 12 (1.440 ÷ 12), esquecendo a manutenção.",
+   "B": "Dividiu apenas a manutenção por 12 (960 ÷ 12), esquecendo o seguro.",
+   "C": "Dividiu o total de R$ 2.400,00 por 10 meses em vez de 12.",
+   "D": "Dividiu o total de R$ 2.400,00 por 6 meses (semestre) em vez de 12."
+  },
+  "explicacao_acerto": "Perfeito! O total anual de R$ 2.400,00 dividido por 12 meses dá R$ 200,00 por mês.",
+  "explicacao_erro": "Some as duas despesas anuais e divida por 12 meses.",
+  "resolucao": [
+   {
+    "texto": "Some as duas despesas anuais.",
+    "conta": "1.440 + 960 = 2.400"
+   },
+   {
+    "texto": "Divida o total anual por 12 meses.",
+    "conta": "2.400 ÷ 12 = 200"
+   },
+   {
+    "texto": "A família deve separar R$ 200,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q59",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a distribuição dos gastos mensais da família de Pedro. Sabendo que o total de gastos do mês foi de R$ 4.000,00, quanto foi gasto com despesas fixas (Aluguel e Escola)?",
+  "figura": {
+   "molde": "grafico_setores",
+   "dados": {
+    "titulo": "Gastos por tipo",
+    "fatias": [
+     {
+      "rotulo": "Aluguel",
+      "valor": 30
+     },
+     {
+      "rotulo": "Escola",
+      "valor": 15
+     },
+     {
+      "rotulo": "Mercado",
+      "valor": 35
+     },
+     {
+      "rotulo": "Lazer",
+      "valor": 20
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.800,00",
+   "R$ 1.200,00",
+   "R$ 600,00",
+   "R$ 2.200,00",
+   "R$ 1.400,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou apenas o aluguel (30% de 4.000), sem somar a escola.",
+   "C": "Calculou apenas a escola (15% de 4.000), sem somar o aluguel.",
+   "D": "Somou mercado e lazer (55% de 4.000), que não são as despesas fixas pedidas.",
+   "E": "Calculou apenas o mercado (35% de 4.000)."
+  },
+  "explicacao_acerto": "Correto! Aluguel e Escola somam 45% de R$ 4.000,00, ou seja, R$ 1.800,00.",
+  "explicacao_erro": "Some as porcentagens de Aluguel e Escola e aplique sobre R$ 4.000,00.",
+  "resolucao": [
+   {
+    "texto": "Some as fatias de Aluguel e Escola.",
+    "conta": "30 + 15 = 45"
+   },
+   {
+    "texto": "Calcule 45% de R$ 4.000,00.",
+    "conta": "45/100 × 4.000 = 1.800"
+   },
+   {
+    "texto": "As despesas fixas somam R$ 1.800,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q60",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família tem R$ 1.500,00 por mês de despesas fixas e R$ 900,00 de despesas variáveis. Além disso, paga uma despesa anual de R$ 1.200,00 e uma semestral de R$ 600,00. Considerando a média mensal dessas duas últimas, qual é o gasto médio mensal total?",
+  "alternativas": [
+   "R$ 2.500,00",
+   "R$ 2.600,00",
+   "R$ 2.700,00",
+   "R$ 2.550,00",
+   "R$ 4.200,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Incluiu a parcela da despesa anual (R$ 100,00), mas esqueceu a semestral.",
+   "C": "Dividiu a despesa semestral por 3 em vez de 6 (somou R$ 200,00 em vez de R$ 100,00).",
+   "D": "Dividiu a despesa semestral por 12 em vez de 6 (somou R$ 50,00 em vez de R$ 100,00).",
+   "E": "Somou os valores anuais e semestrais inteiros direto com o gasto de um mês."
+  },
+  "explicacao_acerto": "Excelente! Cada despesa periódica equivale a R$ 100,00 por mês, elevando o total para R$ 2.600,00.",
+  "explicacao_erro": "Divida a despesa anual por 12, a semestral por 6, e some tudo às despesas fixas e variáveis.",
+  "resolucao": [
+   {
+    "texto": "Divida a despesa anual por 12.",
+    "conta": "1.200 ÷ 12 = 100"
+   },
+   {
+    "texto": "Divida a despesa semestral por 6.",
+    "conta": "600 ÷ 6 = 100"
+   },
+   {
+    "texto": "Some fixas e variáveis.",
+    "conta": "1.500 + 900 = 2.400"
+   },
+   {
+    "texto": "Acrescente as duas parcelas mensais.",
+    "conta": "2.400 + 200 = 2.600"
+   },
+   {
+    "texto": "O gasto médio mensal total é de R$ 2.600,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q61",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Em março, Gustavo recebeu R$ 2.100,00 e teve gastos totais de R$ 1.850,00. Qual foi o resultado do orçamento dele nesse mês?",
+  "alternativas": [
+   "Déficit de R$ 250,00",
+   "Superávit de R$ 350,00",
+   "Déficit de R$ 350,00",
+   "Saldo zerado (R$ 0,00)",
+   "Superávit de R$ 250,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "A receita foi maior que os gastos, então houve sobra (superávit), não déficit.",
+   "B": "Erro na subtração ao tirar 1.850 de 2.100.",
+   "C": "Errou o sinal (déficit) e o valor da diferença.",
+   "D": "O saldo só seria zerado se gastos fossem iguais a R$ 2.100,00."
+  },
+  "explicacao_acerto": "Isso! Como sobrou dinheiro, houve um superávit de R$ 250,00.",
+  "explicacao_erro": "Subtraia os gastos da receita. Se sobrar, é superávit; se faltar, é déficit.",
+  "resolucao": [
+   {
+    "texto": "Subtraia os gastos da receita do mês.",
+    "conta": "2.100 − 1.850 = 250"
+   },
+   {
+    "texto": "Como o resultado é positivo, houve superávit de R$ 250,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q62",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra as receitas e as despesas de Beatriz em maio. Qual foi o saldo do mês?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Resumo de maio",
+    "cabecalho": [
+     "Descrição",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Receita total",
+      "1.600"
+     ],
+     [
+      "Moradia e contas",
+      "950"
+     ],
+     [
+      "Alimentação",
+      "550"
+     ],
+     [
+      "Transporte",
+      "250"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Déficit de R$ 150,00",
+   "Superávit de R$ 150,00",
+   "Déficit de R$ 100,00",
+   "Superávit de R$ 100,00",
+   "Saldo zerado (R$ 0,00)"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Inverteu o resultado: as despesas (1.750) superaram a receita (1.600), então é déficit.",
+   "C": "Considerou o transporte como R$ 200,00 em vez de R$ 250,00 (1.600 − 1.700 = −100).",
+   "D": "Esqueceu o transporte (950 + 550 = 1.500), achando sobra de R$ 100,00.",
+   "E": "Para zerar o saldo, as despesas teriam de somar R$ 1.600,00."
+  },
+  "explicacao_acerto": "Exato! Beatriz gastou R$ 1.750,00 e recebeu R$ 1.600,00, ficando com déficit de R$ 150,00.",
+  "explicacao_erro": "Some as três despesas e compare com a receita de R$ 1.600,00.",
+  "resolucao": [
+   {
+    "texto": "Some as três despesas da tabela.",
+    "conta": "950 + 550 + 250 = 1.750"
+   },
+   {
+    "texto": "Subtraia as despesas da receita.",
+    "conta": "1.600 − 1.750 = −150"
+   },
+   {
+    "texto": "O saldo negativo indica déficit de R$ 150,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q63",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Ao longo de dois meses seguidos, o saldo de André foi positivo em R$ 180,00 no primeiro mês e negativo em R$ 70,00 no segundo. Qual foi o saldo acumulado nesses dois meses?",
+  "alternativas": [
+   "R$ 250,00",
+   "R$ 110,00",
+   "−R$ 110,00",
+   "R$ 70,00",
+   "−R$ 250,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Somou os dois valores ignorando que o segundo foi negativo (180 + 70).",
+   "C": "Manteve o valor da diferença, mas com o sinal negativo.",
+   "D": "Considerou apenas o valor do segundo mês sem sinal.",
+   "E": "Somou os valores e ainda deixou o saldo negativo."
+  },
+  "explicacao_acerto": "Muito bem! A sobra de R$ 180,00 cobriu a falta de R$ 70,00 e ainda restaram R$ 110,00.",
+  "explicacao_erro": "Subtraia o saldo negativo do positivo para ver quanto ficou acumulado.",
+  "resolucao": [
+   {
+    "texto": "Combine o saldo positivo com o negativo.",
+    "conta": "180 − 70 = 110"
+   },
+   {
+    "texto": "O saldo acumulado nos dois meses foi de R$ 110,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q64",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a receita e as despesas de uma lanchonete caseira durante três meses. Qual foi o saldo acumulado no fim de março?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Receita x Gasto (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Receita",
+      "valores": [
+       1000,
+       1200,
+       1100
+      ]
+     },
+     {
+      "nome": "Despesa",
+      "valores": [
+       800,
+       1350,
+       950
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 350,00",
+   "R$ 500,00",
+   "R$ 200,00",
+   "R$ 50,00",
+   "−R$ 200,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou apenas os saldos positivos de janeiro e março (200 + 150), ignorando fevereiro.",
+   "B": "Somou os saldos ignorando o sinal negativo de fevereiro (200 + 150 + 150).",
+   "D": "Descontou o déficit de fevereiro apenas de janeiro (200 − 150), esquecendo março.",
+   "E": "Inverteu a conta, fazendo despesa menos receita."
+  },
+  "explicacao_acerto": "Certo! Somando janeiro (+200), fevereiro (−150) e março (+150), o acumulado é R$ 200,00.",
+  "explicacao_erro": "Calcule o saldo de cada mês (receita menos despesa) e depois some os três saldos.",
+  "resolucao": [
+   {
+    "texto": "Em janeiro: 1.000 menos 800.",
+    "conta": "1.000 − 800 = 200"
+   },
+   {
+    "texto": "Em fevereiro: 1.200 menos 1.350.",
+    "conta": "1.200 − 1.350 = −150"
+   },
+   {
+    "texto": "Em março: 1.100 menos 950.",
+    "conta": "1.100 − 950 = 150"
+   },
+   {
+    "texto": "Some os três saldos.",
+    "conta": "200 − 150 + 150 = 200"
+   },
+   {
+    "texto": "O saldo acumulado no fim de março foi de R$ 200,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q65",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Daniel começou janeiro com R$ 300,00 na conta. Em janeiro recebeu R$ 1.500,00 e gastou R$ 1.650,00. Em fevereiro recebeu R$ 1.500,00 e gastou R$ 1.200,00. Em março recebeu R$ 1.700,00 e gastou R$ 1.850,00. Com quanto ele terminou março?",
+  "alternativas": [
+   "R$ 0,00",
+   "R$ 150,00",
+   "R$ 450,00",
+   "R$ 300,00",
+   "R$ 600,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esqueceu o saldo inicial de R$ 300,00 que já estava na conta.",
+   "B": "Parou no saldo do fim de janeiro (300 − 150) e não seguiu a conta.",
+   "C": "Somou o superávit de fevereiro (300) ao saldo inicial (300) e esqueceu apenas um déficit de 150.",
+   "E": "Desprezou os dois meses negativos, somando só o saldo inicial com fevereiro."
+  },
+  "explicacao_acerto": "Ótimo raciocínio! Os três meses se compensam (zero), mantendo os R$ 300,00 iniciais na conta.",
+  "explicacao_erro": "Parta de R$ 300,00 e vá somando as sobras e subtraindo as faltas de cada mês.",
+  "resolucao": [
+   {
+    "texto": "Janeiro: 300 + (1.500 − 1.650).",
+    "conta": "300 − 150 = 150"
+   },
+   {
+    "texto": "Fevereiro: 150 + (1.500 − 1.200).",
+    "conta": "150 + 300 = 450"
+   },
+   {
+    "texto": "Março: 450 + (1.700 − 1.850).",
+    "conta": "450 − 150 = 300"
+   },
+   {
+    "texto": "Daniel terminou março com R$ 300,00 na conta."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q66",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Camila tem gastos mensais de R$ 800,00 com aluguel, R$ 450,00 com mercado, R$ 150,00 com transporte e R$ 200,00 com lazer. Qual categoria representa o maior gasto do orçamento dela?",
+  "alternativas": [
+   "Mercado",
+   "Aluguel",
+   "Transporte",
+   "Lazer",
+   "Mercado e transporte juntos"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Mercado (R$ 450,00) é o segundo maior gasto, abaixo do aluguel.",
+   "C": "Transporte (R$ 150,00) é na verdade o menor gasto da lista.",
+   "D": "Lazer (R$ 200,00) fica bem abaixo do aluguel.",
+   "E": "Mesmo somando mercado e transporte (R$ 600,00), o valor é menor que o aluguel."
+  },
+  "explicacao_acerto": "Certo! O aluguel (R$ 800,00) é a maior despesa individual de Camila.",
+  "explicacao_erro": "Compare o valor de cada categoria listada no enunciado.",
+  "resolucao": [
+   {
+    "texto": "Liste os valores: Aluguel 800, Mercado 450, Lazer 200, Transporte 150."
+   },
+   {
+    "texto": "Comparando todos os valores, o maior gasto é o Aluguel (R$ 800,00)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q67",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra o orçamento mensal de Tiago, mas o valor de Lazer ficou em branco. Sabendo que o total gasto foi exatamente R$ 2.000,00, qual valor completa a tabela?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Orçamento de Tiago",
+    "cabecalho": [
+     "Categoria",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Moradia",
+      "900"
+     ],
+     [
+      "Alimentação",
+      "600"
+     ],
+     [
+      "Transporte",
+      "250"
+     ],
+     [
+      "Lazer",
+      "?"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 150,00",
+   "R$ 350,00",
+   "R$ 250,00",
+   "R$ 300,00",
+   "R$ 500,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Errou uma centena na subtração: 2.000 − 1.750 é 250, não 150.",
+   "B": "Somou os três itens conhecidos com erro de 100 a menos (1.650).",
+   "D": "Errou a subtração: 2.000 − 1.750 é 250, não 300.",
+   "E": "Somou apenas Moradia e Alimentação (1.500), esquecendo de incluir o Transporte (250)."
+  },
+  "explicacao_acerto": "Exato! Moradia, Alimentação e Transporte somam R$ 1.750,00, faltando R$ 250,00 para fechar R$ 2.000,00.",
+  "explicacao_erro": "Some os valores conhecidos e subtraia do total de R$ 2.000,00.",
+  "resolucao": [
+   {
+    "texto": "Some as três categorias preenchidas.",
+    "conta": "900 + 600 + 250 = 1.750"
+   },
+   {
+    "texto": "Subtraia essa soma do total gasto.",
+    "conta": "2.000 − 1.750 = 250"
+   },
+   {
+    "texto": "O valor que falta para Lazer é R$ 250,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q68",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "No mês passado, a família de Sofia gastou R$ 620,00 no supermercado, R$ 140,00 na feira, R$ 90,00 na padaria e R$ 310,00 em farmácia. Quanto foi gasto no total apenas com a categoria Alimentação?",
+  "alternativas": [
+   "R$ 760,00",
+   "R$ 1.160,00",
+   "R$ 710,00",
+   "R$ 850,00",
+   "R$ 930,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Somou supermercado e feira (620 + 140), esquecendo a padaria.",
+   "B": "Incluiu a farmácia (310), que pertence à categoria Saúde, não Alimentação.",
+   "C": "Somou supermercado e padaria (620 + 90), esquecendo a feira.",
+   "E": "Somou supermercado e farmácia (620 + 310), deixando feira e padaria de fora."
+  },
+  "explicacao_acerto": "Muito bem! Supermercado, feira e padaria compõem Alimentação e somam R$ 850,00.",
+  "explicacao_erro": "Agrupe apenas os gastos ligados a comida e bebida, deixando farmácia de fora.",
+  "resolucao": [
+   {
+    "texto": "Identifique os gastos de Alimentação: supermercado, feira e padaria."
+   },
+   {
+    "texto": "Some os três valores.",
+    "conta": "620 + 140 + 90 = 850"
+   },
+   {
+    "texto": "O total de Alimentação foi de R$ 850,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q69",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico de setores divide o orçamento mensal de R$ 2.500,00 de Rafael. Qual é a diferença em reais entre o valor destinado à Moradia e o valor destinado ao Lazer?",
+  "figura": {
+   "molde": "grafico_setores",
+   "dados": {
+    "titulo": "Orçamento mensal",
+    "fatias": [
+     {
+      "rotulo": "Moradia",
+      "valor": 40
+     },
+     {
+      "rotulo": "Alimentação",
+      "valor": 30
+     },
+     {
+      "rotulo": "Lazer",
+      "valor": 12
+     },
+     {
+      "rotulo": "Poupança",
+      "valor": 18
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.000,00",
+   "R$ 300,00",
+   "R$ 1.300,00",
+   "R$ 550,00",
+   "R$ 700,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou apenas o valor de Moradia (40% de 2.500), sem descontar o Lazer.",
+   "B": "Calculou apenas o valor de Lazer (12% de 2.500).",
+   "C": "Somou Moradia e Lazer (52% de 2.500) em vez de subtrair.",
+   "D": "Calculou a diferença entre Moradia e Poupança (22% de 2.500)."
+  },
+  "explicacao_acerto": "Certo! A diferença de 28 pontos percentuais equivale a R$ 700,00.",
+  "explicacao_erro": "Subtraia a porcentagem de Lazer da de Moradia e calcule esse percentual sobre R$ 2.500,00.",
+  "resolucao": [
+   {
+    "texto": "Subtraia as porcentagens de Moradia e Lazer.",
+    "conta": "40 − 12 = 28"
+   },
+   {
+    "texto": "Calcule 28% de R$ 2.500,00.",
+    "conta": "28/100 × 2.500 = 700"
+   },
+   {
+    "texto": "A diferença entre as duas categorias é de R$ 700,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q70",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa família com renda de R$ 3.600,00, metade vai para Moradia e Contas, um terço do restante vai para Alimentação e R$ 400,00 vão para Transporte. Se o restante for dividido igualmente entre Lazer e Poupança, quanto vai para Poupança?",
+  "alternativas": [
+   "R$ 400,00",
+   "R$ 800,00",
+   "R$ 200,00",
+   "R$ 600,00",
+   "R$ 700,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Encontrou o valor total que sobrou para Lazer e Poupança juntos, sem dividir por 2.",
+   "C": "Tirou para Alimentação um terço da renda inteira (R$ 1.200,00) e não dividiu o que sobrou por 2.",
+   "D": "Esqueceu de subtrair o Transporte (R$ 400,00) antes de dividir o restante.",
+   "E": "Esqueceu de descontar a Alimentação (R$ 600,00), dividindo R$ 1.400,00 por 2."
+  },
+  "explicacao_acerto": "Excelente! Sobram R$ 800,00 para dividir por 2, ficando R$ 400,00 para a Poupança.",
+  "explicacao_erro": "Desconte metade da renda, depois um terço desse resto, depois o transporte e divida o final por 2.",
+  "resolucao": [
+   {
+    "texto": "Desconte metade da renda (Moradia e Contas).",
+    "conta": "3.600 ÷ 2 = 1.800"
+   },
+   {
+    "texto": "Calcule um terço do restante para Alimentação.",
+    "conta": "1.800 ÷ 3 = 600"
+   },
+   {
+    "texto": "Subtraia Alimentação e Transporte do restante.",
+    "conta": "1.800 − 600 − 400 = 800"
+   },
+   {
+    "texto": "Divida o saldo entre Lazer e Poupança.",
+    "conta": "800 ÷ 2 = 400"
+   },
+   {
+    "texto": "Para Poupança vão R$ 400,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q71",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Letícia recebe R$ 2.500,00 por mês e aplica a regra 50-30-20 (50% essenciais, 30% desejos e 20% poupança). Quanto ela separa para desejos?",
+  "alternativas": [
+   "R$ 1.250,00",
+   "R$ 500,00",
+   "R$ 625,00",
+   "R$ 750,00",
+   "R$ 850,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou 50% (essenciais), não os 30% de desejos.",
+   "B": "Calculou 20% (poupança), não os 30% de desejos.",
+   "C": "Calculou 25% da renda em vez de 30%.",
+   "E": "Somou 100 a mais no cálculo de 30% de 2.500."
+  },
+  "explicacao_acerto": "Certo! 30% de R$ 2.500,00 correspondem a R$ 750,00 para desejos.",
+  "explicacao_erro": "Calcule 30% de R$ 2.500,00 (3 vezes 10% do valor).",
+  "resolucao": [
+   {
+    "texto": "Calcule 10% de R$ 2.500,00.",
+    "conta": "2.500 ÷ 10 = 250"
+   },
+   {
+    "texto": "Multiplique por 3 para achar 30%.",
+    "conta": "250 × 3 = 750"
+   },
+   {
+    "texto": "Letícia separa R$ 750,00 para desejos."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q72",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a regra adotada por Cláudio para dividir seu salário de R$ 3.000,00. Quanto dinheiro vai para a categoria Poupar?",
+  "figura": {
+   "molde": "grafico_setores",
+   "dados": {
+    "titulo": "Divisão do salário",
+    "fatias": [
+     {
+      "rotulo": "Essenciais",
+      "valor": 60
+     },
+     {
+      "rotulo": "Lazer",
+      "valor": 25
+     },
+     {
+      "rotulo": "Poupar",
+      "valor": 15
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.800,00",
+   "R$ 750,00",
+   "R$ 300,00",
+   "R$ 600,00",
+   "R$ 450,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou a fatia de Essenciais (60% de 3.000).",
+   "B": "Calculou a fatia de Lazer (25% de 3.000).",
+   "C": "Calculou apenas 10% de 3.000, esquecendo os outros 5%.",
+   "D": "Calculou 20% de 3.000 em vez de 15%."
+  },
+  "explicacao_acerto": "Isso! 15% de R$ 3.000,00 equivalem a R$ 450,00.",
+  "explicacao_erro": "Veja a porcentagem da fatia Poupar no gráfico e calcule sobre R$ 3.000,00.",
+  "resolucao": [
+   {
+    "texto": "No gráfico, Poupar corresponde a 15% do salário."
+   },
+   {
+    "texto": "Calcule 15% de R$ 3.000,00.",
+    "conta": "15/100 × 3.000 = 450"
+   },
+   {
+    "texto": "Cláudio guarda R$ 450,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q73",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um casal junta as rendas e obtém R$ 5.000,00 por mês. Se decidirem reservar 40% para moradia, quanto podem gastar no máximo com moradia?",
+  "alternativas": [
+   "R$ 2.000,00",
+   "R$ 2.500,00",
+   "R$ 1.500,00",
+   "R$ 1.000,00",
+   "R$ 3.000,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou 50% (metade) em vez de 40%.",
+   "C": "Calculou 30% em vez de 40%.",
+   "D": "Calculou 20% em vez de 40%.",
+   "E": "Calculou 60% (a parte que sobra), não os 40% de moradia."
+  },
+  "explicacao_acerto": "Correto! 40% de R$ 5.000,00 equivalem a R$ 2.000,00.",
+  "explicacao_erro": "Calcule 10% de R$ 5.000,00 e multiplique por 4.",
+  "resolucao": [
+   {
+    "texto": "Calcule 10% de R$ 5.000,00.",
+    "conta": "5.000 ÷ 10 = 500"
+   },
+   {
+    "texto": "Multiplique por 4 para obter 40%.",
+    "conta": "500 × 4 = 2.000"
+   },
+   {
+    "texto": "O limite para moradia é R$ 2.000,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q74",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O pictograma mostra quanto Fernanda guarda por mês (cada ícone vale R$ 100,00). Se em março o salário dela foi de R$ 2.000,00, que porcentagem do salário ela conseguiu guardar nesse mês?",
+  "figura": {
+   "molde": "pictograma",
+   "dados": {
+    "titulo": "Valor guardado",
+    "valorIcone": 100,
+    "itens": [
+     {
+      "rotulo": "Jan",
+      "quantidade": 200
+     },
+     {
+      "rotulo": "Fev",
+      "quantidade": 300
+     },
+     {
+      "rotulo": "Mar",
+      "quantidade": 400
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "10%",
+   "20%",
+   "15%",
+   "25%",
+   "40%"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Calculou a porcentagem de janeiro (R$ 200,00 de R$ 2.000,00).",
+   "C": "Calculou a porcentagem de fevereiro (R$ 300,00 de R$ 2.000,00).",
+   "D": "Errou a divisão de 400 por 2.000, achando um quarto.",
+   "E": "Dividiu 400 por 1.000 em vez de 2.000."
+  },
+  "explicacao_acerto": "Exato! Em março ela guardou R$ 400,00, o que corresponde a 20% de R$ 2.000,00.",
+  "explicacao_erro": "Leia o valor guardado em março no pictograma e divida pelo salário de R$ 2.000,00.",
+  "resolucao": [
+   {
+    "texto": "No pictograma, em março Fernanda guardou R$ 400,00."
+   },
+   {
+    "texto": "Divida o valor guardado pelo salário total.",
+    "conta": "400 ÷ 2.000 = 0,2"
+   },
+   {
+    "texto": "Converta para porcentagem.",
+    "conta": "0,2 × 100 = 20"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q75",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Caio ganha R$ 4.000,00 e planejou usar a regra 50-30-20 (essenciais, desejos e poupança). Por um ajuste, seus essenciais subiram para 55% e ele manteve a meta de poupar 20%. Quanto, em reais, ele terá de reduzir nos desejos em relação ao plano inicial?",
+  "alternativas": [
+   "R$ 400,00",
+   "R$ 100,00",
+   "R$ 200,00",
+   "R$ 600,00",
+   "R$ 1.000,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Dobrou a diferença percentual de 5% para 10%.",
+   "B": "Calculou metade do valor de redução (2,5% de 4.000).",
+   "D": "Confundiu com 15% da renda (600) sem comparar com o plano inicial.",
+   "E": "Informou o novo valor total de desejos (25% de 4.000), não a redução."
+  },
+  "explicacao_acerto": "Muito bom! Os desejos caíram de 30% (R$ 1.200,00) para 25% (R$ 1.000,00), redução de R$ 200,00.",
+  "explicacao_erro": "Como a soma deve dar 100%, ache a nova porcentagem de desejos e calcule a diferença em reais.",
+  "resolucao": [
+   {
+    "texto": "Ache a nova porcentagem de desejos.",
+    "conta": "100 − 55 − 20 = 25"
+   },
+   {
+    "texto": "Calcule quantos pontos percentuais caíram.",
+    "conta": "30 − 25 = 5"
+   },
+   {
+    "texto": "Calcule 5% de R$ 4.000,00.",
+    "conta": "5/100 × 4.000 = 200"
+   },
+   {
+    "texto": "Caio terá de reduzir R$ 200,00 nos desejos."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q76",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família precisa cortar gastos rapidamente para não fechar o mês no vermelho. Qual destas medidas faz mais sentido tomar primeiro?",
+  "alternativas": [
+   "Reduzir comida por aplicativo e passeios.",
+   "Deixar de pagar a conta de energia elétrica.",
+   "Parar de comprar arroz e feijão para a casa.",
+   "Suspender o pagamento do aluguel sem avisar.",
+   "Cortar os remédios de uso contínuo da avó."
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Deixar de pagar energia gera multa e corte do serviço essencial.",
+   "C": "Alimentação básica é necessidade essencial da família.",
+   "D": "Parar de pagar aluguel gera dívida e risco de despejo.",
+   "E": "Saúde é prioridade e nunca deve ser cortada sem orientação médica."
+  },
+  "explicacao_acerto": "Certo! Os gastos com desejos e conveniências devem ser os primeiros a serem reduzidos.",
+  "explicacao_erro": "Priorize cortar gastos supérfluos antes de mexer em necessidades essenciais.",
+  "resolucao": [
+   {
+    "texto": "Energia, alimentação básica, aluguel e remédios são despesas essenciais."
+   },
+   {
+    "texto": "Pedidos por aplicativo e passeios são desejos, devendo ser cortados primeiro."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q77",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra quanto Vítor gastou com transporte por aplicativo em três meses antes de passar a usar ônibus. Quanto ele economizou em março em comparação a janeiro?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Apps de corrida (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Gasto",
+      "valores": [
+       280,
+       190,
+       110
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 170,00",
+   "R$ 80,00",
+   "R$ 110,00",
+   "R$ 390,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Calculou a economia de janeiro para fevereiro (280 − 190).",
+   "C": "Calculou a economia de fevereiro para março (190 − 110).",
+   "D": "Leu apenas o gasto de março sem comparar com janeiro.",
+   "E": "Somou os gastos de janeiro e março (280 + 110) em vez de subtrair."
+  },
+  "explicacao_acerto": "Exato! De R$ 280,00 em janeiro para R$ 110,00 em março, a economia foi de R$ 170,00.",
+  "explicacao_erro": "Subtraia o gasto de março do gasto de janeiro no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Leia no gráfico: janeiro foi R$ 280,00 e março foi R$ 110,00."
+   },
+   {
+    "texto": "Subtraia os dois valores.",
+    "conta": "280 − 110 = 170"
+   },
+   {
+    "texto": "A economia foi de R$ 170,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q78",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Patrícia gasta R$ 8,00 por dia útil com um cafezinho e um salgado na padaria perto do trabalho. Considerando 20 dias úteis por mês, quanto ela economizaria em um ano inteiro se parasse com esse hábito?",
+  "alternativas": [
+   "R$ 160,00",
+   "R$ 1.600,00",
+   "R$ 1.920,00",
+   "R$ 960,00",
+   "R$ 2.400,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Calculou apenas a economia de um mês (8 × 20), esquecendo os 12 meses.",
+   "B": "Multiplicou o gasto mensal por 10 meses em vez de 12.",
+   "D": "Calculou apenas metade de um ano (6 meses).",
+   "E": "Considerou 25 dias úteis ou R$ 10,00 por dia."
+  },
+  "explicacao_acerto": "Isso mesmo! R$ 160,00 por mês viram R$ 1.920,00 em um ano.",
+  "explicacao_erro": "Ache o gasto mensal (20 dias úteis) e depois multiplique por 12 meses.",
+  "resolucao": [
+   {
+    "texto": "Calcule o gasto em um mês de 20 dias úteis.",
+    "conta": "8 × 20 = 160"
+   },
+   {
+    "texto": "Multiplique por 12 meses para achar o ano.",
+    "conta": "160 × 12 = 1.920"
+   },
+   {
+    "texto": "A economia anual seria de R$ 1.920,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q79",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra dois planos de corte que a família de Marcos está avaliando para economizar por mês. Qual é a economia total em 6 meses se eles aplicarem os cortes da tabela?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Cortes mensais (R$)",
+    "cabecalho": [
+     "Item",
+     "Antes",
+     "Depois"
+    ],
+    "linhas": [
+     [
+      "TV a cabo",
+      "140",
+      "60"
+     ],
+     [
+      "Delivery",
+      "320",
+      "170"
+     ],
+     [
+      "Streaming",
+      "90",
+      "40"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 280,00",
+   "R$ 1.620,00",
+   "R$ 3.360,00",
+   "R$ 1.680,00",
+   "R$ 270,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou a economia de apenas um mês (80 + 150 + 50), sem multiplicar por 6.",
+   "B": "Multiplicou o novo gasto total (R$ 270,00) por 6 em vez da economia.",
+   "C": "Multiplicou a economia mensal por 12 meses (um ano) em vez de 6.",
+   "E": "Informou a soma dos valores da coluna Depois, não a economia."
+  },
+  "explicacao_acerto": "Perfeito! A economia mensal de R$ 280,00 acumula R$ 1.680,00 em 6 meses.",
+  "explicacao_erro": "Calcule a economia de cada linha (Antes − Depois), some e multiplique por 6.",
+  "resolucao": [
+   {
+    "texto": "Some o total gasto antes dos cortes.",
+    "conta": "140 + 320 + 90 = 550"
+   },
+   {
+    "texto": "Some o total gasto depois dos cortes.",
+    "conta": "60 + 170 + 40 = 270"
+   },
+   {
+    "texto": "Subtraia para achar a economia mensal.",
+    "conta": "550 − 270 = 280"
+   },
+   {
+    "texto": "Multiplique a economia mensal por 6 meses.",
+    "conta": "280 × 6 = 1.680"
+   },
+   {
+    "texto": "A economia total em 6 meses é de R$ 1.680,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q80",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A conta mensal de uma casa é R$ 200,00 mais alta que a receita. A família reduziu em 25% o gasto de lazer (que era R$ 400,00), cortou R$ 60,00 de assinaturas e passou a fazer uma marmita que economiza R$ 10,00 por semana (considere 4 semanas no mês). O orçamento zerou?",
+  "alternativas": [
+   "Não, ainda faltam R$ 40,00 por mês.",
+   "Não, ainda faltam R$ 100,00 por mês.",
+   "Não, ainda faltam R$ 60,00 por mês.",
+   "Sim, e ainda sobram R$ 40,00 por mês.",
+   "Sim, ficou exatamente zerado."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Esqueceu a economia de R$ 40,00 da marmita.",
+   "B": "Esqueceu as assinaturas e a marmita, contando só os R$ 100,00 do lazer.",
+   "C": "Esqueceu a economia de R$ 60,00 das assinaturas.",
+   "D": "Contou duas vezes a economia de R$ 40,00 da marmita."
+  },
+  "explicacao_acerto": "Excelente! 100 + 60 + 40 = R$ 200,00, exatamente o déficit que precisava ser coberto.",
+  "explicacao_erro": "Some as três economias mensais e compare com o déficit de R$ 200,00.",
+  "resolucao": [
+   {
+    "texto": "Calcule 25% de R$ 400,00 no lazer.",
+    "conta": "25/100 × 400 = 100"
+   },
+   {
+    "texto": "Calcule a economia mensal da marmita (4 semanas).",
+    "conta": "10 × 4 = 40"
+   },
+   {
+    "texto": "Some todas as economias mensais.",
+    "conta": "100 + 60 + 40 = 200"
+   },
+   {
+    "texto": "A economia de R$ 200,00 cobriu o déficit exatamente."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q81",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aluno do 9º ano definiu três objetivos financeiros: comprar um livro em 2 meses, fazer uma viagem de formatura em 2 anos e juntar dinheiro para a faculdade em 6 anos. Como essas metas se classificam, respectivamente?",
+  "alternativas": [
+   "Médio, curto e longo prazo.",
+   "Curto, longo e médio prazo.",
+   "Curto, médio e longo prazo.",
+   "Longo, médio e curto prazo.",
+   "Todas são de longo prazo."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Dois meses é curto prazo (até 1 ano), não médio.",
+   "B": "Dois anos é médio prazo (de 1 a 5 anos), não longo.",
+   "D": "A ordem está totalmente invertida.",
+   "E": "Apenas objetivos acima de 5 anos costumam ser classificados como longo prazo."
+  },
+  "explicacao_acerto": "Certo! Até 1 ano é curto prazo; de 1 a 5 anos, médio; acima de 5 anos, longo prazo.",
+  "explicacao_erro": "Classifique cada tempo: meses (curto), alguns anos (médio) e muitos anos (longo).",
+  "resolucao": [
+   {
+    "texto": "Curto prazo vai até 1 ano (livro em 2 meses)."
+   },
+   {
+    "texto": "Médio prazo vai de 1 a 5 anos (viagem em 2 anos)."
+   },
+   {
+    "texto": "Longo prazo passa de 5 anos (faculdade em 6 anos)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q82",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra o valor que Gabriela já conseguiu juntar ao longo de três meses para comprar um fone de R$ 360,00. Mantendo esse mesmo ritmo de economia, quantos meses faltam para ela atingir a meta?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Total acumulado (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Saldo",
+      "valores": [
+       60,
+       120,
+       180
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "6 meses",
+   "4 meses",
+   "2 meses",
+   "3 meses",
+   "5 meses"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esse é o tempo total desde o zero (360 ÷ 60), não o que ainda falta.",
+   "B": "Usou o total de fevereiro (R$ 120,00) em vez do de março: faltariam R$ 240,00.",
+   "C": "Dividiu o restante de R$ 180,00 por 90 em vez de 60.",
+   "E": "Considerou apenas 1 mês juntado em vez de 3."
+  },
+  "explicacao_acerto": "Isso! Ela junta R$ 60,00 por mês e já tem R$ 180,00, faltando mais 3 meses.",
+  "explicacao_erro": "Veja quanto ela junta por mês, quanto ainda falta para R$ 360,00 e divida.",
+  "resolucao": [
+   {
+    "texto": "Pelo gráfico, ela guarda R$ 60,00 por mês (120 − 60 = 60)."
+   },
+   {
+    "texto": "Calcule quanto ainda falta para a meta.",
+    "conta": "360 − 180 = 180"
+   },
+   {
+    "texto": "Divida o que falta pelo valor mensal.",
+    "conta": "180 ÷ 60 = 3"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q83",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Thiago quer juntar R$ 1.200,00 em 8 meses, guardando o mesmo valor todo mês (sem juros). Quanto ele precisa separar por mês?",
+  "alternativas": [
+   "R$ 100,00",
+   "R$ 120,00",
+   "R$ 180,00",
+   "R$ 200,00",
+   "R$ 150,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividiu por 12 meses em vez de 8.",
+   "B": "Dividiu por 10 meses em vez de 8.",
+   "C": "Errou a divisão: 8 meses de R$ 180,00 dão R$ 1.440,00, mais que a meta.",
+   "D": "Dividiu por 6 meses em vez de 8."
+  },
+  "explicacao_acerto": "Exato! R$ 1.200,00 divididos por 8 meses dão R$ 150,00 por mês.",
+  "explicacao_erro": "Divida o valor total da meta pelo número de meses.",
+  "resolucao": [
+   {
+    "texto": "Divida a meta total pelo prazo em meses.",
+    "conta": "1.200 ÷ 8 = 150"
+   },
+   {
+    "texto": "Thiago precisa guardar R$ 150,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q84",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra as metas de uma família. Se eles começarem a poupar para as duas metas ao mesmo tempo hoje, quanto precisarão guardar por mês no total (sem considerar juros)?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Metas da família",
+    "cabecalho": [
+     "Meta",
+     "Valor (R$)",
+     "Prazo"
+    ],
+    "linhas": [
+     [
+      "Pintura da sala",
+      "900",
+      "6 meses"
+     ],
+     [
+      "Viagem de férias",
+      "2.400",
+      "12 meses"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 350,00",
+   "R$ 150,00",
+   "R$ 200,00",
+   "R$ 275,00",
+   "R$ 550,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou apenas o valor mensal da pintura (900 ÷ 6).",
+   "C": "Calculou apenas o valor mensal da viagem (2.400 ÷ 12).",
+   "D": "Somou os valores (3.300) e dividiu tudo por 12 meses.",
+   "E": "Somou os valores (3.300) e dividiu tudo por 6 meses."
+  },
+  "explicacao_acerto": "Correto! São R$ 150,00 da pintura mais R$ 200,00 da viagem, totalizando R$ 350,00 por mês.",
+  "explicacao_erro": "Calcule quanto cada meta exige por mês separadamente e depois some.",
+  "resolucao": [
+   {
+    "texto": "Valor mensal da pintura.",
+    "conta": "900 ÷ 6 = 150"
+   },
+   {
+    "texto": "Valor mensal da viagem.",
+    "conta": "2.400 ÷ 12 = 200"
+   },
+   {
+    "texto": "Some os dois valores mensais.",
+    "conta": "150 + 200 = 350"
+   },
+   {
+    "texto": "Precisarão guardar R$ 350,00 por mês no total."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q85",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Clara quer comprar um computador de R$ 2.800,00 e já tem R$ 400,00 guardados. Ela consegue poupar R$ 300,00 por mês, mas no quarto mês vai precisar usar R$ 600,00 da poupança para pagar o material escolar (mantendo os depósitos mensais). Em quantos meses ao todo ela atinge a meta?",
+  "alternativas": [
+   "8 meses",
+   "10 meses",
+   "9 meses",
+   "11 meses",
+   "12 meses"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Desconsiderou a retirada de R$ 600,00 do material escolar (2.400 ÷ 300 = 8).",
+   "C": "Somou só 1 mês extra em vez de 2 meses para repor R$ 600,00.",
+   "D": "Contou o mês da retirada como um mês a mais, além dos 2 meses para repor o dinheiro.",
+   "E": "Dividiu R$ 2.800,00 por 300 e somou 2 meses sem descontar o saldo inicial."
+  },
+  "explicacao_acerto": "Ótimo! A retirada de R$ 600,00 atrasa a meta em exatamente 2 meses, passando de 8 para 10 meses.",
+  "explicacao_erro": "Calcule o total necessário contando os R$ 600,00 da retirada, desconte os R$ 400,00 iniciais e divida por 300.",
+  "resolucao": [
+   {
+    "texto": "Sem retirada, faltaria juntar.",
+    "conta": "2.800 − 400 = 2.400"
+   },
+   {
+    "texto": "Acrescente a retirada de R$ 600,00 que precisará ser reposta.",
+    "conta": "2.400 + 600 = 3.000"
+   },
+   {
+    "texto": "Divida pelo valor poupado por mês.",
+    "conta": "3.000 ÷ 300 = 10"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q86",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O orçamento de uma família ficou apertado neste mês por causa de uma despesa médica inesperada. Qual conta deve ter prioridade absoluta de pagamento?",
+  "alternativas": [
+   "Assinatura de canal de filmes.",
+   "Compra de um videogame novo.",
+   "Parcela do tênis de marca.",
+   "Clube recreativo de fim de semana.",
+   "Aluguel e conta de água da casa."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Streaming é gasto de lazer e pode ser pausado se faltar dinheiro.",
+   "B": "Videogame é um desejo que pode esperar um momento melhor.",
+   "C": "Apesar de ter parcela, moradia e água são prioridades básicas de sobrevivência.",
+   "D": "Clube de fim de semana é lazer e não tem prioridade sobre moradia."
+  },
+  "explicacao_acerto": "Certo! Moradia, água, luz, alimentação e saúde sempre vêm primeiro no orçamento.",
+  "explicacao_erro": "Escolha o item essencial para a moradia e saúde básica da família.",
+  "resolucao": [
+   {
+    "texto": "Em momentos de aperto, moradia e serviços básicos (água, luz) têm prioridade."
+   },
+   {
+    "texto": "Gastos de lazer e desejos devem ficar para depois ou ser cortados."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q87",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra o orçamento planejado de Renato para julho. No fim do mês, o pneu da bicicleta dele furou e o conserto custou R$ 120,00. Qual passou a ser o saldo real de julho?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Plano de julho",
+    "cabecalho": [
+     "Item",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Receita",
+      "1.400"
+     ],
+     [
+      "Gastos planejados",
+      "1.150"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 130,00",
+   "R$ 250,00",
+   "R$ 370,00",
+   "−R$ 120,00",
+   "R$ 120,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Esse é o saldo planejado antes de descontar o imprevisto (1.400 − 1.150).",
+   "C": "Somou o conserto ao saldo em vez de descontar.",
+   "D": "Considerou apenas o gasto do conserto com sinal negativo.",
+   "E": "Informou apenas o custo do imprevisto."
+  },
+  "explicacao_acerto": "Exato! Dos R$ 250,00 que sobravam, saíram R$ 120,00 do conserto e restaram R$ 130,00.",
+  "explicacao_erro": "Calcule primeiro o saldo planejado e depois subtraia o valor do imprevisto.",
+  "resolucao": [
+   {
+    "texto": "Calcule o saldo planejado antes do imprevisto.",
+    "conta": "1.400 − 1.150 = 250"
+   },
+   {
+    "texto": "Desconte o conserto inesperado.",
+    "conta": "250 − 120 = 130"
+   },
+   {
+    "texto": "O saldo real de julho foi de R$ 130,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q88",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A família de Igor costuma sobrar R$ 180,00 por mês no orçamento, e eles já têm R$ 500,00 guardados como reserva. Um encanamento estourou e o reparo custou R$ 650,00. Usando a reserva e a sobra do mês, quanto ainda falta ou sobra?",
+  "alternativas": [
+   "Faltam R$ 150,00.",
+   "Sobram R$ 30,00.",
+   "Faltam R$ 30,00.",
+   "Sobram R$ 150,00.",
+   "Fica exatamente zerado."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Descontou apenas a reserva (500 − 650), esquecendo a sobra do mês.",
+   "C": "Errou a ordem da subtração, trocando sobra por falta.",
+   "D": "Fez 650 − 500 = 150 e leu como sobra: esse é o valor que a reserva não cobre.",
+   "E": "Para zerar, a sobra teria de ser R$ 150,00, não R$ 180,00."
+  },
+  "explicacao_acerto": "Muito bem! Reserva mais sobra somam R$ 680,00, pagam os R$ 650,00 e ainda restam R$ 30,00.",
+  "explicacao_erro": "Some a reserva à sobra do mês e subtraia o custo do reparo.",
+  "resolucao": [
+   {
+    "texto": "Some o dinheiro disponível (reserva + sobra do mês).",
+    "conta": "500 + 180 = 680"
+   },
+   {
+    "texto": "Subtraia o custo do reparo.",
+    "conta": "680 − 650 = 30"
+   },
+   {
+    "texto": "Ainda sobram R$ 30,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q89",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a reserva de emergência de Júlia no fim de cada mês. Em abril ela teve de pagar um imprevisto que reduziu a reserva. Qual foi o valor retirado da reserva em abril?",
+  "figura": {
+   "molde": "grafico_linhas",
+   "dados": {
+    "titulo": "Reserva (R$)",
+    "rotulos": [
+     "Jan",
+     "Fev",
+     "Mar",
+     "Abr"
+    ],
+    "series": [
+     {
+      "valores": [
+       400,
+       600,
+       800,
+       350
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 350,00",
+   "R$ 250,00",
+   "R$ 450,00",
+   "R$ 650,00",
+   "R$ 50,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Informou o saldo que restou em abril, não o valor retirado.",
+   "B": "Comparou abril com fevereiro (600 − 350) em vez de março.",
+   "D": "Considerou o depósito normal de R$ 200,00 em abril somado à queda (450 + 200).",
+   "E": "Comparou abril com janeiro (400 − 350)."
+  },
+  "explicacao_acerto": "Certo! De R$ 800,00 em março para R$ 350,00 em abril, foram retirados R$ 450,00.",
+  "explicacao_erro": "Compare o saldo de março com o de abril no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Em março a reserva era R$ 800,00; em abril caiu para R$ 350,00."
+   },
+   {
+    "texto": "Calcule a redução.",
+    "conta": "800 − 350 = 450"
+   },
+   {
+    "texto": "O valor retirado em abril foi de R$ 450,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q90",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família tem receita mensal de R$ 3.000,00 e gastos essenciais de R$ 2.100,00, desejos de R$ 600,00 e sobra de R$ 300,00. Um imprevisto custou R$ 900,00. Sem usar empréstimo, qual corte nos desejos permite pagar tudo usando a sobra do mês e apenas mais R$ 200,00 da reserva?",
+  "alternativas": [
+   "R$ 200,00",
+   "R$ 300,00",
+   "R$ 500,00",
+   "R$ 400,00",
+   "R$ 600,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Respondeu o valor tirado da reserva, e não o corte nos desejos.",
+   "B": "Respondeu o valor da sobra do mês, e não o corte nos desejos.",
+   "C": "Somou 200 + 300, usando os R$ 500,00 em vez de subtrair do imprevisto.",
+   "E": "Zerou todo o orçamento de desejos sem necessidade."
+  },
+  "explicacao_acerto": "Excelente! 300 (sobra) + 200 (reserva) = 500; faltam R$ 400,00 a serem cortados dos desejos.",
+  "explicacao_erro": "Some o que já vai cobrir o imprevisto (sobra + R$ 200,00 da reserva) e subtraia de R$ 900,00.",
+  "resolucao": [
+   {
+    "texto": "Some o valor da sobra com o da reserva.",
+    "conta": "300 + 200 = 500"
+   },
+   {
+    "texto": "Subtraia do custo do imprevisto.",
+    "conta": "900 − 500 = 400"
+   },
+   {
+    "texto": "O corte necessário nos desejos é de R$ 400,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q91",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A renda de Fábio subiu de R$ 2.000,00 para R$ 2.200,00. Qual foi o aumento percentual da renda dele?",
+  "alternativas": [
+   "20%",
+   "10%",
+   "12%",
+   "5%",
+   "15%"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Confundiu os R$ 200,00 de aumento com 20%.",
+   "C": "Errou a divisão: 200 ÷ 2.000 é 10%, e não 12%.",
+   "D": "Achou metade do aumento real.",
+   "E": "Errou a divisão: 200 ÷ 2.000 é 10%, e não 15%."
+  },
+  "explicacao_acerto": "Certo! R$ 200,00 representam exatamente 10% de R$ 2.000,00.",
+  "explicacao_erro": "Ache o valor do aumento em reais e divida pela renda inicial.",
+  "resolucao": [
+   {
+    "texto": "Calcule quanto a renda aumentou.",
+    "conta": "2.200 − 2.000 = 200"
+   },
+   {
+    "texto": "Divida o aumento pela renda inicial.",
+    "conta": "200 ÷ 2.000 = 0,1"
+   },
+   {
+    "texto": "Em porcentagem, isso é 10%.",
+    "conta": "0,1 × 100 = 10"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q92",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico compara o gasto total da família de Ana em dois meses. De agosto para setembro, o gasto total aumentou ou diminuiu, e em quantos reais?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Gastos mensais (R$)",
+    "categorias": [
+     "Ago",
+     "Set"
+    ],
+    "series": [
+     {
+      "nome": "Total",
+      "valores": [
+       2400,
+       2750
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "Diminuiu R$ 350,00",
+   "Aumentou R$ 250,00",
+   "Aumentou R$ 350,00",
+   "Diminuiu R$ 250,00",
+   "Aumentou R$ 450,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "O valor está certo, mas setembro foi maior que agosto, então aumentou.",
+   "B": "Errou a subtração em R$ 100,00.",
+   "D": "Errou o sentido (diminuiu) e o valor em R$ 100,00.",
+   "E": "Somou R$ 100,00 a mais na diferença."
+  },
+  "explicacao_acerto": "Exato! De R$ 2.400,00 para R$ 2.750,00 houve aumento de R$ 350,00.",
+  "explicacao_erro": "Subtraia o valor de agosto do valor de setembro.",
+  "resolucao": [
+   {
+    "texto": "Compare setembro (2.750) com agosto (2.400)."
+   },
+   {
+    "texto": "Calcule a diferença.",
+    "conta": "2.750 − 2.400 = 350"
+   },
+   {
+    "texto": "O gasto aumentou R$ 350,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q93",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família tinha despesas de R$ 1.800,00 no primeiro ano e R$ 1.980,00 no segundo ano. De quanto foi o aumento em reais?",
+  "alternativas": [
+   "R$ 80,00",
+   "R$ 100,00",
+   "R$ 280,00",
+   "R$ 180,00",
+   "R$ 200,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esqueceu a centena na subtração (1.980 − 1.800).",
+   "B": "Fez apenas 1.900 − 1.800, ignorando os R$ 80,00.",
+   "C": "Errou a centena somando R$ 100,00 a mais.",
+   "E": "Arredondou incorretamente 180 para 200."
+  },
+  "explicacao_acerto": "Isso! As despesas aumentaram em R$ 180,00 (10%).",
+  "explicacao_erro": "Subtraia as despesas do primeiro ano das do segundo ano.",
+  "resolucao": [
+   {
+    "texto": "Subtraia o valor inicial do final.",
+    "conta": "1.980 − 1.800 = 180"
+   },
+   {
+    "texto": "O aumento foi de R$ 180,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q94",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara o orçamento mensal de Beto entre 2025 e 2026. Qual foi a variação no saldo que sobra todo mês de 2025 para 2026?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Orçamento anual (R$)",
+    "cabecalho": [
+     "Item",
+     "2025",
+     "2026"
+    ],
+    "linhas": [
+     [
+      "Renda mensal",
+      "2.000",
+      "2.200"
+     ],
+     [
+      "Gasto mensal",
+      "1.700",
+      "1.800"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Aumentou R$ 200,00",
+   "Diminuiu R$ 100,00",
+   "Aumentou R$ 300,00",
+   "Não mudou",
+   "Aumentou R$ 100,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Considerou apenas o aumento da renda (200), sem descontar o aumento do gasto (100).",
+   "B": "Inverteu o sinal: o saldo melhorou em R$ 100,00.",
+   "C": "Somou o aumento da renda com o do gasto (200 + 100).",
+   "D": "O saldo passou de R$ 300,00 para R$ 400,00, então mudou."
+  },
+  "explicacao_acerto": "Perfeito! Em 2025 sobravam R$ 300,00 e em 2026 passam a sobrar R$ 400,00 (aumento de R$ 100,00).",
+  "explicacao_erro": "Calcule o saldo de cada ano (renda − gasto) e depois compare os dois saldos.",
+  "resolucao": [
+   {
+    "texto": "Saldo mensal em 2025.",
+    "conta": "2.000 − 1.700 = 300"
+   },
+   {
+    "texto": "Saldo mensal em 2026.",
+    "conta": "2.200 − 1.800 = 400"
+   },
+   {
+    "texto": "Variação de 2025 para 2026.",
+    "conta": "400 − 300 = 100"
+   },
+   {
+    "texto": "O saldo mensal aumentou R$ 100,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q95",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A renda de Elisa era R$ 4.000,00 e seus gastos eram R$ 3.500,00. No ano seguinte, a renda aumentou 5% e os gastos aumentaram 10%. O que aconteceu com o valor que sobra por mês?",
+  "alternativas": [
+   "Caiu R$ 150,00",
+   "Subiu R$ 150,00",
+   "Caiu R$ 350,00",
+   "Subiu R$ 200,00",
+   "Não mudou"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Errou o sentido: os gastos subiram mais que a renda, então a sobra caiu.",
+   "C": "Considerou só o aumento dos gastos e esqueceu o aumento da renda.",
+   "D": "Considerou apenas o aumento da renda (R$ 200,00).",
+   "E": "Como R$ 350,00 de aumento nos gastos supera os R$ 200,00 na renda, a sobra cai."
+  },
+  "explicacao_acerto": "Excelente! A renda subiu R$ 200,00, mas os gastos subiram R$ 350,00, reduzindo a sobra em R$ 150,00.",
+  "explicacao_erro": "Calcule o aumento da renda em reais, o aumento dos gastos em reais e compare.",
+  "resolucao": [
+   {
+    "texto": "Aumento da renda (5% de 4.000).",
+    "conta": "5/100 × 4.000 = 200"
+   },
+   {
+    "texto": "Aumento dos gastos (10% de 3.500).",
+    "conta": "10/100 × 3.500 = 350"
+   },
+   {
+    "texto": "Diferença no saldo mensal.",
+    "conta": "200 − 350 = −150"
+   },
+   {
+    "texto": "A sobra mensal caiu R$ 150,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q96",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Num mês, o consumo de energia elétrica de uma residência foi de 180 kWh. Suponha que a tarifa seja de R$ 0,80 por kWh, sem taxas extras. Qual foi o valor da conta?",
+  "alternativas": [
+   "R$ 180,00",
+   "R$ 120,00",
+   "R$ 164,00",
+   "R$ 144,00",
+   "R$ 154,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Considerou tarifa de R$ 1,00 por kWh em vez de R$ 0,80.",
+   "B": "Multiplicou 150 × 0,80 em vez de 180 × 0,80.",
+   "C": "Errou a multiplicação: 180 × 0,80 é 144, e não 164.",
+   "E": "Somou R$ 10,00 a mais no produto."
+  },
+  "explicacao_acerto": "Certo! 180 kWh × R$ 0,80 resultam em R$ 144,00.",
+  "explicacao_erro": "Multiplique o consumo em kWh pelo preço de cada kWh.",
+  "resolucao": [
+   {
+    "texto": "Multiplique o consumo pela tarifa unitária.",
+    "conta": "180 × 0,8 = 144"
+   },
+   {
+    "texto": "O valor da conta de energia foi de R$ 144,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q97",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os componentes da conta de internet e telefone de uma casa. Qual é o valor total da fatura?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Fatura do mês",
+    "cabecalho": [
+     "Serviço",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Internet fixa",
+      "95"
+     ],
+     [
+      "Telefone",
+      "30"
+     ],
+     [
+      "Taxa de manutenção",
+      "15"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 125,00",
+   "R$ 110,00",
+   "R$ 130,00",
+   "R$ 155,00",
+   "R$ 140,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Somou internet e telefone (95 + 30), esquecendo a taxa de manutenção.",
+   "B": "Somou internet e taxa (95 + 15), esquecendo o telefone.",
+   "C": "Errou uma dezena na soma: 95 + 30 + 15 é 140.",
+   "D": "Somou a taxa de manutenção duas vezes."
+  },
+  "explicacao_acerto": "Exato! Somando os três itens da tabela, a fatura fecha em R$ 140,00.",
+  "explicacao_erro": "Some os três valores listados na tabela.",
+  "resolucao": [
+   {
+    "texto": "Some internet e telefone.",
+    "conta": "95 + 30 = 125"
+   },
+   {
+    "texto": "Acrescente a taxa de manutenção.",
+    "conta": "125 + 15 = 140"
+   },
+   {
+    "texto": "O total da fatura é R$ 140,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q98",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Suponha que a conta de água cobre uma taxa fixa de R$ 28,00 mais R$ 4,50 por metro cúbico (m³) consumido. Se uma casa consumiu 14 m³ no mês, qual foi o valor da conta?",
+  "alternativas": [
+   "R$ 91,00",
+   "R$ 63,00",
+   "R$ 73,00",
+   "R$ 81,00",
+   "R$ 98,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou apenas o consumo variável (14 × 4,50), esquecendo a taxa fixa.",
+   "C": "Somou apenas R$ 10,00 de taxa fixa em vez de R$ 28,00 (63 + 10 = 73).",
+   "D": "Errou a soma de 63 com 28 em uma dezena.",
+   "E": "Considerou 14 × 5 + 28 em vez de 4,50."
+  },
+  "explicacao_acerto": "Muito bem! O consumo custou R$ 63,00 e, somado à taxa fixa de R$ 28,00, deu R$ 91,00.",
+  "explicacao_erro": "Multiplique o consumo pelo preço do m³ e some com a taxa fixa.",
+  "resolucao": [
+   {
+    "texto": "Calcule o custo pelo consumo de 14 m³.",
+    "conta": "14 × 4,5 = 63"
+   },
+   {
+    "texto": "Some a taxa fixa.",
+    "conta": "63 + 28 = 91"
+   },
+   {
+    "texto": "O valor total da conta foi de R$ 91,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q99",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra o consumo de energia de uma casa em dois meses. Suponha que o preço do kWh seja R$ 0,90 nos dois meses (sem taxas extras). Quanto a casa economizou em reais de abril para maio?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Consumo (kWh)",
+    "cabecalho": [
+     "Mês",
+     "Consumo"
+    ],
+    "linhas": [
+     [
+      "Abril",
+      "250"
+     ],
+     [
+      "Maio",
+      "200"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 50,00",
+   "R$ 45,00",
+   "R$ 40,00",
+   "R$ 55,00",
+   "R$ 180,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Informou a economia em kWh (50 kWh) como se fossem reais.",
+   "C": "Usou tarifa de R$ 0,80 em vez de R$ 0,90.",
+   "D": "Errou a multiplicação de 50 × 0,90.",
+   "E": "Calculou o valor total da conta de maio (200 × 0,90), não a economia."
+  },
+  "explicacao_acerto": "Certo! Reduzindo 50 kWh a R$ 0,90 cada, a economia foi de R$ 45,00.",
+  "explicacao_erro": "Ache quantos kWh foram economizados e multiplique por R$ 0,90.",
+  "resolucao": [
+   {
+    "texto": "Calcule a redução de consumo em kWh.",
+    "conta": "250 − 200 = 50"
+   },
+   {
+    "texto": "Multiplique a redução pela tarifa.",
+    "conta": "50 × 0,9 = 45"
+   },
+   {
+    "texto": "A economia em maio foi de R$ 45,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q100",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Suponha uma conta de água com taxa fixa de R$ 30,00 e duas faixas: R$ 4,00 por m³ para os primeiros 10 m³ e R$ 7,00 por m³ para o que passar de 10 m³. Uma família consumiu 16 m³ no mês. Qual foi o valor da conta?",
+  "alternativas": [
+   "R$ 94,00",
+   "R$ 142,00",
+   "R$ 112,00",
+   "R$ 82,00",
+   "R$ 104,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Cobrou todos os 16 m³ na primeira faixa de R$ 4,00 (30 + 64).",
+   "B": "Cobrou todos os 16 m³ na faixa mais cara de R$ 7,00 (30 + 112).",
+   "D": "Esqueceu de somar a taxa fixa de R$ 30,00 (40 + 42).",
+   "E": "Errou na soma das parcelas (40 + 42 + 30 dá 112, não 104)."
+  },
+  "explicacao_acerto": "Excelente! Taxa fixa (30) + 10 m³ (40) + 6 m³ excedentes (42) somam R$ 112,00.",
+  "explicacao_erro": "Separe os 16 m³ em 10 m³ na faixa 1 e 6 m³ na faixa 2, depois some com a taxa fixa.",
+  "resolucao": [
+   {
+    "texto": "Calcule o custo dos primeiros 10 m³.",
+    "conta": "10 × 4 = 40"
+   },
+   {
+    "texto": "Ache os m³ acima de 10.",
+    "conta": "16 − 10 = 6"
+   },
+   {
+    "texto": "Calcule o custo do excedente.",
+    "conta": "6 × 7 = 42"
+   },
+   {
+    "texto": "Some taxa fixa e as duas faixas.",
+    "conta": "30 + 40 + 42 = 112"
+   },
+   {
+    "texto": "O valor total da conta de água foi de R$ 112,00."
+   }
+  ]
+ }
+]
