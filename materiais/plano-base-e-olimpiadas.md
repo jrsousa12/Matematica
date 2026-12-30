@@ -89,7 +89,25 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 | A2 ✅ 30/12 (app 3.3.30, `teste`) | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
 | A3 ✅ 30/12 (app 3.4.0, `teste`) | Telas no app e missão do dia | janeiro | Sonnet |
 | A4 ✅ 30/12 (app 3.5.0 e painel 1.23.0, `teste`) | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
-| B1 | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
+| B1 (prévia em 30/12, espera a decisão do professor) | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
 | B2 | Prévia e tela "Olimpíadas"; pedido da OBMEP ao Gemini | março | Opus |
 | B3 | Questões e simulado da OBMEP | abril | Sonnet |
 | C1 | Pedido, questões e simulado da OLITEF | até julho | Sonnet |
+
+## B1: 5 alternativas (prévia de 30/12/2026, à espera do professor)
+
+Prévia: https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx (cópia em `materiais/pranchas-5-alternativas/`). As questões de hoje não mudam.
+
+| Nº | Pergunta | Opções | Recomendada | Decisão |
+| :-: | :--- | :--- | :-: | :-: |
+| 1 | Altura das opções | A como hoje (66 px); B mais baixas (52 px), só com 5 e fora do deitado | B | |
+| 2 | O que a dica risca | A uma errada; B duas, e sobram 3, como hoje | B | |
+| 3 | Onde pode haver 5 | A só OBMEP e OLITEF; B qualquer questão | A | |
+
+**Lugares que supõem 4 alternativas (levantados em 30/12, não procurar de novo):**
+
+- **App:** `ui/questao-ui.js` (letras e aviso do teclado), `ui/teclado-fisico.js` (tecla E e 5), `ui/caderno.js`, `ui/resultado-simulado.js`, `motor/loja.js` (`alternativaRiscada`) e `ui/pratica.js` (`oferecerDica`). `motor/folha-impressa.js` já aceita E.
+- **Painel:** `ui/tab-questoes.js`, `ui/tab-simulados.js`, `import/regras-2.js` (`respostaCoerente` recusa "E"). `analise-distratores` já aceita E.
+- **Conferidores e fichas:** `conteudo/regras-questao.mjs`, `regras-conjunto.mjs` (letras equilibradas, divide por 4), `regras-resolucao.mjs`, `calculo/conferir-questao.mjs`, `calculo/solucoes-compactas.mjs`, `ia/receber.mjs`, `ia/ficha.mjs`, `ia/pedido.mjs`, `professor/converter.mjs`, `exportar-revisao-2027.mjs`, `passos-em-existente.mjs`, `figuras-existentes/ficha.mjs` e `pagina.mjs`, `distratores.mjs` (3 pesos), `kahoot/kahoot.mjs` (planilha com 4 respostas: pular a de 5, com aviso).
+- **Ficam com 4:** `conferir-estrutura.mjs`, `conferir-teoria.mjs`, `exportar-revisao.mjs` (150 antigas), `conferir-diagnostica.mjs`, `documentos/texto.mjs` e `geradores/motor.mjs`.
+- **Testes:** `auxiliar-e2e.mjs` e `auxiliar-respostas.mjs` escolhem a errada em "ABCD" (serve com 5).

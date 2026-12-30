@@ -286,7 +286,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 132 questões; esperam o professor.
 
-**30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada motor (A2) e telas com a missão do dia (A3) feitos, e aba "Contas" no painel (A4) feita, app 3.5.0 e painel 1.23.0 no `teste`; depois, as olimpíadas (B1 em fevereiro).
+**30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada motor (A2) e telas com a missão do dia (A3) feitos, e aba "Contas" no painel (A4) feita, app 3.5.0 e painel 1.23.0 no `teste`; prévia da B1 (5 alternativas) à espera do professor (https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx); depois, as olimpíadas (B1 em fevereiro).
 
 **Falta, na ordem:**
 0. **Agora:** professor passa os 11 pedidos ao Gemini; Claude recebe, confere e monta as fichas. Depois, os pedidos do 2º ao 4º bimestre.
