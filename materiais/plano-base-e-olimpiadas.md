@@ -115,6 +115,7 @@ Prévia: https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx (cópia em `materiais
 
 ## B2, B3 e C1: feitas em 30/12/2026 (app 3.7.0, `teste`)
 
+- **Prévia com fotos reais:** https://claude.ai/artifact/Rx9kme5M7g1SUmutJaBuuh (cópia em `materiais/pranchas-olimpiadas/`).
 - **Mudar uma questão:** editar `conteudo-2027/olimpiadas/obmep.json` ou `olitef.json`, rodar `node ferramentas/olimpiadas.mjs` (confere e refaz a ficha), `node ferramentas/publicar-conteudo.mjs` e subir as versões do app. Mudou a conta, mudar também `ferramentas/calculo/olimpiadas.mjs`.
 - **Composição de cada simulado:** 20 questões, 4 por tema. OLITEF: básica 5 fáceis, 3 médias e 2 difíceis; renda fixa 3, 3 e 2; renda variável 2 fáceis (regulamento de 2025; conferir quando sair o de 2027).
 - **Fica para depois, só se o professor pedir:** progresso das olimpíadas no painel; terceiro simulado com questões que não estão no treino.

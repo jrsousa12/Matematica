@@ -11,7 +11,7 @@ if (FOTOS) mkdirSync(PASTA, { recursive: true });
 const lista = JSON.parse(readFileSync(new URL('../js/data/2027/olimpiadas.json', import.meta.url), 'utf8'));
 const browser = await chromium.launch();
 const P = await novaPessoa(browser, '2027-03-01', { deviceScaleFactor: FOTOS ? 2 : 1 }), { page } = P;
-const foto = async (nome, inteira = true) => { if (FOTOS) { await page.waitForTimeout(400); await page.screenshot({ path: `${PASTA}${nome}.png`, fullPage: inteira }); } };
+const foto = async (nome, inteira = true) => { if (FOTOS) { await page.waitForTimeout(400); await page.screenshot({ path: `${PASTA}${nome}.png`, fullPage: inteira, style: inteira ? '.barra-inferior { visibility: hidden }' : '' }); } };
 const tela = (id) => page.waitForSelector(`#${id}`, { timeout: 8000 });
 const texto = (s) => page.locator(s).first().innerText();
 const guardado = async () => (await P.ler('config', 'olimpiadas'))?.value;
