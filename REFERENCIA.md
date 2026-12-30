@@ -301,7 +301,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **30/12, painel 2.0.0 e app 3.12.0 (`teste`):** painel do professor refeito (plano `materiais/plano-painel.md`, etapas 1 a 6 e N1 a N6): tela Hoje, 4 áreas, busca, tema escuro, anotações (banco versão 6), resumo da semana, publicar a liberação pela nuvem (regra nova `turmas/{turma}/publico/calendario`) e olimpíadas na exportação e na ficha.
+- **30/12, painel 2.0.0 e app 3.12.0 (`teste`):** painel do professor refeito (plano `materiais/plano-painel.md`, etapas 1 a 6 e N1 a N6): tela Hoje, 4 áreas, busca, tema escuro, anotações (banco versão 6), resumo da semana, publicar a liberação pela nuvem (regra nova `turmas/{turma}/publico/calendario`) e olimpíadas na exportação e na ficha. Suíte inteira passou (88 testes de tela, unitários e regras) e cobertura de 100%; a medição não creditava ao painel os testes das portas 8087, 8089 e 8129 (corrigido em `ferramentas/cobertura/medicao.mjs`: porta nova de teste do painel entra em `PORTAS_PAINEL`).
 - **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "Avisar erro nesta questão" no app e cartão "Avisos de erro" na aba Turma do painel; o painel passa a levar o `olimpiadas.json`.
 - **30/12, app 3.10.0 (`teste`):** lotes 3, 4 e 5 da OLITEF aprovados pelo professor e no app; os 5 lotes da cobertura completos.
 - **30/12, sem versão nova: lotes 3, 4 e 5 da OLITEF** (150 questões) recebidos; contas independentes em `calculo/olimpiadas-lotes-345.mjs`; alternativas certas longas demais e explicações de erro corrigidas; em rascunho.
