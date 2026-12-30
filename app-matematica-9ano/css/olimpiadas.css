@@ -3,6 +3,7 @@
 .olimpiada-tema { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-2) var(--esp-3); align-items: center; color: var(--cor-texto); text-decoration: none; }
 .olimpiada-tema__nome { font: var(--peso-titulo) var(--texto-lg)/1.15 var(--fonte-titulo); }
 .olimpiada-tema .barra-progresso, .olimpiada-notas .barra-progresso { grid-column: 1 / -1; display: block; height: 8px; }
+#t-olimpiada-fim .barra-progresso { display: block; height: 10px; }
 .olimpiada-tema:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
 .olimpiada-simulados { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--esp-3); }
 .olimpiada-notas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px var(--esp-3); }

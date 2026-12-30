@@ -1,6 +1,6 @@
 // Olimpíadas (B2): treino de um tema (#/fazer-olimpiada/obmep/contagem), uma questão por vez, com correção na hora e solução
 // comentada em passos. O simulado (#/fazer-olimpiada/obmep/simulado/1) está em olimpiada-simulado.js.
-import { PROVAS } from '../motor/olimpiadas.js';
+import { POR_RODADA, PROVAS } from '../motor/olimpiadas.js';
 import { avaliarResposta } from '../motor/avaliar.js';
 import { abrirTreino, obterOlimpiadas, responderTreino } from '../db/olimpiadas-repo.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao } from './questao-ui.js';
@@ -26,13 +26,21 @@ function htmlSolucao(q, letra) {
     ${certa ? `<p>${q.explicacao_acerto}</p>` : `<p><b>Você marcou ${letra}.</b> ${motivo}</p><p>${q.explicacao_erro}</p>`}${botaoPassos(q)}</div>`;
 }
 
-async function fim(container, p, tema, f) {
-  const completo = f.certas === f.doTema;
-  container.innerHTML = `<div class="pilha tela-ceu" id="t-olimpiada-fim">${await astronauta(completo ? 'pulando' : 'feliz', 'contas-heroi')}
-    <section class="card pilha centro"><p class="contas-placar">${f.acertos} de ${f.total}</p><h2>${completo ? `${tema.nome}: tema completo!` : tema.nome}</h2>
-      <p>${completo ? `Você já acertou as ${f.doTema} questões deste tema.` : f.doTema - f.certas === 1 ? 'Falta 1 para completar o tema. Ela volta no próximo treino.' : `Faltam ${f.doTema - f.certas} para completar o tema. Elas voltam no próximo treino.`}</p>${f.moedas ? `<p class="suave">+${f.moedas} moedas</p>` : ''}</section>
-    <a class="botao" href="#/olimpiadas/${p.id}">Voltar para a ${p.nome}</a></div>`;
+async function fim(container, p, tema, f, questoes) {
+  const falta = f.doTema - f.certas, mais = Math.min(falta, POR_RODADA);
+  container.innerHTML = `<div class="pilha tela-ceu" id="t-olimpiada-fim">${await astronauta(falta ? 'feliz' : 'pulando', 'contas-heroi')}
+    <section class="card pilha centro"><p class="contas-placar">${f.acertos} de ${f.total}</p><h2>${falta ? tema.nome : `${tema.nome}: tema completo!`}</h2>
+      <p>${falta ? `Você já acertou <b>${f.certas} de ${f.doTema}</b> questões deste tema.` : `Você já acertou as ${f.doTema} questões deste tema.`}</p>
+      <span class="barra-progresso barra-progresso--dominio" role="img" aria-label="${f.certas} de ${f.doTema} certas"><span style="width:${Math.round((100 * f.certas) / f.doTema)}%"></span></span>
+      ${f.moedas ? `<p class="suave">+${f.moedas} moedas</p>` : ''}</section>
+    ${falta ? `<button type="button" class="botao" id="mais">Fazer mais ${mais}</button>` : ''}
+    <a class="botao${falta ? ' botao--secundario' : ''}" href="#/olimpiadas/${p.id}">Voltar para a ${p.nome}</a></div>`;
   tocarSe(null, f.moedas ? 'moedas' : 'parte');
+  container.querySelector('#mais')?.addEventListener('click', async (ev) => {
+    ev.currentTarget.disabled = true;
+    await questao(container, p, tema, await abrirTreino(p.id, tema.id), questoes);
+    window.scrollTo(0, 0);
+  });
 }
 
 async function questao(container, p, tema, t, questoes) {
@@ -53,7 +61,7 @@ async function questao(container, p, tema, t, questoes) {
     proxima.focus({ preventScroll: true });
     proxima.addEventListener('click', async () => {
       proxima.disabled = true;
-      await (r.treino.fim ? fim(container, p, tema, r.treino.fim) : questao(container, p, tema, r.treino, questoes));
+      await (r.treino.fim ? fim(container, p, tema, r.treino.fim, questoes) : questao(container, p, tema, r.treino, questoes));
       window.scrollTo(0, 0);
     });
     return true;

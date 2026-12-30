@@ -6,8 +6,8 @@
 
 | Lote | Tema | Códigos | Pedido | Situação |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | Orçamento | `olitef_q51` a `q100` | `materiais/pedidos-gemini/olitef-lote-1.md` | recebido e conferido em 30/12; rascunho, ficha `materiais/lotes/olitef-lote-1.md`; falta entrar no app |
-| 2 | Consumo e preços | `olitef_q101` a `q150` | `materiais/pedidos-gemini/olitef-lote-2.md` | recebido e conferido em 30/12; rascunho, ficha `materiais/lotes/olitef-lote-2.md`; falta entrar no app |
+| 1 | Orçamento | `olitef_q51` a `q100` | `materiais/pedidos-gemini/olitef-lote-1.md` | recebido e conferido em 30/12; ficha `materiais/lotes/olitef-lote-1.md`; ✅ no app de teste 3.9.0 |
+| 2 | Consumo e preços | `olitef_q101` a `q150` | `materiais/pedidos-gemini/olitef-lote-2.md` | recebido e conferido em 30/12; ficha `materiais/lotes/olitef-lote-2.md`; ✅ no app de teste 3.9.0 |
 | 3 | Porcentagem e juros | `olitef_q151` a `q200` | `materiais/pedidos-gemini/olitef-lote-3.md` | esperando o professor passar ao Gemini |
 | 4 | Poupar e investir | `olitef_q201` a `q250` | `materiais/pedidos-gemini/olitef-lote-4.md` | esperando o professor passar ao Gemini |
 | 5 | Tesouro Direto, riscos e golpes | `olitef_q251` a `q300` | `materiais/pedidos-gemini/olitef-lote-5.md` | esperando o professor passar ao Gemini |
@@ -79,7 +79,7 @@
 
 ## Antes de o primeiro lote entrar no app (Claude)
 
-1. **Treino por rodadas:** hoje o treino de um tema traz todas as questões ainda não acertadas de uma vez. Com 60 por tema, precisa sair em rodadas de 10. Mudança de tela: prévia antes.
+1. ✅ 30/12 (app 3.9.0, prévia aprovada). **Treino por rodadas:** hoje o treino de um tema traz todas as questões ainda não acertadas de uma vez. Com 60 por tema, precisa sair em rodadas de 10. Mudança de tela: prévia antes.
 2. **Ferramenta de recebimento** (`receber-olimpiada`): ler o zip, conferir campos, letra, dificuldade, contas, figuras e repetidas, gravar rascunho e ficha. Propor ao professor antes de escrever.
 3. **Testes** que hoje esperam 10 questões por tema.
 4. As questões novas entram com `caderno: 3` (só treino). Simulados 3 em diante ficam para decidir em janeiro.

@@ -1,6 +1,6 @@
 # OLITEF, lote 2 de 5: consumo (50 questões, recebido em 30/12/2026)
 
-**Situação: rascunho. Ainda não está no app.** 50 aceitas e 0 recusadas. Todas batem com a tabela do pedido (código, parte, dificuldade, letra certa e figura).
+**Situação: no app de teste desde a versão 3.9.0 (30/12). Falta a revisão com o Gemini.** 50 aceitas e 0 recusadas. Todas batem com a tabela do pedido (código, parte, dificuldade, letra certa e figura).
 O Claude leu as 50: as respostas certas e as contas conferem. A revisão pedagógica é do professor com o Gemini.
 
 ## O que o Claude ajustou

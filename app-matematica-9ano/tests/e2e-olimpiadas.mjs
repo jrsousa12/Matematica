@@ -52,8 +52,8 @@ async function acertarTudo() {
   await tela('t-olimpiada-fim');
 }
 await acertarTudo();
-ok((await texto('.contas-placar')) === '9 de 10' && (await texto('#t-olimpiada-fim')).includes('Faltam 1') === false, 'fim do treino: 9 de 10, sem "Faltam 1"');
-await page.click('#t-olimpiada-fim .botao'); await tela('t-olimpiada');
+ok((await texto('.contas-placar')) === '9 de 10' && (await texto('#t-olimpiada-fim')).includes('9 de 10 questões deste tema') && (await texto('#mais')) === 'Fazer mais 1', 'fim do treino: 9 de 10, a barra do tema e Fazer mais 1');
+await page.click('#t-olimpiada-fim a.botao'); await tela('t-olimpiada');
 ok((await texto('[data-tema="contagem"]')).includes('9 de 10'), 'trilha: 9 de 10 certas');
 await page.click('[data-tema="contagem"]'); await tela('t-fazer-olimpiada');
 ok((await daTela()).id === errou && await page.locator('.pontos span').count() === 1, 'próximo treino: só a que faltou');
@@ -125,7 +125,7 @@ for (const [prov, c] of [['obmep', 1], ['obmep', 2], ['olitef', 1], ['olitef', 2
     if (FOTOS && x.figura) await page.locator('.card--questao').screenshot({ path: `${PASTA}q-${x.id}.png` });
   }
 }
-// As 20 extras só existem no treino: guarda um treino com elas e responde uma a uma
+// As extras (as 20 e os lotes de 50) só existem no treino: guarda um treino com elas e responde uma a uma
 for (const p of Object.values(PROVAS)) for (const { id: tema } of p.temas) {
   const extras = doTema(lista, p.id, tema).filter((x) => x.caderno === SO_TREINO), g = await guardado();
   g.treinos[`${p.id}:${tema}`] = { ids: extras.map((x) => x.id), respostas: [], fim: null };
@@ -139,7 +139,7 @@ for (const p of Object.values(PROVAS)) for (const { id: tema } of p.temas) {
   }
   await tela('t-olimpiada-fim');
 }
-ok(!ruins.length, `as 100 questões cabem em 320 px, com figura e 5 alternativas${ruins.length ? `: ${ruins.join(', ')}` : ''}`);
+ok(!ruins.length, `as 200 questões cabem em 320 px, com figura e 5 alternativas${ruins.length ? `: ${ruins.join(', ')}` : ''}`);
 await page.emulateMedia({ colorScheme: 'dark' }); await page.setViewportSize({ width: 390, height: 800 });
 await P.abrir('#/olimpiadas/obmep'); await tela('t-olimpiada'); await foto('escuro-obmep');
 await P.abrir('#/fazer-olimpiada/obmep/simulado/2'); await tela('t-simulado-olimpiada'); await tocar('C'); await foto('escuro-simulado');
@@ -150,6 +150,20 @@ const S = await novaPessoa(browser, '2027-03-01', { serviceWorkers: 'block' });
 await S.page.route('**/olimpiadas.json', (r) => r.abort());
 await S.abrir(); await S.cadastrar('Sem Arquivo');
 for (const h of ['#/olimpiadas', '#/fazer-olimpiada/obmep/contagem']) { await S.abrir(h); ok(await S.page.locator('#t-olimpiadas, #t-fazer-olimpiada').count() === 0 && (await S.page.locator('#conteudo').innerText()).length > 10, `${h} sem o arquivo: mostra a falha`); }
+
+// Rodadas de 10: o tema com 60 questões traz 10, e o fim oferece mais 10
+const R = await novaPessoa(browser, '2027-03-01');
+await R.abrir(); await R.cadastrar('Rodadas'); await R.abrir('#/fazer-olimpiada/olitef/orcamento'); await R.page.waitForSelector('#t-fazer-olimpiada');
+const vistas = [];
+for (let i = 0; i < 10; i += 1) {
+  if (i) await R.page.waitForFunction((id) => document.querySelector('[data-questao]')?.dataset.questao !== id, vistas.at(-1));
+  vistas.push(await R.page.locator('[data-questao]').first().getAttribute('data-questao'));
+  await R.page.click(`.alternativa[data-valor="${lista.find((x) => x.id === vistas.at(-1)).correta}"]`); await R.page.click('#proxima');
+}
+await R.page.waitForSelector('#t-olimpiada-fim');
+ok((await R.page.locator('#t-olimpiada-fim').innerText()).includes('10 de 60 questões') && (await R.page.locator('#mais').innerText()) === 'Fazer mais 10', 'tema de 60: rodada de 10 e Fazer mais 10');
+await R.page.click('#mais'); await R.page.waitForSelector('#t-fazer-olimpiada');
+ok(await R.page.locator('.pontos span').count() === 10 && !vistas.includes(await R.page.locator('[data-questao]').first().getAttribute('data-questao')), 'a rodada seguinte traz outras 10');
 
 await browser.close();
 console.log(estado.falhas ? `${estado.falhas} falha(s)` : 'Tudo certo.');

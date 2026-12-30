@@ -302,3 +302,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
 3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).
 4. **Sem data:** ~~miniaturas de jogos e laboratórios~~ (feitas em 25/12, app 2.29.0, no `teste`); ~~figuras nas 2 habilidades abaixo da metade com apoio visual (9N1.5 e 9N2.1)~~ (66 aprovadas em 25/12, app 2.30.0, no `teste`).
+
+**30/12, app 3.9.0 (`teste`):** treino das olimpíadas em rodadas de 10 e lotes 1 e 2 da OLITEF no app; faltam os lotes 3 a 5.

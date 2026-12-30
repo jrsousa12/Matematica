@@ -30,10 +30,17 @@ export const doTema = (lista, prova, tema) => lista.filter((q) => q.prova === pr
 export const doSimulado = (lista, prova, caderno) => lista.filter((q) => q.prova === prova && q.caderno === caderno).sort(ordem(prova));
 export const pontosDe = (q) => PROVAS[q.prova].pontos[q.dificuldade];
 
-// Treino: primeiro as que ele ainda não acertou; se já acertou todas, o tema inteiro de novo.
-export function idsDoTreino(questoes, certas) {
+// Treino em rodadas de 10: 5 fáceis, 3 médias e 2 difíceis das que ele ainda não acertou (com todas certas, do tema inteiro).
+// Em cada nível as nunca erradas vêm antes; se um nível não tem o bastante, os outros completam a rodada.
+export const RODADA = [5, 3, 2];
+export const POR_RODADA = 10;
+export function idsDoTreino(questoes, certas, erradas = {}) {
   const faltam = questoes.filter((q) => !certas[q.id]);
-  return (faltam.length ? faltam : questoes).map((q) => q.id);
+  const fila = [...(faltam.length ? faltam : questoes)].sort((a, b) => Number(!!erradas[a.id]) - Number(!!erradas[b.id]));
+  const nivel = (q) => DIFICULDADES.indexOf(q.dificuldade);
+  const rodada = DIFICULDADES.flatMap((d, i) => fila.filter((q) => q.dificuldade === d).slice(0, RODADA[i]));
+  rodada.push(...fila.filter((q) => !rodada.includes(q)).slice(0, POR_RODADA - rodada.length));
+  return rodada.sort((a, b) => nivel(a) - nivel(b)).map((q) => q.id);
 }
 export const quantasCertas = (questoes, certas) => questoes.filter((q) => certas[q.id]).length;
 

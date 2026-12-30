@@ -1,5 +1,7 @@
 // Contas independentes das questões de olimpíada: cada uma refaz o problema por outro caminho (quase sempre testando todos os
 // casos) e devolve o valor que a alternativa certa precisa ter. Texto = a alternativa inteira. As de conceito ficam em CONCEITO.
+import { CONCEITO_LOTES, CONTAS_LOTES } from './olimpiadas-lotes.mjs';
+
 const ate = (n, de = 1) => Array.from({ length: n - de + 1 }, (_, i) => i + de);
 const combinar = (...listas) => listas.reduce((l, x) => l.flatMap((a) => x.map((b) => [...a, b])), [[]]);
 const filas = (l) => (l.length ? l.flatMap((x, i) => filas([...l.slice(0, i), ...l.slice(i + 1)]).map((r) => [x, ...r])) : [[]]);
@@ -104,7 +106,7 @@ const CONTAS = {
 };
 // Sem conta: a resposta é um conceito, conferido pelo professor
 export const CONCEITO = ['olitef_q02', 'olitef_q06', 'olitef_q10', 'olitef_q14', 'olitef_q25', 'olitef_q28', 'olitef_q29', 'olitef_q32',
-  'olitef_q33', 'olitef_q34', 'olitef_q36', 'olitef_q37', 'olitef_q38', 'olitef_q47', 'olitef_q49', 'olitef_q50'];
+  'olitef_q33', 'olitef_q34', 'olitef_q36', 'olitef_q37', 'olitef_q38', 'olitef_q47', 'olitef_q49', 'olitef_q50', ...CONCEITO_LOTES];
 
 // "R$ 1.331,00" → 1331; "4,5 horas" → 4.5; sem número → null
 export function numeroDe(texto) {
@@ -114,7 +116,7 @@ export function numeroDe(texto) {
 
 export function conferirConta(q) {
   if (CONCEITO.includes(q.id)) return [];
-  const f = CONTAS[q.id];
+  const f = CONTAS[q.id] ?? CONTAS_LOTES[q.id];
   if (!f) return ['sem conta em ferramentas/calculo/olimpiadas.mjs (ou em CONCEITO)'];
   let valor;
   try { valor = f(q); } catch (e) { return [`a conta falhou: ${e.message}`]; }

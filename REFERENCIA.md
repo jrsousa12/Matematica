@@ -39,6 +39,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **30/12, treino das olimpíadas (prévia aprovada):** rodadas de 10; as 10 moedas continuam só ao completar o tema inteiro; simulados não mudam.
+
 - **Ícones "opção B" (29/12/2026):** manter os desenhos do professor na forma otimizada para o app, isto é, SVG no próprio código (sem imagem nem filtro) e contorno dos pequenos 20% mais grosso que o do arquivo dele. Não trocar pelo arquivo original.
 - **Linhas finas nos ícones (28/12/2026; linha B, fina e escura, e miniaturas também finas):** contorno de peça 40% mais fino, sinais de conta e eixos 20%, cor `--ic-contorno` de sempre. O desenho continua escrito com a grossura original; `afinar()` (`js/ui/traco-fino.js`) a troca por conta com `--traco-peca` e `--traco-sinal`: família nova de ícones passa por ela. Fora: cartas, figurinhas, selos, conquistas, troféus, brasão, astronauta. Prévia: https://claude.ai/artifact/TmdjHPiuSJj97jJFbSSXgF.
 - **Contorno fino (28/12/2026, tudo A; substitui os 3 px do contorno A de 19/12):** tudo o que se toca tem linha de 1,5 px azul-lilás e degrau de 3 px, em `css/linhas.css`, que carrega depois das telas; botão novo com classe própria entra lá. Escolhas em linha são botões separados. Fora: trilha, stories, desenhos, barra de baixo e topo. Alto contraste: 4 px. Prévia: https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t.
@@ -297,6 +299,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, app 3.9.0 (`teste`): treino das olimpíadas em rodadas de 10** (5 fáceis, 3 médias, 2 difíceis; erradas depois das novas; "Fazer mais 10") e lotes 1 e 2 da OLITEF no app (200 questões de olimpíada).
 - **30/12, sem versão nova: lote 2 da OLITEF (consumo) recebido**, 50 aceitas, em rascunho; prévia do treino em rodadas de 10 enviada.
 - **30/12, sem versão nova: lote 1 da OLITEF (orçamento) recebido**, 50 questões aceitas e conferidas, alguns motivos ajustados; em rascunho, fora do app.
 - **30/12, sem versão nova: 5 pedidos de 50 questões da OLITEF ao Gemini** e plano de cobertura (`materiais/plano-olitef-cobertura.md`), a pedido do professor. "100%" é sobre os assuntos registrados no projeto, não sobre o conteúdo oficial de 2027 (fica para janeiro).

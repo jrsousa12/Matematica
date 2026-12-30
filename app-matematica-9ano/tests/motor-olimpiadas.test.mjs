@@ -7,10 +7,12 @@ import { CADERNOS, PROVAS, SO_TREINO, corrigirSimulado, doSimulado, doTema, idsD
 const lista = JSON.parse(readFileSync(new URL('../js/data/2027/olimpiadas.json', import.meta.url), 'utf8'));
 const gabarito = (l) => Object.fromEntries(l.map((q) => [q.id, q.correta]));
 
-test('cada tema tem 10 questões (8 dos simulados e 2 só de treino), das fáceis para as difíceis', () => {
+test('cada tema tem 8 questões dos simulados e as de treino (2, ou 52 com o lote), das fáceis para as difíceis', () => {
+  const COM_LOTE = ['olitef:orcamento', 'olitef:consumo'];
   for (const p of Object.values(PROVAS)) for (const t of p.temas) {
     const l = doTema(lista, p.id, t.id);
-    assert.deepEqual([l.length, l.filter((q) => q.caderno === SO_TREINO).length], [10, 2], t.id);
+    const treino = COM_LOTE.includes(`${p.id}:${t.id}`) ? 52 : 2;
+    assert.deepEqual([l.length, l.filter((q) => q.caderno === SO_TREINO).length], [8 + treino, treino], t.id);
     const niveis = l.map((q) => ['facil', 'media', 'dificil'].indexOf(q.dificuldade));
     assert.deepEqual(niveis, [...niveis].sort());
   }
@@ -42,6 +44,20 @@ test('treino: só as que faltam acertar; com tudo certo, o tema inteiro', () => 
   assert.equal(quantasCertas(l, certas), 2);
   assert.deepEqual(idsDoTreino(l, certas), l.filter((_, i) => i !== 0 && i !== 3).map((q) => q.id));
   assert.equal(idsDoTreino(l, Object.fromEntries(l.map((q) => [q.id, true]))).length, 10);
+});
+
+test('treino: rodadas de 10, com 5 fáceis, 3 médias e 2 difíceis, e as erradas depois das novas', () => {
+  const l = doTema(lista, 'olitef', 'orcamento'), de = (ids) => ids.map((id) => l.find((q) => q.id === id));
+  const niveis = (ids) => ['facil', 'media', 'dificil'].map((d) => de(ids).filter((q) => q.dificuldade === d).length);
+  const primeira = idsDoTreino(l, {});
+  assert.deepEqual([l.length, niveis(primeira)], [60, [5, 3, 2]]);
+  assert.deepEqual(de(primeira).map((q) => q.dificuldade), [...Array(5).fill('facil'), ...Array(3).fill('media'), 'dificil', 'dificil']);
+  const depois = idsDoTreino(l, {}, Object.fromEntries(primeira.map((id) => [id, true])));
+  assert.ok(depois.length === 10 && !depois.some((id) => primeira.includes(id)), 'as erradas esperam as novas');
+  const semFaceis = Object.fromEntries(l.filter((q) => q.dificuldade === 'facil').map((q) => [q.id, true]));
+  assert.equal(idsDoTreino(l, semFaceis).length, 10, 'sem fáceis, as outras completam');
+  const quase = Object.fromEntries(l.slice(3).map((q) => [q.id, true]));
+  assert.equal(idsDoTreino(l, quase).length, 3);
 });
 
 test('relógio e duração em texto', () => {

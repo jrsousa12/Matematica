@@ -1,5 +1,5 @@
 // Olimpíadas (B2) no aparelho: config "olimpiadas" (sem tabela nova). Guarda a cada resposta: fechou o app, continua de onde parou.
-// { certas: { id: true }, temas: { 'obmep:contagem': true (moedas dadas) }, treinos: { 'obmep:contagem': { ids, respostas, fim } },
+// { certas: { id: true }, erradas: { id: true } (voltam depois das novas), temas: { 'obmep:contagem': true (moedas dadas) }, treinos: { 'obmep:contagem': { ids, respostas, fim } },
 //   simulados: { 'obmep:1': { aberto: { respostas, usado, atual } | null, ultimo: { ...resultado, respostas, dia, usado }, melhor } } }
 // Regras em motor/olimpiadas.js. Fica só neste celular: não vai na exportação nem na nuvem.
 import { db } from './schema.js';
@@ -9,7 +9,7 @@ import { MOEDAS_SIMULADO, MOEDAS_TEMA, corrigirSimulado, doSimulado, doTema, ids
 import { hoje } from '../util/datas.js';
 
 const CHAVE = 'olimpiadas';
-const ler = async () => ({ certas: {}, temas: {}, treinos: {}, simulados: {}, ...(await repo.obterConfig(CHAVE)) });
+const ler = async () => ({ certas: {}, erradas: {}, temas: {}, treinos: {}, simulados: {}, ...(await repo.obterConfig(CHAVE)) });
 export const obterOlimpiadas = async () => ({ questoes: await carregarOlimpiadas(), estado: await ler() });
 
 // Uma transação por mudança: dois toques seguidos não se apagam. tarefa(estado) muda o estado e devolve { moedas?, ... }.
@@ -25,7 +25,7 @@ export async function abrirTreino(prova, tema) {
   const questoes = doTema(await carregarOlimpiadas(), prova, tema), chave = `${prova}:${tema}`;
   return mudar((e) => {
     const t = e.treinos[chave];
-    if (!t || t.fim) e.treinos[chave] = { ids: idsDoTreino(questoes, e.certas), respostas: [], fim: null };
+    if (!t || t.fim) e.treinos[chave] = { ids: idsDoTreino(questoes, e.certas, e.erradas), respostas: [], fim: null };
     return e.treinos[chave];
   });
 }
@@ -36,6 +36,7 @@ export async function responderTreino(q, letra) {
     const t = e.treinos[chave], certa = letra === q.correta;
     t.respostas.push({ id: q.id, letra, certa });
     if (certa) e.certas[q.id] = true;
+    else e.erradas[q.id] = true;
     if (t.respostas.length < t.ids.length) return { treino: t, certa };
     const completo = quantasCertas(questoes, e.certas) === questoes.length, moedas = completo && !e.temas[chave] ? MOEDAS_TEMA : 0;
     if (moedas) e.temas[chave] = true;
