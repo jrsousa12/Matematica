@@ -1,6 +1,6 @@
 # Plano: operações básicas, OBMEP e OLITEF (pedido do professor, 30/12/2026)
 
-**Situação: PROPOSTA, esperando as decisões do professor.** Nada programado.
+**Situação: plano aprovado em 30/12/2026, tudo A. A1 (prévia) feita: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s (cópia em `materiais/pranchas-contas/`); espera as 3 decisões da prévia.** Nada programado no app.
 
 **Pedido:** os alunos têm bastante dificuldade em operações básicas e isso merece um olhar especial; e treino para a OBMEP e a OLITEF.
 
@@ -42,18 +42,26 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 
 | Nº | Pergunta | Opções | Recomendada | Decisão |
 | :-: | :--- | :--- | :-: | :-: |
-| 1 | Quem faz o treino de contas | A todos, cada um no seu degrau; B só quem o professor indicar | A | |
-| 2 | Onde aparece | A nas missões do dia e em Praticar; B só em Praticar | A | |
-| 3 | Limite de tempo nas contas | A sem relógio (velocidade fica no relâmpago); B com relógio | A | |
-| 4 | Questões das olimpíadas | A próprias, no estilo da prova, com o Gemini e revisão do professor; B oficiais, só com autorização | A | |
-| 5 | Quantidade para começar | A 40 de cada (8 por tema); B 20 de cada | A | |
-| 6 | Ordem | A contas, OBMEP, OLITEF; B outra | A | |
+| 1 | Quem faz o treino de contas | A todos, cada um no seu degrau; B só quem o professor indicar | A | **A** |
+| 2 | Onde aparece | A nas missões do dia e em Praticar; B só em Praticar | A | **A** |
+| 3 | Limite de tempo nas contas | A sem relógio (velocidade fica no relâmpago); B com relógio | A | **A** |
+| 4 | Questões das olimpíadas | A próprias, no estilo da prova, com o Gemini e revisão do professor; B oficiais, só com autorização | A | **A** |
+| 5 | Quantidade para começar | A 40 de cada (8 por tema); B 20 de cada | A | **A** |
+| 6 | Ordem | A contas, OBMEP, OLITEF; B outra | A | **A** |
+
+## Decisões da prévia (A1)
+
+| Nº | Pergunta | Opções | Recomendada | Decisão |
+| :-: | :--- | :--- | :-: | :-: |
+| 1 | Caminho dos degraus | A estrelas no céu; B lista | A | |
+| 2 | Como a conta aparece | A em pé, como no caderno (somar, subtrair e multiplicar números maiores); B sempre deitada | A | |
+| 3 | Lugar nas missões do dia | A sempre uma das 3; B quarta missão, fora do baú grande | A | |
 
 ## Etapas (depois das decisões; uma por conversa)
 
 | Parte | O que entra | Prazo | Modelo |
 | :-: | :--- | :--- | :-: |
-| A1 | Prévia das telas do treino de contas | janeiro | Opus |
+| A1 (prévia feita em 30/12, a aprovar) | Prévia das telas do treino de contas ("Contas do dia") | janeiro | Opus |
 | A2 | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
 | A3 | Telas no app e missão do dia | janeiro | Sonnet |
 | A4 | Degraus no painel (exportação e nuvem) | antes da turma | Opus |

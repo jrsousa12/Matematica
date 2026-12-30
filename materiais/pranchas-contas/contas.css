@@ -1,0 +1,52 @@
+/* Peças novas do treino de contas (o resto vem do app). */
+#conteudo { padding-bottom: 96px; }
+.sem-barra #conteudo { padding-bottom: 24px; }
+.mascote svg { width: 100%; height: auto; display: block; }
+.ct-fala { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: center; }
+.ct-fala p { margin: 0; }
+.ct-heroi { width: 150px; margin: 8px auto 0; }
+.ct-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ct-lista li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: center; }
+.ct-lista b { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--cor-primaria-suave); color: var(--cor-primaria); font-family: var(--fonte-titulo); }
+/* a conta */
+.ct-conta { display: grid; place-items: center; min-height: 150px; font-family: var(--fonte-titulo); font-weight: 700; font-size: 44px; line-height: 1.1; text-align: center; }
+.ct-conta .frac { font-size: .82em; }
+.pe { display: inline-grid; grid-auto-rows: auto; justify-content: end; font-family: var(--fonte-titulo); font-weight: 700; font-size: 44px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.pe span { text-align: center; }
+.pe .risco { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: currentColor; margin: 4px 0; }
+.pe .vai { font-size: .46em; color: var(--cor-erro); align-self: end; }
+.pe .corta { text-decoration: line-through; text-decoration-thickness: 2px; opacity: .55; }
+.pe .res { color: var(--cor-sucesso); }
+.ct-exp { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; background: var(--cor-superficie); border-radius: 14px; padding: 12px 14px; margin-top: 10px; }
+.ct-exp .pe { font-size: 30px; }
+.ct-exp ol, .ct-exp-so ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: 15px; }
+.ct-exp-so { background: var(--cor-superficie); border-radius: 14px; padding: 12px 14px; margin-top: 10px; }
+.card--questao { padding-top: 8px; }
+.ct-pular { width: 100%; margin-top: 8px; }
+/* o caminho: A estrelas */
+.ct-ceu { position: relative; height: 940px; }
+.ct-ceu > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ct-no { position: absolute; display: flex; align-items: center; gap: 10px; transform: translateY(-50%); color: #fff; max-width: calc(40% + 35px); }
+.ct-no.esq { flex-direction: row-reverse; text-align: right; }
+.ct-no i { flex: none; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; font: 800 23px var(--fonte-titulo); background: #232a63; color: #c9d2ff; border: 1.5px solid #6a74ad; }
+.ct-no small { display: block; color: #c9d2ff; font-size: 13px; }
+.ct-no b { font-family: var(--fonte-titulo); font-size: 17px; line-height: 1.15; }
+.ct-no.ok i { background: var(--cor-ouro); color: #2a1a00; border-color: #0a0e33; }
+.ct-no.agora i { width: 70px; height: 70px; font-size: 29px; background: #5ef0ff; color: #0a0e33; box-shadow: 0 0 0 7px #5ef0ff33; }
+/* o caminho: B lista */
+.ct-linhas { display: grid; gap: 8px; }
+.ct-linha { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 14px; }
+.ct-linha i { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; font: 800 20px var(--fonte-titulo); background: var(--cor-superficie-2); color: var(--cor-texto-suave); }
+.ct-linha.ok i { background: var(--cor-ouro); color: #2a1a00; }
+.ct-linha.agora { outline: 3px solid #5ef0ff; }
+.ct-linha.agora i { background: #5ef0ff; color: #0a0e33; }
+.ct-linha b { font-family: var(--fonte-titulo); font-size: 17px; line-height: 1.2; display: block; }
+.ct-fixo { position: sticky; bottom: 78px; z-index: 6; }
+.ct-dias { display: flex; gap: 10px; justify-content: center; }
+.ct-dias span { display: grid; place-items: center; gap: 2px; width: 104px; padding: 10px 6px; border-radius: 16px; background: var(--cor-superficie-2); font-size: 14px; color: var(--cor-texto-suave); }
+.ct-dias b { font: 800 26px var(--fonte-titulo); }
+.ct-dias .ok { background: var(--cor-sucesso-suave); color: var(--cor-sucesso); }
+.ct-placar { font: 800 58px/1 var(--fonte-titulo); text-align: center; margin: 0; }
+.ct-centro { text-align: center; }
+.ct-refaz { display: flex; flex-wrap: wrap; gap: 8px; }
+.ct-refaz span { padding: 6px 12px; border-radius: 10px; background: var(--cor-superficie-2); font: 700 18px var(--fonte-titulo); }
