@@ -299,6 +299,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, sem versão nova: lotes 3, 4 e 5 da OLITEF** (150 questões) recebidos; contas independentes em `calculo/olimpiadas-lotes-345.mjs`; alternativas certas longas demais e explicações de erro corrigidas; em rascunho.
 - **30/12, app 3.9.1 e painel 1.24.4 (`teste`):** 3 figuras aprovadas (as 59 habilidades com metade de apoio visual), correção do molde do sólido (altura cortada) e 11 pedidos de tipos novos refeitos com 50 questões.
 - **30/12, sem versão nova: rascunhos de 3 figuras (9N1.4_q067, 9N2.2_q006, 9M2.4_q006)** para aprovar.
 - **30/12, sem versão nova: ferramenta `receber-olimpiada.mjs`** (recebe, confere e aprova os lotes da OLITEF), com teste.

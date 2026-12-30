@@ -1,0 +1,2382 @@
+[
+ {
+  "id": "olitef_q201",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Lucas guarda R$ 80,00 por mês para comprar um tênis novo. Sem contar rendimento, quanto ele terá guardado após 9 meses?",
+  "alternativas": [
+   "R$ 720,00",
+   "R$ 640,00",
+   "R$ 800,00",
+   "R$ 960,00",
+   "R$ 88,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Multiplicou por 8 meses em vez de 9.",
+   "C": "Multiplicou por 10 meses em vez de 9.",
+   "D": "Multiplicou por 12 meses (um ano) em vez de 9.",
+   "E": "Somou 80 + 8 em vez de multiplicar."
+  },
+  "explicacao_acerto": "Certo! R$ 80,00 × 9 meses somam R$ 720,00.",
+  "explicacao_erro": "Multiplique o valor mensal pela quantidade de meses.",
+  "resolucao": [
+   {
+    "texto": "Multiplique o depósito mensal por 9 meses.",
+    "conta": "80 × 9 = 720"
+   },
+   {
+    "texto": "Lucas terá guardado R$ 720,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q202",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra quanto Beatriz guardou nos quatro primeiros meses do ano. Qual foi o total poupado nesse período?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Depósitos (R$)",
+    "cabecalho": [
+     "Mês",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Jan",
+      "120"
+     ],
+     [
+      "Fev",
+      "150"
+     ],
+     [
+      "Mar",
+      "100"
+     ],
+     [
+      "Abr",
+      "180"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 450,00",
+   "R$ 550,00",
+   "R$ 370,00",
+   "R$ 600,00",
+   "R$ 500,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Esqueceu o depósito de março (R$ 100,00).",
+   "C": "Esqueceu o depósito de abril (R$ 180,00).",
+   "D": "Somou R$ 50,00 a mais na conta.",
+   "E": "Errou a soma das dezenas em R$ 50,00."
+  },
+  "explicacao_acerto": "Exato! A soma dos quatro depósitos é R$ 550,00.",
+  "explicacao_erro": "Some os quatro valores da coluna Valor na tabela.",
+  "resolucao": [
+   {
+    "texto": "Some janeiro e fevereiro.",
+    "conta": "120 + 150 = 270"
+   },
+   {
+    "texto": "Some março e abril.",
+    "conta": "100 + 180 = 280"
+   },
+   {
+    "texto": "Some as duas metades.",
+    "conta": "270 + 280 = 550"
+   },
+   {
+    "texto": "O total poupado foi de R$ 550,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q203",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Na educação financeira, o que significa a regra de 'pagar a si mesmo primeiro'?",
+  "alternativas": [
+   "Gastar todo o salário em lazer antes de pagar o aluguel.",
+   "Esperar sobrar dinheiro no último dia do mês para poupar.",
+   "Separar o valor que vai poupar logo que recebe o dinheiro, antes dos gastos do dia a dia.",
+   "Pedir empréstimo todo mês para guardar numa conta.",
+   "Comprar primeiro os itens mais caros da vitrine."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Lazer não vem antes de despesas essenciais nem da poupança.",
+   "B": "Esperar o fim do mês costuma fazer não sobrar nada.",
+   "D": "Guardar dinheiro emprestado gera juros e prejuízo.",
+   "E": "Isso incentiva consumo por impulso, não poupança."
+  },
+  "explicacao_acerto": "Isso! Separar a poupança logo no recebimento garante constância no hábito de guardar.",
+  "explicacao_erro": "Pense na ordem ideal: primeiro separar a poupança, depois gastar o restante.",
+  "resolucao": [
+   {
+    "texto": "Pagar a si mesmo primeiro é tratar a poupança como prioridade."
+   },
+   {
+    "texto": "Ao receber a renda, separa-se o valor planejado antes das compras variáveis."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q204",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a porcentagem da renda mensal que quatro amigos conseguem guardar. Se Carlos ganha R$ 2.500,00 por mês, quanto ele junta em 10 meses (sem contar rendimento)?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Renda guardada (%)",
+    "categorias": [
+     "Ana",
+     "Carlos",
+     "Duda",
+     "Léo"
+    ],
+    "series": [
+     {
+      "nome": "%",
+      "valores": [
+       10,
+       12,
+       15,
+       20
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 300,00",
+   "R$ 2.500,00",
+   "R$ 3.600,00",
+   "R$ 3.000,00",
+   "R$ 1.200,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou apenas 1 mês guardado (12% de 2.500).",
+   "B": "Usou a taxa da Ana (10%) em vez da do Carlos (12%).",
+   "C": "Multiplicou por 12 meses (um ano) em vez de 10 meses.",
+   "E": "Apenas multiplicou 12 por 100."
+  },
+  "explicacao_acerto": "Certo! Carlos guarda R$ 300,00 por mês; em 10 meses acumula R$ 3.000,00.",
+  "explicacao_erro": "Leia a porcentagem de Carlos no gráfico, calcule sobre R$ 2.500,00 e multiplique por 10.",
+  "resolucao": [
+   {
+    "texto": "No gráfico, Carlos guarda 12% da renda."
+   },
+   {
+    "texto": "Valor mensal poupado.",
+    "conta": "12/100 × 2.500 = 300"
+   },
+   {
+    "texto": "Total em 10 meses.",
+    "conta": "300 × 10 = 3.000"
+   },
+   {
+    "texto": "Carlos junta R$ 3.000,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q205",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma pessoa ganha R$ 2.000,00 e guarda 15% todo mês. Após 6 meses, ela recebeu um bônus de R$ 500,00 e guardou 60% dele junto com o que já tinha. Sem contar juros, quanto ela tem no total?",
+  "alternativas": [
+   "R$ 1.800,00",
+   "R$ 2.300,00",
+   "R$ 2.000,00",
+   "R$ 1.980,00",
+   "R$ 2.100,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou os 6 meses (1.800), mas esqueceu a parte guardada do bônus.",
+   "B": "Somou o bônus inteiro (R$ 500,00) em vez de 60% dele.",
+   "C": "Somou 40% do bônus (R$ 200,00) em vez de 60% (R$ 300,00).",
+   "D": "Errou o cálculo mensal (fez R$ 280,00 em vez de R$ 300,00)."
+  },
+  "explicacao_acerto": "Excelente! Em 6 meses ela junta R$ 1.800,00 e com R$ 300,00 do bônus soma R$ 2.100,00.",
+  "explicacao_erro": "Calcule 15% de 2.000 × 6 e some 60% de R$ 500,00.",
+  "resolucao": [
+   {
+    "texto": "Valor mensal guardado (15% de 2.000).",
+    "conta": "15/100 × 2.000 = 300"
+   },
+   {
+    "texto": "Total em 6 meses.",
+    "conta": "300 × 6 = 1.800"
+   },
+   {
+    "texto": "Parte guardada do bônus (60% de 500).",
+    "conta": "60/100 × 500 = 300"
+   },
+   {
+    "texto": "Total acumulado.",
+    "conta": "1.800 + 300 = 2.100"
+   },
+   {
+    "texto": "Ela tem R$ 2.100,00 no total."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q206",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Duas amigas aplicam o mesmo valor à mesma taxa de juros compostos. A primeira começa com 15 anos e a segunda começa com 25 anos. Quando ambas completarem 35 anos, quem terá mais dinheiro?",
+  "alternativas": [
+   "Ambas terão o mesmo valor.",
+   "A segunda, porque começou mais velha.",
+   "A primeira, porque o dinheiro rendeu juros sobre juros por mais 10 anos.",
+   "Depende do mês de aniversário.",
+   "Nenhuma terá rendimento."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Dez anos a mais de juros compostos fazem grande diferença.",
+   "B": "Começar mais tarde reduz o tempo de ação dos juros compostos.",
+   "D": "O fator decisivo é o prazo de 20 anos contra 10 anos.",
+   "E": "Com taxa positiva, ambas têm rendimento, mas a primeira ganha muito mais."
+  },
+  "explicacao_acerto": "Certo! Nos juros compostos, o tempo é o principal aliado.",
+  "explicacao_erro": "Compare o tempo que o dinheiro de cada uma ficou rendendo.",
+  "resolucao": [
+   {
+    "texto": "A primeira deixou o dinheiro rendendo por 20 anos (35 − 15)."
+   },
+   {
+    "texto": "A segunda deixou por 10 anos (35 − 25). Mais tempo significa mais juros compostos."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q207",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra quanto dinheiro Mateus e Sofia depositaram por mês (sem rendimento) ao longo de um ano. Quanto Mateus juntou a mais que Sofia até dezembro?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Plano no ano",
+    "cabecalho": [
+     "Pessoa",
+     "Mensal",
+     "Meses"
+    ],
+    "linhas": [
+     [
+      "Mateus",
+      "R$ 100",
+      "12"
+     ],
+     [
+      "Sofia",
+      "R$ 200",
+      "4"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.200,00",
+   "R$ 800,00",
+   "R$ 200,00",
+   "R$ 400,00",
+   "R$ 600,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Informou o total de Mateus (1.200), sem descontar o de Sofia.",
+   "B": "Informou o total de Sofia (800).",
+   "C": "Errou a diferença entre 1.200 e 800.",
+   "E": "Dividiu o total de Mateus por 2."
+  },
+  "explicacao_acerto": "Exato! Mateus guardou R$ 1.200,00 e Sofia guardou R$ 800,00: vantagem de R$ 400,00.",
+  "explicacao_erro": "Multiplique o valor mensal pelo número de meses de cada um e subtraia.",
+  "resolucao": [
+   {
+    "texto": "Total de Mateus.",
+    "conta": "100 × 12 = 1.200"
+   },
+   {
+    "texto": "Total de Sofia.",
+    "conta": "200 × 4 = 800"
+   },
+   {
+    "texto": "Diferença a favor de Mateus.",
+    "conta": "1.200 − 800 = 400"
+   },
+   {
+    "texto": "Mateus juntou R$ 400,00 a mais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q208",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um jovem investiu R$ 1.000,00 hoje a juros compostos de 10% ao ano por 2 anos. Seu amigo esperou 1 ano e investiu R$ 1.100,00 na mesma taxa por apenas 1 ano. Quem terá mais ao final do 2º ano?",
+  "alternativas": [
+   "O primeiro, com R$ 1.210,00 contra R$ 1.200,00.",
+   "O segundo, com R$ 1.220,00 contra R$ 1.210,00.",
+   "O primeiro, com R$ 1.331,00 contra R$ 1.210,00.",
+   "O segundo, com R$ 1.300,00 contra R$ 1.210,00.",
+   "Os dois terão exatamente R$ 1.210,00."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "1.100 × 1,1 dá 1.210, não 1.200.",
+   "B": "1.100 × 1,1 dá 1.210, não 1.220.",
+   "C": "1.331 seria para 3 anos, não 2 anos.",
+   "D": "1.100 + 10% é 1.210, não 1.300."
+  },
+  "explicacao_acerto": "Muito bem! Por ter esperado 1 ano, o amigo precisou colocar R$ 100,00 a mais do próprio bolso para chegar ao mesmo resultado.",
+  "explicacao_erro": "Calcule 1.000 × 1,1 × 1,1 e compare com 1.100 × 1,1.",
+  "resolucao": [
+   {
+    "texto": "Primeiro jovem após 2 anos.",
+    "conta": "1.000 × 1,1 × 1,1 = 1.210"
+   },
+   {
+    "texto": "Segundo jovem após 1 ano.",
+    "conta": "1.100 × 1,1 = 1.210"
+   },
+   {
+    "texto": "Os dois terminam com R$ 1.210,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q209",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico compara o saldo acumulado de Pedro (que começou no Ano 0 com R$ 1.000,00 a 10% ao ano) e de Tiago (que começou no Ano 1 com R$ 1.000,00 na mesma taxa). Qual é a diferença de saldo no Ano 3?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Saldo no Ano 3 (R$)",
+    "categorias": [
+     "Pedro",
+     "Tiago"
+    ],
+    "series": [
+     {
+      "nome": "Valor",
+      "valores": [
+       1331,
+       1210
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 121,00",
+   "R$ 100,00",
+   "R$ 110,00",
+   "R$ 133,10",
+   "R$ 210,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Desprezou os juros compostos do período.",
+   "C": "Calculou a diferença do Ano 2 (1.210 − 1.100), não do Ano 3.",
+   "D": "Informou 10% de 1.331 em vez da diferença entre Pedro e Tiago.",
+   "E": "Calculou apenas os juros de Tiago (1.210 − 1.000)."
+  },
+  "explicacao_acerto": "Certo! Apenas um ano a mais de juros rendeu R$ 121,00 extras para Pedro.",
+  "explicacao_erro": "Subtraia o saldo de Tiago do saldo de Pedro no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Subtraia os dois saldos do Ano 3.",
+    "conta": "1.331 − 1.210 = 121"
+   },
+   {
+    "texto": "A diferença de saldo é de R$ 121,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q210",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Júlia começa a poupar R$ 200,00 por mês durante 6 meses e depois para de depositar, deixando o dinheiro parado rendendo apenas os mesmos juros. Bruno não guarda nada nos primeiros 6 meses, mas depois guarda R$ 250,00 por mês por 4 meses. Desconsiderando rendimento, quem colocou mais dinheiro próprio?",
+  "alternativas": [
+   "Bruno, com R$ 1.200,00 contra R$ 1.000,00.",
+   "Júlia, com R$ 1.200,00 contra R$ 1.000,00.",
+   "Ambos colocaram R$ 1.200,00.",
+   "Bruno, com R$ 1.000,00 contra R$ 900,00.",
+   "Júlia, com R$ 1.500,00 contra R$ 1.000,00."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Inverteu os valores entre Júlia e Bruno.",
+   "C": "Bruno colocou R$ 1.000,00 (4 × 250), não R$ 1.200,00.",
+   "D": "Júlia colocou R$ 1.200,00 (6 × 200), não R$ 900,00.",
+   "E": "Júlia depositou 6 meses de R$ 200,00, não R$ 250,00."
+  },
+  "explicacao_acerto": "Excelente! Júlia depositou R$ 1.200,00 (e ainda teria mais tempo de juros) contra R$ 1.000,00 de Bruno.",
+  "explicacao_erro": "Calcule 6 × 200 para Júlia e 4 × 250 para Bruno.",
+  "resolucao": [
+   {
+    "texto": "Total depositado por Júlia.",
+    "conta": "6 × 200 = 1.200"
+   },
+   {
+    "texto": "Total depositado por Bruno.",
+    "conta": "4 × 250 = 1.000"
+   },
+   {
+    "texto": "Júlia colocou mais dinheiro (R$ 1.200,00 contra R$ 1.000,00)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q211",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual é a característica mais importante do lugar onde se deve guardar a reserva de emergência?",
+  "alternativas": [
+   "Ter alto risco para tentar dobrar o valor em um mês.",
+   "Bloquear o dinheiro por pelo menos 5 anos.",
+   "Ficar guardado em moedas dentro de um cofrinho que perde valor para a inflação.",
+   "Ser indicado por um influenciador prometendo lucro garantido.",
+   "Ter alta liquidez (poder sacar rápido quando precisar) e baixo risco."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Alto risco pode fazer a pessoa perder dinheiro justo quando precisa usar.",
+   "B": "Dinheiro bloqueado não serve para imprevistos urgentes.",
+   "C": "Dinheiro parado em casa não rende e pode ser perdido ou roubado.",
+   "D": "Promessa de lucro garantido é sinal de golpe."
+  },
+  "explicacao_acerto": "Certo! Reserva de emergência pede segurança e resgate rápido (liquidez diária).",
+  "explicacao_erro": "Lembre-se de que imprevistos acontecem sem avisar, exigindo segurança e saque imediato.",
+  "resolucao": [
+   {
+    "texto": "A reserva de emergência precisa estar disponível a qualquer hora."
+   },
+   {
+    "texto": "Por isso, deve ficar em opções de baixo risco e alta liquidez."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q212",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os gastos essenciais mensais de uma casa. Se a família quer montar uma reserva equivalente a 6 meses desses gastos, qual é a meta?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Essenciais (R$/mês)",
+    "cabecalho": [
+     "Item",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Moradia e contas",
+      "1.200"
+     ],
+     [
+      "Alimentação",
+      "800"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 12.000,00",
+   "R$ 2.000,00",
+   "R$ 6.000,00",
+   "R$ 10.000,00",
+   "R$ 24.000,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Informou apenas 1 mês de gastos essenciais (1.200 + 800).",
+   "C": "Calculou apenas 3 meses em vez de 6 meses.",
+   "D": "Calculou 5 meses em vez de 6 meses.",
+   "E": "Calculou 12 meses (um ano) em vez de 6 meses."
+  },
+  "explicacao_acerto": "Exato! São R$ 2.000,00 × 6 meses = R$ 12.000,00 de reserva.",
+  "explicacao_erro": "Some os gastos essenciais mensais e multiplique por 6.",
+  "resolucao": [
+   {
+    "texto": "Total mensal essencial.",
+    "conta": "1.200 + 800 = 2.000"
+   },
+   {
+    "texto": "Multiplique por 6 meses.",
+    "conta": "2.000 × 6 = 12.000"
+   },
+   {
+    "texto": "A meta da reserva é R$ 12.000,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q213",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um trabalhador tem custo mensal essencial de R$ 1.500,00 e já acumulou R$ 4.500,00 na reserva de emergência. Por quantos meses essa reserva cobre os gastos essenciais dele?",
+  "alternativas": [
+   "2 meses",
+   "3 meses",
+   "4 meses",
+   "5 meses",
+   "6 meses"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "2 meses cobrem apenas R$ 3.000,00.",
+   "C": "4 meses precisariam de R$ 6.000,00.",
+   "D": "5 meses precisariam de R$ 7.500,00.",
+   "E": "6 meses precisariam de R$ 9.000,00."
+  },
+  "explicacao_acerto": "Isso! R$ 4.500,00 divididos por R$ 1.500,00 cobrem exatamente 3 meses.",
+  "explicacao_erro": "Divida o valor acumulado na reserva pelo custo mensal.",
+  "resolucao": [
+   {
+    "texto": "Divida a reserva pelo gasto mensal.",
+    "conta": "4.500 ÷ 1.500 = 3"
+   },
+   {
+    "texto": "A reserva cobre 3 meses de gastos essenciais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q214",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a reserva de emergência que uma família já juntou. Se o gasto essencial deles é de R$ 2.500,00 por mês e a meta é de 6 meses, quanto ainda falta juntar em março?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Reserva acumulada (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Saldo",
+      "valores": [
+       7000,
+       8500,
+       10000
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 15.000,00",
+   "R$ 8.000,00",
+   "R$ 5.000,00",
+   "R$ 6.500,00",
+   "R$ 2.500,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Informou a meta total (6 × 2.500), não o que falta.",
+   "B": "Calculou quanto faltava em janeiro (15.000 − 7.000).",
+   "D": "Calculou quanto faltava em fevereiro (15.000 − 8.500).",
+   "E": "Informou apenas 1 mês de gasto essencial."
+  },
+  "explicacao_acerto": "Certo! A meta é R$ 15.000,00 e em março já têm R$ 10.000,00, faltando R$ 5.000,00.",
+  "explicacao_erro": "Multiplique 2.500 por 6 e subtraia o saldo de março no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Meta de 6 meses de reserva.",
+    "conta": "2.500 × 6 = 15.000"
+   },
+   {
+    "texto": "Subtraia o saldo de março (10.000).",
+    "conta": "15.000 − 10.000 = 5.000"
+   },
+   {
+    "texto": "Ainda falta juntar R$ 5.000,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q215",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma pessoa tem gasto essencial de R$ 2.000,00 e já montou uma reserva de R$ 12.000,00. Um imprevisto exigiu retirar R$ 3.600,00. Se ela repuser R$ 600,00 por mês, em quantos meses volta à meta de 6 meses?",
+  "alternativas": [
+   "5 meses",
+   "4 meses",
+   "3 meses",
+   "6 meses",
+   "8 meses"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "5 × 600 = R$ 3.000,00, faltando ainda R$ 600,00.",
+   "B": "4 × 600 = R$ 2.400,00.",
+   "C": "3 × 600 = R$ 1.800,00.",
+   "E": "Exagerou o prazo em 2 meses."
+  },
+  "explicacao_acerto": "Ótimo! Basta dividir a retirada de R$ 3.600,00 pela reposição mensal de R$ 600,00: 6 meses.",
+  "explicacao_erro": "Como ela já estava na meta de R$ 12.000,00, divida o valor retirado (3.600) por 600.",
+  "resolucao": [
+   {
+    "texto": "A meta de 6 meses é R$ 12.000,00, que ela já havia atingido."
+   },
+   {
+    "texto": "Para repor a retirada de R$ 3.600,00.",
+    "conta": "3.600 ÷ 600 = 6"
+   },
+   {
+    "texto": "Em 6 meses ela volta à meta."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q216",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Você juntou dinheiro para pagar a viagem escolar que acontecerá daqui a 4 meses. Qual característica de investimento é mais adequada para guardar esse dinheiro até lá?",
+  "alternativas": [
+   "Ações de empresas recém-abertas (alta oscilação).",
+   "Renda fixa segura com resgate até o prazo da viagem.",
+   "Aplicação que só pode ser resgatada daqui a 10 anos.",
+   "Criptomoedas que variam muito todo dia.",
+   "Deixar num cofre com taxa mensal para guardar."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Ações podem cair justamente perto da data da viagem.",
+   "C": "O dinheiro ficaria preso muito além dos 4 meses.",
+   "D": "Alta volatilidade não combina com metas de curtíssimo prazo.",
+   "E": "Pagar taxa para guardar sem render faz perder dinheiro."
+  },
+  "explicacao_acerto": "Certo! Metas de curto prazo pedem segurança e liquidez compatível com a data.",
+  "explicacao_erro": "Combine prazo curto (4 meses) com baixo risco e disponibilidade.",
+  "resolucao": [
+   {
+    "texto": "Em 4 meses não há tempo para se recuperar de quedas da renda variável."
+   },
+   {
+    "texto": "A melhor escolha é renda fixa segura com resgate até a data da viagem."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q217",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra três objetivos financeiros de Rafael. Qual é o valor total das três metas somadas?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Metas de Rafael (R$)",
+    "cabecalho": [
+     "Objetivo",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Curso",
+      "900"
+     ],
+     [
+      "Viagem",
+      "2.100"
+     ],
+     [
+      "Notebook",
+      "3.000"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 3.000,00",
+   "R$ 5.100,00",
+   "R$ 6.000,00",
+   "R$ 5.000,00",
+   "R$ 6.900,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou apenas Curso e Viagem (900 + 2.100).",
+   "B": "Somou apenas Viagem e Notebook (2.100 + 3.000).",
+   "D": "Errou a soma de 900 com 2.100 (achou 2.000).",
+   "E": "Somou R$ 900,00 duas vezes."
+  },
+  "explicacao_acerto": "Exato! 900 + 2.100 + 3.000 = R$ 6.000,00.",
+  "explicacao_erro": "Some os três valores da coluna Valor.",
+  "resolucao": [
+   {
+    "texto": "Some Curso e Viagem.",
+    "conta": "900 + 2.100 = 3.000"
+   },
+   {
+    "texto": "Some com o Notebook.",
+    "conta": "3.000 + 3.000 = 6.000"
+   },
+   {
+    "texto": "O total das metas é R$ 6.000,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q218",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Clara tem uma meta de R$ 4.800,00 para daqui a 2 anos (24 meses). Ela já tem R$ 1.200,00 guardados. Sem considerar juros, quanto precisa poupar por mês para atingir a meta?",
+  "alternativas": [
+   "R$ 200,00",
+   "R$ 100,00",
+   "R$ 300,00",
+   "R$ 150,00",
+   "R$ 120,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Dividiu R$ 4.800,00 por 24 sem descontar os R$ 1.200,00 iniciais.",
+   "B": "Errou a divisão de 3.600 por 24.",
+   "C": "Dividiu R$ 3.600,00 por 12 meses (1 ano) em vez de 24 meses.",
+   "E": "Dividiu por 30 meses em vez de 24."
+  },
+  "explicacao_acerto": "Isso! Faltam R$ 3.600,00; divididos por 24 meses dão R$ 150,00 por mês.",
+  "explicacao_erro": "Subtraia o que já tem da meta e divida o restante por 24 meses.",
+  "resolucao": [
+   {
+    "texto": "Quanto ainda falta para a meta.",
+    "conta": "4.800 − 1.200 = 3.600"
+   },
+   {
+    "texto": "Divida pelos 24 meses.",
+    "conta": "3.600 ÷ 24 = 150"
+   },
+   {
+    "texto": "Clara precisa poupar R$ 150,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q219",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico compara quanto por cento de cada meta já foi concluído por Gabriela. Sabendo que a meta da Viagem é de R$ 2.000,00, quantos reais ainda faltam para concluí-la?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Concluído (%)",
+    "categorias": [
+     "Livro",
+     "Viagem",
+     "Celular"
+    ],
+    "series": [
+     {
+      "nome": "%",
+      "valores": [
+       80,
+       65,
+       40
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 1.300,00",
+   "R$ 650,00",
+   "R$ 350,00",
+   "R$ 800,00",
+   "R$ 700,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou os 65% já concluídos (1.300), não o que falta.",
+   "B": "Confundiu 65% com R$ 650,00.",
+   "C": "Calculou 35% de R$ 1.000,00 em vez de R$ 2.000,00.",
+   "D": "Usou a barra de Celular ou errou 100 − 65."
+  },
+  "explicacao_acerto": "Correto! Faltam 35% de R$ 2.000,00, o que equivale a R$ 700,00.",
+  "explicacao_erro": "Veja quanto falta para 100% na barra Viagem e calcule sobre R$ 2.000,00.",
+  "resolucao": [
+   {
+    "texto": "Porcentagem que ainda falta.",
+    "conta": "100 − 65 = 35"
+   },
+   {
+    "texto": "Calcule 35% de R$ 2.000,00.",
+    "conta": "35/100 × 2.000 = 700"
+   },
+   {
+    "texto": "Ainda faltam R$ 700,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q220",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aluno quer juntar R$ 1.200,00 para uma viagem em 12 meses, guardando R$ 100,00 por mês (sem juros). Se nos 4 primeiros meses ele só conseguiu guardar R$ 60,00 por mês, quanto precisará guardar por mês nos 8 meses restantes para ainda atingir a meta?",
+  "alternativas": [
+   "R$ 120,00",
+   "R$ 100,00",
+   "R$ 140,00",
+   "R$ 150,00",
+   "R$ 110,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Manter R$ 100,00 deixaria a meta em apenas R$ 1.040,00.",
+   "C": "Somou a falta inteira de R$ 40,00 por mês sem dividir pelos 8 meses.",
+   "D": "Dividiu R$ 1.200,00 por 8 meses sem descontar os R$ 240,00 já guardados.",
+   "E": "Dividiu R$ 80,00 em vez de R$ 160,00 pelos 8 meses."
+  },
+  "explicacao_acerto": "Excelente! Faltam R$ 960,00 para os 8 meses finais, dando R$ 120,00 por mês.",
+  "explicacao_erro": "Calcule quanto ele já juntou nos 4 meses (4 × 60), subtraia de 1.200 e divida por 8.",
+  "resolucao": [
+   {
+    "texto": "Total juntado nos 4 primeiros meses.",
+    "conta": "4 × 60 = 240"
+   },
+   {
+    "texto": "Valor que ainda falta.",
+    "conta": "1.200 − 240 = 960"
+   },
+   {
+    "texto": "Divida pelos 8 meses restantes.",
+    "conta": "960 ÷ 8 = 120"
+   },
+   {
+    "texto": "Precisará guardar R$ 120,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q221",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Ao analisar um investimento, o que significa dizer que ele tem 'alta rentabilidade'?",
+  "alternativas": [
+   "Que o dinheiro nunca pode ser sacado.",
+   "Que não existe nenhum risco envolvido.",
+   "Que o valor mínimo é sempre baixo.",
+   "Que ele tem potencial de gerar um bom rendimento em relação ao valor aplicado.",
+   "Que é garantido pelo governo."
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "A facilidade de saque se chama liquidez, não rentabilidade.",
+   "B": "A chance de perda ou oscilação se chama risco.",
+   "C": "Valor mínimo não define rentabilidade.",
+   "E": "Garantia do governo refere-se à segurança/risco."
+  },
+  "explicacao_acerto": "Certo! Rentabilidade é o quanto o dinheiro pode render.",
+  "explicacao_erro": "Diferencie os três critérios: liquidez (saque), risco (segurança) e rentabilidade (retorno).",
+  "resolucao": [
+   {
+    "texto": "Rentabilidade mede o retorno gerado sobre o valor investido."
+   },
+   {
+    "texto": "Alta rentabilidade significa maior potencial de rendimento."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q222",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara três aplicações fictícias. Qual delas é a mais indicada para guardar a reserva de emergência?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Comparar opções",
+    "cabecalho": [
+     "Opção",
+     "Liquidez",
+     "Risco"
+    ],
+    "linhas": [
+     [
+      "Opção X",
+      "3 anos",
+      "Baixo"
+     ],
+     [
+      "Opção Y",
+      "Diária",
+      "Alto"
+     ],
+     [
+      "Opção Z",
+      "Diária",
+      "Baixo"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Opção X",
+   "Opção Y",
+   "Opções X e Y",
+   "Nenhuma delas",
+   "Opção Z"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "A Opção X prende o dinheiro por 3 anos (baixa liquidez).",
+   "B": "A Opção Y tem risco alto, podendo perder valor na hora do saque.",
+   "C": "Nenhuma dessas duas junta liquidez diária e baixo risco.",
+   "D": "A Opção Z atende exatamente aos dois requisitos."
+  },
+  "explicacao_acerto": "Exato! A Opção Z reúne liquidez diária e baixo risco.",
+  "explicacao_erro": "Procure na tabela a linha que tem liquidez diária E risco baixo.",
+  "resolucao": [
+   {
+    "texto": "Reserva de emergência exige liquidez diária e baixo risco."
+   },
+   {
+    "texto": "Na tabela, apenas a Opção Z combina esses dois critérios."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q223",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Por que, no mundo dos investimentos, é tão difícil encontrar uma aplicação com liquidez diária, risco baixíssimo e rentabilidade muito alta ao mesmo tempo?",
+  "alternativas": [
+   "Porque normalmente há uma troca: mais retorno possível costuma exigir mais risco ou prazo maior.",
+   "Porque bancos não permitem ganhar dinheiro.",
+   "Porque juros só existem em empréstimos.",
+   "Porque só quem tem milhões pode investir.",
+   "Porque liquidez e rentabilidade são sempre a mesma coisa."
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "É possível ganhar rendimentos, só não sem equilibrar risco e prazo.",
+   "C": "Investimentos de renda fixa e variável também remuneram o capital.",
+   "D": "Hoje é possível começar com valores pequenos.",
+   "E": "São conceitos distintos: liquidez é saque rápido; rentabilidade é retorno."
+  },
+  "explicacao_acerto": "Isso! É o famoso tripé: você costuma escolher dois dos três critérios e abrir mão de parte do terceiro.",
+  "explicacao_erro": "Pense na relação entre risco, prazo (liquidez) e retorno esperado.",
+  "resolucao": [
+   {
+    "texto": "Investimentos mais arriscados ou de prazo mais longo precisam oferecer retorno maior."
+   },
+   {
+    "texto": "Por isso, dificilmente um único produto maximiza os três critérios juntos."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q224",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela lista três investimentos (valores fictícios) para quem vai deixar R$ 1.000,00 parados exatamente por 2 anos. Qual opção entrega o maior retorno possível dentro do prazo?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Opções (2 anos)",
+    "cabecalho": [
+     "Nome",
+     "Resgate",
+     "Retorno/ano"
+    ],
+    "linhas": [
+     [
+      "Tipo 1",
+      "Diário",
+      "8%"
+     ],
+     [
+      "Tipo 2",
+      "2 anos",
+      "11%"
+     ],
+     [
+      "Tipo 3",
+      "5 anos",
+      "13%"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Tipo 1",
+   "Tipo 2",
+   "Tipo 3",
+   "Todos empatam",
+   "Tipo 1 e Tipo 2"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Tipo 1 tem resgate diário, mas rende menos (8% contra 11%).",
+   "C": "Tipo 3 rende mais, mas o resgate só é permitido em 5 anos.",
+   "D": "As taxas anuais são diferentes.",
+   "E": "Tipo 2 supera Tipo 1 em 3 pontos percentuais ao ano."
+  },
+  "explicacao_acerto": "Certo! Como o prazo da pessoa é 2 anos, o Tipo 2 casa perfeitamente e rende mais que o Tipo 1.",
+  "explicacao_erro": "Elimine a opção cujo resgate ultrapassa 2 anos e compare as restantes.",
+  "resolucao": [
+   {
+    "texto": "O Tipo 3 exige 5 anos, ultrapassando o prazo desejado de 2 anos."
+   },
+   {
+    "texto": "Entre Tipo 1 (8%) e Tipo 2 (11%), o Tipo 2 oferece maior retorno."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q225",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um investidor tem R$ 10.000,00 e decidiu dividir em duas partes iguais: metade em uma opção de baixo risco rendendo 10% ao ano e metade em outra opção que, em um ano ruim, caiu 4%. Qual foi o resultado líquido em reais dessa carteira ao final de 1 ano?",
+  "alternativas": [
+   "+R$ 600,00",
+   "+R$ 1.000,00",
+   "+R$ 300,00",
+   "−R$ 200,00",
+   "+R$ 500,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Aplicou as taxas sobre R$ 10.000,00 inteiros em vez de R$ 5.000,00 em cada.",
+   "B": "Considerou apenas o ganho sobre os R$ 10.000,00.",
+   "D": "Informou apenas a perda da segunda metade (4% de 5.000).",
+   "E": "Informou apenas o ganho da primeira metade (10% de 5.000)."
+  },
+  "explicacao_acerto": "Excelente! A primeira metade ganhou R$ 500,00 e a segunda perdeu R$ 200,00: saldo líquido de +R$ 300,00.",
+  "explicacao_erro": "Calcule 10% de R$ 5.000,00, −4% de R$ 5.000,00 e some os dois resultados.",
+  "resolucao": [
+   {
+    "texto": "Cada metade vale R$ 5.000,00.",
+    "conta": "10.000 ÷ 2 = 5.000"
+   },
+   {
+    "texto": "Ganho na primeira metade (10%).",
+    "conta": "5.000 × 0,1 = 500"
+   },
+   {
+    "texto": "Perda na segunda metade (4%).",
+    "conta": "5.000 × 0,04 = 200"
+   },
+   {
+    "texto": "Resultado líquido.",
+    "conta": "500 − 200 = 300"
+   },
+   {
+    "texto": "O resultado líquido foi de +R$ 300,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q226",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O que é um CDB (Certificado de Depósito Bancário)?",
+  "alternativas": [
+   "Um investimento em que você empresta dinheiro a um banco e recebe de volta com juros.",
+   "Uma fração (ação) de uma loja de roupas.",
+   "Um imposto cobrado sobre compras no mercado.",
+   "Um empréstimo que o banco cobra com multa mensal.",
+   "Um tipo de bilhete de loteria oficial."
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Ser sócio de uma empresa é ação, não CDB.",
+   "C": "CDB é investimento, não imposto.",
+   "D": "No CDB você é quem empresta dinheiro ao banco.",
+   "E": "Não é jogo nem loteria."
+  },
+  "explicacao_acerto": "Certo! No CDB você empresta dinheiro para o banco em troca de uma remuneração combinada.",
+  "explicacao_erro": "Lembre-se do significado de renda fixa privada emitida por bancos.",
+  "resolucao": [
+   {
+    "texto": "CDB é um título de renda fixa emitido por bancos."
+   },
+   {
+    "texto": "Quem aplica está emprestando dinheiro ao banco para receber com juros depois."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q227",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara duas aplicações hipotéticas de renda fixa. Por que a aplicação X pode render mais que a poupança, mesmo ambas sendo renda fixa?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Renda fixa (exemplo)",
+    "cabecalho": [
+     "Aplicação",
+     "Taxa/ano"
+    ],
+    "linhas": [
+     [
+      "Poupança",
+      "6%"
+     ],
+     [
+      "Aplicação X",
+      "9%"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Porque a poupança não é renda fixa.",
+   "Porque existem produtos de renda fixa com regras de remuneração melhores que a poupança.",
+   "Porque a aplicação X tem sempre risco de perda total.",
+   "Porque a poupança cobra multa todo mês.",
+   "Porque só se pode investir na poupança por 10 anos."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "A poupança também é uma aplicação conservadora.",
+   "C": "CDBs e títulos públicos têm baixo risco.",
+   "D": "A poupança não cobra multa mensal.",
+   "E": "A poupança tem liquidez diária."
+  },
+  "explicacao_acerto": "Exato! Diferentes investimentos de renda fixa seguem regras e taxas diferentes.",
+  "explicacao_erro": "Observe que na tabela ambos são de renda fixa, mas com taxas distintas.",
+  "resolucao": [
+   {
+    "texto": "Renda fixa inclui vários produtos, como poupança, CDB e títulos públicos."
+   },
+   {
+    "texto": "Cada um tem sua própria regra de cálculo, podendo render mais que a poupança."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q228",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "De forma geral, qual é o papel do FGC (Fundo Garantidor de Créditos) em aplicações como poupança e CDB?",
+  "alternativas": [
+   "Garantir que ações da bolsa nunca caiam de preço.",
+   "Dobrar o rendimento de qualquer aplicação todo ano.",
+   "Proteger parte do dinheiro do investidor, até um limite regulamentado, caso o banco quebre.",
+   "Isentar todos os investimentos de imposto de renda.",
+   "Controlar a inflação do país."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "O FGC não cobre ações nem renda variável.",
+   "B": "O FGC não aumenta rentabilidade.",
+   "D": "Regras de imposto não são definidas pelo FGC.",
+   "E": "Quem atua sobre a inflação é o Banco Central."
+  },
+  "explicacao_acerto": "Isso! O FGC é uma rede de proteção (até o limite vigente) em caso de problemas com a instituição financeira.",
+  "explicacao_erro": "Pense no significado de 'garantidor de créditos' para quem depositou em bancos.",
+  "resolucao": [
+   {
+    "texto": "O FGC protege depositantes e investidores de bancos participantes."
+   },
+   {
+    "texto": "Em caso de falência da instituição, cobre o valor até o limite oficial."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q229",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara quanto R$ 1.000,00 renderiam em um ano em duas aplicações hipotéticas (ambas já líquidas de imposto). Qual foi a diferença de rendimento em reais entre elas?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Rendimento em 1 ano",
+    "cabecalho": [
+     "Opção",
+     "Saldo final"
+    ],
+    "linhas": [
+     [
+      "Poupança",
+      "R$ 1.060,00"
+     ],
+     [
+      "CDB líquido",
+      "R$ 1.095,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 60,00",
+   "R$ 95,00",
+   "R$ 155,00",
+   "R$ 35,00",
+   "R$ 25,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É apenas o rendimento da poupança.",
+   "B": "É apenas o rendimento do CDB líquido.",
+   "C": "Somou os dois rendimentos em vez de subtrair.",
+   "E": "Errou a subtração em R$ 10,00."
+  },
+  "explicacao_acerto": "Certo! O CDB líquido rendeu R$ 35,00 a mais que a poupança nesse exemplo.",
+  "explicacao_erro": "Subtraia o saldo final da poupança do saldo final do CDB líquido.",
+  "resolucao": [
+   {
+    "texto": "Subtraia os dois saldos finais.",
+    "conta": "1.095 − 1.060 = 35"
+   },
+   {
+    "texto": "A diferença de rendimento foi de R$ 35,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q230",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma aplicação X rende 10% ao ano com imposto de 20% sobre o lucro. Uma aplicação Y (isenta de imposto) rende 8,5% ao ano. Para R$ 2.000,00 aplicados por 1 ano, qual entrega mais dinheiro líquido e quanto a mais?",
+  "alternativas": [
+   "Aplicação X, com R$ 10,00 a mais.",
+   "As duas empatam em R$ 160,00.",
+   "Aplicação Y, com R$ 30,00 a mais.",
+   "Aplicação X, com R$ 30,00 a mais.",
+   "Aplicação Y, com R$ 10,00 a mais."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Inverteu as duas opções.",
+   "B": "A aplicação Y rende R$ 170,00, não R$ 160,00.",
+   "C": "Ignorou o imposto da aplicação X (200 − 170 = 30).",
+   "D": "Ignorou o imposto e ainda acertou errado."
+  },
+  "explicacao_acerto": "Excelente! A aplicação X fica com R$ 160,00 líquidos e a isenta Y fica com R$ 170,00: vantagem de R$ 10,00.",
+  "explicacao_erro": "Calcule o lucro líquido de X (descontando 20% de imposto) e compare com 8,5% de Y.",
+  "resolucao": [
+   {
+    "texto": "X bruto (10% de 2.000).",
+    "conta": "2.000 × 0,1 = 200"
+   },
+   {
+    "texto": "X líquido (tira 20% de imposto).",
+    "conta": "200 × 0,8 = 160"
+   },
+   {
+    "texto": "Y isento (8,5% de 2.000).",
+    "conta": "2.000 × 0,085 = 170"
+   },
+   {
+    "texto": "Diferença a favor de Y.",
+    "conta": "170 − 160 = 10"
+   },
+   {
+    "texto": "A aplicação Y rende R$ 10,00 a mais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q231",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Ao observar o gráfico do crescimento de um investimento por vários anos a juros compostos (sem retiradas), qual formato a curva tende a mostrar?",
+  "alternativas": [
+   "Uma linha reta totalmente horizontal.",
+   "Uma linha reta que desce todo ano.",
+   "Uma curva que sobe cada vez mais inclinada ao longo do tempo.",
+   "Um zigue-zague sem tendência de subida.",
+   "Um círculo fechado."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Linha horizontal significa rendimento zero.",
+   "B": "Linha que desce indica perda constante.",
+   "D": "Zigue-zague aleatório é mais típico de renda variável no curto prazo.",
+   "E": "Não representa evolução financeira no tempo."
+  },
+  "explicacao_acerto": "Certo! Como os juros também passam a render juros, o crescimento acelera com o tempo.",
+  "explicacao_erro": "Pense no que acontece quando o lucro de cada ano aumenta o valor que rende no ano seguinte.",
+  "resolucao": [
+   {
+    "texto": "Nos juros simples, o gráfico sobe em linha reta."
+   },
+   {
+    "texto": "Nos juros compostos, o ganho aumenta a cada período, formando uma curva ascendente acelerada."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q232",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra um investimento de R$ 1.000,00 reaplicado a 10% ao ano. Qual é o valor ganho APENAS no 3º ano (do Ano 2 para o Ano 3)?",
+  "figura": {
+   "molde": "grafico_linhas",
+   "dados": {
+    "titulo": "Evolução (R$)",
+    "rotulos": [
+     "Ano 0",
+     "Ano 1",
+     "Ano 2",
+     "Ano 3"
+    ],
+    "series": [
+     {
+      "valores": [
+       1000,
+       1100,
+       1210,
+       1331
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 100,00",
+   "R$ 110,00",
+   "R$ 331,00",
+   "R$ 121,00",
+   "R$ 1.331,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esse foi o ganho apenas do 1º ano (1.100 − 1.000).",
+   "B": "Esse foi o ganho apenas do 2º ano (1.210 − 1.100).",
+   "C": "Esse é o ganho acumulado nos 3 anos juntos.",
+   "E": "Esse é o montante total no Ano 3."
+  },
+  "explicacao_acerto": "Exato! Cada ano o ganho em reais cresce: 100 no 1º, 110 no 2º e R$ 121,00 no 3º.",
+  "explicacao_erro": "Subtraia o saldo do Ano 2 do saldo do Ano 3.",
+  "resolucao": [
+   {
+    "texto": "Subtraia o saldo do Ano 2 do saldo do Ano 3.",
+    "conta": "1.331 − 1.210 = 121"
+   },
+   {
+    "texto": "No 3º ano o ganho foi de R$ 121,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q233",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Duas pessoas investem R$ 1.000,00 a 10% ao ano por 2 anos. Uma reaplica os juros do 1º ano e a outra saca os R$ 100,00 de lucro no fim do 1º ano. Quanto a primeira termina tendo a mais no fim do 2º ano?",
+  "alternativas": [
+   "R$ 100,00",
+   "R$ 0,00",
+   "R$ 20,00",
+   "R$ 1.210,00",
+   "R$ 10,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Esqueceu que a segunda ainda sacou e guardou os R$ 100,00.",
+   "B": "Reaplicar faz os R$ 100,00 renderem mais R$ 10,00 no 2º ano.",
+   "C": "Dobrou o rendimento extra de R$ 10,00.",
+   "D": "Informou o saldo total da primeira pessoa."
+  },
+  "explicacao_acerto": "Isso! Os R$ 100,00 reaplicados renderam 10% no 2º ano, ou seja, R$ 10,00 extras.",
+  "explicacao_erro": "Calcule 10% sobre os R$ 100,00 reaplicados.",
+  "resolucao": [
+   {
+    "texto": "Quem reaplica deixa R$ 1.100,00 rendendo no 2º ano (ganho de R$ 110,00)."
+   },
+   {
+    "texto": "Quem saca os R$ 100,00 fica só com R$ 1.000,00 rendendo (ganho de R$ 100,00)."
+   },
+   {
+    "texto": "Diferença a favor de quem reaplicou.",
+    "conta": "110 − 100 = 10"
+   },
+   {
+    "texto": "A diferença é de R$ 10,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q234",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra um capital de R$ 500,00 que rende 20% ao ano em juros compostos. Qual é o saldo após 2 anos?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Juros compostos",
+    "cabecalho": [
+     "Ano",
+     "Fator"
+    ],
+    "linhas": [
+     [
+      "Ano 1",
+      "× 1,2"
+     ],
+     [
+      "Ano 2",
+      "× 1,2"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 720,00",
+   "R$ 700,00",
+   "R$ 600,00",
+   "R$ 620,00",
+   "R$ 740,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou juros simples (500 + 200).",
+   "C": "Calculou apenas o Ano 1.",
+   "D": "Somou R$ 20,00 em vez de 20% no Ano 2.",
+   "E": "Somou R$ 20,00 a mais no Ano 2."
+  },
+  "explicacao_acerto": "Certo! 500 → 600 → R$ 720,00.",
+  "explicacao_erro": "Multiplique 500 por 1,2 e depois o resultado novamente por 1,2.",
+  "resolucao": [
+   {
+    "texto": "Saldo no Ano 1.",
+    "conta": "500 × 1,2 = 600"
+   },
+   {
+    "texto": "Saldo no Ano 2.",
+    "conta": "600 × 1,2 = 720"
+   },
+   {
+    "texto": "O saldo após 2 anos é R$ 720,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q235",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um capital de R$ 1.000,00 rende 10% ao ano por 3 anos a juros compostos (com reaplicação). Compare com um cenário em que o investidor saca todo o lucro ao fim de cada ano. Qual é a diferença total no lucro acumulado dos 3 anos?",
+  "alternativas": [
+   "R$ 10,00",
+   "R$ 31,00",
+   "R$ 331,00",
+   "R$ 300,00",
+   "R$ 21,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Essa é a diferença após apenas 2 anos (210 − 200).",
+   "C": "É o lucro total com reaplicação, não a diferença.",
+   "D": "É o lucro total sacando todo ano (3 × 100).",
+   "E": "É apenas a diferença do 3º ano (121 − 100)."
+  },
+  "explicacao_acerto": "Excelente! Com reaplicação o lucro é R$ 331,00; sacando todo ano é R$ 300,00: diferença de R$ 31,00.",
+  "explicacao_erro": "Compare o lucro de juros compostos em 3 anos (331) com o de juros simples (300).",
+  "resolucao": [
+   {
+    "texto": "Com reaplicação: 1.000 → 1.100 → 1.210 → 1.331.",
+    "conta": "1.331 − 1.000 = 331"
+   },
+   {
+    "texto": "Sacando todo ano (juros simples de 100/ano).",
+    "conta": "3 × 100 = 300"
+   },
+   {
+    "texto": "Diferença no lucro.",
+    "conta": "331 − 300 = 31"
+   },
+   {
+    "texto": "A diferença total é de R$ 31,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q236",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O que são 'dividendos' pagos por uma empresa aos seus acionistas?",
+  "alternativas": [
+   "Multas pagas por quem compra ações.",
+   "Impostos cobrados pela bolsa de valores.",
+   "Empréstimos que o investidor precisa devolver ao banco.",
+   "Taxas mensais obrigatórias para manter a conta aberta.",
+   "Parte do lucro da empresa distribuída aos donos das ações."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividendos são recebidos pelo acionista, não pagos por ele.",
+   "B": "Não são impostos.",
+   "C": "O investidor não deve devolver dividendos recebidos.",
+   "D": "Não são taxas de manutenção."
+  },
+  "explicacao_acerto": "Certo! Dividendos representam uma fatia do lucro distribuída aos sócios (acionistas).",
+  "explicacao_erro": "Lembre-se de que quem compra ações se torna sócio da empresa.",
+  "resolucao": [
+   {
+    "texto": "Quando uma empresa tem lucro, pode decidir dividir parte dele com seus sócios."
+   },
+   {
+    "texto": "Essa distribuição em dinheiro recebe o nome de dividendos."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q237",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a oscilação do preço de uma ação em quatro semanas. Em qual semana o preço esteve mais baixo?",
+  "figura": {
+   "molde": "grafico_linhas",
+   "dados": {
+    "titulo": "Preço da ação (R$)",
+    "rotulos": [
+     "Sem 1",
+     "Sem 2",
+     "Sem 3",
+     "Sem 4"
+    ],
+    "series": [
+     {
+      "valores": [
+       28,
+       32,
+       24,
+       30
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "Semana 3",
+   "Semana 1",
+   "Semana 2",
+   "Semana 4",
+   "Foram iguais"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Na Semana 1 o preço era R$ 28,00.",
+   "C": "A Semana 2 foi na verdade o maior preço (R$ 32,00).",
+   "D": "Na Semana 4 o preço era R$ 30,00.",
+   "E": "O preço mudou toda semana."
+  },
+  "explicacao_acerto": "Exato! Na Semana 3 a ação chegou ao menor valor do período: R$ 24,00.",
+  "explicacao_erro": "Procure o ponto mais baixo da linha no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Valores: Sem 1 = 28, Sem 2 = 32, Sem 3 = 24, Sem 4 = 30."
+   },
+   {
+    "texto": "O menor preço ocorreu na Semana 3 (R$ 24,00)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q238",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma empresa distribuiu R$ 1,20 de dividendo por ação neste ano. Se Ana possui 50 ações dessa empresa, quanto ela recebeu de dividendos?",
+  "alternativas": [
+   "R$ 50,00",
+   "R$ 60,00",
+   "R$ 120,00",
+   "R$ 25,00",
+   "R$ 72,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Considerou R$ 1,00 por ação em vez de R$ 1,20.",
+   "C": "Multiplicou 1,20 por 100 ações em vez de 50.",
+   "D": "Dividiu 50 por 2 em vez de multiplicar por 1,20.",
+   "E": "Errou a multiplicação de 50 × 1,20."
+  },
+  "explicacao_acerto": "Isso! 50 ações × R$ 1,20 = R$ 60,00 recebidos em dividendos.",
+  "explicacao_erro": "Multiplique o número de ações pelo dividendo pago por cada uma.",
+  "resolucao": [
+   {
+    "texto": "Multiplique a quantidade de ações pelo dividendo.",
+    "conta": "50 × 1,2 = 60"
+   },
+   {
+    "texto": "Ana recebeu R$ 60,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q239",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra quantas ações de três empresas diferentes Pedro possui e o preço atual de cada ação. Qual é o valor total da carteira de ações dele?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Carteira de Pedro",
+    "cabecalho": [
+     "Empresa",
+     "Qtd",
+     "Preço"
+    ],
+    "linhas": [
+     [
+      "Emp A",
+      "10",
+      "R$ 25,00"
+     ],
+     [
+      "Emp B",
+      "20",
+      "R$ 15,00"
+     ],
+     [
+      "Emp C",
+      "5",
+      "R$ 40,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 80,00",
+   "R$ 550,00",
+   "R$ 750,00",
+   "R$ 650,00",
+   "R$ 950,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou apenas os preços unitários (25 + 15 + 40).",
+   "B": "Esqueceu a Empresa C (250 + 300).",
+   "D": "Errou a multiplicação da Empresa A ou B em R$ 100,00.",
+   "E": "Dobrou o valor da Empresa C."
+  },
+  "explicacao_acerto": "Certo! 250 + 300 + 200 somam R$ 750,00 na carteira.",
+  "explicacao_erro": "Multiplique quantidade por preço em cada linha e some tudo.",
+  "resolucao": [
+   {
+    "texto": "Emp A: 10 × 25 = 250.",
+    "conta": "10 × 25 = 250"
+   },
+   {
+    "texto": "Emp B: 20 × 15 = 300.",
+    "conta": "20 × 15 = 300"
+   },
+   {
+    "texto": "Emp C: 5 × 40 = 200.",
+    "conta": "5 × 40 = 200"
+   },
+   {
+    "texto": "Some os três valores.",
+    "conta": "250 + 300 + 200 = 750"
+   },
+   {
+    "texto": "O valor total da carteira é R$ 750,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q240",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um investidor comprou 40 ações a R$ 20,00 cada. Durante o ano recebeu R$ 0,50 de dividendos por ação e, no fim do ano, vendeu todas as 40 ações por R$ 22,00 cada. Qual foi o ganho total (valorização + dividendos)?",
+  "alternativas": [
+   "R$ 80,00",
+   "R$ 20,00",
+   "R$ 880,00",
+   "R$ 100,00",
+   "R$ 120,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou apenas a valorização (40 × 2), esquecendo os dividendos.",
+   "B": "Calculou apenas os dividendos (40 × 0,50), esquecendo a valorização.",
+   "C": "Informou o valor da venda das ações, não o ganho.",
+   "E": "Somou R$ 1,00 por ação de dividendo em vez de R$ 0,50."
+  },
+  "explicacao_acerto": "Excelente! R$ 80,00 de valorização + R$ 20,00 de dividendos dão R$ 100,00 de ganho total.",
+  "explicacao_erro": "Calcule o ganho na venda de cada ação (22 − 20), some o dividendo (0,50) e multiplique por 40.",
+  "resolucao": [
+   {
+    "texto": "Valorização por ação.",
+    "conta": "22 − 20 = 2"
+   },
+   {
+    "texto": "Ganho na venda das 40 ações.",
+    "conta": "40 × 2 = 80"
+   },
+   {
+    "texto": "Dividendos das 40 ações.",
+    "conta": "40 × 0,5 = 20"
+   },
+   {
+    "texto": "Ganho total.",
+    "conta": "80 + 20 = 100"
+   },
+   {
+    "texto": "O ganho total foi de R$ 100,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q241",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Você comprou 10 ações por R$ 30,00 cada e vendeu todas por R$ 34,00 cada (sem taxas). Qual foi o lucro total?",
+  "alternativas": [
+   "R$ 4,00",
+   "R$ 40,00",
+   "R$ 340,00",
+   "R$ 300,00",
+   "R$ 30,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Informou o lucro de apenas 1 ação, esquecendo de multiplicar por 10.",
+   "C": "Informou o valor total da venda.",
+   "D": "Informou o valor total da compra.",
+   "E": "Informou o preço unitário de compra."
+  },
+  "explicacao_acerto": "Certo! R$ 4,00 de lucro por ação × 10 ações = R$ 40,00.",
+  "explicacao_erro": "Calcule a diferença entre venda e compra e multiplique por 10.",
+  "resolucao": [
+   {
+    "texto": "Lucro por ação.",
+    "conta": "34 − 30 = 4"
+   },
+   {
+    "texto": "Lucro em 10 ações.",
+    "conta": "10 × 4 = 40"
+   },
+   {
+    "texto": "O lucro total foi de R$ 40,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q242",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os preços de compra e venda de uma ação. Qual foi a perda percentual nessa operação?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Operação com ação",
+    "cabecalho": [
+     "Etapa",
+     "Preço"
+    ],
+    "linhas": [
+     [
+      "Compra",
+      "R$ 50,00"
+     ],
+     [
+      "Venda",
+      "R$ 45,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "5%",
+   "11%",
+   "10%",
+   "90%",
+   "15%"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Confundiu os R$ 5,00 de perda com 5%.",
+   "B": "Dividiu a perda pelo preço de venda (45) em vez de compra (50).",
+   "D": "Informou a porcentagem restante do dinheiro (45 ÷ 50).",
+   "E": "Errou a divisão de 5 por 50."
+  },
+  "explicacao_acerto": "Exato! Perder R$ 5,00 em R$ 50,00 equivale a 10% de perda.",
+  "explicacao_erro": "Subtraia a venda da compra e divida pelo preço de compra.",
+  "resolucao": [
+   {
+    "texto": "Perda em reais por ação.",
+    "conta": "50 − 45 = 5"
+   },
+   {
+    "texto": "Divida pelo preço de compra.",
+    "conta": "5 ÷ 50 = 0,1"
+   },
+   {
+    "texto": "Em porcentagem, 10%.",
+    "conta": "0,1 × 100 = 10"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q243",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma ação que custava R$ 40,00 subiu 25%. Qual passou a ser o novo preço dela?",
+  "alternativas": [
+   "R$ 65,00",
+   "R$ 45,00",
+   "R$ 42,50",
+   "R$ 50,00",
+   "R$ 48,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Somou R$ 25,00 fixos em vez de 25%.",
+   "B": "Calculou 12,5% (R$ 5,00) em vez de 25%.",
+   "C": "Calculou apenas metade da alta certa.",
+   "E": "Calculou aumento de 20% em vez de 25%."
+  },
+  "explicacao_acerto": "Isso! 25% (um quarto) de R$ 40,00 são R$ 10,00, indo para R$ 50,00.",
+  "explicacao_erro": "Calcule 25% de R$ 40,00 e some ao preço inicial.",
+  "resolucao": [
+   {
+    "texto": "Aumento de 25% sobre 40.",
+    "conta": "25/100 × 40 = 10"
+   },
+   {
+    "texto": "Novo preço.",
+    "conta": "40 + 10 = 50"
+   },
+   {
+    "texto": "O novo preço é R$ 50,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q244",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra o preço de uma ação ao longo de três meses. Se alguém comprou 20 ações em janeiro e vendeu tudo em março, qual foi o lucro ou prejuízo total?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Preço da ação (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Preço",
+      "valores": [
+       40,
+       35,
+       48
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "Prejuízo de R$ 100,00",
+   "Lucro de R$ 260,00",
+   "Prejuízo de R$ 160,00",
+   "Lucro de R$ 8,00",
+   "Lucro de R$ 160,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou venda em fevereiro (20 × −5) em vez de março.",
+   "B": "Comparou fevereiro com março (20 × 13) em vez de janeiro com março.",
+   "C": "Inverteu o sinal: houve lucro, não prejuízo.",
+   "D": "Informou o lucro de apenas 1 ação (R$ 8,00)."
+  },
+  "explicacao_acerto": "Certo! Cada ação subiu R$ 8,00 (48 − 40), dando lucro de R$ 160,00 nas 20 ações.",
+  "explicacao_erro": "Compare o preço de janeiro com o de março e multiplique a diferença por 20.",
+  "resolucao": [
+   {
+    "texto": "Lucro por ação de janeiro a março.",
+    "conta": "48 − 40 = 8"
+   },
+   {
+    "texto": "Lucro nas 20 ações.",
+    "conta": "20 × 8 = 160"
+   },
+   {
+    "texto": "O lucro total foi de R$ 160,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q245",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um investidor comprou 50 ações de uma empresa por R$ 16,00 cada. Depois vendeu 20 delas por R$ 20,00 e as outras 30 por R$ 14,00. Qual foi o resultado final em reais (sem taxas)?",
+  "alternativas": [
+   "Lucro de R$ 20,00",
+   "Prejuízo de R$ 20,00",
+   "Lucro de R$ 80,00",
+   "Prejuízo de R$ 60,00",
+   "Zero (empate)"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Errou o sinal: a venda total (820) foi maior que a compra total (800).",
+   "C": "Contou apenas o lucro das 20 ações (+80), esquecendo o prejuízo das 30 (−60).",
+   "D": "Contou apenas o prejuízo das 30 ações (−60), esquecendo o lucro das 20 (+80).",
+   "E": "820 não é igual a 800."
+  },
+  "explicacao_acerto": "Excelente! Ele investiu R$ 800,00 e recebeu R$ 820,00 na venda: lucro final de R$ 20,00.",
+  "explicacao_erro": "Calcule o custo total de compra (50 × 16) e compare com a soma das duas vendas.",
+  "resolucao": [
+   {
+    "texto": "Custo total de compra.",
+    "conta": "50 × 16 = 800"
+   },
+   {
+    "texto": "Venda das primeiras 20 ações.",
+    "conta": "20 × 20 = 400"
+   },
+   {
+    "texto": "Venda das outras 30 ações.",
+    "conta": "30 × 14 = 420"
+   },
+   {
+    "texto": "Total recebido − custo.",
+    "conta": "820 − 800 = 20"
+   },
+   {
+    "texto": "Houve lucro de R$ 20,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q246",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O que significa 'diversificar' os investimentos?",
+  "alternativas": [
+   "Colocar todo o dinheiro na mesma empresa que deu lucro ontem.",
+   "Trocar de banco todo mês.",
+   "Gastar todo o dinheiro antes que a inflação suba.",
+   "Distribuir o dinheiro em diferentes tipos de ativos para reduzir o risco.",
+   "Aplicar apenas em um único título de prazo longo."
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Concentrar tudo em uma só empresa é o oposto de diversificar.",
+   "B": "Trocar de banco não reduz o risco do ativo.",
+   "C": "Gastar tudo impede a formação de patrimônio.",
+   "E": "Um único título concentra o risco."
+  },
+  "explicacao_acerto": "Certo! Diversificar é 'não colocar todos os ovos na mesma cesta'.",
+  "explicacao_erro": "Pense em como dividir o dinheiro protege caso um ativo caia.",
+  "resolucao": [
+   {
+    "texto": "Diversificar significa espalhar os recursos em ativos diferentes."
+   },
+   {
+    "texto": "Assim, uma queda em um ativo pode ser compensada pelo desempenho de outros."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q247",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra como uma pessoa dividiu R$ 2.000,00 em sua carteira. Quanto ela deixou em Renda fixa?",
+  "figura": {
+   "molde": "grafico_setores",
+   "dados": {
+    "titulo": "Carteira (%)",
+    "fatias": [
+     {
+      "rotulo": "Renda fixa",
+      "valor": 70
+     },
+     {
+      "rotulo": "Ações",
+      "valor": 30
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 600,00",
+   "R$ 700,00",
+   "R$ 1.200,00",
+   "R$ 1.000,00",
+   "R$ 1.400,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou a parte em Ações (30% de 2.000).",
+   "B": "Calculou 70% de R$ 1.000,00 em vez de R$ 2.000,00.",
+   "C": "Calculou 60% em vez de 70%.",
+   "D": "Calculou metade (50%) em vez de 70%."
+  },
+  "explicacao_acerto": "Exato! 70% de R$ 2.000,00 equivalem a R$ 1.400,00 em Renda fixa.",
+  "explicacao_erro": "Leia a fatia Renda fixa no gráfico e calcule essa porcentagem de R$ 2.000,00.",
+  "resolucao": [
+   {
+    "texto": "Renda fixa equivale a 70% da carteira."
+   },
+   {
+    "texto": "Calcule 70% de R$ 2.000,00.",
+    "conta": "70/100 × 2.000 = 1.400"
+   },
+   {
+    "texto": "Estão em Renda fixa R$ 1.400,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q248",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma carteira de R$ 1.000,00 foi dividida igualmente entre duas ações: Ação X e Ação Y. Num mês, a Ação X subiu 20% e a Ação Y caiu 10%. Qual passou a ser o valor total da carteira?",
+  "alternativas": [
+   "R$ 1.050,00",
+   "R$ 1.100,00",
+   "R$ 950,00",
+   "R$ 1.000,00",
+   "R$ 1.150,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Somou as taxas (+10%) sobre 1.000, esquecendo que cada uma tinha só R$ 500,00.",
+   "C": "Inverteu as quedas e altas.",
+   "D": "Achou que alta e queda se anularam.",
+   "E": "Esqueceu a queda da Ação Y (600 + 550)."
+  },
+  "explicacao_acerto": "Isso! Ação X foi para R$ 600,00 e Ação Y caiu para R$ 450,00: total de R$ 1.050,00.",
+  "explicacao_erro": "Cada ação recebeu R$ 500,00. Aplique +20% numa, −10% na outra e some.",
+  "resolucao": [
+   {
+    "texto": "Ação X após +20%.",
+    "conta": "500 × 1,2 = 600"
+   },
+   {
+    "texto": "Ação Y após −10%.",
+    "conta": "500 × 0,9 = 450"
+   },
+   {
+    "texto": "Total da carteira.",
+    "conta": "600 + 450 = 1.050"
+   },
+   {
+    "texto": "A carteira passou a valer R$ 1.050,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q249",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara duas carteiras que começaram com R$ 1.000,00 cada. Qual carteira teve o melhor resultado final no ano?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Duas carteiras (R$)",
+    "cabecalho": [
+     "Carteira",
+     "Ganho/Perda"
+    ],
+    "linhas": [
+     [
+      "Concentrada",
+      "−200"
+     ],
+     [
+      "Diversificada",
+      "+60"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Concentrada, com R$ 260,00 a mais.",
+   "Diversificada, com R$ 260,00 a mais.",
+   "Diversificada, com R$ 140,00 a mais.",
+   "Concentrada, com R$ 140,00 a mais.",
+   "Empataram em R$ 1.000,00."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "O valor está certo, mas a Diversificada foi quem ganhou.",
+   "C": "Subtraiu 200 − 60 em vez de comparar 1.060 com 800.",
+   "D": "Errou a carteira vencedora e a diferença.",
+   "E": "Uma fechou em R$ 800,00 e a outra em R$ 1.060,00."
+  },
+  "explicacao_acerto": "Certo! De R$ 800,00 (concentrada) para R$ 1.060,00 (diversificada) há vantagem de R$ 260,00.",
+  "explicacao_erro": "Calcule o saldo final de cada carteira (1.000 + resultado) e subtraia.",
+  "resolucao": [
+   {
+    "texto": "Carteira concentrada.",
+    "conta": "1.000 − 200 = 800"
+   },
+   {
+    "texto": "Carteira diversificada.",
+    "conta": "1.000 + 60 = 1.060"
+   },
+   {
+    "texto": "Diferença entre as duas.",
+    "conta": "1.060 − 800 = 260"
+   },
+   {
+    "texto": "A diversificada ficou R$ 260,00 acima."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q250",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma carteira de R$ 4.000,00 foi dividida em: 50% em renda fixa (rendeu +10%), 25% na Ação A (caiu −20%) e 25% na Ação B (subiu +40%). Qual foi o rendimento percentual total dessa carteira?",
+  "alternativas": [
+   "+30%",
+   "+15%",
+   "+10%",
+   "+5%",
+   "+20%"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Apenas somou as taxas (10 − 20 + 40), ignorando o peso de cada parte.",
+   "B": "Calculou média incorreta das taxas.",
+   "D": "Esqueceu metade do ganho da Ação B.",
+   "E": "Dobrou o rendimento real da carteira."
+  },
+  "explicacao_acerto": "Brilhante! Ganho de R$ 200,00 na renda fixa, perda de R$ 200,00 na Ação A e ganho de R$ 400,00 na Ação B somam +R$ 400,00 (+10%).",
+  "explicacao_erro": "Calcule o valor de cada fatia (2.000, 1.000, 1.000), ache o ganho/perda em reais e divida por 4.000.",
+  "resolucao": [
+   {
+    "texto": "Renda fixa (R$ 2.000,00 × 10%).",
+    "conta": "2.000 × 0,1 = 200"
+   },
+   {
+    "texto": "Ação A (R$ 1.000,00 × −20%).",
+    "conta": "1.000 × −0,2 = −200"
+   },
+   {
+    "texto": "Ação B (R$ 1.000,00 × 40%).",
+    "conta": "1.000 × 0,4 = 400"
+   },
+   {
+    "texto": "Soma dos resultados.",
+    "conta": "200 − 200 + 400 = 400"
+   },
+   {
+    "texto": "Porcentagem sobre R$ 4.000,00.",
+    "conta": "400 ÷ 4.000 = 0,1"
+   }
+  ]
+ }
+]
