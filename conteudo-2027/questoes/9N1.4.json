@@ -515,7 +515,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?",
+    "enunciado": "A tabela mostra a cota que quatro mergulhadores atingiram em relação ao nível do mar. Qual mergulhador desceu mais fundo (menor cota)?",
     "explicacao_acerto": "Correto! Igualando as casas decimais: −18,50 < −18,45 < −18,40 < −18,09, logo Fábio desceu mais fundo.",
     "explicacao_erro": "A resposta certa é Fábio. Quanto mais negativo o valor, maior a profundidade: −18,50 m é o menor número.",
     "alternativas": [
@@ -535,6 +535,35 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Mergulho",
+        "cabecalho": [
+          "Mergulhador",
+          "Cota (m)"
+        ],
+        "linhas": [
+          [
+            "Caio",
+            "−18,4"
+          ],
+          [
+            "Davi",
+            "−18,09"
+          ],
+          [
+            "Enzo",
+            "−18,45"
+          ],
+          [
+            "Fábio",
+            "−18,5"
+          ]
+        ]
+      },
+      "descricao": "Tabela de cotas em metros: Caio −18,4; Davi −18,09; Enzo −18,45; Fábio −18,5."
     }
   },
   {

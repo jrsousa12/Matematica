@@ -145,7 +145,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um restaurante oferece no almoço executivo <strong>2 tipos de entrada</strong>, <strong>4 pratos principais</strong> e <strong>3 sobremesas</strong>. Quantos cardápios completos distintos (1 entrada, 1 prato principal e 1 sobremesa) o cliente pode montar?",
+    "enunciado": "A tabela mostra o almoço executivo de um restaurante. Quantos cardápios completos distintos (1 entrada, 1 prato principal e 1 sobremesa) o cliente pode montar?",
     "alternativas": [
       "9",
       "24",
@@ -159,6 +159,31 @@
       "A": "9 é a soma (2 + 4 + 3).",
       "C": "2 × 4 × 3 = 24, não 18.",
       "D": "12 não inclui as 2 opções de entrada (ou as 3 de sobremesa)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Almoço executivo",
+        "cabecalho": [
+          "Parte do cardápio",
+          "Tipos"
+        ],
+        "linhas": [
+          [
+            "Entrada",
+            2
+          ],
+          [
+            "Prato principal",
+            4
+          ],
+          [
+            "Sobremesa",
+            3
+          ]
+        ]
+      },
+      "descricao": "Tabela: 2 tipos de entrada, 4 pratos principais e 3 sobremesas."
     }
   },
   {

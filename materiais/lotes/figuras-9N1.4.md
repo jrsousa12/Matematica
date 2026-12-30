@@ -53,3 +53,7 @@ Gabarito (não muda): C) Fábio
 - 9N1.4_q070
 - 9N1.4_q090
 - 9N1.4_q098
+
+
+---
+**Aprovado em 2026-12-30:** 1 questões ganharam figura.

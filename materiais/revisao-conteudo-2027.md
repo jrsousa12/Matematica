@@ -5032,7 +5032,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/12). Calcule a média aritmética: ((1/3) + (1/2)) ÷ 2 = (5/6) ÷ 2 = (5/12).
     - Obs.: ____________________
 
-- [ ] **9N1.4_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?
+- [ ] **9N1.4_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra a cota que quatro mergulhadores atingiram em relação ao nível do mar. Qual mergulhador desceu mais fundo (menor cota)?
+    - Figura: tabela (Tabela de cotas em metros: Caio −18,4; Davi −18,09; Enzo −18,45; Fábio −18,5.)
     - A) Davi (por que está errada: −18,09 m é a cota mais próxima da superfície (maior número entre os quatro).)
     - B) Caio (por que está errada: −18,40 m é menos profundo que −18,50 m.)
     - C) Fábio  **(correta)**
@@ -13299,7 +13300,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 10.000 (10⁴ = 10.000).
     - Obs.: ____________________
 
-- [ ] **9N2.2_q006** (múltipla escolha, média, contextualizada, fonte: ia) Um restaurante oferece no almoço executivo 2 tipos de entrada, 4 pratos principais e 3 sobremesas. Quantos cardápios completos distintos (1 entrada, 1 prato principal e 1 sobremesa) o cliente pode montar?
+- [ ] **9N2.2_q006** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra o almoço executivo de um restaurante. Quantos cardápios completos distintos (1 entrada, 1 prato principal e 1 sobremesa) o cliente pode montar?
+    - Figura: tabela (Tabela: 2 tipos de entrada, 4 pratos principais e 3 sobremesas.)
     - A) 9 (por que está errada: 9 é a soma (2 + 4 + 3).)
     - B) 24  **(correta)**
     - C) 18 (por que está errada: 2 × 4 × 3 = 24, não 18.)
@@ -24060,7 +24062,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 90π cm³ (π · 3² · 10 = 90π).
     - Obs.: ____________________
 
-- [ ] **9M2.4_q006** (múltipla escolha, média, contextualizada, fonte: ia) Uma piscina retangular mede 8 m de comprimento por 4 m de largura e está com água até 1,5 m de profundidade. Quantos litros de água há na piscina?
+- [ ] **9M2.4_q006** (múltipla escolha, média, contextualizada, fonte: ia) A figura mostra as medidas da água que está dentro de uma piscina retangular. Quantos litros de água há na piscina?
+    - Figura: solido (Paralelepípedo de água com 8 m de comprimento, 4 m de largura e 1,5 m de altura.)
     - A) 4 800 litros (por que está errada: 4 800 litros multiplica por 100 em vez de 1 000.)
     - B) 32 000 litros (por que está errada: 32 000 litros seria para 1 m de profundidade (8 × 4 × 1).)
     - C) 64 000 litros (por que está errada: 64 000 litros seria para 2 m de profundidade.)

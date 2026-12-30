@@ -49,3 +49,7 @@ Gabarito (não muda): D) 48 000 litros
 - 9M2.4_q069
 - 9M2.4_q070
 - 9M2.4_q086
+
+
+---
+**Aprovado em 2026-12-30:** 1 questões ganharam figura.

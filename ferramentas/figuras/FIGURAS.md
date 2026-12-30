@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 713x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 715x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -282,7 +282,7 @@ Exemplo: `{"molde":"malha_quadriculada","dados":{"colunas":10,"linhas":6,"figura
 
 ## Sólidos
 
-### `solido` (9G1.2, 9G1.3, 9M2.4; usado 27x; impressão 08d99afc)
+### `solido` (9G1.2, 9G1.3, 9M2.4; usado 28x; impressão 08d99afc)
 
 Sólido em perspectiva (prisma, pirâmide, cubo, paralelepípedo, cilindro, cone, esfera), arestas escondidas tracejadas e medidas.
 

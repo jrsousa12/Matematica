@@ -53,3 +53,7 @@ Gabarito (não muda): B) 24
 - 9N2.2_q069
 - 9N2.2_q070
 - 9N2.2_q086
+
+
+---
+**Aprovado em 2026-12-30:** 1 questões ganharam figura.
