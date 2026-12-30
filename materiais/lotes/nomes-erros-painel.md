@@ -9,10 +9,10 @@ O exemplo é calculado pelo próprio app: revisar só a coluna Nome (é claro? d
 |---|---|---|---|---|
 | `soma:sem_vai_um` | Faltou o “vai um” | 28 + 97 | 115 | 125 |
 | `soma:vai_um_escrito` | Escreveu o “vai um” na resposta | 29 + 23 | 412 | 52 |
-| `soma:trocou_operacao` | Fez outra operação em vez de somar | 29 + 23 | 6 | 52 |
+| `soma:trocou_operacao` | Subtraiu em vez de somar | 29 + 23 | 6 | 52 |
 | `menos:trocou_algarismos` | Tirou o de cima do de baixo | 281 − 188 | 107 | 93 |
 | `menos:nao_descontou` | Não descontou o que foi emprestado | 83 − 44 | 49 | 39 |
-| `menos:trocou_operacao` | Fez outra operação em vez de subtrair | 83 − 44 | 127 | 39 |
+| `menos:trocou_operacao` | Somou em vez de subtrair | 83 − 44 | 127 | 39 |
 
 ## Degrau 2: Tabuada
 
@@ -53,7 +53,7 @@ O exemplo é calculado pelo próprio app: revisar só a coluna Nome (é claro? d
 |---|---|---|---|---|
 | `dsoma:sem_virgula` | Esqueceu a vírgula na soma | 3 + 2,9 | 59 | 5,9 |
 | `dsoma:desalinhou` | Vírgula não ficou embaixo de vírgula | 7 + 6,8 | 7,5 | 13,8 |
-| `dsoma:trocou_operacao` | Fez outra operação em vez de somar decimais | 6 + 1,8 | 4,2 | 7,8 |
+| `dsoma:trocou_operacao` | Subtraiu os decimais em vez de somar | 6 + 1,8 | 4,2 | 7,8 |
 | `dsoma:partes_separadas` | Somou as partes depois da vírgula em separado | 7,4 + 7,8 | 14,12 | 15,2 |
 | `dsoma:sem_vai_um` | Faltou o “vai um” nos decimais | 18 + 5,8 | 13,8 | 23,8 |
 | `dmenos:sem_virgula` | Esqueceu a vírgula na subtração | 5 − 2,7 | 23 | 2,3 |
@@ -109,5 +109,5 @@ O exemplo é calculado pelo próprio app: revisar só a coluna Nome (é claro? d
 | Código | Nome | Conta | Errada | Certa |
 |---|---|---|---|---|
 | `svezes:sinal_do_vezes` | Errou o sinal da multiplicação | −5 × 8 | 40 | −40 |
-| `svezes:trocou_operacao` | Juntou os números com sinal em vez de multiplicar | −5 × 8 | 3 | −40 |
+| `svezes:trocou_operacao` | Somou em vez de multiplicar (com sinais) | −5 × 8 | 3 | −40 |
 | `sdividir:sinal_do_vezes` | Errou o sinal da divisão | −36 ÷ 4 | 9 | −9 |

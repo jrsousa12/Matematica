@@ -2,14 +2,13 @@
 // saem do próprio motor do app. Chave "tipo da conta:código do erro". Erro novo no motor ganha nome aqui (o teste cobra).
 import { contaDe } from '../compartilhado/motor/contas.js';
 
-const TROCOU = 'Fez outra operação';
 export const NOMES_DOS_ERROS = {
   'soma:sem_vai_um': ['Faltou o “vai um”', 'soma:28:97'],
   'soma:vai_um_escrito': ['Escreveu o “vai um” na resposta', 'soma:29:23'],
-  'soma:trocou_operacao': [`${TROCOU} em vez de somar`, 'soma:29:23'],
+  'soma:trocou_operacao': ['Subtraiu em vez de somar', 'soma:29:23'],
   'menos:trocou_algarismos': ['Tirou o de cima do de baixo', 'menos:281:188'],
   'menos:nao_descontou': ['Não descontou o que foi emprestado', 'menos:83:44'],
-  'menos:trocou_operacao': [`${TROCOU} em vez de subtrair`, 'menos:83:44'],
+  'menos:trocou_operacao': ['Somou em vez de subtrair', 'menos:83:44'],
   'tabuada:trocou_operacao': ['Somou em vez de multiplicar', 'tabuada:3:8'],
   'tabuada:tabuada_vizinha': ['Resultado vizinho na tabuada', 'tabuada:3:4'],
   'tabuada:tabuada_perto': ['Chegou perto na tabuada', 'tabuada:8:7'],
@@ -25,7 +24,7 @@ export const NOMES_DOS_ERROS = {
   'ordem:ordem_trocada': ['Fez fora da ordem das operações', 'ordem:mais_vezes:6:3:3'],
   'dsoma:sem_virgula': ['Esqueceu a vírgula na soma', 'dsoma:3:2,9'],
   'dsoma:desalinhou': ['Vírgula não ficou embaixo de vírgula', 'dsoma:7:6,8'],
-  'dsoma:trocou_operacao': [`${TROCOU} em vez de somar decimais`, 'dsoma:6:1,8'],
+  'dsoma:trocou_operacao': ['Subtraiu os decimais em vez de somar', 'dsoma:6:1,8'],
   'dsoma:partes_separadas': ['Somou as partes depois da vírgula em separado', 'dsoma:7,4:7,8'],
   'dsoma:sem_vai_um': ['Faltou o “vai um” nos decimais', 'dsoma:18:5,8'],
   'dmenos:sem_virgula': ['Esqueceu a vírgula na subtração', 'dmenos:5:2,7'],
@@ -61,7 +60,7 @@ export const NOMES_DOS_ERROS = {
   'sinais:regra_do_vezes': ['Usou a regra do vezes na soma', 'sinais:-6:-:9'],
   'sinais:sinal_do_parenteses': ['Não trocou o sinal ao tirar os parênteses', 'sinais:5:-:-2'],
   'svezes:sinal_do_vezes': ['Errou o sinal da multiplicação', 'svezes:-5:8'],
-  'svezes:trocou_operacao': ['Juntou os números com sinal em vez de multiplicar', 'svezes:-5:8'],
+  'svezes:trocou_operacao': ['Somou em vez de multiplicar (com sinais)', 'svezes:-5:8'],
   'sdividir:sinal_do_vezes': ['Errou o sinal da divisão', 'sdividir:-36:4']
 };
 

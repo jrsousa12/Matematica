@@ -19,11 +19,11 @@ export const sinais = {
   montar(a, op, b) {
     const y = op === '+' ? b : -b, certa = a + y, sinal = op === '+' ? '+' : '−', texto = `${inteiro(a)} ${sinal} ${entreParenteses(b)}`, erros = [];
     if (b < 0) erros.push(erro('sinal_do_parenteses', a - y, op === '+' ? 'Mais com menos vira menos' : 'Menos com menos vira mais'));
-    if (a < 0 && y < 0) erros.push(erro('regra_do_vezes', -certa, 'Duas dívidas juntas: a dívida aumenta'), ...[1, -1].map((k) => erro('juntou_errado', k * (Math.abs(a) - Math.abs(y)), 'Sinais iguais: junte os dois')));
+    if (a < 0 && y < 0) erros.push(erro('regra_do_vezes', -certa, 'Duas dívidas juntas: o resultado continua negativo'), ...[1, -1].map((k) => erro('juntou_errado', k * (Math.abs(a) - Math.abs(y)), 'Sinais iguais: junte os dois')));
     else if (a < 0 || y < 0) {
       const total = Math.abs(a) + Math.abs(y);
       erros.push(erro('sinal_trocado', -certa, 'Vale o sinal do número mais longe do zero'), erro('juntou_errado', a < 0 ? -total : total, 'Os sinais são diferentes'), erro('juntou_errado', a < 0 ? total : -total, 'Os sinais são diferentes'));
-    } else erros.push(erro('sinal_trocado', -certa, 'Os dois ficaram positivos'));
+    } else erros.push(erro('sinal_trocado', -certa, `Os dois ficam positivos: ${a} + ${y} = ${certa}`));
     const antes = b < 0 ? [`${op === '+' ? 'Mais com menos vira menos' : 'Menos com menos vira mais'}: ${inteiro(a)} ${y < 0 ? '−' : '+'} ${Math.abs(y)}.`] : [];
     return { texto, certa, erros, passos: [...antes, ...historia(a, y)] };
   },

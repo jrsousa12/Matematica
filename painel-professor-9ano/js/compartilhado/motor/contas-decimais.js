@@ -46,6 +46,7 @@ export const dmenos = {
 
 const DE_DEZ = { 10: 1, 100: 2 };
 const nCasas = (n) => `${n} ${n === 1 ? 'casa' : 'casas'}`;
+const umaPorZero = (n) => (n === 1 ? '1 casa para cada zero' : `São ${nCasas(n)}, uma para cada zero`);
 
 export const dvezes = {
   sortear: (s) => s.pick([
@@ -59,7 +60,7 @@ export const dvezes = {
     const base = { texto: `${a} × ${b}`, certa };
     if (anda) return { ...base, passos: [`Vezes ${b}: a vírgula anda ${nCasas(anda)} para a direita.`, `${a} × ${b} = ${certa}.`],
       erros: [erro('zero_no_fim', a, 'Zero depois da vírgula, no fim, não muda o número'), erro('virgula_contrario', decimal(A.v, A.c + anda), 'A vírgula andou para o lado errado'),
-        erro('virgula_casas', decimal(A.v * 10 ** (anda === 1 ? 2 : 1), A.c), `São ${nCasas(anda)}, uma para cada zero`)] };
+        erro('virgula_casas', decimal(A.v * 10 ** (anda === 1 ? 2 : 1), A.c), umaPorZero(anda))] };
     return { ...base, passos: [`Sem a vírgula: ${A.v} × ${B.v} = ${bruto}.`, `Casas depois da vírgula, juntando os dois: ${casas}. Dá ${certa}.`],
       erros: [semVirgula(bruto), ...(B.c ? [erro('virgula_casas', decimal(bruto, 1), 'Junte as casas dos dois números')] : []),
         erro('trocou_operacao', decimal(A.v * 10 ** (casas - A.c) + B.v * 10 ** (casas - B.c), casas), 'Aqui é vezes, não mais')] };
@@ -83,7 +84,7 @@ export const ddividir = {
     const A = lerDecimal(a), B = lerDecimal(b), certa = quociente(A.v * 10 ** B.c, B.v * 10 ** A.c), anda = DE_DEZ[b];
     const base = { texto: `${a} ÷ ${b}`, certa };
     if (anda) return { ...base, passos: [`Dividir por ${b}: a vírgula anda ${nCasas(anda)} para a esquerda.`, `${a} ÷ ${b} = ${certa}.`],
-      erros: [erro('virgula_contrario', decimal(A.v * 10 ** anda, A.c), 'A vírgula andou para o lado errado'), erro('virgula_casas', decimal(A.v, A.c + (anda === 1 ? 2 : 1)), `São ${nCasas(anda)}, uma para cada zero`)] };
+      erros: [erro('virgula_contrario', decimal(A.v * 10 ** anda, A.c), 'A vírgula andou para o lado errado'), erro('virgula_casas', decimal(A.v, A.c + (anda === 1 ? 2 : 1)), umaPorZero(anda))] };
     const multiplicou = erro('trocou_operacao', decimal(A.v * B.v, A.c + B.c), 'Aqui é para dividir');
     if (B.c) {
       const n = A.v * 10 ** (1 - A.c);

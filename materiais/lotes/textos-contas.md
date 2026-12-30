@@ -36,7 +36,7 @@ Os textos saem do próprio app. Os números são exemplos.
 | Nº | Conta | Explicação que aparece quando erra | Resposta errada e o título que aparece | Correção |
 | :-: | :--- | :--- | :--- | :--- |
 | 16 | 47 × 6 = 282 | 7 × 6 = 42. Escreve 2 e vai 4.<br>4 × 6 = 24, mais 4 dá 28. Dá 282. | 242: Faltou somar o que foi<br>2442: O “vai” ficou escrito na resposta<br>53: Aqui é vezes, não mais | |
-| 17 | 24 × 13 = 312 | 24 × 3 = 72.<br>24 × 10 = 240.<br>72 + 240 = 312. | 96: O 1 do 13 vale 10<br>72: Faltou multiplicar pelo 1<br>212: Faltou cruzar as dezenas com as unidades<br>37: Aqui é vezes, não mais | |
+| 17 | 24 × 13 = 312 | 24 × 3 = 72.<br>24 × 10 = 240.<br>72 + 240 = 312. | 96: O 1 do 13 vale 10<br>72: Faltou multiplicar pela dezena (o 1 do 13)<br>212: Faltou cruzar as dezenas com as unidades<br>37: Aqui é vezes, não mais | |
 
 ## Degrau 4: Dividir
 
@@ -54,8 +54,8 @@ Os textos saem do próprio app. Os números são exemplos.
 | 22 | 25 − 2 × 6 = 13 | Primeiro a multiplicação: 2 × 6 = 12.<br>Depois a subtração: 25 − 12 = 13. | 138: Primeiro a multiplicação | |
 | 23 | (2 + 3) × 4 = 20 | Primeiro os parênteses: 2 + 3 = 5.<br>Depois a multiplicação: 5 × 4 = 20. | 14: Primeiro os parênteses | |
 | 24 | 9 + 18 ÷ 3 = 15 | Primeiro a divisão: 18 ÷ 3 = 6.<br>Depois a soma: 9 + 6 = 15. | 9: Primeiro a divisão | |
-| 25 | 14 − 3 + 9 = 20 | Da esquerda para a direita: 14 − 3 = 11.<br>Depois: 11 + 9 = 20. | 2: Mais e menos: na ordem em que aparecem | |
-| 26 | 24 ÷ 4 × 2 = 12 | Da esquerda para a direita: 24 ÷ 4 = 6.<br>Depois: 6 × 2 = 12. | 3: Vezes e dividir: na ordem em que aparecem | |
+| 25 | 14 − 3 + 9 = 20 | Da esquerda para a direita: 14 − 3 = 11.<br>Depois: 11 + 9 = 20. | 2: Soma e subtração: da esquerda para a direita | |
+| 26 | 24 ÷ 4 × 2 = 12 | Da esquerda para a direita: 24 ÷ 4 = 6.<br>Depois: 6 × 2 = 12. | 3: Multiplicação e divisão: da esquerda para a direita | |
 
 ## Degrau 6: Decimais: + e −
 
@@ -72,11 +72,11 @@ Os textos saem do próprio app. Os números são exemplos.
 | :-: | :--- | :--- | :--- | :--- |
 | 31 | 0,5 × 0,3 = 0,15 | Sem a vírgula: 5 × 3 = 15.<br>Casas depois da vírgula, juntando os dois: 2. Dá 0,15. | 15: Faltou a vírgula<br>1,5: Junte as casas dos dois números<br>0,8: Aqui é vezes, não mais | |
 | 32 | 3,4 × 6 = 20,4 | Sem a vírgula: 34 × 6 = 204.<br>Casas depois da vírgula, juntando os dois: 1. Dá 20,4. | 204: Faltou a vírgula<br>9,4: Aqui é vezes, não mais | |
-| 33 | 3,4 × 10 = 34 | Vezes 10: a vírgula anda 1 casa para a direita.<br>3,4 × 10 = 34. | 3,4: Zero depois da vírgula, no fim, não muda o número<br>0,34: A vírgula andou para o lado errado<br>340: São 1 casa, uma para cada zero | |
+| 33 | 3,4 × 10 = 34 | Vezes 10: a vírgula anda 1 casa para a direita.<br>3,4 × 10 = 34. | 3,4: Zero depois da vírgula, no fim, não muda o número<br>0,34: A vírgula andou para o lado errado<br>340: 1 casa para cada zero | |
 | 34 | 4,1 × 100 = 410 | Vezes 100: a vírgula anda 2 casas para a direita.<br>4,1 × 100 = 410. | 4,1: Zero depois da vírgula, no fim, não muda o número<br>0,041: A vírgula andou para o lado errado<br>41: São 2 casas, uma para cada zero | |
 | 35 | 4,8 ÷ 6 = 0,8 | Sem a vírgula: 48 ÷ 6 = 8.<br>Devolva 1 casa depois da vírgula. Dá 0,8. | 8: Faltou a vírgula<br>28,8: Aqui é para dividir | |
 | 36 | 3 ÷ 0,5 = 6 | Tire a vírgula dos dois: vezes 10 em cada um. Fica 30 ÷ 5.<br>30 ÷ 5 = 6. | 0,6: As duas vírgulas somem juntas<br>1,5: Aqui é para dividir | |
-| 37 | 3,4 ÷ 10 = 0,34 | Dividir por 10: a vírgula anda 1 casa para a esquerda.<br>3,4 ÷ 10 = 0,34. | 34: A vírgula andou para o lado errado<br>0,034: São 1 casa, uma para cada zero | |
+| 37 | 3,4 ÷ 10 = 0,34 | Dividir por 10: a vírgula anda 1 casa para a esquerda.<br>3,4 ÷ 10 = 0,34. | 34: A vírgula andou para o lado errado<br>0,034: 1 casa para cada zero | |
 
 ## Degrau 8: Frações
 
@@ -97,9 +97,9 @@ Os textos saem do próprio app. Os números são exemplos.
 | 45 | −7 + 3 = −4 | Você deve 7 e paga 3.<br>Ainda deve 4: −7 + 3 = −4. | 4: Vale o sinal do número mais longe do zero<br>−10 ou 10: Os sinais são diferentes | |
 | 46 | −3 + 8 = 5 | Você deve 3 e paga 8.<br>Sobra 5: −3 + 8 = 5. | −5: Vale o sinal do número mais longe do zero<br>−11 ou 11: Os sinais são diferentes | |
 | 47 | 5 − 9 = −4 | Você tem 5 e gasta 9.<br>Fica devendo 4: 5 − 9 = −4. | 4: Vale o sinal do número mais longe do zero<br>14 ou −14: Os sinais são diferentes | |
-| 48 | −4 − 6 = −10 | Você deve 4 e gasta mais 6.<br>Agora deve 10: −4 − 6 = −10. | 10: Duas dívidas juntas: a dívida aumenta<br>−2 ou 2: Sinais iguais: junte os dois | |
-| 49 | 6 − (−2) = 8 | Menos com menos vira mais: 6 + 2.<br>Os dois são positivos: 6 + 2 = 8. | 4: Menos com menos vira mais<br>−8: Os dois ficaram positivos | |
-| 50 | −3 + (−5) = −8 | Mais com menos vira menos: −3 − 5.<br>Você deve 3 e gasta mais 5.<br>Agora deve 8: −3 − 5 = −8. | 2: Mais com menos vira menos<br>8: Duas dívidas juntas: a dívida aumenta<br>−2: Sinais iguais: junte os dois | |
+| 48 | −4 − 6 = −10 | Você deve 4 e gasta mais 6.<br>Agora deve 10: −4 − 6 = −10. | 10: Duas dívidas juntas: o resultado continua negativo<br>−2 ou 2: Sinais iguais: junte os dois | |
+| 49 | 6 − (−2) = 8 | Menos com menos vira mais: 6 + 2.<br>Os dois são positivos: 6 + 2 = 8. | 4: Menos com menos vira mais<br>−8: Os dois ficam positivos: 6 + 2 = 8 | |
+| 50 | −3 + (−5) = −8 | Mais com menos vira menos: −3 − 5.<br>Você deve 3 e gasta mais 5.<br>Agora deve 8: −3 − 5 = −8. | 2: Mais com menos vira menos<br>8: Duas dívidas juntas: o resultado continua negativo<br>−2: Sinais iguais: junte os dois | |
 
 ## Degrau 10: Sinais: × e ÷
 

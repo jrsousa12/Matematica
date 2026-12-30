@@ -220,8 +220,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
-| Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de as telas (A3, prontas no `teste`) irem para o `main` | a revisar |
-| Nomes dos erros das "Contas do dia" no painel (A4), 59 nomes | `materiais/lotes/nomes-erros-painel.md` | antes de o painel 1.23.0 ir para o `main` | a revisar |
+| Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de as telas (A3, prontas no `teste`) irem para o `main` | ✅ revisada e aplicada em 30/12 (app 3.8.1, painel 1.24.3, `teste`) |
+| Nomes dos erros das "Contas do dia" no painel (A4), 59 nomes | `materiais/lotes/nomes-erros-painel.md` | antes de o painel 1.23.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (app 3.8.1, painel 1.24.3, `teste`) |
 | 21 questões no estilo das olimpíadas para o banco comum (lote `estilo-olimpiadas-1`) | `materiais/lotes/estilo-olimpiadas-1.md` | no `teste` desde 30/12 (app 3.7.1); antes do `main` | ✅ revisada e aplicada em 30/12 (app 3.8.0, `teste`) |
 | 40 questões da OBMEP (B3) | `materiais/lotes/olimpiada-obmep.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada em 30/12, sem correções |
 | 40 questões da OLITEF (C1) | `materiais/lotes/olimpiada-olitef.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (2 textos, app 3.8.0, `teste`) |

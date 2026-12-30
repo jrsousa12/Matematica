@@ -81,7 +81,7 @@ export const vezes = {
     }
     const u = b % 10, d = (b - u) / 10, au = a % 10, ad = (a - au) / 10;
     return { ...base, passos: [`${a} × ${u} = ${a * u}.`, `${a} × ${d * 10} = ${a * d * 10}.`, `${a * u} + ${a * d * 10} = ${certa}.`],
-      erros: [erro('sem_deslocar', a * u + a * d, `O ${d} do ${b} vale ${d * 10}`), erro('so_unidades', a * u, `Faltou multiplicar pelo ${d}`),
+      erros: [erro('sem_deslocar', a * u + a * d, `O ${d} do ${b} vale ${d * 10}`), erro('so_unidades', a * u, `Faltou multiplicar pela dezena (o ${d} do ${b})`),
         erro('sem_cruzar', ad * d * 100 + au * u, 'Faltou cruzar as dezenas com as unidades'), trocou],
       resolvida: { sinal: '×', linhas, vai: '', res: [String(a * u), String(a * d * 10), String(certa)] } };
   },
@@ -124,9 +124,9 @@ const FORMAS = {
   mais_dividir: { sortear: (s) => { const c = s.int(2, 6); return [c * s.int(1, 5), c * s.int(2, 9), c]; },
     ver: (a, b, c) => [`${a} + ${b} ÷ ${c}`, a + b / c, (a + b) / c, DIV, [`${DIV}: ${b} ÷ ${c} = ${b / c}.`, `Depois a soma: ${a} + ${b / c} = ${a + b / c}.`]] },
   menos_mais: { sortear: (s) => { const b = s.int(2, 9), c = s.int(2, 9); return [b + c + s.int(1, 12), b, c]; },
-    ver: (a, b, c) => [`${a} − ${b} + ${c}`, a - b + c, a - (b + c), 'Mais e menos: na ordem em que aparecem', [`Da esquerda para a direita: ${a} − ${b} = ${a - b}.`, `Depois: ${a - b} + ${c} = ${a - b + c}.`]] },
+    ver: (a, b, c) => [`${a} − ${b} + ${c}`, a - b + c, a - (b + c), 'Soma e subtração: da esquerda para a direita', [`Da esquerda para a direita: ${a} − ${b} = ${a - b}.`, `Depois: ${a - b} + ${c} = ${a - b + c}.`]] },
   dividir_vezes: { sortear: (s) => { const b = s.int(2, 4), c = s.int(2, 4); return [b * c * s.int(2, 5), b, c]; },
-    ver: (a, b, c) => [`${a} ÷ ${b} × ${c}`, (a / b) * c, a / (b * c), 'Vezes e dividir: na ordem em que aparecem', [`Da esquerda para a direita: ${a} ÷ ${b} = ${a / b}.`, `Depois: ${a / b} × ${c} = ${(a / b) * c}.`]] },
+    ver: (a, b, c) => [`${a} ÷ ${b} × ${c}`, (a / b) * c, a / (b * c), 'Multiplicação e divisão: da esquerda para a direita', [`Da esquerda para a direita: ${a} ÷ ${b} = ${a / b}.`, `Depois: ${a / b} × ${c} = ${(a / b) * c}.`]] },
 };
 export const ordem = {
   sortear: (s) => { const f = s.pick(Object.keys(FORMAS)); return [f, ...FORMAS[f].sortear(s)]; },
