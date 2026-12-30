@@ -1,0 +1,61 @@
+[
+  {
+    "id": "9N1.4_q067",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a cota que quatro mergulhadores atingiram em relação ao nível do mar. Qual mergulhador desceu mais fundo (menor cota)?",
+    "explicacao_acerto": "Correto! Igualando as casas decimais: −18,50 < −18,45 < −18,40 < −18,09, logo Fábio desceu mais fundo.",
+    "explicacao_erro": "A resposta certa é Fábio. Quanto mais negativo o valor, maior a profundidade: −18,50 m é o menor número.",
+    "alternativas": [
+      "Davi",
+      "Caio",
+      "Fábio",
+      "Enzo"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "−18,09 m é a cota mais próxima da superfície (maior número entre os quatro).",
+      "B": "−18,40 m é menos profundo que −18,50 m.",
+      "D": "−18,45 m é menos profundo que −18,50 m."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.4.json",
+    "habilidadeDoArquivo": "9N1.4",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Mergulho",
+        "cabecalho": [
+          "Mergulhador",
+          "Cota (m)"
+        ],
+        "linhas": [
+          [
+            "Caio",
+            "−18,4"
+          ],
+          [
+            "Davi",
+            "−18,09"
+          ],
+          [
+            "Enzo",
+            "−18,45"
+          ],
+          [
+            "Fábio",
+            "−18,5"
+          ]
+        ]
+      },
+      "descricao": "Tabela de cotas em metros: Caio −18,4; Davi −18,09; Enzo −18,45; Fábio −18,5."
+    }
+  }
+]

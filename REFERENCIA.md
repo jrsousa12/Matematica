@@ -299,6 +299,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, sem versão nova: rascunhos de 3 figuras (9N1.4_q067, 9N2.2_q006, 9M2.4_q006)** para aprovar.
 - **30/12, sem versão nova: ferramenta `receber-olimpiada.mjs`** (recebe, confere e aprova os lotes da OLITEF), com teste.
 - **30/12, app 3.9.0 (`teste`): treino das olimpíadas em rodadas de 10** (5 fáceis, 3 médias, 2 difíceis; erradas depois das novas; "Fazer mais 10") e lotes 1 e 2 da OLITEF no app (200 questões de olimpíada).
 - **30/12, sem versão nova: lote 2 da OLITEF (consumo) recebido**, 50 aceitas, em rascunho; prévia do treino em rodadas de 10 enviada.
