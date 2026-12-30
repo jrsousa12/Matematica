@@ -1,17 +1,29 @@
 # Lote estilo-olimpiadas-1: revisão (9A2.1, 9A2.3, 9E2.1, 9E2.4, 9G2.3, 9G2.4, 9M2.3, 9M2.4, 9N1.4, 9N2.1, 9N2.2, 9N2.3, 9N2.4, 2026-12-30)
 
-Pacote do professor de 30/12/2026 (24 questões no estilo da OBMEP e da OLITEF, com 4 alternativas), habilidades corrigidas pelo Claude. O código entre parênteses é o do pacote. **21 aceitas e 0 recusadas** de 21. Nada disto está no app: só entra depois que você aprovar.
+Pacote do professor de 30/12/2026 (24 questões no estilo da OBMEP e da OLITEF, com 4 alternativas), habilidades corrigidas pelo Claude. Em 30/12, a pedido do professor, o Claude corrigiu 9 questões (lista em "O que mudou"). O código entre parênteses é o do pacote. **21 aceitas e 0 recusadas** de 21. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
 - Imagens: 4 conferidas, 0 com problema, 0 sem conferência
 - Tipos: multipla_escolha 15, numerica 5, verdadeiro_falso 1
-- Dificuldades: dificil 14, media 6, facil 1
+- Dificuldades: dificil 12, media 6, facil 3
 - Letra certa (múltipla escolha): A 4, B 4, C 3, D 4
 
 
 ## Mensagem para o Gemini
 
-> Você é professor de Matemática do 9º ano. Revise as questões abaixo, uma por uma: (1) o enunciado está claro e sem duas leituras possíveis? (2) só uma resposta está certa? (3) o motivo de cada alternativa errada explica mesmo o erro do aluno? (4) a dificuldade está certa? (5) a linguagem serve para alunos de 14 e 15 anos? Olhe também cada AVISO. Não mude contas nem habilidades. Responda numa tabela: código, problema, texto corrigido. Se a questão estiver boa, não a coloque na tabela.
+> Você é professor de Matemática do 9º ano. Revise as questões abaixo, uma por uma: (1) o enunciado está claro e sem duas leituras possíveis? (2) só uma resposta está certa? (3) o motivo de cada alternativa errada explica mesmo o erro do aluno? (4) a dificuldade está certa? (5) a linguagem serve para alunos de 14 e 15 anos? Não mude contas nem habilidades. Responda numa tabela: código, problema, texto corrigido. Se a questão estiver boa, não a coloque na tabela.
+
+## O que mudou (9 questões, 30/12/2026)
+
+- 9N2.3_q139 (livro): motivos das letras A, B e C reescritos.
+- 9N2.3_q142 (ganho real): alternativas curtas e do mesmo tamanho (5%, 4,8%, 15% e 2%).
+- 9N2.3_q141 (juros compostos): de "ao mês" para "ao ano"; a conta não muda.
+- 9G2.4_q089 (Pitágoras): de difícil para fácil.
+- 9N2.3_q145 (imposto): de média para fácil.
+- 9G2.3_q089 (polígono): agora o ângulo interno é 3,5 vezes o externo; a resposta segue 9.
+- 9M2.3_q086 (semicírculos): lado de 20 cm, no texto e no desenho; resposta 86 cm².
+- 9N2.3_q144 (desconto): bicicleta de R$ 800,00 com 12%; resposta R$ 704,00.
+- 9N1.4_q098 (frações): agora compara com 1/3 e 1/2, que é a habilidade; de difícil para média.
 
 ## Ficaram de fora do pacote
 
@@ -100,23 +112,22 @@ Ao lançar dois dados comuns de 6 faces simultaneamente, qual é a probabilidade
 _Acerto:_ Correto! Existem 5 + 4 + 3 + 2 + 1 = 15 casos favoráveis em 36 possíveis. Simplificando (15/36) por 3, obtemos (5/12).
 _Erro:_ A resposta certa é 5/12. Some os casos para somas 8, 9, 10, 11 e 12 (15 casos), divida por 36 e simplifique.
 
-### 9G2.3_q089 (código 9G1.9_q201) · múltipla escolha · dificil · contextualizada
+### 9G2.3_q089 (código 9G1.9_q201) · múltipla escolha · dificil
 
-Um arquiteto desenhou um pátio em forma de polígono regular em que cada ângulo interno mede 140°. Quantos lados tem esse polígono?
+Em um polígono regular, cada ângulo interno mede 3,5 vezes o ângulo externo. Quantos lados tem esse polígono?
 
 - A: 8  
-  _erro:_ O octógono regular (8 lados) tem ângulo interno de 135°.
+  _erro:_ Com 8 lados, o externo mede 45° e o interno, 135°: o interno é 3 vezes o externo.
 - B: 10  
-  _erro:_ O decágono regular (10 lados) tem ângulo interno de 144°.
+  _erro:_ Com 10 lados, o externo mede 36° e o interno, 144°: o interno é 4 vezes o externo.
 - C (certa): 9
 - D: 12  
-  _erro:_ O dodecágono regular (12 lados) tem ângulo interno de 150°.
+  _erro:_ Com 12 lados, o externo mede 30° e o interno, 150°: o interno é 5 vezes o externo.
 
-_Acerto:_ Correto! Cada ângulo externo mede 180° − 140° = 40°. Como a soma dos ângulos externos é 360°, o número de lados é 360 ÷ 40 = 9 (eneágono).
-_Erro:_ A resposta certa é 9. Calcule o ângulo externo (180° − 140° = 40°) e divida 360° por 40°.
-> AVISO: muito parecida com a 9G2.3_q009 (mesma pergunta, com 144°)
+_Acerto:_ Correto! O interno e o externo somam 180°. Como o interno vale 3,5 externos, 4,5 externos dão 180°, e cada externo mede 40°. Então 360 ÷ 40 = 9 lados.
+_Erro:_ A resposta certa é 9. Interno + externo = 180°, ou seja, 4,5 externos = 180°. Ache o externo (40°) e divida 360° por ele.
 
-### 9G2.4_q089 (código 9G2.3_q201) · numérica · dificil · contextualizada
+### 9G2.4_q089 (código 9G2.3_q201) · numérica · facil · contextualizada
 
 Na figura, uma formiga vai do ponto A até o ponto B seguindo o caminho preto: sobe 5 cm e anda 12 cm para a direita. Qual é, em centímetros, o comprimento do atalho em linha reta (tracejado)?
 
@@ -130,27 +141,25 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! Pelo teorema de Pitágoras: d² = 5² + 12² = 25 + 144 = 169, logo d = 13 cm.
 _Erro:_ A resposta certa é 13. Como o canto forma um ângulo reto, aplique d² = 5² + 12².
-> AVISO: veio como difícil; é o Pitágoras 5, 12, 13 direto, com o desenho: parece fácil ou média
 
 ### 9M2.3_q086 (código 9G1.5_q201) · múltipla escolha · dificil
 
-Na figura, um quadrado de lado 10 cm tem dois semicírculos brancos apoiados em lados opostos. Usando π = 3,14, qual é a área da região pintada?
+Na figura, um quadrado de lado 20 cm tem dois semicírculos brancos apoiados em lados opostos. Usando π = 3,14, qual é a área da região pintada?
 
-![Quadrado de lado 10 cm com dois semicírculos brancos em lados opostos e região central azul.](../../conteudo-2027/rascunho/imagens/estilo-olimpiadas-1/9M2.3_q086.svg)
-_Imagem:_ Quadrado de lado 10 cm com dois semicírculos brancos em lados opostos e região central azul. SVG 360 × 280, 1 KB
+![Quadrado de lado 20 cm com dois semicírculos brancos em lados opostos e região central azul.](../../conteudo-2027/rascunho/imagens/estilo-olimpiadas-1/9M2.3_q086.svg)
+_Imagem:_ Quadrado de lado 20 cm com dois semicírculos brancos em lados opostos e região central azul. SVG 360 × 280, 1 KB
 _Conferência da imagem:_ rótulos conferidos
 
-- A: 18,5 cm²  
-  _erro:_ Erro de subtração em 100 − 78,5; o correto é 21,5.
-- B (certa): 21,5 cm²
-- C: 25,0 cm²  
-  _erro:_ 25,0 cm² ignora o fator π = 3,14 ao calcular a área circular.
-- D: 78,5 cm²  
-  _erro:_ 78,5 cm² é a área da parte branca (os dois semicírculos), não da parte pintada.
+- A: 96 cm²  
+  _erro:_ Errou a subtração: 400 − 314 é 86, não 96.
+- B (certa): 86 cm²
+- C: 243 cm²  
+  _erro:_ Tirou só um dos semicírculos: 400 − 157 = 243. São dois.
+- D: 314 cm²  
+  _erro:_ 314 cm² é a área da parte branca (os dois semicírculos), não da parte pintada.
 
-_Acerto:_ Correto! Os dois semicírculos formam 1 círculo de raio 5 cm, com área 3,14 × 25 = 78,5 cm². Subtraindo do quadrado (100 cm²), sobram 21,5 cm².
-_Erro:_ A resposta certa é 21,5 cm². Calcule a área do quadrado (100 cm²) e subtraia a área do círculo completo de raio 5 cm (78,5 cm²).
-> AVISO: mesma conta da 9G2.7_q077 (círculo inscrito num quadrado de 10 cm), com outra figura
+_Acerto:_ Correto! Os dois semicírculos formam 1 círculo de raio 10 cm, com área 3,14 × 100 = 314 cm². Subtraindo do quadrado (400 cm²), sobram 86 cm².
+_Erro:_ A resposta certa é 86 cm². Calcule a área do quadrado (400 cm²) e subtraia a área do círculo completo de raio 10 cm (314 cm²).
 
 ### 9M2.4_q086 (código 9M2.3_q201) · múltipla escolha · dificil · contextualizada
 
@@ -167,15 +176,14 @@ Um aquário em forma de bloco retangular mede 50 cm de comprimento, 30 cm de lar
 _Acerto:_ Correto! O volume total é 50 × 30 × 40 = 60 000 cm³ = 60 L. Calculando (3/4) de 60 L, obtemos 45 L.
 _Erro:_ A resposta certa é 45 L. Ache o volume total em litros (60 L) e multiplique por (3/4).
 
-### 9N1.4_q098 (código 9N1.7_q201) · verdadeiro ou falso · dificil
+### 9N1.4_q098 (código 9N1.7_q201) · verdadeiro ou falso · media
 
-Entre quaisquer duas frações positivas diferentes, existe apenas um número finito de outras frações.
+Não existe nenhuma fração maior que (1/3) e menor que (1/2).
 
 - Gabarito: falso
 
-_Acerto:_ Correto! A afirmação é falsa porque os números racionais são densos: sempre podemos calcular a média entre duas frações para obter uma nova fração entre elas, infinitas vezes.
-_Erro:_ A afirmação é falsa. Sempre existe uma fração exatamente no meio de outras duas (a média delas), então há infinitas frações no intervalo.
-> AVISO: habilidade mais próxima: nenhuma fala direto de haver sempre outra fração entre duas
+_Acerto:_ Correto! A afirmação é falsa. Um exemplo é (2/5) = 0,4, que fica entre (1/3) (0,333...) e (1/2) (0,5).
+_Erro:_ A afirmação é falsa. Compare na forma decimal: (1/3) é 0,333... e (1/2) é 0,5. Entre eles está 0,4, que é (2/5).
 
 ### 9N2.1_q087 (código 9N2.2_q206) · múltipla escolha · media · contextualizada
 
@@ -223,16 +231,15 @@ _Erro:_ A resposta certa é 15. Calcule (6 × 5) ÷ 2 para não contar a mesma p
 O preço de um livro aumentou 25% em janeiro. Em fevereiro, esse novo preço recebeu um desconto de 20%. Em relação ao preço inicial, o preço final do livro:
 
 - A: aumentou 5%  
-  _erro:_ Não se pode simplesmente somar +25% e −20%, pois o desconto incide sobre um valor maior.
+  _erro:_ Fez 25 − 20 = 5. Mas os 20% de desconto são calculados sobre o preço já aumentado, que é maior.
 - B: diminuiu 5%  
-  _erro:_ O desconto de 20% sobre 125% dá exatamente 25% do valor inicial, não sobra queda.
+  _erro:_ Fez a conta 20 − 25 e leu o resultado como queda. As duas porcentagens são de valores diferentes, então não se subtraem.
 - C: aumentou 4%  
-  _erro:_ O fator final é 1,25 × 0,80 = 1,00, sem acréscimo de 4%.
+  _erro:_ O fator final é 1,25 × 0,80 = 1,00, que não é aumento. Para aumentar 4%, o fator teria de ser 1,04.
 - D (certa): ficou igual ao preço inicial
 
 _Acerto:_ Correto! Usando fator multiplicativo: 1,25 × 0,80 = 1,00. O preço voltou exatamente ao valor inicial.
 _Erro:_ A resposta certa é que ficou igual ao preço inicial. Um aumento de 25% (× 1,25) seguido de desconto de 20% (× 0,80) dá exatamente 1,00.
-> AVISO: o motivo da letra B está confuso ("não sobra queda"); vale reescrever
 
 ### 9N2.3_q140 (código 9N2.2_q202) · múltipla escolha · media · contextualizada
 
@@ -251,35 +258,33 @@ _Erro:_ A resposta certa é R$ 440,00. Calcule 2% de 400 (R$ 8,00 por mês), mul
 
 ### 9N2.3_q141 (código 9N2.2_q203) · múltipla escolha · dificil · contextualizada
 
-Lucas aplicou R$ 1.000,00 em um investimento que rende juros compostos de 10% ao mês. Quanto ele terá ao final de 2 meses?
+Lucas aplicou R$ 1.000,00 em um investimento que rende juros compostos de 10% ao ano. Quanto ele terá ao final de 2 anos?
 
 - A: R$ 1.200,00  
   _erro:_ R$ 1.200,00 é o valor em juros simples, sem juros sobre juros.
 - B: R$ 1.110,00  
-  _erro:_ R$ 1.110,00 aplicou os juros do 2º mês apenas sobre R$ 100,00.
+  _erro:_ R$ 1.110,00 aplicou os juros do 2º ano apenas sobre R$ 100,00.
 - C (certa): R$ 1.210,00
 - D: R$ 1.220,00  
-  _erro:_ R$ 1.220,00 soma R$ 110,00 duas vezes, mas no 1º mês o rendimento é R$ 100,00.
+  _erro:_ R$ 1.220,00 soma R$ 110,00 duas vezes, mas no 1º ano o rendimento é R$ 100,00.
 
-_Acerto:_ Correto! No 1º mês vai para R$ 1.100,00. No 2º mês, os 10% incidem sobre R$ 1.100,00 (+ R$ 110,00), totalizando R$ 1.210,00.
-_Erro:_ A resposta certa é R$ 1.210,00. Em juros compostos, aplique os 10% do 2º mês sobre os R$ 1.100,00 acumulados no 1º mês.
-> AVISO: 10% ao mês é uma taxa muito alta para investimento de verdade; com "ao ano" e "2 anos" a conta é a mesma
+_Acerto:_ Correto! No 1º ano vai para R$ 1.100,00. No 2º ano, os 10% incidem sobre R$ 1.100,00 (+ R$ 110,00), totalizando R$ 1.210,00.
+_Erro:_ A resposta certa é R$ 1.210,00. Em juros compostos, aplique os 10% do 2º ano sobre os R$ 1.100,00 acumulados no 1º ano.
 
 ### 9N2.3_q142 (código 9N2.2_q204) · múltipla escolha · dificil · contextualizada
 
 Um título de renda fixa rendeu 10% em um ano, enquanto a inflação no mesmo período foi de 5%. Qual é o valor mais próximo do ganho real (aumento do poder de compra) desse investimento?
 
-- A: exatamente 5%  
-  _erro:_ Subtrair 10% − 5% é só uma aproximação grosseira; o ganho real exato é menor que 5%.
-- B (certa): cerca de 4,8% (um pouco menos de 5%)
+- A: 5%  
+  _erro:_ Fez 10 − 5. A subtração dá um valor próximo, mas o ganho real é um pouco menor, porque os preços também subiram.
+- B (certa): 4,8%
 - C: 15%  
-  _erro:_ 15% soma a inflação ao rendimento em vez de descontá-la.
-- D: exatamente 2%  
-  _erro:_ 2% divide 10 por 5, o que não representa ganho real.
+  _erro:_ Somou a inflação ao rendimento. A inflação diminui o ganho, não aumenta.
+- D: 2%  
+  _erro:_ Dividiu 10 por 5. O certo é dividir os fatores: 1,10 ÷ 1,05.
 
 _Acerto:_ Correto! O ganho real é calculado pela razão 1,10 ÷ 1,05 ≈ 1,0476, ou seja, cerca de 4,8%.
 _Erro:_ A resposta certa é cerca de 4,8%. Não se subtrai direto as taxas: divide-se (1 + rendimento) por (1 + inflação).
-> AVISO: a alternativa certa é a mais comprida e se explica entre parênteses: pode entregar a resposta
 
 ### 9N2.3_q143 (código 9N2.2_q205) · numérica · media · contextualizada
 
@@ -294,21 +299,20 @@ _Erro:_ A resposta certa é 55. Calcule 250 × 0,22 = 55 reais.
 
 ### 9N2.3_q144 (código 9N2.2_q207) · múltipla escolha · facil · contextualizada
 
-Um tênis que custa R$ 240,00 tem 15% de desconto no pagamento via Pix. Qual é o preço final com o desconto?
+Uma bicicleta custa R$ 800,00. No pagamento via Pix, a loja dá 12% de desconto. Qual é o preço da bicicleta no Pix?
 
-- A (certa): R$ 204,00
-- B: R$ 225,00  
-  _erro:_ R$ 225,00 subtraiu R$ 15,00 em vez de 15% do valor.
-- C: R$ 216,00  
-  _erro:_ R$ 216,00 aplicou apenas 10% de desconto (R$ 24,00).
-- D: R$ 206,00  
-  _erro:_ Erro de subtração em 240 − 36; o certo é R$ 204,00.
+- A (certa): R$ 704,00
+- B: R$ 788,00  
+  _erro:_ Tirou R$ 12,00 em vez de 12% do preço.
+- C: R$ 720,00  
+  _erro:_ Tirou só 10% (R$ 80,00) e esqueceu os outros 2%.
+- D: R$ 96,00  
+  _erro:_ R$ 96,00 é o valor do desconto. A pergunta é quanto se paga.
 
-_Acerto:_ Correto! 10% de 240 é 24 e 5% é 12; logo, o desconto é R$ 36,00. Pagando: 240 − 36 = R$ 204,00.
-_Erro:_ A resposta certa é R$ 204,00. Calcule 15% de 240 (R$ 36,00) e subtraia do preço cheio.
-> AVISO: parecida com a b10_q06 (tênis de R$ 200,00 com 15% de desconto)
+_Acerto:_ Correto! 10% de 800 é 80 e 2% é 16; logo, o desconto é R$ 96,00. Pagando: 800 − 96 = R$ 704,00.
+_Erro:_ A resposta certa é R$ 704,00. Calcule 12% de 800 (R$ 96,00) e subtraia do preço cheio.
 
-### 9N2.3_q145 (código 9N2.2_q209) · numérica · media · contextualizada
+### 9N2.3_q145 (código 9N2.2_q209) · numérica · facil · contextualizada
 
 Um jovem obteve R$ 120,00 de rendimento bruto em uma aplicação financeira. Sabendo que houve desconto de 10% de imposto sobre esse rendimento, quantos reais foram descontados?
 
@@ -318,7 +322,6 @@ Um jovem obteve R$ 120,00 de rendimento bruto em uma aplicação financeira. Sab
 
 _Acerto:_ Correto! 10% de R$ 120,00 equivale a R$ 12,00 descontados de imposto.
 _Erro:_ A resposta certa é 12. Calcule 10% de 120: basta dividir por 10.
-> AVISO: veio como média; é só 10% de 120: parece fácil
 
 ### 9N2.4_q125 (código 9N1.4_q201) · múltipla escolha · dificil
 

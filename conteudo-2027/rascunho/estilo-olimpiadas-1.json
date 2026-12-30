@@ -158,14 +158,14 @@
     "habilidade": "9G2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
-    "contextualizada": true,
+    "contextualizada": false,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
     },
-    "enunciado": "Um arquiteto desenhou um pátio em forma de polígono regular em que cada ângulo interno mede 140°. Quantos lados tem esse polígono?",
+    "enunciado": "Em um polígono regular, cada ângulo interno mede 3,5 vezes o ângulo externo. Quantos lados tem esse polígono?",
     "alternativas": [
       "8",
       "10",
@@ -173,20 +173,20 @@
       "12"
     ],
     "correta": "C",
-    "conta": "360 ÷ (180 - 140)",
-    "explicacao_acerto": "Correto! Cada ângulo externo mede 180° − 140° = 40°. Como a soma dos ângulos externos é 360°, o número de lados é 360 ÷ 40 = 9 (eneágono).",
-    "explicacao_erro": "A resposta certa é 9. Calcule o ângulo externo (180° − 140° = 40°) e divida 360° por 40°.",
+    "conta": "360 ÷ (180 ÷ 4,5)",
+    "explicacao_acerto": "Correto! O interno e o externo somam 180°. Como o interno vale 3,5 externos, 4,5 externos dão 180°, e cada externo mede 40°. Então 360 ÷ 40 = 9 lados.",
+    "explicacao_erro": "A resposta certa é 9. Interno + externo = 180°, ou seja, 4,5 externos = 180°. Ache o externo (40°) e divida 360° por ele.",
     "explicacao_alternativas": {
-      "A": "O octógono regular (8 lados) tem ângulo interno de 135°.",
-      "B": "O decágono regular (10 lados) tem ângulo interno de 144°.",
-      "D": "O dodecágono regular (12 lados) tem ângulo interno de 150°."
+      "A": "Com 8 lados, o externo mede 45° e o interno, 135°: o interno é 3 vezes o externo.",
+      "B": "Com 10 lados, o externo mede 36° e o interno, 144°: o interno é 4 vezes o externo.",
+      "D": "Com 12 lados, o externo mede 30° e o interno, 150°: o interno é 5 vezes o externo."
     }
   },
   {
     "id": "9G2.4_q089",
     "habilidade": "9G2.4",
     "tipo": "numerica",
-    "dificuldade": "dificil",
+    "dificuldade": "facil",
     "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
@@ -229,25 +229,25 @@
     },
     "imagem": {
       "arquivo": "9M2.3_q086.svg",
-      "descricao": "Quadrado de lado 10 cm com dois semicírculos brancos em lados opostos e região central azul.",
+      "descricao": "Quadrado de lado 20 cm com dois semicírculos brancos em lados opostos e região central azul.",
       "fonte": "gemini"
     },
-    "enunciado": "Na figura, um quadrado de lado 10 cm tem dois semicírculos brancos apoiados em lados opostos. Usando π = 3,14, qual é a área da região pintada?",
+    "enunciado": "Na figura, um quadrado de lado 20 cm tem dois semicírculos brancos apoiados em lados opostos. Usando π = 3,14, qual é a área da região pintada?",
     "alternativas": [
-      "18,5 cm²",
-      "21,5 cm²",
-      "25,0 cm²",
-      "78,5 cm²"
+      "96 cm²",
+      "86 cm²",
+      "243 cm²",
+      "314 cm²"
     ],
     "correta": "B",
-    "explicacao_acerto": "Correto! Os dois semicírculos formam 1 círculo de raio 5 cm, com área 3,14 × 25 = 78,5 cm². Subtraindo do quadrado (100 cm²), sobram 21,5 cm².",
-    "explicacao_erro": "A resposta certa é 21,5 cm². Calcule a área do quadrado (100 cm²) e subtraia a área do círculo completo de raio 5 cm (78,5 cm²).",
+    "explicacao_acerto": "Correto! Os dois semicírculos formam 1 círculo de raio 10 cm, com área 3,14 × 100 = 314 cm². Subtraindo do quadrado (400 cm²), sobram 86 cm².",
+    "explicacao_erro": "A resposta certa é 86 cm². Calcule a área do quadrado (400 cm²) e subtraia a área do círculo completo de raio 10 cm (314 cm²).",
     "explicacao_alternativas": {
-      "A": "Erro de subtração em 100 − 78,5; o correto é 21,5.",
-      "C": "25,0 cm² ignora o fator π = 3,14 ao calcular a área circular.",
-      "D": "78,5 cm² é a área da parte branca (os dois semicírculos), não da parte pintada."
+      "A": "Errou a subtração: 400 − 314 é 86, não 96.",
+      "C": "Tirou só um dos semicírculos: 400 − 157 = 243. São dois.",
+      "D": "314 cm² é a área da parte branca (os dois semicírculos), não da parte pintada."
     },
-    "conta": "10 × 10 - 3,14 × 5 × 5"
+    "conta": "20 × 20 - 3,14 × 10 × 10"
   },
   {
     "id": "9M2.4_q086",
@@ -282,7 +282,7 @@
     "id": "9N1.4_q098",
     "habilidade": "9N1.4",
     "tipo": "verdadeiro_falso",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "contextualizada": false,
     "uso": "pratica",
     "ativa": true,
@@ -290,10 +290,10 @@
       "tipo": "autoral",
       "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
     },
-    "enunciado": "Entre quaisquer duas frações positivas diferentes, existe apenas um número finito de outras frações.",
+    "enunciado": "Não existe nenhuma fração maior que <span class=\"frac\"><span>1</span><span>3</span></span> e menor que <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "correta": false,
-    "explicacao_acerto": "Correto! A afirmação é falsa porque os números racionais são densos: sempre podemos calcular a média entre duas frações para obter uma nova fração entre elas, infinitas vezes.",
-    "explicacao_erro": "A afirmação é falsa. Sempre existe uma fração exatamente no meio de outras duas (a média delas), então há infinitas frações no intervalo."
+    "explicacao_acerto": "Correto! A afirmação é falsa. Um exemplo é <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4, que fica entre <span class=\"frac\"><span>1</span><span>3</span></span> (0,333...) e <span class=\"frac\"><span>1</span><span>2</span></span> (0,5).",
+    "explicacao_erro": "A afirmação é falsa. Compare na forma decimal: <span class=\"frac\"><span>1</span><span>3</span></span> é 0,333... e <span class=\"frac\"><span>1</span><span>2</span></span> é 0,5. Entre eles está 0,4, que é <span class=\"frac\"><span>2</span><span>5</span></span>."
   },
   {
     "id": "9N2.1_q087",
@@ -405,9 +405,9 @@
     "explicacao_acerto": "Correto! Usando fator multiplicativo: 1,25 × 0,80 = 1,00. O preço voltou exatamente ao valor inicial.",
     "explicacao_erro": "A resposta certa é que ficou igual ao preço inicial. Um aumento de 25% (× 1,25) seguido de desconto de 20% (× 0,80) dá exatamente 1,00.",
     "explicacao_alternativas": {
-      "A": "Não se pode simplesmente somar +25% e −20%, pois o desconto incide sobre um valor maior.",
-      "B": "O desconto de 20% sobre 125% dá exatamente 25% do valor inicial, não sobra queda.",
-      "C": "O fator final é 1,25 × 0,80 = 1,00, sem acréscimo de 4%."
+      "A": "Fez 25 − 20 = 5. Mas os 20% de desconto são calculados sobre o preço já aumentado, que é maior.",
+      "B": "Fez a conta 20 − 25 e leu o resultado como queda. As duas porcentagens são de valores diferentes, então não se subtraem.",
+      "C": "O fator final é 1,25 × 0,80 = 1,00, que não é aumento. Para aumentar 4%, o fator teria de ser 1,04."
     }
   },
   {
@@ -451,7 +451,7 @@
       "tipo": "autoral",
       "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
     },
-    "enunciado": "Lucas aplicou R$ 1.000,00 em um investimento que rende juros compostos de 10% ao mês. Quanto ele terá ao final de 2 meses?",
+    "enunciado": "Lucas aplicou R$ 1.000,00 em um investimento que rende juros compostos de 10% ao ano. Quanto ele terá ao final de 2 anos?",
     "alternativas": [
       "R$ 1.200,00",
       "R$ 1.110,00",
@@ -459,12 +459,12 @@
       "R$ 1.220,00"
     ],
     "correta": "C",
-    "explicacao_acerto": "Correto! No 1º mês vai para R$ 1.100,00. No 2º mês, os 10% incidem sobre R$ 1.100,00 (+ R$ 110,00), totalizando R$ 1.210,00.",
-    "explicacao_erro": "A resposta certa é R$ 1.210,00. Em juros compostos, aplique os 10% do 2º mês sobre os R$ 1.100,00 acumulados no 1º mês.",
+    "explicacao_acerto": "Correto! No 1º ano vai para R$ 1.100,00. No 2º ano, os 10% incidem sobre R$ 1.100,00 (+ R$ 110,00), totalizando R$ 1.210,00.",
+    "explicacao_erro": "A resposta certa é R$ 1.210,00. Em juros compostos, aplique os 10% do 2º ano sobre os R$ 1.100,00 acumulados no 1º ano.",
     "explicacao_alternativas": {
       "A": "R$ 1.200,00 é o valor em juros simples, sem juros sobre juros.",
-      "B": "R$ 1.110,00 aplicou os juros do 2º mês apenas sobre R$ 100,00.",
-      "D": "R$ 1.220,00 soma R$ 110,00 duas vezes, mas no 1º mês o rendimento é R$ 100,00."
+      "B": "R$ 1.110,00 aplicou os juros do 2º ano apenas sobre R$ 100,00.",
+      "D": "R$ 1.220,00 soma R$ 110,00 duas vezes, mas no 1º ano o rendimento é R$ 100,00."
     },
     "conta": "1000 × 1,1 × 1,1"
   },
@@ -482,18 +482,18 @@
     },
     "enunciado": "Um título de renda fixa rendeu 10% em um ano, enquanto a inflação no mesmo período foi de 5%. Qual é o valor mais próximo do ganho real (aumento do poder de compra) desse investimento?",
     "alternativas": [
-      "exatamente 5%",
-      "cerca de 4,8% (um pouco menos de 5%)",
+      "5%",
+      "4,8%",
       "15%",
-      "exatamente 2%"
+      "2%"
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! O ganho real é calculado pela razão 1,10 ÷ 1,05 ≈ 1,0476, ou seja, cerca de 4,8%.",
     "explicacao_erro": "A resposta certa é cerca de 4,8%. Não se subtrai direto as taxas: divide-se (1 + rendimento) por (1 + inflação).",
     "explicacao_alternativas": {
-      "A": "Subtrair 10% − 5% é só uma aproximação grosseira; o ganho real exato é menor que 5%.",
-      "C": "15% soma a inflação ao rendimento em vez de descontá-la.",
-      "D": "2% divide 10 por 5, o que não representa ganho real."
+      "A": "Fez 10 − 5. A subtração dá um valor próximo, mas o ganho real é um pouco menor, porque os preços também subiram.",
+      "C": "Somou a inflação ao rendimento. A inflação diminui o ganho, não aumenta.",
+      "D": "Dividiu 10 por 5. O certo é dividir os fatores: 1,10 ÷ 1,05."
     }
   },
   {
@@ -537,28 +537,28 @@
       "tipo": "autoral",
       "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
     },
-    "enunciado": "Um tênis que custa R$ 240,00 tem 15% de desconto no pagamento via Pix. Qual é o preço final com o desconto?",
+    "enunciado": "Uma bicicleta custa R$ 800,00. No pagamento via Pix, a loja dá 12% de desconto. Qual é o preço da bicicleta no Pix?",
     "alternativas": [
-      "R$ 204,00",
-      "R$ 225,00",
-      "R$ 216,00",
-      "R$ 206,00"
+      "R$ 704,00",
+      "R$ 788,00",
+      "R$ 720,00",
+      "R$ 96,00"
     ],
     "correta": "A",
-    "explicacao_acerto": "Correto! 10% de 240 é 24 e 5% é 12; logo, o desconto é R$ 36,00. Pagando: 240 − 36 = R$ 204,00.",
-    "explicacao_erro": "A resposta certa é R$ 204,00. Calcule 15% de 240 (R$ 36,00) e subtraia do preço cheio.",
+    "explicacao_acerto": "Correto! 10% de 800 é 80 e 2% é 16; logo, o desconto é R$ 96,00. Pagando: 800 − 96 = R$ 704,00.",
+    "explicacao_erro": "A resposta certa é R$ 704,00. Calcule 12% de 800 (R$ 96,00) e subtraia do preço cheio.",
     "explicacao_alternativas": {
-      "B": "R$ 225,00 subtraiu R$ 15,00 em vez de 15% do valor.",
-      "C": "R$ 216,00 aplicou apenas 10% de desconto (R$ 24,00).",
-      "D": "Erro de subtração em 240 − 36; o certo é R$ 204,00."
+      "B": "Tirou R$ 12,00 em vez de 12% do preço.",
+      "C": "Tirou só 10% (R$ 80,00) e esqueceu os outros 2%.",
+      "D": "R$ 96,00 é o valor do desconto. A pergunta é quanto se paga."
     },
-    "conta": "240 - 240 × 0,15"
+    "conta": "800 - 800 × 0,12"
   },
   {
     "id": "9N2.3_q145",
     "habilidade": "9N2.3",
     "tipo": "numerica",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
