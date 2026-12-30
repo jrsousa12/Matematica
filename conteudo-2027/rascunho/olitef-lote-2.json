@@ -1,0 +1,2447 @@
+[
+ {
+  "id": "olitef_q101",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual das compras abaixo representa um desejo (e não uma necessidade básica) para um estudante?",
+  "alternativas": [
+   "Um fone de ouvido luminoso para jogos.",
+   "Um caderno simples para anotar as aulas.",
+   "Um par de óculos de grau receitado pelo médico.",
+   "Água potável para beber durante o dia.",
+   "Um casaco simples para enfrentar o frio."
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Material escolar básico é necessidade para acompanhar as aulas.",
+   "C": "Óculos de grau receitados são necessidade de saúde e visão.",
+   "D": "Água potável é necessidade vital.",
+   "E": "Agasalho simples para o frio é necessidade básica de vestuário."
+  },
+  "explicacao_acerto": "Certo! O fone luminoso é um desejo, pois dá para estudar e viver bem sem ele.",
+  "explicacao_erro": "Procure o item que não é essencial para saúde, estudo ou sobrevivência.",
+  "resolucao": [
+   {
+    "texto": "Necessidades atendem saúde, moradia, alimentação e estudo básico."
+   },
+   {
+    "texto": "Um fone de ouvido luminoso para jogos é um desejo."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q102",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela lista quatro itens que Tiago quer comprar e seus preços. Ele só tem R$ 150,00 disponíveis. Se comprar apenas as necessidades, quanto dinheiro ainda vai sobrar?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Lista de compras",
+    "cabecalho": [
+     "Item",
+     "Tipo",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "Remédio",
+      "Necessidade",
+      "65"
+     ],
+     [
+      "Camiseta escolar",
+      "Necessidade",
+      "55"
+     ],
+     [
+      "Boné de marca",
+      "Desejo",
+      "70"
+     ],
+     [
+      "Sticker para PC",
+      "Desejo",
+      "25"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 20,00",
+   "R$ 30,00",
+   "R$ 120,00",
+   "R$ 55,00",
+   "R$ 85,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Errou a subtração de 120 de 150 em R$ 10,00.",
+   "C": "Informou o total gasto com as necessidades (65 + 55), não a sobra.",
+   "D": "Descontou o boné e o sticker (95) de 150.",
+   "E": "Descontou apenas o remédio (65) de 150, esquecendo a camiseta."
+  },
+  "explicacao_acerto": "Exato! As necessidades somam R$ 120,00, e de R$ 150,00 sobram R$ 30,00.",
+  "explicacao_erro": "Some apenas os itens marcados como Necessidade e subtraia de R$ 150,00.",
+  "resolucao": [
+   {
+    "texto": "Some apenas as necessidades: remédio e camiseta.",
+    "conta": "65 + 55 = 120"
+   },
+   {
+    "texto": "Subtraia esse total dos R$ 150,00 disponíveis.",
+    "conta": "150 − 120 = 30"
+   },
+   {
+    "texto": "Ainda vão sobrar R$ 30,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q103",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Sofia tem R$ 80,00 para o mês. Seu passe de ônibus para ir à escola custa R$ 60,00 e ela também queria comprar uma camiseta estampada de R$ 50,00. Qual decisão faz mais sentido?",
+  "alternativas": [
+   "Comprar a camiseta e faltar às aulas quando não houver dinheiro para o ônibus.",
+   "Pegar dinheiro emprestado com juros altos para comprar os dois itens.",
+   "Garantir o passe de ônibus primeiro e guardar os R$ 20,00 restantes para a camiseta.",
+   "Gastar os R$ 80,00 em lanches e deixar tanto o passe quanto a camiseta para depois.",
+   "Comprar apenas a camiseta porque está em promoção."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Colocar um desejo acima do transporte escolar prejudica os estudos.",
+   "B": "Endividar-se com juros por um desejo não é saudável.",
+   "D": "Trocar uma necessidade por lanches agrava o problema.",
+   "E": "Promoção não transforma desejo em necessidade."
+  },
+  "explicacao_acerto": "Muito bem! A necessidade (transporte escolar) tem prioridade sobre o desejo.",
+  "explicacao_erro": "Escolha a opção que garante o item essencial sem gerar dívida.",
+  "resolucao": [
+   {
+    "texto": "O passe de ônibus (R$ 60,00) é uma necessidade para ir à escola."
+   },
+   {
+    "texto": "Pagando o passe, sobram R$ 20,00 que podem ser guardados para a camiseta.",
+    "conta": "80 − 60 = 20"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q104",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra quanto Laura gastou no último mês em cada categoria. Qual foi a diferença entre o total gasto com necessidades (Mercado e Conta de luz) e o total gasto com desejos (Roupas extras e Lanches)?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Gastos do mês (R$)",
+    "categorias": [
+     "Mercado",
+     "Luz",
+     "Roupas",
+     "Lanches"
+    ],
+    "series": [
+     {
+      "nome": "Valor",
+      "valores": [
+       520,
+       140,
+       260,
+       180
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 660,00",
+   "R$ 440,00",
+   "R$ 1.100,00",
+   "R$ 220,00",
+   "R$ 180,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Informou apenas o total de necessidades (520 + 140).",
+   "B": "Informou apenas o total de desejos (260 + 180).",
+   "C": "Somou as duas categorias em vez de subtrair.",
+   "E": "Informou apenas o gasto com lanches."
+  },
+  "explicacao_acerto": "Certo! Necessidades somam R$ 660,00, desejos somam R$ 440,00, e a diferença é R$ 220,00.",
+  "explicacao_erro": "Some as duas necessidades, some os dois desejos e subtraia os totais.",
+  "resolucao": [
+   {
+    "texto": "Some as necessidades: Mercado e Luz.",
+    "conta": "520 + 140 = 660"
+   },
+   {
+    "texto": "Some os desejos: Roupas e Lanches.",
+    "conta": "260 + 180 = 440"
+   },
+   {
+    "texto": "Subtraia os dois totais.",
+    "conta": "660 − 440 = 220"
+   },
+   {
+    "texto": "A diferença é de R$ 220,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q105",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aluno tem R$ 200,00 e precisa pagar duas necessidades: material escolar (R$ 95,00) e transporte (R$ 55,00). Ele também quer um livro de R$ 40,00 e um ingresso de cinema de R$ 30,00. Se comprar o que é necessário e o desejo mais caro que couber no saldo, quanto sobrará?",
+  "alternativas": [
+   "R$ 20,00",
+   "R$ 50,00",
+   "R$ 0,00",
+   "R$ 30,00",
+   "R$ 10,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Escolheu o cinema (R$ 30,00) em vez do livro (R$ 40,00).",
+   "B": "Parou após pagar as necessidades, sem comprar o desejo que cabia no saldo.",
+   "C": "Zerou o saldo como se os R$ 50,00 fossem totalmente gastos.",
+   "D": "Errou a subtração de R$ 40,00 em R$ 50,00."
+  },
+  "explicacao_acerto": "Excelente! Sobram R$ 50,00 após as necessidades; o livro de R$ 40,00 cabe e deixa R$ 10,00.",
+  "explicacao_erro": "Desconte as duas necessidades de R$ 200,00 e veja qual dos dois desejos mais caros cabe no saldo.",
+  "resolucao": [
+   {
+    "texto": "Some as duas necessidades.",
+    "conta": "95 + 55 = 150"
+   },
+   {
+    "texto": "Veja quanto sobra depois das necessidades.",
+    "conta": "200 − 150 = 50"
+   },
+   {
+    "texto": "O desejo mais caro que cabe em R$ 50,00 é o livro (R$ 40,00)."
+   },
+   {
+    "texto": "Calcule o saldo final.",
+    "conta": "50 − 40 = 10"
+   },
+   {
+    "texto": "Sobrarão R$ 10,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q106",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma caixa com 12 lápis custa R$ 18,00. Qual é o preço de cada lápis?",
+  "alternativas": [
+   "R$ 1,20",
+   "R$ 2,00",
+   "R$ 1,50",
+   "R$ 0,67",
+   "R$ 1,80"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Errou a divisão: 12 lápis de R$ 1,20 dão R$ 14,40, e não R$ 18,00.",
+   "B": "Arredondou para R$ 2,00 cada lápis (12 × 2 = 24).",
+   "D": "Inverteu a divisão, fazendo 12 ÷ 18.",
+   "E": "Dividiu R$ 18,00 por 10 em vez de 12."
+  },
+  "explicacao_acerto": "Certo! R$ 18,00 divididos por 12 lápis dão R$ 1,50 por unidade.",
+  "explicacao_erro": "Divida o preço total pela quantidade de lápis.",
+  "resolucao": [
+   {
+    "texto": "Divida o preço total por 12.",
+    "conta": "18 ÷ 12 = 1,5"
+   },
+   {
+    "texto": "Cada lápis custa R$ 1,50."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q107",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra duas marcas iguais de detergente em embalagens diferentes. Qual é o preço por litro da opção mais barata?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Detergente",
+    "cabecalho": [
+     "Embalagem",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "500 mL",
+      "3,00"
+     ],
+     [
+      "2 litros",
+      "10,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 6,00",
+   "R$ 3,00",
+   "R$ 10,00",
+   "R$ 5,00",
+   "R$ 4,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esse é o preço por litro da embalagem de 500 mL (3 × 2), que é mais cara.",
+   "B": "Informou o preço da embalagem de 500 mL sem converter para litro.",
+   "C": "Informou o preço total da embalagem de 2 litros, sem dividir por 2.",
+   "E": "Errou a divisão de 10 por 2."
+  },
+  "explicacao_acerto": "Isso! Na embalagem de 2 litros o litro sai por R$ 5,00, contra R$ 6,00 na menor.",
+  "explicacao_erro": "Calcule o preço de 1 litro em cada embalagem e compare.",
+  "resolucao": [
+   {
+    "texto": "Embalagem de 500 mL (meio litro): 1 litro custa o dobro.",
+    "conta": "3 × 2 = 6"
+   },
+   {
+    "texto": "Embalagem de 2 litros: divida o preço por 2.",
+    "conta": "10 ÷ 2 = 5"
+   },
+   {
+    "texto": "A opção mais barata sai por R$ 5,00 o litro."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q108",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um sabão em pó é vendido no pacote de 800 g por R$ 12,00 e no pacote de 2 kg por R$ 28,00. Quanto custa 1 kg do produto no pacote mais vantajoso?",
+  "alternativas": [
+   "R$ 15,00",
+   "R$ 12,00",
+   "R$ 28,00",
+   "R$ 16,00",
+   "R$ 14,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Esse é o preço por kg do pacote de 800 g (12 ÷ 0,8), que é mais caro.",
+   "B": "Informou o preço do pacote de 800 g como se fosse 1 kg.",
+   "C": "Informou o preço total do pacote de 2 kg.",
+   "D": "Errou o cálculo do preço por kg no pacote de 2 kg."
+  },
+  "explicacao_acerto": "Exato! No pacote de 2 kg o quilo sai por R$ 14,00, mais barato que R$ 15,00.",
+  "explicacao_erro": "Converta as quantidades para kg e divida o preço pelo peso.",
+  "resolucao": [
+   {
+    "texto": "Pacote de 800 g (0,8 kg): preço por kg.",
+    "conta": "12 ÷ 0,8 = 15"
+   },
+   {
+    "texto": "Pacote de 2 kg: preço por kg.",
+    "conta": "28 ÷ 2 = 14"
+   },
+   {
+    "texto": "O pacote mais vantajoso custa R$ 14,00 por kg."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q109",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela apresenta quatro pacotes do mesmo tipo de papel higiênico. Em qual opção cada rolo sai mais barato?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Papel higiênico",
+    "cabecalho": [
+     "Pacote",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "4 rolos",
+      "8,00"
+     ],
+     [
+      "8 rolos",
+      "15,20"
+     ],
+     [
+      "12 rolos",
+      "21,60"
+     ],
+     [
+      "16 rolos",
+      "30,40"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Pacote de 12 rolos",
+   "Pacote de 4 rolos",
+   "Pacote de 8 rolos",
+   "Pacote de 16 rolos",
+   "Todos têm o mesmo preço por rolo"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "No pacote de 4 rolos, cada rolo custa R$ 2,00 (mais caro).",
+   "C": "No pacote de 8 rolos, cada rolo custa R$ 1,90.",
+   "D": "No pacote de 16 rolos, cada rolo custa R$ 1,90.",
+   "E": "Os preços por rolo variam entre R$ 1,80 e R$ 2,00."
+  },
+  "explicacao_acerto": "Ótima análise! Nem sempre o maior pacote é o mais barato: o de 12 rolos sai a R$ 1,80 cada.",
+  "explicacao_erro": "Divida o preço pela quantidade de rolos em cada linha da tabela.",
+  "resolucao": [
+   {
+    "texto": "4 rolos: 8 ÷ 4 = R$ 2,00 por rolo.",
+    "conta": "8 ÷ 4 = 2"
+   },
+   {
+    "texto": "8 rolos: 15,20 ÷ 8 = R$ 1,90 por rolo.",
+    "conta": "15,2 ÷ 8 = 1,9"
+   },
+   {
+    "texto": "12 rolos: 21,60 ÷ 12 = R$ 1,80 por rolo.",
+    "conta": "21,6 ÷ 12 = 1,8"
+   },
+   {
+    "texto": "16 rolos: 30,40 ÷ 16 = R$ 1,90 por rolo.",
+    "conta": "30,4 ÷ 16 = 1,9"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q110",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um mercado vende queijo fatiado em bandeja de 250 g por R$ 13,50, enquanto no balcão o quilo custa R$ 50,00. Uma família precisa de 1,5 kg de queijo. Quanto ela economiza se comprar no balcão em vez de comprar bandejas?",
+  "alternativas": [
+   "R$ 4,00",
+   "R$ 6,00",
+   "R$ 13,50",
+   "R$ 3,00",
+   "R$ 7,50"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Calculou a economia para apenas 1 kg (54 − 50).",
+   "C": "Informou o preço de uma bandeja de 250 g.",
+   "D": "Calculou a diferença para apenas 750 g (3 bandejas).",
+   "E": "Calculou o quilo em bandejas como R$ 55,00, mas 4 × 13,50 são R$ 54,00."
+  },
+  "explicacao_acerto": "Excelente! Seis bandejas custam R$ 81,00, contra R$ 75,00 no balcão: economia de R$ 6,00.",
+  "explicacao_erro": "Ache quantas bandejas de 250 g dão 1,5 kg, calcule os dois preços totais e subtraia.",
+  "resolucao": [
+   {
+    "texto": "Para 1,5 kg (1.500 g), são necessárias 6 bandejas.",
+    "conta": "1.500 ÷ 250 = 6"
+   },
+   {
+    "texto": "Preço comprando 6 bandejas.",
+    "conta": "6 × 13,5 = 81"
+   },
+   {
+    "texto": "Preço de 1,5 kg no balcão.",
+    "conta": "1,5 × 50 = 75"
+   },
+   {
+    "texto": "Diferença (economia).",
+    "conta": "81 − 75 = 6"
+   },
+   {
+    "texto": "A economia é de R$ 6,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q111",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma livraria anuncia: 'Na compra de um livro de R$ 40,00, o segundo sai com 50% de desconto'. Quanto paga quem leva dois livros?",
+  "alternativas": [
+   "R$ 40,00",
+   "R$ 80,00",
+   "R$ 50,00",
+   "R$ 70,00",
+   "R$ 60,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Aplicou 50% nos dois livros juntos em vez de só no segundo.",
+   "B": "Somou o preço cheio dos dois livros sem aplicar o desconto.",
+   "C": "Descontou R$ 30,00 do segundo livro em vez de metade (R$ 20,00).",
+   "D": "Descontou apenas R$ 10,00 (25%) em vez de R$ 20,00 (50%)."
+  },
+  "explicacao_acerto": "Certo! O primeiro custa R$ 40,00 e o segundo R$ 20,00, somando R$ 60,00.",
+  "explicacao_erro": "Calcule 50% do segundo livro e some com o preço inteiro do primeiro.",
+  "resolucao": [
+   {
+    "texto": "O segundo livro tem 50% de desconto (metade do preço).",
+    "conta": "40 ÷ 2 = 20"
+   },
+   {
+    "texto": "Some o primeiro livro com o segundo.",
+    "conta": "40 + 20 = 60"
+   },
+   {
+    "texto": "Quem leva dois livros paga R$ 60,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q112",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os preços avulsos dos itens de uma lanchonete. Um combo oferece os três itens juntos por R$ 26,00. Quanto se economiza comprando o combo?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Preços avulsos",
+    "cabecalho": [
+     "Item",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "Sanduíche",
+      "18"
+     ],
+     [
+      "Batata",
+      "9"
+     ],
+     [
+      "Suco",
+      "7"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 8,00",
+   "R$ 34,00",
+   "R$ 6,00",
+   "R$ 10,00",
+   "R$ 7,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Informou o total dos itens avulsos (34) sem subtrair o preço do combo.",
+   "C": "Errou a soma dos itens avulsos em R$ 2,00.",
+   "D": "Errou a subtração de 26 em 34.",
+   "E": "Informou o preço do suco avulso."
+  },
+  "explicacao_acerto": "Exato! Avulsos somam R$ 34,00; no combo por R$ 26,00, a economia é de R$ 8,00.",
+  "explicacao_erro": "Some os três preços da tabela e subtraia R$ 26,00.",
+  "resolucao": [
+   {
+    "texto": "Some os três itens comprados separadamente.",
+    "conta": "18 + 9 + 7 = 34"
+   },
+   {
+    "texto": "Subtraia o preço do combo.",
+    "conta": "34 − 26 = 8"
+   },
+   {
+    "texto": "A economia é de R$ 8,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q113",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma loja promove 'leve 5, pague 4' em camisetas que custam R$ 30,00 cada. Qual é o preço médio de cada camiseta para quem aproveita a promoção?",
+  "alternativas": [
+   "R$ 30,00",
+   "R$ 24,00",
+   "R$ 25,00",
+   "R$ 20,00",
+   "R$ 18,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Informou o preço normal sem o desconto da promoção.",
+   "C": "Dividiu R$ 100,00 por 4 em vez de R$ 120,00 por 5.",
+   "D": "Descontou R$ 10,00 de cada peça sem fazer a conta.",
+   "E": "Dividiu R$ 90,00 (3 peças) por 5 em vez de R$ 120,00."
+  },
+  "explicacao_acerto": "Isso! Pagam-se 4 camisetas (R$ 120,00) divididas por 5 peças: R$ 24,00 cada.",
+  "explicacao_erro": "Calcule o total pago por 4 camisetas e divida por 5.",
+  "resolucao": [
+   {
+    "texto": "Valor pago por 4 camisetas.",
+    "conta": "4 × 30 = 120"
+   },
+   {
+    "texto": "Divida pelas 5 camisetas levadas.",
+    "conta": "120 ÷ 5 = 24"
+   },
+   {
+    "texto": "Cada camiseta sai por R$ 24,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q114",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O pictograma mostra quantas barras de cereal de R$ 4,00 cada duas pessoas precisam na semana (cada ícone vale 2 barras). A promoção oferece 'leve 6 e ganhe 25% de desconto'. Se Ana levar só o que precisa ou aproveitar a promoção, em qual opção gasta menos?",
+  "figura": {
+   "molde": "pictograma",
+   "dados": {
+    "titulo": "Barras necessárias",
+    "valorIcone": 2,
+    "itens": [
+     {
+      "rotulo": "Ana",
+      "quantidade": 4
+     },
+     {
+      "rotulo": "Bruno",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "Na promoção de 6 barras, pois gasta R$ 12,00.",
+   "As duas opções custam exatamente R$ 18,00.",
+   "Levando só as 4 barras, pois paga R$ 16,00 contra R$ 18,00.",
+   "Na promoção de 6 barras, pois cada barra fica de graça.",
+   "Levando só as 4 barras, pois paga R$ 12,00."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "6 barras com 25% de desconto custam R$ 18,00, não R$ 12,00.",
+   "B": "4 barras custam R$ 16,00 e 6 na promoção custam R$ 18,00.",
+   "D": "O desconto é de 25%, não de 100%.",
+   "E": "4 barras × R$ 4,00 dão R$ 16,00, não R$ 12,00."
+  },
+  "explicacao_acerto": "Correto! Mesmo com o preço unitário menor, levar mais do que precisa faz gastar mais no total.",
+  "explicacao_erro": "Compare o preço total de 4 barras com o preço total de 6 barras já com 25% de desconto.",
+  "resolucao": [
+   {
+    "texto": "Preço de 4 barras sem promoção.",
+    "conta": "4 × 4 = 16"
+   },
+   {
+    "texto": "Preço cheio de 6 barras.",
+    "conta": "6 × 4 = 24"
+   },
+   {
+    "texto": "Com 25% de desconto (paga 75%).",
+    "conta": "75/100 × 24 = 18"
+   },
+   {
+    "texto": "Levando só as 4 barras, gasta menos (R$ 16,00 contra R$ 18,00)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q115",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Duas promoções valem para um mesmo creme de R$ 50,00. A loja A oferece 'leve 3 e pague 2'. A loja B oferece '30% de desconto na compra de 3 unidades'. Quem vai comprar 3 unidades economiza quanto escolhendo a melhor loja em vez da outra?",
+  "alternativas": [
+   "R$ 15,00",
+   "R$ 10,00",
+   "R$ 20,00",
+   "R$ 5,00",
+   "R$ 0,00 (são iguais)"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou 10% do total de R$ 150,00 em vez da diferença entre as duas lojas.",
+   "B": "Errou o desconto da loja B (30% de 150 são R$ 45,00, não R$ 40,00).",
+   "C": "Errou o total da loja B: usou R$ 120,00 em vez de R$ 105,00.",
+   "E": "Na loja A paga-se R$ 100,00 e na loja B paga-se R$ 105,00; não são iguais."
+  },
+  "explicacao_acerto": "Excelente! A loja A sai por R$ 100,00 e a B por R$ 105,00, dando diferença de R$ 5,00.",
+  "explicacao_erro": "Calcule o total a pagar por 3 unidades na loja A e na loja B e depois subtraia.",
+  "resolucao": [
+   {
+    "texto": "Na loja A (leve 3, pague 2).",
+    "conta": "2 × 50 = 100"
+   },
+   {
+    "texto": "Na loja B: preço cheio de 3 unidades.",
+    "conta": "3 × 50 = 150"
+   },
+   {
+    "texto": "Tire 30% (paga 70% de 150).",
+    "conta": "70/100 × 150 = 105"
+   },
+   {
+    "texto": "Diferença entre as duas lojas.",
+    "conta": "105 − 100 = 5"
+   },
+   {
+    "texto": "A economia é de R$ 5,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q116",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma bicicleta custa R$ 800,00 à vista ou pode ser paga em 5 parcelas iguais de R$ 175,00. Qual é o valor total pago na opção parcelada?",
+  "alternativas": [
+   "R$ 850,00",
+   "R$ 875,00",
+   "R$ 900,00",
+   "R$ 825,00",
+   "R$ 775,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Multiplicou 5 × 170 em vez de 5 × 175.",
+   "C": "Multiplicou 5 × 180 em vez de 5 × 175.",
+   "D": "Multiplicou 5 × 165 em vez de 5 × 175.",
+   "E": "Multiplicou 5 × 155 em vez de 5 × 175."
+  },
+  "explicacao_acerto": "Certo! 5 parcelas de R$ 175,00 somam R$ 875,00.",
+  "explicacao_erro": "Multiplique o número de parcelas pelo valor de cada uma.",
+  "resolucao": [
+   {
+    "texto": "Multiplique 5 parcelas por R$ 175,00.",
+    "conta": "5 × 175 = 875"
+   },
+   {
+    "texto": "O total pago parcelado é de R$ 875,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q117",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra duas formas de pagar uma geladeira. Quantos reais mais cara é a opção parcelada em relação à compra à vista?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Geladeira",
+    "cabecalho": [
+     "Forma",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "À vista",
+      "R$ 2.100,00"
+     ],
+     [
+      "Parcelado",
+      "10 × R$ 235,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 2.350,00",
+   "R$ 350,00",
+   "R$ 250,00",
+   "R$ 150,00",
+   "R$ 100,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Informou o total parcelado sem subtrair o preço à vista.",
+   "B": "Errou a subtração de 2.100 de 2.350.",
+   "D": "Errou a subtração em R$ 100,00 para menos.",
+   "E": "Errou a subtração: 2.350 − 2.100 é 250, e não 100."
+  },
+  "explicacao_acerto": "Exato! Parcelado sai por R$ 2.350,00, ou seja, R$ 250,00 a mais que à vista.",
+  "explicacao_erro": "Calcule o total das 10 parcelas e subtraia R$ 2.100,00.",
+  "resolucao": [
+   {
+    "texto": "Total das 10 parcelas.",
+    "conta": "10 × 235 = 2.350"
+   },
+   {
+    "texto": "Subtraia o valor à vista.",
+    "conta": "2.350 − 2.100 = 250"
+   },
+   {
+    "texto": "A opção parcelada é R$ 250,00 mais cara."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q118",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um sofá custa R$ 1.800,00 à vista. Na forma parcelada, o cliente dá R$ 400,00 de entrada e paga mais 4 parcelas iguais de R$ 390,00. Quanto ele paga a mais por parcelar?",
+  "alternativas": [
+   "R$ 1.960,00",
+   "R$ 240,00",
+   "R$ 200,00",
+   "R$ 160,00",
+   "R$ 120,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Informou o total pago no parcelamento, não a diferença.",
+   "B": "Descontou R$ 1.560,00 de R$ 1.800,00 sem somar a entrada.",
+   "C": "Errou a soma de 400 com 1.560 em R$ 40,00.",
+   "E": "Multiplicou 4 × 380 em vez de 4 × 390."
+  },
+  "explicacao_acerto": "Isso! Entrada (400) mais parcelas (1.560) somam R$ 1.960,00, ou R$ 160,00 a mais.",
+  "explicacao_erro": "Calcule o total parcelado (entrada + 4 parcelas) e subtraia R$ 1.800,00.",
+  "resolucao": [
+   {
+    "texto": "Valor das 4 parcelas.",
+    "conta": "4 × 390 = 1.560"
+   },
+   {
+    "texto": "Some a entrada para achar o total parcelado.",
+    "conta": "400 + 1.560 = 1.960"
+   },
+   {
+    "texto": "Subtraia o valor à vista.",
+    "conta": "1.960 − 1.800 = 160"
+   },
+   {
+    "texto": "Ele paga R$ 160,00 a mais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q119",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico compara o valor final de um fogão em duas opções de pagamento: com desconto no Pix e parcelado sem juros no cartão. Qual é a porcentagem de desconto oferecida no Pix em relação ao preço parcelado?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Preço do fogão (R$)",
+    "categorias": [
+     "Pix",
+     "Parcelado"
+    ],
+    "series": [
+     {
+      "nome": "Total",
+      "valores": [
+       900,
+       1000
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "90%",
+   "11%",
+   "20%",
+   "5%",
+   "10%"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Informou a porcentagem paga (90%), não o desconto (10%).",
+   "B": "Dividiu o desconto de R$ 100,00 pelo preço do Pix (900) em vez de 1.000.",
+   "C": "Dobrou a porcentagem correta.",
+   "D": "Dividiu o desconto por 2.000 em vez de 1.000."
+  },
+  "explicacao_acerto": "Correto! Um desconto de R$ 100,00 sobre R$ 1.000,00 equivale a 10%.",
+  "explicacao_erro": "Subtraia os dois preços para achar o desconto e divida pelo valor parcelado.",
+  "resolucao": [
+   {
+    "texto": "Desconto em reais no Pix.",
+    "conta": "1.000 − 900 = 100"
+   },
+   {
+    "texto": "Divida pelo preço parcelado.",
+    "conta": "100 ÷ 1.000 = 0,1"
+   },
+   {
+    "texto": "Em porcentagem, o desconto é de 10%.",
+    "conta": "0,1 × 100 = 10"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q120",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um notebook custa R$ 3.000,00 à vista. A loja oferece 8% de desconto no Pix ou 10 parcelas fixas de R$ 325,00. Qual é a diferença em reais entre pagar parcelado e pagar no Pix?",
+  "alternativas": [
+   "R$ 490,00",
+   "R$ 250,00",
+   "R$ 240,00",
+   "R$ 510,00",
+   "R$ 450,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Comparou o parcelado com o preço cheio à vista (3.250 − 3.000), esquecendo o desconto do Pix.",
+   "C": "Informou apenas o desconto do Pix (8% de 3.000).",
+   "D": "Errou o cálculo do desconto (tirou 8% como se fossem R$ 260,00).",
+   "E": "Arredondou o desconto para R$ 200,00."
+  },
+  "explicacao_acerto": "Perfeito! No Pix sai por R$ 2.760,00 e parcelado por R$ 3.250,00: diferença de R$ 490,00.",
+  "explicacao_erro": "Calcule o valor com 8% de desconto no Pix, calcule o total das 10 parcelas e subtraia.",
+  "resolucao": [
+   {
+    "texto": "Desconto de 8% no Pix.",
+    "conta": "8/100 × 3.000 = 240"
+   },
+   {
+    "texto": "Preço final no Pix.",
+    "conta": "3.000 − 240 = 2.760"
+   },
+   {
+    "texto": "Total das 10 parcelas.",
+    "conta": "10 × 325 = 3.250"
+   },
+   {
+    "texto": "Diferença entre os dois valores.",
+    "conta": "3.250 − 2.760 = 490"
+   },
+   {
+    "texto": "A diferença é de R$ 490,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q121",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Na padaria, Marta comprou 2 litros de leite de R$ 5,50 cada e 1 queijo de R$ 14,00. Quanto ela gastou no total?",
+  "alternativas": [
+   "R$ 19,50",
+   "R$ 24,00",
+   "R$ 26,00",
+   "R$ 25,00",
+   "R$ 22,50"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Contou apenas 1 litro de leite (5,50 + 14).",
+   "B": "Errou a multiplicação de 2 × 5,50 (fez 10 em vez de 11).",
+   "C": "Somou R$ 1,00 a mais no total.",
+   "E": "Errou o preço dos 2 litros: são R$ 11,00, e não R$ 8,50."
+  },
+  "explicacao_acerto": "Certo! Dois leites custam R$ 11,00 e mais R$ 14,00 do queijo dão R$ 25,00.",
+  "explicacao_erro": "Multiplique o leite por 2 e some com o queijo.",
+  "resolucao": [
+   {
+    "texto": "Custo dos 2 litros de leite.",
+    "conta": "2 × 5,5 = 11"
+   },
+   {
+    "texto": "Some o valor do queijo.",
+    "conta": "11 + 14 = 25"
+   },
+   {
+    "texto": "Marta gastou R$ 25,00 no total."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q122",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os itens comprados por Henrique numa papelaria. Ele pagou com uma nota de R$ 100,00. Quanto recebeu de troco?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Compra na papelaria",
+    "cabecalho": [
+     "Item",
+     "Qtd",
+     "Preço un."
+    ],
+    "linhas": [
+     [
+      "Pasta",
+      "2",
+      "R$ 15,00"
+     ],
+     [
+      "Estojo",
+      "1",
+      "R$ 28,00"
+     ],
+     [
+      "Borracha",
+      "3",
+      "R$ 4,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 70,00",
+   "R$ 53,00",
+   "R$ 47,00",
+   "R$ 20,00",
+   "R$ 30,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Informou o total gasto (70), não o troco.",
+   "B": "Somou apenas os preços unitários (15 + 28 + 4 = 47) e subtraiu de 100.",
+   "C": "Informou a soma dos preços unitários sem multiplicar pela quantidade.",
+   "D": "Errou a soma das pastas e borrachas em R$ 10,00."
+  },
+  "explicacao_acerto": "Exato! A compra deu R$ 70,00, então o troco de R$ 100,00 foi R$ 30,00.",
+  "explicacao_erro": "Multiplique cada preço pela quantidade, some tudo e subtraia de R$ 100,00.",
+  "resolucao": [
+   {
+    "texto": "2 pastas: 2 × 15 = 30. 3 borrachas: 3 × 4 = 12.",
+    "conta": "30 + 28 + 12 = 70"
+   },
+   {
+    "texto": "Calcule o troco de R$ 100,00.",
+    "conta": "100 − 70 = 30"
+   },
+   {
+    "texto": "Henrique recebeu R$ 30,00 de troco."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q123",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aluno levou R$ 40,00 para comprar sucos de R$ 6,00 cada na festa da escola. Qual é o número máximo de sucos que ele consegue comprar?",
+  "alternativas": [
+   "6 sucos",
+   "7 sucos",
+   "5 sucos",
+   "8 sucos",
+   "4 sucos"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "7 sucos custariam R$ 42,00, ultrapassando os R$ 40,00.",
+   "C": "5 sucos custam R$ 30,00, ainda sobrando dinheiro para mais um.",
+   "D": "8 sucos custariam R$ 48,00.",
+   "E": "4 sucos custam R$ 24,00."
+  },
+  "explicacao_acerto": "Isso! 6 sucos custam R$ 36,00 e ainda sobram R$ 4,00; para 7 faltariam R$ 2,00.",
+  "explicacao_erro": "Divida 40 por 6 e considere apenas a parte inteira.",
+  "resolucao": [
+   {
+    "texto": "6 sucos custam R$ 36,00.",
+    "conta": "6 × 6 = 36"
+   },
+   {
+    "texto": "Sobram R$ 4,00, que não bastam para o sétimo suco.",
+    "conta": "40 − 36 = 4"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q124",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra os preços das frutas na feira. Paulo levou R$ 50,00, comprou 2 kg de maçã e 3 kg de banana. Quanto dinheiro ainda sobra para comprar laranja?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Preços na feira (kg)",
+    "cabecalho": [
+     "Fruta",
+     "Preço/kg (R$)"
+    ],
+    "linhas": [
+     [
+      "Maçã",
+      "9,00"
+     ],
+     [
+      "Banana",
+      "6,00"
+     ],
+     [
+      "Laranja",
+      "5,00"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 36,00",
+   "R$ 14,00",
+   "R$ 18,00",
+   "R$ 20,00",
+   "R$ 12,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Informou o total gasto com maçã e banana (18 + 18).",
+   "C": "Informou apenas o custo dos 2 kg de maçã (ou dos 3 kg de banana).",
+   "D": "Contou só 2 kg de banana em vez de 3 (50 − 18 − 12).",
+   "E": "Errou a subtração de 36 de 50."
+  },
+  "explicacao_acerto": "Correto! Maçãs (R$ 18,00) e bananas (R$ 18,00) somam R$ 36,00, restando R$ 14,00.",
+  "explicacao_erro": "Calcule o gasto com maçãs e bananas e subtraia de R$ 50,00.",
+  "resolucao": [
+   {
+    "texto": "2 kg de maçã.",
+    "conta": "2 × 9 = 18"
+   },
+   {
+    "texto": "3 kg de banana.",
+    "conta": "3 × 6 = 18"
+   },
+   {
+    "texto": "Total gasto.",
+    "conta": "18 + 18 = 36"
+   },
+   {
+    "texto": "Subtraia de R$ 50,00.",
+    "conta": "50 − 36 = 14"
+   },
+   {
+    "texto": "Ainda sobram R$ 14,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q125",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa cantina, o salgado custa R$ 7,50, o suco custa R$ 4,50 e o bolo custa R$ 6,00. Quatro amigos pediram 4 salgados, 4 sucos e 2 bolos. Se dividirem a conta igualmente entre os quatro, quanto cada um pagará?",
+  "alternativas": [
+   "R$ 18,00",
+   "R$ 60,00",
+   "R$ 15,00",
+   "R$ 14,00",
+   "R$ 12,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Considerou que cada um pediu um bolo inteiro (18), em vez de dividir 2 bolos por 4.",
+   "B": "Informou o valor total da mesa (60) sem dividir por 4.",
+   "D": "Errou a divisão de R$ 60,00 por 4.",
+   "E": "Esqueceu os bolos (7,50 + 4,50 = 12)."
+  },
+  "explicacao_acerto": "Ótimo! A conta total é R$ 60,00, e dividida por 4 amigos dá R$ 15,00 cada.",
+  "explicacao_erro": "Some salgados, sucos e os 2 bolos e divida o total por 4.",
+  "resolucao": [
+   {
+    "texto": "4 salgados + 4 sucos.",
+    "conta": "4 × 7,5 + 4 × 4,5 = 48"
+   },
+   {
+    "texto": "2 bolos.",
+    "conta": "2 × 6 = 12"
+   },
+   {
+    "texto": "Total da conta.",
+    "conta": "48 + 12 = 60"
+   },
+   {
+    "texto": "Divida por 4 amigos.",
+    "conta": "60 ÷ 4 = 15"
+   },
+   {
+    "texto": "Cada amigo pagará R$ 15,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q126",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um influenciador publica um vídeo mostrando um tênis e dizendo: 'Todo mundo que tem estilo está usando, link com cupom na descrição'. Qual estratégia de publicidade está sendo usada?",
+  "alternativas": [
+   "Prova social com apelo de influenciador.",
+   "Informação técnica imparcial sobre durabilidade.",
+   "Orientações oficiais de educação financeira.",
+   "Comparação de preços em diferentes lojas.",
+   "Garantia estendida oferecida pelo fabricante."
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "O vídeo não traz dados técnicos imparciais de durabilidade.",
+   "C": "Não é orientação financeira, e sim anúncio de venda.",
+   "D": "O criador não compara preços de concorrentes.",
+   "E": "Não há menção a garantia estendida."
+  },
+  "explicacao_acerto": "Certo! Dizer que 'todo mundo está usando' usa a prova social e o apelo do influenciador.",
+  "explicacao_erro": "Observe a frase que sugere imitar outras pessoas e o uso de cupom por um influenciador.",
+  "resolucao": [
+   {
+    "texto": "O anúncio busca criar a sensação de que ficar sem o produto é ficar de fora."
+   },
+   {
+    "texto": "Essa técnica é conhecida como prova social combinada com marketing de influência."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q127",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra um carrinho de compras online. O site avisa: 'Frete grátis nas compras acima de R$ 100,00'. Para não pagar o frete de R$ 15,00, Amanda colocou no carrinho uma capinha de R$ 35,00 de que não precisava. Quanto ela pagou a mais do que se tivesse pagado o frete?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Carrinho inicial",
+    "cabecalho": [
+     "Item",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "Livro desejado",
+      "80"
+     ],
+     [
+      "Frete normal",
+      "15"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 35,00",
+   "R$ 20,00",
+   "R$ 15,00",
+   "R$ 95,00",
+   "R$ 115,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Informou apenas o preço da capinha, sem descontar o frete economizado.",
+   "C": "Informou o valor do frete original.",
+   "D": "Informou o total da primeira opção (livro + frete).",
+   "E": "Informou o total gasto com a capinha (80 + 35)."
+  },
+  "explicacao_acerto": "Exato! Com frete pagava R$ 95,00; com a capinha pagou R$ 115,00, ou seja, R$ 20,00 a mais.",
+  "explicacao_erro": "Compare o total com frete (80 + 15) com o total com a capinha (80 + 35).",
+  "resolucao": [
+   {
+    "texto": "Total pagando o frete.",
+    "conta": "80 + 15 = 95"
+   },
+   {
+    "texto": "Total comprando a capinha para ganhar frete grátis.",
+    "conta": "80 + 35 = 115"
+   },
+   {
+    "texto": "Diferença paga a mais.",
+    "conta": "115 − 95 = 20"
+   },
+   {
+    "texto": "Amanda pagou R$ 20,00 a mais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q128",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual regra simples ajuda um jovem a evitar compras por impulso ao ver uma promoção tentadora na internet?",
+  "alternativas": [
+   "Comprar imediatamente antes que o anúncio suma da tela.",
+   "Pedir o cartão emprestado para aproveitar logo.",
+   "Esperar um ou dois dias e ver se precisa e se cabe no bolso.",
+   "Olhar apenas o valor da parcela mensal, sem olhar o preço total.",
+   "Seguir mais lojas para receber mais alertas de ofertas."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Agir na pressa é exatamente o que gera compras por impulso.",
+   "B": "Usar crédito alheio agrava o descontrole financeiro.",
+   "D": "Parcelas pequenas podem esconder preços totais altos.",
+   "E": "Mais alertas de ofertas aumentam os gatilhos de impulso."
+  },
+  "explicacao_acerto": "Muito bem! A regra da pausa (esperar 1 ou 2 dias) esfria a emoção do anúncio.",
+  "explicacao_erro": "Procure a atitude que reduz a pressa e envolve reflexão sobre necessidade e orçamento.",
+  "resolucao": [
+   {
+    "texto": "Anúncios usam urgência para forçar decisões rápidas."
+   },
+   {
+    "texto": "Esperar 24 a 48 horas permite decidir com calma se o gasto é necessário e cabe no bolso."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q129",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra o total de compras feitas por impulso por Gustavo antes e depois de ele desligar as notificações de aplicativos de lojas. Qual foi a redução percentual nas compras por impulso de janeiro para março?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Gasto impulso (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "Gasto",
+      "valores": [
+       200,
+       120,
+       80
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "40%",
+   "80%",
+   "120%",
+   "60%",
+   "50%"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Calculou a porcentagem restante em março (80/200), não a redução.",
+   "B": "Confundiu os R$ 80,00 de março com 80%.",
+   "C": "Confundiu os R$ 120,00 reduzidos com 120%.",
+   "E": "Considerou metade de R$ 200,00 (R$ 100,00)."
+  },
+  "explicacao_acerto": "Certo! Caiu R$ 120,00 em relação a R$ 200,00, o que corresponde a 60%.",
+  "explicacao_erro": "Calcule quanto caiu de janeiro para março e divida pelo valor de janeiro.",
+  "resolucao": [
+   {
+    "texto": "Redução em reais de janeiro para março.",
+    "conta": "200 − 80 = 120"
+   },
+   {
+    "texto": "Divida pelo valor inicial (janeiro).",
+    "conta": "120 ÷ 200 = 0,6"
+   },
+   {
+    "texto": "Converta para porcentagem.",
+    "conta": "0,6 × 100 = 60"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q130",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aplicativo oferece 'cupom de R$ 30,00 para compras acima de R$ 150,00'. Lucas só precisava de um fone de R$ 110,00, mas adicionou uma mochila de R$ 45,00 (que não precisa) só para usar o cupom. Quanto ele economizou ou gastou a mais comparado a comprar só o fone?",
+  "alternativas": [
+   "Economizou R$ 30,00.",
+   "Economizou R$ 15,00.",
+   "Gastou exatamente o mesmo valor.",
+   "Gastou R$ 45,00 a mais.",
+   "Gastou R$ 15,00 a mais."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Olhou só o valor do cupom, esquecendo que adicionou R$ 45,00 de produto.",
+   "B": "Inverteu o resultado: ele gastou a mais, não economizou.",
+   "C": "Sem a mochila pagava R$ 110,00; com ela e o cupom pagou R$ 125,00.",
+   "D": "Esqueceu de descontar o cupom de R$ 30,00 dos R$ 45,00 da mochila."
+  },
+  "explicacao_acerto": "Excelente! A mochila (45) menos o cupom (30) ainda deixaram a compra R$ 15,00 mais cara.",
+  "explicacao_erro": "Calcule 110 + 45 − 30 e compare com R$ 110,00.",
+  "resolucao": [
+   {
+    "texto": "Soma dos dois produtos no carrinho.",
+    "conta": "110 + 45 = 155"
+   },
+   {
+    "texto": "Desconte o cupom de R$ 30,00.",
+    "conta": "155 − 30 = 125"
+   },
+   {
+    "texto": "Compare com comprar só o fone (R$ 110,00).",
+    "conta": "125 − 110 = 15"
+   },
+   {
+    "texto": "Lucas gastou R$ 15,00 a mais."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q131",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um jogo custa R$ 140,00 na Loja X com frete de R$ 20,00. Na Loja Y custa R$ 155,00 com frete grátis. Qual loja oferece o menor preço final e por quê?",
+  "alternativas": [
+   "Loja X, pois R$ 140,00 é menor que R$ 155,00.",
+   "As duas têm o mesmo preço final.",
+   "Loja Y, pois R$ 155,00 é menor que R$ 160,00.",
+   "Loja X, pois o frete é só R$ 20,00.",
+   "Loja Y, pois o desconto é de R$ 20,00."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Ignorou o frete de R$ 20,00 na Loja X.",
+   "B": "Loja X soma R$ 160,00 e Loja Y custa R$ 155,00.",
+   "D": "O frete encarece a compra na Loja X.",
+   "E": "A diferença real é de R$ 5,00, não R$ 20,00."
+  },
+  "explicacao_acerto": "Certo! Na Loja X o total é R$ 160,00, então a Loja Y (R$ 155,00) sai mais barata.",
+  "explicacao_erro": "Some o frete ao preço da Loja X e compare com R$ 155,00.",
+  "resolucao": [
+   {
+    "texto": "Preço final na Loja X.",
+    "conta": "140 + 20 = 160"
+   },
+   {
+    "texto": "Na Loja Y o preço final é R$ 155,00, portanto R$ 5,00 mais barato."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q132",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra o preço de um fone e o frete em três lojas diferentes. Qual é o valor final na loja mais barata?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Comparar lojas (R$)",
+    "cabecalho": [
+     "Loja",
+     "Produto",
+     "Frete"
+    ],
+    "linhas": [
+     [
+      "Loja A",
+      "120",
+      "25"
+     ],
+     [
+      "Loja B",
+      "130",
+      "10"
+     ],
+     [
+      "Loja C",
+      "135",
+      "0"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 120,00",
+   "R$ 145,00",
+   "R$ 140,00",
+   "R$ 135,00",
+   "R$ 130,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Considerou o preço da Loja A sem somar o frete.",
+   "B": "Esse é o preço final da Loja A, a mais cara.",
+   "C": "Esse é o preço final da Loja B.",
+   "E": "Considerou o preço da Loja B sem somar o frete."
+  },
+  "explicacao_acerto": "Exato! Com frete incluído, A = R$ 145,00, B = R$ 140,00 e C = R$ 135,00 (a mais barata).",
+  "explicacao_erro": "Some o produto e o frete em cada linha da tabela.",
+  "resolucao": [
+   {
+    "texto": "Loja A: 120 + 25 = R$ 145,00.",
+    "conta": "120 + 25 = 145"
+   },
+   {
+    "texto": "Loja B: 130 + 10 = R$ 140,00.",
+    "conta": "130 + 10 = 140"
+   },
+   {
+    "texto": "Loja C: 135 + 0 = R$ 135,00. É a mais barata."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q133",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma mochila custa R$ 180,00 em uma loja online, com frete de R$ 18,00. Se o comprador tiver um cupom de R$ 25,00 válido apenas sobre o produto, quanto vai pagar no total?",
+  "alternativas": [
+   "R$ 155,00",
+   "R$ 198,00",
+   "R$ 180,00",
+   "R$ 163,00",
+   "R$ 173,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Descontou o cupom (180 − 25), mas esqueceu de somar o frete.",
+   "B": "Somou o frete, mas esqueceu de aplicar o cupom.",
+   "C": "Ignorou frete e cupom.",
+   "D": "Errou a soma de 155 com 18 em R$ 10,00."
+  },
+  "explicacao_acerto": "Isso! O produto cai para R$ 155,00 e, somado ao frete de R$ 18,00, fecha em R$ 173,00.",
+  "explicacao_erro": "Subtraia o cupom de R$ 180,00 e depois some o frete de R$ 18,00.",
+  "resolucao": [
+   {
+    "texto": "Preço do produto com cupom.",
+    "conta": "180 − 25 = 155"
+   },
+   {
+    "texto": "Some o frete.",
+    "conta": "155 + 18 = 173"
+   },
+   {
+    "texto": "O total a pagar é R$ 173,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q134",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela compara um pedido de comida em dois aplicativos (para o mesmo lanche de R$ 40,00). Qual é a diferença de preço final entre o App 1 e o App 2?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Pedido no app (R$)",
+    "cabecalho": [
+     "App",
+     "Entrega",
+     "Cupom"
+    ],
+    "linhas": [
+     [
+      "App 1",
+      "9",
+      "0"
+     ],
+     [
+      "App 2",
+      "12",
+      "8"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 5,00",
+   "R$ 3,00",
+   "R$ 8,00",
+   "R$ 11,00",
+   "R$ 4,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Comparou apenas as taxas de entrega (12 − 9), esquecendo o cupom.",
+   "C": "Informou apenas o valor do cupom.",
+   "D": "Somou a diferença das entregas com o cupom (3 + 8) em vez de subtrair.",
+   "E": "Informou a entrega líquida do App 2 (12 − 8)."
+  },
+  "explicacao_acerto": "Certo! App 1 sai por R$ 49,00 e App 2 por R$ 44,00: diferença de R$ 5,00.",
+  "explicacao_erro": "Calcule o total final em cada app (40 + entrega − cupom) e subtraia.",
+  "resolucao": [
+   {
+    "texto": "Total no App 1.",
+    "conta": "40 + 9 = 49"
+   },
+   {
+    "texto": "Total no App 2.",
+    "conta": "40 + 12 − 8 = 44"
+   },
+   {
+    "texto": "Diferença entre os apps.",
+    "conta": "49 − 44 = 5"
+   },
+   {
+    "texto": "A diferença de preço final é R$ 5,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q135",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um tênis custa R$ 250,00 em duas lojas. A loja online oferece 10% de desconto no produto, mas cobra R$ 22,00 de frete. A loja do bairro não tem desconto, não cobra frete, mas o ônibus de ida e volta custa R$ 10,00. Onde sai mais barato comprar e por qual diferença?",
+  "alternativas": [
+   "Loja do bairro, por R$ 13,00",
+   "Loja online, por R$ 13,00",
+   "Loja online, por R$ 3,00",
+   "Loja do bairro, por R$ 3,00",
+   "Loja online, por R$ 25,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "O valor da diferença está certo, mas a loja online é mais barata.",
+   "C": "Esqueceu de incluir os R$ 10,00 do ônibus na loja do bairro.",
+   "D": "Errou a loja e esqueceu o custo do ônibus.",
+   "E": "Considerou apenas o desconto de 10% (R$ 25,00), ignorando frete e ônibus."
+  },
+  "explicacao_acerto": "Excelente! Online fica R$ 247,00 e no bairro fica R$ 260,00: economia de R$ 13,00.",
+  "explicacao_erro": "Some o frete ao preço com desconto da loja online e compare com R$ 250,00 + ônibus.",
+  "resolucao": [
+   {
+    "texto": "Online: desconto de 10% em 250.",
+    "conta": "10/100 × 250 = 25"
+   },
+   {
+    "texto": "Online com frete.",
+    "conta": "250 − 25 + 22 = 247"
+   },
+   {
+    "texto": "Bairro com transporte.",
+    "conta": "250 + 10 = 260"
+   },
+   {
+    "texto": "Diferença a favor da loja online.",
+    "conta": "260 − 247 = 13"
+   },
+   {
+    "texto": "Na loja online a economia é de R$ 13,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q136",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual documento comprova a compra de um produto e é essencial para acionar a garantia ou trocar o item se ele apresentar defeito?",
+  "alternativas": [
+   "Folheto de propaganda da loja.",
+   "Foto tirada da vitrine.",
+   "Etiqueta colada na caixa de papelão.",
+   "Mensagem informal de um vendedor.",
+   "Nota fiscal ou cupom fiscal."
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Folheto não comprova que você comprou o item.",
+   "B": "Foto da vitrine mostra o anúncio, não a compra concluída.",
+   "C": "A etiqueta não prova data nem pagamento.",
+   "D": "Mensagem informal não substitui o documento fiscal."
+  },
+  "explicacao_acerto": "Certo! A nota fiscal comprova a compra, a data e o valor pago.",
+  "explicacao_erro": "Pense no documento oficial emitido pelo vendedor na hora da compra.",
+  "resolucao": [
+   {
+    "texto": "A nota ou cupom fiscal registra oficialmente a venda."
+   },
+   {
+    "texto": "Guarde sempre esse documento para facilitar trocas e garantias."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q137",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra as datas em que quatro consumidores receberam compras feitas pela internet e decidiram se arrepender (sem defeito). Pelo Código de Defesa do Consumidor, o prazo de arrependimento é de 7 dias corridos após o recebimento. Quem ainda está dentro do prazo se pediu a devolução no dia 15?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Data de recebimento",
+    "cabecalho": [
+     "Cliente",
+     "Dia do mês"
+    ],
+    "linhas": [
+     [
+      "Ana",
+      "Dia 10"
+     ],
+     [
+      "Beto",
+      "Dia 5"
+     ],
+     [
+      "Clara",
+      "Dia 2"
+     ],
+     [
+      "Diego",
+      "Dia 1"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "Ana",
+   "Beto",
+   "Clara",
+   "Diego",
+   "Nenhum deles"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Do dia 5 ao dia 15 passaram-se 10 dias (prazo encerrado).",
+   "C": "Do dia 2 ao dia 15 passaram-se 13 dias (prazo encerrado).",
+   "D": "Do dia 1 ao dia 15 passaram-se 14 dias (prazo encerrado).",
+   "E": "Ana está com 5 dias, dentro do limite de 7 dias."
+  },
+  "explicacao_acerto": "Exato! Entre o dia 10 e o dia 15 passaram-se 5 dias, dentro dos 7 dias permitidos.",
+  "explicacao_erro": "Subtraia o dia do recebimento de 15 e veja quem tem resultado menor ou igual a 7.",
+  "resolucao": [
+   {
+    "texto": "Calcule os dias passados até o dia 15 para cada cliente."
+   },
+   {
+    "texto": "Ana: 15 − 10 = 5 dias (dentro do prazo de 7 dias).",
+    "conta": "15 − 10 = 5"
+   },
+   {
+    "texto": "Os demais passaram de 10, 13 e 14 dias, perdendo o prazo."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q138",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Num supermercado, a etiqueta da prateleira marca R$ 14,00 para um café, mas no caixa o leitor registra R$ 17,00 para o mesmo produto. O que o consumidor tem direito de exigir?",
+  "alternativas": [
+   "Pagar R$ 17,00, pois o sistema do caixa sempre tem prioridade.",
+   "Pagar o menor preço anunciado na prateleira (R$ 14,00).",
+   "Pagar a média entre os dois preços (R$ 15,50).",
+   "Deixar o produto e não poder questionar o erro.",
+   "Pagar R$ 3,00 a mais e pedir desconto na próxima compra."
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "O consumidor não pode ser prejudicado por erro de atualização do caixa.",
+   "C": "A lei não prevê média, mas sim o cumprimento do menor valor.",
+   "D": "O cliente tem direito legal de exigir o preço anunciado.",
+   "E": "Não é obrigado a pagar valor maior nem esperar outra compra."
+  },
+  "explicacao_acerto": "Isso! Havendo divergência de preços para o mesmo produto, vale o menor valor.",
+  "explicacao_erro": "Lembre-se do direito do consumidor em relação a preços diferentes na prateleira e no caixa.",
+  "resolucao": [
+   {
+    "texto": "Pelo Código de Defesa do Consumidor, o fornecedor deve cumprir a oferta."
+   },
+   {
+    "texto": "Em caso de diferença entre prateleira e caixa, prevalece o menor preço (R$ 14,00)."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q139",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra a quantidade de dias de garantia legal no Brasil conforme o tipo de produto. Segundo a lei, um computador (bem durável) comprado hoje por R$ 2.500,00 parou de funcionar com 70 dias de uso. Como fica a situação?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Garantia legal (dias)",
+    "categorias": [
+     "Não durável",
+     "Durável"
+    ],
+    "series": [
+     {
+      "nome": "Dias",
+      "valores": [
+       30,
+       90
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "Já perdeu a garantia legal há 40 dias.",
+   "A garantia legal vale só para produtos acima de R$ 3.000,00.",
+   "Ainda está dentro da garantia legal, restando 20 dias de prazo.",
+   "Só tem garantia se tiver comprado garantia estendida.",
+   "Precisa pagar o conserto por inteiro na loja."
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Usou o prazo de bem não durável (30 dias) em vez de 90 dias.",
+   "B": "A garantia legal vale para qualquer valor de produto.",
+   "D": "A garantia legal é obrigatória por lei e independe de garantia estendida.",
+   "E": "Dentro do prazo legal, o fornecedor deve resolver sem custo ao cliente."
+  },
+  "explicacao_acerto": "Correto! Bens duráveis têm 90 dias de garantia legal; aos 70 dias ainda restam 20.",
+  "explicacao_erro": "Leia o prazo de bem durável no gráfico e subtraia os 70 dias de uso.",
+  "resolucao": [
+   {
+    "texto": "No gráfico, bens duráveis têm 90 dias de garantia legal."
+   },
+   {
+    "texto": "Subtraia os 70 dias já passados.",
+    "conta": "90 − 70 = 20"
+   },
+   {
+    "texto": "Ainda restam 20 dias dentro da garantia legal."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q140",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma cliente comprou online uma jaqueta de R$ 220,00 com frete de R$ 25,00. No terceiro dia após receber o pacote, ela decidiu desistir da compra por arrependimento e devolveu tudo intacto. Pelo direito de arrependimento (7 dias), quanto a loja deve reembolsar a ela?",
+  "alternativas": [
+   "R$ 195,00",
+   "R$ 220,00",
+   "R$ 25,00",
+   "R$ 245,00",
+   "R$ 0,00 (apenas vale-compras)"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Descontou o frete do valor da jaqueta em vez de devolver tudo.",
+   "B": "Devolveu apenas o produto, retendo o frete de R$ 25,00.",
+   "C": "Devolveu apenas o frete.",
+   "E": "No arrependimento, o reembolso é integral em dinheiro, não apenas vale-compras."
+  },
+  "explicacao_acerto": "Excelente! No direito de arrependimento, o consumidor recebe de volta o valor total pago, incluindo o frete (R$ 245,00).",
+  "explicacao_erro": "Some o valor do produto e o valor do frete pago na compra.",
+  "resolucao": [
+   {
+    "texto": "O arrependimento em compras online devolve 100% do que foi pago, inclusive frete."
+   },
+   {
+    "texto": "Some o produto e o frete.",
+    "conta": "220 + 25 = 245"
+   },
+   {
+    "texto": "A loja deve reembolsar R$ 245,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q141",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um serviço de música cobra R$ 22,00 por mês. Quanto uma pessoa paga ao longo de um ano inteiro (12 meses) mantendo essa assinatura?",
+  "alternativas": [
+   "R$ 220,00",
+   "R$ 264,00",
+   "R$ 240,00",
+   "R$ 132,00",
+   "R$ 284,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Multiplicou por 10 meses em vez de 12.",
+   "C": "Multiplicou R$ 20,00 por 12 em vez de R$ 22,00.",
+   "D": "Calculou apenas metade de um ano (6 meses).",
+   "E": "Somou R$ 20,00 a mais na multiplicação."
+  },
+  "explicacao_acerto": "Certo! R$ 22,00 × 12 meses totalizam R$ 264,00 por ano.",
+  "explicacao_erro": "Multiplique o valor da mensalidade por 12.",
+  "resolucao": [
+   {
+    "texto": "Multiplique a mensalidade por 12 meses.",
+    "conta": "22 × 12 = 264"
+   },
+   {
+    "texto": "O custo anual é de R$ 264,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q142",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra as assinaturas mensais que Felipe paga. Ele percebeu que não usa mais a revista digital nem o jogo online. Se cancelar apenas esses dois, quanto vai economizar por mês?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Assinaturas (R$/mês)",
+    "cabecalho": [
+     "Serviço",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Filmes",
+      "35"
+     ],
+     [
+      "Música",
+      "20"
+     ],
+     [
+      "Revista digital",
+      "18"
+     ],
+     [
+      "Jogo online",
+      "27"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 55,00",
+   "R$ 100,00",
+   "R$ 45,00",
+   "R$ 35,00",
+   "R$ 47,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou Filmes e Música (que ele continua usando).",
+   "B": "Somou todas as assinaturas juntas.",
+   "D": "Informou apenas o valor do serviço de Filmes.",
+   "E": "Errou a soma de 18 com 27 em R$ 2,00."
+  },
+  "explicacao_acerto": "Exato! Revista (R$ 18,00) + jogo (R$ 27,00) somam R$ 45,00 economizados por mês.",
+  "explicacao_erro": "Some apenas os valores da revista digital e do jogo online na tabela.",
+  "resolucao": [
+   {
+    "texto": "Some as duas assinaturas canceladas.",
+    "conta": "18 + 27 = 45"
+   },
+   {
+    "texto": "Felipe vai economizar R$ 45,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q143",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aplicativo de livros cobra R$ 30,00 no plano mensal ou R$ 288,00 no plano anual (pago de uma vez). Quanto se economiza em um ano escolhendo o plano anual?",
+  "alternativas": [
+   "R$ 360,00",
+   "R$ 62,00",
+   "R$ 48,00",
+   "R$ 72,00",
+   "R$ 24,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Informou o total do plano mensal por um ano (30 × 12).",
+   "B": "Errou a subtração de 288 de 360 em R$ 10,00.",
+   "C": "Errou a subtração em R$ 24,00.",
+   "E": "Dividiu o plano anual por 12 (R$ 24,00 por mês) em vez de achar a economia anual."
+  },
+  "explicacao_acerto": "Isso! Doze meses somam R$ 360,00; no anual por R$ 288,00 a economia é de R$ 72,00.",
+  "explicacao_erro": "Multiplique R$ 30,00 por 12 e subtraia R$ 288,00.",
+  "resolucao": [
+   {
+    "texto": "Total em 12 meses pagando mensalmente.",
+    "conta": "30 × 12 = 360"
+   },
+   {
+    "texto": "Subtraia o valor do plano anual.",
+    "conta": "360 − 288 = 72"
+   },
+   {
+    "texto": "A economia anual é de R$ 72,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q144",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O pictograma mostra quantas garrafinhas de refrigerante de R$ 6,00 cada dois irmãos compram por semana (cada ícone vale 2 garrafinhas). Considerando 4 semanas por mês, quanto Lucas gasta por mês com esse hábito?",
+  "figura": {
+   "molde": "pictograma",
+   "dados": {
+    "titulo": "Garrafas por semana",
+    "valorIcone": 2,
+    "itens": [
+     {
+      "rotulo": "Lucas",
+      "quantidade": 6
+     },
+     {
+      "rotulo": "Pedro",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 36,00",
+   "R$ 24,00",
+   "R$ 72,00",
+   "R$ 120,00",
+   "R$ 144,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou apenas o gasto de uma semana (6 × 6).",
+   "B": "Calculou apenas o número total de garrafinhas no mês (6 × 4).",
+   "C": "Calculou o gasto de 2 semanas em vez de 4.",
+   "D": "Considerou 5 garrafas por semana (20 × 6) em vez de 6."
+  },
+  "explicacao_acerto": "Correto! São R$ 36,00 por semana, que em 4 semanas somam R$ 144,00 por mês.",
+  "explicacao_erro": "Veja quantas garrafas ele compra por semana, multiplique por R$ 6,00 e depois por 4 semanas.",
+  "resolucao": [
+   {
+    "texto": "Gasto semanal com 6 garrafas de R$ 6,00.",
+    "conta": "6 × 6 = 36"
+   },
+   {
+    "texto": "Multiplique por 4 semanas no mês.",
+    "conta": "36 × 4 = 144"
+   },
+   {
+    "texto": "Lucas gasta R$ 144,00 por mês."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q145",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma pessoa esqueceu duas assinaturas ativas sem usar: um app de fotos de R$ 19,90 por mês e um clube de descontos de R$ 24,90 por mês. Além disso, pagou R$ 15,20 de juros por atraso numa fatura. Qual foi o prejuízo total em um ano se as assinaturas ficarem ativas os 12 meses (juros cobrados só uma vez)?",
+  "alternativas": [
+   "R$ 552,80",
+   "R$ 537,60",
+   "R$ 720,00",
+   "R$ 298,80",
+   "R$ 44,80"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou os 12 meses das duas assinaturas, mas esqueceu os juros de R$ 15,20.",
+   "C": "Multiplicou os juros também por 12 meses em vez de somar só uma vez.",
+   "D": "Somou apenas o clube de descontos em 12 meses (298,80), esquecendo o app de fotos.",
+   "E": "Informou apenas o gasto de um mês das assinaturas."
+  },
+  "explicacao_acerto": "Ótimo! As assinaturas somam R$ 537,60 no ano, e com os R$ 15,20 de juros o prejuízo chega a R$ 552,80.",
+  "explicacao_erro": "Some as duas mensalidades, multiplique por 12 e some os R$ 15,20 uma única vez.",
+  "resolucao": [
+   {
+    "texto": "Total mensal das duas assinaturas.",
+    "conta": "19,9 + 24,9 = 44,8"
+   },
+   {
+    "texto": "Multiplique por 12 meses.",
+    "conta": "44,8 × 12 = 537,6"
+   },
+   {
+    "texto": "Some os juros pagos uma única vez.",
+    "conta": "537,6 + 15,2 = 552,8"
+   },
+   {
+    "texto": "O prejuízo total foi de R$ 552,80."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q146",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A mochila escolar de Pedro descosturou na alça, mas o tecido e os zíperes estão ótimos. O conserto no sapateiro custa R$ 25,00, e uma mochila nova igual custa R$ 140,00. Quanto ele economiza consertando?",
+  "alternativas": [
+   "R$ 25,00",
+   "R$ 165,00",
+   "R$ 105,00",
+   "R$ 115,00",
+   "R$ 125,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Informou apenas o custo do conserto.",
+   "B": "Somou o conserto com o preço da mochila nova.",
+   "C": "Errou a subtração em R$ 10,00 para menos.",
+   "E": "Errou a subtração em R$ 10,00 para mais."
+  },
+  "explicacao_acerto": "Certo! Além de evitar lixo, consertar economiza R$ 115,00.",
+  "explicacao_erro": "Subtraia o custo do conserto do preço da mochila nova.",
+  "resolucao": [
+   {
+    "texto": "Subtraia o valor do conserto do preço da nova.",
+    "conta": "140 − 25 = 115"
+   },
+   {
+    "texto": "Pedro economiza R$ 115,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q147",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra o consumo mensal de água (em m³) de uma casa antes e depois de consertar um vazamento na descarga. Quantos m³ de água foram economizados em março comparado a janeiro?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Consumo de água (m³)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar"
+    ],
+    "series": [
+     {
+      "nome": "m³",
+      "valores": [
+       24,
+       19,
+       15
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "5 m³",
+   "4 m³",
+   "15 m³",
+   "39 m³",
+   "9 m³"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Calculou a queda de janeiro para fevereiro (24 − 19).",
+   "B": "Calculou a queda de fevereiro para março (19 − 15).",
+   "C": "Informou apenas o consumo de março.",
+   "D": "Somou janeiro e março em vez de subtrair."
+  },
+  "explicacao_acerto": "Exato! O consumo caiu de 24 m³ para 15 m³, economizando 9 m³.",
+  "explicacao_erro": "Subtraia o valor de março do valor de janeiro no gráfico.",
+  "resolucao": [
+   {
+    "texto": "Em janeiro o consumo era 24 m³ e em março caiu para 15 m³."
+   },
+   {
+    "texto": "Subtraia os dois valores.",
+    "conta": "24 − 15 = 9"
+   },
+   {
+    "texto": "Foram economizados 9 m³ de água."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q148",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família reduziu o tempo de banho e passou a economizar 20 kWh de energia elétrica por mês. Suponha que cada kWh custe R$ 0,85. Quanto essa família economiza em um ano inteiro (12 meses)?",
+  "alternativas": [
+   "R$ 204,00",
+   "R$ 17,00",
+   "R$ 170,00",
+   "R$ 240,00",
+   "R$ 102,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou a economia de apenas um mês (20 × 0,85).",
+   "C": "Multiplicou a economia mensal por 10 meses em vez de 12.",
+   "D": "Considerou o preço de R$ 1,00 por kWh em vez de R$ 0,85.",
+   "E": "Calculou apenas metade do ano (6 meses)."
+  },
+  "explicacao_acerto": "Isso! R$ 17,00 economizados por mês somam R$ 204,00 em um ano.",
+  "explicacao_erro": "Multiplique os 20 kWh pelo preço do kWh e depois por 12 meses.",
+  "resolucao": [
+   {
+    "texto": "Economia mensal em reais.",
+    "conta": "20 × 0,85 = 17"
+   },
+   {
+    "texto": "Multiplique por 12 meses.",
+    "conta": "17 × 12 = 204"
+   },
+   {
+    "texto": "A economia anual é de R$ 204,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q149",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra duas lâmpadas que podem ficar acesas na mesma sala. Uma família trocou 4 lâmpadas antigas pelas novas de LED. Se a economia por lâmpada no mês for a diferença da tabela, qual será a economia mensal total nas 4 lâmpadas (supondo tarifa de R$ 1,00 por kWh)?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Consumo mensal (kWh)",
+    "cabecalho": [
+     "Tipo",
+     "Por lâmpada"
+    ],
+    "linhas": [
+     [
+      "Antiga",
+      "9"
+     ],
+     [
+      "LED",
+      "2"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 7,00",
+   "R$ 28,00",
+   "R$ 36,00",
+   "R$ 8,00",
+   "R$ 44,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Calculou a economia de apenas 1 lâmpada (9 − 2).",
+   "C": "Calculou o gasto antigo das 4 lâmpadas (4 × 9).",
+   "D": "Calculou o gasto novo das 4 lâmpadas LED (4 × 2).",
+   "E": "Somou os dois consumos (9 + 2 = 11) e multiplicou por 4."
+  },
+  "explicacao_acerto": "Correto! Cada lâmpada economiza 7 kWh, e 4 lâmpadas economizam 28 kWh (R$ 28,00).",
+  "explicacao_erro": "Ache a economia por lâmpada na tabela e multiplique por 4.",
+  "resolucao": [
+   {
+    "texto": "Economia mensal por lâmpada.",
+    "conta": "9 − 2 = 7"
+   },
+   {
+    "texto": "Multiplique pelas 4 lâmpadas trocadas.",
+    "conta": "7 × 4 = 28"
+   },
+   {
+    "texto": "A economia mensal total é de R$ 28,00."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q150",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um aparelho antigo de ventilador precisa de conserto de R$ 60,00 e gasta R$ 30,00 por mês de luz. Um ventilador novo e econômico custa R$ 240,00 e gasta R$ 15,00 por mês de luz. Considerando apenas os custos totais, a partir de quantos meses completos comprar o novo fica mais barato do que consertar o antigo?",
+  "alternativas": [
+   "10 meses",
+   "12 meses",
+   "13 meses",
+   "18 meses",
+   "16 meses"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Com 10 meses, o antigo soma R$ 360,00 e o novo soma R$ 390,00 (ainda mais caro).",
+   "B": "Com 12 meses os custos empatam exatamente em R$ 420,00; só fica mais barato a partir do 13º mês.",
+   "D": "Demora demais: o empate já ocorre no mês 12.",
+   "E": "Dividiu R$ 240,00 por 15 sem descontar os R$ 60,00 do conserto."
+  },
+  "explicacao_acerto": "Brilhante! Os custos empatam em 12 meses (R$ 420,00), então a partir de 13 meses o novo compensa mais.",
+  "explicacao_erro": "Calcule a diferença de compra (240 − 60), divida pela economia mensal de luz (30 − 15) e observe quando ultrapassa o empate.",
+  "resolucao": [
+   {
+    "texto": "Custo extra inicial do novo sobre o conserto.",
+    "conta": "240 − 60 = 180"
+   },
+   {
+    "texto": "Economia mensal de energia elétrica.",
+    "conta": "30 − 15 = 15"
+   },
+   {
+    "texto": "Meses até o empate.",
+    "conta": "180 ÷ 15 = 12"
+   },
+   {
+    "texto": "Como empata em 12 meses, fica mais barato a partir de 13 meses."
+   }
+  ]
+ }
+]

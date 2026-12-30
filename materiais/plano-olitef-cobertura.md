@@ -7,7 +7,7 @@
 | Lote | Tema | Códigos | Pedido | Situação |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Orçamento | `olitef_q51` a `q100` | `materiais/pedidos-gemini/olitef-lote-1.md` | recebido e conferido em 30/12; rascunho, ficha `materiais/lotes/olitef-lote-1.md`; falta entrar no app |
-| 2 | Consumo e preços | `olitef_q101` a `q150` | `materiais/pedidos-gemini/olitef-lote-2.md` | esperando o professor passar ao Gemini |
+| 2 | Consumo e preços | `olitef_q101` a `q150` | `materiais/pedidos-gemini/olitef-lote-2.md` | recebido e conferido em 30/12; rascunho, ficha `materiais/lotes/olitef-lote-2.md`; falta entrar no app |
 | 3 | Porcentagem e juros | `olitef_q151` a `q200` | `materiais/pedidos-gemini/olitef-lote-3.md` | esperando o professor passar ao Gemini |
 | 4 | Poupar e investir | `olitef_q201` a `q250` | `materiais/pedidos-gemini/olitef-lote-4.md` | esperando o professor passar ao Gemini |
 | 5 | Tesouro Direto, riscos e golpes | `olitef_q251` a `q300` | `materiais/pedidos-gemini/olitef-lote-5.md` | esperando o professor passar ao Gemini |
