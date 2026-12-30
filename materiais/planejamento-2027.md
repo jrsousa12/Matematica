@@ -226,6 +226,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | 40 questões da OBMEP (B3) | `materiais/lotes/olimpiada-obmep.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada em 30/12, sem correções |
 | 40 questões da OLITEF (C1) | `materiais/lotes/olimpiada-olitef.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (2 textos, app 3.8.0, `teste`) |
 | 20 questões extras das olimpíadas, enviadas pelo professor (`obmep_q41` a `q50`, `olitef_q41` a `q50`) | as mesmas duas fichas, marcadas "só treino" | antes de o app 3.8.0 ir para o `main` | no `teste`; espera o "pode ir" do professor |
+| OLITEF, lote 1 de 5 (orçamento): 50 questões (`olitef_q51` a `q100`) | `materiais/lotes/olitef-lote-1.md` | antes de ir para o `main` | a revisar |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
 | Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
 | Fichas do pacote de 20/12 do 4º bimestre (14 habilidades) | `materiais/lotes/revisao-4bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (textos e 77 figuras, app 3.3.4, `teste`) |
