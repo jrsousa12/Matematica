@@ -1,0 +1,13 @@
+diff --git a/app-matematica-9ano/js/figuras/moldes-solidos.js b/app-matematica-9ano/js/figuras/moldes-solidos.js
+index 0907c4c..53ba532 100644
+--- a/app-matematica-9ano/js/figuras/moldes-solidos.js
++++ b/app-matematica-9ano/js/figuras/moldes-solidos.js
+@@ -40,7 +40,7 @@ function poliedro(d) {
+ }
+ 
+ function caixa(d) {
+-  const w = d.tipo === 'cubo' ? 120 : 170, h = d.tipo === 'cubo' ? 120 : 96, p = d.tipo === 'cubo' ? 60 : 70, dx = p * 0.7, dy = -p * 0.55, x = 30, y = 70;
++  const w = d.tipo === 'cubo' ? 120 : 170, h = d.tipo === 'cubo' ? 120 : 96, p = d.tipo === 'cubo' ? 60 : 70, dx = p * 0.7, dy = -p * 0.55, x = 56, y = 70;
+   const F = [[x, y], [x + w, y], [x + w, y + h], [x, y + h]], T = F.map(([a, b]) => [a + dx, b + dy]);
+   let s = poligono(F, { preenche: COR.suave, largura: 2.2 }) + poligono([F[0], T[0], T[1], F[1]], { largura: 2.2 }) + poligono([F[1], T[1], T[2], F[2]], { largura: 2.2 });
+   s += linha(T[3][0], T[3][1], T[0][0], T[0][1], { tracejado: true, largura: 1.5 }) + linha(T[3][0], T[3][1], T[2][0], T[2][1], { tracejado: true, largura: 1.5 })
