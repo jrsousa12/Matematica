@@ -222,6 +222,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de as telas (A3, prontas no `teste`) irem para o `main` | a revisar |
 | Nomes dos erros das "Contas do dia" no painel (A4), 59 nomes | `materiais/lotes/nomes-erros-painel.md` | antes de o painel 1.23.0 ir para o `main` | a revisar |
+| 21 questões no estilo das olimpíadas para o banco comum (lote `estilo-olimpiadas-1`) | `materiais/lotes/estilo-olimpiadas-1.md` | antes de entrarem no app de teste | a revisar |
 | 40 questões da OBMEP (B3) | `materiais/lotes/olimpiada-obmep.md` | antes de o app 3.7.0 ir para o `main` | a revisar |
 | 40 questões da OLITEF (C1) | `materiais/lotes/olimpiada-olitef.md` | antes de o app 3.7.0 ir para o `main` | a revisar |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
