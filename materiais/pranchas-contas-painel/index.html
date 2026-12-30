@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel das contas do dia</title>
+<meta name="claude:search" content="Prévia interativa da tela Contas do dia no painel do professor: em que degrau cada aluno está, os erros de conta mais comuns da turma e a ficha de um aluno. Mostra opções A e B para escolher, com alunos inventados. Mock-up, dashboard, wireframe.">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/componentes.css"><link rel="stylesheet" href="css/planejar.css"><link rel="stylesheet" href="css/contas.css">
+<style>
+:root{color-scheme:light}body{overflow-x:clip}main,.cartao,.abas{min-width:0}.painel .abas a,.modal__topo .botao{flex:none}
+.pv{max-width:1200px;margin:0 auto;padding:24px 24px 8px}.pv h1{font-size:2rem;line-height:1.1;margin:0 0 8px}.pv p{max-width:68ch;margin:0 0 12px}
+.painel{border-block:1px solid var(--cor-borda);background:var(--cor-fundo)}.painel .topo{position:static}
+.chaves{display:flex;flex-wrap:wrap;gap:12px 24px;margin:16px 0}.chaves fieldset{border:0;margin:0;padding:0}.chaves legend{padding:0 0 4px;font-size:.875rem;font-weight:600}
+.chaves div{display:flex;flex-wrap:wrap;gap:6px}.chaves button{min-height:44px;padding:8px 14px;border:1px solid var(--cor-borda);border-radius:8px;background:#fff;color:var(--cor-texto);font:inherit;font-size:.9375rem;cursor:pointer}
+.chaves button[aria-pressed=true]{background:var(--cor-primaria);border-color:var(--cor-primaria);color:#fff;font-weight:600}.chaves button:focus-visible{outline:3px solid var(--cor-primaria);outline-offset:2px}
+.painel .cartao{margin-bottom:16px}.painel .grade-resumo{grid-template-columns:repeat(4,minmax(0,1fr));margin:16px 0}.painel .grade-resumo .cartao{margin:0}
+@media(max-width:900px){.painel .grade-resumo{grid-template-columns:repeat(2,minmax(0,1fr))}.painel .grade-resumo>:last-child{grid-column:auto}}
+@media(max-width:560px){.pv{padding-inline:16px}.painel .cartao{padding:16px}.lista-blocos li{grid-template-columns:minmax(0,1fr) auto}.lista-blocos .barra{grid-column:1/-1;grid-row:2}}
+.dec{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));margin:16px 0 40px}.dec article{padding:20px;border:1px solid var(--cor-borda);border-radius:12px;background:#fff}.dec h3{margin:0 0 8px;font-size:1.0625rem}.dec p{margin:0 0 6px}
+</style></head><body>
+<header class="pv"><h1>Contas do dia no painel</h1>
+<p>Prévia da etapa A4. Toque nos botões abaixo para comparar as opções e nos nomes para abrir a ficha. Os 28 alunos e os números são inventados.</p>
+<div class="chaves" id="chaves"></div></header>
+<div class="painel"><header class="topo"><div class="topo__marca"><span class="topo__titulo">Painel do Professor</span><span class="topo__sub">Matemática 9º Ano</span></div><nav class="abas" aria-label="Seções do painel (prévia)" id="abas"></nav></header>
+<main id="tela"></main></div>
+<section class="pv"><h2>O que decidir</h2>
+<div class="dec">
+<article><h3>1. Onde fica</h3><p><b>A (recomendada):</b> aba nova "Contas". É consulta de toda semana, e a tela fica inteira para isso.</p><p><b>B:</b> dentro da aba Habilidades, no fim. Não cria a 12ª aba, mas fica mais escondida.</p></article>
+<article><h3>2. Degraus da turma</h3><p><b>A (recomendada):</b> os nomes já aparecem em cada degrau. Serve para montar grupos ou duplas na aula.</p><p><b>B:</b> só a quantidade; o nome aparece na tabela de alunos. Melhor se você costuma projetar o painel.</p></article>
+<article><h3>3. Período dos erros</h3><p><b>A (recomendada):</b> últimas 4 semanas. Mostra a dificuldade de agora.</p><p><b>B:</b> desde o começo do ano. Em outubro, ainda contaria os erros de março.</p></article>
+<article><h3>4. Aviso "Travado"</h3><p><b>A (recomendada):</b> marca quem treinou 6 dias no mesmo degrau sem subir. É um convite para ajudar esse aluno; não entra na conta de "Em risco".</p><p><b>B:</b> sem aviso; você vê só o degrau.</p></article>
+</div>
+<h2>O que muda por trás</h2>
+<p>Hoje estes dados ficam só no celular do aluno. Na A4 eles passam a ir junto no envio que já existe, por arquivo ou pela nuvem.</p>
+<p>O app também passa a guardar três coisas que hoje não guarda: em que tipo de conta foi cada erro, em que semana, e quantos dias o aluno treinou em cada degrau. Sem isso, o período de 4 semanas e o aviso "Travado" não funcionam.</p>
+<p>Ainda não há turma usando, então nenhum dado se perde.</p>
+<p style="margin-bottom:48px">Para responder, basta escrever, por exemplo: "Tudo A" ou "1B, o resto A".</p></section>
+<dialog class="modal" id="ficha" aria-labelledby="f-nome"></dialog>
+<script>
+{
+const DEG=['Somar e subtrair','Tabuada','Multiplicar','Dividir','Ordem das operações','Decimais: + e −','Decimais: × e ÷','Frações','Sinais: + e −','Sinais: × e ÷'];
+// código: [degrau, nome do erro, conta, resposta errada, certa] (exemplos tirados do próprio app)
+const ERR={vai:[1,'Faltou o “vai um”','28 + 97','115','125'],emp:[1,'Tirou o de cima do de baixo','281 − 188','107','93'],viz:[2,'Resultado vizinho na tabuada','3 × 4','9','12'],des:[3,'O número das dezenas foi tratado como unidade','13 × 51','78','663'],zero:[4,'Faltou um zero no resultado','90 ÷ 3','3','30'],ord:[5,'Mais e menos: fez fora da ordem','18 − 4 + 7','7','21'],ali:[6,'Vírgula não ficou embaixo de vírgula','7 + 6,8','7,5','13,8'],cas:[7,'Errou as casas depois da vírgula','0,8 × 0,2','1,6','0,16'],bai:[8,'Somou os números de baixo da fração','4/8 + 1/8','5/16','5/8'],sin:[9,'Usou a regra do vezes na soma','−6 − 9','15','−15']};
+// nome, degrau, dias de treino no degrau, dias no total, último dia, erros das 4 semanas, erros do ano
+const A=[['Alice Moura',4,3,17,'12/04',{zero:4,des:2}],['Arthur Lima',2,7,11,'13/04',{viz:9,vai:3}],['Beatriz Rocha',6,2,24,'13/04',{ali:3,ord:1}],['Bruno Farias',1,6,6,'09/04',{vai:8,emp:7}],['Caio Mendes',3,4,14,'12/04',{des:6,viz:3}],['Clara Nunes',8,1,29,'13/04',{bai:4,cas:1}],['Davi Teles',4,8,20,'13/04',{zero:9,viz:2}],['Eduarda Reis',5,2,19,'12/04',{ord:4,zero:1}],['Enzo Barros',2,2,7,'08/04',{viz:4,emp:2}],['Fernanda Dias',3,3,13,'13/04',{des:5,vai:1}],['Gabriel Pires',4,2,15,'11/04',{zero:3,emp:3}],['Heloísa Cruz',7,3,28,'13/04',{cas:5,ali:1}],['Igor Ramos',1,2,2,'02/04',{emp:3,vai:2}],['Isabela Prado',4,4,18,'12/04',{zero:5}],['João Vilela',3,7,16,'13/04',{des:8,viz:4}],['Júlia Sales',6,3,23,'12/04',{ali:4}],['Kauã Freitas',2,3,8,'10/04',{viz:5,vai:2}],['Larissa Gomes',5,3,20,'13/04',{ord:5,emp:1}],['Lucas Amaral',4,1,14,'12/04',{zero:2,des:2}],['Manuela Porto',9,2,33,'13/04',{sin:3,bai:2}],['Miguel Santana',3,2,12,'11/04',{des:3,emp:4}],['Nicole Braga',5,1,18,'13/04',{ord:2,zero:2}],['Otávio Leal',2,4,9,'12/04',{viz:6,emp:2}],['Pedro Xavier',4,3,16,'13/04',{zero:4,vai:1}],['Rafaela Couto',3,1,11,'09/04',{des:2,viz:2}],['Samuel Paiva',6,1,22,'13/04',{ali:2,zero:1}],['Sofia Teixeira',0,0,0,'',{}],['Yasmin Rangel',0,0,0,'',{}]]
+.map(([nome,deg,noDeg,dias,ult,e])=>({nome,deg,noDeg,dias,ult,e}));
+// "Desde o começo do ano": os erros dos degraus já vencidos pesam mais
+const doAno=a=>{const s={...a.e};for(const[c,x]of Object.entries(ERR))if(x[0]<a.deg)s[c]=(s[c]||0)+3+(a.deg-x[0]);return s};
+const est={onde:'A',nomes:'A',per:'A',trav:'A',dados:'com'};
+const CH=[['onde','1. Onde fica',[['A','A: aba nova'],['B','B: em Habilidades']]],['nomes','2. Degraus',[['A','A: com nomes'],['B','B: só quantidade']]],['per','3. Erros',[['A','A: 4 semanas'],['B','B: desde o começo']]],['trav','4. Aviso “Travado”',[['A','A: com aviso'],['B','B: sem aviso']]],['dados','Situação da tela',[['com','Turma treinando'],['sem','Ninguém começou']]]];
+const $=q=>document.querySelector(q),pil=(t,c)=>`<span class="pilula pilula--${c}">${t}</span>`,trav=a=>est.trav==='A'&&a.noDeg>=6,erros=a=>est.per==='A'?a.e:doAno(a);
+const card=(t,v,d,c)=>`<div class="cartao resumo resumo--${c}"><span class="resumo__titulo">${t}</span><strong class="resumo__valor">${v}</strong><span class="suave resumo__detalhe">${d}</span></div>`;
+const ex=x=>`<span class="erros-exemplo">${x[2]} = <s>${x[3]}</s> <b>${x[4]}</b></span>`;
+const quem=a=>`<button type="button" class="link-aluno" data-n="${a.nome}">${a.nome}</button>`;
+function conteudo(){
+ if(est.dados==='sem')return'<section class="cartao"><h2>Ninguém começou ainda</h2><p class="suave">Quando os alunos fizerem as Contas do dia (aba Praticar do app) e enviarem o progresso, os degraus e os erros aparecem aqui.</p></section>';
+ const on=A.filter(a=>a.deg),t=on.filter(trav),sem=A.filter(a=>!a.deg),semana=on.filter(a=>+a.ult.slice(0,2)>=7);
+ const tot={};on.forEach(a=>Object.entries(erros(a)).forEach(([c,n])=>{(tot[c]??={n:0,q:0}).n+=n;tot[c].q++}));
+ const lista=Object.entries(tot).sort((a,b)=>b[1].n-a[1].n),cont=DEG.map((_,i)=>on.filter(a=>a.deg===i+1)),mx=Math.max(...cont.map(c=>c.length)),cheio=cont.findIndex(c=>c.length===mx);
+ const [c1]=lista[0];
+ return`<div class="grade-resumo">${card('Treinaram na semana',`${semana.length} de ${A.length}`,`${sem.length} ainda não começaram`,'verde')}
+ ${card('Degrau com mais alunos',cheio+1,`${DEG[cheio]}: ${mx} alunos`,'cinza')}
+ ${card('Erro mais comum',tot[c1].n+' vezes',ERR[c1][1],'amarelo')}
+ ${est.trav==='A'?card('Travados',t.length,'6 dias ou mais no mesmo degrau',t.length?'amarelo':'verde'):card('Dias de treino',Math.round(on.reduce((s,a)=>s+a.dias,0)/on.length),'em média, por aluno que começou','cinza')}</div>
+ <section class="cartao"><h2>Em que degrau está cada um</h2><p class="suave">O aluno sobe quando acerta 8 de 10 em 2 dias.${est.trav==='A'?' Em amarelo, quem treinou 6 dias ou mais no mesmo degrau.':''}</p>
+ <ol class="degraus">${cont.map((c,i)=>`<li><span class="degraus__nome"><i>${i+1}</i>${DEG[i]}</span><span class="degraus__conta">${c.length}<span class="barra"><span class="barra__preenchida" style="width:${c.length/mx*100}%"></span></span></span><span class="degraus__alunos">${est.nomes==='A'?c.map(a=>`<button type="button" class="aluno-chip${trav(a)?' aluno-chip--travado':''}" data-n="${a.nome}">${a.nome}${trav(a)?' (travado)':''}</button>`).join(''):est.trav==='A'&&c.some(trav)?pil(c.filter(trav).length+' travado(s)','amarelo'):''}</span></li>`).join('')}</ol>
+ ${sem.length?`<p class="suave" style="margin:12px 0 0">Ainda não começaram: ${est.nomes==='A'?sem.map(a=>a.nome).join(', '):sem.length+' alunos'}.</p>`:''}</section>
+ <section class="cartao"><h2>Erros que mais aparecem</h2><p class="suave">${est.per==='A'?'Últimas 4 semanas.':'Desde o começo do ano.'} No exemplo, a resposta errada vem riscada e a certa, em verde.</p>
+ <div class="tabela-rolagem"><table class="tabela tabela-erros"><thead><tr><th>Erro</th><th>Exemplo</th><th class="num">Vezes</th><th class="num">Alunos</th></tr></thead><tbody>${lista.slice(0,8).map(([c,x])=>`<tr><td><b>${ERR[c][1]}</b><br><span class="suave motivos">Degrau ${ERR[c][0]}: ${DEG[ERR[c][0]-1]}</span></td><td>${ex(ERR[c])}</td><td class="num">${x.n}</td><td class="num">${x.q}</td></tr>`).join('')}</tbody></table></div></section>
+ <section class="cartao"><h2>Alunos</h2><div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Aluno</th><th>Degrau</th><th class="num">Dias no degrau</th><th class="num">Dias no total</th><th>Último treino</th></tr></thead><tbody>${[...A].sort((a,b)=>trav(b)-trav(a)||a.nome.localeCompare(b.nome,'pt-BR')).map(a=>`<tr><td>${quem(a)}</td><td>${a.deg?`${a.deg}. ${DEG[a.deg-1]}`:pil('Não começou','cinza')}</td><td class="num">${a.deg?a.noDeg:'-'} ${trav(a)?pil('Travado','amarelo'):''}</td><td class="num">${a.dias||'-'}</td><td>${a.ult||'-'}</td></tr>`).join('')}</tbody></table></div></section>`;
+}
+function ficha(a){
+ const f=(r,v)=>`<div class="fato"><dt>${r}</dt><dd>${v}</dd></div>`,l=Object.entries(erros(a)).sort((x,y)=>y[1]-x[1]).slice(0,5);
+ $('#ficha').innerHTML=`<header class="modal__topo"><div><h2 id="f-nome">${a.nome}</h2><span class="suave">Na ficha que já existe, entra só esta parte</span></div><button type="button" class="botao" data-fechar>Fechar</button></header><h3>Contas do dia</h3>`+(a.deg?`${trav(a)?`<p>${pil('Travado','amarelo')} ${a.noDeg} dias de treino neste degrau sem subir. Vale sentar com o aluno e ver uma conta juntos.</p>`:''}
+ <div class="caminho" role="img" aria-label="Degrau ${a.deg} de 10">${DEG.map((_,i)=>`<span class="${i+1<a.deg?'ok':i+1===a.deg?'agora':''}">${i+1}</span>`).join('')}</div>
+ <dl class="fatos">${f('Degrau de hoje',`${a.deg}. ${DEG[a.deg-1]}`)}${f('Dias neste degrau',a.noDeg)}${f('Dias no total',a.dias)}${f('Último treino',a.ult)}</dl>
+ <h3>O que mais erra (${est.per==='A'?'últimas 4 semanas':'desde o começo do ano'})</h3><ul class="lista-blocos erros-barra">${l.map(([c,n])=>`<li><span>${ERR[c][1]}<br>${ex(ERR[c])}</span><span class="barra"><span class="barra__preenchida" style="width:${n/l[0][1]*100}%"></span></span><span class="lista-blocos__valor">${n} ${n===1?'vez':'vezes'}</span></li>`).join('')}</ul>`:'<p class="suave">Ainda não fez as Contas do dia.</p>');
+ $('#ficha').showModal();
+}
+function desenhar(){
+ $('#chaves').innerHTML=CH.map(([k,t,o])=>`<fieldset><legend>${t}</legend><div>${o.map(([v,r])=>`<button type="button" id="${k}-${v}" data-k="${k}" data-v="${v}" aria-pressed="${est[k]===v}">${r}</button>`).join('')}</div></fieldset>`).join('');
+ const abas=['Painel','Turma','Habilidades',...(est.onde==='A'?['Contas']:[]),'Questões','Abertas','Liberação','Simulados','Importar','Exportar','Documentos','Configurações'],ativa=est.onde==='A'?'Contas':'Habilidades';
+ $('#abas').innerHTML=abas.map(n=>`<a${n===ativa?' aria-current="page"':''}>${n}</a>`).join('');
+ $('#tela').innerHTML=(est.onde==='A'?'<h1>Contas do dia</h1>':'<h1>Habilidades</h1><section class="cartao"><h2>Turma por habilidade</h2><p class="suave" style="margin:0">Aqui continuam as duas tabelas que já existem. As contas vêm depois delas.</p></section><h2>Contas do dia</h2>')+conteudo();
+}
+$('#chaves').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;est[b.dataset.k]=b.dataset.v;desenhar();$('#'+b.id).focus({preventScroll:true})});
+$('#tela').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b)ficha(A.find(a=>a.nome===b.dataset.n))});
+$('#ficha').addEventListener('click',e=>{if(e.target===$('#ficha')||e.target.closest('[data-fechar]'))$('#ficha').close()});
+desenhar();
+}
+</script></body></html>

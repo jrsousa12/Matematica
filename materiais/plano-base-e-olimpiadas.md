@@ -1,6 +1,6 @@
 # Plano: operações básicas, OBMEP e OLITEF (pedido do professor, 30/12/2026)
 
-**Situação: plano e prévia aprovados em 30/12/2026, tudo A** (prévia: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s, cópia em `materiais/pranchas-contas/`). **A2 (motor) e A3 (telas e missão) feitas em 30/12, app 3.4.0 no `teste`.** Próxima: A4, painel.
+**Situação: plano e prévia aprovados em 30/12/2026, tudo A** (prévia: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s, cópia em `materiais/pranchas-contas/`). **A2 (motor) e A3 (telas e missão) feitas em 30/12, app 3.4.0 no `teste`.** **A4 (painel): prévia pronta, espera as decisões** (https://claude.ai/artifact/HBh46EeTBP1sDACVWj9opV, cópia em `materiais/pranchas-contas-painel/`).
 
 **Pedido:** os alunos têm bastante dificuldade em operações básicas e isso merece um olhar especial; e treino para a OBMEP e a OLITEF.
 
@@ -70,6 +70,17 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 - `js/db/contas-repo.js` guarda em `config` "contas": `{ treino, rodada }`. O `treino` tem o degrau, `bons` (`{ dia, acertos }`), `tipos` (certas e total por tipo) e `erros` (contagem por código): é o que a exportação e o painel precisam.
 - Nada disso sai do celular ainda: exportação, nuvem e painel são a A4.
 
+## Decisões da prévia do painel (A4)
+
+| Nº | Pergunta | Opções | Recomendada | Decisão |
+| :-: | :--- | :--- | :-: | :-: |
+| 1 | Onde fica | A aba nova "Contas"; B dentro de Habilidades | A | |
+| 2 | Degraus da turma | A com os nomes; B só a quantidade | A | |
+| 3 | Período dos erros | A últimas 4 semanas; B desde o começo do ano | A | |
+| 4 | Aviso "Travado" (6 dias de treino no mesmo degrau sem subir) | A com aviso, fora do "Em risco"; B sem aviso | A | |
+
+**O que a A4 muda no app:** `treino.erros` hoje conta só pelo código do erro, e o mesmo código existe em tipos diferentes (`trocou_operacao` na soma e na tabuada); precisa guardar tipo, código e semana, além dos dias de treino em cada degrau. Depois: exportação, restauração, nuvem (as regras do Firestore limitam os campos) e painel.
+
 ## Etapas (depois das decisões; uma por conversa)
 
 | Parte | O que entra | Prazo | Modelo |
@@ -77,7 +88,7 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 | A1 ✅ 30/12 (aprovada, tudo A) | Prévia das telas do treino de contas ("Contas do dia") | janeiro | Opus |
 | A2 ✅ 30/12 (app 3.3.30, `teste`) | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
 | A3 ✅ 30/12 (app 3.4.0, `teste`) | Telas no app e missão do dia | janeiro | Sonnet |
-| A4 | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
+| A4 (prévia pronta em 30/12) | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
 | B1 | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
 | B2 | Prévia e tela "Olimpíadas"; pedido da OBMEP ao Gemini | março | Opus |
 | B3 | Questões e simulado da OBMEP | abril | Sonnet |
