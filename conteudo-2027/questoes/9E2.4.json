@@ -2350,5 +2350,34 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9E2.4_q111",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Ao lançar dois dados comuns de 6 faces simultaneamente, qual é a probabilidade de a soma dos números voltados para cima ser maior ou igual a 8? Escreva como fração irredutível.",
+    "resposta": "5/12",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "5/18",
+        "motivo": "Contou apenas soma maior que 8 (10 casos), esquecendo os 5 casos em que a soma é exatamente 8."
+      },
+      {
+        "resposta": "7/12",
+        "motivo": "Essa é a probabilidade complementar (soma menor que 8)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Existem 5 + 4 + 3 + 2 + 1 = 15 casos favoráveis em 36 possíveis. Simplificando <span class=\"frac\"><span>15</span><span>36</span></span> por 3, obtemos <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é 5/12. Some os casos para somas 8, 9, 10, 11 e 12 (15 casos), divida por 36 e simplifique.",
+    "conta": "15/36"
   }
 ]

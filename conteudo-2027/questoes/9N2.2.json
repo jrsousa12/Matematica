@@ -1764,5 +1764,34 @@
         ]
       }
     }
+  },
+  {
+    "id": "9N2.2_q086",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Em um torneio escolar de xadrez com 6 participantes, cada aluno joga exatamente uma partida contra cada um dos outros. Quantas partidas serão disputadas ao todo?",
+    "resposta": "15",
+    "forma": "decimal",
+    "conta": "6 × 5 ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Contou cada partida duas vezes (A contra B e B contra A). É preciso dividir 30 por 2."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Multiplicou 6 × 2 em vez de contar todas as duplas diferentes."
+      }
+    ],
+    "explicacao_acerto": "Correto! Cada um dos 6 jogadores enfrenta os outros 5, dando 30 confrontos contados em dobro. Dividindo por 2, temos 15 partidas.",
+    "explicacao_erro": "A resposta certa é 15. Calcule (6 × 5) ÷ 2 para não contar a mesma partida duas vezes."
   }
 ]

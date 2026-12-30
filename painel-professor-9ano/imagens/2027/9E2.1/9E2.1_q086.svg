@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="420" height="270">
+  <rect width="420" height="270" fill="#ffffff"/>
+  <line x1="70" y1="210" x2="390" y2="210" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="70" y1="40" x2="70" y2="210" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="70" y1="154" x2="390" y2="154" stroke="#c9d1e3" stroke-width="1.5"/>
+  <line x1="70" y1="98" x2="390" y2="98" stroke="#c9d1e3" stroke-width="1.5"/>
+  <line x1="70" y1="42" x2="390" y2="42" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="60" y="215" font-family="sans-serif" font-size="14" text-anchor="end" fill="#1a1f36">0</text>
+  <text x="60" y="159" font-family="sans-serif" font-size="14" text-anchor="end" fill="#1a1f36">200</text>
+  <text x="60" y="103" font-family="sans-serif" font-size="14" text-anchor="end" fill="#1a1f36">400</text>
+  <text x="60" y="47" font-family="sans-serif" font-size="14" text-anchor="end" fill="#1a1f36">600</text>
+  <rect x="92" y="98" width="48" height="112" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="168" y="70" width="48" height="140" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="244" y="112" width="48" height="98" fill="#1e7a46" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="320" y="56" width="48" height="154" fill="#6b3fc4" stroke="#1a1f36" stroke-width="2"/>
+  <text x="116" y="90" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">400</text>
+  <text x="192" y="62" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">500</text>
+  <text x="268" y="104" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">350</text>
+  <text x="344" y="48" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">550</text>
+  <text x="116" y="236" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">Jan</text>
+  <text x="192" y="236" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">Fev</text>
+  <text x="268" y="236" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">Mar</text>
+  <text x="344" y="236" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#1a1f36">Abr</text>
+</svg>

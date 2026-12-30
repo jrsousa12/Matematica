@@ -1783,5 +1783,72 @@
         ]
       }
     }
+  },
+  {
+    "id": "9E2.1_q086",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
+    },
+    "imagem": {
+      "arquivo": "9E2.1_q086.svg",
+      "descricao": "Gráfico de barras com gastos de energia elétrica em quatro meses: Jan 400, Fev 500, Mar 350 e Abr 550 reais.",
+      "fonte": "gemini"
+    },
+    "enunciado": "O gráfico mostra o gasto mensal (em reais) de uma família com energia elétrica nos quatro primeiros meses do ano. Qual foi a média mensal gasta nesse quadrimestre?",
+    "alternativas": [
+      "R$ 425,00",
+      "R$ 400,00",
+      "R$ 475,00",
+      "R$ 450,00"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Somando os 4 meses: 400 + 500 + 350 + 550 = 1.800. Dividindo por 4: R$ 450,00.",
+    "explicacao_erro": "A resposta certa é R$ 450,00. Some os valores das quatro barras (1.800) e divida por 4.",
+    "explicacao_alternativas": {
+      "A": "R$ 425,00 corresponde a uma soma de 1.700 em vez de 1.800.",
+      "B": "R$ 400,00 é apenas o gasto do mês de janeiro.",
+      "C": "R$ 475,00 corresponde a uma soma de 1.900 em vez de 1.800."
+    },
+    "conta": "(400 + 500 + 350 + 550) ÷ 4"
+  },
+  {
+    "id": "9E2.1_q087",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
+    },
+    "imagem": {
+      "arquivo": "9E2.1_q087.svg",
+      "descricao": "Gráfico de linhas comparando duas aplicações A (linha cheia azul) e B (linha tracejada laranja) dos meses 0 a 4, partindo de 100 reais.",
+      "fonte": "gemini"
+    },
+    "enunciado": "O gráfico mostra a evolução do saldo de duas aplicações (A e B) ao longo de 4 meses, ambas iniciando em R$ 100,00. Em qual mês o saldo da aplicação B ultrapassa o da aplicação A?",
+    "alternativas": [
+      "Mês 1",
+      "Mês 2",
+      "Mês 3",
+      "Mês 4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Nos meses 1 e 2, a linha azul (A) está acima da laranja (B). No mês 3, a linha laranja (B) cruza e fica acima da azul.",
+    "explicacao_erro": "A resposta certa é Mês 3. Observe no eixo horizontal onde a linha tracejada laranja passa para cima da linha cheia azul.",
+    "explicacao_alternativas": {
+      "A": "No mês 1, a aplicação A ainda está bem acima de B.",
+      "B": "No mês 2, a aplicação B se aproxima, mas ainda permanece abaixo de A.",
+      "D": "No mês 4, B já está muito acima, mas a ultrapassagem aconteceu antes, no mês 3."
+    }
   }
 ]

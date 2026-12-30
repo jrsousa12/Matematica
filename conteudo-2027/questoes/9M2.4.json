@@ -1768,5 +1768,34 @@
         ]
       }
     }
+  },
+  {
+    "id": "9M2.4_q086",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Um aquário em forma de bloco retangular mede 50 cm de comprimento, 30 cm de largura e 40 cm de altura. Quantos litros de água são necessários para enchê-lo até <span class=\"frac\"><span>3</span><span>4</span></span> de sua altura?",
+    "alternativas": [
+      "45 L",
+      "60 L",
+      "15 L",
+      "30 L"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O volume total é 50 × 30 × 40 = 60 000 cm³ = 60 L. Calculando <span class=\"frac\"><span>3</span><span>4</span></span> de 60 L, obtemos 45 L.",
+    "explicacao_erro": "A resposta certa é 45 L. Ache o volume total em litros (60 L) e multiplique por <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "B": "60 L é o volume do aquário completamente cheio.",
+      "C": "15 L representa apenas <span class=\"frac\"><span>1</span><span>4</span></span> do aquário (a parte que ficará vazia).",
+      "D": "30 L representa apenas metade da capacidade do aquário."
+    },
+    "conta": "50 × 30 × 40 ÷ 1000 × 3/4"
   }
 ]

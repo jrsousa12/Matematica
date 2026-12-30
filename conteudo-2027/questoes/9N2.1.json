@@ -3736,5 +3736,63 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N2.1_q087",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
+    },
+    "enunciado": "Uma mochila custa R$ 180,00 à vista ou em 3 parcelas mensais iguais de R$ 66,00 cada. Qual é o valor total dos juros pagos na compra parcelada?",
+    "alternativas": [
+      "R$ 12,00",
+      "R$ 18,00",
+      "R$ 6,00",
+      "R$ 24,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! No parcelamento, paga-se 3 × 66 = R$ 198,00. A diferença para o preço à vista é 198 − 180 = R$ 18,00.",
+    "explicacao_erro": "A resposta certa é R$ 18,00. Multiplique 3 por 66 para achar o total parcelado (198) e subtraia 180.",
+    "explicacao_alternativas": {
+      "A": "R$ 12,00 considera apenas 2 parcelas com acréscimo de R$ 6,00.",
+      "C": "R$ 6,00 é o juro embutido em apenas uma parcela, não no total das três.",
+      "D": "R$ 24,00 supera a diferença real de R$ 18,00."
+    },
+    "conta": "3 × 66 - 180"
+  },
+  {
+    "id": "9N2.1_q088",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OLITEF (questão autoral, 9º ano)"
+    },
+    "enunciado": "Sofia quer juntar R$ 1.500,00 em 10 meses para uma viagem escolar. Ela já tem R$ 300,00 guardados e consegue economizar R$ 90,00 por mês, sem rendimentos. Quanto faltará para atingir a meta ao final dos 10 meses?",
+    "alternativas": [
+      "R$ 150,00",
+      "R$ 200,00",
+      "R$ 600,00",
+      "R$ 300,00"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Em 10 meses ela junta 10 × 90 = R$ 900,00. Com os R$ 300,00 iniciais, terá R$ 1.200,00. Faltam 1.500 − 1.200 = R$ 300,00.",
+    "explicacao_erro": "A resposta certa é R$ 300,00. Some o valor inicial (300) ao economizado em 10 meses (900) e subtraia da meta (1.500).",
+    "explicacao_alternativas": {
+      "A": "R$ 150,00 subestima a diferença entre R$ 1.500,00 e R$ 1.200,00.",
+      "B": "R$ 200,00 é um erro de subtração; 1.500 − 1.200 = 300.",
+      "C": "R$ 600,00 esqueceu de somar os R$ 300,00 que Sofia já tinha guardados."
+    },
+    "conta": "1500 - 300 - 10 × 90"
   }
 ]

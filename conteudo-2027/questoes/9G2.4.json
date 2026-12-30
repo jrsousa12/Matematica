@@ -1623,5 +1623,38 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.4_q089",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "imagem": {
+      "arquivo": "9G2.4_q089.svg",
+      "descricao": "Triângulo retângulo com catetos 5 cm na vertical e 12 cm na horizontal ligando os pontos A e B.",
+      "fonte": "gemini"
+    },
+    "enunciado": "Na figura, uma formiga vai do ponto A até o ponto B seguindo o caminho preto: sobe 5 cm e anda 12 cm para a direita. Qual é, em centímetros, o comprimento do atalho em linha reta (tracejado)?",
+    "resposta": "13",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou os dois catetos (5 + 12). Em linha reta, usa-se o teorema de Pitágoras."
+      },
+      {
+        "resposta": "7",
+        "motivo": "Subtraiu 12 − 5 em vez de aplicar o teorema de Pitágoras."
+      }
+    ],
+    "explicacao_acerto": "Correto! Pelo teorema de Pitágoras: d² = 5² + 12² = 25 + 144 = 169, logo d = 13 cm.",
+    "explicacao_erro": "A resposta certa é 13. Como o canto forma um ângulo reto, aplique d² = 5² + 12²."
   }
 ]

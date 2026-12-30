@@ -1549,5 +1549,34 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.3_q089",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Em um polígono regular, cada ângulo interno mede 3,5 vezes o ângulo externo. Quantos lados tem esse polígono?",
+    "alternativas": [
+      "8",
+      "10",
+      "9",
+      "12"
+    ],
+    "correta": "C",
+    "conta": "360 ÷ (180 ÷ 4,5)",
+    "explicacao_acerto": "Correto! O interno e o externo somam 180°. Como o interno vale 3,5 externos, 4,5 externos dão 180°, e cada externo mede 40°. Então 360 ÷ 40 = 9 lados.",
+    "explicacao_erro": "A resposta certa é 9. Interno + externo = 180°, ou seja, 4,5 externos = 180°. Ache o externo (40°) e divida 360° por ele.",
+    "explicacao_alternativas": {
+      "A": "Com 8 lados, o externo mede 45° e o interno, 135°: o interno é 3 vezes o externo.",
+      "B": "Com 10 lados, o externo mede 36° e o interno, 144°: o interno é 4 vezes o externo.",
+      "D": "Com 12 lados, o externo mede 30° e o interno, 150°: o interno é 5 vezes o externo."
+    }
   }
 ]
