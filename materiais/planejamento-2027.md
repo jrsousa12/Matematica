@@ -304,3 +304,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 4. **Sem data:** ~~miniaturas de jogos e laboratórios~~ (feitas em 25/12, app 2.29.0, no `teste`); ~~figuras nas 2 habilidades abaixo da metade com apoio visual (9N1.5 e 9N2.1)~~ (66 aprovadas em 25/12, app 2.30.0, no `teste`).
 
 **30/12, app 3.9.0 (`teste`):** treino das olimpíadas em rodadas de 10 e lotes 1 e 2 da OLITEF no app; faltam os lotes 3 a 5.
+
+**30/12:** ferramenta de recebimento dos lotes da OLITEF pronta (`ferramentas/receber-olimpiada.mjs`).

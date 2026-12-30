@@ -80,6 +80,6 @@
 ## Antes de o primeiro lote entrar no app (Claude)
 
 1. ✅ 30/12 (app 3.9.0, prévia aprovada). **Treino por rodadas:** hoje o treino de um tema traz todas as questões ainda não acertadas de uma vez. Com 60 por tema, precisa sair em rodadas de 10. Mudança de tela: prévia antes.
-2. **Ferramenta de recebimento** (`receber-olimpiada`): ler o zip, conferir campos, letra, dificuldade, contas, figuras e repetidas, gravar rascunho e ficha. Propor ao professor antes de escrever.
+2. ✅ 30/12 (`ferramentas/receber-olimpiada.mjs`). **Ferramenta de recebimento** (`receber-olimpiada`): ler o zip, conferir campos, letra, dificuldade, contas, figuras e repetidas, gravar rascunho e ficha. Propor ao professor antes de escrever.
 3. **Testes** que hoje esperam 10 questões por tema.
 4. As questões novas entram com `caderno: 3` (só treino). Simulados 3 em diante ficam para decidir em janeiro.

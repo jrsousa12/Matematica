@@ -7,12 +7,11 @@ import { CADERNOS, PROVAS, SO_TREINO, corrigirSimulado, doSimulado, doTema, idsD
 const lista = JSON.parse(readFileSync(new URL('../js/data/2027/olimpiadas.json', import.meta.url), 'utf8'));
 const gabarito = (l) => Object.fromEntries(l.map((q) => [q.id, q.correta]));
 
-test('cada tema tem 8 questões dos simulados e as de treino (2, ou 52 com o lote), das fáceis para as difíceis', () => {
-  const COM_LOTE = ['olitef:orcamento', 'olitef:consumo'];
+test('cada tema tem 8 questões dos simulados e pelo menos 2 só de treino, das fáceis para as difíceis', () => {
   for (const p of Object.values(PROVAS)) for (const t of p.temas) {
-    const l = doTema(lista, p.id, t.id);
-    const treino = COM_LOTE.includes(`${p.id}:${t.id}`) ? 52 : 2;
-    assert.deepEqual([l.length, l.filter((q) => q.caderno === SO_TREINO).length], [8 + treino, treino], t.id);
+    const l = doTema(lista, p.id, t.id), treino = l.filter((q) => q.caderno === SO_TREINO).length;
+    assert.ok(treino >= 2, t.id);
+    assert.equal(l.length - treino, 8, t.id);
     const niveis = l.map((q) => ['facil', 'media', 'dificil'].indexOf(q.dificuldade));
     assert.deepEqual(niveis, [...niveis].sort());
   }

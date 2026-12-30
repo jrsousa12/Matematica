@@ -7,13 +7,10 @@ import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PASTA, RAIZ } from './conteudo/leitor.mjs';
 import { lerOlimpiadas, problemasDasOlimpiadas } from './conteudo/regras-olimpiadas.mjs';
-import { linhasDaResolucao } from './conteudo/regras-resolucao.mjs';
-import { textoSimples } from './conteudo/regras-texto.mjs';
+import { blocoDaQuestao } from './conteudo/ficha-olimpiada.mjs';
 import { CONCEITO } from './calculo/olimpiadas.mjs';
 import { PROVAS, SO_TREINO, doTema } from '../app-matematica-9ano/js/motor/olimpiadas.js';
-import { desenhar } from '../app-matematica-9ano/js/figuras/figuras.js';
 
-const DIFICULDADE = { facil: 'fácil', media: 'média', dificil: 'difícil' };
 const pedida = process.argv[2];
 if (pedida && !PROVAS[pedida]) { console.log(`Uso: node ferramentas/olimpiadas.mjs [${Object.keys(PROVAS).join('|')}]`); process.exit(1); }
 const lista = lerOlimpiadas(PASTA), problemas = problemasDasOlimpiadas(lista);
@@ -28,10 +25,7 @@ function ficha(prova) {
   for (const t of prova.temas) {
     md.push(`## ${t.nome}`, '');
     for (const q of doTema(lista, prova.id, t.id)) {
-      md.push(`### ${q.id} · ${DIFICULDADE[q.dificuldade]} · ${q.caderno === SO_TREINO ? 'só treino' : `simulado ${q.caderno}`}`, '', textoSimples(q.enunciado), '');
-      if (q.figura) md.push(`Figura: ${desenhar(q.figura).descricao}`, '');
-      q.alternativas.forEach((a, i) => { const l = 'ABCDE'[i]; md.push(`- ${l}) ${textoSimples(a)}${l === q.correta ? ' **(certa)**' : ` (${textoSimples(q.explicacao_alternativas[l])})`}`); });
-      md.push('', `Acertou: ${textoSimples(q.explicacao_acerto)}`, '', `Errou: ${textoSimples(q.explicacao_erro)}`, '', ...linhasDaResolucao(q.resolucao).map((l) => `- ${l}`), '');
+      md.push(...blocoDaQuestao(q, q.caderno === SO_TREINO ? 'só treino' : `simulado ${q.caderno}`));
       if (CONCEITO.includes(q.id)) md.push('Resposta de conceito, sem conta: conferir com atenção.', '');
     }
   }
