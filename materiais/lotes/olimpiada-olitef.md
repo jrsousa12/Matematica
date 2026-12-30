@@ -1,6 +1,6 @@
 # Questões no estilo da OLITEF
 
-150 questões próprias, escritas no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. As dos simulados 1 e 2 você revisou em 30/12/2026; as marcadas "só treino" entraram depois e esperam o seu "pode ir" para o app principal.**
+300 questões próprias, escritas no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. As dos simulados 1 e 2 você revisou em 30/12/2026; as marcadas "só treino" entraram depois e esperam o seu "pode ir" para o app principal.**
 As contas já foram conferidas por outro caminho. O que falta ver é a parte pedagógica: clareza, dificuldade e se as erradas são erros que o aluno comete mesmo.
 
 **Mensagem para o Gemini (copiar):**
@@ -2303,6 +2303,194 @@ Errou: Calcule os dois totais separados (no Pix e parcelado) e depois subtraia.
 
 ## Porcentagem e juros
 
+### olitef_q151 · fácil · só treino
+
+Uma turma tem 40 alunos e 35% deles vão à escola de bicicleta. Quantos alunos vão de bicicleta?
+
+- A) 14 alunos **(certa)**
+- B) 12 alunos (Calculou 30% de 40 (12), esquecendo os outros 5%.)
+- C) 16 alunos (Calculou 40% de 40 (16) em vez de 35%.)
+- D) 35 alunos (Confundiu a porcentagem (35%) com a quantidade de alunos.)
+- E) 18 alunos (Calculou 45% de 40 (18) em vez de 35%.)
+
+Acertou: Certo! 35% de 40 alunos correspondem a 14 alunos.
+
+Errou: Calcule 35 ÷ 100 multiplicado por 40.
+
+- Passo 1: Calcule 35% de 40. **35/100 × 40 = 14**
+- Passo 2: São 14 alunos que vão de bicicleta.
+
+### olitef_q152 · fácil · só treino
+
+O gráfico mostra a distribuição dos 200 livros de uma biblioteca escolar. Quantos livros são de Ciências?
+
+Figura: Gráfico de setores "Livros por tema": Literatura 45%, Ciências 25%, História 30%.
+
+- A) 25 livros (Informou a porcentagem (25%) como se fosse o número de livros.)
+- B) 50 livros **(certa)**
+- C) 60 livros (Calculou os livros de História (30% de 200).)
+- D) 90 livros (Calculou os livros de Literatura (45% de 200).)
+- E) 40 livros (Calculou 20% de 200 em vez de 25%.)
+
+Acertou: Exato! 25% (um quarto) de 200 livros equivalem a 50 livros.
+
+Errou: Veja a fatia de Ciências no gráfico e calcule essa porcentagem de 200.
+
+- Passo 1: No gráfico, Ciências representa 25% do total.
+- Passo 2: Calcule 25% de 200 livros. **25/100 × 200 = 50**
+- Passo 3: Há 50 livros de Ciências.
+
+### olitef_q153 · fácil · só treino
+
+Um aluno já leu 18 páginas de um livro, o que corresponde a 20% do total de páginas. Quantas páginas o livro tem ao todo?
+
+- A) 36 páginas (Apenas dobrou 18 (achando 40%, não 100%).)
+- B) 72 páginas (Multiplicou 18 por 4 (achando 80%, não 100%).)
+- C) 90 páginas **(certa)**
+- D) 100 páginas (Confundiu com o total percentual de 100%.)
+- E) 180 páginas (Multiplicou 18 por 10 (tratando 18 páginas como 10%, não 20%).)
+
+Acertou: Isso! Como 20% cabem 5 vezes em 100%, o total é 18 × 5 = 90 páginas.
+
+Errou: Se 20% valem 18, multiplique por 5 para achar 100%.
+
+- Passo 1: Divida 100% por 20% para ver quantas partes formam o inteiro. **100 ÷ 20 = 5**
+- Passo 2: Multiplique as 18 páginas por 5. **18 × 5 = 90**
+- Passo 3: O livro tem 90 páginas ao todo.
+
+### olitef_q156 · fácil · só treino
+
+A conta de um restaurante deu R$ 150,00, mais 10% de taxa de serviço opcional. Se o cliente decidir pagar a taxa, qual será o valor total?
+
+- A) R$ 160,00 (Somou R$ 10,00 fixos em vez de 10% de R$ 150,00.)
+- B) R$ 151,50 (Calculou 1% (R$ 1,50) em vez de 10%.)
+- C) R$ 165,00 **(certa)**
+- D) R$ 175,00 (Calculou 10% como se fossem R$ 25,00.)
+- E) R$ 15,00 (Informou apenas o valor da taxa de serviço, sem somar à conta.)
+
+Acertou: Certo! 10% de R$ 150,00 são R$ 15,00, somando R$ 165,00.
+
+Errou: Calcule 10% de R$ 150,00 e some ao valor da conta.
+
+- Passo 1: Calcule 10% de R$ 150,00. **150 ÷ 10 = 15**
+- Passo 2: Some à conta. **150 + 15 = 165**
+- Passo 3: O valor total é R$ 165,00.
+
+### olitef_q157 · fácil · só treino
+
+A tabela mostra o preço de um fone antes de uma liquidação de 20% de desconto. Qual é o preço promocional?
+
+Figura: Tabela "Liquidação" com as colunas Item, Preço normal. Fone sem fio, R$ 250,00; Capa protetora, R$ 50,00.
+
+- A) R$ 50,00 (Informou apenas o valor do desconto (20% de 250).)
+- B) R$ 230,00 (Tirou R$ 20,00 fixos em vez de 20%.)
+- C) R$ 300,00 (Somou o desconto ao preço em vez de subtrair.)
+- D) R$ 200,00 **(certa)**
+- E) R$ 190,00 (Tirou R$ 60,00 em vez de R$ 50,00.)
+
+Acertou: Exato! 20% de R$ 250,00 são R$ 50,00, e o fone sai por R$ 200,00.
+
+Errou: Calcule 20% de R$ 250,00 e subtraia do preço normal.
+
+- Passo 1: Calcule o desconto de 20%. **20/100 × 250 = 50**
+- Passo 2: Subtraia do preço normal. **250 − 50 = 200**
+- Passo 3: O preço promocional é R$ 200,00.
+
+### olitef_q161 · fácil · só treino
+
+A passagem de ônibus subiu de R$ 4,00 para R$ 5,00. Qual foi o aumento percentual?
+
+- A) 10% (Confundiu R$ 1,00 de aumento com 10%.)
+- B) 20% (Dividiu R$ 1,00 pelo preço novo (5) em vez do antigo (4).)
+- C) 15% (Errou a razão entre 1 e 4.)
+- D) 50% (Considerou metade do preço inicial (R$ 2,00).)
+- E) 25% **(certa)**
+
+Acertou: Certo! R$ 1,00 dividido por R$ 4,00 é 0,25, ou seja, 25%.
+
+Errou: Divida o aumento (R$ 1,00) pelo valor inicial (R$ 4,00).
+
+- Passo 1: Calcule o aumento em reais. **5 − 4 = 1**
+- Passo 2: Divida pelo valor inicial. **1 ÷ 4 = 0,25**
+- Passo 3: Converta para porcentagem. **0,25 × 100 = 25**
+
+### olitef_q162 · fácil · só treino
+
+O gráfico mostra o preço de um caderno em janeiro e em fevereiro. Qual foi a queda percentual de janeiro para fevereiro?
+
+Figura: Gráfico de colunas "Preço do caderno (R$)": Preço: Jan 50, Fev 40.
+
+- A) 20% **(certa)**
+- B) 25% (Dividiu a queda (10) pelo preço final (40) em vez do inicial (50).)
+- C) 10% (Confundiu os R$ 10,00 de queda com 10%.)
+- D) 80% (Informou a porcentagem restante do preço (40/50).)
+- E) 15% (Errou a razão entre 10 e 50.)
+
+Acertou: Exato! A queda de R$ 10,00 sobre R$ 50,00 equivale a 20%.
+
+Errou: Subtraia fevereiro de janeiro e divida pelo valor de janeiro.
+
+- Passo 1: Queda em reais. **50 − 40 = 10**
+- Passo 2: Divida pelo valor inicial (50). **10 ÷ 50 = 0,2**
+- Passo 3: Converta para porcentagem. **0,2 × 100 = 20**
+
+### olitef_q163 · fácil · só treino
+
+Um clube tinha 80 sócios no início do ano e passou a ter 100 sócios no fim do ano. Qual foi o crescimento percentual do número de sócios?
+
+- A) 20% (Dividiu os 20 novos sócios pelo total final (100) em vez do inicial (80).)
+- B) 25% **(certa)**
+- C) 10% (Calculou metade da taxa correta.)
+- D) 30% (Errou a divisão de 20 por 80.)
+- E) 80% (Dividiu 80 por 100.)
+
+Acertou: Isso! 20 divididos por 80 dão 0,25, ou 25% de crescimento.
+
+Errou: Divida o aumento (20 sócios) pela quantidade inicial (80).
+
+- Passo 1: Aumento de sócios. **100 − 80 = 20**
+- Passo 2: Divida pelo valor inicial. **20 ÷ 80 = 0,25**
+- Passo 3: Em porcentagem, 25%. **0,25 × 100 = 25**
+
+### olitef_q166 · fácil · só treino
+
+Um produto de R$ 200,00 recebeu 10% de aumento em janeiro e mais 10% de aumento em fevereiro. Qual é o preço final?
+
+- A) R$ 240,00 (Somou 10% + 10% = 20% direto sobre 200, sem considerar juros sobre aumento.)
+- B) R$ 242,00 **(certa)**
+- C) R$ 220,00 (Aplicou apenas um aumento de 10%.)
+- D) R$ 244,00 (Somou R$ 2,00 a mais no segundo aumento.)
+- E) R$ 202,00 (Aplicou apenas 1% em vez de dois aumentos de 10%.)
+
+Acertou: Certo! Em janeiro vai para R$ 220,00; em fevereiro sobe 10% de 220 (R$ 22,00), indo a R$ 242,00.
+
+Errou: Aplique o primeiro aumento de 10% e depois calcule 10% sobre o novo preço.
+
+- Passo 1: Após o primeiro aumento de 10%. **200 × 1,1 = 220**
+- Passo 2: Após o segundo aumento de 10% sobre 220. **220 × 1,1 = 242**
+- Passo 3: O preço final é R$ 242,00.
+
+### olitef_q167 · fácil · só treino
+
+A tabela mostra um produto em liquidação com dois descontos aplicados um após o outro. Qual é o preço final?
+
+Figura: Tabela "Descontos seguidos" com as colunas Etapa, Valor. Preço inicial, R$ 100,00; 1º desconto, 10%; 2º desconto, 10%.
+
+- A) R$ 80,00 (Somou os dois descontos (20%) direto sobre R$ 100,00.)
+- B) R$ 90,00 (Aplicou apenas o primeiro desconto de 10%.)
+- C) R$ 81,00 **(certa)**
+- D) R$ 89,00 (Aplicou o segundo desconto como se fosse de R$ 1,00, e não de 10%.)
+- E) R$ 82,00 (Tirou R$ 9,00 duas vezes em vez de R$ 10,00 e depois R$ 9,00.)
+
+Acertou: Exato! Dois descontos seguidos de 10% equivalem a 19% de desconto, resultando em R$ 81,00.
+
+Errou: Desconte 10% de R$ 100,00 e depois desconte 10% de R$ 90,00.
+
+- Passo 1: Após o primeiro desconto de 10%. **100 − 10 = 90**
+- Passo 2: Segundo desconto: 10% de 90. **90 ÷ 10 = 9**
+- Passo 3: Preço final. **90 − 9 = 81**
+- Passo 4: O preço final é R$ 81,00.
+
 ### olitef_q17 · fácil · simulado 1
 
 Uma camiseta de R$ 80,00 está com 15% de desconto. Quanto se paga por ela?
@@ -2320,6 +2508,289 @@ Errou: Calcule 15% de R$ 80,00 e tire do preço.
 - Passo 1: Calcule 15% de 80. **15/100 × 80 = 12**
 - Passo 2: Tire do preço. Paga-se R$ 68,00. **80 - 12 = 68**
 
+### olitef_q171 · fácil · só treino
+
+Um capital de R$ 1.000,00 foi aplicado a juros simples de 1,5% ao mês por 4 meses. Qual é o valor dos juros recebidos?
+
+- A) R$ 15,00 (Calculou os juros de apenas 1 mês (1,5% de 1.000).)
+- B) R$ 1.060,00 (Informou o montante final (capital + juros), não só os juros.)
+- C) R$ 40,00 (Calculou 1% ao mês por 4 meses em vez de 1,5%.)
+- D) R$ 60,00 **(certa)**
+- E) R$ 150,00 (Multiplicou por 10 em vez de 4 meses.)
+
+Acertou: Certo! São R$ 15,00 por mês durante 4 meses, totalizando R$ 60,00 de juros.
+
+Errou: Use J = capital × taxa × tempo.
+
+- Passo 1: Calcule os juros de 1 mês (1,5% de 1.000). **1.000 × 0,015 = 15**
+- Passo 2: Multiplique por 4 meses. **15 × 4 = 60**
+- Passo 3: Os juros recebidos são de R$ 60,00.
+
+### olitef_q172 · fácil · só treino
+
+A tabela mostra os dados de uma aplicação em regime de juros simples. Qual é o montante total (capital + juros) ao final do prazo?
+
+Figura: Tabela "Juros simples" com as colunas Item, Valor. Capital, R$ 500,00; Taxa, 2% ao mês; Prazo, 6 meses.
+
+- A) R$ 60,00 (Informou apenas os juros (60), sem somar o capital de R$ 500,00.)
+- B) R$ 510,00 (Calculou juros de apenas 1 mês (R$ 10,00).)
+- C) R$ 550,00 (Calculou juros de 5 meses em vez de 6.)
+- D) R$ 600,00 (Dobrou os juros ou usou taxa de 20%.)
+- E) R$ 560,00 **(certa)**
+
+Acertou: Exato! Os juros são R$ 60,00, e somados ao capital de R$ 500,00 dão R$ 560,00.
+
+Errou: Calcule os juros simples e some ao capital inicial.
+
+- Passo 1: Juros por mês (2% de 500). **500 × 0,02 = 10**
+- Passo 2: Juros em 6 meses. **10 × 6 = 60**
+- Passo 3: Montante total. **500 + 60 = 560**
+- Passo 4: O montante ao final é R$ 560,00.
+
+### olitef_q173 · fácil · só treino
+
+Um empréstimo de R$ 600,00 a juros simples gerou R$ 72,00 de juros após 6 meses. Qual foi a taxa de juros mensal?
+
+- A) 2% ao mês **(certa)**
+- B) 1% ao mês (Daria apenas R$ 36,00 de juros em 6 meses.)
+- C) 12% ao mês (Informou a taxa acumulada de 6 meses inteiros (72 ÷ 600).)
+- D) 6% ao mês (Confundiu os 6 meses com 6% ao mês.)
+- E) 3% ao mês (Daria R$ 108,00 de juros em 6 meses.)
+
+Acertou: Isso! R$ 72,00 em 6 meses dão R$ 12,00 por mês, que são 2% de R$ 600,00.
+
+Errou: Divida os juros por 6 para achar o juro mensal e compare com R$ 600,00.
+
+- Passo 1: Juros por mês. **72 ÷ 6 = 12**
+- Passo 2: Divida pelo capital inicial. **12 ÷ 600 = 0,02**
+- Passo 3: Converta para porcentagem: 2% ao mês. **0,02 × 100 = 2**
+
+### olitef_q176 · fácil · só treino
+
+Um investimento de R$ 500,00 rende 10% ao ano a juros compostos. Qual é o valor total após 2 anos?
+
+- A) R$ 605,00 **(certa)**
+- B) R$ 600,00 (Calculou juros simples (500 + 100), sem os juros sobre os juros do primeiro ano.)
+- C) R$ 550,00 (Calculou apenas 1 ano de rendimento.)
+- D) R$ 610,00 (Somou R$ 5,00 a mais no segundo ano.)
+- E) R$ 555,00 (Calculou 1% no segundo ano em vez de 10%.)
+
+Acertou: Certo! No ano 1 vai para R$ 550,00; no ano 2 rende R$ 55,00, indo a R$ 605,00.
+
+Errou: Calcule um ano de cada vez: some 10% no primeiro ano e depois 10% sobre o novo saldo.
+
+- Passo 1: Ao final do 1º ano. **500 × 1,1 = 550**
+- Passo 2: Ao final do 2º ano. **550 × 1,1 = 605**
+- Passo 3: O valor total após 2 anos é R$ 605,00.
+
+### olitef_q177 · fácil · só treino
+
+A tabela mostra um saldo inicial aplicado a juros compostos. Qual será o saldo ao final do 2º mês?
+
+Figura: Tabela "Aplicação composta" com as colunas Campo, Valor. Saldo inicial, R$ 1.000,00; Taxa, 5% ao mês; Prazo, 2 meses.
+
+- A) R$ 1.100,00 (Calculou juros simples (50 + 50), esquecendo os R$ 2,50 de juros sobre juros.)
+- B) R$ 1.102,50 **(certa)**
+- C) R$ 1.050,00 (Calculou apenas 1 mês.)
+- D) R$ 1.105,00 (Somou R$ 5,00 de juros sobre juros em vez de R$ 2,50.)
+- E) R$ 1.025,00 (Aplicou taxa de 2,5% em apenas um mês.)
+
+Acertou: Exato! Mês 1: R$ 1.050,00; mês 2: 5% de 1.050 = R$ 52,50, totalizando R$ 1.102,50.
+
+Errou: Calcule 5% sobre R$ 1.000,00, some e depois calcule 5% sobre R$ 1.050,00.
+
+- Passo 1: Final do 1º mês (5% de 1.000 = 50). **1.000 + 50 = 1.050**
+- Passo 2: Juros do 2º mês (5% de 1.050). **1.050 × 0,05 = 52,5**
+- Passo 3: Saldo final do 2º mês. **1.050 + 52,5 = 1.102,5**
+- Passo 4: O saldo final é R$ 1.102,50.
+
+### olitef_q181 · fácil · só treino
+
+Um boleto de R$ 200,00 atrasou e teve multa fixa de 2%. Qual foi o valor da multa?
+
+- A) R$ 2,00 (Calculou 1% em vez de 2%.)
+- B) R$ 20,00 (Calculou 10% em vez de 2%.)
+- C) R$ 4,00 **(certa)**
+- D) R$ 204,00 (Informou o total com o boleto, não apenas a multa.)
+- E) R$ 8,00 (Calculou 4% em vez de 2%.)
+
+Acertou: Certo! 2% de R$ 200,00 são R$ 4,00 de multa.
+
+Errou: Calcule 2 ÷ 100 multiplicado por 200.
+
+- Passo 1: Calcule 2% de R$ 200,00. **2/100 × 200 = 4**
+- Passo 2: A multa foi de R$ 4,00.
+
+### olitef_q182 · fácil · só treino
+
+A tabela mostra o valor de uma fatura de cartão e quanto o cliente pagou no vencimento. Qual valor ficou pendente e vai sofrer juros?
+
+Figura: Tabela "Fatura do cartão" com as colunas Item, Valor (R$). Total da fatura, 800; Valor pago, 500.
+
+- A) R$ 800,00 (É o total original da fatura, sem descontar o pagamento.)
+- B) R$ 500,00 (É o valor que já foi pago.)
+- C) R$ 1.300,00 (Somou os dois valores em vez de subtrair.)
+- D) R$ 300,00 **(certa)**
+- E) R$ 200,00 (Errou a subtração de 500 de 800.)
+
+Acertou: Exato! Os juros incidem sobre o saldo devedor restante: R$ 300,00.
+
+Errou: Subtraia o valor pago do total da fatura.
+
+- Passo 1: Subtraia o valor pago do total. **800 − 500 = 300**
+- Passo 2: O saldo pendente é de R$ 300,00.
+
+### olitef_q183 · fácil · só treino
+
+Suponha que um empréstimo de R$ 500,00 cobre juros compostos de 10% ao mês. Se ninguém pagar nada, qual será o valor da dívida depois de 1 mês?
+
+- A) R$ 50,00 (Informou apenas os juros, sem somar os R$ 500,00 da dívida.)
+- B) R$ 510,00 (Somou R$ 10,00 fixos em vez de 10%.)
+- C) R$ 600,00 (Calculou 20% de juros em vez de 10%.)
+- D) R$ 505,00 (Calculou 1% (R$ 5,00) em vez de 10%.)
+- E) R$ 550,00 **(certa)**
+
+Acertou: Isso! 10% de R$ 500,00 são R$ 50,00, elevando a dívida para R$ 550,00.
+
+Errou: Calcule 10% de R$ 500,00 e some ao valor inicial.
+
+- Passo 1: Juros de 10% no 1º mês. **500 × 0,1 = 50**
+- Passo 2: Nova dívida. **500 + 50 = 550**
+- Passo 3: A dívida será de R$ 550,00.
+
+### olitef_q186 · fácil · só treino
+
+O que significa dizer que houve inflação de 5% em um ano no país?
+
+- A) Todos os salários do país subiram automaticamente 5% durante esse ano. (Inflação não garante reajuste automático de salários.)
+- B) Todos os produtos das lojas ficaram, em média, 5% mais baratos no ano. (Queda nos preços se chama deflação, não inflação.)
+- C) O governo proibiu descontos em lojas. (Inflação não proíbe promoções.)
+- D) O dinheiro parado na carteira rendeu 5%. (Dinheiro parado perde poder de compra com a inflação.)
+- E) Os preços em geral subiram cerca de 5%, e o dinheiro passou a comprar menos. **(certa)**
+
+Acertou: Certo! Inflação é o aumento generalizado e contínuo dos preços, diminuindo o que o dinheiro compra.
+
+Errou: Lembre-se de que inflação indica alta geral dos preços.
+
+- Passo 1: Inflação de 5% mede o aumento médio de 5% nos preços de bens e serviços.
+- Passo 2: Quando os preços sobem, o mesmo valor em reais compra menos coisas.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q187 · fácil · só treino
+
+A tabela mostra o preço de uma cesta básica em um ano. Se a inflação do ano seguinte for exatamente de 10%, qual passará a ser o preço dessa cesta?
+
+Figura: Tabela "Cesta básica" com as colunas Item, Valor. Ano atual, R$ 600,00; Inflação, 10%.
+
+- A) R$ 660,00 **(certa)**
+- B) R$ 610,00 (Somou R$ 10,00 fixos em vez de 10%.)
+- C) R$ 540,00 (Subtraiu 10% em vez de somar.)
+- D) R$ 60,00 (Informou apenas o aumento, não o novo preço.)
+- E) R$ 700,00 (Somou R$ 100,00 em vez de R$ 60,00.)
+
+Acertou: Exato! 10% de R$ 600,00 são R$ 60,00, elevando a cesta para R$ 660,00.
+
+Errou: Calcule 10% de R$ 600,00 e some ao preço atual.
+
+- Passo 1: Aumento de 10%. **600 × 0,1 = 60**
+- Passo 2: Novo preço da cesta. **600 + 60 = 660**
+- Passo 3: A cesta custará R$ 660,00.
+
+### olitef_q191 · fácil · só treino
+
+Um investimento rendeu 6% em um ano, enquanto a inflação nesse mesmo período foi de 8%. O investidor teve ganho real positivo ou negativo?
+
+- A) Positivo, pois 6% é maior que zero. (Rendimento acima de zero é ganho nominal, não real.)
+- B) Negativo, pois rendeu menos que a inflação. **(certa)**
+- C) Zero, pois as duas taxas são muito próximas. (Só seria zero se o rendimento fosse igual à inflação (8%).)
+- D) Positivo de 2%. (A diferença entre 6% e 8% é negativa, não positiva.)
+- E) Positivo de 14%. (Não se soma rendimento com inflação.)
+
+Acertou: Certo! Quando o rendimento (6%) perde para a inflação (8%), o poder de compra diminui.
+
+Errou: Compare o rendimento (6%) com a inflação (8%).
+
+- Passo 1: Ganho real compara o que o dinheiro rendeu com a alta dos preços.
+- Passo 2: Como 6% é menor que 8%, o ganho real foi negativo.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q192 · fácil · só treino
+
+A tabela compara o rendimento nominal de duas aplicações com a inflação do ano (suponha esses valores). Qual das duas empatou exatamente com a inflação (ganho real zero)?
+
+Figura: Tabela "Taxas no ano (%)" com as colunas Item, Taxa (%). Inflação, 5,0; Aplicação A, 5,0; Aplicação B, 3,5.
+
+- A) Aplicação B (Aplicação B (3,5%) ficou abaixo da inflação (5,0%), perdendo poder de compra.)
+- B) Ambas empataram (Apenas a Aplicação A iguala os 5,0%.)
+- C) Aplicação A **(certa)**
+- D) Nenhuma delas (A Aplicação A é exatamente igual à inflação.)
+- E) Aplicação B ganhou da inflação (3,5% é menor que 5,0%.)
+
+Acertou: Exato! A Aplicação A rendeu os mesmos 5,0% da inflação, mantendo o poder de compra.
+
+Errou: Veja qual aplicação tem a mesma taxa da inflação na tabela.
+
+- Passo 1: Inflação do período: 5,0%.
+- Passo 2: Aplicação A: 5,0% (ganho real zero, empatou).
+- Passo 3: Aplicação B: 3,5% (abaixo da inflação, ganho real negativo).
+
+### olitef_q193 · fácil · só treino
+
+Um título rendeu 10% no ano enquanto a inflação foi de 10%. Se você tinha R$ 1.000,00 no começo, quanto ganhou de poder de compra real?
+
+- A) 10% (10% foi apenas o rendimento nominal, consumido pela inflação.)
+- B) R$ 100,00 (R$ 100,00 foi o aumento nominal, mas os preços também subiram 10%.)
+- C) 20% (Não se soma rendimento e inflação.)
+- D) 0% **(certa)**
+- E) 1% (1,10 ÷ 1,10 = 1, ou seja, 0% de ganho real.)
+
+Acertou: Isso! O dinheiro cresceu 10%, mas tudo ficou 10% mais caro: ganho real de 0%.
+
+Errou: Divida (1 + rendimento) por (1 + inflação).
+
+- Passo 1: Fator real: (1 + 0,10) ÷ (1 + 0,10). **1,1 ÷ 1,1 = 1**
+- Passo 2: Subtrair 1 dá 0, ou seja, 0% de ganho real.
+
+### olitef_q196 · fácil · só treino
+
+Em muitos investimentos de renda fixa, quando há imposto de renda na saída, ele incide sobre qual valor?
+
+- A) Sobre o valor total investido (capital + lucro). (Cobrar sobre o total faria a pessoa pagar imposto até sobre o próprio dinheiro depositado.)
+- B) Apenas sobre o capital inicial investido. (O imposto não incide sobre o valor principal.)
+- C) Sobre o dobro do rendimento obtido. (A regra nunca cobra sobre o dobro do lucro.)
+- D) Apenas sobre o rendimento (o lucro obtido). **(certa)**
+- E) Sobre o saldo médio do ano anterior. (Não é essa a base de cálculo do imposto na renda fixa.)
+
+Acertou: Certo! Na renda fixa, o imposto de renda incide somente sobre o lucro (rendimento).
+
+Errou: Pense no que faz sentido: você paga imposto apenas sobre o que ganhou.
+
+- Passo 1: O capital investido já pertence ao investidor.
+- Passo 2: Portanto, o imposto é descontado apenas sobre o rendimento (lucro).
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q197 · fácil · só treino
+
+A tabela mostra os dados de um investimento resgatado após um ano. Qual foi o valor pago de imposto de renda?
+
+Figura: Tabela "Resgate de aplicação" com as colunas Item, Valor. Aplicado, R$ 1.000,00; Rendimento bruto, R$ 200,00; Alíquota IR, 20%.
+
+- A) R$ 200,00 (Calculou 20% sobre o capital (R$ 1.000,00) em vez de sobre o rendimento.)
+- B) R$ 240,00 (Calculou 20% sobre o total (R$ 1.200,00).)
+- C) R$ 160,00 (Informou o rendimento líquido (200 − 40), não o imposto.)
+- D) R$ 20,00 (Calculou 10% do rendimento em vez de 20%.)
+- E) R$ 40,00 **(certa)**
+
+Acertou: Exato! 20% de imposto sobre o rendimento de R$ 200,00 dão R$ 40,00.
+
+Errou: Aplique a alíquota de 20% apenas sobre o rendimento bruto de R$ 200,00.
+
+- Passo 1: Calcule 20% sobre o rendimento bruto. **20/100 × 200 = 40**
+- Passo 2: O imposto de renda pago foi de R$ 40,00.
+
 ### olitef_q21 · fácil · simulado 2
 
 A conta de uma pizzaria deu R$ 90,00, mais 10% de serviço. Três amigos dividiram o total igualmente. Quanto cada um pagou?
@@ -2336,6 +2807,183 @@ Errou: Some primeiro o serviço e depois divida por 3.
 
 - Passo 1: Calcule o serviço: 10% de 90 são 9. **90 + 9 = 99**
 - Passo 2: Divida entre os três: R$ 33,00 para cada um. **99 ÷ 3 = 33**
+
+### olitef_q154 · média · só treino
+
+A tabela mostra as metas de venda de um vendedor em uma semana. Se ele vendeu 12% do valor total das três metas juntas, quanto ele vendeu?
+
+Figura: Tabela "Metas (R$)" com as colunas Produto, Meta. Tipo A, 1.200; Tipo B, 1.800; Tipo C, 2.000.
+
+- A) R$ 500,00 (Calculou apenas 10% do total (5.000), esquecendo os 2%.)
+- B) R$ 360,00 (Calculou 12% apenas de A e B juntos (3.000).)
+- C) R$ 456,00 (Calculou 12% apenas de B e C (3.800).)
+- D) R$ 600,00 **(certa)**
+- E) R$ 720,00 (Calculou 12% de 6.000 em vez de 5.000.)
+
+Acertou: Certo! As metas somam R$ 5.000,00, e 12% desse total dão R$ 600,00.
+
+Errou: Some os três valores da tabela e calcule 12% do total.
+
+- Passo 1: Some as metas dos tipos A e B. **1.200 + 1.800 = 3.000**
+- Passo 2: Acrescente a meta do tipo C. **3.000 + 2.000 = 5.000**
+- Passo 3: Calcule 12% de R$ 5.000,00. **12/100 × 5.000 = 600**
+- Passo 4: Ele vendeu R$ 600,00.
+
+### olitef_q158 · média · só treino
+
+Após um desconto de 20%, uma jaqueta passou a custar R$ 160,00. Qual era o preço da jaqueta antes do desconto?
+
+- A) R$ 192,00 (Calculou 20% a mais sobre R$ 160,00 (160 × 1,2), o que não recupera o preço original.)
+- B) R$ 180,00 (Somou R$ 20,00 fixos em vez de desfazer 20%.)
+- C) R$ 240,00 (Dividiu R$ 160,00 por 2/3 em vez de 0,8.)
+- D) R$ 128,00 (Aplicou mais um desconto de 20% sobre R$ 160,00.)
+- E) R$ 200,00 **(certa)**
+
+Acertou: Muito bem! R$ 160,00 correspondem a 80% do preço original; dividindo por 0,8 acha-se R$ 200,00.
+
+Errou: Como houve desconto de 20%, o preço pago é 80% do inicial. Divida 160 por 0,8.
+
+- Passo 1: Após 20% de desconto, paga-se 80% (0,8) do valor inicial.
+- Passo 2: Divida R$ 160,00 por 0,8. **160 ÷ 0,8 = 200**
+- Passo 3: O preço antes do desconto era R$ 200,00.
+
+### olitef_q159 · média · só treino
+
+A tabela lista o preço à vista de um teclado e o desconto para quem pagar no Pix. Se você comprar 2 teclados iguais no Pix, quanto vai pagar ao todo?
+
+Figura: Tabela "Promoção Pix" com as colunas Item, Valor. 1 teclado, R$ 120,00; Desconto Pix, 15%.
+
+- A) R$ 204,00 **(certa)**
+- B) R$ 102,00 (Calculou o valor de apenas 1 teclado no Pix.)
+- C) R$ 240,00 (Informou o preço cheio de 2 teclados sem aplicar o desconto.)
+- D) R$ 210,00 (Descontou R$ 15,00 fixos de cada teclado em vez de 15%.)
+- E) R$ 222,00 (Aplicou o desconto de 15% apenas no primeiro teclado (102 + 120).)
+
+Acertou: Certo! Cada teclado no Pix sai por R$ 102,00, então dois custam R$ 204,00.
+
+Errou: Calcule o total de 2 teclados (R$ 240,00) e desconte 15%.
+
+- Passo 1: Preço normal de 2 teclados. **2 × 120 = 240**
+- Passo 2: Desconto de 15% sobre R$ 240,00. **15/100 × 240 = 36**
+- Passo 3: Subtraia o desconto. **240 − 36 = 204**
+- Passo 4: Você vai pagar R$ 204,00 ao todo.
+
+### olitef_q164 · média · só treino
+
+A tabela mostra os preços de dois produtos antes e depois de um reajuste. Qual deles teve o maior aumento percentual?
+
+Figura: Tabela "Reajustes (R$)" com as colunas Produto, Antes, Depois. Arroz, 20, 24; Óleo, 5, 7.
+
+- A) Arroz, com 20% contra 14% do óleo. (O aumento do óleo foi 2 ÷ 5 = 40%, não 14%.)
+- B) Os dois subiram na mesma porcentagem. (20% é menor que 40%.)
+- C) Óleo, com 40% contra 20% do arroz. **(certa)**
+- D) Arroz, porque subiu R$ 4,00 e o óleo subiu R$ 2,00. (Subir mais em reais não significa subir mais em porcentagem.)
+- E) Óleo, com 20% contra 10% do arroz. (As duas porcentagens estão divididas pela metade.)
+
+Acertou: Ótimo cuidado! Embora o arroz tenha subido R$ 4,00, percentualmente o óleo subiu o dobro (40% contra 20%).
+
+Errou: Divida o aumento pelo preço inicial de cada produto.
+
+- Passo 1: Arroz: subiu R$ 4,00 sobre R$ 20,00. **4 ÷ 20 = 0,2**
+- Passo 2: Óleo: subiu R$ 2,00 sobre R$ 5,00. **2 ÷ 5 = 0,4**
+- Passo 3: O óleo teve maior aumento percentual (40% contra 20%).
+
+### olitef_q168 · média · só treino
+
+Um casaco custava R$ 400,00. Ele teve desconto de 25% na vitrine e, no caixa, mais 10% de desconto sobre o valor já reduzido. Quanto se pagou pelo casaco?
+
+- A) R$ 260,00 (Somou os percentuais (35% de 400 = 140), dando R$ 260,00.)
+- B) R$ 300,00 (Aplicou apenas o desconto de 25%.)
+- C) R$ 360,00 (Aplicou apenas o desconto de 10%.)
+- D) R$ 270,00 **(certa)**
+- E) R$ 280,00 (Tirou R$ 20,00 de desconto adicional em vez de R$ 30,00.)
+
+Acertou: Isso! Após 25% vai para R$ 300,00; tirando 10% (R$ 30,00) fica R$ 270,00.
+
+Errou: Calcule 25% de desconto sobre 400 e depois 10% sobre o novo preço.
+
+- Passo 1: Após 25% de desconto (paga 75%). **75/100 × 400 = 300**
+- Passo 2: Após mais 10% de desconto (paga 90%). **90/100 × 300 = 270**
+- Passo 3: Pagou-se R$ 270,00 pelo casaco.
+
+### olitef_q169 · média · só treino
+
+O gráfico mostra o valor de uma ação que começou em R$ 100,00, caiu no dia 2 e subiu no dia 3. Qual foi a porcentagem de aumento do dia 2 para o dia 3 para voltar a R$ 100,00?
+
+Figura: Gráfico de linhas "Preço (R$)": Dia 1 100, Dia 2 80, Dia 3 100.
+
+- A) 20% (Achou que cair 20% e subir 20% volta ao valor inicial.)
+- B) 10% (Metade da queda de 20%.)
+- C) 15% (Errou a divisão de 20 por 80.)
+- D) 80% (Dividiu o dia 2 pelo dia 3.)
+- E) 25% **(certa)**
+
+Acertou: Perfeito! Para recuperar uma queda de 20% (de 100 para 80), é preciso subir 25% (20 ÷ 80).
+
+Errou: Divida o aumento (R$ 20,00) pelo valor do dia 2 (R$ 80,00).
+
+- Passo 1: Subida necessária do dia 2 para o dia 3. **100 − 80 = 20**
+- Passo 2: Divida pelo valor do dia 2 (80). **20 ÷ 80 = 0,25**
+- Passo 3: Em porcentagem, é preciso subir 25%. **0,25 × 100 = 25**
+
+### olitef_q174 · média · só treino
+
+O gráfico mostra a evolução de um capital de R$ 2.000,00 aplicado a juros simples mensais. Em quantos meses os juros acumulados chegarão a R$ 400,00 mantendo esse ritmo?
+
+Figura: Gráfico de linhas "Montante (R$)": Mês 0 2.000, Mês 1 2.050, Mês 2 2.100.
+
+- A) 4 meses (Em 4 meses os juros chegam apenas a R$ 200,00.)
+- B) 8 meses **(certa)**
+- C) 10 meses (Em 10 meses os juros passariam para R$ 500,00.)
+- D) 6 meses (Em 6 meses os juros chegam apenas a R$ 300,00.)
+- E) 5 meses (Em 5 meses os juros chegam a R$ 250,00.)
+
+Acertou: Correto! Os juros são de R$ 50,00 por mês, então R$ 400,00 levam 8 meses.
+
+Errou: Veja quanto o montante cresce por mês no gráfico e divida 400 por esse valor.
+
+- Passo 1: Crescimento mensal de juros. **2.050 − 2.000 = 50**
+- Passo 2: Meses para acumular R$ 400,00. **400 ÷ 50 = 8**
+- Passo 3: Levará 8 meses.
+
+### olitef_q178 · média · só treino
+
+Qual é a diferença entre o montante de R$ 2.000,00 aplicado por 2 anos a 10% ao ano em juros compostos e o mesmo valor em juros simples?
+
+- A) R$ 200,00 (Informou o juro de um único ano.)
+- B) R$ 400,00 (Informou o total de juros no regime simples (400).)
+- C) R$ 20,00 **(certa)**
+- D) R$ 10,00 (Metade da diferença correta.)
+- E) R$ 420,00 (Informou o total de juros no regime composto (420).)
+
+Acertou: Isso! Juros simples dão R$ 2.400,00 e compostos dão R$ 2.420,00: diferença de R$ 20,00.
+
+Errou: Calcule os dois montantes ao final de 2 anos e subtraia.
+
+- Passo 1: Juros simples em 2 anos (2 × 200). **2.000 + 400 = 2.400**
+- Passo 2: Juros compostos: ano 1 = 2.200; ano 2. **2.200 × 1,1 = 2.420**
+- Passo 3: Diferença entre os regimes. **2.420 − 2.400 = 20**
+- Passo 4: A diferença é de R$ 20,00.
+
+### olitef_q179 · média · só treino
+
+O gráfico mostra o crescimento de R$ 1.000,00 aplicados a juros compostos de 20% ao ano. Qual será o valor aproximado no Ano 2?
+
+Figura: Gráfico de linhas "Saldo (R$)": Ano 0 1.000, Ano 1 1.200, Ano 2 1.440.
+
+- A) R$ 1.400,00 (Seria o valor no regime de juros simples.)
+- B) R$ 1.200,00 (É o valor do Ano 1.)
+- C) R$ 1.680,00 (Somou 20% de 1.200 duas vezes a 1.200.)
+- D) R$ 1.440,00 **(certa)**
+- E) R$ 1.480,00 (Somou R$ 40,00 a mais no Ano 2.)
+
+Acertou: Certo! Tanto pela leitura direta do gráfico quanto pelo cálculo (1.200 × 1,2), dá R$ 1.440,00.
+
+Errou: Leia o ponto do Ano 2 no gráfico e confira calculando 1.200 × 1,2.
+
+- Passo 1: No Ano 1, o saldo já é R$ 1.200,00.
+- Passo 2: No Ano 2, multiplique por 1,2 (mais 20%). **1.200 × 1,2 = 1.440**
+- Passo 3: O valor no Ano 2 é R$ 1.440,00.
 
 ### olitef_q18 · média · simulado 1
 
@@ -2355,6 +3003,62 @@ Errou: Faça uma conta de cada vez: o desconto é sobre o preço novo.
 - Passo 2: Calcule 20% do preço novo. **20/100 × 600 = 120**
 - Passo 3: Tire o desconto. Passou a custar R$ 480,00. **600 - 120 = 480**
 
+### olitef_q184 · média · só treino
+
+O gráfico mostra o crescimento de uma dívida no rotativo do cartão, supondo juros compostos de 10% ao mês sem nenhum pagamento. Em quanto a dívida cresceu do Mês 0 até o Mês 2?
+
+Figura: Gráfico de colunas "Dívida (R$)": Saldo: Mês 0 1.000, Mês 1 1.100, Mês 2 1.210.
+
+- A) R$ 210,00 **(certa)**
+- B) R$ 200,00 (Seria o crescimento em juros simples (100 + 100).)
+- C) R$ 100,00 (É apenas o crescimento do Mês 0 para o Mês 1.)
+- D) R$ 110,00 (É apenas o crescimento do Mês 1 para o Mês 2.)
+- E) R$ 1.210,00 (Informou o saldo total do Mês 2, não o crescimento.)
+
+Acertou: Certo! De R$ 1.000,00 para R$ 1.210,00, a dívida cresceu R$ 210,00 em apenas dois meses.
+
+Errou: Subtraia o valor do Mês 0 do valor do Mês 2.
+
+- Passo 1: Subtraia a dívida inicial da dívida no Mês 2. **1.210 − 1.000 = 210**
+- Passo 2: A dívida cresceu R$ 210,00.
+
+### olitef_q188 · média · só treino
+
+Com R$ 100,00, uma pessoa comprava 20 cadernos de R$ 5,00. Um ano depois, o caderno subiu para R$ 6,25. Quantos cadernos a pessoa consegue comprar hoje com os mesmos R$ 100,00?
+
+- A) 20 cadernos (Só compraria 20 se o preço não tivesse subido.)
+- B) 16 cadernos **(certa)**
+- C) 15 cadernos (15 × 6,25 = 93,75 (ainda sobraria para mais um caderno).)
+- D) 18 cadernos (18 × 6,25 = 112,50 (passa de R$ 100,00).)
+- E) 12 cadernos (12 × 6,25 = 75,00.)
+
+Acertou: Isso! O poder de compra caiu de 20 para 16 cadernos (100 ÷ 6,25 = 16).
+
+Errou: Divida R$ 100,00 pelo novo preço do caderno (R$ 6,25).
+
+- Passo 1: Divida o dinheiro pelo novo preço. **100 ÷ 6,25 = 16**
+- Passo 2: A pessoa compra 16 cadernos (4 a menos que antes).
+
+### olitef_q189 · média · só treino
+
+O gráfico mostra a inflação acumulada de dois anos seguidos (supondo esses valores). Um item que custava R$ 100,00 no início do Ano 1 passou a custar aproximadamente quanto ao final do Ano 2?
+
+Figura: Gráfico de colunas "Inflação anual (%)": Taxa: Ano 1 5, Ano 2 10.
+
+- A) R$ 115,00 (Apenas somou 5% + 10% = 15%, sem considerar a inflação acumulada (sobre o novo preço).)
+- B) R$ 110,00 (Considerou apenas o Ano 2.)
+- C) R$ 115,50 **(certa)**
+- D) R$ 105,00 (Considerou apenas o Ano 1.)
+- E) R$ 120,00 (Dobrou o Ano 2 em vez de aplicar Ano 1 e depois Ano 2.)
+
+Acertou: Certo! Primeiro vai para R$ 105,00 e depois sobe 10% de 105 (R$ 10,50), indo a R$ 115,50.
+
+Errou: Aplique 5% no primeiro ano e depois 10% sobre o preço atualizado.
+
+- Passo 1: Preço ao final do Ano 1. **100 × 1,05 = 105**
+- Passo 2: Preço ao final do Ano 2. **105 × 1,1 = 115,5**
+- Passo 3: O item passou a custar R$ 115,50.
+
 ### olitef_q19 · média · simulado 1
 
 Uma pessoa aplicou R$ 800,00 a juros simples de 2% ao mês. Quanto ela recebe só de juros depois de 5 meses?
@@ -2371,6 +3075,65 @@ Errou: Nos juros simples, o valor dos juros é o mesmo todo mês.
 
 - Passo 1: Calcule 2% de R$ 800,00. **2/100 × 800 = 16**
 - Passo 2: São 5 meses com o mesmo valor: R$ 80,00. **5 × 16 = 80**
+
+### olitef_q194 · média · só treino
+
+O gráfico mostra o rendimento nominal de um fundo e a inflação em um ano (valores fictícios). Qual é o ganho real mais próximo nessa situação?
+
+Figura: Gráfico de colunas "Taxas no ano (%)": %: Rendimento 10, Inflação 5.
+
+- A) 5,5% (Somou 0,5% em vez de dividir 1,10 por 1,05.)
+- B) 5,0% (Apenas subtraiu 10 − 5 (aproximação grosseira; a conta exata dá ~4,76%).)
+- C) 15,0% (Somou rendimento e inflação.)
+- D) 2,0% (Dividiu 10 por 5 diretamente.)
+- E) 4,8% **(certa)**
+
+Acertou: Muito bem! 1,10 ÷ 1,05 ≈ 1,0476, que arredondado é 4,8% de ganho real.
+
+Errou: Use a fórmula exata do ganho real: (1 + 0,10) ÷ (1 + 0,05) − 1.
+
+- Passo 1: Divida o fator de rendimento pelo da inflação. **1,1 ÷ 1,05 ≈ 1,0476**
+- Passo 2: Subtraia 1 e passe para porcentagem. **0,0476 × 100 ≈ 4,8**
+- Passo 3: O ganho real mais próximo é 4,8%.
+
+### olitef_q198 · média · só treino
+
+Você investiu R$ 3.000,00 e obteve um rendimento bruto de R$ 300,00. Suponha alíquota de imposto de renda de 15% sobre o lucro. Qual é o valor líquido total que você resgata?
+
+- A) R$ 3.255,00 **(certa)**
+- B) R$ 3.300,00 (Informou o resgate bruto sem descontar o imposto.)
+- C) R$ 2.805,00 (Cobrou 15% sobre o total de R$ 3.300,00 (495) em vez de só sobre o lucro.)
+- D) R$ 45,00 (Informou apenas o valor do imposto.)
+- E) R$ 3.245,00 (Errou a subtração de 45 de 3.300 em R$ 10,00.)
+
+Acertou: Isso! O imposto é R$ 45,00, deixando R$ 255,00 de lucro líquido e R$ 3.255,00 no resgate.
+
+Errou: Calcule 15% de R$ 300,00, subtraia do rendimento bruto e some com o capital.
+
+- Passo 1: Imposto de 15% sobre R$ 300,00. **15/100 × 300 = 45**
+- Passo 2: Rendimento líquido. **300 − 45 = 255**
+- Passo 3: Total resgatado. **3.000 + 255 = 3.255**
+- Passo 4: O valor líquido total é R$ 3.255,00.
+
+### olitef_q199 · média · só treino
+
+A tabela mostra duas opções para aplicar R$ 4.000,00 por um ano, sem imposto. Em cada uma, a taxa é descontada sobre o valor aplicado. Qual opção rende mais dinheiro líquido?
+
+Figura: Tabela "Opções (1 ano)" com as colunas Opção, Rend., Taxa. Fundo X, 10%, 2%; Fundo Y, 9%, 0,5%.
+
+- A) Fundo X, com R$ 320,00 líquidos contra R$ 300,00. (O Fundo Y rende 8,5% (R$ 340,00), não R$ 300,00.)
+- B) Fundo Y, com R$ 340,00 líquidos contra R$ 320,00. **(certa)**
+- C) Os dois rendem exatamente R$ 320,00. (Fundo X dá R$ 320,00 e Fundo Y dá R$ 340,00.)
+- D) Fundo X, com R$ 400,00 contra R$ 360,00. (Ignorou as taxas de administração dos dois fundos.)
+- E) Fundo Y, com R$ 360,00 contra R$ 320,00. (Ignorou a taxa de 0,5% do Fundo Y.)
+
+Acertou: Correto! Mesmo rendendo menos no bruto, a taxa menor faz o Fundo Y render R$ 20,00 a mais.
+
+Errou: Subtraia a taxa do rendimento de cada fundo e calcule sobre R$ 4.000,00.
+
+- Passo 1: Fundo X líquido: (10 − 2)% de 4.000. **8/100 × 4.000 = 320**
+- Passo 2: Fundo Y líquido: (9 − 0,5)% de 4.000. **8,5/100 × 4.000 = 340**
+- Passo 3: O Fundo Y rende mais líquido (R$ 340,00 contra R$ 320,00).
 
 ### olitef_q22 · média · simulado 2
 
@@ -2425,6 +3188,177 @@ Errou: Divida o aumento (30) pelo valor inicial (200) e transforme em porcentage
 - Passo 1: O aumento em reais foi de R$ 30,00. **230 - 200 = 30**
 - Passo 2: Compare com o valor inicial de R$ 200,00: 15%. **(30 ÷ 200) × 100 = 15**
 
+### olitef_q155 · difícil · só treino
+
+Numa pesquisa com 600 moradores de um bairro, 40% preferem o parque, 35% preferem a praça e o restante prefere a quadra. Entre os que preferem a quadra, 60% são jovens. Quantos jovens preferem a quadra?
+
+- A) 150 jovens (Calculou todos os moradores que preferem a quadra (25% de 600), sem aplicar 60%.)
+- B) 60 jovens (Calculou 40% dos que preferem a quadra (os não jovens).)
+- C) 105 jovens (Aplicou 60% sobre 175 (valor errado) em vez de 150.)
+- D) 240 jovens (Informou todos os moradores que preferem o parque (40% de 600).)
+- E) 90 jovens **(certa)**
+
+Acertou: Excelente! 25% preferem a quadra (150 pessoas), e 60% delas são 90 jovens.
+
+Errou: Ache a porcentagem da quadra, calcule quantas pessoas são e aplique 60%.
+
+- Passo 1: Porcentagem que prefere a quadra. **100 − 40 − 35 = 25**
+- Passo 2: Total de moradores na quadra (25% de 600). **25/100 × 600 = 150**
+- Passo 3: 60% desse grupo são jovens. **60/100 × 150 = 90**
+- Passo 4: São 90 jovens.
+
+### olitef_q160 · difícil · só treino
+
+Um jantar custou R$ 220,00. Foram aplicados 10% de serviço sobre o jantar e, em seguida, uma taxa fixa de estacionamento de R$ 18,00 (sem serviço). Quatro amigos dividiram tudo igualmente. Quanto cada um pagou?
+
+- A) R$ 60,50 (Esqueceu de incluir o estacionamento (242 ÷ 4).)
+- B) R$ 65,00 **(certa)**
+- C) R$ 59,50 (Somou o estacionamento mas esqueceu os 10% de serviço (238 ÷ 4).)
+- D) R$ 65,45 (Aplicou os 10% de serviço também sobre o estacionamento.)
+- E) R$ 260,00 (Informou o total da conta sem dividir pelos 4 amigos.)
+
+Acertou: Excelente! Jantar com serviço dá R$ 242,00, mais R$ 18,00 = R$ 260,00, dando R$ 65,00 cada.
+
+Errou: Calcule 10% só sobre R$ 220,00, some R$ 18,00 e divida o total por 4.
+
+- Passo 1: Taxa de serviço de 10% sobre R$ 220,00. **220 ÷ 10 = 22**
+- Passo 2: Total da conta com estacionamento. **220 + 22 + 18 = 260**
+- Passo 3: Divida por 4 amigos. **260 ÷ 4 = 65**
+- Passo 4: Cada amigo pagou R$ 65,00.
+
+### olitef_q165 · difícil · só treino
+
+Uma mensalidade era de R$ 250,00 em 2024, subiu para R$ 300,00 em 2025 e chegou a R$ 330,00 em 2026. De quantos por cento foi o aumento total acumulado de 2024 para 2026?
+
+- A) 30% (Apenas somou as taxas de cada ano (20% + 10% = 30%), ignorando o efeito acumulado.)
+- B) 24% (Dividiu o aumento de R$ 80,00 por R$ 330,00 em vez de R$ 250,00.)
+- C) 20% (Calculou apenas o aumento de 2024 para 2025 (50 ÷ 250).)
+- D) 32% **(certa)**
+- E) 80% (Confundiu os R$ 80,00 de aumento com 80%.)
+
+Acertou: Brilhante! O aumento total de R$ 80,00 sobre R$ 250,00 equivale a 32%.
+
+Errou: Subtraia o valor de 2024 do valor de 2026 e divida pelo valor de 2024.
+
+- Passo 1: Aumento total em reais de 2024 para 2026. **330 − 250 = 80**
+- Passo 2: Divida pelo valor inicial (2024). **80 ÷ 250 = 0,32**
+- Passo 3: Converta para porcentagem. **0,32 × 100 = 32**
+
+### olitef_q170 · difícil · só treino
+
+Um desconto único de 30% é comparado a dois descontos sucessivos de 20% e 12%. Para uma compra de R$ 1.000,00, qual é a diferença em reais entre as duas opções?
+
+- A) R$ 4,00 **(certa)**
+- B) R$ 20,00 (Apenas somou 20% + 12% = 32% e comparou com 30%.)
+- C) R$ 0,00 (são iguais) (Os valores finais são R$ 700,00 e R$ 704,00, então não são iguais.)
+- D) R$ 100,00 (Considerou apenas o primeiro desconto, de 20%, e comparou com o de 30%.)
+- E) R$ 24,00 (Calculou 12% apenas sobre os R$ 200,00 do primeiro desconto.)
+
+Acertou: Excelente! Desconto único dá R$ 700,00 e sucessivos dão R$ 704,00: diferença de R$ 4,00.
+
+Errou: Calcule 1.000 com 30% de desconto e compare com 1.000 × 0,8 × 0,88.
+
+- Passo 1: Com desconto único de 30%. **1.000 × 0,7 = 700**
+- Passo 2: Com 20% de desconto primeiro. **1.000 × 0,8 = 800**
+- Passo 3: Depois com 12% sobre R$ 800,00. **800 × 0,88 = 704**
+- Passo 4: Diferença entre as opções. **704 − 700 = 4**
+- Passo 5: A diferença é de R$ 4,00.
+
+### olitef_q175 · difícil · só treino
+
+Uma pessoa aplica R$ 1.200,00 a juros simples de 12% ao ano durante 1 ano e 6 meses. Qual é o montante final recebido?
+
+- A) R$ 1.344,00 (Calculou os juros de apenas 1 ano (R$ 144,00), esquecendo os 6 meses.)
+- B) R$ 216,00 (Informou apenas o valor dos juros (216), sem somar o capital.)
+- C) R$ 1.416,00 **(certa)**
+- D) R$ 1.488,00 (Calculou 2 anos inteiros (R$ 288,00) em vez de 1 ano e meio.)
+- E) R$ 1.360,00 (Errou a taxa de 6 meses (somou 160 em vez de 216).)
+
+Acertou: Ótimo! 12% ao ano equivale a 1% ao mês (R$ 12,00); em 18 meses são R$ 216,00, somando R$ 1.416,00.
+
+Errou: Converta taxa e tempo para a mesma unidade (meses ou anos) antes de calcular.
+
+- Passo 1: 1 ano e 6 meses equivalem a 1,5 ano. **1 + 6/12 = 1,5**
+- Passo 2: Taxa de 12% ao ano em 1,5 ano. **12 × 1,5 = 18**
+- Passo 3: Calcule 18% de R$ 1.200,00. **18/100 × 1.200 = 216**
+- Passo 4: Some ao capital inicial. **1.200 + 216 = 1.416**
+- Passo 5: O montante final é R$ 1.416,00.
+
+### olitef_q180 · difícil · só treino
+
+Um capital de R$ 2.000,00 é aplicado a juros compostos de 5% ao ano durante 3 anos (aproxime para duas casas decimais se precisar). Qual é o montante final mais próximo?
+
+- A) R$ 2.300,00 (Calculou juros simples (3 × 100 = 300).)
+- B) R$ 2.205,00 (Calculou apenas 2 anos de juros compostos.)
+- C) R$ 2.100,00 (Calculou apenas 1 ano.)
+- D) R$ 2.350,00 (Exagerou o efeito dos juros sobre juros.)
+- E) R$ 2.315,25 **(certa)**
+
+Acertou: Excelente! 2.000 → 2.100 → 2.205 → R$ 2.315,25.
+
+Errou: Multiplique por 1,05 três vezes seguidas, uma para cada ano.
+
+- Passo 1: Final do 1º ano. **2.000 × 1,05 = 2.100**
+- Passo 2: Final do 2º ano. **2.100 × 1,05 = 2.205**
+- Passo 3: Final do 3º ano. **2.205 × 1,05 = 2.315,25**
+- Passo 4: O montante final é R$ 2.315,25.
+
+### olitef_q185 · difícil · só treino
+
+Uma fatura de R$ 1.000,00 foi paga apenas em parte: R$ 400,00 no vencimento. Sobre o restante, suponha cobrança de multa fixa de 2% mais juros de 10% no mês seguinte (ambos sobre o saldo que ficou devendo). Qual é o total a pagar no mês seguinte?
+
+- A) R$ 660,00 (Calculou os juros de 10%, mas esqueceu a multa de 2% (R$ 12,00).)
+- B) R$ 672,00 **(certa)**
+- C) R$ 612,00 (Calculou a multa de 2%, mas esqueceu os juros de 10% (R$ 60,00).)
+- D) R$ 720,00 (Aplicou multa e juros sobre os R$ 1.000,00 inteiros em vez dos R$ 600,00 restantes.)
+- E) R$ 673,20 (Calculou os 10% em cima dos R$ 612,00 em vez de ambos sobre os R$ 600,00.)
+
+Acertou: Excelente! Ficaram devendo R$ 600,00; multa de R$ 12,00 + juros de R$ 60,00 somam R$ 672,00.
+
+Errou: Ache o saldo restante (1.000 − 400), calcule 2% e 10% sobre ele e some tudo.
+
+- Passo 1: Saldo que ficou devendo. **1.000 − 400 = 600**
+- Passo 2: Multa de 2% sobre 600. **2/100 × 600 = 12**
+- Passo 3: Juros de 10% sobre 600. **10/100 × 600 = 60**
+- Passo 4: Total a pagar. **600 + 12 + 60 = 672**
+- Passo 5: O total a pagar no mês seguinte é R$ 672,00.
+
+### olitef_q190 · difícil · só treino
+
+Uma pessoa deixou R$ 1.000,00 parados por um ano sem render nada, enquanto a inflação foi de 8%. Outra pessoa precisava comprar exatamente a mesma cesta de itens que custava R$ 1.000,00. Quanto dinheiro a mais a primeira pessoa precisa agora para comprar essa mesma cesta?
+
+- A) R$ 8,00 (Calculou 0,8% em vez de 8%.)
+- B) R$ 100,00 (Calculou 10% em vez de 8%.)
+- C) R$ 40,00 (Calculou apenas 4%.)
+- D) R$ 80,00 **(certa)**
+- E) R$ 1.080,00 (Informou o novo preço total da cesta, não quanto falta a mais.)
+
+Acertou: Excelente! A cesta agora custa R$ 1.080,00, então faltam R$ 80,00.
+
+Errou: Calcule 8% de R$ 1.000,00 para ver o aumento do custo da cesta.
+
+- Passo 1: Novo preço da cesta com 8% de inflação. **1.000 × 1,08 = 1.080**
+- Passo 2: Quanto falta além dos R$ 1.000,00 guardados. **1.080 − 1.000 = 80**
+- Passo 3: Precisa de R$ 80,00 a mais.
+
+### olitef_q195 · difícil · só treino
+
+Um investimento rendeu 21% no ano e a inflação foi de 10%. Qual foi o ganho real exato dessa aplicação?
+
+- A) 10% **(certa)**
+- B) 11% (Apenas subtraiu 21% − 10% = 11%, esquecendo a divisão correta.)
+- C) 9,1% (Dividiu 1,10 por 1,21 (inverteu numerador e denominador).)
+- D) 12,1% (Errou o cálculo ao fazer 1,21 − 1,10.)
+- E) 2,1% (Dividiu 21 por 10 diretamente.)
+
+Acertou: Excelente! 1,21 ÷ 1,10 = 1,10 exato, ou seja, 10% de ganho real!
+
+Errou: Divida 1,21 por 1,10 e subtraia 1.
+
+- Passo 1: Divida o fator do rendimento (1,21) pelo da inflação (1,10). **1,21 ÷ 1,1 = 1,1**
+- Passo 2: Subtraia 1 e converta para porcentagem. **0,1 × 100 = 10**
+- Passo 3: O ganho real exato foi de 10%.
+
 ### olitef_q20 · difícil · simulado 1
 
 Um investimento de R$ 1.000,00 rende 10% ao ano a juros compostos, isto é, os juros de cada ano também rendem no ano seguinte. Qual é o valor total depois de 3 anos?
@@ -2442,6 +3376,26 @@ Errou: Calcule um ano de cada vez, sempre sobre o valor que já rendeu.
 - Passo 1: No fim do 1º ano, somam-se 10% de 1.000. **1000 + 100 = 1100**
 - Passo 2: No 2º ano, 10% de 1.100. **1100 + 110 = 1210**
 - Passo 3: No 3º ano, 10% de 1.210. O total é R$ 1.331,00. **1210 + 121 = 1331**
+
+### olitef_q200 · difícil · só treino
+
+Um investidor aplicou R$ 5.000,00 em um título que rendeu 12% no ano. Suponha cobrança de uma taxa de administração fixa de R$ 50,00 (descontada do lucro) e, depois, imposto de 15% sobre o lucro que sobrou. Qual foi o lucro líquido final?
+
+- A) R$ 510,00 (Descontou o imposto de 15% sobre R$ 600,00 (90), mas esqueceu a taxa de R$ 50,00.)
+- B) R$ 460,00 (Descontou os R$ 50,00 e o imposto de 15% sobre R$ 600,00 (90), em vez de sobre R$ 550,00.)
+- C) R$ 467,50 **(certa)**
+- D) R$ 550,00 (Descontou apenas a taxa de R$ 50,00, esquecendo o imposto.)
+- E) R$ 459,00 (Errou o cálculo de 15% de R$ 550,00.)
+
+Acertou: Brilhante! Bruto de R$ 600,00 menos R$ 50,00 dá R$ 550,00; menos 15% (R$ 82,50) restam R$ 467,50.
+
+Errou: Calcule 12% de 5.000, tire R$ 50,00 e depois desconte 15% do valor restante.
+
+- Passo 1: Rendimento bruto (12% de 5.000). **12/100 × 5.000 = 600**
+- Passo 2: Desconte a taxa de administração. **600 − 50 = 550**
+- Passo 3: Imposto de 15% sobre o lucro restante. **15/100 × 550 = 82,5**
+- Passo 4: Lucro líquido final. **550 − 82,5 = 467,5**
+- Passo 5: O lucro líquido final foi de R$ 467,50.
 
 ### olitef_q24 · difícil · simulado 2
 
@@ -2480,6 +3434,485 @@ Errou: Use os fatores multiplicativos: divida (1 + rendimento) por (1 + inflaç�
 - Passo 3: Tirando 1 e passando para %, dá cerca de 7,7%.
 
 ## Poupar e investir
+
+### olitef_q201 · fácil · só treino
+
+Lucas guarda R$ 80,00 por mês para comprar um tênis novo. Sem contar rendimento, quanto ele terá guardado após 9 meses?
+
+- A) R$ 720,00 **(certa)**
+- B) R$ 640,00 (Multiplicou por 8 meses em vez de 9.)
+- C) R$ 800,00 (Multiplicou por 10 meses em vez de 9.)
+- D) R$ 960,00 (Multiplicou por 12 meses (um ano) em vez de 9.)
+- E) R$ 88,00 (Somou 80 + 8 em vez de multiplicar.)
+
+Acertou: Certo! R$ 80,00 × 9 meses somam R$ 720,00.
+
+Errou: Multiplique o valor mensal pela quantidade de meses.
+
+- Passo 1: Multiplique o depósito mensal por 9 meses. **80 × 9 = 720**
+- Passo 2: Lucas terá guardado R$ 720,00.
+
+### olitef_q202 · fácil · só treino
+
+A tabela mostra quanto Beatriz guardou nos quatro primeiros meses do ano. Qual foi o total poupado nesse período?
+
+Figura: Tabela "Depósitos (R$)" com as colunas Mês, Valor. Jan, 120; Fev, 150; Mar, 100; Abr, 180.
+
+- A) R$ 450,00 (Esqueceu o depósito de março (R$ 100,00).)
+- B) R$ 550,00 **(certa)**
+- C) R$ 370,00 (Esqueceu o depósito de abril (R$ 180,00).)
+- D) R$ 600,00 (Somou R$ 50,00 a mais na conta.)
+- E) R$ 500,00 (Errou a soma das dezenas em R$ 50,00.)
+
+Acertou: Exato! A soma dos quatro depósitos é R$ 550,00.
+
+Errou: Some os quatro valores da coluna Valor na tabela.
+
+- Passo 1: Some janeiro e fevereiro. **120 + 150 = 270**
+- Passo 2: Some março e abril. **100 + 180 = 280**
+- Passo 3: Some as duas metades. **270 + 280 = 550**
+- Passo 4: O total poupado foi de R$ 550,00.
+
+### olitef_q203 · fácil · só treino
+
+Na educação financeira, o que significa a regra de 'pagar a si mesmo primeiro'?
+
+- A) Gastar todo o salário em lazer antes de pagar o aluguel. (Lazer não vem antes de despesas essenciais nem da poupança.)
+- B) Esperar sobrar algum dinheiro no último dia do mês para então poupar. (Esperar o fim do mês costuma fazer não sobrar nada.)
+- C) Separar o que vai poupar assim que recebe, antes de começar a gastar. **(certa)**
+- D) Pedir empréstimo todo mês para guardar numa conta. (Guardar dinheiro emprestado gera juros e prejuízo.)
+- E) Comprar primeiro os itens mais caros da vitrine. (Isso incentiva consumo por impulso, não poupança.)
+
+Acertou: Isso! Separar a poupança logo no recebimento garante constância no hábito de guardar.
+
+Errou: Pense na ordem ideal: primeiro separar a poupança, depois gastar o restante.
+
+- Passo 1: Pagar a si mesmo primeiro é tratar a poupança como prioridade.
+- Passo 2: Ao receber a renda, separa-se o valor planejado antes das compras variáveis.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q206 · fácil · só treino
+
+Duas amigas aplicam o mesmo valor à mesma taxa de juros compostos. A primeira começa com 15 anos e a segunda começa com 25 anos. Quando ambas completarem 35 anos, quem terá mais dinheiro?
+
+- A) Ambas terão o mesmo valor. (Dez anos a mais de juros compostos fazem grande diferença.)
+- B) A segunda, porque começou a aplicar quando era mais velha. (Começar mais tarde reduz o tempo de ação dos juros compostos.)
+- C) A primeira, pois o dinheiro dela rendeu por mais 10 anos. **(certa)**
+- D) Depende do mês de aniversário. (O fator decisivo é o prazo de 20 anos contra 10 anos.)
+- E) Nenhuma terá rendimento. (Com taxa positiva, ambas têm rendimento, mas a primeira ganha muito mais.)
+
+Acertou: Certo! Nos juros compostos, o tempo é o principal aliado.
+
+Errou: Compare o tempo que o dinheiro de cada uma ficou rendendo.
+
+- Passo 1: A primeira deixou o dinheiro rendendo por 20 anos (35 − 15).
+- Passo 2: A segunda deixou por 10 anos (35 − 25). Mais tempo significa mais juros compostos.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q207 · fácil · só treino
+
+A tabela mostra quanto dinheiro Mateus e Sofia depositaram por mês (sem rendimento) ao longo de um ano. Quanto Mateus juntou a mais que Sofia até dezembro?
+
+Figura: Tabela "Plano no ano" com as colunas Pessoa, Mensal, Meses. Mateus, R$ 100, 12; Sofia, R$ 200, 4.
+
+- A) R$ 1.200,00 (Informou o total de Mateus (1.200), sem descontar o de Sofia.)
+- B) R$ 800,00 (Informou o total de Sofia (800).)
+- C) R$ 200,00 (Errou a diferença entre 1.200 e 800.)
+- D) R$ 400,00 **(certa)**
+- E) R$ 600,00 (Dividiu o total de Mateus por 2.)
+
+Acertou: Exato! Mateus guardou R$ 1.200,00 e Sofia guardou R$ 800,00: vantagem de R$ 400,00.
+
+Errou: Multiplique o valor mensal pelo número de meses de cada um e subtraia.
+
+- Passo 1: Total de Mateus. **100 × 12 = 1.200**
+- Passo 2: Total de Sofia. **200 × 4 = 800**
+- Passo 3: Diferença a favor de Mateus. **1.200 − 800 = 400**
+- Passo 4: Mateus juntou R$ 400,00 a mais.
+
+### olitef_q211 · fácil · só treino
+
+Qual é a característica mais importante do lugar onde se deve guardar a reserva de emergência?
+
+- A) Ter alto risco para tentar dobrar o valor em um mês. (Alto risco pode fazer a pessoa perder dinheiro justo quando precisa usar.)
+- B) Bloquear o dinheiro por pelo menos 5 anos. (Dinheiro bloqueado não serve para imprevistos urgentes.)
+- C) Ficar guardado em moedas dentro de um cofrinho que perde valor para a inflação. (Dinheiro parado em casa não rende e pode ser perdido ou roubado.)
+- D) Ser indicado por um influenciador prometendo lucro garantido. (Promessa de lucro garantido é sinal de golpe.)
+- E) Ter alta liquidez (poder sacar rápido quando precisar) e baixo risco. **(certa)**
+
+Acertou: Certo! Reserva de emergência pede segurança e resgate rápido (liquidez diária).
+
+Errou: Lembre-se de que imprevistos acontecem sem avisar, exigindo segurança e saque imediato.
+
+- Passo 1: A reserva de emergência precisa estar disponível a qualquer hora.
+- Passo 2: Por isso, deve ficar em opções de baixo risco e alta liquidez.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q212 · fácil · só treino
+
+A tabela mostra os gastos essenciais mensais de uma casa. Se a família quer montar uma reserva equivalente a 6 meses desses gastos, qual é a meta?
+
+Figura: Tabela "Essenciais (R$/mês)" com as colunas Item, Valor. Moradia e contas, 1.200; Alimentação, 800.
+
+- A) R$ 12.000,00 **(certa)**
+- B) R$ 2.000,00 (Informou apenas 1 mês de gastos essenciais (1.200 + 800).)
+- C) R$ 6.000,00 (Calculou apenas 3 meses em vez de 6 meses.)
+- D) R$ 10.000,00 (Calculou 5 meses em vez de 6 meses.)
+- E) R$ 24.000,00 (Calculou 12 meses (um ano) em vez de 6 meses.)
+
+Acertou: Exato! São R$ 2.000,00 × 6 meses = R$ 12.000,00 de reserva.
+
+Errou: Some os gastos essenciais mensais e multiplique por 6.
+
+- Passo 1: Total mensal essencial. **1.200 + 800 = 2.000**
+- Passo 2: Multiplique por 6 meses. **2.000 × 6 = 12.000**
+- Passo 3: A meta da reserva é R$ 12.000,00.
+
+### olitef_q213 · fácil · só treino
+
+Um trabalhador tem custo mensal essencial de R$ 1.500,00 e já acumulou R$ 4.500,00 na reserva de emergência. Por quantos meses essa reserva cobre os gastos essenciais dele?
+
+- A) 2 meses (2 meses cobrem apenas R$ 3.000,00.)
+- B) 3 meses **(certa)**
+- C) 4 meses (4 meses precisariam de R$ 6.000,00.)
+- D) 5 meses (5 meses precisariam de R$ 7.500,00.)
+- E) 6 meses (6 meses precisariam de R$ 9.000,00.)
+
+Acertou: Isso! R$ 4.500,00 divididos por R$ 1.500,00 cobrem exatamente 3 meses.
+
+Errou: Divida o valor acumulado na reserva pelo custo mensal.
+
+- Passo 1: Divida a reserva pelo gasto mensal. **4.500 ÷ 1.500 = 3**
+- Passo 2: A reserva cobre 3 meses de gastos essenciais.
+
+### olitef_q216 · fácil · só treino
+
+Você juntou dinheiro para pagar a viagem escolar que acontecerá daqui a 4 meses. Qual característica de investimento é mais adequada para guardar esse dinheiro até lá?
+
+- A) Ações de empresas recém-abertas (alta oscilação). (Ações podem cair justamente perto da data da viagem.)
+- B) Renda fixa segura com resgate até o prazo da viagem. **(certa)**
+- C) Aplicação que só pode ser resgatada daqui a 10 anos. (O dinheiro ficaria preso muito além dos 4 meses.)
+- D) Criptomoedas que variam muito todo dia. (Alta volatilidade não combina com metas de curtíssimo prazo.)
+- E) Deixar num cofre com taxa mensal para guardar. (Pagar taxa para guardar sem render faz perder dinheiro.)
+
+Acertou: Certo! Metas de curto prazo pedem segurança e liquidez compatível com a data.
+
+Errou: Combine prazo curto (4 meses) com baixo risco e disponibilidade.
+
+- Passo 1: Em 4 meses não há tempo para se recuperar de quedas da renda variável.
+- Passo 2: A melhor escolha é renda fixa segura com resgate até a data da viagem.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q217 · fácil · só treino
+
+A tabela mostra três objetivos financeiros de Rafael. Qual é o valor total das três metas somadas?
+
+Figura: Tabela "Metas de Rafael (R$)" com as colunas Objetivo, Valor. Curso, 900; Viagem, 2.100; Notebook, 3.000.
+
+- A) R$ 3.000,00 (Somou apenas Curso e Viagem (900 + 2.100).)
+- B) R$ 5.100,00 (Somou apenas Viagem e Notebook (2.100 + 3.000).)
+- C) R$ 6.000,00 **(certa)**
+- D) R$ 5.000,00 (Errou a soma de 900 com 2.100 (achou 2.000).)
+- E) R$ 6.900,00 (Somou R$ 900,00 duas vezes.)
+
+Acertou: Exato! 900 + 2.100 + 3.000 = R$ 6.000,00.
+
+Errou: Some os três valores da coluna Valor.
+
+- Passo 1: Some Curso e Viagem. **900 + 2.100 = 3.000**
+- Passo 2: Some com o Notebook. **3.000 + 3.000 = 6.000**
+- Passo 3: O total das metas é R$ 6.000,00.
+
+### olitef_q221 · fácil · só treino
+
+Ao analisar um investimento, o que significa dizer que ele tem 'alta rentabilidade'?
+
+- A) Que o dinheiro nunca pode ser sacado. (A facilidade de saque se chama liquidez, não rentabilidade.)
+- B) Que não existe nenhum tipo de risco de perder o dinheiro aplicado. (A chance de perda ou oscilação se chama risco.)
+- C) Que o valor mínimo é sempre baixo. (Valor mínimo não define rentabilidade.)
+- D) Que pode render bastante em relação ao valor que foi aplicado. **(certa)**
+- E) Que é garantido pelo governo. (Garantia do governo refere-se à segurança/risco.)
+
+Acertou: Certo! Rentabilidade é o quanto o dinheiro pode render.
+
+Errou: Diferencie os três critérios: liquidez (saque), risco (segurança) e rentabilidade (retorno).
+
+- Passo 1: Rentabilidade mede o retorno gerado sobre o valor investido.
+- Passo 2: Alta rentabilidade significa maior potencial de rendimento.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q222 · fácil · só treino
+
+A tabela compara três aplicações fictícias. Qual delas é a mais indicada para guardar a reserva de emergência?
+
+Figura: Tabela "Comparar opções" com as colunas Opção, Liquidez, Risco. Opção X, 3 anos, Baixo; Opção Y, Diária, Alto; Opção Z, Diária, Baixo.
+
+- A) Opção X (A Opção X prende o dinheiro por 3 anos (baixa liquidez).)
+- B) Opção Y (A Opção Y tem risco alto, podendo perder valor na hora do saque.)
+- C) Opções X e Y (Nenhuma dessas duas junta liquidez diária e baixo risco.)
+- D) Nenhuma delas (A Opção Z atende exatamente aos dois requisitos.)
+- E) Opção Z **(certa)**
+
+Acertou: Exato! A Opção Z reúne liquidez diária e baixo risco.
+
+Errou: Procure na tabela a linha que tem liquidez diária E risco baixo.
+
+- Passo 1: Reserva de emergência exige liquidez diária e baixo risco.
+- Passo 2: Na tabela, apenas a Opção Z combina esses dois critérios.
+
+### olitef_q223 · fácil · só treino
+
+Por que, no mundo dos investimentos, é tão difícil encontrar uma aplicação com liquidez diária, risco baixíssimo e rentabilidade muito alta ao mesmo tempo?
+
+- A) Porque, em geral, mais retorno exige aceitar mais risco ou um prazo maior. **(certa)**
+- B) Porque bancos não permitem ganhar dinheiro. (É possível ganhar rendimentos, só não sem equilibrar risco e prazo.)
+- C) Porque juros só existem em empréstimos. (Investimentos de renda fixa e variável também remuneram o capital.)
+- D) Porque só quem tem milhões pode investir. (Hoje é possível começar com valores pequenos.)
+- E) Porque liquidez e rentabilidade são sempre exatamente a mesma coisa. (São conceitos distintos: liquidez é saque rápido; rentabilidade é retorno.)
+
+Acertou: Isso! É o famoso tripé: você costuma escolher dois dos três critérios e abrir mão de parte do terceiro.
+
+Errou: Pense na relação entre risco, prazo (liquidez) e retorno esperado.
+
+- Passo 1: Investimentos mais arriscados ou de prazo mais longo precisam oferecer retorno maior.
+- Passo 2: Por isso, dificilmente um único produto maximiza os três critérios juntos.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q226 · fácil · só treino
+
+O que é um CDB (Certificado de Depósito Bancário)?
+
+- A) Um investimento em que você empresta ao banco e recebe com juros. **(certa)**
+- B) Uma fração (ação) de uma loja de roupas. (Ser sócio de uma empresa é ação, não CDB.)
+- C) Um imposto cobrado sobre compras no mercado. (CDB é investimento, não imposto.)
+- D) Um empréstimo que o banco faz a você e cobra com multa todo mês. (No CDB você é quem empresta dinheiro ao banco.)
+- E) Um tipo de bilhete de loteria oficial. (Não é jogo nem loteria.)
+
+Acertou: Certo! No CDB você empresta dinheiro para o banco em troca de uma remuneração combinada.
+
+Errou: Lembre-se do significado de renda fixa privada emitida por bancos.
+
+- Passo 1: CDB é um título de renda fixa emitido por bancos.
+- Passo 2: Quem aplica está emprestando dinheiro ao banco para receber com juros depois.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q227 · fácil · só treino
+
+A tabela compara duas aplicações hipotéticas de renda fixa. Por que a aplicação X pode render mais que a poupança, mesmo ambas sendo renda fixa?
+
+Figura: Tabela "Renda fixa (exemplo)" com as colunas Aplicação, Taxa/ano. Poupança, 6%; Aplicação X, 9%.
+
+- A) Porque a poupança não é renda fixa. (A poupança também é uma aplicação conservadora.)
+- B) Porque há produtos de renda fixa com taxas melhores que a da poupança. **(certa)**
+- C) Porque a aplicação X sempre tem um risco grande de perder todo o dinheiro. (CDBs e títulos públicos têm baixo risco.)
+- D) Porque a poupança cobra multa todo mês. (A poupança não cobra multa mensal.)
+- E) Porque só se pode investir na poupança por 10 anos. (A poupança tem liquidez diária.)
+
+Acertou: Exato! Diferentes investimentos de renda fixa seguem regras e taxas diferentes.
+
+Errou: Observe que na tabela ambos são de renda fixa, mas com taxas distintas.
+
+- Passo 1: Renda fixa inclui vários produtos, como poupança, CDB e títulos públicos.
+- Passo 2: Cada um tem sua própria regra de cálculo, podendo render mais que a poupança.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q231 · fácil · só treino
+
+Ao observar o gráfico do crescimento de um investimento por vários anos a juros compostos (sem retiradas), qual formato a curva tende a mostrar?
+
+- A) Uma linha reta totalmente horizontal. (Linha horizontal significa rendimento zero.)
+- B) Uma linha reta que desce todo ano. (Linha que desce indica perda constante.)
+- C) Uma curva que sobe cada vez mais inclinada. **(certa)**
+- D) Um zigue-zague sem nenhuma tendência de subida. (Zigue-zague aleatório é mais típico de renda variável no curto prazo.)
+- E) Um círculo fechado. (Não representa evolução financeira no tempo.)
+
+Acertou: Certo! Como os juros também passam a render juros, o crescimento acelera com o tempo.
+
+Errou: Pense no que acontece quando o lucro de cada ano aumenta o valor que rende no ano seguinte.
+
+- Passo 1: Nos juros simples, o gráfico sobe em linha reta.
+- Passo 2: Nos juros compostos, o ganho aumenta a cada período, formando uma curva ascendente acelerada.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q232 · fácil · só treino
+
+O gráfico mostra um investimento de R$ 1.000,00 reaplicado a 10% ao ano. Qual é o valor ganho APENAS no 3º ano (do Ano 2 para o Ano 3)?
+
+Figura: Gráfico de linhas "Evolução (R$)": Ano 0 1.000, Ano 1 1.100, Ano 2 1.210, Ano 3 1.331.
+
+- A) R$ 100,00 (Esse foi o ganho apenas do 1º ano (1.100 − 1.000).)
+- B) R$ 110,00 (Esse foi o ganho apenas do 2º ano (1.210 − 1.100).)
+- C) R$ 331,00 (Esse é o ganho acumulado nos 3 anos juntos.)
+- D) R$ 121,00 **(certa)**
+- E) R$ 1.331,00 (Esse é o montante total no Ano 3.)
+
+Acertou: Exato! Cada ano o ganho em reais cresce: 100 no 1º, 110 no 2º e R$ 121,00 no 3º.
+
+Errou: Subtraia o saldo do Ano 2 do saldo do Ano 3.
+
+- Passo 1: Subtraia o saldo do Ano 2 do saldo do Ano 3. **1.331 − 1.210 = 121**
+- Passo 2: No 3º ano o ganho foi de R$ 121,00.
+
+### olitef_q233 · fácil · só treino
+
+Duas pessoas investem R$ 1.000,00 a 10% ao ano por 2 anos. Uma reaplica os juros do 1º ano e a outra saca os R$ 100,00 de lucro no fim do 1º ano. Quanto a primeira termina tendo a mais no fim do 2º ano?
+
+- A) R$ 100,00 (Esqueceu que a segunda ainda sacou e guardou os R$ 100,00.)
+- B) R$ 0,00 (Reaplicar faz os R$ 100,00 renderem mais R$ 10,00 no 2º ano.)
+- C) R$ 20,00 (Dobrou o rendimento extra de R$ 10,00.)
+- D) R$ 1.210,00 (Informou o saldo total da primeira pessoa.)
+- E) R$ 10,00 **(certa)**
+
+Acertou: Isso! Os R$ 100,00 reaplicados renderam 10% no 2º ano, ou seja, R$ 10,00 extras.
+
+Errou: Calcule 10% sobre os R$ 100,00 reaplicados.
+
+- Passo 1: Quem reaplica deixa R$ 1.100,00 rendendo no 2º ano (ganho de R$ 110,00).
+- Passo 2: Quem saca os R$ 100,00 fica só com R$ 1.000,00 rendendo (ganho de R$ 100,00).
+- Passo 3: Diferença a favor de quem reaplicou. **110 − 100 = 10**
+- Passo 4: A diferença é de R$ 10,00.
+
+### olitef_q236 · fácil · só treino
+
+O que são 'dividendos' pagos por uma empresa aos seus acionistas?
+
+- A) Multas pagas por quem compra ações. (Dividendos são recebidos pelo acionista, não pagos por ele.)
+- B) Impostos cobrados pela bolsa de valores. (Não são impostos.)
+- C) Empréstimos que o investidor precisa devolver ao banco. (O investidor não deve devolver dividendos recebidos.)
+- D) Taxas mensais obrigatórias para manter a conta aberta. (Não são taxas de manutenção.)
+- E) Parte do lucro da empresa distribuída aos donos das ações. **(certa)**
+
+Acertou: Certo! Dividendos representam uma fatia do lucro distribuída aos sócios (acionistas).
+
+Errou: Lembre-se de que quem compra ações se torna sócio da empresa.
+
+- Passo 1: Quando uma empresa tem lucro, pode decidir dividir parte dele com seus sócios.
+- Passo 2: Essa distribuição em dinheiro recebe o nome de dividendos.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q237 · fácil · só treino
+
+O gráfico mostra a oscilação do preço de uma ação em quatro semanas. Em qual semana o preço esteve mais baixo?
+
+Figura: Gráfico de linhas "Preço da ação (R$)": Sem 1 28, Sem 2 32, Sem 3 24, Sem 4 30.
+
+- A) Semana 3 **(certa)**
+- B) Semana 1 (Na Semana 1 o preço era R$ 28,00.)
+- C) Semana 2 (A Semana 2 foi na verdade o maior preço (R$ 32,00).)
+- D) Semana 4 (Na Semana 4 o preço era R$ 30,00.)
+- E) Foram iguais (O preço mudou toda semana.)
+
+Acertou: Exato! Na Semana 3 a ação chegou ao menor valor do período: R$ 24,00.
+
+Errou: Procure o ponto mais baixo da linha no gráfico.
+
+- Passo 1: Valores: Sem 1 = 28, Sem 2 = 32, Sem 3 = 24, Sem 4 = 30.
+- Passo 2: O menor preço ocorreu na Semana 3 (R$ 24,00).
+
+### olitef_q241 · fácil · só treino
+
+Você comprou 10 ações por R$ 30,00 cada e vendeu todas por R$ 34,00 cada (sem taxas). Qual foi o lucro total?
+
+- A) R$ 4,00 (Informou o lucro de apenas 1 ação, esquecendo de multiplicar por 10.)
+- B) R$ 40,00 **(certa)**
+- C) R$ 340,00 (Informou o valor total da venda.)
+- D) R$ 300,00 (Informou o valor total da compra.)
+- E) R$ 30,00 (Informou o preço unitário de compra.)
+
+Acertou: Certo! R$ 4,00 de lucro por ação × 10 ações = R$ 40,00.
+
+Errou: Calcule a diferença entre venda e compra e multiplique por 10.
+
+- Passo 1: Lucro por ação. **34 − 30 = 4**
+- Passo 2: Lucro em 10 ações. **10 × 4 = 40**
+- Passo 3: O lucro total foi de R$ 40,00.
+
+### olitef_q242 · fácil · só treino
+
+A tabela mostra os preços de compra e venda de uma ação. Qual foi a perda percentual nessa operação?
+
+Figura: Tabela "Operação com ação" com as colunas Etapa, Preço. Compra, R$ 50,00; Venda, R$ 45,00.
+
+- A) 5% (Confundiu os R$ 5,00 de perda com 5%.)
+- B) 11% (Dividiu a perda pelo preço de venda (45) em vez de compra (50).)
+- C) 10% **(certa)**
+- D) 90% (Informou a porcentagem restante do dinheiro (45 ÷ 50).)
+- E) 15% (Errou a divisão de 5 por 50.)
+
+Acertou: Exato! Perder R$ 5,00 em R$ 50,00 equivale a 10% de perda.
+
+Errou: Subtraia a venda da compra e divida pelo preço de compra.
+
+- Passo 1: Perda em reais por ação. **50 − 45 = 5**
+- Passo 2: Divida pelo preço de compra. **5 ÷ 50 = 0,1**
+- Passo 3: Em porcentagem, 10%. **0,1 × 100 = 10**
+
+### olitef_q243 · fácil · só treino
+
+Uma ação que custava R$ 40,00 subiu 25%. Qual passou a ser o novo preço dela?
+
+- A) R$ 65,00 (Somou R$ 25,00 fixos em vez de 25%.)
+- B) R$ 45,00 (Calculou 12,5% (R$ 5,00) em vez de 25%.)
+- C) R$ 42,50 (Calculou apenas metade da alta certa.)
+- D) R$ 50,00 **(certa)**
+- E) R$ 48,00 (Calculou aumento de 20% em vez de 25%.)
+
+Acertou: Isso! 25% (um quarto) de R$ 40,00 são R$ 10,00, indo para R$ 50,00.
+
+Errou: Calcule 25% de R$ 40,00 e some ao preço inicial.
+
+- Passo 1: Aumento de 25% sobre 40. **25/100 × 40 = 10**
+- Passo 2: Novo preço. **40 + 10 = 50**
+- Passo 3: O novo preço é R$ 50,00.
+
+### olitef_q246 · fácil · só treino
+
+O que significa 'diversificar' os investimentos?
+
+- A) Colocar todo o dinheiro na mesma empresa que deu lucro ontem. (Concentrar tudo em uma só empresa é o oposto de diversificar.)
+- B) Trocar de banco todo mês. (Trocar de banco não reduz o risco do ativo.)
+- C) Gastar todo o dinheiro antes que a inflação suba. (Gastar tudo impede a formação de patrimônio.)
+- D) Distribuir o dinheiro em diferentes tipos de ativos para reduzir o risco. **(certa)**
+- E) Aplicar apenas em um único título de prazo longo. (Um único título concentra o risco.)
+
+Acertou: Certo! Diversificar é 'não colocar todos os ovos na mesma cesta'.
+
+Errou: Pense em como dividir o dinheiro protege caso um ativo caia.
+
+- Passo 1: Diversificar significa espalhar os recursos em ativos diferentes.
+- Passo 2: Assim, uma queda em um ativo pode ser compensada pelo desempenho de outros.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q247 · fácil · só treino
+
+O gráfico mostra como uma pessoa dividiu R$ 2.000,00 em sua carteira. Quanto ela deixou em Renda fixa?
+
+Figura: Gráfico de setores "Carteira (%)": Renda fixa 70%, Ações 30%.
+
+- A) R$ 600,00 (Calculou a parte em Ações (30% de 2.000).)
+- B) R$ 700,00 (Calculou 70% de R$ 1.000,00 em vez de R$ 2.000,00.)
+- C) R$ 1.200,00 (Calculou 60% em vez de 70%.)
+- D) R$ 1.000,00 (Calculou metade (50%) em vez de 70%.)
+- E) R$ 1.400,00 **(certa)**
+
+Acertou: Exato! 70% de R$ 2.000,00 equivalem a R$ 1.400,00 em Renda fixa.
+
+Errou: Leia a fatia Renda fixa no gráfico e calcule essa porcentagem de R$ 2.000,00.
+
+- Passo 1: Renda fixa equivale a 70% da carteira.
+- Passo 2: Calcule 70% de R$ 2.000,00. **70/100 × 2.000 = 1.400**
+- Passo 3: Estão em Renda fixa R$ 1.400,00.
 
 ### olitef_q25 · fácil · simulado 1
 
@@ -2610,6 +4043,298 @@ Errou: O Tesouro Selic é conhecido pela segurança e pela facilidade de resgate
 
 Resposta de conceito, sem conta: conferir com atenção.
 
+### olitef_q204 · média · só treino
+
+O gráfico mostra a porcentagem da renda mensal que quatro amigos conseguem guardar. Se Carlos ganha R$ 2.500,00 por mês, quanto ele junta em 10 meses (sem contar rendimento)?
+
+Figura: Gráfico de colunas "Renda guardada (%)": %: Ana 10, Carlos 12, Duda 15, Léo 20.
+
+- A) R$ 300,00 (Calculou apenas 1 mês guardado (12% de 2.500).)
+- B) R$ 2.500,00 (Usou a taxa da Ana (10%) em vez da do Carlos (12%).)
+- C) R$ 3.600,00 (Multiplicou por 12 meses (um ano) em vez de 10 meses.)
+- D) R$ 3.000,00 **(certa)**
+- E) R$ 1.200,00 (Apenas multiplicou 12 por 100.)
+
+Acertou: Certo! Carlos guarda R$ 300,00 por mês; em 10 meses acumula R$ 3.000,00.
+
+Errou: Leia a porcentagem de Carlos no gráfico, calcule sobre R$ 2.500,00 e multiplique por 10.
+
+- Passo 1: No gráfico, Carlos guarda 12% da renda.
+- Passo 2: Valor mensal poupado. **12/100 × 2.500 = 300**
+- Passo 3: Total em 10 meses. **300 × 10 = 3.000**
+- Passo 4: Carlos junta R$ 3.000,00.
+
+### olitef_q208 · média · só treino
+
+Um jovem investiu R$ 1.000,00 hoje a juros compostos de 10% ao ano por 2 anos. Seu amigo esperou 1 ano e investiu R$ 1.100,00 na mesma taxa por apenas 1 ano. Quem terá mais ao final do 2º ano?
+
+- A) O primeiro, com R$ 1.210,00 contra R$ 1.200,00. (1.100 × 1,1 dá 1.210, não 1.200.)
+- B) O segundo, com R$ 1.220,00 contra R$ 1.210,00. (1.100 × 1,1 dá 1.210, não 1.220.)
+- C) O primeiro, com R$ 1.331,00 contra R$ 1.210,00. (1.331 seria para 3 anos, não 2 anos.)
+- D) O segundo, com R$ 1.300,00 contra R$ 1.210,00. (1.100 + 10% é 1.210, não 1.300.)
+- E) Os dois terão exatamente R$ 1.210,00. **(certa)**
+
+Acertou: Muito bem! Por ter esperado 1 ano, o amigo precisou colocar R$ 100,00 a mais do próprio bolso para chegar ao mesmo resultado.
+
+Errou: Calcule 1.000 × 1,1 × 1,1 e compare com 1.100 × 1,1.
+
+- Passo 1: Primeiro jovem após 2 anos. **1.000 × 1,1 × 1,1 = 1.210**
+- Passo 2: Segundo jovem após 1 ano. **1.100 × 1,1 = 1.210**
+- Passo 3: Os dois terminam com R$ 1.210,00.
+
+### olitef_q209 · média · só treino
+
+O gráfico compara o saldo acumulado de Pedro (que começou no Ano 0 com R$ 1.000,00 a 10% ao ano) e de Tiago (que começou no Ano 1 com R$ 1.000,00 na mesma taxa). Qual é a diferença de saldo no Ano 3?
+
+Figura: Gráfico de colunas "Saldo no Ano 3 (R$)": Valor: Pedro 1.331, Tiago 1.210.
+
+- A) R$ 121,00 **(certa)**
+- B) R$ 100,00 (Desprezou os juros compostos do período.)
+- C) R$ 110,00 (Calculou a diferença do Ano 2 (1.210 − 1.100), não do Ano 3.)
+- D) R$ 133,10 (Informou 10% de 1.331 em vez da diferença entre Pedro e Tiago.)
+- E) R$ 210,00 (Calculou apenas os juros de Tiago (1.210 − 1.000).)
+
+Acertou: Certo! Apenas um ano a mais de juros rendeu R$ 121,00 extras para Pedro.
+
+Errou: Subtraia o saldo de Tiago do saldo de Pedro no gráfico.
+
+- Passo 1: Subtraia os dois saldos do Ano 3. **1.331 − 1.210 = 121**
+- Passo 2: A diferença de saldo é de R$ 121,00.
+
+### olitef_q214 · média · só treino
+
+O gráfico mostra a reserva de emergência que uma família já juntou. Se o gasto essencial deles é de R$ 2.500,00 por mês e a meta é de 6 meses, quanto ainda falta juntar em março?
+
+Figura: Gráfico de colunas "Reserva acumulada (R$)": Saldo: Jan 7.000, Fev 8.500, Mar 10.000.
+
+- A) R$ 15.000,00 (Informou a meta total (6 × 2.500), não o que falta.)
+- B) R$ 8.000,00 (Calculou quanto faltava em janeiro (15.000 − 7.000).)
+- C) R$ 5.000,00 **(certa)**
+- D) R$ 6.500,00 (Calculou quanto faltava em fevereiro (15.000 − 8.500).)
+- E) R$ 2.500,00 (Informou apenas 1 mês de gasto essencial.)
+
+Acertou: Certo! A meta é R$ 15.000,00 e em março já têm R$ 10.000,00, faltando R$ 5.000,00.
+
+Errou: Multiplique 2.500 por 6 e subtraia o saldo de março no gráfico.
+
+- Passo 1: Meta de 6 meses de reserva. **2.500 × 6 = 15.000**
+- Passo 2: Subtraia o saldo de março (10.000). **15.000 − 10.000 = 5.000**
+- Passo 3: Ainda falta juntar R$ 5.000,00.
+
+### olitef_q218 · média · só treino
+
+Clara tem uma meta de R$ 4.800,00 para daqui a 2 anos (24 meses). Ela já tem R$ 1.200,00 guardados. Sem considerar juros, quanto precisa poupar por mês para atingir a meta?
+
+- A) R$ 200,00 (Dividiu R$ 4.800,00 por 24 sem descontar os R$ 1.200,00 iniciais.)
+- B) R$ 100,00 (Errou a divisão de 3.600 por 24.)
+- C) R$ 300,00 (Dividiu R$ 3.600,00 por 12 meses (1 ano) em vez de 24 meses.)
+- D) R$ 150,00 **(certa)**
+- E) R$ 120,00 (Dividiu por 30 meses em vez de 24.)
+
+Acertou: Isso! Faltam R$ 3.600,00; divididos por 24 meses dão R$ 150,00 por mês.
+
+Errou: Subtraia o que já tem da meta e divida o restante por 24 meses.
+
+- Passo 1: Quanto ainda falta para a meta. **4.800 − 1.200 = 3.600**
+- Passo 2: Divida pelos 24 meses. **3.600 ÷ 24 = 150**
+- Passo 3: Clara precisa poupar R$ 150,00 por mês.
+
+### olitef_q219 · média · só treino
+
+O gráfico compara quanto por cento de cada meta já foi concluído por Gabriela. Sabendo que a meta da Viagem é de R$ 2.000,00, quantos reais ainda faltam para concluí-la?
+
+Figura: Gráfico de colunas "Concluído (%)": %: Livro 80, Viagem 65, Celular 40.
+
+- A) R$ 1.300,00 (Calculou os 65% já concluídos (1.300), não o que falta.)
+- B) R$ 650,00 (Confundiu 65% com R$ 650,00.)
+- C) R$ 350,00 (Calculou 35% de R$ 1.000,00 em vez de R$ 2.000,00.)
+- D) R$ 800,00 (Usou a barra do Celular (40% de 2.000).)
+- E) R$ 700,00 **(certa)**
+
+Acertou: Correto! Faltam 35% de R$ 2.000,00, o que equivale a R$ 700,00.
+
+Errou: Veja quanto falta para 100% na barra Viagem e calcule sobre R$ 2.000,00.
+
+- Passo 1: Porcentagem que ainda falta. **100 − 65 = 35**
+- Passo 2: Calcule 35% de R$ 2.000,00. **35/100 × 2.000 = 700**
+- Passo 3: Ainda faltam R$ 700,00.
+
+### olitef_q224 · média · só treino
+
+A tabela lista três investimentos (valores fictícios) para quem vai deixar R$ 1.000,00 parados exatamente por 2 anos. Qual opção entrega o maior retorno possível dentro do prazo?
+
+Figura: Tabela "Opções (2 anos)" com as colunas Nome, Resgate, Retorno/ano. Tipo 1, Diário, 8%; Tipo 2, 2 anos, 11%; Tipo 3, 5 anos, 13%.
+
+- A) Tipo 1 (Tipo 1 tem resgate diário, mas rende menos (8% contra 11%).)
+- B) Tipo 2 **(certa)**
+- C) Tipo 3 (Tipo 3 rende mais, mas o resgate só é permitido em 5 anos.)
+- D) Todos empatam (As taxas anuais são diferentes.)
+- E) Tipo 1 e Tipo 2 (Tipo 2 supera Tipo 1 em 3 pontos percentuais ao ano.)
+
+Acertou: Certo! Como o prazo da pessoa é 2 anos, o Tipo 2 casa perfeitamente e rende mais que o Tipo 1.
+
+Errou: Elimine a opção cujo resgate ultrapassa 2 anos e compare as restantes.
+
+- Passo 1: O Tipo 3 exige 5 anos, ultrapassando o prazo desejado de 2 anos.
+- Passo 2: Entre Tipo 1 (8%) e Tipo 2 (11%), o Tipo 2 oferece maior retorno.
+
+### olitef_q228 · média · só treino
+
+De forma geral, qual é o papel do FGC (Fundo Garantidor de Créditos) em aplicações como poupança e CDB?
+
+- A) Garantir que as ações negociadas na bolsa nunca caiam de preço. (O FGC não cobre ações nem renda variável.)
+- B) Dobrar o rendimento de qualquer aplicação todo ano. (O FGC não aumenta rentabilidade.)
+- C) Proteger o dinheiro aplicado, até um limite, caso o banco quebre. **(certa)**
+- D) Isentar todos os investimentos de imposto de renda. (Regras de imposto não são definidas pelo FGC.)
+- E) Controlar a inflação do país. (Quem atua sobre a inflação é o Banco Central.)
+
+Acertou: Isso! O FGC é uma rede de proteção (até o limite vigente) em caso de problemas com a instituição financeira.
+
+Errou: Pense no significado de 'garantidor de créditos' para quem depositou em bancos.
+
+- Passo 1: O FGC protege depositantes e investidores de bancos participantes.
+- Passo 2: Em caso de falência da instituição, cobre o valor até o limite oficial.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q229 · média · só treino
+
+A tabela compara quanto R$ 1.000,00 renderiam em um ano em duas aplicações hipotéticas (ambas já líquidas de imposto). Qual foi a diferença de rendimento em reais entre elas?
+
+Figura: Tabela "Rendimento em 1 ano" com as colunas Opção, Saldo final. Poupança, R$ 1.060,00; CDB líquido, R$ 1.095,00.
+
+- A) R$ 60,00 (É apenas o rendimento da poupança.)
+- B) R$ 95,00 (É apenas o rendimento do CDB líquido.)
+- C) R$ 155,00 (Somou os dois rendimentos em vez de subtrair.)
+- D) R$ 35,00 **(certa)**
+- E) R$ 25,00 (Errou a subtração em R$ 10,00.)
+
+Acertou: Certo! O CDB líquido rendeu R$ 35,00 a mais que a poupança nesse exemplo.
+
+Errou: Subtraia o saldo final da poupança do saldo final do CDB líquido.
+
+- Passo 1: Subtraia os dois saldos finais. **1.095 − 1.060 = 35**
+- Passo 2: A diferença de rendimento foi de R$ 35,00.
+
+### olitef_q234 · média · só treino
+
+A tabela mostra um capital de R$ 500,00 que rende 20% ao ano em juros compostos. Qual é o saldo após 2 anos?
+
+Figura: Tabela "Juros compostos" com as colunas Ano, Fator. Ano 1, × 1,2; Ano 2, × 1,2.
+
+- A) R$ 720,00 **(certa)**
+- B) R$ 700,00 (Calculou juros simples (500 + 200).)
+- C) R$ 600,00 (Calculou apenas o Ano 1.)
+- D) R$ 620,00 (Somou R$ 20,00 em vez de 20% no Ano 2.)
+- E) R$ 740,00 (Somou R$ 20,00 a mais no Ano 2.)
+
+Acertou: Certo! 500 → 600 → R$ 720,00.
+
+Errou: Multiplique 500 por 1,2 e depois o resultado novamente por 1,2.
+
+- Passo 1: Saldo no Ano 1. **500 × 1,2 = 600**
+- Passo 2: Saldo no Ano 2. **600 × 1,2 = 720**
+- Passo 3: O saldo após 2 anos é R$ 720,00.
+
+### olitef_q238 · média · só treino
+
+Uma empresa distribuiu R$ 1,20 de dividendo por ação neste ano. Se Ana possui 50 ações dessa empresa, quanto ela recebeu de dividendos?
+
+- A) R$ 50,00 (Considerou R$ 1,00 por ação em vez de R$ 1,20.)
+- B) R$ 60,00 **(certa)**
+- C) R$ 120,00 (Multiplicou 1,20 por 100 ações em vez de 50.)
+- D) R$ 25,00 (Dividiu 50 por 2 em vez de multiplicar por 1,20.)
+- E) R$ 72,00 (Errou a multiplicação de 50 × 1,20.)
+
+Acertou: Isso! 50 ações × R$ 1,20 = R$ 60,00 recebidos em dividendos.
+
+Errou: Multiplique o número de ações pelo dividendo pago por cada uma.
+
+- Passo 1: Multiplique a quantidade de ações pelo dividendo. **50 × 1,2 = 60**
+- Passo 2: Ana recebeu R$ 60,00.
+
+### olitef_q239 · média · só treino
+
+A tabela mostra quantas ações de três empresas diferentes Pedro possui e o preço atual de cada ação. Qual é o valor total da carteira de ações dele?
+
+Figura: Tabela "Carteira de Pedro" com as colunas Empresa, Qtd, Preço. Emp A, 10, R$ 25,00; Emp B, 20, R$ 15,00; Emp C, 5, R$ 40,00.
+
+- A) R$ 80,00 (Somou apenas os preços unitários (25 + 15 + 40).)
+- B) R$ 550,00 (Esqueceu a Empresa C (250 + 300).)
+- C) R$ 750,00 **(certa)**
+- D) R$ 650,00 (Errou a multiplicação da Empresa A ou B em R$ 100,00.)
+- E) R$ 950,00 (Dobrou o valor da Empresa C.)
+
+Acertou: Certo! 250 + 300 + 200 somam R$ 750,00 na carteira.
+
+Errou: Multiplique quantidade por preço em cada linha e some tudo.
+
+- Passo 1: Emp A: 10 × 25 = 250. **10 × 25 = 250**
+- Passo 2: Emp B: 20 × 15 = 300. **20 × 15 = 300**
+- Passo 3: Emp C: 5 × 40 = 200. **5 × 40 = 200**
+- Passo 4: Some os três valores. **250 + 300 + 200 = 750**
+- Passo 5: O valor total da carteira é R$ 750,00.
+
+### olitef_q244 · média · só treino
+
+O gráfico mostra o preço de uma ação ao longo de três meses. Se alguém comprou 20 ações em janeiro e vendeu tudo em março, qual foi o lucro ou prejuízo total?
+
+Figura: Gráfico de colunas "Preço da ação (R$)": Preço: Jan 40, Fev 35, Mar 48.
+
+- A) Prejuízo de R$ 100,00 (Calculou venda em fevereiro (20 × −5) em vez de março.)
+- B) Lucro de R$ 260,00 (Comparou fevereiro com março (20 × 13) em vez de janeiro com março.)
+- C) Prejuízo de R$ 160,00 (Inverteu o sinal: houve lucro, não prejuízo.)
+- D) Lucro de R$ 8,00 (Informou o lucro de apenas 1 ação (R$ 8,00).)
+- E) Lucro de R$ 160,00 **(certa)**
+
+Acertou: Certo! Cada ação subiu R$ 8,00 (48 − 40), dando lucro de R$ 160,00 nas 20 ações.
+
+Errou: Compare o preço de janeiro com o de março e multiplique a diferença por 20.
+
+- Passo 1: Lucro por ação de janeiro a março. **48 − 40 = 8**
+- Passo 2: Lucro nas 20 ações. **20 × 8 = 160**
+- Passo 3: O lucro total foi de R$ 160,00.
+
+### olitef_q248 · média · só treino
+
+Uma carteira de R$ 1.000,00 foi dividida igualmente entre duas ações: Ação X e Ação Y. Num mês, a Ação X subiu 20% e a Ação Y caiu 10%. Qual passou a ser o valor total da carteira?
+
+- A) R$ 1.050,00 **(certa)**
+- B) R$ 1.100,00 (Somou as taxas (+10%) sobre 1.000, esquecendo que cada uma tinha só R$ 500,00.)
+- C) R$ 950,00 (Inverteu as quedas e altas.)
+- D) R$ 1.000,00 (Achou que alta e queda se anularam.)
+- E) R$ 1.150,00 (Esqueceu a queda da Ação Y (600 + 550).)
+
+Acertou: Isso! Ação X foi para R$ 600,00 e Ação Y caiu para R$ 450,00: total de R$ 1.050,00.
+
+Errou: Cada ação recebeu R$ 500,00. Aplique +20% numa, −10% na outra e some.
+
+- Passo 1: Ação X após +20%. **500 × 1,2 = 600**
+- Passo 2: Ação Y após −10%. **500 × 0,9 = 450**
+- Passo 3: Total da carteira. **600 + 450 = 1.050**
+- Passo 4: A carteira passou a valer R$ 1.050,00.
+
+### olitef_q249 · média · só treino
+
+A tabela compara duas carteiras que começaram com R$ 1.000,00 cada. Qual carteira teve o melhor resultado final no ano?
+
+Figura: Tabela "Duas carteiras (R$)" com as colunas Carteira, Ganho/Perda. Concentrada, −200; Diversificada, +60.
+
+- A) Concentrada, com R$ 260,00 a mais. (O valor está certo, mas a Diversificada foi quem ganhou.)
+- B) Diversificada, com R$ 260,00 a mais. **(certa)**
+- C) Diversificada, com R$ 140,00 a mais. (Subtraiu 200 − 60 em vez de comparar 1.060 com 800.)
+- D) Concentrada, com R$ 140,00 a mais. (Errou a carteira vencedora e a diferença.)
+- E) Empataram em R$ 1.000,00. (Uma fechou em R$ 800,00 e a outra em R$ 1.060,00.)
+
+Acertou: Certo! De R$ 800,00 (concentrada) para R$ 1.060,00 (diversificada) há vantagem de R$ 260,00.
+
+Errou: Calcule o saldo final de cada carteira (1.000 + resultado) e subtraia.
+
+- Passo 1: Carteira concentrada. **1.000 − 200 = 800**
+- Passo 2: Carteira diversificada. **1.000 + 60 = 1.060**
+- Passo 3: Diferença entre as duas. **1.060 − 800 = 260**
+- Passo 4: A diversificada ficou R$ 260,00 acima.
+
 ### olitef_q27 · média · simulado 1
 
 O gráfico mostra o valor de um investimento no fim de cada mês, sem novos depósitos. De janeiro a maio, de quantos por cento foi o rendimento?
@@ -2664,7 +4389,683 @@ Errou: Calcule ano por ano: aplique os 5% do 2º ano sobre o saldo do 1º ano.
 - Passo 1: Após o 1º ano: R$ 2.100,00. **2000 × 1,05 = 2100**
 - Passo 2: Após o 2º ano: R$ 2.205,00. **2100 × 1,05 = 2205**
 
+### olitef_q205 · difícil · só treino
+
+Uma pessoa ganha R$ 2.000,00 e guarda 15% todo mês. Após 6 meses, ela recebeu um bônus de R$ 500,00 e guardou 60% dele junto com o que já tinha. Sem contar juros, quanto ela tem no total?
+
+- A) R$ 1.800,00 (Calculou os 6 meses (1.800), mas esqueceu a parte guardada do bônus.)
+- B) R$ 2.300,00 (Somou o bônus inteiro (R$ 500,00) em vez de 60% dele.)
+- C) R$ 2.000,00 (Somou 40% do bônus (R$ 200,00) em vez de 60% (R$ 300,00).)
+- D) R$ 1.980,00 (Errou o cálculo mensal (fez R$ 280,00 em vez de R$ 300,00).)
+- E) R$ 2.100,00 **(certa)**
+
+Acertou: Excelente! Em 6 meses ela junta R$ 1.800,00 e com R$ 300,00 do bônus soma R$ 2.100,00.
+
+Errou: Calcule 15% de 2.000 × 6 e some 60% de R$ 500,00.
+
+- Passo 1: Valor mensal guardado (15% de 2.000). **15/100 × 2.000 = 300**
+- Passo 2: Total em 6 meses. **300 × 6 = 1.800**
+- Passo 3: Parte guardada do bônus (60% de 500). **60/100 × 500 = 300**
+- Passo 4: Total acumulado. **1.800 + 300 = 2.100**
+- Passo 5: Ela tem R$ 2.100,00 no total.
+
+### olitef_q210 · difícil · só treino
+
+Júlia começa a poupar R$ 200,00 por mês durante 6 meses e depois para de depositar, deixando o dinheiro parado rendendo apenas os mesmos juros. Bruno não guarda nada nos primeiros 6 meses, mas depois guarda R$ 250,00 por mês por 4 meses. Desconsiderando rendimento, quem colocou mais dinheiro próprio?
+
+- A) Bruno, com R$ 1.200,00 contra R$ 1.000,00. (Inverteu os valores entre Júlia e Bruno.)
+- B) Júlia, com R$ 1.200,00 contra R$ 1.000,00. **(certa)**
+- C) Ambos colocaram R$ 1.200,00. (Bruno colocou R$ 1.000,00 (4 × 250), não R$ 1.200,00.)
+- D) Bruno, com R$ 1.000,00 contra R$ 900,00. (Júlia colocou R$ 1.200,00 (6 × 200), não R$ 900,00.)
+- E) Júlia, com R$ 1.500,00 contra R$ 1.000,00. (Júlia depositou 6 meses de R$ 200,00, não R$ 250,00.)
+
+Acertou: Excelente! Júlia depositou R$ 1.200,00 (e ainda teria mais tempo de juros) contra R$ 1.000,00 de Bruno.
+
+Errou: Calcule 6 × 200 para Júlia e 4 × 250 para Bruno.
+
+- Passo 1: Total depositado por Júlia. **6 × 200 = 1.200**
+- Passo 2: Total depositado por Bruno. **4 × 250 = 1.000**
+- Passo 3: Júlia colocou mais dinheiro (R$ 1.200,00 contra R$ 1.000,00).
+
+### olitef_q215 · difícil · só treino
+
+Uma pessoa tem gasto essencial de R$ 2.000,00 e já montou uma reserva de R$ 12.000,00. Um imprevisto exigiu retirar R$ 3.600,00. Se ela repuser R$ 600,00 por mês, em quantos meses volta à meta de 6 meses?
+
+- A) 5 meses (5 × 600 = R$ 3.000,00, faltando ainda R$ 600,00.)
+- B) 4 meses (4 × 600 = R$ 2.400,00.)
+- C) 3 meses (3 × 600 = R$ 1.800,00.)
+- D) 6 meses **(certa)**
+- E) 8 meses (Exagerou o prazo em 2 meses.)
+
+Acertou: Ótimo! Basta dividir a retirada de R$ 3.600,00 pela reposição mensal de R$ 600,00: 6 meses.
+
+Errou: Como ela já estava na meta de R$ 12.000,00, divida o valor retirado (3.600) por 600.
+
+- Passo 1: A meta de 6 meses é R$ 12.000,00, que ela já havia atingido.
+- Passo 2: Para repor a retirada de R$ 3.600,00. **3.600 ÷ 600 = 6**
+- Passo 3: Em 6 meses ela volta à meta.
+
+### olitef_q220 · difícil · só treino
+
+Um aluno quer juntar R$ 1.200,00 para uma viagem em 12 meses, guardando R$ 100,00 por mês (sem juros). Se nos 4 primeiros meses ele só conseguiu guardar R$ 60,00 por mês, quanto precisará guardar por mês nos 8 meses restantes para ainda atingir a meta?
+
+- A) R$ 120,00 **(certa)**
+- B) R$ 100,00 (Manter R$ 100,00 deixaria a meta em apenas R$ 1.040,00.)
+- C) R$ 140,00 (Somou a falta inteira de R$ 40,00 por mês sem dividir pelos 8 meses.)
+- D) R$ 150,00 (Dividiu R$ 1.200,00 por 8 meses sem descontar os R$ 240,00 já guardados.)
+- E) R$ 110,00 (Dividiu R$ 80,00 em vez de R$ 160,00 pelos 8 meses.)
+
+Acertou: Excelente! Faltam R$ 960,00 para os 8 meses finais, dando R$ 120,00 por mês.
+
+Errou: Calcule quanto ele já juntou nos 4 meses (4 × 60), subtraia de 1.200 e divida por 8.
+
+- Passo 1: Total juntado nos 4 primeiros meses. **4 × 60 = 240**
+- Passo 2: Valor que ainda falta. **1.200 − 240 = 960**
+- Passo 3: Divida pelos 8 meses restantes. **960 ÷ 8 = 120**
+- Passo 4: Precisará guardar R$ 120,00 por mês.
+
+### olitef_q225 · difícil · só treino
+
+Um investidor tem R$ 10.000,00 e decidiu dividir em duas partes iguais: metade em uma opção de baixo risco rendendo 10% ao ano e metade em outra opção que, em um ano ruim, caiu 4%. Qual foi o resultado líquido em reais dessa carteira ao final de 1 ano?
+
+- A) +R$ 600,00 (Aplicou as taxas sobre R$ 10.000,00 inteiros em vez de R$ 5.000,00 em cada.)
+- B) +R$ 1.000,00 (Considerou apenas o ganho sobre os R$ 10.000,00.)
+- C) +R$ 300,00 **(certa)**
+- D) −R$ 200,00 (Informou apenas a perda da segunda metade (4% de 5.000).)
+- E) +R$ 500,00 (Informou apenas o ganho da primeira metade (10% de 5.000).)
+
+Acertou: Excelente! A primeira metade ganhou R$ 500,00 e a segunda perdeu R$ 200,00: saldo líquido de +R$ 300,00.
+
+Errou: Calcule 10% de R$ 5.000,00, −4% de R$ 5.000,00 e some os dois resultados.
+
+- Passo 1: Cada metade vale R$ 5.000,00. **10.000 ÷ 2 = 5.000**
+- Passo 2: Ganho na primeira metade (10%). **5.000 × 0,1 = 500**
+- Passo 3: Perda na segunda metade (4%). **5.000 × 0,04 = 200**
+- Passo 4: Resultado líquido. **500 − 200 = 300**
+- Passo 5: O resultado líquido foi de +R$ 300,00.
+
+### olitef_q230 · difícil · só treino
+
+Uma aplicação X rende 10% ao ano com imposto de 20% sobre o lucro. Uma aplicação Y (isenta de imposto) rende 8,5% ao ano. Para R$ 2.000,00 aplicados por 1 ano, qual entrega mais dinheiro líquido e quanto a mais?
+
+- A) Aplicação X, com R$ 10,00 a mais. (Inverteu as duas opções.)
+- B) As duas empatam em R$ 160,00. (A aplicação Y rende R$ 170,00, não R$ 160,00.)
+- C) Aplicação Y, com R$ 30,00 a mais. (Ignorou o imposto da aplicação X (200 − 170 = 30).)
+- D) Aplicação X, com R$ 30,00 a mais. (Ignorou o imposto de X e ainda trocou a aplicação vencedora.)
+- E) Aplicação Y, com R$ 10,00 a mais. **(certa)**
+
+Acertou: Excelente! A aplicação X fica com R$ 160,00 líquidos e a isenta Y fica com R$ 170,00: vantagem de R$ 10,00.
+
+Errou: Calcule o lucro líquido de X (descontando 20% de imposto) e compare com 8,5% de Y.
+
+- Passo 1: X bruto (10% de 2.000). **2.000 × 0,1 = 200**
+- Passo 2: X líquido (tira 20% de imposto). **200 × 0,8 = 160**
+- Passo 3: Y isento (8,5% de 2.000). **2.000 × 0,085 = 170**
+- Passo 4: Diferença a favor de Y. **170 − 160 = 10**
+- Passo 5: A aplicação Y rende R$ 10,00 a mais.
+
+### olitef_q235 · difícil · só treino
+
+Um capital de R$ 1.000,00 rende 10% ao ano por 3 anos a juros compostos (com reaplicação). Compare com um cenário em que o investidor saca todo o lucro ao fim de cada ano. Qual é a diferença total no lucro acumulado dos 3 anos?
+
+- A) R$ 10,00 (Essa é a diferença após apenas 2 anos (210 − 200).)
+- B) R$ 31,00 **(certa)**
+- C) R$ 331,00 (É o lucro total com reaplicação, não a diferença.)
+- D) R$ 300,00 (É o lucro total sacando todo ano (3 × 100).)
+- E) R$ 21,00 (É apenas a diferença do 3º ano (121 − 100).)
+
+Acertou: Excelente! Com reaplicação o lucro é R$ 331,00; sacando todo ano é R$ 300,00: diferença de R$ 31,00.
+
+Errou: Compare o lucro de juros compostos em 3 anos (331) com o de juros simples (300).
+
+- Passo 1: Com reaplicação: 1.000 → 1.100 → 1.210 → 1.331. **1.331 − 1.000 = 331**
+- Passo 2: Sacando todo ano (juros simples de 100/ano). **3 × 100 = 300**
+- Passo 3: Diferença no lucro. **331 − 300 = 31**
+- Passo 4: A diferença total é de R$ 31,00.
+
+### olitef_q240 · difícil · só treino
+
+Um investidor comprou 40 ações a R$ 20,00 cada. Durante o ano recebeu R$ 0,50 de dividendos por ação e, no fim do ano, vendeu todas as 40 ações por R$ 22,00 cada. Qual foi o ganho total (valorização + dividendos)?
+
+- A) R$ 80,00 (Calculou apenas a valorização (40 × 2), esquecendo os dividendos.)
+- B) R$ 20,00 (Calculou apenas os dividendos (40 × 0,50), esquecendo a valorização.)
+- C) R$ 880,00 (Informou o valor da venda das ações, não o ganho.)
+- D) R$ 100,00 **(certa)**
+- E) R$ 120,00 (Somou R$ 1,00 por ação de dividendo em vez de R$ 0,50.)
+
+Acertou: Excelente! R$ 80,00 de valorização + R$ 20,00 de dividendos dão R$ 100,00 de ganho total.
+
+Errou: Calcule o ganho na venda de cada ação (22 − 20), some o dividendo (0,50) e multiplique por 40.
+
+- Passo 1: Valorização por ação. **22 − 20 = 2**
+- Passo 2: Ganho na venda das 40 ações. **40 × 2 = 80**
+- Passo 3: Dividendos das 40 ações. **40 × 0,5 = 20**
+- Passo 4: Ganho total. **80 + 20 = 100**
+- Passo 5: O ganho total foi de R$ 100,00.
+
+### olitef_q245 · difícil · só treino
+
+Um investidor comprou 50 ações de uma empresa por R$ 16,00 cada. Depois vendeu 20 delas por R$ 20,00 e as outras 30 por R$ 14,00. Qual foi o resultado final em reais (sem taxas)?
+
+- A) Lucro de R$ 20,00 **(certa)**
+- B) Prejuízo de R$ 20,00 (Errou o sinal: a venda total (820) foi maior que a compra total (800).)
+- C) Lucro de R$ 80,00 (Contou apenas o lucro das 20 ações (+80), esquecendo o prejuízo das 30 (−60).)
+- D) Prejuízo de R$ 60,00 (Contou apenas o prejuízo das 30 ações (−60), esquecendo o lucro das 20 (+80).)
+- E) Zero (empate) (820 não é igual a 800.)
+
+Acertou: Excelente! Ele investiu R$ 800,00 e recebeu R$ 820,00 na venda: lucro final de R$ 20,00.
+
+Errou: Calcule o custo total de compra (50 × 16) e compare com a soma das duas vendas.
+
+- Passo 1: Custo total de compra. **50 × 16 = 800**
+- Passo 2: Venda das primeiras 20 ações. **20 × 20 = 400**
+- Passo 3: Venda das outras 30 ações. **30 × 14 = 420**
+- Passo 4: Total recebido − custo. **820 − 800 = 20**
+- Passo 5: Houve lucro de R$ 20,00.
+
+### olitef_q250 · difícil · só treino
+
+Uma carteira de R$ 4.000,00 foi dividida em: 50% em renda fixa (rendeu +10%), 25% na Ação A (caiu −20%) e 25% na Ação B (subiu +40%). Qual foi o rendimento percentual total dessa carteira?
+
+- A) +30% (Apenas somou as taxas (10 − 20 + 40), ignorando o peso de cada parte.)
+- B) +15% (Calculou média incorreta das taxas.)
+- C) +10% **(certa)**
+- D) +5% (Esqueceu metade do ganho da Ação B.)
+- E) +20% (Dobrou o rendimento real da carteira.)
+
+Acertou: Brilhante! Ganho de R$ 200,00 na renda fixa, perda de R$ 200,00 na Ação A e ganho de R$ 400,00 na Ação B somam +R$ 400,00 (+10%).
+
+Errou: Calcule o valor de cada fatia (2.000, 1.000, 1.000), ache o ganho/perda em reais e divida por 4.000.
+
+- Passo 1: Renda fixa (R$ 2.000,00 × 10%). **2.000 × 0,1 = 200**
+- Passo 2: Ação A (R$ 1.000,00 × −20%). **1.000 × −0,2 = −200**
+- Passo 3: Ação B (R$ 1.000,00 × 40%). **1.000 × 0,4 = 400**
+- Passo 4: Soma dos resultados. **200 − 200 + 400 = 400**
+- Passo 5: Porcentagem sobre R$ 4.000,00. **400 ÷ 4.000 = 0,1**
+
 ## Tesouro Direto, riscos e golpes
+
+### olitef_q251 · fácil · só treino
+
+Qual é o principal motivo de o Tesouro Direto ser considerado um dos investimentos mais seguros do Brasil?
+
+- A) Porque o pagamento é garantido pelo próprio Governo Federal. **(certa)**
+- B) Porque ele nunca sofre desconto de imposto. (Títulos públicos têm incidência de imposto de renda sobre o lucro.)
+- C) Porque rende sempre 50% ao ano. (A rentabilidade não é de 50% ao ano.)
+- D) Porque é vendido apenas para empresas grandes. (Qualquer pessoa física com CPF pode investir pelo Tesouro Direto.)
+- E) Porque o dinheiro nunca perde valor se vendido antes. (Títulos longos podem oscilar bastante se vendidos antes do vencimento.)
+
+Acertou: Certo! Como você empresta para o Governo Federal, o risco de calote é o menor do mercado local.
+
+Errou: Pense em quem garante o pagamento de um título público federal.
+
+- Passo 1: Títulos públicos são dívidas emitidas pelo Governo Federal.
+- Passo 2: Por ter a garantia soberana do país, têm baixíssimo risco de crédito.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q252 · fácil · só treino
+
+A tabela mostra um título público hipotético comprado por um estudante. Qual será o lucro bruto recebido no vencimento?
+
+Figura: Tabela "Título público" com as colunas Item, Valor. Investido, R$ 400,00; No vencimento, R$ 460,00.
+
+- A) R$ 460,00 (Informou o valor total recebido no vencimento, não apenas o lucro.)
+- B) R$ 60,00 **(certa)**
+- C) R$ 400,00 (Informou o valor inicialmente investido.)
+- D) R$ 100,00 (Errou a subtração de 400 de 460.)
+- E) R$ 860,00 (Somou os dois valores em vez de subtrair.)
+
+Acertou: Exato! Receber R$ 460,00 por R$ 400,00 investidos gera R$ 60,00 de lucro bruto.
+
+Errou: Subtraia o valor investido do valor recebido no vencimento.
+
+- Passo 1: Subtraia o valor investido do valor no vencimento. **460 − 400 = 60**
+- Passo 2: O lucro bruto foi de R$ 60,00.
+
+### olitef_q253 · fácil · só treino
+
+Quem pode comprar títulos públicos federais pelo programa Tesouro Direto?
+
+- A) Apenas bancos e grandes fundos. (O programa foi criado justamente para pessoas físicas.)
+- B) Somente pessoas com mais de R$ 100.000,00 guardados. (É possível investir com valores baixos (frações de título).)
+- C) Qualquer pessoa física com CPF e conta habilitada. **(certa)**
+- D) Apenas servidores públicos federais. (Não há restrição por profissão.)
+- E) Somente quem já tem ações na bolsa. (Não é preciso ter ações para investir no Tesouro Direto.)
+
+Acertou: Isso! O Tesouro Direto democratiza o acesso aos títulos públicos para pessoas físicas.
+
+Errou: Lembre-se de que o programa foi criado para qualquer cidadão comum investir.
+
+- Passo 1: O Tesouro Direto é voltado para pessoas físicas.
+- Passo 2: Basta ter CPF e conta em um banco ou corretora habilitada.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q256 · fácil · só treino
+
+Qual indicador da economia brasileira serve de referência para o rendimento do Tesouro Selic?
+
+- A) A cotação do dólar. (O dólar não define o rendimento do Tesouro Selic.)
+- B) O preço do barril de petróleo. (O petróleo não é o indexador desse título.)
+- C) A taxa básica de juros (Selic). **(certa)**
+- D) O lucro médio de uma única empresa. (Lucro de empresa refere-se a ações.)
+- E) O preço médio do aluguel. (O Tesouro Selic acompanha a taxa básica de juros.)
+
+Acertou: Certo! O Tesouro Selic é pós-fixado e acompanha a variação diária da taxa Selic.
+
+Errou: Observe o próprio nome do título público.
+
+- Passo 1: O Tesouro Selic acompanha a taxa básica de juros do Brasil (Selic).
+- Passo 2: Por isso ele oscila muito pouco e serve bem para reserva de emergência.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q257 · fácil · só treino
+
+O gráfico mostra a evolução de um valor guardado no Tesouro Selic ao longo de três meses (valores hipotéticos). Quanto ele rendeu do Mês 0 ao Mês 3?
+
+Figura: Gráfico de linhas "Saldo Selic (R$)": Mês 0 2.000, Mês 1 2.020, Mês 2 2.040, Mês 3 2.060.
+
+- A) R$ 20,00 (É apenas o rendimento de 1 mês.)
+- B) R$ 40,00 (É apenas o rendimento de 2 meses.)
+- C) R$ 2.060,00 (Informou o saldo total, não apenas o rendimento.)
+- D) R$ 60,00 **(certa)**
+- E) R$ 80,00 (Seria o rendimento de 4 meses.)
+
+Acertou: Exato! De R$ 2.000,00 para R$ 2.060,00 houve rendimento de R$ 60,00.
+
+Errou: Subtraia o saldo do Mês 0 do saldo do Mês 3.
+
+- Passo 1: Subtraia o valor inicial do valor final. **2.060 − 2.000 = 60**
+- Passo 2: O rendimento no período foi de R$ 60,00.
+
+### olitef_q261 · fácil · só treino
+
+Qual é a principal característica do Tesouro Prefixado para quem leva o título até a data de vencimento?
+
+- A) O rendimento muda todo dia conforme o dólar. (O Prefixado não depende do dólar.)
+- B) Não dá para saber quanto ele vai render nem mesmo no dia do vencimento. (No vencimento, o valor é exatamente o combinado na compra.)
+- C) Ele é isento de risco mesmo se vendido na semana seguinte. (Se vendido antes, o preço oscila conforme o mercado.)
+- D) É equivalente a comprar ações de bancos. (É renda fixa, não ação.)
+- E) A taxa é combinada na compra: já se sabe quanto vai receber no vencimento. **(certa)**
+
+Acertou: Certo! 'Prefixado' significa que a taxa é fixada antes, na hora em que você investe.
+
+Errou: Observe o prefixo 'pré' em Prefixado.
+
+- Passo 1: No Tesouro Prefixado, a taxa anual é definida no momento da compra.
+- Passo 2: Levando até o vencimento, o investidor recebe exatamente o retorno combinado.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q262 · fácil · só treino
+
+A tabela mostra um investimento hipotético em Tesouro Prefixado por 1 ano. Qual será o valor bruto no vencimento?
+
+Figura: Tabela "Prefixado (1 ano)" com as colunas Item, Valor. Aplicado, R$ 1.000,00; Taxa fixa, 12% ao ano.
+
+- A) R$ 1.120,00 **(certa)**
+- B) R$ 120,00 (Informou apenas o lucro, sem somar o capital.)
+- C) R$ 1.012,00 (Calculou 1,2% em vez de 12%.)
+- D) R$ 1.200,00 (Calculou 20% em vez de 12%.)
+- E) R$ 880,00 (Subtraiu 12% em vez de somar.)
+
+Acertou: Exato! R$ 1.000,00 mais 12% (R$ 120,00) dão R$ 1.120,00.
+
+Errou: Calcule 12% de R$ 1.000,00 e some ao valor aplicado.
+
+- Passo 1: Rendimento de 12%. **1.000 × 0,12 = 120**
+- Passo 2: Valor bruto no vencimento. **1.000 + 120 = 1.120**
+- Passo 3: Será de R$ 1.120,00.
+
+### olitef_q263 · fácil · só treino
+
+Um título Prefixado foi comprado por R$ 800,00 e rende exatamente 10% ao ano em juros compostos. Quanto ele valerá no vencimento em 2 anos?
+
+- A) R$ 960,00 (Calculou juros simples (800 + 160).)
+- B) R$ 968,00 **(certa)**
+- C) R$ 880,00 (Calculou apenas 1 ano.)
+- D) R$ 980,00 (Somou R$ 20,00 extras em vez de R$ 8,00 de juros sobre juros.)
+- E) R$ 1.000,00 (Exagerou o rendimento em R$ 32,00.)
+
+Acertou: Isso! 800 → 880 → R$ 968,00.
+
+Errou: Multiplique 800 por 1,1 duas vezes.
+
+- Passo 1: Final do 1º ano. **800 × 1,1 = 880**
+- Passo 2: Final do 2º ano. **880 × 1,1 = 968**
+- Passo 3: Valerá R$ 968,00 no vencimento.
+
+### olitef_q266 · fácil · só treino
+
+O que compõe o rendimento de um título Tesouro IPCA+ levado até o vencimento?
+
+- A) Apenas a variação da bolsa de valores. (Bolsa de valores é renda variável.)
+- B) A inflação do período (IPCA) mais uma taxa fixa combinada na compra. **(certa)**
+- C) Apenas uma taxa fixa combinada na compra, sem proteção contra a inflação. (Isso descreve o Tesouro Prefixado.)
+- D) A variação do preço do ouro. (O IPCA+ não acompanha o ouro.)
+- E) Apenas a taxa Selic. (Isso descreve o Tesouro Selic.)
+
+Acertou: Certo! O IPCA+ junta a reposição da inflação com um juro real fixo.
+
+Errou: Observe as duas partes do nome: 'IPCA' (inflação) e '+' (taxa fixa).
+
+- Passo 1: O título paga a inflação oficial (IPCA) do período.
+- Passo 2: Além disso, acrescenta uma taxa fixa combinada na compra, protegendo o poder de compra.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q267 · fácil · só treino
+
+A tabela mostra um ano hipotético para quem investiu no Tesouro IPCA+ (levando até o vencimento). Usando a soma aproximada das duas taxas, qual foi o rendimento nominal aproximado no ano?
+
+Figura: Tabela "IPCA+ (exemplo)" com as colunas Parte, Taxa/ano. IPCA (inflação), 4%; Taxa fixa, 6%.
+
+- A) 4% (Considerou apenas a inflação.)
+- B) 6% (Considerou apenas a taxa fixa.)
+- C) 10% **(certa)**
+- D) 2% (Subtraiu as taxas em vez de somar.)
+- E) 24% (Multiplicou 4 × 6 em vez de somar.)
+
+Acertou: Exato! Aproximadamente 4% + 6% = 10% (exato seria 1,04 × 1,06 − 1 = 10,24%).
+
+Errou: Some aproximadamente a inflação (4%) e a taxa fixa (6%).
+
+- Passo 1: Some a inflação com a taxa fixa (aproximação). **4 + 6 = 10**
+- Passo 2: O rendimento nominal aproximado é de 10%.
+
+### olitef_q271 · fácil · só treino
+
+Um investidor comprou um Tesouro Prefixado com vencimento em 2031, mas precisou vender em 2027. A taxa combinada na compra ainda é garantida na venda antecipada?
+
+- A) Sim, sempre. (A taxa combinada só é garantida no vencimento.)
+- B) Sim, e o governo ainda paga um bônus a quem sai antes do prazo. (Não existe bônus por resgate antecipado.)
+- C) Não, porque o título é proibido de ser vendido antes. (É permitido vender antes pela recompra diária.)
+- D) Não: vale o preço de mercado do dia, e pode até haver prejuízo. **(certa)**
+- E) Sim, mas só nas segundas-feiras. (O dia da semana não garante a taxa contratada.)
+
+Acertou: Certo! Na venda antecipada vale o preço de mercado do dia (marcação a mercado).
+
+Errou: Lembre-se de que a taxa só vale exatamente se o título for levado até o vencimento.
+
+- Passo 1: Na venda antecipada de Prefixado e IPCA+, o preço oscila conforme as taxas do mercado.
+- Passo 2: Por isso o investidor pode ganhar mais, menos ou até perder dinheiro.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q272 · fácil · só treino
+
+O gráfico mostra o preço de um título prefixado longo ao longo de quatro meses (valores fictícios). Se alguém comprou no Mês 1 e vendeu antecipadamente no Mês 3, teve lucro ou prejuízo?
+
+Figura: Gráfico de linhas "Preço do título (R$)": Mês 1 900, Mês 2 860, Mês 3 820, Mês 4 910.
+
+- A) Lucro de R$ 10,00. (Comparou Mês 1 com Mês 4 (910 − 900).)
+- B) Lucro de R$ 80,00. (Inverteu o sinal: no Mês 3 o preço caiu.)
+- C) Empate (zero). (900 e 820 são diferentes.)
+- D) Prejuízo de R$ 40,00. (Comparou Mês 1 com Mês 2 (860 − 900).)
+- E) Prejuízo de R$ 80,00. **(certa)**
+
+Acertou: Exato! Comprou por R$ 900,00 e vendeu por R$ 820,00, tendo prejuízo de R$ 80,00.
+
+Errou: Compare o valor do Mês 1 com o valor do Mês 3 no gráfico.
+
+- Passo 1: No Mês 1 o preço era R$ 900,00; no Mês 3 era R$ 820,00.
+- Passo 2: Subtraia o valor de compra do de venda. **820 − 900 = −80**
+- Passo 3: Houve prejuízo de R$ 80,00.
+
+### olitef_q273 · fácil · só treino
+
+Qual atitude evita precisar vender um título prefixado ou IPCA+ no prejuízo antes do vencimento?
+
+- A) Escolher um título que vença na época em que o dinheiro será usado. **(certa)**
+- B) Comprar apenas o título de vencimento mais distante possível. (Prazos muito longos aumentam o risco de precisar do dinheiro antes.)
+- C) Colocar toda a reserva de emergência em títulos que vencem em 20 anos. (Reserva de emergência precisa de liquidez e baixa oscilação.)
+- D) Vender sempre que o preço cair um pouco. (Vender na queda transforma oscilação temporária em perda real.)
+- E) Olhar o preço de hora em hora. (Olhar o tempo todo aumenta a ansiedade sem resolver o descasamento de prazo.)
+
+Acertou: Isso! Casar o prazo do título com o da meta evita resgates fora de hora.
+
+Errou: Pense na relação entre a data em que você vai precisar do dinheiro e a data de vencimento.
+
+- Passo 1: Levando o título até o vencimento, o investidor recebe a taxa contratada.
+- Passo 2: Logo, escolher vencimentos compatíveis com cada objetivo evita prejuízos na saída.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q276 · fácil · só treino
+
+Qual título do Tesouro Direto foi criado especificamente com foco em complementar a aposentadoria no longo prazo, pagando renda mensal corrigida pela inflação?
+
+- A) Tesouro RendA+ **(certa)**
+- B) Tesouro Educa+ (O Tesouro Educa+ é voltado para custear estudos (faculdade).)
+- C) Tesouro Selic (O Tesouro Selic é mais usado para reserva de emergência e curto prazo.)
+- D) Caderneta de poupança (Poupança não é título do Tesouro Direto.)
+- E) Boleto bancário (Boleto é meio de pagamento, não investimento.)
+
+Acertou: Certo! O Tesouro RendA+ é focado na aposentadoria complementar.
+
+Errou: Associe o nome do título com 'renda extra na aposentadoria'.
+
+- Passo 1: Tesouro RendA+: focado em renda complementar para aposentadoria.
+- Passo 2: Tesouro Educa+: focado em financiar estudos futuros.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q277 · fácil · só treino
+
+A tabela mostra dois objetivos de longo prazo de uma família. Qual título do Tesouro Direto combina com o objetivo de custear a faculdade dos filhos?
+
+Figura: Tabela "Metas longas" com as colunas Objetivo, Prazo. Faculdade, 10 anos; Aposentadoria, 30 anos.
+
+- A) Tesouro RendA+ (O RendA+ é direcionado para aposentadoria (20 anos de renda).)
+- B) Tesouro Educa+ **(certa)**
+- C) Cartão de crédito (Cartão de crédito é meio de pagamento, não investimento.)
+- D) Dinheiro em espécie (Dinheiro parado perde valor para a inflação.)
+- E) Cheque especial (Cheque especial é dívida cara.)
+
+Acertou: Exato! O Tesouro Educa+ foi pensado para apoiar os gastos da educação superior.
+
+Errou: Relacione o objetivo 'Faculdade' ao título voltado para educação.
+
+- Passo 1: Para custear faculdade em longo prazo, existe o Tesouro Educa+.
+- Passo 2: Ele paga renda mensal por 5 anos corrigida pela inflação.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q281 · fácil · só treino
+
+Um anúncio diz: 'Invista aqui: risco zero e lucro garantido de 10% ao mês'. Qual deve ser a reação de um investidor educado financeiramente?
+
+- A) Colocar todas as economias imediatamente. (Isso expõe todo o patrimônio a golpe.)
+- B) Pedir um empréstimo para conseguir investir ainda mais. (Pegar empréstimo para investir piora ainda mais o prejuízo.)
+- C) Desconfiar, pois lucro alto e sem risco é sinal de golpe. **(certa)**
+- D) Indicar para toda a família antes de checar. (Indicar sem verificar pode prejudicar familiares.)
+- E) Acreditar que só existe risco na poupança. (Renda fixa segura tem risco muito menor que promessas milagrosas.)
+
+Acertou: Certo! Não existe investimento milagroso com alto lucro garantido e zero risco.
+
+Errou: Lembre-se da relação básica: maior retorno possível sempre traz maior risco.
+
+- Passo 1: Retornos muito acima do mercado com 'garantia' e 'zero risco' não existem.
+- Passo 2: Esse é o principal alerta de fraude financeira.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q282 · fácil · só treino
+
+A tabela compara dois investimentos hipotéticos. Qual deles apresenta maior risco de queda no curto prazo?
+
+Figura: Tabela "Oscilação no ano" com as colunas Ativo, Mín / Máx. Ativo A, +8% a +10%; Ativo B, −30% a +40%.
+
+- A) Ativo A (O Ativo A oscilou apenas entre +8% e +10% (muito estável).)
+- B) Os dois têm o mesmo risco (A faixa de variação do Ativo B é muito maior.)
+- C) Nenhum tem risco (O Ativo B pode cair até 30%.)
+- D) Ativo B **(certa)**
+- E) Não dá para comparar (A tabela mostra claramente a faixa de cada um.)
+
+Acertou: Exato! Quanto maior a variação entre o mínimo e o máximo, maior a volatilidade e o risco.
+
+Errou: Compare a faixa de variação do Ativo A com a do Ativo B na tabela.
+
+- Passo 1: Ativo A variou apenas 2 pontos percentuais (de +8% a +10%).
+- Passo 2: Ativo B variou 70 pontos (de −30% a +40%), tendo risco muito maior.
+
+### olitef_q283 · fácil · só treino
+
+Qual destes ativos costuma ter MAIOR risco de perda no curto prazo?
+
+- A) Tesouro Selic. (Tesouro Selic tem risco muito baixo.)
+- B) Caderneta de poupança. (Poupança tem risco muito baixo.)
+- C) CDB de grande banco com liquidez diária. (CDB com liquidez diária de grande banco é conservador.)
+- D) Título público próximo do vencimento. (Títulos próximos do vencimento oscilam muito pouco.)
+- E) Ações de uma única empresa pequena. **(certa)**
+
+Acertou: Isso! Concentrar em ações de uma única empresa pequena traz risco elevado.
+
+Errou: Separe renda fixa segura de renda variável concentrada.
+
+- Passo 1: Renda variável (ações) oscila muito mais que renda fixa.
+- Passo 2: Uma única empresa pequena tem risco ainda maior de queda.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q286 · fácil · só treino
+
+Qual é o principal sinal de um esquema de pirâmide financeira?
+
+- A) Registro em órgãos oficiais e transparência total. (Transparência e registro oficial são sinais de empresa séria.)
+- B) Explicação clara dos riscos de perda. (Alertar sobre riscos é sinal de seriedade.)
+- C) Rendimento próximo à taxa Selic. (Rendimento próximo à Selic é comum na renda fixa legal.)
+- D) A possibilidade de sacar o dinheiro a qualquer momento e sem nenhuma condição. (Liquidez clara não é sinal de pirâmide.)
+- E) O lucro vem da entrada de novas pessoas, e não de um produto ou serviço real. **(certa)**
+
+Acertou: Certo! Na pirâmide não há geração real de valor; os antigos são pagos com o dinheiro dos novos.
+
+Errou: Pense em de onde vem o dinheiro prometido em uma pirâmide.
+
+- Passo 1: Esquemas de pirâmide dependem do recrutamento constante de novos participantes.
+- Passo 2: Quando faltam novos entrantes, o esquema desmorona e quase todos perdem dinheiro.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q287 · fácil · só treino
+
+A tabela mostra um esquema ilegal em que cada pessoa deve convidar mais 3 no mês seguinte. Seguindo esse padrão, quantas pessoas precisariam entrar no Mês 4?
+
+Figura: Tabela "Recrutamento" com as colunas Mês, Novas pessoas. Mês 1, 3; Mês 2, 9; Mês 3, 27.
+
+- A) 81 pessoas **(certa)**
+- B) 30 pessoas (Somou 3 em vez de multiplicar por 3.)
+- C) 54 pessoas (Multiplicou 27 por 2 em vez de 3.)
+- D) 36 pessoas (Somou 9 em vez de multiplicar por 3.)
+- E) 60 pessoas (Errou a multiplicação de 27 por 3.)
+
+Acertou: Exato! 27 × 3 = 81 pessoas só no Mês 4 — por isso toda pirâmide quebra rapidamente.
+
+Errou: Multiplique o número de novas pessoas do Mês 3 por 3.
+
+- Passo 1: A cada mês o número triplica. **27 × 3 = 81**
+- Passo 2: Precisariam entrar 81 pessoas no Mês 4.
+
+### olitef_q291 · fácil · só treino
+
+Você recebe uma ligação de alguém dizendo ser da 'central de segurança do banco' e pedindo para você instalar um aplicativo fora da loja oficial e informar um código recebido por SMS. O que fazer?
+
+- A) Passar o código rapidamente para não bloquear a conta. (O código por SMS costuma dar acesso à sua conta ao golpista.)
+- B) Desligar e procurar o banco pelos canais oficiais do aplicativo. **(certa)**
+- C) Instalar o aplicativo só para testar. (Aplicativos fora da loja oficial podem roubar senhas.)
+- D) Enviar foto do cartão para provar sua identidade. (Nunca envie foto do cartão a estranhos.)
+- E) Fazer um Pix para a “conta segura” que a pessoa informar na ligação. (Bancos nunca pedem Pix para 'conta segura'.)
+
+Acertou: Certo! Desligue e confira diretamente pelo aplicativo oficial do seu banco.
+
+Errou: Lembre-se de que bancos reais nunca pedem senhas, códigos por SMS ou aplicativos estranhos por telefone.
+
+- Passo 1: É o clássico golpe da falsa central telefônica.
+- Passo 2: Desligue sem passar dados e confirme sempre nos canais oficiais.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q292 · fácil · só treino
+
+A tabela lista sinais encontrados em quatro mensagens recebidas por SMS. Qual mensagem apresenta o menor indício de golpe?
+
+Figura: Tabela "Mensagens recebidas" com as colunas Msg, Pedido. Msg 1, Clique e informe senha; Msg 2, Faça Pix urgente; Msg 3, Confira no app oficial; Msg 4, Envie código SMS.
+
+- A) Msg 1 (Pedir senha por link é phishing.)
+- B) Msg 2 (Pedir Pix urgente é sinal típico de golpe.)
+- C) Msg 3 **(certa)**
+- D) Msg 4 (Pedir código de SMS busca invadir a conta.)
+- E) Todas pedem senha (Apenas a Msg 1 pede senha diretamente.)
+
+Acertou: Exato! A mensagem que orienta acessar diretamente o aplicativo oficial é a mais segura.
+
+Errou: Procure a mensagem que não pede senha, código nem Pix.
+
+- Passo 1: Links pedindo senha, Pix urgente e código SMS são sinais de golpe.
+- Passo 2: A Msg 3 orienta a checar no app oficial e é a opção segura.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q293 · fácil · só treino
+
+Um amigo envia mensagem num aplicativo pedindo dinheiro urgente por Pix para outra conta, com nome diferente do dele. Qual é a primeira atitude segura?
+
+- A) Fazer o Pix logo para ajudar o amigo. (A conta do amigo pode ter sido clonada ou invadida.)
+- B) Pedir para ele mandar o código do Pix o mais rápido que puder. (Não deve enviar dinheiro antes de confirmar a identidade.)
+- C) Transferir metade do valor para testar. (Mesmo metade do valor seria perdida no golpe.)
+- D) Confirmar com o amigo por ligação ou pessoalmente antes de enviar. **(certa)**
+- E) Passar a mensagem para o grupo da turma. (Espalhar a mensagem pode fazer outras pessoas caírem.)
+
+Acertou: Isso! O golpe do perfil clonado ou conta invadida é evitado confirmando por outro canal.
+
+Errou: Sempre confirme a identidade da pessoa por telefone ou pessoalmente quando o pedido envolver Pix para conta de terceiro.
+
+- Passo 1: Pedidos urgentes de Pix para conta de outra pessoa são típicos de perfil clonado.
+- Passo 2: Confirme diretamente com o amigo por voz ou pessoalmente antes de transferir.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q296 · fácil · só treino
+
+Um investidor de perfil conservador prefere principalmente:
+
+- A) Arriscar todo o dinheiro em ativos que caem 40% em um dia. (Isso se aproxima de um perfil muito arrojado.)
+- B) Investir sem saber onde está colocando o dinheiro. (Nenhum perfil saudável deve investir sem entender o risco.)
+- C) Trocar de ações várias vezes por hora. (Operar o tempo todo exige tolerância extrema a risco.)
+- D) Segurança e previsibilidade, mesmo rendendo menos. **(certa)**
+- E) Evitar qualquer aplicação de renda fixa. (O conservador justamente prefere a renda fixa.)
+
+Acertou: Certo! O perfil conservador valoriza dormir tranquilo e preservar o dinheiro.
+
+Errou: Ligue a palavra 'conservador' a preservar o capital com baixo risco.
+
+- Passo 1: Existem três perfis principais: conservador, moderado e arrojado.
+- Passo 2: O conservador prioriza segurança e baixa oscilação.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q297 · fácil · só treino
+
+O gráfico mostra a composição de uma carteira recomendada para um perfil fictício. Qual perfil combina mais com essa divisão (muita renda fixa e uma parte menor em renda variável)?
+
+Figura: Gráfico de setores "Divisão da carteira": Renda fixa 75%, Ações 25%.
+
+- A) Conservador extremo (zero risco). (O gráfico mostra 25% em ações, o que já traz alguma oscilação.)
+- B) Apenas especulador. (Ter 75% em renda fixa não é especulação pura.)
+- C) Sem perfil definido. (A carteira mostra claramente um equilíbrio.)
+- D) Arrojado (100% em ações). (Um arrojado costuma ter parcela bem maior em renda variável.)
+- E) Moderado (um pouco de risco). **(certa)**
+
+Acertou: Exato! Manter a maior parte protegida e 25% em renda variável caracteriza o perfil moderado.
+
+Errou: Observe que há base forte em renda fixa (75%) combinada com pequena busca de retorno em ações (25%).
+
+- Passo 1: 75% em renda fixa traz segurança.
+- Passo 2: 25% em ações aceita um risco controlado, típico do perfil moderado.
+
+Resposta de conceito, sem conta: conferir com atenção.
 
 ### olitef_q33 · fácil · simulado 1
 
@@ -2779,6 +5180,300 @@ Errou: Promessa de retorno alto com risco zero é um sinal de alerta.
 
 Resposta de conceito, sem conta: conferir com atenção.
 
+### olitef_q254 · média · só treino
+
+A tabela mostra quantos reais Lucas aplicou em títulos públicos em três datas. Qual foi o total aplicado por ele nessas três compras?
+
+Figura: Tabela "Compras no Tesouro" com as colunas Mês, Valor (R$). Jan, 150; Fev, 220; Mar, 180.
+
+- A) R$ 370,00 (Somou apenas janeiro e fevereiro (150 + 220).)
+- B) R$ 400,00 (Somou apenas fevereiro e março (220 + 180).)
+- C) R$ 500,00 (Errou a soma em R$ 50,00 para menos.)
+- D) R$ 550,00 **(certa)**
+- E) R$ 600,00 (Errou a soma em R$ 50,00 para mais.)
+
+Acertou: Certo! 150 + 220 + 180 somam R$ 550,00.
+
+Errou: Some os três valores da coluna Valor na tabela.
+
+- Passo 1: Some fevereiro e março. **220 + 180 = 400**
+- Passo 2: Acrescente janeiro. **400 + 150 = 550**
+- Passo 3: O total aplicado foi de R$ 550,00.
+
+### olitef_q258 · média · só treino
+
+Se a taxa Selic cair pela metade ao longo do ano seguinte, o que tende a acontecer com o rendimento diário futuro do Tesouro Selic?
+
+- A) Ele dobra de valor automaticamente. (Queda na Selic reduz o ritmo de crescimento, não dobra.)
+- B) Ele fica fixo na taxa antiga para sempre, sem mudar. (Quem mantém taxa antiga fixa é o Tesouro Prefixado.)
+- C) O título é cancelado pelo governo. (O título continua valendo normalmente.)
+- D) O valor já acumulado desaparece. (O dinheiro já acumulado permanece rendendo.)
+- E) Ele continua positivo, mas cresce mais devagar. **(certa)**
+
+Acertou: Isso! Como é pós-fixado, o Tesouro Selic acompanha a taxa: se ela cai, ele rende menos por dia.
+
+Errou: Lembre-se de que o título acompanha a taxa Selic atual.
+
+- Passo 1: O Tesouro Selic é pós-fixado e acompanha a taxa básica de juros.
+- Passo 2: Se a taxa cai pela metade, o ganho futuro acompanha e fica menor.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q259 · média · só treino
+
+O gráfico compara o saldo de dois títulos hipotéticos se vendidos antes do prazo em um momento de alta de juros. Qual deles manteve o comportamento mais estável para uma emergência?
+
+Figura: Gráfico de colunas "Valor na venda (R$)": Saldo: Inicial 1.000, Selic 1.020, Longo 880.
+
+- A) Tesouro Selic, que não caiu abaixo do valor inicial. **(certa)**
+- B) Título Longo, que caiu R$ 120,00. (Cair R$ 120,00 na hora do saque prejudica a reserva.)
+- C) Os dois se comportaram da mesma forma. (Um subiu R$ 20,00 e o outro caiu R$ 120,00.)
+- D) Nenhum dos dois pode ser vendido. (Ambos têm recompra diária no Tesouro Direto.)
+- E) Título Longo, porque o valor dele variou muito mais. (Para emergência, busca-se estabilidade, não grande queda.)
+
+Acertou: Certo! O Tesouro Selic evita surpresas negativas quando você precisa sacar antes do vencimento.
+
+Errou: Compare qual valor no gráfico ficou mais próximo ou acima dos R$ 1.000,00 iniciais.
+
+- Passo 1: Tesouro Selic: 1.020 − 1.000 = +R$ 20,00. **1.020 − 1.000 = 20**
+- Passo 2: Título Longo: 880 − 1.000 = −R$ 120,00. **880 − 1.000 = −120**
+- Passo 3: O Tesouro Selic foi o mais estável para uma emergência.
+
+### olitef_q264 · média · só treino
+
+A tabela compara duas opções de Tesouro Prefixado com vencimento em 2 anos (valores fictícios). Quanto rende a mais quem aplica R$ 1.000,00 no Título B em relação ao Título A após 2 anos (juros compostos)?
+
+Figura: Tabela "Comparar prefixados" com as colunas Título, Taxa/ano. Título A, 10%; Título B, 12%.
+
+- A) R$ 20,00 (É a diferença em apenas 1 ano (1.120 − 1.100).)
+- B) R$ 40,00 (Seria a diferença em juros simples (1.240 − 1.200).)
+- C) R$ 44,40 **(certa)**
+- D) R$ 254,40 (É o lucro total do Título B.)
+- E) R$ 210,00 (É o lucro total do Título A.)
+
+Acertou: Certo! Título A dá R$ 1.210,00 e Título B dá R$ 1.254,40: vantagem de R$ 44,40.
+
+Errou: Calcule 1.000 × 1,1 × 1,1 e 1.000 × 1,12 × 1,12, e depois subtraia.
+
+- Passo 1: Título A em 2 anos. **1.000 × 1,1 × 1,1 = 1.210**
+- Passo 2: Título B no 1º ano. **1.000 × 1,12 = 1.120**
+- Passo 3: Título B no 2º ano. **1.120 × 1,12 = 1.254,4**
+- Passo 4: Diferença entre os títulos. **1.254,4 − 1.210 = 44,4**
+- Passo 5: O Título B rende R$ 44,40 a mais.
+
+### olitef_q268 · média · só treino
+
+Suponha que um título Tesouro IPCA+ pague inflação + 5% ao ano. Se em um ano a inflação for de 4%, qual é o rendimento nominal EXATO (usando multiplicação dos fatores)?
+
+- A) 9,00% (Apenas somou 4% + 5% (aproximação).)
+- B) 9,50% (Errou a multiplicação dos fatores decimais.)
+- C) 20,00% (Multiplicou 4 × 5 diretamente.)
+- D) 9,20% **(certa)**
+- E) 8,80% (Subtraiu 0,20% em vez de somar.)
+
+Acertou: Muito bem! 1,04 × 1,05 = 1,092, ou seja, 9,20% exatos.
+
+Errou: Multiplique (1 + 0,04) por (1 + 0,05) e subtraia 1.
+
+- Passo 1: Multiplique os fatores de inflação e taxa fixa. **1,04 × 1,05 = 1,092**
+- Passo 2: Subtraia 1 e passe para porcentagem. **0,092 × 100 = 9,2**
+- Passo 3: O rendimento nominal exato é 9,20%.
+
+### olitef_q269 · média · só treino
+
+O gráfico mostra a inflação anual em dois anos seguidos (valores hipotéticos). Se um título pagasse IPCA + 5% (aproximado pela soma), em qual ano ele renderia mais nominalmente?
+
+Figura: Gráfico de colunas "Inflação anual (%)": IPCA: Ano 1 3, Ano 2 7.
+
+- A) Ano 1, com cerca de 8%. (O Ano 1 tem inflação menor (3% + 5% = 8%), não maior.)
+- B) Ano 1, com cerca de 12%. (Inverteu os anos.)
+- C) Nos dois anos renderia exatamente 5%. (Falta somar a inflação de cada ano.)
+- D) Ano 2, com cerca de 7%. (Esqueceu de somar a taxa fixa de 5%.)
+- E) Ano 2, com cerca de 12%. **(certa)**
+
+Acertou: Certo! No Ano 2 a inflação foi 7%, levando o rendimento aproximado para 12%.
+
+Errou: Some 5% ao valor de cada barra no gráfico e compare.
+
+- Passo 1: Ano 1: 3% + 5% ≈ 8%. **3 + 5 = 8**
+- Passo 2: Ano 2: 7% + 5% ≈ 12%. **7 + 5 = 12**
+- Passo 3: Rendeu mais no Ano 2, com cerca de 12%.
+
+### olitef_q274 · média · só treino
+
+A tabela mostra dois títulos públicos com datas de vencimento diferentes. Uma pessoa quer comprar um carro daqui a 3 anos (em 2029). Qual título evita o risco de venda antecipada?
+
+Figura: Tabela "Opções de prazo" com as colunas Título, Vencimento. Título X, 2029; Título Y, 2035.
+
+- A) Título Y (Título Y só vence em 2035, 6 anos depois da meta.)
+- B) Título X **(certa)**
+- C) Ambos evitam (O Título Y exigiria venda antecipada em 2029.)
+- D) Nenhum dos dois (O Título X vence exatamente no ano da meta.)
+- E) Depende só da corretora escolhida (O que importa é a data de vencimento, não a corretora.)
+
+Acertou: Certo! O Título X vence em 2029, exatamente quando o dinheiro será usado.
+
+Errou: Veja qual título tem data de vencimento igual ao ano da compra do carro (2029).
+
+- Passo 1: A meta é para 2029.
+- Passo 2: O Título X vence em 2029, evitando venda antecipada.
+
+### olitef_q278 · média · só treino
+
+Por que proteger o dinheiro da inflação é especialmente importante em metas de 15 a 30 anos (como aposentadoria)?
+
+- A) Porque em prazos longos os preços nunca sobem. (No longo prazo, os preços sobem significativamente.)
+- B) Porque a inflação só afeta quem mora no exterior. (A inflação afeta todos os países e consumidores.)
+- C) Porque a inflação se acumula por décadas e reduz muito o poder de compra. **(certa)**
+- D) Porque a inflação aumenta o saldo guardado. (A inflação reduz o poder de compra do dinheiro.)
+- E) Porque em 30 anos o dinheiro parado passa a valer automaticamente o dobro. (Sem rendimento acima da inflação, o poder de compra cai.)
+
+Acertou: Isso! Em 20 ou 30 anos, mesmo uma inflação moderada reduz muito o que o dinheiro compra.
+
+Errou: Pense no efeito acumulado da alta de preços durante décadas.
+
+- Passo 1: Assim como os juros, a inflação também se acumula ano sobre ano.
+- Passo 2: Por isso títulos atrelados ao IPCA protegem metas muito longas.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q279 · média · só treino
+
+O gráfico mostra quantos reais uma família planeja receber por mês durante 5 anos (60 meses) de um plano hipotético de estudos. Qual será o total recebido ao longo desses 5 anos?
+
+Figura: Gráfico de colunas "Renda mensal (R$)": Mensal: Ano 1 1.000, Ano 2 1.000, Ano 3 1.000.
+
+- A) R$ 12.000,00 (Calculou apenas 1 ano (12 meses).)
+- B) R$ 36.000,00 (Calculou apenas 3 anos (36 meses).)
+- C) R$ 5.000,00 (Multiplicou apenas por 5 em vez de 60 meses.)
+- D) R$ 60.000,00 **(certa)**
+- E) R$ 50.000,00 (Errou o número de meses em 5 anos.)
+
+Acertou: Certo! R$ 1.000,00 por mês durante 60 meses somam R$ 60.000,00.
+
+Errou: Multiplique a renda mensal (R$ 1.000,00) por 60 meses.
+
+- Passo 1: São 60 meses de renda de R$ 1.000,00. **60 × 1.000 = 60.000**
+- Passo 2: O total recebido é de R$ 60.000,00.
+
+### olitef_q284 · média · só treino
+
+A tabela mostra o possível ganho e a possível perda de dois projetos fictícios. Se você não aceita perder mais de R$ 100,00 em R$ 1.000,00 investidos, qual projeto deve escolher?
+
+Figura: Tabela "Risco x Retorno" com as colunas Projeto, Cenário ruim. Projeto 1, −5%; Projeto 2, −25%.
+
+- A) Projeto 1 **(certa)**
+- B) Projeto 2 (25% de R$ 1.000,00 é R$ 250,00, passando do seu limite de R$ 100,00.)
+- C) Qualquer um dos dois (Apenas o Projeto 1 respeita o limite.)
+- D) Nenhum dos dois (O Projeto 1 perde no máximo R$ 50,00 (dentro do limite).)
+- E) Ambos perdem R$ 250,00 (O Projeto 1 perde no máximo R$ 50,00.)
+
+Acertou: Certo! No Projeto 1 a perda máxima é R$ 50,00, dentro do seu limite de R$ 100,00.
+
+Errou: Calcule quanto vale a perda em reais de cada projeto sobre R$ 1.000,00.
+
+- Passo 1: Projeto 1: 5% de 1.000 = R$ 50,00. **1.000 × 0,05 = 50**
+- Passo 2: Projeto 2: 25% de 1.000 = R$ 250,00. **1.000 × 0,25 = 250**
+- Passo 3: Apenas o Projeto 1 respeita o limite de R$ 100,00.
+
+### olitef_q288 · média · só treino
+
+Um famoso nas redes sociais divulga um aplicativo desconhecido dizendo: 'Só tenho 10 vagas hoje! Faça Pix agora para garantir lucro rápido'. Qual sinal de golpe aparece nessa frase?
+
+- A) Apenas transparência e calma. (O anúncio cria pressa, o oposto de calma.)
+- B) Pressa criada de propósito, lucro rápido e pedido de Pix. **(certa)**
+- C) Regulamentação pelo Banco Central. (Golpistas não costumam ser regulados.)
+- D) Uso de linguagem técnica clara. (Não há explicação técnica clara.)
+- E) Aviso claro de que o investidor pode perder todo o valor. (O anúncio promete lucro certo, escondendo os riscos.)
+
+Acertou: Isso! Pressa + lucro garantido + Pix direto são os três maiores sinais de golpe.
+
+Errou: Identifique as palavras que tentam impedir você de pensar com calma.
+
+- Passo 1: Golpistas criam urgência ('só 10 vagas hoje') para evitar que a vítima pesquise.
+- Passo 2: Promessa de lucro rápido e envio por Pix direto reforçam o alerta.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q289 · média · só treino
+
+O gráfico mostra quantas pessoas entram em uma pirâmide fictícia que dobra a cada nível. Somando os níveis 1, 2 e 3 juntos, quantas pessoas já participam?
+
+Figura: Gráfico de colunas "Entradas por nível": Pessoas: Nível 1 10, Nível 2 20, Nível 3 40.
+
+- A) 40 pessoas (Informou apenas o Nível 3.)
+- B) 60 pessoas (Somou apenas Nível 2 e Nível 3 (20 + 40).)
+- C) 70 pessoas **(certa)**
+- D) 80 pessoas (Informou o que seria apenas o Nível 4.)
+- E) 30 pessoas (Somou apenas Nível 1 e Nível 2 (10 + 20).)
+
+Acertou: Certo! 10 + 20 + 40 = 70 pessoas acumuladas.
+
+Errou: Some as alturas das três barras do gráfico.
+
+- Passo 1: Some os três níveis. **10 + 20 + 40 = 70**
+- Passo 2: Já participam 70 pessoas.
+
+### olitef_q294 · média · só treino
+
+O gráfico mostra o prejuízo médio estimado (em R$) em três golpes comuns relatados em uma pesquisa fictícia. Qual é a diferença entre o golpe de maior prejuízo e o de menor prejuízo?
+
+Figura: Gráfico de colunas "Prejuízo médio (R$)": R$: Link 450, Falsa central 1.200, Pix 750.
+
+- A) R$ 450,00 (Subtraiu Pix de Falsa central (1.200 − 750).)
+- B) R$ 300,00 (Subtraiu Link de Pix (750 − 450).)
+- C) R$ 1.200,00 (Informou apenas o maior prejuízo.)
+- D) R$ 1.650,00 (Somou o maior com o menor em vez de subtrair.)
+- E) R$ 750,00 **(certa)**
+
+Acertou: Certo! Falsa central (R$ 1.200,00) menos Link (R$ 450,00) = R$ 750,00.
+
+Errou: Identifique a barra mais alta e a mais baixa no gráfico e subtraia.
+
+- Passo 1: Maior prejuízo: Falsa central (1.200). Menor: Link (450).
+- Passo 2: Subtraia os dois valores. **1.200 − 450 = 750**
+- Passo 3: A diferença é de R$ 750,00.
+
+### olitef_q298 · média · só treino
+
+Uma pessoa de perfil conservador tem R$ 10.000,00 para comprar um carro daqui a 6 meses. Qual é a escolha mais coerente com o perfil e o prazo dela?
+
+- A) Aplicar em Tesouro Selic ou em renda fixa de saque diário. **(certa)**
+- B) Colocar tudo em ações de uma única empresa. (Risco altíssimo para quem precisa do dinheiro em 6 meses.)
+- C) Investir em título prefixado para 2035. (Vencimento muito longo pode causar perda na venda antecipada.)
+- D) Apostar em sorteios para tentar aumentar o dinheiro rapidamente. (Aposta não é investimento.)
+- E) Deixar todo o dinheiro na carteira em notas. (Dinheiro parado em espécie não rende e sofre risco de perda.)
+
+Acertou: Isso! Perfil conservador + prazo curto = renda fixa segura com liquidez.
+
+Errou: Combine as duas pistas: perfil conservador e prazo de apenas 6 meses.
+
+- Passo 1: Tanto o perfil conservador quanto o prazo de 6 meses pedem baixo risco.
+- Passo 2: Tesouro Selic ou renda fixa de liquidez diária atendem aos dois critérios.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q299 · média · só treino
+
+A tabela mostra como três pessoas reagem quando um investimento cai 10% em um mês. Qual delas demonstra o perfil mais arrojado?
+
+Figura: Tabela "Reação à queda de 10%" com as colunas Pessoa, Atitude. Ana, Vende tudo assustada; Beto, Mantém e avalia aportar; Caio, Não quer ver variação.
+
+- A) Ana (Vender no susto indica baixa tolerância a risco.)
+- B) Beto **(certa)**
+- C) Caio (Evitar qualquer variação é típico de perfil conservador.)
+- D) Nenhum deles (Beto mostra tolerância a oscilações no curto prazo.)
+- E) Ana e Caio (Ana e Caio demonstram perfil mais conservador.)
+
+Acertou: Certo! Beto entende a oscilação da renda variável e não se desespera na queda.
+
+Errou: Procure na tabela quem tolera bem a oscilação de curto prazo.
+
+- Passo 1: Ana e Caio preferem evitar quedas.
+- Passo 2: Beto mantém a calma e pensa no longo prazo, sendo o mais arrojado.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
 ### olitef_q34 · média · simulado 1
 
 Carla quer guardar dinheiro por muitos anos e ter certeza de que ele vai render mais do que o aumento dos preços, se ela esperar até o vencimento. Qual opção combina com esse objetivo?
@@ -2816,6 +5511,194 @@ Errou: Na reserva, o mais importante é poder retirar sem perder, e não a maior
 - Passo 2: Antes do vencimento, títulos prefixados e de inflação oscilam. O Tesouro Selic quase não oscila.
 
 Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q255 · difícil · só treino
+
+Um título público é comprado por R$ 1.000,00 e vence em 2 anos, quando paga R$ 1.210,00 brutos. Suponha imposto de renda de 15% apenas sobre o rendimento bruto. Qual será o valor líquido total que o investidor recebe?
+
+- A) R$ 1.210,00 (Esqueceu de descontar o imposto de renda.)
+- B) R$ 1.028,50 (Cobrou 15% sobre o total (1.210) em vez de só sobre o lucro (210).)
+- C) R$ 1.180,00 (Calculou imposto errado (R$ 30,00 em vez de R$ 31,50).)
+- D) R$ 31,50 (Informou apenas o valor do imposto.)
+- E) R$ 1.178,50 **(certa)**
+
+Acertou: Excelente! O lucro é R$ 210,00; 15% de imposto são R$ 31,50, deixando R$ 1.178,50 líquidos.
+
+Errou: Ache o lucro bruto (210), calcule 15% dele e subtraia de R$ 1.210,00.
+
+- Passo 1: Rendimento bruto. **1.210 − 1.000 = 210**
+- Passo 2: Imposto de 15% sobre o rendimento. **15/100 × 210 = 31,5**
+- Passo 3: Valor líquido total. **1.210 − 31,5 = 1.178,5**
+- Passo 4: O valor líquido recebido é R$ 1.178,50.
+
+### olitef_q260 · difícil · só treino
+
+Suponha que R$ 5.000,00 sejam aplicados em um Tesouro Selic rendendo aproximadamente 10% no 1º ano e 8% no 2º ano (com juros compostos). Qual será o saldo bruto aproximado ao final de 2 anos?
+
+- A) R$ 5.900,00 (Apenas somou as taxas (18% sobre 5.000 = 900).)
+- B) R$ 5.940,00 **(certa)**
+- C) R$ 5.800,00 (Usou 8% nos dois anos (simples).)
+- D) R$ 5.500,00 (Calculou apenas o 1º ano (10% de 5.000).)
+- E) R$ 6.050,00 (Usou 10% nos dois anos compostos.)
+
+Acertou: Excelente! Ano 1: R$ 5.500,00; Ano 2: +8% de 5.500 (R$ 440,00) = R$ 5.940,00.
+
+Errou: Aplique 10% no primeiro ano e depois 8% sobre o novo saldo de R$ 5.500,00.
+
+- Passo 1: Saldo ao final do 1º ano (+10%). **5.000 × 1,1 = 5.500**
+- Passo 2: Saldo ao final do 2º ano (+8%). **5.500 × 1,08 = 5.940**
+- Passo 3: O saldo bruto aproximado é R$ 5.940,00.
+
+### olitef_q265 · difícil · só treino
+
+Um investidor comprou um Tesouro Prefixado por R$ 1.000,00 a uma taxa fixa de 10% ao ano por 2 anos. Suponha que a inflação nos dois anos seja de 12% ao ano. Levando até o vencimento, o que acontece com o poder de compra real dele?
+
+- A) Ele dobra de valor real. (10% ao ano fica longe de dobrar em 2 anos.)
+- B) Ele ganha 2% ao ano acima da inflação. (10% é menor que 12%, então não há ganho acima da inflação.)
+- C) Ele empata exatamente com a inflação. (Só empataria se a inflação fosse 10%.)
+- D) Ele perde poder de compra, pois a inflação superou a taxa. **(certa)**
+- E) O governo corrige o título automaticamente pela inflação. (Quem protege contra a inflação é o Tesouro IPCA+, não o Prefixado.)
+
+Acertou: Excelente! Esse é o grande risco do Prefixado: se a inflação disparar acima da taxa combinada, o poder de compra cai.
+
+Errou: Compare a taxa fixa (10%) com a inflação do período (12%).
+
+- Passo 1: No Prefixado, a taxa de 10% não muda mesmo se a inflação subir.
+- Passo 2: Com inflação de 12% ao ano acima de 10%, o investidor perde poder de compra.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q270 · difícil · só treino
+
+Você aplicou R$ 2.000,00 em um título que pagou inflação + 5% ao ano durante 1 ano (suponha inflação de 10% no período e cálculo exato por multiplicação). Qual será o valor bruto final?
+
+- A) R$ 2.310,00 **(certa)**
+- B) R$ 2.300,00 (Somou apenas 10% + 5% = 15% (aproximação).)
+- C) R$ 2.200,00 (Aplicou apenas os 10% da inflação.)
+- D) R$ 2.100,00 (Aplicou apenas os 5% da taxa fixa.)
+- E) R$ 2.320,00 (Errou a multiplicação de 2.200 por 1,05.)
+
+Acertou: Excelente! Primeiro corrige pela inflação (2.200) e depois aplica os 5% reais (R$ 2.310,00).
+
+Errou: Multiplique R$ 2.000,00 por 1,10 (inflação) e depois por 1,05 (taxa fixa).
+
+- Passo 1: Corrija R$ 2.000,00 pela inflação de 10%. **2.000 × 1,1 = 2.200**
+- Passo 2: Aplique a taxa fixa de 5% sobre o valor corrigido. **2.200 × 1,05 = 2.310**
+- Passo 3: O valor bruto final é R$ 2.310,00.
+
+### olitef_q275 · difícil · só treino
+
+Um investidor comprou 5 títulos de um Tesouro IPCA+ longo por R$ 1.200,00 cada. Precisando de dinheiro urgente, vendeu os 5 títulos antes do prazo quando cada um valia R$ 1.050,00 (sem considerar taxas). Qual foi a perda percentual total nessa venda?
+
+- A) 15% (Confundiu os R$ 150,00 de perda por título com 15%.)
+- B) R$ 750,00 (Informou a perda em reais, não em porcentagem.)
+- C) 12,5% **(certa)**
+- D) 14,3% (Dividiu a perda pelo preço de venda (1.050) em vez de compra (1.200).)
+- E) 20% (Errou a divisão de 150 por 1.200.)
+
+Acertou: Excelente! A perda foi de R$ 150,00 por título sobre R$ 1.200,00, ou 12,5%.
+
+Errou: Divida a perda por título (1.200 − 1.050) pelo preço de compra (1.200).
+
+- Passo 1: Perda por título. **1.200 − 1.050 = 150**
+- Passo 2: Divida pelo valor de compra. **150 ÷ 1.200 = 0,125**
+- Passo 3: Converta para porcentagem. **0,125 × 100 = 12,5**
+- Passo 4: A perda percentual total foi de 12,5%.
+
+### olitef_q280 · difícil · só treino
+
+Um jovem de 15 anos quer começar a guardar R$ 100,00 por mês para uma meta aos 20 anos (60 meses). Sem contar juros, quanto ele junta? E se começar só aos 17 anos (36 meses), quanto precisaria guardar por mês para chegar ao mesmo total?
+
+- A) R$ 6.000,00; R$ 150,00 por mês. (36 × 150 dá R$ 5.400,00, abaixo dos R$ 6.000,00.)
+- B) R$ 5.000,00; R$ 125,00 por mês. (60 × 100 são R$ 6.000,00, não R$ 5.000,00.)
+- C) R$ 6.000,00; R$ 200,00 por mês. (36 × 200 daria R$ 7.200,00 (acima da meta).)
+- D) R$ 4.800,00; R$ 160,00 por mês. (60 × 100 são R$ 6.000,00, não R$ 4.800,00.)
+- E) R$ 6.000,00; cerca de R$ 166,67 por mês. **(certa)**
+
+Acertou: Excelente! Atrasar 2 anos eleva o esforço mensal em cerca de R$ 66,67 por mês (de R$ 100,00 para R$ 166,67).
+
+Errou: Calcule 60 × 100 e depois divida esse total por 36 meses.
+
+- Passo 1: Total juntado em 60 meses. **60 × 100 = 6.000**
+- Passo 2: Dividido por 36 meses. **6.000 ÷ 36 ≈ 166,67**
+- Passo 3: São R$ 6.000,00; precisaria guardar cerca de R$ 166,67 por mês.
+
+### olitef_q285 · difícil · só treino
+
+Um investidor avalia colocar R$ 2.000,00 em uma aposta arriscada que tem chance igual (50% / 50%) de dobrar o valor (+100%) ou perder metade (−50%). Se ele tiver azar e cair 50%, quanto precisará ganhar depois (em porcentagem) sobre o que sobrar para apenas voltar aos R$ 2.000,00?
+
+- A) 50% (Subir 50% de R$ 1.000,00 dá apenas R$ 1.500,00.)
+- B) 100% **(certa)**
+- C) 75% (Subir 75% de R$ 1.000,00 dá R$ 1.750,00.)
+- D) 25% (Subir 25% dá apenas R$ 1.250,00.)
+- E) 200% (Subir 200% levaria a R$ 3.000,00.)
+
+Acertou: Excelente! Caindo de R$ 2.000,00 para R$ 1.000,00, é preciso subir 100% (dobrar) só para empatar.
+
+Errou: Calcule quanto sobra após perder 50% de 2.000 e veja que aumento percentual volta a 2.000.
+
+- Passo 1: Saldo após queda de 50%. **2.000 × 0,5 = 1.000**
+- Passo 2: Ganho necessário para voltar a 2.000. **1.000 ÷ 1.000 = 1**
+- Passo 3: Em porcentagem, precisa subir 100%. **1 × 100 = 100**
+
+### olitef_q290 · difícil · só treino
+
+Um golpista promete 20% de lucro ao mês sobre um depósito de R$ 1.000,00. Se o esquema fosse real com juros compostos, quanto teria de pagar apenas após 2 meses? Compare com um rendimento hipotético honesto de 1% ao mês composto em 2 meses. Qual a diferença em reais?
+
+- A) R$ 400,00 (Calculou juros simples no golpe (400) e ignorou o rendimento honesto.)
+- B) R$ 420,00 (Arredondou o rendimento honesto para R$ 1.020,00.)
+- C) R$ 380,00 (Calculou o golpe com juros simples (R$ 1.400,00) e o honesto com R$ 1.020,00.)
+- D) R$ 419,90 **(certa)**
+- E) R$ 440,00 (Informou apenas o lucro prometido pelo golpe (440).)
+
+Acertou: Brilhante! O golpe promete R$ 1.440,00 e o honesto dá R$ 1.020,10: diferença absurda de R$ 419,90 em só 2 meses.
+
+Errou: Calcule 1.000 × 1,2 × 1,2 e compare com 1.000 × 1,01 × 1,01.
+
+- Passo 1: Promessa do golpe em 2 meses. **1.000 × 1,2 × 1,2 = 1.440**
+- Passo 2: Aplicação honesta no 1º mês. **1.000 × 1,01 = 1.010**
+- Passo 3: Aplicação honesta no 2º mês. **1.010 × 1,01 = 1.020,1**
+- Passo 4: Diferença entre os dois. **1.440 − 1.020,1 = 419,9**
+- Passo 5: A diferença é de R$ 419,90.
+
+### olitef_q295 · difícil · só treino
+
+Uma pessoa caiu em um golpe e transferiu R$ 600,00 por engano via Pix. Se ela conseguiu recuperar 35% do valor ao avisar imediatamente o banco e acionar os mecanismos de segurança, qual foi o prejuízo final que ficou sem recuperar?
+
+- A) R$ 390,00 **(certa)**
+- B) R$ 210,00 (Informou o valor recuperado (35% de 600), não o prejuízo final.)
+- C) R$ 350,00 (Confundiu 35% com R$ 350,00.)
+- D) R$ 450,00 (Descontou 25% em vez de 35%.)
+- E) R$ 600,00 (Esqueceu de descontar os 35% recuperados.)
+
+Acertou: Excelente! Recuperando R$ 210,00, o prejuízo que restou foi R$ 390,00.
+
+Errou: Calcule 35% de R$ 600,00 e subtraia do total transferido.
+
+- Passo 1: Valor recuperado (35% de 600). **35/100 × 600 = 210**
+- Passo 2: Prejuízo final sem recuperar. **600 − 210 = 390**
+- Passo 3: O prejuízo final foi de R$ 390,00.
+
+### olitef_q300 · difícil · só treino
+
+Um jovem de perfil arrojado tem R$ 5.000,00 divididos assim: 20% em renda fixa segura, 50% em ações e 30% em fundo multimercado. Em um ano, a renda fixa rendeu +10%, as ações caíram −10% e o multimercado rendeu +20%. Qual foi o valor final da carteira?
+
+- A) R$ 5.400,00 (Esqueceu a queda das ações (−R$ 250,00).)
+- B) R$ 6.000,00 (Somou as taxas (+20% sobre 5.000) ignorando o peso de cada parte.)
+- C) R$ 5.150,00 **(certa)**
+- D) R$ 5.000,00 (Calculou o multimercado com +10% em vez de +20%.)
+- E) R$ 5.650,00 (Somou a queda das ações como se fosse ganho.)
+
+Acertou: Excelente! Renda fixa ganhou R$ 100,00, ações perderam R$ 250,00 e multimercado ganhou R$ 300,00: +R$ 150,00 no total (R$ 5.150,00).
+
+Errou: Calcule o valor de cada fatia (1.000, 2.500, 1.500), aplique cada taxa e some tudo.
+
+- Passo 1: Renda fixa (R$ 1.000,00 × 10%). **1.000 × 0,1 = 100**
+- Passo 2: Ações (R$ 2.500,00 × −10%). **2.500 × −0,1 = −250**
+- Passo 3: Multimercado (R$ 1.500,00 × 20%). **1.500 × 0,2 = 300**
+- Passo 4: Resultado líquido. **100 − 250 + 300 = 150**
+- Passo 5: Valor final da carteira. **5.000 + 150 = 5.150**
+- Passo 6: O valor final foi de R$ 5.150,00.
 
 ### olitef_q35 · difícil · simulado 1
 

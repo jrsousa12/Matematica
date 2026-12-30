@@ -83,3 +83,5 @@
 2. ✅ 30/12 (`ferramentas/receber-olimpiada.mjs`). **Ferramenta de recebimento** (`receber-olimpiada`): ler o zip, conferir campos, letra, dificuldade, contas, figuras e repetidas, gravar rascunho e ficha. Propor ao professor antes de escrever.
 3. **Testes** que hoje esperam 10 questões por tema.
 4. As questões novas entram com `caderno: 3` (só treino). Simulados 3 em diante ficam para decidir em janeiro.
+
+**Situação (30/12/2026, app 3.10.0):** os 5 lotes (250 questões) estão no app de teste; falta a revisão com o Gemini.

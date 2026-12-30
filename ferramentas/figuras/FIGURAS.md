@@ -49,7 +49,7 @@ Exemplo: `{"molde":"raizes","dados":{"itens":[{"tipo":"quadrado","medida":81,"un
 
 ## Estatística: gráficos
 
-### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 101x; impressão 164a6c22)
+### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 115x; impressão 164a6c22)
 
 Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e legenda.
 
@@ -63,7 +63,7 @@ Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e 
 
 Exemplo: `{"molde":"grafico_colunas","dados":{"titulo":"Livros lidos por mês","categorias":["Mar","Abr","Mai","Jun"],"series":[{"nome":"8º ano","valores":[12,18,9,15]},{"nome":"9º ano","valores":[10,22,14,11]}]}}`
 
-### `grafico_linhas` (9E1.2, 9E2.1, 9E2.2, 9A2.5; usado 5x; impressão a49a1a56)
+### `grafico_linhas` (9E1.2, 9E2.1, 9E2.2, 9A2.5; usado 12x; impressão a49a1a56)
 
 Gráfico de linhas (uma a quatro séries), com pontos marcados e valores.
 
@@ -76,7 +76,7 @@ Gráfico de linhas (uma a quatro séries), com pontos marcados e valores.
 
 Exemplo: `{"molde":"grafico_linhas","dados":{"titulo":"Temperatura máxima (°C)","rotulos":["Seg","Ter","Qua","Qui","Sex"],"series":[{"valores":[24,27,25,30,28]}]}}`
 
-### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 39x; impressão 18b92cd4)
+### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 42x; impressão 18b92cd4)
 
 Gráfico de setores (pizza) com legenda e porcentagens calculadas a partir dos valores.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 715x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 751x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 

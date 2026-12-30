@@ -227,7 +227,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | 40 questões da OLITEF (C1) | `materiais/lotes/olimpiada-olitef.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (2 textos, app 3.8.0, `teste`) |
 | 20 questões extras das olimpíadas, enviadas pelo professor (`obmep_q41` a `q50`, `olitef_q41` a `q50`) | as mesmas duas fichas, marcadas "só treino" | antes de o app 3.8.0 ir para o `main` | no `teste`; espera o "pode ir" do professor |
 | OLITEF, lote 1 de 5 (orçamento): 50 questões (`olitef_q51` a `q100`) | `materiais/lotes/olitef-lote-1.md` | antes de ir para o `main` | a revisar |
-| OLITEF, lotes 3 a 5: 150 questões (`olitef_q151` a `q300`), em rascunho | `materiais/lotes/olitef-lote-3.md` a `-5.md` | antes de ir para o `main` | a aprovar |
+| OLITEF, lotes 3 a 5: 150 questões (`olitef_q151` a `q300`), no app de teste | `materiais/lotes/olitef-lote-3.md` a `-5.md` | antes de ir para o `main` | a revisar |
 | OLITEF, lote 2 de 5 (consumo): 50 questões (`olitef_q101` a `q150`) | `materiais/lotes/olitef-lote-2.md` | antes de ir para o `main` | a revisar |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
 | Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
@@ -313,3 +313,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **30/12, app 3.9.1 (`teste`):** 3 figuras aprovadas e no app (as 59 habilidades com metade de apoio visual) e correção do molde do sólido.
 
 **30/12:** lotes 3 a 5 da OLITEF recebidos, conferidos e corrigidos (150 questões, em rascunho).
+
+**30/12, app 3.10.0 (`teste`):** lotes 3 a 5 da OLITEF no app; cobertura de 5 lotes completa, falta a revisão com o Gemini.

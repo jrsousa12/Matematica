@@ -1,6 +1,6 @@
 # OLITEF, lote 4 de 5: Poupar e investir (50 questões)
 
-**Situação: rascunho. Ainda não está no app.**
+**Situação: aprovado e no conteúdo.**
 50 sem defeito e 0 com defeito. 0 ainda sem a conta de conferência.
 A revisão pedagógica é do professor com o Gemini.
 
