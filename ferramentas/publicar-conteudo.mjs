@@ -6,7 +6,7 @@
 // o conferir-versoes.mjs acusa FALHA se a cópia do app estiver velha). Nada em conteudo-2027/ é alterado.
 // Saída: indice.json (versão, habilidades e resumo dos bimestres) e bimestre-1.json a bimestre-4.json
 // ({ bimestre, questoes, licoes }), um item por linha para a diferença no git ficar legível; e abertas.json (atividades abertas,
-// F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar. olimpiadas.json (OBMEP e OLITEF) só vai ao app.
+// F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar. olimpiadas.json (OBMEP e OLITEF) vai ao app e ao painel.
 import { writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -60,8 +60,8 @@ export function gerarPublicacao(pasta) {
   const abertas = lerAbertas(pasta ?? PASTA);
   arquivos['abertas.json'] = `${lista(abertas.map(paraOApp))}\n`;
   const olimpiadas = lerOlimpiadas(pasta ?? PASTA); // B3 e C1: arquivo à parte, só no app (não entra em missão nem em simulado comum)
-  const painel = { ...arquivos, 'abertas.json': `${lista(abertas.map(paraOPainel))}\n` };
   arquivos['olimpiadas.json'] = `${lista(olimpiadas)}\n`;
+  const painel = { ...arquivos, 'abertas.json': `${lista(abertas.map(paraOPainel))}\n` };
   return { erros: [...c.erros, ...errosImagem, ...problemasDasAbertas(abertas, bimestreDe), ...problemasDasOlimpiadas(olimpiadas)], arquivos, painel, imagens };
 }
 

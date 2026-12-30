@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v3.10.0';
+const VERSAO = 'mat9-v3.11.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -108,7 +108,7 @@ const ARQUIVOS = [
   'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/acabamentos.js', 'js/db/acabamentos-repo.js', 'js/ui/acabamento-escolha.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
   'js/db/contas-repo.js', 'js/ui/contas.js', 'js/ui/contas-fazer.js', 'js/ui/contas-fim.js', 'js/ui/contas-desenho.js', 'css/contas.css',
   'js/motor/contas.js', 'js/motor/contas-treino.js', 'js/motor/contas-juntar.js', 'js/motor/contas-numeros.js', 'js/motor/contas-colunas.js', 'js/motor/contas-inteiros.js', 'js/motor/contas-decimais.js', 'js/motor/contas-fracoes.js', 'js/motor/contas-sinais.js',
-  'js/motor/olimpiadas.js', 'js/db/olimpiadas-repo.js', 'js/ui/olimpiadas.js', 'js/ui/olimpiada-treino.js', 'js/ui/olimpiada-simulado.js', 'css/olimpiadas.css', 'js/data/2027/olimpiadas.json',
+  'js/motor/olimpiadas.js', 'js/db/olimpiadas-repo.js', 'js/ui/olimpiadas.js', 'js/ui/olimpiada-treino.js', 'js/ui/olimpiada-simulado.js', 'css/olimpiadas.css', 'js/data/2027/olimpiadas.json', 'css/aviso-erro.css', 'js/motor/avisos.js', 'js/db/avisos-repo.js', 'js/ui/aviso-erro.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
   'js/motor/resposta-numerica.js',

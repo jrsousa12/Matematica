@@ -5,6 +5,7 @@ import { avaliarResposta } from '../motor/avaliar.js';
 import { abrirTreino, obterOlimpiadas, responderTreino } from '../db/olimpiadas-repo.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { botaoPassos, ligarPassos } from './passos.js';
+import { htmlBotaoAviso } from './aviso-erro.js';
 import { renderSimulado } from './olimpiada-simulado.js';
 import { htmlSair } from './olimpiadas.js';
 import { astronauta } from './contas.js';
@@ -23,7 +24,7 @@ function htmlSolucao(q, letra) {
   const certa = letra === q.correta, { motivo } = avaliarResposta(q, letra);
   return `<div class="feedback feedback--${certa ? 'acerto' : 'erro'}">
     <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${certa ? ICONES.certo : ICONES.errado}</span> <span class="feedback__texto">${certa ? 'Muito bem!' : `A resposta certa é ${q.correta}.`}</span></p>
-    ${certa ? `<p>${q.explicacao_acerto}</p>` : `<p><b>Você marcou ${letra}.</b> ${motivo}</p><p>${q.explicacao_erro}</p>`}${botaoPassos(q)}</div>`;
+    ${certa ? `<p>${q.explicacao_acerto}</p>` : `<p><b>Você marcou ${letra}.</b> ${motivo}</p><p>${q.explicacao_erro}</p>`}${botaoPassos(q)}${htmlBotaoAviso(q)}</div>`;
 }
 
 async function fim(container, p, tema, f, questoes) {

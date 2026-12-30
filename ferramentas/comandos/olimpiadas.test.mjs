@@ -59,9 +59,10 @@ test('montagem do simulado: falta questão, dificuldade, tema, letra e pontos', 
   }).saida, /simulado 2: letra A é a certa em 8[\s\S]*letra B é a certa em 0/);
 });
 
-test('publicar leva todas só para o app e para em defeito', () => {
+test('publicar leva todas para o app e o painel, e para em defeito', () => {
   assert.equal(caixa.rodar(['ferramentas/publicar-conteudo.mjs']).status, 0);
   assert.equal(caixa.lerJson('app-matematica-9ano/js/data/2027/olimpiadas.json').length, original.obmep.length + original.olitef.length);
-  assert.throws(() => caixa.ler('painel-professor-9ano/js/data/2027/olimpiadas.json'));
+  // o painel também: "Ver questão" de um aviso de erro numa questão de olimpíada
+  assert.equal(caixa.lerJson('painel-professor-9ano/js/data/2027/olimpiadas.json').length, original.obmep.length + original.olitef.length);
   assert.match(comDefeito('olitef', (l) => { l[0].caderno = 9; }, ['ferramentas/publicar-conteudo.mjs']).saida, /FALHA\s+olitef_q01/);
 });

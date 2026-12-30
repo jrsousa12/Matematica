@@ -49,6 +49,11 @@ db.version(4).stores({
   correcoes: '[ra+atividade], ra'
 });
 
+// Versão 5: os erros que os alunos avisaram nas questões (um por aluno e questão).
+db.version(5).stores({
+  avisos: '[ra+questao_id], ra'
+});
+
 export const CONFIG_PADRAO = {
   turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',

@@ -7,6 +7,7 @@ import { normalizarSelos } from '../motor/selos.js';
 import { normalizarGanhos } from '../motor/acessorios.js';
 import { normalizarFeitos } from '../motor/conquistas-contagem.js';
 import { lerEnvios } from '../motor/abertas.js';
+import { normalizarAvisos } from '../motor/avisos.js';
 import { normalizarTreino } from '../motor/contas-juntar.js';
 import { normalizarEscolhas } from '../motor/acabamentos.js';
 import { treinoNovo } from '../motor/contas-treino.js';
@@ -70,6 +71,7 @@ export function paraBanco(s, habilidades = []) {
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
+      ...(s.avisos ? { avisos: normalizarAvisos(s.avisos) } : {}),
       abertas: lerEnvios(s.abertas), // sempre: sem o campo, as respostas que estavam no celular saem
       contas: s.contas ? { treino: normalizarTreino(s.contas) ?? treinoNovo(), rodada: null } : null, // sempre, pelo mesmo motivo
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),

@@ -9,6 +9,7 @@ import { normalizarLoja } from './loja.js';
 import { TENTATIVAS } from './desafio.js';
 import { juntarFeitos } from './conquistas-contagem.js';
 import { juntarEnvios } from './abertas.js';
+import { juntarAvisos } from './avisos.js';
 import { juntarTreinos } from './contas-juntar.js';
 import { registrarMissao } from './streak.js';
 
@@ -144,6 +145,7 @@ export function juntar(local, nuvem, junta, { hoje, freeze = true, pausas = [] }
     bau: { cartas: conjunto(local.bau?.cartas, nuvem.bau?.cartas), acessorios: conjunto(local.bau?.acessorios, nuvem.bau?.acessorios) },
     acabamentos: { ...nuvem.acabamentos, ...local.acabamentos },
     abertas: juntarEnvios(local.abertas, nuvem.abertas),
+    avisos: juntarAvisos(local.avisos, nuvem.avisos),
     contas: juntarTreinos(local.contas, nuvem.contas),
     feitos: juntarFeitos(local.feitos, nuvem.feitos),
     trofeus: juntarTrofeus(local.trofeus, nuvem.nuvem?.trofeus) };

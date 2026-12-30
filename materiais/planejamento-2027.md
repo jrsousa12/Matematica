@@ -247,6 +247,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Figura da `9N1.3_q005` (apoio visual: 59 de 59 habilidades na meta) | `materiais/lotes/figuras-9N1.3.md` | sem prazo | ✅ aprovada em 29/12 no `main` desde 29/12 (3.3.28) |
 | Figuras das lições do 4º bimestre (14) | `materiais/lotes/figuras-licoes-4bim.md` | até 3 semanas antes do bimestre | ✅ aprovadas em 29/12, no `main` desde 29/12 (3.3.26) |
 | Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13), Medidas (4), Geometria (18) e Estatística (9) ✅ aprovados em 29/12 (app 3.3.14, `teste`) |
+| Textos do "Avisar erro" (botão, 4 motivos, agradecimento e o cartão do painel) | `app-matematica-9ano/js/motor/avisos.js` e `js/ui/aviso-erro.js` | antes do `main` | ⬜ na fila |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
@@ -317,3 +318,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **30/12, app 3.10.0 (`teste`):** lotes 3 a 5 da OLITEF no app; cobertura de 5 lotes completa, falta a revisão com o Gemini.
 
 **30/12:** "avisar erro na questão": prévia em `materiais/pranchas-aviso-de-erro.html`, esperando as 4 decisões do professor; sem código.
+
+**30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "avisar erro na questão" feito (decisões tudo A); falta o professor testar no celular. Os 4 textos dos motivos entram na fila de revisão com o Gemini junto com os textos do app.

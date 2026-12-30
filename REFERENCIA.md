@@ -208,6 +208,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 - **Medalhas V3.3 (28/12/2026):** o desenho do professor monta cada SVG em camadas, com 3 mil linhas; por isso fica em `materiais/medalhas-v3-3/` e o app recebe só o resultado pronto, um arquivo por grupo. Letra trocada pela do app. A situação parada tira também o movimento `<animate>`, que o CSS não desliga.
 
+- **Avisar erro na questão (30/12/2026, decisões do professor, tudo A):** o botão só aparece depois de responder; o aluno escolhe um motivo, sem escrever texto; o professor vê o nome de quem avisou; aluno sem ligação à nuvem leva o aviso no arquivo exportado. Um aviso por aluno e questão; "Resolvido" no painel não muda a questão, e um aviso mais novo reabre.
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`
@@ -299,6 +301,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "Avisar erro nesta questão" no app e cartão "Avisos de erro" na aba Turma do painel; o painel passa a levar o `olimpiadas.json`.
 - **30/12, app 3.10.0 (`teste`):** lotes 3, 4 e 5 da OLITEF aprovados pelo professor e no app; os 5 lotes da cobertura completos.
 - **30/12, sem versão nova: lotes 3, 4 e 5 da OLITEF** (150 questões) recebidos; contas independentes em `calculo/olimpiadas-lotes-345.mjs`; alternativas certas longas demais e explicações de erro corrigidas; em rascunho.
 - **30/12, app 3.9.1 e painel 1.24.4 (`teste`):** 3 figuras aprovadas (as 59 habilidades com metade de apoio visual), correção do molde do sólido (altura cortada) e 11 pedidos de tipos novos refeitos com 50 questões.

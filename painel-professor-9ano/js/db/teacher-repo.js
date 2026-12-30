@@ -4,8 +4,9 @@
 
 import { db } from './schema.js';
 import { normalizarTreino } from '../compartilhado/motor/contas-juntar.js';
+import { normalizarAvisos } from '../compartilhado/motor/avisos.js';
 
-const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges', 'abertas'];
+const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges', 'abertas', 'avisos'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
 export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO, 'correcoes'];
 
@@ -48,7 +49,8 @@ export function snapshotParaLinhas(s, importadoEm) {
     dominio_habilidade: comRa(s.dominio_habilidade),
     resumo_respostas: comRa(juntarResumos(s.resumo_respostas ?? [])),
     badges: comRa(s.badges),
-    abertas: comRa((s.abertas ?? []).map(({ atividade, texto, enviada_em }) => ({ atividade, texto, enviada_em })))
+    abertas: comRa((s.abertas ?? []).map(({ atividade, texto, enviada_em }) => ({ atividade, texto, enviada_em }))),
+    avisos: comRa(normalizarAvisos(s.avisos))
   };
 }
 

@@ -1,11 +1,12 @@
 // Regras do schema 2.0 (ano por habilidades), níveis 2 e 3 do validador. Formato: materiais/schema-2.0.md.
 
 import { MAX_TEXTO } from '../compartilhado/motor/abertas.js';
+import { avisoValido } from '../compartilhado/motor/avisos.js';
 import { LETRAS } from '../compartilhado/motor/avaliar.js';
 import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
-const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas'];
+const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas', 'avisos'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
 export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias',
@@ -86,7 +87,8 @@ const CONFERENCIAS = [
   ['resumo_respostas', resumo, 'Resumo', 'questão, habilidade, vezes, acertos e escolhas'],
   ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data'],
   ['desafios', desafio, 'Desafio', 'código D-, bimestre e até 3 tentativas com acertos, total e dia'],
-  ['abertas', aberta, 'Atividade aberta', 'atividade, texto de até 1.000 letras e data']
+  ['abertas', aberta, 'Atividade aberta', 'atividade, texto de até 1.000 letras e data'],
+  ['avisos', avisoValido, 'Aviso de erro', 'questão, motivo e data']
 ];
 
 export function valores2(s) {

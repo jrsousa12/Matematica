@@ -13,6 +13,7 @@ import { montarFaixa, quandoFoi } from './faixa-nuvem.js';
 import { janelaCodigo, janelaCodigos, janelaAluno, janelaConferir } from './turma-janela.js';
 import { pedirParaApagar, tomarRetomada } from './janela-apagar.js';
 import { htmlLembrete, htmlRecado, copiarAgora } from './lembrete-copia.js';
+import { montarAvisos } from './avisos-erro.js';
 
 const ESTADO = { ligado: ['Ligado', 'verde'], codigo: ['Código entregue', 'amarelo'], venceu: ['Código venceu', 'vermelho'], sem: ['Sem código', 'cinza'] };
 const VOLTAS = {
@@ -92,13 +93,15 @@ export async function renderizar(el, recado = '') {
   if (nuvemExiste() && !entrou()) {
     el.innerHTML = htmlEntrar();
     el.querySelector('#entrar-google').onclick = () => irParaGoogle();
+    await montarAvisos(el); // os avisos que vieram por arquivo aparecem mesmo sem entrar
     return;
   }
   const alunos = await lerTurma();
-  if (!alunos.length) { telaLista(el, alunos, redesenhar); return; }
+  if (!alunos.length) { telaLista(el, alunos, redesenhar); await montarAvisos(el); return; }
   const [conferir, lembrete] = await Promise.all([repo.respostasParaConferir(), htmlLembrete()]);
   el.innerHTML = htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete });
   await montarFaixa(el.querySelector('#faixa'), redesenhar);
+  await montarAvisos(el);
   const achar = (n) => alunos.find((a) => a.numero === Number(n));
   const tentar = async (acao) => { const erro = await acao(); if (!erro) await redesenhar(); return erro; };
   const avisar = (texto) => { el.querySelector('#aviso-turma').textContent = texto ?? ''; };

@@ -11,6 +11,7 @@ import { esc } from './comum.js';
 import { botaoPassos } from './passos.js';
 import { htmlImagem } from './imagem-ampliar.js';
 import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
+import { htmlBotaoAviso } from './aviso-erro.js';
 
 export const TECLAS = [
   ['7', '7'], ['8', '8'], ['9', '9'], ['apagar', 'Apagar'],
@@ -132,6 +133,7 @@ export function htmlFeedback(q, r, bruto, terminou, fala = '') {
       ${botaoPassos(q)}
       ${htmlFonte(q)}
       ${extras.join('')}
+      ${htmlBotaoAviso(q)}
     </div>
     <button class="botao" id="proxima">${terminou ? 'Ver resultado' : r.correta ? 'Próxima questão' : 'Entendi'}</button>
   </div>`;

@@ -22,6 +22,9 @@ async function carregar() {
 // Atividades abertas (F10.4), com a resposta esperada, que só existe aqui: [{ id, habilidade, titulo, enunciado, esperada, criterios, pronto }]
 export const carregarAbertas = () => lerJson('js/data/2027/abertas.json');
 
+// Só para mostrar o texto de uma questão de olimpíada avisada como errada.
+export const carregarOlimpiadas = () => lerJson('js/data/2027/olimpiadas.json');
+
 // { content_version, habilidades: [{ codigo, titulo, bimestre, ordem }], questoes: [...] }
 export function carregarConteudo() {
   promessa ??= carregar().catch((erro) => { promessa = null; throw erro; });
