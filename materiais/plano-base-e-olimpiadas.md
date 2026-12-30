@@ -90,9 +90,9 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 | A3 ✅ 30/12 (app 3.4.0, `teste`) | Telas no app e missão do dia | janeiro | Sonnet |
 | A4 ✅ 30/12 (app 3.5.0 e painel 1.23.0, `teste`) | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
 | B1 ✅ 30/12 (app 3.6.0 e painel 1.24.0, `teste`) | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
-| B2 | Prévia e tela "Olimpíadas"; pedido da OBMEP ao Gemini | março | Opus |
-| B3 | Questões e simulado da OBMEP | abril | Sonnet |
-| C1 | Pedido, questões e simulado da OLITEF | até julho | Sonnet |
+| B2 ✅ 30/12 (app 3.7.0, `teste`) | Prévia e tela "Olimpíadas" | março | Opus |
+| B3 ✅ 30/12 (app 3.7.0, `teste`) | Questões e simulado da OBMEP | abril | Sonnet |
+| C1 ✅ 30/12 (app 3.7.0, `teste`) | Questões e simulado da OLITEF | até julho | Sonnet |
 
 ## B1: 5 alternativas (prévia de 30/12/2026, aprovada: B, B, A)
 
@@ -110,5 +110,11 @@ Prévia: https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx (cópia em `materiais
 - **Letras no app e no painel:** `LETRAS`, de `js/motor/avaliar.js` (copiado para o painel).
 - **Professor:** no modelo de questão, linha `Prova: OBMEP` ou `Prova: OLITEF` e alternativas de `A)` a `E)`.
 - **Kahoot:** a questão de 5 é pulada, com aviso.
-- **Falta, na B2:** o pedido ao Gemini para questões de olimpíada (`ia/pedido.mjs` ainda pede 4) e não deixar as questões com `prova` entrarem nas missões, no simulado e nos desafios comuns. Hoje não há nenhuma no banco.
+- **Resolvido na B2:** as questões de olimpíada ficam em arquivo próprio, fora do banco comum. O pedido ao Gemini (`ia/pedido.mjs`) continua com 4 alternativas: as 80 questões foram escritas pelo Claude e o Gemini entra na revisão.
 - **Testes:** `node tests/e2e-cinco.mjs [--fotos]` (app) e a parte de 5 alternativas do `e2e-painel-questoes.mjs`.
+
+## B2, B3 e C1: feitas em 30/12/2026 (app 3.7.0, `teste`)
+
+- **Mudar uma questão:** editar `conteudo-2027/olimpiadas/obmep.json` ou `olitef.json`, rodar `node ferramentas/olimpiadas.mjs` (confere e refaz a ficha), `node ferramentas/publicar-conteudo.mjs` e subir as versões do app. Mudou a conta, mudar também `ferramentas/calculo/olimpiadas.mjs`.
+- **Composição de cada simulado:** 20 questões, 4 por tema. OLITEF: básica 5 fáceis, 3 médias e 2 difíceis; renda fixa 3, 3 e 2; renda variável 2 fáceis (regulamento de 2025; conferir quando sair o de 2027).
+- **Fica para depois, só se o professor pedir:** progresso das olimpíadas no painel; terceiro simulado com questões que não estão no treino.

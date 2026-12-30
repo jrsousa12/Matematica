@@ -5,7 +5,7 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
-const TELAS = ['home', 'mapa', 'praticar', 'praticar/relampago', 'praticar/simulado', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario',
+const TELAS = ['home', 'mapa', 'praticar', 'praticar/relampago', 'praticar/simulado', 'olimpiadas', 'olimpiadas/obmep', 'fazer-olimpiada/obmep/contagem', 'fazer-olimpiada/obmep/simulado/1', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario',
   'colinhas', 'tabelas', 'album', 'cartas', 'ranking', 'jogos', 'labs', ...['pizza', 'porcentagem', 'mercadinho', 'medidas', 'cartesiano', 'equacao', 'espaco', 'sorte', 'funcao', 'queme', 'sequencia', 'barras'].map((l) => `labs/${l}`), 'flashcards', 'extras', 'habilidade/9N1.5'];
 const FORA = '.barra-inferior *, .app-topo *, .story, .trilha-mascote, .no, .no__balao, .trilha-faixa--botao, .avatar-perfil, .nivel-perfil__brasao, .chave, .apar__cor, .flashcard'; // desenhos, amostras de cor e a trilha; no flashcard a linha está na face
 

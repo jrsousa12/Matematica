@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "olitef_q01",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A família de Rita recebe R$ 3.200,00 por mês. A tabela mostra tudo o que ela gasta. Quanto sobra no fim do mês?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Gastos do mês",
+    "cabecalho": [
+     "Gasto",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Aluguel",
+      "900"
+     ],
+     [
+      "Mercado",
+      "1.100"
+     ],
+     [
+      "Contas da casa",
+      "450"
+     ],
+     [
+      "Transporte",
+      "350"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 2.800,00",
+   "R$ 750,00",
+   "R$ 850,00",
+   "R$ 400,00",
+   "R$ 500,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o total dos gastos, e não o que sobra.",
+   "B": "Esqueceu de somar o transporte.",
+   "C": "Esqueceu de somar as contas da casa.",
+   "E": "Errou a soma dos gastos: eles dão R$ 2.800,00."
+  },
+  "explicacao_acerto": "Isso! O que sobra é a renda menos todos os gastos.",
+  "explicacao_erro": "Some todos os gastos e depois tire da renda.",
+  "resolucao": [
+   {
+    "texto": "Some os gastos da tabela.",
+    "conta": "900 + 1100 = 2000"
+   },
+   {
+    "texto": "Junte as contas da casa e o transporte.",
+    "conta": "2000 + 450 + 350 = 2800"
+   },
+   {
+    "texto": "Tire os gastos da renda. Sobram R$ 400,00.",
+    "conta": "3200 - 2800 = 400"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q02",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Despesa fixa é a que se repete todo mês com o mesmo valor. Qual destes gastos é uma despesa fixa?",
+  "alternativas": [
+   "O presente de aniversário de um amigo",
+   "A mensalidade do aluguel",
+   "O remédio para uma gripe",
+   "A ida ao cinema no feriado",
+   "A roupa comprada na liquidação"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Só acontece de vez em quando.",
+   "C": "É um gasto inesperado, que não se repete todo mês.",
+   "D": "É um gasto de lazer, que pode mudar ou não acontecer.",
+   "E": "É uma compra eventual."
+  },
+  "explicacao_acerto": "Isso! O aluguel vence todo mês com o mesmo valor.",
+  "explicacao_erro": "Pergunte: isso se repete todo mês com o mesmo valor?",
+  "resolucao": [
+   {
+    "texto": "Procure o gasto que acontece todo mês e que já se sabe quanto custa."
+   },
+   {
+    "texto": "O aluguel tem data e valor combinados: é despesa fixa. Os outros aparecem só de vez em quando."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q03",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Paulo recebe R$ 2.400,00 por mês e divide o dinheiro como mostra a tabela. O que não está na tabela ele guarda. Quanto ele guarda por mês?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Para onde vai a renda",
+    "cabecalho": [
+     "Destino",
+     "Parte da renda"
+    ],
+    "linhas": [
+     [
+      "Alimentação",
+      "30%"
+     ],
+     [
+      "Moradia",
+      "25%"
+     ],
+     [
+      "Transporte",
+      "15%"
+     ],
+     [
+      "Lazer",
+      "10%"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 20,00",
+   "R$ 240,00",
+   "R$ 1.920,00",
+   "R$ 720,00",
+   "R$ 480,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "É a porcentagem que ele guarda, 20%, e não o valor em reais.",
+   "B": "Calculou 10%, a parte do lazer.",
+   "C": "É o que ele gasta.",
+   "D": "Calculou 30%, a parte da alimentação."
+  },
+  "explicacao_acerto": "Isso! Ele gasta 80% e guarda 20%.",
+  "explicacao_erro": "Some as porcentagens da tabela e veja quanto falta para 100%.",
+  "resolucao": [
+   {
+    "texto": "Some as partes gastas, em %.",
+    "conta": "30 + 25 + 15 + 10 = 80"
+   },
+   {
+    "texto": "O que falta para 100% é o que ele guarda.",
+    "conta": "100 - 80 = 20"
+   },
+   {
+    "texto": "Calcule 20% de R$ 2.400,00: são R$ 480,00.",
+    "conta": "20/100 × 2400 = 480"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q04",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "João quer comprar uma bicicleta de R$ 1.080,00. Ele já tem R$ 180,00 e guarda R$ 150,00 por mês. Se cortar R$ 30,00 por mês de lanches e guardar também esse valor, quantos meses antes ele compra a bicicleta?",
+  "alternativas": [
+   "1 mês antes",
+   "5 meses antes",
+   "6 meses antes",
+   "2 meses antes",
+   "3 meses antes"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "É o tempo do novo plano, e não a diferença entre os dois.",
+   "C": "É o tempo do plano antigo, e não a diferença entre os dois.",
+   "D": "Esqueceu os R$ 180,00 que ele já tem.",
+   "E": "Contou só com o corte dos lanches. É preciso comparar os dois planos inteiros."
+  },
+  "explicacao_acerto": "Isso! O tempo cai de 6 para 5 meses.",
+  "explicacao_erro": "Calcule quanto falta e quantos meses cada plano leva.",
+  "resolucao": [
+   {
+    "texto": "Falta juntar o preço menos o que ele já tem.",
+    "conta": "1080 - 180 = 900"
+   },
+   {
+    "texto": "Guardando R$ 150,00 por mês, leva 6 meses.",
+    "conta": "900 ÷ 150 = 6"
+   },
+   {
+    "texto": "Guardando R$ 180,00 por mês, leva 5 meses.",
+    "conta": "900 ÷ 180 = 5"
+   },
+   {
+    "texto": "A diferença é de 1 mês.",
+    "conta": "6 - 5 = 1"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q05",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Marina recebeu R$ 120,00 de mesada. Gastou R$ 35,00 num livro, R$ 28,00 em lanches e R$ 22,00 em transporte. Quanto sobrou?",
+  "alternativas": [
+   "R$ 85,00",
+   "R$ 35,00",
+   "R$ 57,00",
+   "R$ 63,00",
+   "R$ 205,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "É o total gasto. A pergunta é quanto sobrou.",
+   "C": "Esqueceu de tirar o transporte.",
+   "D": "Esqueceu de tirar os lanches.",
+   "E": "Somou os gastos à mesada, em vez de tirar."
+  },
+  "explicacao_acerto": "Isso! Foram gastos R$ 85,00 dos R$ 120,00.",
+  "explicacao_erro": "Some os três gastos e tire da mesada.",
+  "resolucao": [
+   {
+    "texto": "Some os gastos.",
+    "conta": "35 + 28 + 22 = 85"
+   },
+   {
+    "texto": "Tire da mesada. Sobraram R$ 35,00.",
+    "conta": "120 - 85 = 35"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q06",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família quer organizar o orçamento pela primeira vez. O que ela deve fazer primeiro?",
+  "alternativas": [
+   "Pegar um empréstimo para ter folga",
+   "Cortar todo o lazer de uma vez",
+   "Anotar tudo o que entra e tudo o que sai no mês",
+   "Pagar só o mínimo do cartão",
+   "Esperar sobrar dinheiro para começar"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "O empréstimo cria uma dívida, com juros, antes de saber se é preciso.",
+   "B": "Sem anotar, não dá para saber onde está o excesso.",
+   "D": "O que não é pago vira dívida com juros.",
+   "E": "O orçamento serve justamente para descobrir por que não sobra."
+  },
+  "explicacao_acerto": "Isso! Só dá para decidir depois de ver para onde o dinheiro vai.",
+  "explicacao_erro": "Antes de cortar ou de investir, é preciso conhecer a situação.",
+  "resolucao": [
+   {
+    "texto": "Orçamento é a comparação entre o que entra e o que sai."
+   },
+   {
+    "texto": "Por isso o primeiro passo é anotar as duas coisas. As decisões vêm depois."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q07",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Sílvia recebe R$ 1.000,00 por mês. O gráfico mostra quanto ela gastou em cada mês. Quando sobrou, ela guardou; quando faltou, usou o que tinha guardado. Quanto ela tinha guardado no fim de abril?",
+  "figura": {
+   "molde": "grafico_colunas",
+   "dados": {
+    "titulo": "Gastos de Sílvia (R$)",
+    "categorias": [
+     "Jan",
+     "Fev",
+     "Mar",
+     "Abr"
+    ],
+    "series": [
+     {
+      "nome": "Gastos",
+      "valores": [
+       800,
+       950,
+       700,
+       1150
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "R$ 3.600,00",
+   "R$ 550,00",
+   "R$ 150,00",
+   "R$ 400,00",
+   "R$ 900,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o total gasto nos quatro meses.",
+   "B": "Somou o que sobrou e esqueceu o que faltou em abril.",
+   "C": "É só o que faltou em abril.",
+   "E": "É a média dos gastos por mês."
+  },
+  "explicacao_acerto": "Isso! Ela recebeu R$ 4.000,00 e gastou R$ 3.600,00.",
+  "explicacao_erro": "Compare tudo o que entrou com tudo o que saiu nos quatro meses.",
+  "resolucao": [
+   {
+    "texto": "Em quatro meses ela recebeu 4 vezes R$ 1.000,00.",
+    "conta": "4 × 1000 = 4000"
+   },
+   {
+    "texto": "Some os gastos do gráfico, de dois em dois meses.",
+    "conta": "1750 + 1850 = 3600"
+   },
+   {
+    "texto": "A diferença é o que ficou guardado: R$ 400,00.",
+    "conta": "4000 - 3600 = 400"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q08",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A renda de uma família era de R$ 3.000,00 e os gastos, de R$ 2.500,00. Um ano depois, a renda subiu 10% e os gastos subiram 20%. O que aconteceu com o valor que sobra por mês?",
+  "alternativas": [
+   "Caiu 10%",
+   "Caiu 40%",
+   "Subiu 10%",
+   "Caiu 20%",
+   "Não mudou"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Subtraiu as porcentagens, mas elas são de valores diferentes.",
+   "C": "Olhou só para a renda e esqueceu os gastos.",
+   "D": "Trocou R$ 200,00 por 20%. A sobra era de R$ 500,00.",
+   "E": "O aumento da renda foi de R$ 300,00 e o dos gastos, de R$ 500,00."
+  },
+  "explicacao_acerto": "Isso! A sobra foi de R$ 500,00 para R$ 300,00.",
+  "explicacao_erro": "Calcule em reais a sobra de antes e a de depois, e só então compare.",
+  "resolucao": [
+   {
+    "texto": "Antes, sobravam R$ 500,00.",
+    "conta": "3000 - 2500 = 500"
+   },
+   {
+    "texto": "Depois, a renda é R$ 3.300,00 e os gastos, R$ 3.000,00.",
+    "conta": "3300 - 3000 = 300"
+   },
+   {
+    "texto": "A sobra caiu R$ 200,00 de R$ 500,00, ou seja, 40%.",
+    "conta": "200/500 = 40/100"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q09",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A tabela mostra o mesmo suco em cinco embalagens. Em qual delas o litro sai mais barato?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Preço do suco",
+    "cabecalho": [
+     "Embalagem",
+     "Preço (R$)"
+    ],
+    "linhas": [
+     [
+      "300 mL",
+      "2,10"
+     ],
+     [
+      "500 mL",
+      "2,90"
+     ],
+     [
+      "1 litro",
+      "6,00"
+     ],
+     [
+      "1,5 litro",
+      "8,40"
+     ],
+     [
+      "2 litros",
+      "12,40"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "300 mL",
+   "500 mL",
+   "1 litro",
+   "2 litros",
+   "1,5 litro"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Tem o menor preço, mas o litro sai por R$ 7,00.",
+   "B": "O litro sai por R$ 5,80.",
+   "C": "O litro sai por R$ 6,00.",
+   "D": "É a maior embalagem, mas o litro sai por R$ 6,20."
+  },
+  "explicacao_acerto": "Isso! O litro sai por R$ 5,60.",
+  "explicacao_erro": "Calcule quanto custa 1 litro em cada embalagem. Nem sempre a maior é a mais barata.",
+  "resolucao": [
+   {
+    "texto": "Para comparar, ache o preço de 1 litro. Na de 500 mL, dobre o preço.",
+    "conta": "2 × 2,9 = 5,8"
+   },
+   {
+    "texto": "Na embalagem de 2 litros, divida por 2.",
+    "conta": "12,4 ÷ 2 = 6,2"
+   },
+   {
+    "texto": "Na de 1,5 litro o litro sai por R$ 5,60, o menor valor.",
+    "conta": "8,4 ÷ 1,5 = 5,6"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q10",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Necessidade é o que não dá para deixar de comprar. Desejo é o que gostaríamos de ter. Qual destas compras é uma necessidade?",
+  "alternativas": [
+   "Um tênis novo, da cor da moda",
+   "Um remédio receitado pelo médico",
+   "Um jogo que acabou de ser lançado",
+   "A troca de um celular que funciona bem",
+   "Um ingresso para um show"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "É um desejo, se a pessoa já tem calçado.",
+   "C": "É um desejo: dá para esperar ou ficar sem.",
+   "D": "O aparelho atual ainda atende.",
+   "E": "É lazer: importante, mas dá para planejar ou adiar."
+  },
+  "explicacao_acerto": "Isso! A saúde não pode esperar.",
+  "explicacao_erro": "Pergunte: o que acontece se eu não comprar isto agora?",
+  "resolucao": [
+   {
+    "texto": "Imagine deixar cada compra para depois."
+   },
+   {
+    "texto": "Só no caso do remédio adiar traz prejuízo à saúde. É a necessidade."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q11",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma loja faz a promoção “leve 4 e pague 3”. Quem leva 4 unidades recebe um desconto de quantos por cento sobre o preço normal?",
+  "alternativas": [
+   "33%",
+   "75%",
+   "20%",
+   "34%",
+   "25%"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Comparou 1 com as 3 pagas. O desconto é sobre as 4 levadas.",
+   "B": "É a parte que se paga, e não o desconto.",
+   "C": "Dividiu por 5. São 4 unidades.",
+   "D": "Juntou os números 3 e 4 da promoção."
+  },
+  "explicacao_acerto": "Isso! De cada 4 unidades, uma sai de graça.",
+  "explicacao_erro": "Compare o que não foi pago com o preço normal das 4 unidades.",
+  "resolucao": [
+   {
+    "texto": "O preço normal seria o de 4 unidades, e só 3 são pagas.",
+    "conta": "4 - 3 = 1"
+   },
+   {
+    "texto": "O desconto é de 1 em 4, ou seja, 25%.",
+    "conta": "1/4 = 25/100"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q12",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma televisão custa R$ 1.200,00 à vista ou 12 parcelas de R$ 125,00. Quem compra parcelado paga quantos por cento a mais do que quem paga à vista?",
+  "alternativas": [
+   "20%",
+   "30%",
+   "25%",
+   "12%",
+   "15%"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Comparou os R$ 300,00 com o total parcelado, e não com o preço à vista.",
+   "B": "Trocou R$ 300,00 a mais por 30%.",
+   "D": "Usou o número de parcelas como porcentagem.",
+   "E": "Usou o 15 de R$ 1.500,00 como porcentagem."
+  },
+  "explicacao_acerto": "Isso! São R$ 300,00 a mais sobre R$ 1.200,00.",
+  "explicacao_erro": "Ache o total das parcelas e compare a diferença com o preço à vista.",
+  "resolucao": [
+   {
+    "texto": "Some as 12 parcelas.",
+    "conta": "12 × 125 = 1500"
+   },
+   {
+    "texto": "Veja quanto é pago a mais.",
+    "conta": "1500 - 1200 = 300"
+   },
+   {
+    "texto": "Compare com o preço à vista: 25% a mais.",
+    "conta": "300/1200 = 25/100"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q13",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Caio comprou 3 cadernos de R$ 12,90 e 2 canetas de R$ 2,50. Pagou com uma nota de R$ 50,00. Quanto recebeu de troco?",
+  "alternativas": [
+   "R$ 11,30",
+   "R$ 8,80",
+   "R$ 43,70",
+   "R$ 6,30",
+   "R$ 7,30"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esqueceu de cobrar as canetas.",
+   "B": "Contou só uma caneta.",
+   "C": "É o total da compra, e não o troco.",
+   "E": "Errou o “vai um” na soma ou na subtração."
+  },
+  "explicacao_acerto": "Isso! A compra deu R$ 43,70.",
+  "explicacao_erro": "Ache o total da compra e depois tire dos R$ 50,00.",
+  "resolucao": [
+   {
+    "texto": "Calcule os cadernos.",
+    "conta": "3 × 12,9 = 38,7"
+   },
+   {
+    "texto": "Some as duas canetas, que custam R$ 5,00 juntas.",
+    "conta": "38,7 + 5 = 43,7"
+   },
+   {
+    "texto": "Tire do valor pago. O troco é R$ 6,30.",
+    "conta": "50 - 43,7 = 6,3"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q14",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Bruna viu um anúncio: “Só hoje! Últimas unidades!”. Ela não precisava do produto, mas ficou com vontade de comprar. Qual é a melhor atitude?",
+  "alternativas": [
+   "Comprar logo, para não perder a promoção",
+   "Comprar dois, já que está em promoção",
+   "Parcelar, porque a parcela é pequena",
+   "Pedir dinheiro emprestado para aproveitar",
+   "Esperar um dia e comparar preços antes de decidir"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "O “só hoje” serve para apressar e evitar que a pessoa pense.",
+   "B": "Desconto em algo de que não precisa continua sendo gasto.",
+   "C": "Parcela pequena também compromete os próximos meses.",
+   "D": "Criar uma dívida por impulso piora o problema."
+  },
+  "explicacao_acerto": "Isso! Com tempo, dá para saber se é preciso e se o preço é bom.",
+  "explicacao_erro": "Anúncios com pressa são feitos para que a gente não pense.",
+  "resolucao": [
+   {
+    "texto": "A frase “só hoje” cria pressa. É uma técnica de venda."
+   },
+   {
+    "texto": "Esperar e comparar mostra se a compra faz sentido e se o desconto é de verdade."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q15",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um tênis de R$ 160,00 está em promoção por R$ 112,00. De quantos por cento é o desconto?",
+  "alternativas": [
+   "48%",
+   "70%",
+   "30%",
+   "25%",
+   "12%"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "São R$ 48,00 de desconto, e não 48%.",
+   "B": "É a parte que se paga, e não o desconto.",
+   "D": "Seria um desconto de R$ 40,00. Aqui são R$ 48,00.",
+   "E": "Olhou só o final do preço novo."
+  },
+  "explicacao_acerto": "Isso! São R$ 48,00 de desconto em R$ 160,00.",
+  "explicacao_erro": "Ache o desconto em reais e compare com o preço antigo.",
+  "resolucao": [
+   {
+    "texto": "Calcule o desconto em reais.",
+    "conta": "160 - 112 = 48"
+   },
+   {
+    "texto": "Compare com o preço antigo: 30%.",
+    "conta": "48/160 = 30/100"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q16",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Todo mês uma família compra 3 pacotes de arroz e 5 de feijão. A tabela mostra o preço de cada pacote. De quantos por cento foi o aumento do gasto com essa compra?",
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "titulo": "Preço do pacote (R$)",
+    "cabecalho": [
+     "Produto",
+     "Antes",
+     "Agora"
+    ],
+    "linhas": [
+     [
+      "Arroz",
+      "20",
+      "22"
+     ],
+     [
+      "Feijão",
+      "8",
+      "10"
+     ]
+    ]
+   }
+  },
+  "alternativas": [
+   "17,5%",
+   "35%",
+   "4%",
+   "14%",
+   "16%"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Fez a média de 10% e 25%. O arroz e o feijão têm pesos diferentes no gasto.",
+   "B": "Somou 10% e 25%. Os aumentos são de valores diferentes.",
+   "C": "Somou o aumento de um pacote de cada, sem ver as quantidades.",
+   "D": "Dividiu o aumento pelo gasto novo, e não pelo antigo."
+  },
+  "explicacao_acerto": "Isso! O gasto foi de R$ 100,00 para R$ 116,00.",
+  "explicacao_erro": "Calcule o gasto total de antes e o de depois.",
+  "resolucao": [
+   {
+    "texto": "Antes, o gasto era de R$ 100,00.",
+    "conta": "3 × 20 + 5 × 8 = 100"
+   },
+   {
+    "texto": "Depois, passou a R$ 116,00.",
+    "conta": "3 × 22 + 5 × 10 = 116"
+   },
+   {
+    "texto": "Subiu R$ 16,00 em R$ 100,00: 16%.",
+    "conta": "16/100 = 0,16"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q17",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma camiseta de R$ 80,00 está com 15% de desconto. Quanto se paga por ela?",
+  "alternativas": [
+   "R$ 12,00",
+   "R$ 65,00",
+   "R$ 92,00",
+   "R$ 68,00",
+   "R$ 72,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o valor do desconto, e não o preço final.",
+   "B": "Tirou R$ 15,00, em vez de 15%.",
+   "C": "Somou o desconto, em vez de tirar.",
+   "E": "Tirou só 10%."
+  },
+  "explicacao_acerto": "Isso! O desconto é de R$ 12,00.",
+  "explicacao_erro": "Calcule 15% de R$ 80,00 e tire do preço.",
+  "resolucao": [
+   {
+    "texto": "Calcule 15% de 80.",
+    "conta": "15/100 × 80 = 12"
+   },
+   {
+    "texto": "Tire do preço. Paga-se R$ 68,00.",
+    "conta": "80 - 12 = 68"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q18",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "basica",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um celular custava R$ 500,00. O preço subiu 20% e, no mês seguinte, teve desconto de 20%. Quanto ele passou a custar?",
+  "alternativas": [
+   "R$ 500,00",
+   "R$ 520,00",
+   "R$ 480,00",
+   "R$ 600,00",
+   "R$ 400,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Achou que os 20% se anulam. O desconto é sobre o preço já aumentado.",
+   "B": "Somou R$ 20,00, em vez de trabalhar com 20%.",
+   "D": "Parou no aumento e esqueceu o desconto.",
+   "E": "Aplicou só o desconto sobre R$ 500,00."
+  },
+  "explicacao_acerto": "Isso! O desconto de 20% é sobre R$ 600,00.",
+  "explicacao_erro": "Faça uma conta de cada vez: o desconto é sobre o preço novo.",
+  "resolucao": [
+   {
+    "texto": "Aumente 20%.",
+    "conta": "500 + 100 = 600"
+   },
+   {
+    "texto": "Calcule 20% do preço novo.",
+    "conta": "20/100 × 600 = 120"
+   },
+   {
+    "texto": "Tire o desconto. Passou a custar R$ 480,00.",
+    "conta": "600 - 120 = 480"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q19",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma pessoa aplicou R$ 800,00 a juros simples de 2% ao mês. Quanto ela recebe só de juros depois de 5 meses?",
+  "alternativas": [
+   "R$ 16,00",
+   "R$ 880,00",
+   "R$ 10,00",
+   "R$ 83,26",
+   "R$ 80,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "São os juros de um mês só.",
+   "B": "É o valor aplicado mais os juros.",
+   "C": "Fez 2 × 5 e parou: isso são 10%, e não R$ 10,00.",
+   "D": "Usou juros compostos, em que os juros também rendem."
+  },
+  "explicacao_acerto": "Isso! São R$ 16,00 por mês, durante 5 meses.",
+  "explicacao_erro": "Nos juros simples, o valor dos juros é o mesmo todo mês.",
+  "resolucao": [
+   {
+    "texto": "Calcule 2% de R$ 800,00.",
+    "conta": "2/100 × 800 = 16"
+   },
+   {
+    "texto": "São 5 meses com o mesmo valor: R$ 80,00.",
+    "conta": "5 × 16 = 80"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q20",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um investimento de R$ 1.000,00 rende 10% ao ano a juros compostos, isto é, os juros de cada ano também rendem no ano seguinte. Qual é o valor total depois de 3 anos?",
+  "alternativas": [
+   "R$ 1.300,00",
+   "R$ 1.030,00",
+   "R$ 1.331,00",
+   "R$ 1.210,00",
+   "R$ 1.100,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Usou juros simples: R$ 100,00 por ano.",
+   "B": "Rendeu só R$ 10,00 por ano.",
+   "D": "Parou no segundo ano.",
+   "E": "Parou no primeiro ano."
+  },
+  "explicacao_acerto": "Isso! A cada ano, os 10% são sobre um valor maior.",
+  "explicacao_erro": "Calcule um ano de cada vez, sempre sobre o valor que já rendeu.",
+  "resolucao": [
+   {
+    "texto": "No fim do 1º ano, somam-se 10% de 1.000.",
+    "conta": "1000 + 100 = 1100"
+   },
+   {
+    "texto": "No 2º ano, 10% de 1.100.",
+    "conta": "1100 + 110 = 1210"
+   },
+   {
+    "texto": "No 3º ano, 10% de 1.210. O total é R$ 1.331,00.",
+    "conta": "1210 + 121 = 1331"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q21",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A conta de uma pizzaria deu R$ 90,00, mais 10% de serviço. Três amigos dividiram o total igualmente. Quanto cada um pagou?",
+  "alternativas": [
+   "R$ 30,00",
+   "R$ 33,00",
+   "R$ 99,00",
+   "R$ 36,00",
+   "R$ 3,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Esqueceu os 10% de serviço.",
+   "C": "É o total da conta. Falta dividir por 3.",
+   "D": "Somou 20% de serviço.",
+   "E": "É só a parte de cada um no serviço."
+  },
+  "explicacao_acerto": "Isso! O total foi R$ 99,00.",
+  "explicacao_erro": "Some primeiro o serviço e depois divida por 3.",
+  "resolucao": [
+   {
+    "texto": "Calcule o serviço: 10% de 90 são 9.",
+    "conta": "90 + 9 = 99"
+   },
+   {
+    "texto": "Divida entre os três: R$ 33,00 para cada um.",
+    "conta": "99 ÷ 3 = 33"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q22",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "basica",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A fatura do cartão de Léo veio R$ 400,00. Ele pagou só R$ 150,00. Sobre o que ficou devendo, são cobrados juros de 12% ao mês. Quanto ele deve depois de um mês?",
+  "alternativas": [
+   "R$ 448,00",
+   "R$ 298,00",
+   "R$ 262,00",
+   "R$ 250,00",
+   "R$ 280,00"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Esqueceu o pagamento de R$ 150,00.",
+   "B": "Calculou os juros sobre a fatura inteira.",
+   "C": "Somou R$ 12,00, em vez de 12%.",
+   "D": "Esqueceu os juros."
+  },
+  "explicacao_acerto": "Isso! Os juros são sobre os R$ 250,00 que faltaram.",
+  "explicacao_erro": "Primeiro veja quanto ficou sem pagar. Os juros são só sobre isso.",
+  "resolucao": [
+   {
+    "texto": "Ache o que ficou devendo.",
+    "conta": "400 - 150 = 250"
+   },
+   {
+    "texto": "Calcule 12% desse valor.",
+    "conta": "12/100 × 250 = 30"
+   },
+   {
+    "texto": "Some os juros. Ele deve R$ 280,00.",
+    "conta": "250 + 30 = 280"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q23",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma aplicação de R$ 2.500,00 rendeu 8% em um ano. Sobre o rendimento, foi descontado imposto de 15%. Com quanto a pessoa ficou no total?",
+  "alternativas": [
+   "R$ 2.700,00",
+   "R$ 2.295,00",
+   "R$ 2.685,00",
+   "R$ 2.670,00",
+   "R$ 170,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Esqueceu o imposto.",
+   "B": "Cobrou o imposto sobre o total. Ele é só sobre o rendimento.",
+   "C": "Descontou R$ 15,00, em vez de 15%.",
+   "E": "É só o rendimento depois do imposto."
+  },
+  "explicacao_acerto": "Isso! O imposto é só sobre o que rendeu.",
+  "explicacao_erro": "O imposto não incide sobre o dinheiro aplicado, só sobre o rendimento.",
+  "resolucao": [
+   {
+    "texto": "Calcule o rendimento: 8% de R$ 2.500,00.",
+    "conta": "8/100 × 2500 = 200"
+   },
+   {
+    "texto": "Calcule o imposto: 15% do rendimento.",
+    "conta": "15/100 × 200 = 30"
+   },
+   {
+    "texto": "Some ao valor aplicado o que sobrou. São R$ 2.670,00.",
+    "conta": "2500 + 200 - 30 = 2670"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q24",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Com R$ 1.000,00, Nina podia comprar 100 caixas de leite de R$ 10,00. Ela aplicou esse dinheiro e, um ano depois, tinha R$ 1.210,00. Nesse ano, a caixa subiu para R$ 11,00. Em quantos por cento aumentou o número de caixas que ela pode comprar?",
+  "alternativas": [
+   "10%",
+   "11%",
+   "21%",
+   "31%",
+   "2,1%"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Subtraiu 21% − 10%. As porcentagens são de valores diferentes.",
+   "C": "É o rendimento, sem levar em conta o aumento do leite.",
+   "D": "Somou o rendimento e o aumento do leite.",
+   "E": "Dividiu 21 por 10. É preciso comparar quantas caixas dá para comprar."
+  },
+  "explicacao_acerto": "Isso! Ela passou a comprar 110 caixas.",
+  "explicacao_erro": "Conte quantas caixas dá para comprar antes e depois.",
+  "resolucao": [
+   {
+    "texto": "Depois de um ano, cada caixa custa R$ 11,00.",
+    "conta": "1210 ÷ 11 = 110"
+   },
+   {
+    "texto": "Antes eram 100 caixas. São 10 a mais.",
+    "conta": "110 - 100 = 10"
+   },
+   {
+    "texto": "São 10 em 100, isto é, 10%. É o ganho de verdade, descontada a alta do preço.",
+    "conta": "10/100 = 0,1"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q25",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Para que serve, principalmente, uma reserva de emergência?",
+  "alternativas": [
+   "Trocar de celular todo ano",
+   "Pagar um imprevisto, como um conserto urgente",
+   "Aproveitar promoções",
+   "Apostar para tentar ganhar mais",
+   "Emprestar para os amigos"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "É uma compra que dá para planejar, e não uma emergência.",
+   "C": "Promoção não é imprevisto: a reserva acabaria sem necessidade.",
+   "D": "Aposta pode fazer perder tudo. A reserva precisa estar segura.",
+   "E": "O dinheiro pode não voltar quando a emergência aparecer."
+  },
+  "explicacao_acerto": "Isso! Ela evita que um susto vire dívida.",
+  "explicacao_erro": "Emergência é o que não dá para prever nem adiar.",
+  "resolucao": [
+   {
+    "texto": "Reserva de emergência é dinheiro guardado para o que não dá para prever."
+   },
+   {
+    "texto": "Um conserto urgente é um imprevisto. As outras opções são escolhas que podem esperar."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q26",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Davi quer comprar um violão de R$ 540,00 e consegue guardar R$ 45,00 por mês. Em quantos meses ele junta o dinheiro?",
+  "alternativas": [
+   "10 meses",
+   "11 meses",
+   "13 meses",
+   "12 meses",
+   "9 meses"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Em 10 meses ele junta R$ 450,00.",
+   "B": "Em 11 meses ele junta R$ 495,00.",
+   "C": "Em 13 meses já passou do preço.",
+   "E": "Em 9 meses ele junta R$ 405,00."
+  },
+  "explicacao_acerto": "Isso! Em 12 meses ele junta R$ 540,00.",
+  "explicacao_erro": "Veja quantas vezes R$ 45,00 cabem em R$ 540,00.",
+  "resolucao": [
+   {
+    "texto": "Divida o preço pelo que ele guarda por mês. São 12 meses.",
+    "conta": "540 ÷ 45 = 12"
+   },
+   {
+    "texto": "Confira multiplicando.",
+    "conta": "12 × 45 = 540"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q27",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "O gráfico mostra o valor de um investimento no fim de cada mês, sem novos depósitos. De janeiro a maio, de quantos por cento foi o rendimento?",
+  "figura": {
+   "molde": "grafico_linhas",
+   "dados": {
+    "titulo": "Valor do investimento (R$)",
+    "rotulos": [
+     "Jan",
+     "Fev",
+     "Mar",
+     "Abr",
+     "Mai"
+    ],
+    "series": [
+     {
+      "valores": [
+       500,
+       520,
+       545,
+       560,
+       590
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "18%",
+   "90%",
+   "15%",
+   "30%",
+   "9%"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "O valor subiu R$ 90,00, e não 90%.",
+   "C": "Comparou o aumento com o valor de maio, e não com o de janeiro.",
+   "D": "Olhou só para o aumento de abril para maio, em reais.",
+   "E": "Dividiu R$ 90,00 por 1.000. O valor inicial é R$ 500,00."
+  },
+  "explicacao_acerto": "Isso! São R$ 90,00 sobre R$ 500,00.",
+  "explicacao_erro": "Compare o aumento com o valor do começo.",
+  "resolucao": [
+   {
+    "texto": "Veja quanto aumentou de janeiro a maio.",
+    "conta": "590 - 500 = 90"
+   },
+   {
+    "texto": "Compare com o valor de janeiro: 18%.",
+    "conta": "90/500 = 18/100"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q28",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma pessoa decidiu comprar ações, que podem subir ou cair. Qual atitude reduz o risco de ela perder muito de uma vez?",
+  "alternativas": [
+   "Pôr tudo na empresa que mais subiu no mês passado",
+   "Pôr tudo na empresa de que ela mais gosta",
+   "Usar o dinheiro da conta de luz",
+   "Dividir o dinheiro entre empresas de setores diferentes",
+   "Pegar um empréstimo para comprar mais"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Ter subido antes não garante que vai subir de novo.",
+   "B": "Se essa empresa for mal, todo o dinheiro cai junto.",
+   "C": "Dinheiro com data para ser usado não pode correr risco.",
+   "E": "Se as ações caírem, sobra a dívida com juros."
+  },
+  "explicacao_acerto": "Isso! Isso se chama diversificar.",
+  "explicacao_erro": "Se uma empresa for mal, as outras podem compensar.",
+  "resolucao": [
+   {
+    "texto": "Com tudo numa empresa só, uma queda atinge todo o dinheiro."
+   },
+   {
+    "texto": "Dividindo entre setores diferentes, uma queda atinge só uma parte. Isso é diversificar."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q29",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Dizem que um investimento tem “liquidez diária”. O que isso quer dizer?",
+  "alternativas": [
+   "O dinheiro rende só um dia por mês",
+   "O investimento não tem nenhum risco",
+   "O dinheiro pode ser retirado em qualquer dia útil",
+   "É preciso depositar todos os dias",
+   "O dinheiro fica preso até o vencimento"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Liquidez não fala de rendimento, e sim de poder retirar.",
+   "B": "Liquidez e risco são coisas diferentes.",
+   "D": "Liquidez é sobre retirar, e não sobre depositar.",
+   "E": "É o contrário de ter liquidez."
+  },
+  "explicacao_acerto": "Isso! Liquidez é a facilidade de transformar o investimento em dinheiro.",
+  "explicacao_erro": "Liquidez responde a uma pergunta: quando posso usar esse dinheiro?",
+  "resolucao": [
+   {
+    "texto": "Liquidez é a facilidade de transformar um investimento em dinheiro na mão."
+   },
+   {
+    "texto": "Se é diária, dá para retirar em qualquer dia útil. Por isso serve para a reserva de emergência."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q30",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Helena recebe R$ 1.500,00 por mês e guarda 10% todo mês. Quanto ela junta em 6 meses, sem contar rendimento?",
+  "alternativas": [
+   "R$ 900,00",
+   "R$ 150,00",
+   "R$ 600,00",
+   "R$ 90,00",
+   "R$ 9.000,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "É o que ela guarda em um mês só.",
+   "C": "Contou 4 meses, em vez de 6.",
+   "D": "Calculou 1% por mês, em vez de 10%.",
+   "E": "É tudo o que ela recebe em 6 meses."
+  },
+  "explicacao_acerto": "Isso! São R$ 150,00 por mês.",
+  "explicacao_erro": "Calcule 10% da renda e multiplique pelos meses.",
+  "resolucao": [
+   {
+    "texto": "Calcule 10% de R$ 1.500,00.",
+    "conta": "10/100 × 1500 = 150"
+   },
+   {
+    "texto": "Multiplique pelos 6 meses. Ela junta R$ 900,00.",
+    "conta": "6 × 150 = 900"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q31",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Ana guarda R$ 100,00 por mês durante os 12 meses do ano. Bruno começa só em junho e guarda R$ 150,00 por mês até dezembro. No fim do ano, quem juntou mais, sem contar rendimento?",
+  "alternativas": [
+   "Bruno, com R$ 600,00 a mais",
+   "Bruno, com R$ 50,00 a mais",
+   "Ana, com R$ 300,00 a mais",
+   "Os dois juntaram o mesmo",
+   "Ana, com R$ 150,00 a mais"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Contou 12 meses para Bruno. De junho a dezembro são 7.",
+   "B": "Comparou só um mês de cada um.",
+   "C": "Contou 6 meses para Bruno. De junho a dezembro são 7.",
+   "D": "Bruno precisaria de 8 meses para alcançar Ana."
+  },
+  "explicacao_acerto": "Isso! Começar antes compensou guardar menos.",
+  "explicacao_erro": "Conte os meses de junho a dezembro, incluindo os dois.",
+  "resolucao": [
+   {
+    "texto": "Ana guarda durante 12 meses.",
+    "conta": "12 × 100 = 1200"
+   },
+   {
+    "texto": "De junho a dezembro são 7 meses.",
+    "conta": "7 × 150 = 1050"
+   },
+   {
+    "texto": "Compare: Ana tem R$ 150,00 a mais.",
+    "conta": "1200 - 1050 = 150"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q32",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "variavel",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O que uma pessoa passa a ter quando compra uma ação de uma empresa?",
+  "alternativas": [
+   "Um empréstimo que ela precisa pagar à empresa",
+   "A garantia de receber lucro todo mês",
+   "Uma pequena parte dessa empresa",
+   "O direito de levar os produtos de graça",
+   "Um título da dívida do governo"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Quem compra uma ação não fica devendo nada à empresa.",
+   "B": "A empresa pode ter lucro ou prejuízo. Não há garantia.",
+   "D": "Ser sócio não dá produto de graça.",
+   "E": "Isso é um título público, como os do Tesouro Direto."
+  },
+  "explicacao_acerto": "Isso! Quem tem ação é sócio e participa dos ganhos e das perdas.",
+  "explicacao_erro": "Ação é um pedacinho da empresa.",
+  "resolucao": [
+   {
+    "texto": "A empresa é dividida em muitas partes iguais, chamadas ações."
+   },
+   {
+    "texto": "Quem compra uma ação vira sócio: pode ganhar se a empresa for bem e perder se ela for mal."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q33",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quem compra um título no Tesouro Direto está fazendo o quê?",
+  "alternativas": [
+   "Emprestando dinheiro ao governo federal",
+   "Virando sócio de um banco",
+   "Pagando um imposto",
+   "Fazendo uma aposta",
+   "Pedindo um empréstimo ao governo"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Sócio é quem compra ações. O título é um empréstimo.",
+   "C": "O dinheiro volta para a pessoa, com juros.",
+   "D": "O título tem regras de rendimento conhecidas na compra.",
+   "E": "É o contrário: quem empresta é a pessoa."
+  },
+  "explicacao_acerto": "Isso! O governo devolve depois, com juros.",
+  "explicacao_erro": "Pense em quem entrega o dinheiro agora e quem devolve depois.",
+  "resolucao": [
+   {
+    "texto": "A pessoa entrega o dinheiro ao governo federal, que o usa agora."
+   },
+   {
+    "texto": "Depois o governo devolve com juros. Isso é um empréstimo, feito pela pessoa."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q34",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Carla quer guardar dinheiro por muitos anos e ter certeza de que ele vai render mais do que o aumento dos preços, se ela esperar até o vencimento. Qual opção combina com esse objetivo?",
+  "alternativas": [
+   "Um título prefixado, que paga sempre a mesma taxa",
+   "Um título que paga a inflação mais uma taxa fixa",
+   "Deixar o dinheiro em casa",
+   "Deixar numa conta que não rende",
+   "Ações de uma única empresa"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Se os preços subirem mais que a taxa combinada, ela perde poder de compra.",
+   "C": "Sem render, o dinheiro compra cada vez menos.",
+   "D": "É como em casa: os preços sobem e o dinheiro não.",
+   "E": "Podem render mais ou menos que a inflação. Não há certeza."
+  },
+  "explicacao_acerto": "Isso! É o caso do Tesouro IPCA+.",
+  "explicacao_erro": "Procure a opção em que o rendimento acompanha a inflação.",
+  "resolucao": [
+   {
+    "texto": "Inflação é o aumento geral dos preços. No Brasil, ela é medida pelo IPCA."
+   },
+   {
+    "texto": "Um título que paga o IPCA mais uma taxa acompanha os preços e ainda rende a taxa. É o Tesouro IPCA+."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q35",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um título comprado por R$ 1.000,00 paga R$ 1.254,40 depois de 2 anos. A taxa é a mesma nos dois anos, com juros compostos. Qual é a taxa de cada ano?",
+  "alternativas": [
+   "12%",
+   "12,72%",
+   "25,44%",
+   "6%",
+   "24%"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Dividiu 25,44% por 2. No segundo ano, os juros do primeiro também rendem.",
+   "C": "É o rendimento dos dois anos juntos.",
+   "D": "Assim o título pagaria só R$ 1.123,60.",
+   "E": "É o dobro da taxa de um ano."
+  },
+  "explicacao_acerto": "Isso! Dois aumentos seguidos de 12% levam a R$ 1.254,40.",
+  "explicacao_erro": "Teste as alternativas: aplique a taxa duas vezes seguidas.",
+  "resolucao": [
+   {
+    "texto": "Teste 12%. No 1º ano rende 12% de 1.000.",
+    "conta": "1000 + 120 = 1120"
+   },
+   {
+    "texto": "No 2º ano, rende 12% de 1.120.",
+    "conta": "12/100 × 1120 = 134,4"
+   },
+   {
+    "texto": "O total confere com o valor pago. A taxa é 12%.",
+    "conta": "1120 + 134,4 = 1254,4"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q36",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "variavel",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um vídeo na internet diz: “Compre esta ação, ela vai subir com certeza!”. O que é certo pensar sobre isso?",
+  "alternativas": [
+   "Se tem muitas curtidas, é verdade",
+   "É seguro, porque ação sempre sobe com o tempo",
+   "Ninguém pode garantir: ação pode subir ou cair",
+   "Vale pegar dinheiro emprestado para aproveitar",
+   "É seguro, se a pessoa do vídeo for famosa"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Curtidas não mudam o resultado de uma empresa.",
+   "B": "Há empresas que caem e até fecham.",
+   "D": "Se a ação cair, sobra a dívida.",
+   "E": "Fama não garante resultado, e ela pode estar sendo paga."
+  },
+  "explicacao_acerto": "Isso! Promessa de ganho certo é sinal de alerta.",
+  "explicacao_erro": "Em renda variável, o ganho não é conhecido antes.",
+  "resolucao": [
+   {
+    "texto": "Ações são renda variável: o preço depende da empresa e do mercado."
+   },
+   {
+    "texto": "Como ninguém sabe o futuro, promessa de ganho certo é sinal de engano ou de golpe."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q37",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Chega uma mensagem que parece ser do seu banco: “Sua conta será bloqueada! Responda com a sua senha”. O que fazer?",
+  "alternativas": [
+   "Não responder e procurar o banco pelo aplicativo ou telefone oficial",
+   "Responder rápido, para não perder a conta",
+   "Mandar só metade da senha",
+   "Clicar no link para ver se é verdade",
+   "Repassar a mensagem para os amigos"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "A pressa é a arma do golpista.",
+   "C": "O banco nunca pede senha, nem uma parte dela.",
+   "D": "O link pode levar a uma página falsa.",
+   "E": "Isso espalha o golpe."
+  },
+  "explicacao_acerto": "Isso! Banco não pede senha por mensagem.",
+  "explicacao_erro": "Ameaça, pressa e pedido de senha são sinais de golpe.",
+  "resolucao": [
+   {
+    "texto": "A mensagem tem três sinais de golpe: ameaça, pressa e pedido de senha."
+   },
+   {
+    "texto": "O certo é não responder e falar com o banco pelo caminho oficial, que você mesmo procura."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q38",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família quer guardar a reserva de emergência no Tesouro Direto. O dinheiro pode ser necessário a qualquer momento. Qual título combina mais com isso?",
+  "alternativas": [
+   "Tesouro Prefixado com vencimento em 10 anos",
+   "Tesouro Selic, cujo valor quase não oscila antes do vencimento",
+   "Tesouro IPCA+ com vencimento em 20 anos",
+   "O título com a maior taxa, seja qual for o prazo",
+   "Qualquer um, porque todos têm o mesmo risco"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Vendido antes do prazo, pode valer menos do que custou.",
+   "C": "Vendido antes do prazo, pode valer bem menos do que custou.",
+   "D": "Taxa maior costuma vir com prazo longo e preço que oscila mais.",
+   "E": "Antes do vencimento, o preço de uns oscila muito mais que o de outros."
+  },
+  "explicacao_acerto": "Isso! Dá para retirar quando precisar, quase sem risco de perder.",
+  "explicacao_erro": "Na reserva, o mais importante é poder retirar sem perder, e não a maior taxa.",
+  "resolucao": [
+   {
+    "texto": "A emergência não tem data. O título pode ter de ser vendido antes do vencimento."
+   },
+   {
+    "texto": "Antes do vencimento, títulos prefixados e de inflação oscilam. O Tesouro Selic quase não oscila."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q39",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "fixa",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Num golpe de pirâmide, 5 pessoas entram no 1º mês. A cada mês, cada pessoa que acabou de entrar precisa trazer outras 5. Se todos os que entram moram numa cidade de 10.000 habitantes, em que mês começa a faltar gente?",
+  "alternativas": [
+   "No 6º mês",
+   "No 4º mês",
+   "No 5º mês",
+   "No 7º mês",
+   "Nunca, se todos se esforçarem"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Até aí entraram só 780 pessoas.",
+   "C": "Até aí entraram 3.905 pessoas: ainda há gente na cidade.",
+   "D": "A falta começa antes, no 6º mês.",
+   "E": "O número de pessoas cresce rápido demais: sempre acaba faltando gente."
+  },
+  "explicacao_acerto": "Isso! Por isso toda pirâmide quebra, e quem entra por último perde.",
+  "explicacao_erro": "O número de novas pessoas é multiplicado por 5 a cada mês. Some mês a mês.",
+  "resolucao": [
+   {
+    "texto": "Os que entram em cada mês são 5, 25, 125, 625 e 3.125.",
+    "conta": "5 × 625 = 3125"
+   },
+   {
+    "texto": "Some tudo até o 5º mês. Ainda cabe na cidade.",
+    "conta": "5 + 25 + 125 + 625 = 780"
+   },
+   {
+    "texto": "Com mais 3.125, são 3.905 pessoas. Restam 6.095 na cidade.",
+    "conta": "10000 - 3905 = 6095"
+   },
+   {
+    "texto": "No 6º mês seriam precisas 15.625 pessoas. Falta gente.",
+    "conta": "5 × 3125 = 15625"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q40",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "variavel",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Rui comprou 10 ações por R$ 20,00 cada uma. O preço caiu e ele vendeu todas por R$ 17,00 cada. Qual foi o prejuízo dele?",
+  "alternativas": [
+   "R$ 3,00",
+   "R$ 170,00",
+   "R$ 200,00",
+   "R$ 30,00",
+   "R$ 370,00"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o prejuízo em uma ação só. Eram 10.",
+   "B": "É o que ele recebeu na venda.",
+   "C": "É o que ele gastou na compra.",
+   "E": "Somou a compra e a venda. O prejuízo é a diferença."
+  },
+  "explicacao_acerto": "Isso! Ele pagou R$ 200,00 e recebeu R$ 170,00.",
+  "explicacao_erro": "Compare tudo o que ele pagou com tudo o que recebeu.",
+  "resolucao": [
+   {
+    "texto": "Calcule o que ele pagou.",
+    "conta": "10 × 20 = 200"
+   },
+   {
+    "texto": "Calcule o que ele recebeu.",
+    "conta": "10 × 17 = 170"
+   },
+   {
+    "texto": "O prejuízo é a diferença: R$ 30,00.",
+    "conta": "200 - 170 = 30"
+   }
+  ]
+ }
+]

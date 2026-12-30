@@ -6,13 +6,14 @@
 // o conferir-versoes.mjs acusa FALHA se a cópia do app estiver velha). Nada em conteudo-2027/ é alterado.
 // Saída: indice.json (versão, habilidades e resumo dos bimestres) e bimestre-1.json a bimestre-4.json
 // ({ bimestre, questoes, licoes }), um item por linha para a diferença no git ficar legível; e abertas.json (atividades abertas,
-// F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar.
+// F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar. olimpiadas.json (OBMEP e OLITEF) só vai ao app.
 import { writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { lerConteudo, RAIZ, PASTA } from './conteudo/leitor.mjs';
 import { lerImagens, listaDoBimestre, gravarImagens, DESTINO_IMAGENS, DESTINO_IMAGENS_PAINEL } from './conteudo/publicar-imagens.mjs';
 import { lerAbertas, paraOApp, paraOPainel, problemasDasAbertas } from './conteudo/regras-abertas.mjs';
+import { lerOlimpiadas, problemasDasOlimpiadas } from './conteudo/regras-olimpiadas.mjs';
 import { gerarCopiaMotores, PASTA_COMPARTILHADA } from './conteudo/copia-painel.mjs';
 
 export const DESTINO = join(RAIZ, 'app-matematica-9ano', 'js', 'data', '2027');
@@ -58,8 +59,10 @@ export function gerarPublicacao(pasta) {
     `"bimestres": ${lista(indice.bimestres)},\n"habilidades": ${lista(indice.habilidades)}\n}\n`;
   const abertas = lerAbertas(pasta ?? PASTA);
   arquivos['abertas.json'] = `${lista(abertas.map(paraOApp))}\n`;
+  const olimpiadas = lerOlimpiadas(pasta ?? PASTA); // B3 e C1: arquivo à parte, só no app (não entra em missão nem em simulado comum)
   const painel = { ...arquivos, 'abertas.json': `${lista(abertas.map(paraOPainel))}\n` };
-  return { erros: [...c.erros, ...errosImagem, ...problemasDasAbertas(abertas, bimestreDe)], arquivos, painel, imagens };
+  arquivos['olimpiadas.json'] = `${lista(olimpiadas)}\n`;
+  return { erros: [...c.erros, ...errosImagem, ...problemasDasAbertas(abertas, bimestreDe), ...problemasDasOlimpiadas(olimpiadas)], arquivos, painel, imagens };
 }
 
 if (process.argv[1]?.endsWith('publicar-conteudo.mjs')) {

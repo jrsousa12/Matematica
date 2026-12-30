@@ -41,7 +41,7 @@ for (const esquema of ['light', 'dark']) {
   // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
   await P.abrir('#/praticar');
   const ordem = await page.$$eval('#t-praticar a', (as) => as.map((a) => a.getAttribute('href')));
-  ok(ordem.join() === '#/caderno,#/contas,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/labs', `${esquema}: Praticar na ordem combinada`);
+  ok(ordem.join() === '#/caderno,#/contas,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/olimpiadas,#/labs', `${esquema}: Praticar na ordem combinada`);
 
   // Estrelas que piscam no céu (só a opacidade anima)
   ok(await animacao(page, '::before') === 'estrelas-piscam' && await animacao(page, '::after') === 'estrelas-piscam',

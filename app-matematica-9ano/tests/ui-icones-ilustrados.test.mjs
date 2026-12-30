@@ -12,17 +12,17 @@ import { VISUAIS } from '../js/ui/visual.js';
 const ler = (arquivo) => readFileSync(new URL(`../js/${arquivo}`, import.meta.url), 'utf8');
 const semCorFixa = (svg, nome) => assert.doesNotMatch(svg, /#[0-9a-f]{3,8}\b|undefined|NaN/i, `${nome}: só cores dos tokens`);
 
-test('19 desenhos, todos diferentes, sem cor fixa', () => {
-  assert.equal(NOMES_ILUSTRADOS.length, 19);
+test('22 desenhos, todos diferentes, sem cor fixa', () => {
+  assert.equal(NOMES_ILUSTRADOS.length, 22);
   const desenhos = NOMES_ILUSTRADOS.map((n) => iconeIlustrado(n));
-  assert.equal(new Set(desenhos).size, 19);
+  assert.equal(new Set(desenhos).size, 22);
   desenhos.forEach((d, i) => semCorFixa(d, NOMES_ILUSTRADOS[i]));
   assert.equal(iconeIlustrado('nome-que-nao-existe'), iconeIlustrado('extras'), 'nome errado mostra a mochila, não um buraco');
 });
 
 test('Praticar, Estudar e Perfil só pedem ícones que existem', () => {
   const pedidos = ['praticar', 'estudar', 'perfil'].flatMap((t) => [...ler(`ui/${t}.js`).matchAll(/bloco\(\{[^}]*icone: '(\w+)'/g)].map((m) => m[1]));
-  assert.equal(pedidos.length, 13);
+  assert.equal(pedidos.length, 14);
   pedidos.forEach((n) => assert.ok(NOMES_ILUSTRADOS.includes(n), n));
   assert.match(bloco({ href: '#/x', icone: 'lab', titulo: 'T' }), /bloco-aba__icone"><svg class="ilustra/);
 });

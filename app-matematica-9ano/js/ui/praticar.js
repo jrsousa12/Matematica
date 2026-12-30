@@ -1,5 +1,5 @@
 // Aba Praticar (repaginação P2): no topo "Revise seus erros (N)"; abaixo Contas do dia, Treino relâmpago, Jogos, Flashcards,
-// Simulado e Laboratórios. Relâmpago e Simulado abrem as telas #/praticar/relampago e #/praticar/simulado (P2b).
+// Simulado, Olimpíadas e Laboratórios. Relâmpago e Simulado abrem as telas #/praticar/relampago e #/praticar/simulado (P2b).
 import { listarRevisao } from '../db/hab-repo.js';
 import { bloco, dupla } from './blocos-aba.js';
 import * as relampago from './praticar-relampago.js';
@@ -21,6 +21,7 @@ export async function render(container, params = [], { navegar }) {
     ${dupla(bloco({ href: '#/jogos', icone: 'jogo', titulo: 'Jogos', texto: 'Partidas rápidas que valem moedas' }),
     bloco({ href: '#/flashcards', icone: 'cartoes', titulo: 'Flashcards', texto: 'Cartões de virar' }))}
     ${bloco({ href: '#/praticar/simulado', icone: 'alvo', titulo: 'Simulado', texto: 'Mini da semana ou com código', id: 'bloco-simulado', extra: aviso })}
+    ${bloco({ href: '#/olimpiadas', icone: 'olimpiada', titulo: 'Olimpíadas', texto: 'Treino para a OBMEP e a OLITEF', id: 'bloco-olimpiadas' })}
     ${bloco({ href: '#/labs', icone: 'lab', titulo: 'Laboratórios', texto: 'Experimentos para mexer nos números' })}
   </div>`;
 }

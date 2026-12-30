@@ -13,6 +13,7 @@ export function destinoDoVoltar(nome, params = []) {
   // Praticar e Estudar só têm volta nas telas de dentro (#/praticar/relampago, #/estudar/licoes)
   if (nome === 'praticar' || nome === 'estudar') return params.length ? nome : '';
   if (nome === 'jogos' && params.length && params[0] !== 'labs') return 'jogos';
+  if (nome === 'olimpiadas') return params.length ? 'olimpiadas' : 'praticar';
   if (nome === 'explicar') return `habilidade/${habilidadeDa(params[0])}`;
   return DESTINOS[nome] || '';
 }

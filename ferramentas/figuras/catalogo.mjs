@@ -11,7 +11,7 @@ import { largura } from '../../app-matematica-9ano/js/figuras/pecas.js';
 export const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '../..');
 export const ARQ_CATALOGO = join(RAIZ, 'ferramentas/figuras/FIGURAS.md');
 const DADOS = join(RAIZ, 'app-matematica-9ano/js/data');
-const PASTAS_2027 = ['questoes', 'licoes'].map((p) => join(RAIZ, 'conteudo-2027', p));
+const PASTAS_2027 = ['questoes', 'licoes', 'olimpiadas'].map((p) => join(RAIZ, 'conteudo-2027', p));
 
 export const impressao = (svg) => createHash('sha1').update(svg).digest('hex').slice(0, 8);
 

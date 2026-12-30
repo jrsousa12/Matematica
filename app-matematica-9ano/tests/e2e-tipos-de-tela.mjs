@@ -13,7 +13,7 @@ const TAMANHOS = [
   { nome: 'tablet', w: 820, h: 1180 }, { nome: 'notebook', w: 1366, h: 650, colunas: true },
   { nome: 'monitor', w: 1920, h: 1080, colunas: true, grande: true }
 ];
-const TELAS = ['home', 'mapa', 'praticar', 'estudar', 'perfil', 'loja', 'configuracoes', 'tabelas', 'jogos', 'labs/equacao'];
+const TELAS = ['home', 'mapa', 'praticar', 'olimpiadas/obmep', 'fazer-olimpiada/obmep/simulado/1', 'estudar', 'perfil', 'loja', 'configuracoes', 'tabelas', 'jogos', 'labs/equacao'];
 const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso', 'ordenar', 'ligar_pares', 'analise_erro', 'calculo_guiado'];
 
 const { ok, estado } = conferidor();
