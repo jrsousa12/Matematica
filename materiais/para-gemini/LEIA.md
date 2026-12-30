@@ -87,6 +87,7 @@ O arquivo é só desenho:
 3. **Questões de diagnóstica: adiadas para fevereiro de 2027** (decisão do professor, 24/12/2026; não produzir antes) (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens: pelo menos metade de cada habilidade, em todas as unidades** (diretriz do professor, 19/12/2026, `materiais/diretriz-50-questoes.md`): cerca de 90% das difíceis, 70% das médias e as fáceis só quando dependem da imagem (localizar, identificar figura, ler mapa, tabela ou reta). Vale figura, malha ou plano com eixos e escala, mapa ou croqui, tabela, quadro, gráfico ou esquema, com as regras da seção 5; variar bem os contextos de localização e coordenadas. **Dificuldade: 50% fáceis, 30% médias e 20% difíceis** (25/15/10 em 50).
 0. **Mascotes (pedido à parte, 19/12/2026): ENTREGUES (v20)**, guardados em `materiais/mascotes-v20/` para a P4 da repaginação. Tatu-bola e astronauta em SVG por partes. Tudo está em `materiais/pedidos-gemini/mascotes.md` (com a imagem `mascotes-rascunho.png`); as regras de questões não se aplicam a ele.
+**OLITEF (30/12/2026): 5 pedidos de 50 questões**, `materiais/pedidos-gemini/olitef-lote-1.md` a `-5.md`. Formato próprio (5 alternativas, solução em passos, figura por dados e sem SVG): vale o que está no próprio pedido.
 5. **Curiosidades: ENTREGUES** (60 no app desde 29/12/2026, versão 3.3.4). Não pedir mais.
 
 ## 8. O que acontece depois (Claude Code faz; você não precisa)

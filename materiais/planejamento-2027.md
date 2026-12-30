@@ -290,6 +290,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 132 questões; esperam o professor.
 
+**30/12, cobertura da OLITEF:** 5 pedidos de 50 questões ao Gemini (`materiais/plano-olitef-cobertura.md`); em janeiro, conferir com o conteúdo oficial, ampliar e revisar tudo com mais detalhe.
+
 **30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada motor (A2) e telas com a missão do dia (A3) feitos, e aba "Contas" no painel (A4) feita, app 3.5.0 e painel 1.23.0 no `teste`; questões com 5 alternativas (B1) feitas, app 3.6.0 e painel 1.24.0 no `teste`; olimpíadas (B2, B3 e C1: tela, 80 questões e 4 simulados) feitas, app 3.7.0 no `teste`. **Plano concluído** e revisado pelo professor em 30/12, com mais 20 questões só de treino (app 3.8.0, `teste`).
 
 **Falta, na ordem:**
