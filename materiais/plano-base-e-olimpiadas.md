@@ -1,6 +1,6 @@
 # Plano: operações básicas, OBMEP e OLITEF (pedido do professor, 30/12/2026)
 
-**Situação: plano aprovado em 30/12/2026, tudo A. A1 (prévia) feita: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s (cópia em `materiais/pranchas-contas/`); espera as 3 decisões da prévia.** Nada programado no app.
+**Situação: plano e prévia aprovados em 30/12/2026, tudo A** (prévia: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s, cópia em `materiais/pranchas-contas/`). **A2 (motor) feita em 30/12, app 3.3.30 no `teste`; nenhuma tela ainda.** Próxima: A3, telas e missão.
 
 **Pedido:** os alunos têm bastante dificuldade em operações básicas e isso merece um olhar especial; e treino para a OBMEP e a OLITEF.
 
@@ -53,16 +53,24 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 
 | Nº | Pergunta | Opções | Recomendada | Decisão |
 | :-: | :--- | :--- | :-: | :-: |
-| 1 | Caminho dos degraus | A estrelas no céu; B lista | A | |
-| 2 | Como a conta aparece | A em pé, como no caderno (somar, subtrair e multiplicar números maiores); B sempre deitada | A | |
-| 3 | Lugar nas missões do dia | A sempre uma das 3; B quarta missão, fora do baú grande | A | |
+| 1 | Caminho dos degraus | A estrelas no céu; B lista | A | **A** |
+| 2 | Como a conta aparece | A em pé, como no caderno (somar, subtrair e multiplicar números maiores); B sempre deitada | A | **A** |
+| 3 | Lugar nas missões do dia | A sempre uma das 3; B quarta missão, fora do baú grande | A | **A** |
+
+## O motor (A2), para quem fizer a A3
+
+- `js/motor/contas.js`: `DEGRAUS`, `contaDe('soma:47:38')` (texto, certa, erros, passos, `armada` e `resolvida` para a conta em pé, ou `null` quando é deitada) e `corrigirConta(conta, digitado)` → `{ lida, certa, codigo, titulo, dica }`. Guardar só o código da conta.
+- `js/motor/contas-treino.js`: `treinoNovo`, `contaDaSondagem`, `comecarTreino`, `contasDoDia(treino, dia, semente)`, `fecharDia(treino, dia, respostas)` e `voltamAmanha`. O treino guarda também acertos por tipo e contagem de cada erro (`tipos`, `erros`), para o painel (A4).
+- Nos textos, `a/b` é fração e a tela empilha. A função `pe()` da prévia desenha `armada` e `resolvida`.
+- **Escolhas do motor, que o professor pode mudar:** sondagem com uma conta por degrau (errou ou pulou, ganha outra; duas erradas, começa ali; quem acerta tudo começa no 10); os 2 dias bons não precisam ser seguidos; refazer no mesmo dia treina, mas não conta; voltam até 3 erradas por dia; fração certa sem simplificar vale, com o aviso "Dá para simplificar"; não há descida de degrau; depois do 10º, as 10 contas vêm misturadas.
+- Textos para revisar: `materiais/lotes/textos-contas.md` (`node ferramentas/ficha-contas.mjs`).
 
 ## Etapas (depois das decisões; uma por conversa)
 
 | Parte | O que entra | Prazo | Modelo |
 | :-: | :--- | :--- | :-: |
-| A1 (prévia feita em 30/12, a aprovar) | Prévia das telas do treino de contas ("Contas do dia") | janeiro | Opus |
-| A2 | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
+| A1 ✅ 30/12 (aprovada, tudo A) | Prévia das telas do treino de contas ("Contas do dia") | janeiro | Opus |
+| A2 ✅ 30/12 (app 3.3.30, `teste`) | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
 | A3 | Telas no app e missão do dia | janeiro | Sonnet |
 | A4 | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
 | B1 | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
