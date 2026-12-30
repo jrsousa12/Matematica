@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prévia: avisar erro na questão</title>
+<style>
+:root{--pag:#eef1fa;--tx:#1a1f36;--suave:#5a6390;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--pag:#0f1224;--tx:#e9ecff;--suave:#a9b1dc;--card:#1b1f38}}
+*{box-sizing:border-box}body{margin:0;background:var(--pag);color:var(--tx);font:16px/1.45 system-ui,sans-serif;padding:16px}
+main{max-width:820px;margin:auto}h1{font-size:22px}h2{font-size:17px;margin:28px 0 8px}p{margin:6px 0}.suave{color:var(--suave);font-size:14px}
+.fone{width:100%;max-width:370px;margin:12px auto;background:#f7f9ff;color:#1a1f36;border:8px solid #0a0e33;border-radius:36px;overflow:hidden;position:relative;height:640px;display:flex;flex-direction:column}
+.topo{background:#0b1240;color:#fff;padding:14px 16px;font-weight:700}
+.corpo{flex:1;overflow:auto;padding:14px}
+.alt{display:flex;gap:10px;align-items:center;border:1.5px solid #6a74ad;border-radius:16px;background:#fff;padding:9px 12px;margin:0 0 9px;box-shadow:0 3px 0 #8c95c6}
+.alt b{width:30px;height:30px;border-radius:9px;background:#1fb8e8;display:grid;place-items:center}
+.alt.errada{background:#ffecea;border-color:#ff7a6b;box-shadow:0 3px 0 #ff7a6b}.alt.errada b{background:#ff7a6b}
+.alt.certa{background:#e6f9ee;border-color:#2fbf71;box-shadow:0 3px 0 #2fbf71}.alt.certa b{background:#2fbf71}
+.correcao{background:#ffecea;border:1.5px solid #ff7a6b;border-radius:20px;padding:14px;font-size:14px}
+.link{display:flex;gap:6px;align-items:center;justify-content:center;width:100%;margin-top:12px;min-height:44px;background:#fff;border:1.5px solid #6a74ad;border-radius:12px;color:#08566f;font:600 14px system-ui;cursor:pointer}
+.link[disabled]{color:#1a7f42;cursor:default;border-color:#2fbf71}
+.pe{padding:10px 14px 14px}.amarelo{width:100%;min-height:50px;border:1.5px solid #0a0e33;border-radius:16px;background:linear-gradient(#ffe45c,#ffb800);box-shadow:0 3px 0 #0a0e33;color:#2a1a00;font:800 17px system-ui;cursor:pointer}
+.amarelo[disabled]{opacity:.45;cursor:default}
+.folha{position:absolute;inset:0;background:rgba(10,14,51,.55);display:none;align-items:flex-end}.folha.aberta{display:flex}
+.folha>div{width:100%;background:#fff;border-radius:22px 22px 0 0;padding:16px}
+.motivo{display:block;width:100%;text-align:left;min-height:46px;margin-bottom:9px;padding:10px 12px;background:#fff;border:1.5px solid #6a74ad;border-radius:14px;box-shadow:0 3px 0 #8c95c6;font:15px system-ui;color:#1a1f36;cursor:pointer}
+.motivo[aria-pressed=true]{background:#e3f6fd;border-color:#0a6f8f;box-shadow:0 3px 0 #0a6f8f;font-weight:700}
+.voltar{background:none;border:0;color:#0a6f8f;width:100%;min-height:44px;font:600 15px system-ui;cursor:pointer}
+.painel{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 6px 20px rgba(10,14,51,.12)}
+.aviso{border-top:1px solid rgba(128,136,180,.35);padding:12px 0}.aviso.ok{opacity:.55}
+.aviso button{min-height:38px;margin:6px 8px 0 0;padding:6px 14px;border-radius:10px;border:1.5px solid #6a74ad;background:transparent;color:inherit;font:600 14px system-ui;cursor:pointer}
+.q{display:none;background:rgba(31,184,232,.12);border-radius:10px;padding:10px;margin-top:8px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:12px}td,th{border:1px solid rgba(128,136,180,.35);padding:8px;text-align:left;vertical-align:top}
+</style></head><body><main>
+<h1>Avisar erro na questão</h1>
+<p>Prévia para aprovar. Nada disso está no app ainda. Toque nos botões para experimentar. As questões e os nomes abaixo são inventados.</p>
+<h2>1. No celular do aluno, depois de responder</h2>
+<div class="fone">
+ <div class="topo">Missão do dia</div>
+ <div class="corpo">
+  <p><b>Quanto é 3/4 de 80?</b></p>
+  <div class="alt errada"><b>A</b>20</div><div class="alt"><b>B</b>40</div><div class="alt certa"><b>C</b>60</div><div class="alt"><b>D</b>107</div>
+  <div class="correcao"><b>A resposta certa é C.</b><p>Divida 80 por 4 e multiplique por 3.</p><button class="link" id="abrir">⚑ Avisar erro nesta questão</button></div>
+ </div>
+ <div class="pe"><button class="amarelo">Entendi</button></div>
+ <div class="folha" id="folha"><div>
+  <p><b>O que parece errado?</b></p>
+  <button class="motivo" aria-pressed="false">A resposta certa parece errada</button>
+  <button class="motivo" aria-pressed="false">Não entendi o enunciado</button>
+  <button class="motivo" aria-pressed="false">A figura está errada ou não aparece</button>
+  <button class="motivo" aria-pressed="false">Tem erro de escrita</button>
+  <button class="amarelo" id="enviar" disabled>Enviar ao professor</button>
+  <button class="voltar" id="fechar">Cancelar</button>
+ </div></div>
+</div>
+<p class="suave">Depois de enviar, o botão vira "Aviso enviado" e não dá para repetir na mesma questão. Sem internet, o aviso fica guardado e vai depois. O aluno não ganha nem perde pontos.</p>
+
+<h2>2. No seu painel, aba Turma</h2>
+<div class="painel">
+ <p><b>Avisos de erro</b> <span class="suave" id="conta">2 para ver</span></p>
+ <div class="aviso"><b>9N1.5_q014</b> · 3 alunos · <span class="suave">A resposta certa parece errada (2), Não entendi (1)</span><br><span class="suave">Ana, Bruno e Carla</span><br><button data-ver>Ver questão</button><button data-ok>Resolvido</button><div class="q">Quanto é 3/4 de 80? Certa: C) 60</div></div>
+ <div class="aviso"><b>9G1.2_q031</b> · 1 aluno · <span class="suave">A figura não aparece</span><br><span class="suave">Davi</span><br><button data-ver>Ver questão</button><button data-ok>Resolvido</button><div class="q">Quantas faces tem o sólido da figura? Certa: B) 6</div></div>
+ <p class="suave">Questões com mais avisos ficam em cima. "Resolvido" só guarda o aviso, não muda a questão: a correção você me pede numa conversa.</p>
+</div>
+
+<h2>O que você decide (a recomendada é a A)</h2>
+<table><tr><th></th><th>A</th><th>B</th></tr>
+<tr><td>1. Quando o botão aparece</td><td>Só depois de responder</td><td>Também antes de responder</td></tr>
+<tr><td>2. Texto escrito pelo aluno</td><td>Não: só escolhe o motivo</td><td>Sim, uma linha curta (você teria de ler e moderar)</td></tr>
+<tr><td>3. Nome de quem avisou</td><td>Você vê o nome</td><td>Aviso sem nome</td></tr>
+<tr><td>4. Aluno não ligado ao seu painel</td><td>O aviso vai junto no arquivo que ele exporta</td><td>O botão não aparece para ele</td></tr></table>
+<p class="suave">Responda, por exemplo, "tudo A". Para o aviso chegar pela internet, é provável que você precise publicar uma regra nova no Firebase; eu dou o passo a passo.</p>
+</main>
+<script>
+const $=(s)=>document.querySelector(s),folha=$('#folha'),enviar=$('#enviar'),abrir=$('#abrir'),motivos=[...document.querySelectorAll('.motivo')];
+abrir.onclick=()=>folha.classList.add('aberta');$('#fechar').onclick=()=>folha.classList.remove('aberta');
+motivos.forEach(m=>m.onclick=()=>{motivos.forEach(x=>x.setAttribute('aria-pressed',x===m));enviar.disabled=false});
+enviar.onclick=()=>{folha.classList.remove('aberta');abrir.textContent='✓ Aviso enviado. Obrigado!';abrir.disabled=true};
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>{const q=b.parentElement.querySelector('.q');q.style.display=q.style.display==='block'?'none':'block'});
+document.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{b.parentElement.classList.toggle('ok');b.textContent=b.parentElement.classList.contains('ok')?'Reabrir':'Resolvido';$('#conta').textContent=(2-document.querySelectorAll('.aviso.ok').length)+' para ver'});
+</script></body></html>

@@ -315,3 +315,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **30/12:** lotes 3 a 5 da OLITEF recebidos, conferidos e corrigidos (150 questões, em rascunho).
 
 **30/12, app 3.10.0 (`teste`):** lotes 3 a 5 da OLITEF no app; cobertura de 5 lotes completa, falta a revisão com o Gemini.
+
+**30/12:** "avisar erro na questão": prévia em `materiais/pranchas-aviso-de-erro.html`, esperando as 4 decisões do professor; sem código.
