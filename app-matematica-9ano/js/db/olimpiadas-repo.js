@@ -1,7 +1,7 @@
 // Olimpíadas (B2) no aparelho: config "olimpiadas" (sem tabela nova). Guarda a cada resposta: fechou o app, continua de onde parou.
 // { certas: { id: true }, erradas: { id: true } (voltam depois das novas), temas: { 'obmep:contagem': true (moedas dadas) }, treinos: { 'obmep:contagem': { ids, respostas, fim } },
 //   simulados: { 'obmep:1': { aberto: { respostas, usado, atual } | null, ultimo: { ...resultado, respostas, dia, usado }, melhor } } }
-// Regras em motor/olimpiadas.js. Fica só neste celular: não vai na exportação nem na nuvem.
+// Regras em motor/olimpiadas.js. Na exportação e na nuvem vai só o resumo (motor/olimpiadas-envio.js).
 import { db } from './schema.js';
 import * as repo from './progress-repo.js';
 import { carregarOlimpiadas } from '../util/extras.js';
@@ -65,7 +65,7 @@ export async function entregarSimulado(prova, caderno) {
   return mudar((e) => {
     const s = e.simulados[`${prova}:${caderno}`];
     if (!s?.aberto) return {}; // já entregue (toque duplo ou tempo que acabou junto)
-    const { respostas, usado } = s.aberto, r = corrigirSimulado(questoes, respostas), moedas = s.ultimo ? 0 : MOEDAS_SIMULADO;
+    const { respostas, usado } = s.aberto, r = corrigirSimulado(questoes, respostas), moedas = s.ultimo || s.melhor != null ? 0 : MOEDAS_SIMULADO; // melhor: feito antes em outro celular
     questoes.forEach((q) => { if (respostas[q.id] === q.correta) e.certas[q.id] = true; });
     s.melhor = Math.max(s.melhor ?? 0, r.pontos);
     s.ultimo = { ...r, respostas, usado, dia: hoje(), moedas };

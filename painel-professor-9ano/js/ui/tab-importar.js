@@ -96,7 +96,7 @@ export async function renderizar(el) {
   // F11.2: relatório que o aluno mandou por link (#r=...), colado aqui ou aberto direto pelo endereço.
   const cardLink = document.createElement('section');
   cardLink.className = 'cartao';
-  cardLink.innerHTML = `<h2>Ler relatório por link (F11.2)</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
+  cardLink.innerHTML = `<h2>Ler relatório por link</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
     <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="min-width:260px;">
     <button type="button" class="botao" id="ler-link-rel">Ler link</button></div><div id="res-link-rel"></div>`;
   el.appendChild(cardLink);

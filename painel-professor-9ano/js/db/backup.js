@@ -8,7 +8,7 @@ import { diferencaDias, hoje, isoLocal } from '../util/datas.js';
 export const VERSAO_BACKUP = 2; // 2 = painel por habilidade (Fase 5); o 1 era por blocos
 const TIPO = 'painel_matematica_9ano_backup';
 const DADOS_DE_ALUNOS = ['alunos', 'progresso', 'sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'liberacao_aluno', 'badges', 'export_log_aluno', 'import_log', 'import_snapshot'];
-const DEPOIS = ['chamada', 'nuvem_alunos', 'nuvem_dias', 'abertas', 'correcoes', 'avisos']; // Firebase N3, F10.4 e avisos de erro: backup feito antes não tem estas tabelas
+const DEPOIS = ['chamada', 'nuvem_alunos', 'nuvem_dias', 'abertas', 'correcoes', 'avisos', 'notas']; // Firebase N3, F10.4, avisos de erro e anotações: backup feito antes não tem estas tabelas
 // Os simulados gerados pelo professor ficam no backup, mas não são apagados com os dados dos alunos.
 const ANTIGAS = ['config', 'simulados', ...DADOS_DE_ALUNOS];
 const TODAS = [...ANTIGAS, ...DEPOIS];

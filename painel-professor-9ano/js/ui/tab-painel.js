@@ -8,8 +8,10 @@ import { corSituacao } from '../analytics/risk-detector.js';
 import { SITUACOES } from '../analytics/habilidades.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
-import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
+import { esc, pilula, numeroBr, NIVEIS, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
+import { cartaoOlimpiadas } from './olimpiadas-aluno.js';
+import { parametros } from '../util/endereco.js';
 import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
 import { alunosComPista } from '../analytics/pistas.js';
 import { htmlQuadroMedalhas } from './quadro-medalhas.js';
@@ -17,7 +19,6 @@ import { montarFaixa } from './faixa-nuvem.js';
 import { montarParticipacao } from './participacao.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
-const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
 const ORDENS = {
   risco: (a, b) => b.risco.motivos.length - a.risco.motivos.length || a.nome.localeCompare(b.nome, 'pt-BR'),
   nome: (a, b) => a.nome.localeCompare(b.nome, 'pt-BR'),
@@ -43,17 +44,18 @@ function cartaoPistas(lista) {
   return cartao('Pista de chute', lista.length, lista.length ? `${nomes}. Só pista: conversar com o aluno` : 'ninguém com muitas respostas erradas em até 4 s', lista.length ? 'amarelo' : 'verde');
 }
 
-function htmlCards(r, config, visuais, pistas) {
+function htmlCards(r, config, visuais, pistas, daTurma) {
   const uso = r.sessoesPorSemana === null ? '-' : numeroBr(r.sessoesPorSemana, 1);
   const corUso = r.sessoesPorSemana === null ? 'cinza' : r.sessoesPorSemana >= config.meta_sessoes_semana ? 'verde' : 'amarelo';
   return `<div class="grade-resumo">
     ${cartao('Alunos ativos', `${r.ativos} de ${r.total}`, 'com missão nos últimos 7 dias', r.ativos ? 'verde' : 'cinza')}
     ${cartao('Sessões por semana', uso, `por aluno ativo (meta ${config.meta_sessoes_semana})`, corUso)}
     ${cartao('Acerto médio', r.acertoMedio === null ? '-' : `${r.acertoMedio}%`, 'respostas do período', r.acertoMedio === null ? 'cinza' : r.acertoMedio >= 60 ? 'verde' : 'amarelo')}
-    ${cartao('Alunos em risco', r.emRisco, 'pelo menos 1 sinal de alerta', r.emRisco ? 'vermelho' : 'verde')}
+    ${cartao('Não estão em dia', r.emRisco, 'precisam de você ou de acompanhamento', r.emRisco ? 'vermelho' : 'verde')}
     ${cartao('Envio da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
     ${cartaoVisuais(visuais)}
     ${cartaoPistas(pistas)}
+    ${cartaoOlimpiadas(daTurma, cartao)}
   </div>`;
 }
 
@@ -72,18 +74,18 @@ function miniMapa(dominio, ordem) {
 function linha(a, ordem) {
   const [rotulo, cor] = NIVEIS[a.risco.nivel];
   return `<tr><td><button type="button" class="link-aluno" data-ra="${esc(a.ra)}">${esc(a.nome)}</button><br><span class="suave">Código ${esc(a.ra)}</span></td>
-    <td>${pilula(rotulo, cor)}<div class="suave motivos">${esc(a.risco.motivos.join('; '))}</div></td>
-    <td class="num">${numeroBr(a.sessoesPorSemana, 1)}</td>
-    <td>${pilula(...FAIXAS[a.faixa])}</td>
-    <td class="num">${a.acerto === null ? '-' : `${a.acerto}%`}</td>
-    <td class="num">${a.streak}</td>
-    <td>${formatarDiaBr(a.ultimaExportacao)}<br><span class="suave motivos">${a.origem === 'nuvem' ? 'pela nuvem' : 'por arquivo'}</span></td>
-    <td>${miniMapa(a.dominio, ordem)}<div class="suave motivos">Atual: ${esc(a.habilidadeAtual ?? '-')} · ${a.dominadas} dominada(s)</div></td></tr>`;
+    <td data-rotulo="Situação">${pilula(rotulo, cor)}<div class="suave motivos">${esc(a.risco.motivos.join('; '))}</div></td>
+    <td class="num" data-rotulo="Sessões por semana">${numeroBr(a.sessoesPorSemana, 1)}</td>
+    <td data-rotulo="Uso">${pilula(...FAIXAS[a.faixa])}</td>
+    <td class="num" data-rotulo="Acerto">${a.acerto === null ? '-' : `${a.acerto}%`}</td>
+    <td class="num" data-rotulo="Streak">${a.streak}</td>
+    <td data-rotulo="Último envio">${formatarDiaBr(a.ultimaExportacao)}<br><span class="suave motivos">${a.origem === 'nuvem' ? 'pela nuvem' : 'por arquivo'}</span></td>
+    <td data-rotulo="Habilidades">${miniMapa(a.dominio, ordem)}<div class="suave motivos">Atual: ${esc(a.habilidadeAtual ?? '-')} · ${a.dominadas} dominada(s)</div></td></tr>`;
 }
 
 function htmlTabela(alunos, ordem) {
   if (!alunos.length) return '<p class="suave">Nenhum aluno corresponde aos filtros.</p>';
-  return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Aluno</th><th>Situação</th>
+  return `<div class="tabela-rolagem"><table class="tabela tabela--cartoes"><thead><tr><th>Aluno</th><th>Situação</th>
     <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Último envio</th><th>Habilidades</th></tr></thead>
     <tbody>${alunos.map((a) => linha(a, ordem)).join('')}</tbody></table></div>`;
 }
@@ -92,15 +94,17 @@ const filtros = { tipo: 'inicio', de: '', ate: '', busca: '', situacao: 'todos',
 
 export async function renderizar(el) {
   const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
+  const veio = parametros(); // da tela Hoje ou da busca: ?aluno=código ou ?situacao=risco
+  if (veio.get('situacao')) Object.assign(filtros, { situacao: veio.get('situacao'), busca: '' });
   // Chegou novidade da nuvem: refaz a tela, menos com o professor digitando ou com uma ficha aberta.
   const aoReceber = ({ novidades }) => { if (novidades && !el.contains(document.activeElement) && !document.querySelector('dialog[open]')) renderizar(el); };
   const ordem = new Map(conteudo.habilidades.map((h) => [h.codigo, h.bimestre * 100 + h.ordem]));
   if (!base.length) {
-    el.innerHTML = '<h1>Painel</h1><div id="faixa"></div><section class="cartao"><p>Ainda não há alunos. Importe os arquivos exportados na aba <a href="#/importar">Importar</a>.</p></section>';
+    el.innerHTML = '<h1>Alunos</h1><div id="faixa"></div><section class="cartao"><p>Ainda não há alunos. Importe os arquivos exportados na aba <a href="#/importar">Importar</a>.</p></section>';
     await montarFaixa(el.querySelector('#faixa'), aoReceber);
     return;
   }
-  el.innerHTML = `<h1>Painel</h1><div id="faixa"></div><div id="cards"></div>
+  el.innerHTML = `<h1>Alunos</h1><div id="faixa"></div>
     <form class="filtros" id="filtros" aria-label="Filtros da tabela">
       <label>Buscar<input type="search" name="busca" placeholder="Nome ou código" value="${esc(filtros.busca)}"></label>
       <label>Situação<select name="situacao"><option value="todos">Todos</option><option value="risco">Com sinal de alerta</option><option value="ok">Em dia</option></select></label>
@@ -109,7 +113,8 @@ export async function renderizar(el) {
       <label class="so-personalizado">Até<input type="date" name="ate" value="${filtros.ate}"></label>
       <label>Ordenar por<select name="ordem"><option value="risco">Risco</option><option value="nome">Nome</option><option value="uso">Uso</option><option value="acerto">Acerto</option></select></label>
     </form>
-    <p class="suave" id="periodo" aria-live="polite"></p><div id="tabela"></div><div id="participacao"></div>`;
+    <p class="suave" id="periodo" aria-live="polite"></p><div id="tabela"></div>
+    <h2>Números da turma</h2><div id="cards"></div><div id="participacao"></div>`;
   await montarFaixa(el.querySelector('#faixa'), aoReceber);
   const form = el.querySelector('#filtros');
   for (const [nome, valor] of Object.entries(filtros)) if (form.elements[nome]) form.elements[nome].value = valor;
@@ -125,7 +130,7 @@ export async function renderizar(el) {
       .sort(ORDENS[filtros.ordem]);
     const ras = new Set(turma.alunos.map((a) => a.ra));
     const daTurma = base.filter((i) => ras.has(i.aluno.ra));
-    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(daTurma), alunosComPista(daTurma))
+    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(daTurma), alunosComPista(daTurma), daTurma)
       + htmlQuadroMedalhas(daTurma, daTurma[0]?.aluno?.turma_codigo ?? 'Turma');
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
@@ -143,5 +148,7 @@ export async function renderizar(el) {
   form.addEventListener('input', desenhar);
   form.addEventListener('submit', (e) => e.preventDefault());
   desenhar();
+  // A tela ainda não está na página: a ficha pedida no endereço abre logo depois.
+  if (veio.get('aluno')) setTimeout(() => el.querySelector(`[data-ra="${CSS.escape(veio.get('aluno'))}"]`)?.click());
   montarParticipacao(el.querySelector('#participacao'), base, config.participacao);
 }

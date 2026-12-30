@@ -29,6 +29,9 @@ Tudo o que não está escrito nas regras é negado.
 - `turmas/{turma}/alunos/{aluno}/correcoes/{atividade}` (F10.4): `marca` (certo, parte ou ainda), `comentario` (até 300 letras) e
   `resposta_em`, a hora do envio corrigido. O texto que o aluno escreve vai em `extras`, junto com a situação dele.
 
+- `turmas/{turma}/publico/calendario` (30/12/2026): a liberação publicada pelo painel (`texto` em JSON, igual ao `calendario.json`, até 20.000 letras, e
+  `publicado_em`). Só o professor escreve; o celular ligado àquela turma lê. Não tem nada de aluno. No app ela vale no lugar do arquivo.
+
 ## Como o professor entra no painel (N3)
 
 Sem biblioteca: a página vai ao Google e volta com um comprovante no endereço, que some na hora; o Firebase confere o comprovante. `state` e `nonce`
@@ -58,7 +61,7 @@ backup. Os códigos de acesso também não são guardados no computador. **O log
 
 ## Apagar (N5)
 
-O painel apaga nesta ordem: códigos sem uso e celulares, dias e correções, situação e códigos usados (`painel-professor-9ano/js/nuvem/apagar.js`). As regras aceitam no máximo
+O painel apaga nesta ordem: códigos sem uso e celulares, dias e correções, situação e códigos usados; "apagar a turma" tira também a liberação publicada (`painel-professor-9ano/js/nuvem/apagar.js`). As regras aceitam no máximo
 20 consultas por gravação em grupo, e cada documento gasta pelo menos uma: nunca juntar mais de 20 escritas. Passar disso aparece como "negado".
 
 **O login anônimo não sai pelo painel.** Depois de apagar, ele é um número aleatório que não aponta para aluno nem turma. Em **janeiro de 2028**, depois de "Apagar a turma",

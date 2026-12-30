@@ -13,6 +13,7 @@ import { acessoriosGanhos, cartasDoBau } from '../db/bau-repo.js';
 import { obterEscolhas } from '../db/acabamentos-repo.js';
 import { obterEnvios } from '../db/abertas-repo.js';
 import { obterAvisos } from '../db/avisos-repo.js';
+import { resumoOlimpiadas } from '../motor/olimpiadas-envio.js';
 import { obterFeitos } from '../db/conquistas-repo.js';
 import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 
@@ -20,10 +21,10 @@ export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 // perfilNovo: só no celular que está recebendo o progresso da nuvem e ainda não tem cadastro (N4).
 export async function gerarSnapshot(perfilNovo = null) {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios, acabamentos, feitos, abertas, contas, avisos] = await Promise.all([
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios, acabamentos, feitos, abertas, contas, avisos, olimpiadas] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
     repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios(),
-    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos(), obterEscolhas(), obterFeitos(), obterEnvios(), repo.obterConfig('contas'), obterAvisos()
+    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos(), obterEscolhas(), obterFeitos(), obterEnvios(), repo.obterConfig('contas'), obterAvisos(), repo.obterConfig('olimpiadas')
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
@@ -46,6 +47,7 @@ export async function gerarSnapshot(perfilNovo = null) {
     feitos,
     abertas,
     avisos,
+    olimpiadas: resumoOlimpiadas(olimpiadas),
     contas: normalizarTreino(contas?.treino)
   });
 }

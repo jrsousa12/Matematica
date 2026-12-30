@@ -5,10 +5,11 @@
 import { db } from './schema.js';
 import { normalizarTreino } from '../compartilhado/motor/contas-juntar.js';
 import { normalizarAvisos } from '../compartilhado/motor/avisos.js';
+import { lerResumoOlimpiadas } from '../compartilhado/motor/olimpiadas-envio.js';
 
 const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges', 'abertas', 'avisos'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
-export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO, 'correcoes'];
+export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO, 'correcoes', 'notas'];
 
 // Resumos de bimestres encerrados: um por questão (se vier repetido, soma).
 function juntarResumos(lista) {
@@ -41,7 +42,7 @@ export function snapshotParaLinhas(s, importadoEm) {
       origem: s.origem ?? 'arquivo', // 'nuvem' ou 'arquivo'
       importado_em: importadoEm
     },
-    progresso: { ...s.progresso, ra },
+    progresso: { ...s.progresso, ra, olimpiadas: lerResumoOlimpiadas(s.olimpiadas) },
     export_log_aluno: s.export_log ? { ...s.export_log, ra } : null,
     liberacao_aluno: { ...(s.liberacao ?? {}), preferencias: s.preferencias ?? null, desafios: s.desafios ?? [], contas: normalizarTreino(s.contas), ra },
     sessoes: comRa(s.sessoes),
@@ -74,6 +75,7 @@ export async function apagarAluno(ra) {
 export async function apagarDeVez(ra) {
   await apagarAluno(ra);
   await db.correcoes.where('ra').equals(ra).delete();
+  await db.notas.delete(ra);
 }
 
 async function gravarLinhas(linhas) {
@@ -102,8 +104,8 @@ export function restaurarAluno(ra, dados) {
 
 // Lê a base inteira, agrupada por RA, para o painel calcular métricas.
 export async function lerBase() {
-  const [correcoes, alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([
-    db.correcoes.toArray(), db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(), db.liberacao_aluno.toArray(),
+  const [correcoes, notas, alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([
+    db.correcoes.toArray(), db.notas.toArray(), db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(), db.liberacao_aluno.toArray(),
     ...TABELAS_DO_ALUNO.map((nome) => db[nome].toArray())
   ]);
   const porRa = (lista) => {
@@ -124,7 +126,8 @@ export async function lerBase() {
       progresso: prog.get(aluno.ra) ?? null,
       export_log: log.get(aluno.ra) ?? null,
       liberacao: lib.get(aluno.ra) ?? null,
-      correcoes: corrigidas.get(aluno.ra) ?? []
+      correcoes: corrigidas.get(aluno.ra) ?? [],
+      nota: notas.find((n) => n.ra === aluno.ra)?.texto ?? ''
     };
     TABELAS_DO_ALUNO.forEach((nome, i) => { item[nome] = agrupadas[i].get(aluno.ra) ?? []; });
     return item;

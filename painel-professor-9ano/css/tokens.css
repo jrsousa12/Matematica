@@ -1,35 +1,42 @@
-/* Variáveis de design do painel. Cores semânticas: verde, amarelo, vermelho e cinza. */
+/* Variáveis de design do painel (visual "grafite e índigo"): claro e escuro. Verde, amarelo, vermelho e cinza só para situação. */
+@font-face { font-family: 'Lexend'; src: url('../fontes/lexend.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+
 :root {
+  color-scheme: light;
   --teste-fundo: #b91c1c; /* faixa do app tester (/teste/); texto branco, contraste 6,5:1 */
   --teste-texto: #ffffff;
-  --cor-fundo: #f4f6fb;
+  --cor-fundo: #f5f6f9;
   --cor-superficie: #ffffff;
   --imagem-fundo: #ffffff; /* o desenho do Gemini é feito para fundo branco, em qualquer tema */
-  --cor-superficie-2: #eef1f8;
-  --cor-borda: #d5dbe8;
-  --cor-texto: #1b2333;
-  --cor-texto-suave: #4f5b73;
+  --cor-superficie-2: #f0f2f7;
+  --cor-borda: #e2e5ec;
+  --cor-borda-forte: #cbd0dc;
+  --cor-texto: #151a27;
+  --cor-texto-suave: #586074;
+  --cor-barra: rgba(255, 255, 255, 0.86);
+  --cor-veu: rgba(12, 15, 28, 0.48);
 
-  --cor-primaria: #2a52be;
-  --cor-primaria-forte: #1d3d94;
-  --cor-primaria-suave: #e3e9fb;
+  --cor-primaria: #3b3fd6;
+  --cor-primaria-forte: #2b2ea8;
+  --cor-primaria-suave: #ecedfd;
   --cor-sobre-primaria: #ffffff;
 
-  --cor-verde: #1e7a46;
-  --cor-verde-suave: #dff3e7;
-  --cor-amarelo: #8a5a00;
-  --cor-amarelo-suave: #fff1cf;
-  --cor-vermelho: #b3261e;
-  --cor-vermelho-suave: #fbe3e1;
-  --cor-cinza: #5b6478;
-  --cor-cinza-suave: #e6e9f0;
+  --cor-verde: #11714a;
+  --cor-verde-suave: #e2f4ea;
+  --cor-amarelo: #835400;
+  --cor-amarelo-suave: #fdf0d2;
+  --cor-amarelo-marca: #d99a00;
+  --cor-vermelho: #b42332;
+  --cor-vermelho-suave: #fce7ea;
+  --cor-cinza: #545d70;
+  --cor-cinza-suave: #e9ecf2;
 
-  --fonte: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
-  --texto-xs: 0.8125rem;
-  --texto-sm: 0.9375rem;
-  --texto-md: 1rem;
-  --texto-lg: 1.25rem;
-  --texto-xl: 1.625rem;
+  --fonte: 'Lexend', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --texto-xs: 0.78rem;
+  --texto-sm: 0.875rem;
+  --texto-md: 0.95rem;
+  --texto-lg: 1.1rem;
+  --texto-xl: 1.6rem;
 
   --esp-1: 4px;
   --esp-2: 8px;
@@ -38,8 +45,36 @@
   --esp-5: 24px;
   --esp-6: 32px;
 
-  --raio: 12px;
-  --raio-sm: 8px;
-  --sombra: 0 1px 2px rgba(20, 30, 60, 0.06), 0 4px 14px rgba(20, 30, 60, 0.06);
-  --largura-max: 1200px;
+  --raio: 16px;
+  --raio-sm: 10px;
+  --sombra: 0 1px 2px rgba(17, 22, 45, 0.04), 0 8px 24px -12px rgba(17, 22, 45, 0.12);
+  --largura-max: 1280px;
+  --lateral: 88px;
+  --barra-baixo: 64px;
+}
+
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --cor-fundo: #0e1017;
+  --cor-superficie: #171a24;
+  --cor-superficie-2: #1f2331;
+  --cor-borda: #2a2f40;
+  --cor-borda-forte: #3b4158;
+  --cor-texto: #eef0f7;
+  --cor-texto-suave: #a7aec2;
+  --cor-barra: rgba(23, 26, 36, 0.86);
+  --cor-veu: rgba(0, 0, 0, 0.66);
+  --cor-primaria: #9ea2ff;
+  --cor-primaria-forte: #c3c6ff;
+  --cor-primaria-suave: #262a52;
+  --cor-sobre-primaria: #12132e;
+  --cor-verde: #5fd3a0;
+  --cor-verde-suave: #12352a;
+  --cor-amarelo: #f0bd5a;
+  --cor-amarelo-suave: #3a2d10;
+  --cor-vermelho: #ff8f9b;
+  --cor-vermelho-suave: #431d26;
+  --cor-cinza: #aab1c4;
+  --cor-cinza-suave: #272c3b;
+  --sombra: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
 }

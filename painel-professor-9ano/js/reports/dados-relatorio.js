@@ -7,11 +7,11 @@ export const COLUNAS = [
   'Streak', 'XP', 'Nível', 'Acerto no período', 'Habilidade atual', 'Habilidades dominadas', 'Última exportação', 'Dias sem exportar'
 ];
 
-const SITUACAO = { ok: 'Em dia', atencao: 'Atenção', risco: 'Em risco' };
+const SITUACAO = { ok: 'Em dia', atencao: 'Acompanhar', risco: 'Precisa de você' };
 const FAIXA = { alta: 'Alta', media: 'Média', baixa: 'Baixa' };
 const decimal = (n) => Number(n).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-// situacao: 'todos' | 'risco' (atenção ou em risco) | 'atencao' | 'ok'
+// situacao: 'todos' | 'risco' (quem não está em dia) | 'atencao' | 'ok'
 export function filtrarPorSituacao(alunos, situacao) {
   if (situacao === 'risco') return alunos.filter((a) => a.risco.nivel !== 'ok');
   if (situacao === 'atencao' || situacao === 'ok') return alunos.filter((a) => a.risco.nivel === situacao);

@@ -301,7 +301,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **30/12 (sem versão):** plano do novo painel do professor (`materiais/plano-painel.md`), esperando aprovação.
+- **30/12, painel 2.0.0 e app 3.12.0 (`teste`):** painel do professor refeito (plano `materiais/plano-painel.md`, etapas 1 a 6 e N1 a N6): tela Hoje, 4 áreas, busca, tema escuro, anotações (banco versão 6), resumo da semana, publicar a liberação pela nuvem (regra nova `turmas/{turma}/publico/calendario`) e olimpíadas na exportação e na ficha.
 - **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "Avisar erro nesta questão" no app e cartão "Avisos de erro" na aba Turma do painel; o painel passa a levar o `olimpiadas.json`.
 - **30/12, app 3.10.0 (`teste`):** lotes 3, 4 e 5 da OLITEF aprovados pelo professor e no app; os 5 lotes da cobertura completos.
 - **30/12, sem versão nova: lotes 3, 4 e 5 da OLITEF** (150 questões) recebidos; contas independentes em `calculo/olimpiadas-lotes-345.mjs`; alternativas certas longas demais e explicações de erro corrigidas; em rascunho.
@@ -465,6 +465,8 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 6. ~~Testes de `session-runner` e `resumos`~~ (feito: `tests/motor-runner.test.mjs`, banco falso em memória). Também prontos: coluna "Uso" na tabela do painel, `conferir-diagnostica.mjs` e `materiais/rituais-semanais.md` (rascunho).
 
 ## Decisões do painel
+
+- **30/12/2026, painel novo:** (1) navegação em 4 áreas, com as 12 telas antigas dentro delas (os endereços `#/...` não mudaram); (2) alerta em 3 níveis, com o motivo em frase, numa regra só (`js/analytics/risk-detector.js`); o streak saiu da conta porque deixava a turma inteira em alerta; (3) "Retomar em aula" só lista habilidade com 8 respostas ou mais e acerto abaixo de 80%; (4) o resumo da semana sai sem nomes, a não ser que o professor marque; (5) as anotações ficam só no computador e na cópia de segurança, e saem junto quando o aluno é apagado; (6) a liberação publicada pela nuvem vale no lugar do `calendario.json`: depois de publicar pelo painel, continuar por ele.
 
 - **Pistas de comportamento (F12.4, 17/12/2026, painel 1.11.0):** só respostas rápidas, a partir do `tempo_seg` já exportado; troca de aba recusada (dado novo, LGPD, sinal fraco no celular). Limites em `js/analytics/pistas.js`: até 4 s; pista com 10+ respostas, 5+ rápidas e erradas e 20%+ delas. Só o professor vê; nunca no app do aluno nem em ranking; texto sempre 'pista, não prova'. Valores mantidos pelo professor em 17/12/2026; os alunos fictícios nunca respondem em menos de 15 s, então só dados reais permitem ajustar.
 - **Itens de uso exclusivo do professor ficam no painel, não no app do aluno (12/12/2026).** Aba **Questões** (`js/ui/tab-questoes.js`, `painel-v1.4.0`, F2.6): escolhe a habilidade e percorre as questões com resposta certa e explicações; só leitura, **sem PIN** (decisão do professor), figuras só como descrição. Trava dos adultos (F2.5) não se aplica. Modo projetor (F12.6) = ideia futura.

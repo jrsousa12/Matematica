@@ -49,13 +49,25 @@ function calcularAluno(item, periodo, semanas, hojeDia, config) {
   const streak = item.progresso?.streak_atual ?? 0;
   const dominio = dominioDoAluno(item.dominio_habilidade);
   const exportar = diasSemExportar(item, hojeDia);
+  const hojeMenos6 = somarDias(hojeDia, -6);
+  const ate = (iso) => dia(iso) <= hojeDia;
+  const todasMissoes = item.sessoes.filter((s) => s.tipo === 'missao' && ate(s.data));
+  const ultimaMissao = todasMissoes.reduce((m, s) => (dia(s.data) > m ? dia(s.data) : m), '');
+  const semana = item.respostas.filter((r) => dia(r.respondida_em) >= hojeMenos6 && ate(r.respondida_em));
+  const sinais = {
+    diasSemEstudar: ultimaMissao ? diferencaDias(ultimaMissao, hojeDia) : null,
+    missoes7: todasMissoes.filter((s) => dia(s.data) >= hojeMenos6).length,
+    respostas7: semana.length,
+    acerto7: semana.length ? Math.round((semana.filter((r) => r.correta).length / semana.length) * 100) : null,
+    diasSemExportar: exportar
+  };
   return {
     ra: item.aluno.ra, nome: item.aluno.nome, origem: item.aluno.origem ?? 'arquivo', sessoes: missoes.length, sessoesPorSemana,
     faixa: faixaDeUso(sessoesPorSemana), acerto, acertos, respostas: respostas.length, ativo, streak,
     ultimaExportacao: dia(item.export_log?.ultima_exportacao ?? item.aluno.exported_at), diasSemExportar: exportar,
     habilidadeAtual: item.progresso?.habilidade_atual ?? null, dominio,
     dominadas: Object.values(dominio).filter((d) => d.situacao === 'dominada').length,
-    risco: detectarRisco({ streak, acerto, diasSemExportar: exportar }, config)
+    ...sinais, risco: detectarRisco(sinais, config)
   };
 }
 

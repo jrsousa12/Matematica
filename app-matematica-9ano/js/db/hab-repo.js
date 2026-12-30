@@ -21,7 +21,8 @@ export async function obterMetaConteudo() {
 }
 
 // ---------- Liberação ----------
-export const obterCalendario = () => repo.obterConfig('calendario');
+// O que o professor publicou pelo painel (nuvem) vale no lugar do arquivo calendario.json.
+export const obterCalendario = async () => (await repo.obterConfig('calendario_nuvem'))?.calendario ?? repo.obterConfig('calendario');
 export const salvarCalendario = (calendario) => repo.definirConfig('calendario', calendario);
 export const listarCodigos = () => repo.obterConfig('codigos_liberacao');
 export const salvarCodigos = (lista) => repo.definirConfig('codigos_liberacao', lista);

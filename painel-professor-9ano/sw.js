@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.25.0';
+const VERSAO = 'painel-v2.0.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -18,6 +18,8 @@ const ARQUIVOS = [
   'js/db/apagar-repo.js', 'js/nuvem/apagar.js', 'js/ui/janela.js', 'js/ui/janela-apagar.js', 'js/ui/lembrete-copia.js', 'js/ui/cartoes-dados.js',
   './',
   'css/componentes.css',
+  'css/casca.css', 'css/hoje.css', 'fontes/lexend.woff2', 'fontes/OFL-lexend.txt', 'js/ui/tab-hoje.js', 'js/analytics/hoje.js', 'js/analytics/busca.js', 'js/ui/busca.js',
+  'js/ui/resumo-semana.js', 'js/ui/nota-aluno.js', 'js/nuvem/calendario.js', 'js/compartilhado/motor/olimpiadas-envio.js', 'js/ui/olimpiadas-aluno.js', 'js/ui/publicar-liberacao.js', 'js/ui/aparencia.js', 'js/util/endereco.js',
   'css/layout.css',
   'css/planejar.css',
   'css/questoes.css',
@@ -158,6 +160,6 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/');
+  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/') || url.pathname.includes('/fontes/');
   event.respondWith(estatico ? cachePrimeiro(request) : redePrimeiro(request));
 });

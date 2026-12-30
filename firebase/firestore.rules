@@ -74,6 +74,16 @@ service cloud.firestore {
       }
     }
 
+    // Liberação publicada pelo painel: o que está aberto, as provas e as pausas. Sem nada de aluno. O professor escreve;
+    // o celular ligado a esta turma lê.
+    match /turmas/{turma}/publico/calendario {
+      allow get: if professor() || (entrouPor('anonymous')
+        && get(/databases/$(database)/documents/vinculos/$(request.auth.uid)).data.turma == turma);
+      allow create, update: if professor() && request.resource.data.keys().hasOnly(['texto', 'publicado_em'])
+        && texto(request.resource.data.texto, 20000) && request.resource.data.publicado_em == request.time;
+      allow delete: if professorConfirmado();
+    }
+
     // Situação atual do aluno. Sem nome: campo fora da lista é recusado.
     match /turmas/{turma}/alunos/{aluno} {
       allow get: if professor() || (entrouPor('anonymous') && eDoAluno(turma, aluno));

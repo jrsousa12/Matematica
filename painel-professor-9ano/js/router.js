@@ -1,7 +1,8 @@
-// Navegação por hash entre as 12 abas: Painel, Turma, Habilidades, Contas, Questões, Abertas, Liberação, Simulados, Importar, Exportar,
-// Documentos e Configurações.
+// Navegação por hash. 4 áreas: Hoje, Turma (Alunos, Chamada, Habilidades, Contas), Aula (Liberação, Simulados, Questões,
+// Abertas) e Ajustes (Importar, Exportar, Documentos, Configurações).
 // Cada aba é um módulo com renderizar(elemento).
 
+import * as inicio from './ui/tab-hoje.js';
 import * as painel from './ui/tab-painel.js';
 import * as turma from './ui/tab-turma.js';
 import * as habilidades from './ui/tab-habilidades.js';
@@ -16,9 +17,16 @@ import * as config from './ui/tab-config.js';
 import * as documentos from './ui/tab-documentos.js';
 import { EM_TESTE } from './util/ambiente.js';
 
+const AREAS = {
+  hoje: ['hoje'], turma: ['painel', 'turma', 'habilidades', 'contas'],
+  aula: ['liberacao', 'simulados', 'questoes', 'abertas'], ajustes: ['importar', 'exportar', 'documentos', 'config']
+};
+const areaDe = (aba) => Object.keys(AREAS).find((a) => AREAS[a].includes(aba));
+
 const ABAS = {
-  painel: { titulo: 'Painel', modulo: painel },
-  turma: { titulo: 'Turma', modulo: turma },
+  hoje: { titulo: 'Hoje', modulo: inicio },
+  painel: { titulo: 'Alunos', modulo: painel },
+  turma: { titulo: 'Chamada', modulo: turma },
   habilidades: { titulo: 'Habilidades', modulo: habilidades },
   contas: { titulo: 'Contas do dia', modulo: contas },
   questoes: { titulo: 'Questões', modulo: questoes },
@@ -31,8 +39,9 @@ const ABAS = {
   config: { titulo: 'Configurações', modulo: config }
 };
 
-const ABA_INICIAL = 'painel';
+const ABA_INICIAL = 'hoje';
 let versao = 0;
+let anterior = null;
 
 function abaAtual() {
   const resto = location.hash.replace(/^#\/?/, '');
@@ -41,15 +50,26 @@ function abaAtual() {
   return ABAS[nome] ? nome : ABA_INICIAL;
 }
 
+// A área acesa e, dentro dela, as telas (a área Hoje tem uma só: a fileira some).
+function marcarNavegacao(nome) {
+  const area = areaDe(nome);
+  document.querySelectorAll('.areas a').forEach((a) => a.setAttribute('aria-current', String(a.dataset.area === area)));
+  const fileira = document.querySelector('.abas');
+  fileira.toggleAttribute('data-vazia', AREAS[area].length === 1);
+  fileira.querySelectorAll('a').forEach((a) => {
+    a.hidden = !AREAS[area].includes(a.dataset.aba);
+    if (a.dataset.aba === nome) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+  fileira.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
 async function renderizar() {
   const minha = ++versao;
   const nome = abaAtual();
   const aba = ABAS[nome];
   const el = document.getElementById('conteudo');
-  document.querySelectorAll('.abas a').forEach((a) => {
-    if (a.dataset.aba === nome) a.setAttribute('aria-current', 'page');
-    else a.removeAttribute('aria-current');
-  });
+  marcarNavegacao(nome);
   document.title = `${EM_TESTE ? 'TESTE · ' : ''}${aba.titulo} · Painel do Professor`;
   const area = document.createElement('div');
   try {
@@ -58,7 +78,7 @@ async function renderizar() {
     console.error(erro);
     area.innerHTML = '<p role="alert">Não foi possível montar esta tela. Veja o console do navegador.</p>';
   }
-  if (minha === versao) el.replaceChildren(area);
+  if (minha === versao) { el.replaceChildren(area); if (nome !== anterior) window.scrollTo(0, 0); anterior = nome; }
 }
 
 export function iniciarRouter() {

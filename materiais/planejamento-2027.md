@@ -248,6 +248,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Figuras das lições do 4º bimestre (14) | `materiais/lotes/figuras-licoes-4bim.md` | até 3 semanas antes do bimestre | ✅ aprovadas em 29/12, no `main` desde 29/12 (3.3.26) |
 | Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13), Medidas (4), Geometria (18) e Estatística (9) ✅ aprovados em 29/12 (app 3.3.14, `teste`) |
 | Textos do "Avisar erro" (botão, 4 motivos, agradecimento e o cartão do painel) | `app-matematica-9ano/js/motor/avisos.js` e `js/ui/aviso-erro.js` | antes do `main` | ⬜ na fila |
+| Textos do painel novo (telas Hoje, busca, resumo da semana, níveis "Precisa de você", "Acompanhar" e "Em dia") | `painel-professor-9ano/js/analytics/hoje.js`, `risk-detector.js` e `js/ui/tab-hoje.js` | antes do `main` | ⬜ na fila |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
@@ -321,4 +322,4 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "avisar erro na questão" feito (decisões tudo A); falta o professor testar no celular. Os 4 textos dos motivos entram na fila de revisão com o Gemini junto com os textos do app.
 
-**30/12:** plano do novo painel do professor em `materiais/plano-painel.md`, esperando aprovação.
+**30/12:** novo painel do professor feito inteiro (painel 2.0.0, app 3.12.0, no `teste`; `materiais/plano-painel.md`). Falta o professor ver no celular, no tablet e no monitor. Quando criar o projeto do Firebase, publicar também a regra nova da liberação (`turmas/{turma}/publico/calendario`).

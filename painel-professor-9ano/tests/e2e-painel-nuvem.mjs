@@ -11,7 +11,9 @@ try {
   await abrir(); await espera(/Quem é da turma/);
   await page.click('#salvar-lista'); await espera(/pelo menos um nome/);
   await page.fill('#chamada', '1 Ana Lima\n2 Bia <b>Souza</b>\n3 Caio Reis\n4 Davi Melo'); await page.click('#salvar-lista'); await espera(/A nuvem ainda não está ligada/);
-  await page.click('#termo-1'); await page.waitForSelector('#termo-1:checked'); await foto('1-sem-projeto');
+  await page.click('#termo-1');
+  for (let i = 0; i < 50 && !(await doBanco('chamada')).some((c) => c.numero === 1 && c.termo); i++) await page.waitForTimeout(100); // marcado na tela não é gravado: a página recarrega logo abaixo
+  await page.waitForSelector('#termo-1:checked'); await foto('1-sem-projeto');
   ok(await page.locator('[data-codigo], #gerar-todos, #faixa > *').count() === 0 && pedidos.length === 0, 'sem projeto: lista e termo funcionam, sem código e sem pedido à internet');
   ok(await page.locator('table b').count() === 0 && /<b>Souza<\/b>/.test(await texto('table')), 'nome com código HTML aparece como texto');
 
@@ -67,6 +69,13 @@ try {
   ok(/Respostas para conferir[\s\S]*1 resposta[\s\S]*Ana Lima/.test(await texto('main')), 'a resposta que não bate com o gabarito fica para conferir'); await foto('6-turma');
   await page.click('[data-conferir]'); await espera(/Ana Lima: 1 resposta para conferir/, '#janela-turma'); ok(await page.locator('#janela-turma tbody tr').count() === 1, 'a tabela mostra a resposta e o gabarito'); await foto('7-conferir'); await fechar();
   ok((await doBanco('respostas')).filter((r) => r.celular_disse_certa && !r.correta).length === 1, 'no painel ela conta como errada');
+
+  // Publicar a liberação pela nuvem
+  await rota('liberacao'); await page.waitForSelector('#ate'); await page.selectOption('#ate', '5'); await page.waitForSelector('#tabela-abertas');
+  N.falha = () => 'cai'; await page.click('#publicar-liberacao'); await espera(/Sem internet agora/, '#publicado'); N.falha = null;
+  await page.click('#publicar-liberacao'); await espera(/Última publicação/, '#publicado');
+  ok((await lerColecao('turmas/9A-2027/publico')).some((d) => d.id === 'calendario'), 'a liberação publicada chega à nuvem, aceita pelas regras');
+  await rota('turma'); await espera(/Lista da chamada|Turma|Ana/);
 
   // Só o que mudou
   corpos.length = 0; pedidos.length = 0; await receber(); await espera(/Nenhuma novidade/); const daAna = corpos.filter((_c, i) => /alunos\/1:runQuery/.test(pedidos[i])); ok(daAna.length === 1 && daAna[0].includes('GREATER_THAN'), 'depois da primeira vez pede só os dias novos');

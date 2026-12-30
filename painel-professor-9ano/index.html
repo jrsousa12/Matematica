@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Painel do professor: acompanhamento da turma de Matemática do 9º ano.">
-  <meta name="theme-color" content="#1d3d94">
+  <meta name="theme-color" content="#f5f6f9">
   <title>Painel do Professor</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icone.svg" type="image/svg+xml">
@@ -14,12 +14,14 @@
   <meta name="apple-mobile-web-app-title" content="Painel 9º">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/casca.css">
   <link rel="stylesheet" href="css/componentes.css">
   <link rel="stylesheet" href="css/planejar.css">
   <link rel="stylesheet" href="css/questoes.css">
   <link rel="stylesheet" href="css/turma.css">
   <link rel="stylesheet" href="css/abertas.css">
   <link rel="stylesheet" href="css/contas.css">
+  <link rel="stylesheet" href="css/hoje.css">
 </head>
 <body>
   <header class="topo">
@@ -27,21 +29,29 @@
       <span class="topo__titulo">Painel do Professor</span>
       <span class="topo__sub" id="topo-turma">Matemática 9º Ano</span>
     </div>
-    <nav class="abas" aria-label="Seções do painel">
-      <a href="#/painel" data-aba="painel">Painel</a>
-      <a href="#/turma" data-aba="turma">Turma</a>
-      <a href="#/habilidades" data-aba="habilidades">Habilidades</a>
-      <a href="#/contas" data-aba="contas">Contas</a>
-      <a href="#/questoes" data-aba="questoes">Questões</a>
-      <a href="#/abertas" data-aba="abertas">Abertas</a>
-      <a href="#/liberacao" data-aba="liberacao">Liberação</a>
-      <a href="#/simulados" data-aba="simulados">Simulados</a>
-      <a href="#/importar" data-aba="importar">Importar</a>
-      <a href="#/exportar" data-aba="exportar">Exportar</a>
-      <a href="#/documentos" data-aba="documentos">Documentos</a>
-      <a href="#/config" data-aba="config">Configurações</a>
-    </nav>
+    <button type="button" class="busca-botao" id="busca-abrir" aria-haspopup="dialog"><span>Buscar</span> <kbd>Ctrl K</kbd></button>
   </header>
+
+  <nav class="areas" aria-label="Áreas do painel">
+    <a href="#/hoje" data-area="hoje"><span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg></span>Hoje</a>
+    <a href="#/painel" data-area="turma"><span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.4a3.2 3.2 0 0 1 0 5.6M17.5 13.9A5.5 5.5 0 0 1 20.5 19"/></svg></span>Turma</a>
+    <a href="#/liberacao" data-area="aula"><span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM12 16v4M8 20h8"/><path d="m10 8.5 4 2.5-4 2.5z"/></svg></span>Aula</a>
+    <a href="#/importar" data-area="ajustes"><span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span>Ajustes</a>
+  </nav>
+  <nav class="abas" aria-label="Telas desta área" data-vazia>
+    <a href="#/painel" data-aba="painel" hidden>Alunos</a>
+    <a href="#/turma" data-aba="turma" hidden>Chamada</a>
+    <a href="#/habilidades" data-aba="habilidades" hidden>Habilidades</a>
+    <a href="#/contas" data-aba="contas" hidden>Contas</a>
+    <a href="#/liberacao" data-aba="liberacao" hidden>Liberação</a>
+    <a href="#/simulados" data-aba="simulados" hidden>Simulados</a>
+    <a href="#/questoes" data-aba="questoes" hidden>Questões</a>
+    <a href="#/abertas" data-aba="abertas" hidden>Abertas</a>
+    <a href="#/importar" data-aba="importar" hidden>Importar</a>
+    <a href="#/exportar" data-aba="exportar" hidden>Exportar</a>
+    <a href="#/documentos" data-aba="documentos" hidden>Documentos</a>
+    <a href="#/config" data-aba="config" hidden>Configurações</a>
+  </nav>
 
   <main id="conteudo" tabindex="-1">
     <p class="carregando">Carregando...</p>

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { calcularTurma, faixaDeUso, resolverPeriodo } from '../js/analytics/metrics.js';
 import { detectarRisco, corSituacao } from '../js/analytics/risk-detector.js';
 
-const CONFIG = { meta_streak: 3, risco_acerto_minimo: 50, risco_dias_sem_exportar: 10 };
+const CONFIG = { dias_sem_estudar: 7, meta_sessoes_semana: 3, risco_acerto_minimo: 50, risco_dias_sem_exportar: 10 };
 const HOJE = '2026-03-20';
 
 function aluno(ra, { dias = [], acertos = [], streak = 0, exportou = '2026-03-19', desafio = [] } = {}) {
@@ -22,21 +22,28 @@ function aluno(ra, { dias = [], acertos = [], streak = 0, exportou = '2026-03-19
   };
 }
 
-test('risco: nenhum, um e dois motivos', () => {
-  assert.equal(detectarRisco({ streak: 5, acerto: 80, diasSemExportar: 2 }, CONFIG).nivel, 'ok');
-  assert.equal(detectarRisco({ streak: 1, acerto: 80, diasSemExportar: 2 }, CONFIG).nivel, 'atencao');
-  const r = detectarRisco({ streak: 1, acerto: 40, diasSemExportar: 2 }, CONFIG);
+const bem = { diasSemEstudar: 1, missoes7: 3, respostas7: 20, acerto7: 80, diasSemExportar: 2 };
+const risco = (muda) => detectarRisco({ ...bem, ...muda }, CONFIG);
+
+test('quem precisa do professor: parou de estudar ou está errando muito', () => {
+  assert.deepEqual(risco({}), { motivos: [], nivel: 'ok' });
+  assert.deepEqual(risco({ diasSemEstudar: null, missoes7: 0 }), { motivos: ['Nunca fez uma missão'], nivel: 'risco' });
+  assert.deepEqual(risco({ diasSemEstudar: 9, missoes7: 0 }), { motivos: ['Sem estudar há 9 dias'], nivel: 'risco' });
+  const r = risco({ acerto7: 38, diasSemExportar: 12 });
   assert.equal(r.nivel, 'risco');
-  assert.equal(r.motivos.length, 2);
+  assert.deepEqual(r.motivos, ['Acerta 38% nesta semana', 'Sem enviar há 12 dias']);
 });
 
-test('risco: limites exatos não contam (streak 3, acerto 50, 10 dias)', () => {
-  assert.equal(detectarRisco({ streak: 3, acerto: 50, diasSemExportar: 10 }, CONFIG).nivel, 'ok');
-  assert.equal(detectarRisco({ streak: 3, acerto: 50, diasSemExportar: 11 }, CONFIG).nivel, 'atencao');
+test('para acompanhar: menos que a meta, acerto baixo ou sem enviar', () => {
+  assert.deepEqual(risco({ missoes7: 1 }), { motivos: ['1 de 3 missões nesta semana'], nivel: 'atencao' });
+  assert.deepEqual(risco({ acerto7: 55 }), { motivos: ['Acerta 55% nesta semana'], nivel: 'atencao' });
+  assert.equal(risco({ diasSemExportar: 11 }).nivel, 'atencao');
 });
 
-test('risco: sem respostas no período não gera motivo de acerto', () => {
-  assert.equal(detectarRisco({ streak: 4, acerto: null, diasSemExportar: 0 }, CONFIG).nivel, 'ok');
+test('limites exatos não contam, e poucas respostas não acusam ninguém', () => {
+  assert.equal(risco({ diasSemEstudar: 7, missoes7: 3, acerto7: 60, diasSemExportar: 10 }).nivel, 'ok');
+  assert.equal(risco({ respostas7: 9, acerto7: 10 }).nivel, 'ok');
+  assert.equal(risco({ respostas7: 0, acerto7: null }).nivel, 'ok');
 });
 
 test('cores do mini-mapa pela situação da habilidade', () => {
@@ -73,8 +80,9 @@ test('cards: ativos, sessões por semana, acerto e risco', () => {
   assert.equal(t.semanas, 1);
   assert.equal(t.resumo.sessoesPorSemana, 2.5); // (4 + 1) / 2 ativos; a sessão de 13/03 do aluno 3 fica fora
   assert.equal(t.resumo.acertoMedio, 75); // só o aluno 1 respondeu dentro do período: 3 de 4
-  assert.equal(t.resumo.emRisco, 2); // aluno 2 (streak 0) e aluno 3 (streak 1 e 19 dias sem exportar)
-  assert.equal(t.alunos[2].risco.nivel, 'risco');
+  assert.equal(t.resumo.emRisco, 2); // aluno 2 (parou há 10 dias) e aluno 3 (1 missão de 3 e sem enviar)
+  assert.deepEqual(t.alunos.map((a) => a.risco.nivel), ['ok', 'risco', 'atencao']);
+  assert.deepEqual([t.alunos[1].diasSemEstudar, t.alunos[2].missoes7], [10, 1]);
 });
 
 test('card de exportação: últimos 7 dias contando hoje, independente do filtro', () => {

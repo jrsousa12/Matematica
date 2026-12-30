@@ -9,7 +9,7 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
 
 .habilidades { margin: var(--esp-3) 0; padding: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
 .habilidades legend { padding: 0 var(--esp-1); font-size: var(--texto-xs); font-weight: 600; color: var(--cor-texto-suave); }
-#habs { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--esp-2); }
+#habs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: var(--esp-2); }
 .opcao { display: flex; gap: var(--esp-2); align-items: start; font-size: var(--texto-sm); }
 .opcao input { margin-top: 3px; }
 

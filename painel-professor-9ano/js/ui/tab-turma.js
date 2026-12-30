@@ -14,6 +14,7 @@ import { janelaCodigo, janelaCodigos, janelaAluno, janelaConferir } from './turm
 import { pedirParaApagar, tomarRetomada } from './janela-apagar.js';
 import { htmlLembrete, htmlRecado, copiarAgora } from './lembrete-copia.js';
 import { montarAvisos } from './avisos-erro.js';
+import { parametros } from '../util/endereco.js';
 
 const ESTADO = { ligado: ['Ligado', 'verde'], codigo: ['Código entregue', 'amarelo'], venceu: ['Código venceu', 'vermelho'], sem: ['Sem código', 'cinza'] };
 const VOLTAS = {
@@ -29,14 +30,14 @@ function htmlEntrar() {
   const aviso = volta?.naoLiberada
     ? `<p role="alert"><strong>Esta conta ainda não está liberada.</strong> Se é a sua, copie o número dela para a lista "professores" do Firebase: <code>${esc(volta.naoLiberada)}</code></p>`
     : volta ? `<p role="alert">${VOLTAS[volta]}</p>` : '';
-  return `<h1>Turma</h1><section class="cartao entrar"><h2>Receber o progresso sozinho</h2>
+  return `<h1>Chamada</h1><section class="cartao entrar"><h2>Receber o progresso sozinho</h2>
     <p>Entre com a sua conta Google. Depois disso, o progresso dos alunos ligados chega sempre que você abrir o painel, sem arquivo.</p>
     <ul><li>Só a sua conta vê a turma. Outra conta Google não entra.</li><li>O nome dos alunos fica neste computador e não vai para a nuvem.</li>
       <li>O painel não vê a sua senha. Ao fechar a aba, você sai da conta.</li></ul>${aviso}
     <button class="botao botao--principal" type="button" id="entrar-google">Entrar com o Google</button></section>`;
 }
 
-const htmlLista = (chamada) => `<h1>Turma</h1><section class="cartao entrar"><h2>Quem é da turma?</h2>
+const htmlLista = (chamada) => `<h1>Chamada</h1><section class="cartao entrar"><h2>Quem é da turma?</h2>
   <label for="chamada">Cole a lista da chamada, um aluno por linha, na ordem dos números.</label>
   <textarea class="lista-chamada" id="chamada" spellcheck="false">${esc(chamada.map((a) => `${a.numero} ${a.nome}`).join('\n'))}</textarea>
   <p class="suave">O número da linha vira o número da chamada. Se a lista já tiver números, eles são usados. Os nomes ficam só neste computador e no arquivo de backup.</p>
@@ -68,7 +69,7 @@ function htmlTurma(alunos, conferir, avisos) {
   const falta = alunos.filter(precisaDeCodigo).length;
   const lista = alunos.filter(FILTROS[filtro][1]);
   const filtros = Object.entries(FILTROS).map(([k, [nome, f]]) => `<button class="botao" type="button" data-filtro="${k}" aria-pressed="${k === filtro}">${nome} ${alunos.filter(f).length}</button>`).join('');
-  return `<h1>Turma</h1>${avisos.recado}<div id="faixa"></div>${avisos.lembrete}
+  return `<h1>Chamada</h1>${avisos.recado}<div id="faixa"></div>${avisos.lembrete}
     ${comNuvem ? '' : '<section class="cartao recebido"><div><strong>A nuvem ainda não está ligada</strong><p class="suave">Você já pode montar a lista e marcar os termos. Os códigos aparecem quando os projetos do Firebase existirem.</p></div></section>'}
     <section class="cartao"><div class="acoes-turma"><div class="filtro-turma" role="group" aria-label="Mostrar">${filtros}</div>
       ${comNuvem ? `<button class="botao botao--principal" type="button" id="gerar-todos" ${falta ? '' : 'disabled'}>${falta ? `Gerar códigos de quem falta (${falta})` : 'Ninguém espera código'}</button>` : ''}</div>
@@ -102,6 +103,8 @@ export async function renderizar(el, recado = '') {
   el.innerHTML = htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete });
   await montarFaixa(el.querySelector('#faixa'), redesenhar);
   await montarAvisos(el);
+  // Da tela Hoje ("avisos de erro"): desce até o cartão quando a tela entrar na página.
+  if (parametros().get('ver') === 'avisos') setTimeout(() => el.querySelector('#avisos-erro')?.scrollIntoView({ block: 'start' }));
   const achar = (n) => alunos.find((a) => a.numero === Number(n));
   const tentar = async (acao) => { const erro = await acao(); if (!erro) await redesenhar(); return erro; };
   const avisar = (texto) => { el.querySelector('#aviso-turma').textContent = texto ?? ''; };

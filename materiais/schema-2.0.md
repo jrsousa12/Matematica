@@ -41,6 +41,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 - `abertas` (opcional, desde o app 2.67.0 e o painel 1.21.0; atividades abertas, F10.4): `[{ atividade, texto, enviada_em }]`, até 2 envios por
   atividade (`9N2.3_a01`), texto de até 1.000 letras. O rascunho e a correção não vão. Sem mudar o `schema_version`. A troca de celular devolve.
 - `avisos` (opcional, desde o app 3.11.0 e o painel 1.25.0; "Avisar erro nesta questão"): `[{ questao_id, motivo, em }]`, um por questão, até 200.
+- `olimpiadas` (opcional, desde o app 3.12.0 e o painel 2.0.0): `{ certas: [ids], temas: ["obmep:contagem"], simulados: [{ chave: "obmep:1", melhor, maximo?, dia? }] }`. O treino ou o simulado em andamento não vai.
   `motivo`: `gabarito`, `enunciado`, `figura` ou `escrita`. Sem mudar o `schema_version`; o painel antigo ignora. A troca de celular devolve.
 - `contas` (opcional, desde o app 3.5.0 e o painel 1.23.0; "Contas do dia"): o treino do aluno: `comecou`, `degrau` (1 a 10), `completo`, `ultimoDia`,
   `bons` (`[{ dia, acertos }]`), `voltam` (contas erradas que voltam), `dias` (`{ "2027-03-01": degrau treinado }`) e `erros`

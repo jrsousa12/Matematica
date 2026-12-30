@@ -27,6 +27,7 @@ export const COPIAS = [
   ['app-matematica-9ano/js/motor/imagem.js', 'motor/imagem.js'],
   ['app-matematica-9ano/js/motor/abertas.js', 'motor/abertas.js'],
   ['app-matematica-9ano/js/motor/avisos.js', 'motor/avisos.js'],
+  ['app-matematica-9ano/js/motor/olimpiadas-envio.js', 'motor/olimpiadas-envio.js'],
   ['app-matematica-9ano/js/motor/contas.js', 'motor/contas.js'],
   ['app-matematica-9ano/js/motor/contas-numeros.js', 'motor/contas-numeros.js'],
   ['app-matematica-9ano/js/motor/contas-colunas.js', 'motor/contas-colunas.js'],

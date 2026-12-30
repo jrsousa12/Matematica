@@ -10,6 +10,7 @@ import {
 } from '../planejar/calendario.js';
 import { ordenarHabilidades } from '../compartilhado/motor/liberacao.js';
 import { htmlSecaoPausas, ligarPausas } from './pausas.js';
+import { htmlPublicar, ligarPublicar } from './publicar-liberacao.js';
 import { hoje } from '../util/datas.js';
 import { esc, baixar } from './comum.js';
 
@@ -48,6 +49,7 @@ export async function renderizar(el) {
         <label>Mesma data para todas<input type="date" id="data-todas" value="${dia}"></label>
         <button type="button" class="botao" id="aplicar-data">Aplicar a todas</button></div>
       <div id="abertas"></div><p class="suave" id="avisos-datas" role="status"></p></section>
+    <section class="cartao" id="publicar">${htmlPublicar(config.liberacao_publicada)}</section>
     <section class="cartao"><h2>Datas das provas</h2>
       <p class="suave">O aluno vê "Faltam N dias para a prova" na tela inicial (até 21 dias antes) e, na véspera, o plano da véspera. Deixe em branco a prova sem data.</p>
       <div class="filtros" id="provas">${PROVAS.map((p) => `<label>${esc(p.nome.replace(/^(a|o) /, '').replace(/^./, (c) => c.toUpperCase()))}
@@ -56,13 +58,13 @@ export async function renderizar(el) {
     <section class="cartao"><h2>Código para o quadro</h2>
       <p class="codigo-grande" id="codigo-liberacao"></p>
       <p class="suave">O aluno digita este código no app (Mapa do ano) e abre na hora as habilidades marcadas, sem esperar as datas e sem internet.</p></section>
-    <section class="cartao"><h2>Calendário para publicar</h2>
+    <details class="cartao"><summary>Sem a nuvem: publicar o arquivo calendario.json</summary>
       <p><button type="button" class="botao" id="baixar-calendario">Baixar calendario.json</button></p>
       <ol class="passos"><li>Baixe o arquivo pelo botão acima.</li>
         <li>No GitHub, abra a pasta <code>app-matematica-9ano/js/data/</code> da branch <code>main</code>.</li>
         <li>Clique em "Add file" e depois em "Upload files", arraste o <code>calendario.json</code> e confirme em "Commit changes".</li>
         <li>Espere cerca de 1 minuto. Os celulares baixam o calendário novo quando abrirem o app com internet.</li></ol>
-      <p class="suave">Ou peça numa sessão do Claude: "publique este calendario.json".</p></section>
+      <p class="suave">Ou peça numa sessão do Claude: "publique este calendario.json".</p></details>
     <section class="cartao"><h2>Alunos com a liberação atrasada</h2><div id="lista-atrasados"></div></section>`;
 
   const $ = (id) => el.querySelector(`#${id}`);
@@ -104,6 +106,7 @@ export async function renderizar(el) {
   $('baixar-calendario').addEventListener('click', () => {
     baixar(textoCalendario(montarCalendario(conteudo.habilidades, estado, dia)), 'calendario.json');
   });
+  ligarPublicar(el, () => montarCalendario(conteudo.habilidades, estado, dia), config);
   ligarPausas(el, () => estado.pausas ?? [], async (pausas) => {
     estado = { ...estado, pausas };
     await salvar();
