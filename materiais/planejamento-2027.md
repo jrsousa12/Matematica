@@ -220,7 +220,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
-| Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de a A3 ir para o `main` | a revisar |
+| Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de as telas (A3, prontas no `teste`) irem para o `main` | a revisar |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
 | Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
 | Fichas do pacote de 20/12 do 4º bimestre (14 habilidades) | `materiais/lotes/revisao-4bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (textos e 77 figuras, app 3.3.4, `teste`) |
@@ -285,7 +285,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 132 questões; esperam o professor.
 
-**30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada e motor (A2) feito, app 3.3.30 no `teste`; faltam A3 (telas), A4 (painel) e as olimpíadas.
+**30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada motor (A2) e telas com a missão do dia (A3) feitos, app 3.4.0 no `teste`; faltam A4 (painel) e as olimpíadas.
 
 **Falta, na ordem:**
 0. **Agora:** professor passa os 11 pedidos ao Gemini; Claude recebe, confere e monta as fichas. Depois, os pedidos do 2º ao 4º bimestre.

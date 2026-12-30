@@ -45,7 +45,7 @@ function verdadeiroFalso() {
     <p class="pequeno suave dica-teclado">No computador, você também pode apertar V ou F.</p>`;
 }
 
-function digitada(q) {
+export function digitada(q) {
   const dica = q.forma === 'decimal' ? 'Escreva na forma decimal, com vírgula.'
     : q.forma === 'fracao_irredutivel' ? 'Escreva como fração simplificada, por exemplo 3/4.'
       : 'Use o teclado. Frações: 3/4. Decimais: com vírgula.';

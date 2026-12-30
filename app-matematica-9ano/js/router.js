@@ -32,6 +32,8 @@ import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
 import * as ligar from './ui/ligar.js';
 import * as explicar from './ui/explicar.js';
+import * as contas from './ui/contas.js';
+import * as fazerContas from './ui/contas-fazer.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { liberarTudo } from './db/tudo-liberado.js';
@@ -59,6 +61,8 @@ const ROTAS = {
   loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'perfil' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
   caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
+  contas: { modulo: contas, titulo: 'Contas do dia', barra: true, aba: 'praticar' },
+  'fazer-contas': { modulo: fazerContas, titulo: 'Contas do dia', barra: false },
   glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'estudar' },
   colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'estudar' },
   tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'estudar' },

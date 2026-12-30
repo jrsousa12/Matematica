@@ -4,7 +4,7 @@ import { ICONES } from './icones.js';
 import { habilidadeDa } from '../motor/abertas.js';
 
 const DESTINOS = {
-  caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos/labs',
+  caderno: 'praticar', contas: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos/labs',
   glossario: 'estudar', colinhas: 'estudar', tabelas: 'estudar', extras: 'estudar',
   album: 'perfil', loja: 'perfil', habilidade: 'mapa', vespera: 'home', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', ligar: 'perfil', visual: 'configuracoes'
 };

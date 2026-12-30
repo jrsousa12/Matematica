@@ -26,7 +26,7 @@ async function novoAluno(ra = 'K7Q2M9') {
 async function cumprirTudo() {
   const g = (await missoes.obterMissoesHoje()) && await repo.obterConfig('missoes_dia');
   const trilha = Math.max(1, g.contagem.trilha);
-  await repo.definirConfig('missoes_dia', { ...g, contagem: { trilha, seguidas: 9, atual: 9, erros: 9, estudo: 1, relampago: 1 } });
+  await repo.definirConfig('missoes_dia', { ...g, contagem: { trilha, seguidas: 9, atual: 9, erros: 9, estudo: 1, relampago: 1, contas: 10 } });
 }
 // Só o grande esperando: o pequeno da missão da trilha já foi aberto.
 async function soGrande(dia) {

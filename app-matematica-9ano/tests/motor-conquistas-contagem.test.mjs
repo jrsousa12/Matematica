@@ -115,7 +115,7 @@ test('banco: o dia só conta quando todas as missões fecham, e uma vez', async 
   await contarMissao({ tipo: 'resposta', certa: false });
   assert.equal((await obterFeitos()).dias.length, 0);
   const tudo = [{ tipo: 'missao' }, { tipo: 'estudo' }, { tipo: 'relampago' }, ...Array.from({ length: 5 }, () => ({ tipo: 'resposta', certa: true })),
-    ...Array.from({ length: 3 }, () => ({ tipo: 'erro_revisado' }))];
+    ...Array.from({ length: 3 }, () => ({ tipo: 'erro_revisado' })), ...Array.from({ length: 10 }, () => ({ tipo: 'conta' }))];
   await contarMissao(...tudo);
   await contarMissao({ tipo: 'missao' });
   assert.equal((await obterFeitos()).dias.length, 1);

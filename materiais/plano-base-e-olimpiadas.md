@@ -1,6 +1,6 @@
 # Plano: operações básicas, OBMEP e OLITEF (pedido do professor, 30/12/2026)
 
-**Situação: plano e prévia aprovados em 30/12/2026, tudo A** (prévia: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s, cópia em `materiais/pranchas-contas/`). **A2 (motor) feita em 30/12, app 3.3.30 no `teste`; nenhuma tela ainda.** Próxima: A3, telas e missão.
+**Situação: plano e prévia aprovados em 30/12/2026, tudo A** (prévia: https://claude.ai/artifact/F4F7JDuNtazZXYbehfUu1s, cópia em `materiais/pranchas-contas/`). **A2 (motor) e A3 (telas e missão) feitas em 30/12, app 3.4.0 no `teste`.** Próxima: A4, painel.
 
 **Pedido:** os alunos têm bastante dificuldade em operações básicas e isso merece um olhar especial; e treino para a OBMEP e a OLITEF.
 
@@ -65,13 +65,18 @@ Fontes lidas só por resumo de busca (Agência Brasil, blogs de vestibular, Toda
 - **Escolhas do motor, que o professor pode mudar:** sondagem com uma conta por degrau (errou ou pulou, ganha outra; duas erradas, começa ali; quem acerta tudo começa no 10); os 2 dias bons não precisam ser seguidos; refazer no mesmo dia treina, mas não conta; voltam até 3 erradas por dia; fração certa sem simplificar vale, com o aviso "Dá para simplificar"; não há descida de degrau; depois do 10º, as 10 contas vêm misturadas.
 - Textos para revisar: `materiais/lotes/textos-contas.md` (`node ferramentas/ficha-contas.mjs`).
 
+## As telas (A3), para quem fizer a A4
+
+- `js/db/contas-repo.js` guarda em `config` "contas": `{ treino, rodada }`. O `treino` tem o degrau, `bons` (`{ dia, acertos }`), `tipos` (certas e total por tipo) e `erros` (contagem por código): é o que a exportação e o painel precisam.
+- Nada disso sai do celular ainda: exportação, nuvem e painel são a A4.
+
 ## Etapas (depois das decisões; uma por conversa)
 
 | Parte | O que entra | Prazo | Modelo |
 | :-: | :--- | :--- | :-: |
 | A1 ✅ 30/12 (aprovada, tudo A) | Prévia das telas do treino de contas ("Contas do dia") | janeiro | Opus |
 | A2 ✅ 30/12 (app 3.3.30, `teste`) | Motor das contas: degraus, sondagem, erros reconhecidos, testes | janeiro | Opus |
-| A3 | Telas no app e missão do dia | janeiro | Sonnet |
+| A3 ✅ 30/12 (app 3.4.0, `teste`) | Telas no app e missão do dia | janeiro | Sonnet |
 | A4 | Degraus no painel (exportação e nuvem) | antes da turma | Opus |
 | B1 | 5 alternativas no app, nos conferidores e no painel | fevereiro | Opus |
 | B2 | Prévia e tela "Olimpíadas"; pedido da OBMEP ao Gemini | março | Opus |

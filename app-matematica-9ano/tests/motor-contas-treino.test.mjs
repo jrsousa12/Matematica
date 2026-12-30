@@ -70,12 +70,13 @@ test('fim do dia: 8 de 10 em dois dias, mesmo separados, sobe de degrau', () => 
   assert.deepEqual([fraco.bom, fraco.faltamDias], [false, 1]);
   const b = dia(fraco.treino, '2027-03-05', 10);
   assert.deepEqual([b.subiu, b.treino.degrau, b.treino.bons, b.faltamDias], [true, 4, [], 2]);
+  assert.deepEqual([b.degrau, b.dias], [3, [{ dia: '2027-03-01', acertos: 8 }, { dia: '2027-03-05', acertos: 10 }]]);
 });
 
 test('fim do dia: refazer no mesmo dia treina, mas não conta de novo', () => {
   const t = noDegrau(2), c = feito(T.contasDoDia(t, '2027-03-01', 'ana'), 10);
   const a = T.fecharDia(t, '2027-03-01', c), b = T.fecharDia(a.treino, '2027-03-01', c);
-  assert.deepEqual([b.valeu, b.bom, b.subiu, b.treino.bons, b.treino.tipos.tabuada.feitas], [false, false, false, ['2027-03-01'], 14]);
+  assert.deepEqual([b.valeu, b.bom, b.subiu, b.treino.bons, b.treino.tipos.tabuada.feitas], [false, false, false, [{ dia: '2027-03-01', acertos: 10 }], 14]);
 });
 
 test('fim do dia: erradas entram na volta, a certa sai, e o resumo guarda tipos e erros', () => {
@@ -90,7 +91,7 @@ test('fim do dia: erradas entram na volta, a certa sai, e o resumo guarda tipos 
 });
 
 test('último degrau: dois dias bons completam o caminho, que não sobe mais', () => {
-  const t = noDegrau(10, { bons: ['2027-03-01'] }), dez = (x, d) => T.fecharDia(x, d, feito(T.contasDoDia(x, d, 'ana'), 9));
+  const t = noDegrau(10, { bons: [{ dia: '2027-03-01', acertos: 8 }] }), dez = (x, d) => T.fecharDia(x, d, feito(T.contasDoDia(x, d, 'ana'), 9));
   const a = dez(t, '2027-03-02');
   assert.deepEqual([a.subiu, a.treino.completo, a.treino.degrau, a.faltamDias], [true, true, 10, 0]);
   const b = dez(a.treino, '2027-03-03');

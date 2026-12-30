@@ -1,5 +1,5 @@
 // Contas do dia (A2): ponto de partida, as 10 contas de cada dia e a subida de degrau. Funções puras; quem grava é a tela (A3).
-// Treino: { degrau, comecou, bons: [dias com 8 ou mais no degrau atual], voltam: [códigos], ultimoDia, completo, tipos, erros }
+// Treino: { degrau, comecou, bons: [{ dia, acertos }, só com 8 ou mais, no degrau atual], voltam: [códigos], ultimoDia, completo, tipos, erros }
 import { sorteioDe, embaralhar } from './embaralhar.js';
 import { ULTIMO_DEGRAU, contaDe, novaConta, tiposDoDegrau } from './contas.js';
 
@@ -60,6 +60,7 @@ export function contasDoDia(treino, dia, semente) {
 const contar = (mapa, chave, n = 1) => ({ ...mapa, [chave]: (mapa[chave] ?? 0) + n });
 
 // respostas: [{ id, certa, codigo }], codigo = erro reconhecido por corrigirConta(). Não muda o treino recebido.
+// dias = os dias bons que contaram, com o de hoje; degrau = o que o aluno treinou (antes de subir).
 // valeu = false quando o dia já tinha sido fechado: as contas a mais treinam, mas não dão dia bom nem moedas.
 export function fecharDia(treino, dia, respostas) {
   const acertos = respostas.filter((r) => r.certa).length, valeu = treino.ultimoDia !== dia, novo = { ...treino, ultimoDia: dia };
@@ -71,8 +72,9 @@ export function fecharDia(treino, dia, respostas) {
   const feitas = new Set(respostas.map((r) => r.id)), erradas = respostas.filter((r) => !r.certa).map((r) => r.id);
   novo.voltam = [...treino.voltam.filter((id) => !feitas.has(id)), ...new Set(erradas)].slice(-GUARDADAS);
   const bom = valeu && !treino.completo && acertos >= MINIMO_BOM;
-  if (bom) novo.bons = [...treino.bons, dia];
+  if (bom) novo.bons = [...treino.bons, { dia, acertos }];
+  const dias = novo.bons;
   const subiu = novo.bons.length >= DIAS_BONS;
   if (subiu) { novo.bons = []; if (treino.degrau === ULTIMO_DEGRAU) novo.completo = true; else novo.degrau = treino.degrau + 1; }
-  return { treino: novo, acertos, total: respostas.length, valeu, bom, subiu, faltamDias: novo.completo ? 0 : DIAS_BONS - novo.bons.length };
+  return { treino: novo, acertos, total: respostas.length, valeu, bom, subiu, dias, degrau: treino.degrau, faltamDias: novo.completo ? 0 : DIAS_BONS - novo.bons.length };
 }

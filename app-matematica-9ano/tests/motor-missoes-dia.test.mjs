@@ -2,14 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TIPOS, QUANTAS, disponiveis, sortearMissoes, missoesDoDia, registrar, progresso } from '../js/motor/missoes-dia.js';
 
-const tudo = { podeMissao: true, semLiberacao: false, errosNoCaderno: 7, temEstudo: true, podeRelampago: true };
+const tudo = { podeMissao: true, semLiberacao: false, errosNoCaderno: 7, temEstudo: true, podeRelampago: true, podeContas: true };
 const dia = '2027-03-01';
 
 test('só entram as missões que dá para cumprir hoje', () => {
   assert.deepEqual(disponiveis(tudo), Object.keys(TIPOS));
   assert.deepEqual(disponiveis({ ...tudo, errosNoCaderno: 0 }).includes('erros'), false);
-  assert.deepEqual(disponiveis({ ...tudo, semLiberacao: true }), ['erros', 'estudo', 'relampago']);
-  assert.deepEqual(disponiveis({ ...tudo, podeMissao: false, temEstudo: false, podeRelampago: false }), ['erros']);
+  assert.deepEqual(disponiveis({ ...tudo, semLiberacao: true }), ['erros', 'estudo', 'relampago', 'contas']);
+  assert.deepEqual(disponiveis({ ...tudo, podeContas: false, podeMissao: false, temEstudo: false, podeRelampago: false }), ['erros']);
   assert.deepEqual(disponiveis(), []);
   // Sem erros no caderno, nenhum sorteio traz "revisar erros".
   for (let d = 1; d <= 28; d += 1) {
@@ -30,6 +30,17 @@ test('3 por dia, sem repetir, e o mesmo sorteio para a mesma data e o mesmo alun
   // Com menos de 3 possíveis, vêm as que houver; sem nenhuma, a lista fica vazia.
   assert.deepEqual(sortearMissoes(dia, { errosNoCaderno: 2, temEstudo: true }).ids.sort(), ['erros', 'estudo']);
   assert.deepEqual(sortearMissoes(dia, {}).ids, []);
+});
+
+test('as contas do dia são sempre uma das 3, no meio; as outras duas são sorteadas', () => {
+  for (let d = 1; d <= 28; d += 1) {
+    const s = sortearMissoes(`2027-02-${String(d).padStart(2, '0')}`, tudo, 'x');
+    assert.deepEqual([s.ids[1], s.ids.length, s.metas.contas], ['contas', 3, 10]);
+  }
+  assert.deepEqual(sortearMissoes(dia, { podeContas: true }).ids, ['contas']);
+  let e = sortearMissoes(dia, { podeContas: true });
+  for (let i = 0; i < 12; i += 1) e = registrar(e, { tipo: 'conta' }, dia);
+  assert.deepEqual(progresso(e).lista[0], { id: 'contas', titulo: 'Faça as 10 contas do dia', meta: 10, feito: 10, pct: 100, cumprida: true });
 });
 
 test('metas: revisar até 3 erros (menos, se o caderno tem menos) e acertar 5 seguidas', () => {
@@ -56,7 +67,7 @@ test('registrar soma cada acontecimento sem mexer no objeto recebido', () => {
   let e = ini;
   for (const tipo of ['missao', 'erro_revisado', 'erro_revisado', 'estudo', 'relampago']) e = registrar(e, { tipo }, dia);
   assert.deepEqual(ini.contagem, {});
-  assert.deepEqual(e.contagem, { trilha: 1, seguidas: 0, atual: 0, erros: 2, estudo: 1, relampago: 1 });
+  assert.deepEqual(e.contagem, { trilha: 1, seguidas: 0, atual: 0, erros: 2, estudo: 1, relampago: 1, contas: 0 });
   assert.equal(registrar(e, { tipo: 'outro' }, dia), e);
   assert.equal(registrar(e, { tipo: 'missao' }, '2027-03-02'), e); // de outro dia, ignora
   assert.equal(registrar(null, { tipo: 'missao' }, dia), null);
