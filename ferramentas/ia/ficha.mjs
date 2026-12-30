@@ -7,7 +7,7 @@ function bloco(q, avisos, limpar, codigo, imagens) {
   if (q.imagem) l.push(...linhasImagem(q, imagens.info[q.id], imagens.conferencia[q.id], imagens.caminho), '');
   if (COMO_MULTIPLA.includes(q.tipo)) {
     q.alternativas.forEach((a, i) => {
-      const letra = 'ABCD'[i];
+      const letra = 'ABCDE'[i];
       l.push(`- ${letra}${letra === q.correta ? ' (certa)' : ''}: ${limpar(a)}${letra === q.correta ? '' : `  \n  _erro:_ ${limpar(q.explicacao_alternativas[letra])}`}`);
     });
   } else if (q.tipo === 'numerica') {

@@ -42,7 +42,7 @@ export function conferirConta(q, conta) {
   let gabs;
   if (q.tipo === 'numerica' || q.tipo === 'calculo_guiado') { const l = lerNumero(q.tipo === 'numerica' ? q.resposta : q.correta?.at(-1)); gabs = [l && l.valor]; }   // guiado: último passo
   else {
-    const alt = limparEnunciado(q.alternativas?.['ABCD'.indexOf(q.correta)] ?? '');
+    const alt = limparEnunciado(q.alternativas?.['ABCDE'.indexOf(q.correta)] ?? '');
     gabs = [valorAlternativa(alt)];
     if (/%\s*$/.test(alt)) gabs.push(valorAlternativa(alt.replace(/%\s*$/, '')));
   }

@@ -11,7 +11,7 @@ import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 import { htmlFalaCorrecao } from './mascote-fala.js';
 import { lerSozinhoSeLigado } from './voz.js';
-import { dicaPermitida, alternativaRiscada, totalDicas } from '../motor/loja.js';
+import { dicaPermitida, alternativasRiscadas, totalDicas } from '../motor/loja.js';
 import { lojaDoDia, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
 import { marcaDoPonto } from './questao-visuais.js';
@@ -82,7 +82,7 @@ function telaQuestao(sessao, questao, titulos) {
     </div>`;
 }
 
-// Dica grátis do dia ou comprada na Loja (V6.7, F3.5): só em questão difícil de múltipla escolha, fora de prova; risca uma errada.
+// Dica grátis do dia ou comprada na Loja (V6.7, F3.5): só em questão difícil de múltipla escolha, fora de prova; risca erradas até sobrarem 3.
 async function oferecerDica(container, sessao, questao) {
   const loja = await lojaDoDia();
   if (sessoes.semCorrecao(sessao) || !dicaPermitida(questao, sessao.tipo, loja)) return;
@@ -91,8 +91,10 @@ async function oferecerDica(container, sessao, questao) {
     <span aria-hidden="true">${ICONES.dica || ''}</span> Usar uma dica (você tem ${totalDicas(loja)})</button>`);
   const botao = cartao.querySelector('#usar-dica');
   botao.addEventListener('click', async () => {
-    const alvo = cartao.querySelector(`.alternativa[data-valor="${alternativaRiscada(questao)}"]`);
-    if (alvo) { alvo.disabled = true; alvo.classList.add('alternativa--riscada'); }
+    alternativasRiscadas(questao).forEach((letra) => {
+      const alvo = cartao.querySelector(`.alternativa[data-valor="${letra}"]`);
+      if (alvo) { alvo.disabled = true; alvo.classList.add('alternativa--riscada'); }
+    });
     botao.remove();
     await usarDica(questao.id);
   });

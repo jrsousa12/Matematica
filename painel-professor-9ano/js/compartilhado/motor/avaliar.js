@@ -1,11 +1,14 @@
 // Corrige a resposta de uma questão. Formatos: múltipla escolha, verdadeiro ou falso, numérica e, na Etapa 6,
-// lacuna e predição (como a múltipla escolha: letra A a D), análise do erro (número da linha), ordenar, ligar pares
+// lacuna e predição (como a múltipla escolha: letra A a D, ou A a E nas questões de olimpíada), análise do erro (número da linha), ordenar, ligar pares
 // e cálculo guiado. Função pura.
 //   bruto: letra, "V"/"F", texto digitado, número da linha, ou lista (ordenar, ligar pares, cálculo guiado).
 //   Devolve { lida, correta, resposta, motivo }: lida = false quando um texto digitado não é número (a tela pede de novo,
 //   sem contar erro); resposta = texto curto que vai para o registro (listas viram "a | b | c").
 
 import { conferirNumerica } from './resposta-numerica.js';
+
+// Letras das alternativas: 4 em toda questão, 5 só nas de olimpíada (campo "prova"; B1, 30/12/2026).
+export const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 
 const LISTA = (v) => (Array.isArray(v) ? v : []);
 const juntar = (v) => LISTA(v).map((x) => (Array.isArray(x) ? x.join(' = ') : String(x ?? ''))).join(' | ');

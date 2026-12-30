@@ -64,6 +64,22 @@ try {
   });
   confere('Próxima percorre cada habilidade até o fim', paradas === 0, `${paradas} parada(s)`);
   confere(`as ${vistas} questões de todas as habilidades mostram a resposta certa`, vistas > 100 && semResposta === 0, `${semResposta} sem resposta`);
+  // Questão de olimpíada (5 alternativas): a primeira vira uma de A a E, só nesta página, sem mudar o arquivo.
+  const ctx5 = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1280, height: 900 } });
+  const p5 = await ctx5.newPage();
+  await p5.route('**/js/data/2027/bimestre-*.json', async (rota) => {
+    const r = await rota.fetch(); const dados = await r.json();
+    for (const q of dados.questoes) if (q.tipo === 'multipla_escolha') Object.assign(q, { prova: 'obmep', alternativas: [...q.alternativas, 'a quinta'], correta: 'E' });
+    await rota.fulfill({ response: r, json: dados });
+  });
+  await p5.goto('http://localhost:8083/#/questoes');
+  await p5.waitForSelector('.questao-professor');
+  for (let i = 0; i < 40 && !(await p5.$('.alternativas--grande')); i++) await p5.click('#q-proxima');
+  const l5 = await p5.$$eval('.alternativas--grande li', (l) => l.map((x) => x.textContent.trim()));
+  confere('questão de 5 alternativas: letras de A a E, com a E certa', l5.length === 5 && l5.every((t, i) => t.startsWith(`${'ABCDE'[i]})`)) && /^E\) a quinta resposta certa/.test(l5[4]), l5.join(' | '));
+  await p5.click('#q-projetor'); await p5.click('[data-p="rev"]');
+  confere('projetor: a alternativa E aparece e fica marcada', /^E\) a quinta/.test((await p5.textContent('.projetor-alts li.certa')).trim()));
+  await ctx5.close();
   // Modo projetor: abre na questão da tela, resposta escondida até pedir, Anterior/Próxima e Fechar.
   await page.selectOption('#sel-habilidade', { index: 0 });
   await page.click('#q-projetor');

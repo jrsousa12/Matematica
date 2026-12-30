@@ -1,6 +1,7 @@
 // Regras do schema 2.0 (ano por habilidades), níveis 2 e 3 do validador. Formato: materiais/schema-2.0.md.
 
 import { MAX_TEXTO } from '../compartilhado/motor/abertas.js';
+import { LETRAS } from '../compartilhado/motor/avaliar.js';
 import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
@@ -33,7 +34,8 @@ export function estrutura2(s) {
 // cálculo guiado gravam um texto curto ("a | b | c"), como a numérica.
 export function respostaCoerente(tipo, resposta) {
   if (resposta === null) return true;
-  if (['multipla_escolha', 'lacuna', 'predicao'].includes(tipo)) return ['A', 'B', 'C', 'D'].includes(resposta);
+  if (tipo === 'multipla_escolha') return LETRAS.includes(resposta); // E: só nas de olimpíada
+  if (tipo === 'lacuna' || tipo === 'predicao') return LETRAS.slice(0, 4).includes(resposta);
   if (tipo === 'analise_erro') return /^[1-9]$/.test(resposta);
   if (tipo === 'verdadeiro_falso') return resposta === 'V' || resposta === 'F';
   return ehTexto(resposta);

@@ -71,6 +71,10 @@ test('conferência por conta: numérica, múltipla escolha e verdadeiro ou falso
   assert.deepEqual(rodar({ id: 'x', tipo: 'numerica', enunciado: 'Quantas ficou?', resposta: '8' }).cont.pendente, ['x']);
   const me = { id: 'x', tipo: 'multipla_escolha', enunciado: 'Calcule 3 + 4.', alternativas: ['6', '7', '8', '9'], correta: 'A' };
   assert.match(rodar(me).falhas[0], /letra B/);
+  const olimpiada = { ...me, prova: 'obmep', alternativas: ['5', '6', '8', '9', '7'], correta: 'E' };
+  assert.equal(rodar(olimpiada).falhas.length, 0);
+  assert.match(rodar({ ...olimpiada, correta: 'A' }).falhas[0], /letra E/);
+  assert.match(rodar({ ...olimpiada, prova: undefined }).falhas[0], /invalidas/);
   assert.equal(rodar({ id: 'x', tipo: 'verdadeiro_falso', correta: true }).cont.vf, 1);
 });
 
@@ -128,7 +132,7 @@ test('respostas compactas: letra, valor com vírgula e recusa de linha ilegível
   const r = lerRespostas('# comentário\n\n9A1.1 001C 002=10.5 003=7/9');
   assert.deepEqual(r.lidas, { '9A1.1_q001': 'C' });
   assert.deepEqual(r.solucoes, { '9A1.1_q002': '10,5', '9A1.1_q003': '7/9' });
-  assert.throws(() => lerRespostas('9A1.1 001E'), /ilegível/);
+  assert.throws(() => lerRespostas('9A1.1 001F'), /ilegível/);
   assert.throws(() => lerRespostas('9A1.1 001C 001D'), /repetida/);
 });
 

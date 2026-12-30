@@ -6,13 +6,12 @@ import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
 import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
-import { respostaDada } from '../motor/avaliar.js';
+import { LETRAS, respostaDada } from '../motor/avaliar.js';
 import { esc } from './comum.js';
 import { botaoPassos } from './passos.js';
 import { htmlImagem } from './imagem-ampliar.js';
 import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
 
-const LETRAS = ['A', 'B', 'C', 'D'];
 export const TECLAS = [
   ['7', '7'], ['8', '8'], ['9', '9'], ['apagar', 'Apagar'],
   ['4', '4'], ['5', '5'], ['6', '6'], ['-', '−'],
@@ -34,7 +33,7 @@ function multipla(q) {
       <span class="alternativa__letra" aria-hidden="true">${LETRAS[i]}</span>
       <span><span class="sr">Alternativa ${LETRAS[i]}: </span>${alt}</span>
     </button></li>`).join('')}</ul>
-    <p class="pequeno suave dica-teclado">No computador, você também pode apertar A, B, C ou D.</p>`;
+    <p class="pequeno suave dica-teclado">No computador, você também pode apertar ${q.alternativas.length === 5 ? 'A, B, C, D ou E' : 'A, B, C ou D'}.</p>`;
 }
 
 function verdadeiroFalso() {

@@ -128,5 +128,5 @@ O arquivo 1.0 é convertido para o 2.0 ao entrar, sem mudar o arquivo original:
 ## 10. Regras que o validador confere (parte 2b, feita: `js/import/regras-2.js`)
 
 Mantém os 4 níveis de hoje (JSON válido, estrutura, tipos e valores, turma). No nível 3 do 2.0 entram:
-`resposta` coerente com o `tipo` (letra A a D, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,
+`resposta` coerente com o `tipo` (letra A a D, ou A a E na múltipla escolha de olimpíada, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,
 `tipo`, `origem`, `situacao` e `medalha` dentro das listas acima, e `acertos` nunca maior que `total`.

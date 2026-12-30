@@ -276,7 +276,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 | Tipo | Campos próprios |
 | :--- | :--- |
-| `multipla_escolha` | `alternativas` (4), `correta` (letra A–D), `explicacao_alternativas` (motivo das 3 erradas) |
+| `multipla_escolha` | `alternativas` (4), `correta` (letra A–D), `explicacao_alternativas` (motivo das 3 erradas). Com `prova` (`obmep` ou `olitef`): 5 alternativas, A–E (B1, 30/12/2026) |
 | `numerica` | `resposta` (texto, ex.: `"-1/4"`), `forma` opcional (`fracao_irredutivel` ou `decimal`), `erros_previstos: [{ resposta, motivo }]` opcional |
 | `verdadeiro_falso` | `correta` (`true`/`false`); uma afirmação só, no `enunciado` |
 
@@ -297,7 +297,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **30/12, prévia da B1 (sem código no app nem no painel):** questões com 5 alternativas, com 3 decisões à espera do professor (https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx, cópia em `materiais/pranchas-5-alternativas/`); lista dos lugares a mudar no plano `materiais/plano-base-e-olimpiadas.md`.
+- **30/12, app 3.6.0 e painel 1.24.0 (`teste`): questões com 5 alternativas (B1), decisões B, B, A.** Só nas questões com `prova` (OBMEP e OLITEF): opções de 52 px, dica que risca 2, tecla E, correção, caderno, painel, conferidores e modelo do professor. A primeira alternativa deixou de encostar no enunciado em todas as questões. Prévia: https://claude.ai/artifact/VBfXq44Efhd4Vm7QsFe5wx, cópia em `materiais/pranchas-5-alternativas/`.
 - **30/12, app 3.5.0 e painel 1.23.0 (`teste`): "Contas do dia" no painel (A4), decisões tudo A.** Aba Contas (`js/ui/tab-contas.js`, regras em `js/analytics/contas.js`) e parte na ficha (`contas-aluno.js`). O treino passou a guardar `dias` (`{ dia: degrau treinado }`) e `erros` por dia, com chave `tipo:código` e só dos 28 últimos dias; saíram `tipos` e a contagem só por código. Campo opcional `contas` na exportação (schema 2.1), conferido na volta por `normalizarTreino` e juntado por `juntarTreinos` (`js/motor/contas-juntar.js`): vale o degrau mais alto, e dia bom em cada celular conta para subir. O fim da rodada dispara o envio à nuvem. Nome de cada erro para o professor em `js/analytics/contas-erros.js`; o exemplo é calculado pelo motor e um teste cobra nome para todo erro. "Dias no degrau" conta do dia mais novo para trás, até treinar em outro degrau. A ficha do aluno deixou de vazar no celular.
 - **30/12, prévia da A4 (sem código no app nem no painel):** "Contas do dia" no painel, com degraus da turma, erros e ficha do aluno; 4 decisões, depois aprovadas tudo A (https://claude.ai/artifact/HBh46EeTBP1sDACVWj9opV, cópia em `materiais/pranchas-contas-painel/`).
 - **30/12, app 3.4.0 (`teste`): telas das "Contas do dia" (A3).** Bloco em Praticar, ponto de partida (com "Pular"), caminho dos 10 degraus em estrelas, conta em pé com correção na hora, fim do dia e subida; missão "Faça as 10 contas do dia", sempre uma das 3. Tudo em `config` "contas" (`js/db/contas-repo.js`), gravado a cada resposta. 10 moedas só na primeira rodada do dia; "Treinar mais 10" não dá moedas nem conta dia. A conta do ponto de partida respondida conta para a missão; a pulada, não. No app de teste, tocar num degrau treina nele. Exportação e painel ficam para a A4. Teste: `e2e-contas.mjs`.

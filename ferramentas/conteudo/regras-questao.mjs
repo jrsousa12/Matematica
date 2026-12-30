@@ -11,12 +11,15 @@ import { problemasDaResolucao } from './regras-resolucao.mjs';
 export const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso', ...TIPOS_NOVOS];
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
 export const FONTES = ['autoral', 'variacao', 'publica', 'ia'];
-export const LETRAS = ['A', 'B', 'C', 'D'];
+export const LETRAS = ['A', 'B', 'C', 'D', 'E'];
+// Questão de olimpíada leva "prova" e 5 alternativas; as outras, sempre 4, como no SAEB (B1, 30/12/2026).
+export const PROVAS = ['obmep', 'olitef'];
+export const quantasAlternativas = (q) => (q.tipo === 'multipla_escolha' && PROVAS.includes(q.prova) ? 5 : 4);
 const USOS = ['pratica', 'diagnostica'];
 const TAGS = ['span', 'strong', 'b', 'em', 'i', 'sup', 'sub'];
 const RE_ID = /^(b\d{2}_q\d{2}|9[NAGME][12]\.\d+_q\d{3})$/;
 const COMUNS = ['id', 'habilidade', 'tipo', 'dificuldade', 'contextualizada', 'fonte', 'uso', 'ativa', 'enunciado', 'figura', 'imagem',
-  'explicacao_acerto', 'explicacao_erro', 'conta', 'resolucao', 'arquivo', 'habilidadeDoArquivo'];
+  'explicacao_acerto', 'explicacao_erro', 'conta', 'resolucao', 'prova', 'arquivo', 'habilidadeDoArquivo'];
 const DO_TIPO = {
   multipla_escolha: ['alternativas', 'correta', 'explicacao_alternativas'],
   numerica: ['resposta', 'forma', 'erros_previstos'],
@@ -32,12 +35,12 @@ export function problemasDoTipo(q) {
   const p = [];
   if (TIPOS_NOVOS.includes(q.tipo)) return problemasTipoNovo(q, (x) => problemasDoTipo({ ...x, tipo: 'multipla_escolha' }));
   if (q.tipo === 'multipla_escolha') {
-    const alts = q.alternativas;
-    if (!Array.isArray(alts) || alts.length !== 4 || !alts.every(texto)) return ['precisa de 4 alternativas com texto'];
-    if (new Set(alts.map((a) => a.trim())).size < 4) p.push('alternativas repetidas');
-    if (!LETRAS.includes(q.correta)) p.push(`"correta" precisa ser A, B, C ou D (veio ${JSON.stringify(q.correta)})`);
+    const alts = q.alternativas, n = quantasAlternativas(q), letras = LETRAS.slice(0, n);
+    if (!Array.isArray(alts) || alts.length !== n || !alts.every(texto)) return [`precisa de ${n} alternativas com texto${n === 5 ? ' (questão de olimpíada)' : ''}`];
+    if (new Set(alts.map((a) => a.trim())).size < n) p.push('alternativas repetidas');
+    if (!letras.includes(q.correta)) p.push(`"correta" precisa ser ${letras.slice(0, -1).join(', ')} ou ${letras.at(-1)} (veio ${JSON.stringify(q.correta)})`);
     const motivos = q.explicacao_alternativas ?? {};
-    LETRAS.filter((l) => l !== q.correta).forEach((l) => { if (!texto(motivos[l])) p.push(`alternativa ${l} sem motivo do erro`); });
+    letras.filter((l) => l !== q.correta).forEach((l) => { if (!texto(motivos[l])) p.push(`alternativa ${l} sem motivo do erro`); });
     if (motivos[q.correta]) p.push('a alternativa correta não deve ter motivo de erro');
   } else if (q.tipo === 'numerica') {
     const gab = lerNumero(q.resposta);
@@ -73,6 +76,7 @@ export function conferirQuestao(q, ctx) {
   ['enunciado', 'explicacao_acerto', 'explicacao_erro'].forEach((c) => { if (!texto(q[c])) p.push(`sem "${c}"`); });
   if (q.figura !== undefined) validarFigura(q.figura).forEach((e) => p.push(`figura: ${e}`));
   p.push(...problemasImagem(q));
+  if (q.prova !== undefined && !PROVAS.includes(q.prova)) p.push(`"prova" precisa ser ${PROVAS.join(' ou ')} (veio ${JSON.stringify(q.prova)})`);
   p.push(...problemasDoTipo(q));
   p.push(...problemasDaResolucao(q));
   if (q.conta !== undefined && !texto(q.conta)) p.push('"conta" precisa ser um texto com a conta (ex.: "3/4 + 1/2")');

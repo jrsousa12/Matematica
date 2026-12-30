@@ -19,6 +19,7 @@ Para todos: `Tipo:` (múltipla escolha, numérica ou verdadeiro ou falso), `Difi
 `Enunciado:`, `Acertou:` (por que está certo) e `Errou:` (o caminho certo).
 
 - **Múltipla escolha:** quatro linhas `A) ...`, `B) ...`, `C) ...`, `D) ...`, com `*` no fim da certa; e uma linha `Erro A: motivo` para cada errada (não para a certa).
+- **Questão de olimpíada (OBMEP ou OLITEF):** acrescente `Prova: OBMEP` ou `Prova: OLITEF` e escreva cinco linhas, de `A)` a `E)`. As outras questões continuam com 4.
 - **Numérica:** `Resposta: -1/4` (como o aluno deve digitar), `Forma: fração irredutível` ou `decimal` (opcional) e `Erro 1/4: motivo` para até 3 respostas erradas comuns.
 - **Verdadeiro ou falso:** `Gabarito: verdadeiro` ou `falso`.
 - **Passo a passo (opcional, em qualquer tipo):** de 2 a 6 linhas `Resolução 1: explicação | conta`, em ordem. A conta é opcional e curta (até 26 sinais); a explicação tem até 30 palavras.

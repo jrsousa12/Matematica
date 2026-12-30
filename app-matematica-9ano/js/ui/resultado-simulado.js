@@ -2,11 +2,9 @@
 // e revisão das erradas com a explicação.
 
 import { obterQuestaoHab } from '../db/hab-repo.js';
-import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
+import { avaliarResposta, respostaCerta, LETRAS } from '../motor/avaliar.js';
 import { enunciadoQuestao } from './questao-ui.js';
 import { esc } from './comum.js';
-
-const LETRAS = ['A', 'B', 'C', 'D'];
 
 // Texto de uma resposta: na múltipla escolha, a letra e a alternativa; no V/F, a palavra; na numérica, o que foi digitado.
 function textoResposta(q, valor) {

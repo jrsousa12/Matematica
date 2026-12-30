@@ -3,12 +3,11 @@
 
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { esc } from './comum.js';
-import { respostaCerta } from '../compartilhado/motor/avaliar.js';
+import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
 import { htmlImagem } from './imagem-questao.js';
 
 const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 
-const LETRAS = ['A', 'B', 'C', 'D'];
 const DIFICULDADE = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
 
 // O texto da questão já traz HTML próprio do conteúdo (frações em <span class="frac">); só a figura vira descrição.

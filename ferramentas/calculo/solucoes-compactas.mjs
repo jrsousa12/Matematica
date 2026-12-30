@@ -8,7 +8,7 @@ export function lerRespostas(texto) {
     if (!linha.trim() || linha.startsWith('#')) continue;
     const [habilidade, ...itens] = linha.trim().split(/\s+/);
     for (const item of itens) {
-      const m = item.match(/^(\d{3})(?:([A-D])|=(-?[\d.,]+(?:\/\d+)?))$/);
+      const m = item.match(/^(\d{3})(?:([A-E])|=(-?[\d.,]+(?:\/\d+)?))$/);
       if (!m) throw new Error(`resposta ilegível em ${habilidade}: ${item}`);
       const id = `${habilidade}_q${m[1]}`;
       if (solucoes[id] || lidas[id]) throw new Error(`resposta repetida: ${id}`);

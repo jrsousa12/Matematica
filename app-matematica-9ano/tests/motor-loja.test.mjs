@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativaRiscada, ofertaDoDia, precoHoje, gastar, AVATARES, avatarTem, avatarAtual, escolherAvatar, creditarGratis, gastarDica, totalDicas, LIMITE_DICAS_GRATIS } from '../js/motor/loja.js';
+import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativasRiscadas, ofertaDoDia, precoHoje, gastar, AVATARES, avatarTem, avatarAtual, escolherAvatar, creditarGratis, gastarDica, totalDicas, LIMITE_DICAS_GRATIS } from '../js/motor/loja.js';
 
 const item = (id) => ITENS.find((i) => i.id === id);
 const dia = '2027-02-15';
@@ -40,10 +40,22 @@ test('dica só em difícil de múltipla escolha, fora do simulado, com estoque',
   assert.ok(!dicaPermitida(q, 'simulado', { dicas: 1 }));
   assert.ok(!dicaPermitida(q, 'missao', { dicas: 0 }));
   assert.ok(!dicaPermitida({ ...q, dificuldade: 'media' }, 'missao', { dicas: 1 }));
-  const r = alternativaRiscada(q);
-  assert.notEqual(r, 'B');
-  assert.equal(alternativaRiscada(q), r);
+  const r = alternativasRiscadas(q);
+  assert.equal(r.length, 1);
+  assert.notEqual(r[0], 'B');
+  assert.deepEqual(alternativasRiscadas(q), r);
   assert.equal(gastar({ dicas: 1 }, 'dicas').dicas, 0);
+});
+
+test('dica numa questão de 5 alternativas: risca 2 erradas diferentes e sobram 3', () => {
+  const vistas = new Set();
+  for (let i = 0; i < 40; i++) {
+    const r = alternativasRiscadas({ id: `q${i}`, correta: 'E', alternativas: ['1', '2', '3', '4', '5'] });
+    assert.equal(new Set(r).size, 2);
+    assert.ok(!r.includes('E'));
+    r.forEach((l) => vistas.add(l));
+  }
+  assert.deepEqual([...vistas].sort(), ['A', 'B', 'C', 'D']);
 });
 
 test('símbolos do perfil: 3 de graça, os outros se compram; só usa o que tem', () => {

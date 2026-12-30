@@ -67,6 +67,14 @@ test('distratores realistas: um atrai mais e alguns nunca saem', () => {
   assert.equal(conta[q.correta], undefined);
 });
 
+test('distratores numa questão de 5 alternativas: 4 erradas, pesos somam 1', () => {
+  for (let i = 0; i < 12; i++) {
+    const pesos = pesosDosErros({ id: `q${i}`, tipo: 'multipla_escolha', correta: 'E', alternativas: ['1', '2', '3', '4', '5'] });
+    assert.deepEqual(pesos.map(([l]) => l).sort(), ['A', 'B', 'C', 'D']);
+    assert.ok(Math.abs(pesos.reduce((t, [, p]) => t + p, 0) - 1) < 1e-9);
+  }
+});
+
 test('bimestre encerrado vira resumo por questão, sem perder respostas', () => {
   const s = simular('2026-05-10'); // passa dos 70 dias do 1º bimestre
   assert.equal(validar(s).ok, true);

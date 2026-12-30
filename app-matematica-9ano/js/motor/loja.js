@@ -1,10 +1,12 @@
 // Loja (V6.7): moedas com 3 usos (decisão do professor, plano V6 seção 12). Regras puras, sem banco.
 // Moeda só se ganha estudando; nada é pago com dinheiro. Estoque e temas ficam em config "loja" e vão na exportação.
-//  - dica: risca uma alternativa errada numa questão difícil de múltipla escolha (missão, treino, revisão; nunca
+//  - dica: risca uma alternativa errada (2 nas de 5) numa questão difícil de múltipla escolha (missão, treino, revisão; nunca
 //    no simulado nem na diagnóstica). A resposta conta normalmente; o uso fica registrado no log de eventos.
 //  - proteção da sequência: guarda a sequência num dia perdido quando a proteção da semana já foi usada.
 //  - temas do céu: trocam as cores do céu; alguns só abrem em níveis mais altos.
 //  - símbolos do perfil (F2.4): 3 de graça (preço 0) e 5 comprados; ficam fora de ITENS (não entram na oferta do dia).
+
+import { LETRAS } from './avaliar.js';
 
 export const ITENS = [
   { id: 'dica', tipo: 'estoque', nome: 'Dica', preco: 30, maximo: 5, icone: 'dica',
@@ -96,11 +98,11 @@ export const gastarDica = (loja) => { const l = normalizarLoja(loja); return l.d
 export const dicaPermitida = (q, origem, loja) => totalDicas(loja) > 0 && q.tipo === 'multipla_escolha'
   && q.dificuldade === 'dificil' && !['simulado', 'diagnostica'].includes(origem);
 
-// Qual alternativa errada riscar: uma das 3 erradas, sempre a mesma para a mesma questão.
-export function alternativaRiscada(q) {
-  const erradas = ['A', 'B', 'C', 'D'].filter((x) => x !== q.correta);
+// Quais erradas riscar: sobram sempre 3 opções (1 riscada nas questões de 4, 2 nas de 5), sempre as mesmas para a mesma questão.
+export function alternativasRiscadas(q) {
+  const erradas = LETRAS.slice(0, q.alternativas?.length ?? 4).filter((x) => x !== q.correta);
   const n = [...String(q.id || '')].reduce((t, c) => (t * 31 + c.charCodeAt(0)) >>> 0, 3);
-  return erradas[n % erradas.length];
+  return Array.from({ length: erradas.length - 2 }, (_, i) => erradas[(n + i) % erradas.length]);
 }
 
 export const gastar = (loja, campo, n = 1) => { const l = normalizarLoja(loja); l[campo] = Math.max(0, l[campo] - n); return l; };

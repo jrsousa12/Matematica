@@ -4,13 +4,11 @@
 import * as hab from '../db/hab-repo.js';
 import { listarErros, totalErros } from '../motor/caderno.js';
 import { iniciarTreinoErros, sessaoEmAndamento } from '../motor/sessao.js';
-import { respostaCerta } from '../motor/avaliar.js';
+import { respostaCerta, LETRAS } from '../motor/avaliar.js';
 import { enunciadoQuestao } from './questao-ui.js';
 import { esc, toast, plural, NOME_BIMESTRE } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 import { htmlEstado } from './estados.js';
-
-const LETRAS = ['A', 'B', 'C', 'D'];
 
 // Texto da resposta certa: "B) 12", "7,5", "Verdadeiro".
 function textoCerto(q) {

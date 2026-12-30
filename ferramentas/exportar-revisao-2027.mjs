@@ -29,7 +29,7 @@ function questao(q, L) {
   if (q.figura) L.push(`    - Figura: ${q.figura.molde}${q.figura.descricao ? ` (${limpa(q.figura.descricao)})` : ''}`);
   if (COMO_MULTIPLA.includes(q.tipo)) {
     q.alternativas.forEach((a, i) => {
-      const l = 'ABCD'[i], m = q.explicacao_alternativas?.[l];
+      const l = 'ABCDE'[i], m = q.explicacao_alternativas?.[l];
       L.push(`    - ${l}) ${limpa(a)}${l === q.correta ? '  **(correta)**' : m ? ` (por que está errada: ${limpa(m)})` : ''}`);
     });
   } else if (q.tipo === 'numerica') {

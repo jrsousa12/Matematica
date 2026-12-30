@@ -4,9 +4,9 @@
 
 import { criarRng } from './simulador.mjs';
 
-const LETRAS = ['A', 'B', 'C', 'D'];
+const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 const LETRA = ['multipla_escolha', 'lacuna', 'predicao']; // tipos que gravam uma letra
-// Pesos dos 3 distratores (somam 1); o zero é o distrator que ninguém escolhe.
+// Pesos dos 3 distratores (somam 1; nas de 5 alternativas o 4º herda metade do 1º); o zero é o distrator que ninguém escolhe.
 const PADROES = [[0.6, 0.3, 0.1], [0.45, 0.45, 0.1], [0.7, 0.3, 0], [0.5, 0.35, 0.15], [0.8, 0.2, 0]];
 const CHANCE_DIGITACAO_LIVRE = 0.2; // na numérica, erro fora dos erros previstos
 
@@ -39,8 +39,9 @@ export function pesosDosErros(q) {
   const rng = criarRng(hash(q.id));
   const padrao = PADROES[Math.floor(rng() * PADROES.length)];
   if (LETRA.includes(q.tipo)) {
-    const erradas = embaralhar(LETRAS.filter((l) => l !== q.correta), rng);
-    return erradas.map((l, i) => [l, padrao[i]]);
+    const erradas = embaralhar(LETRAS.slice(0, q.alternativas?.length ?? 4).filter((l) => l !== q.correta), rng);
+    const pesos = erradas.length === 4 ? [padrao[0] / 2, padrao[1], padrao[2], padrao[0] / 2] : padrao;
+    return erradas.map((l, i) => [l, pesos[i]]);
   }
   if (q.tipo === 'numerica') {
     const previstos = embaralhar((q.erros_previstos || []).map((e) => e.resposta), rng);
