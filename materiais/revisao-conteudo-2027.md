@@ -13211,13 +13211,13 @@ Obs.: ____________________
     - Erro: Descubra o valor de 1 (12) e multiplique por 9.
     - Obs.: ____________________
 
-- [ ] **9A2.1_q111** (múltipla escolha, difícil, contextualizada, fonte: autoral) Ana pinta um muro sozinha em 6 horas. Beto pinta o mesmo muro sozinho em 3 horas. Trabalhando juntos, mantendo o mesmo ritmo, em quantas horas eles pintam o muro inteiro?
-    - A) 2  **(correta)**
-    - B) 4,5 (por que está errada: 4,5 é a média de 6 e 3, mas trabalhando juntos o tempo tem de ser menor que o de cada um sozinho.)
-    - C) 1,5 (por que está errada: 1,5 subestima o tempo; em 1 hora eles completam metade do muro, não dois terços.)
-    - D) 3 (por que está errada: 3 é o tempo de Beto sozinho. Com a ajuda de Ana, leva menos tempo.)
-    - Acerto: Correto! Em 1 hora, Ana faz (1/6) do muro e Beto faz (1/3). Juntos fazem (1/6) + (2/6) = (1/2) por hora, terminando em 2 horas.
-    - Erro: A resposta certa é 2. Some as frações do muro pintadas em 1 hora ((1/6) + (1/3) = (1/2)) e inverta o resultado.
+- [ ] **9A2.1_q111** (múltipla escolha, difícil, contextualizada, fonte: autoral) Ana pinta um muro sozinha em 12 horas. Beto pinta o mesmo muro sozinho em 4 horas. Trabalhando juntos, mantendo o mesmo ritmo, em quantas horas eles pintam o muro inteiro?
+    - A) 3  **(correta)**
+    - B) 8 (por que está errada: 8 é a média de 12 e 4, mas trabalhando juntos o tempo tem de ser menor que o de cada um sozinho.)
+    - C) 2 (por que está errada: Em 2 horas eles pintam só (2/3) do muro. Falta mais 1 hora.)
+    - D) 4 (por que está errada: 4 é o tempo de Beto sozinho. Com a ajuda de Ana, leva menos tempo.)
+    - Acerto: Correto! Em 1 hora, Ana faz (1/12) do muro e Beto faz (1/4). Juntos fazem (1/12) + (3/12) = (4/12) = (1/3) por hora, terminando em 3 horas.
+    - Erro: A resposta certa é 3. Some as frações do muro pintadas em 1 hora ((1/12) + (1/4) = (1/3)) e inverta o resultado.
     - Obs.: ____________________
 
 ### 9N2.2: Contagem (princípio multiplicativo)

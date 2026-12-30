@@ -28,11 +28,11 @@ test('treino: continua no meio, volta só com as erradas e dá moedas uma vez', 
   const antes = await moedas(), t = await O.abrirTreino('obmep', 'numeros'), q = lista.find((x) => x.id === t.ids[0]);
   assert.equal((await O.responderTreino(q, errada(q))).certa, false);
   assert.equal((await O.abrirTreino('obmep', 'numeros')).respostas.length, 1);
-  assert.deepEqual((await treinar(() => true)).fim, { acertos: 7, total: 8, certas: 7, doTema: 8, moedas: 0 });
+  assert.deepEqual((await treinar(() => true)).fim, { acertos: 9, total: 10, certas: 9, doTema: 10, moedas: 0 });
   const so = await treinar(() => true);
   assert.deepEqual([so.ids, so.fim.moedas], [[q.id], 10]);
   assert.equal(await moedas(), antes + 10);
-  assert.deepEqual((await treinar(() => false)).fim, { acertos: 0, total: 8, certas: 8, doTema: 8, moedas: 0 }); // já completo: errar não tira
+  assert.deepEqual((await treinar(() => false)).fim, { acertos: 0, total: 10, certas: 10, doTema: 10, moedas: 0 }); // já completo: errar não tira
   assert.equal(await moedas(), antes + 10);
 });
 

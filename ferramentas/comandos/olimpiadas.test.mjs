@@ -20,6 +20,7 @@ test('confere tudo e grava as duas fichas; pede uma só; prova que não existe m
   const r = caixa.rodar([CMD]);
   assert.equal(r.status, 0, r.saida);
   assert.match(caixa.ler('materiais/lotes/olimpiada-obmep.md'), /### obmep_q04 · difícil · simulado 1[\s\S]*Figura: [\s\S]*\*\*\(certa\)\*\*[\s\S]*Passo 1:/);
+  assert.match(caixa.ler('materiais/lotes/olimpiada-obmep.md'), /### obmep_q41 · fácil · só treino/);
   assert.match(caixa.ler('materiais/lotes/olimpiada-olitef.md'), /Resposta de conceito/);
   assert.doesNotMatch(caixa.rodar([CMD, 'obmep']).saida, /OLITEF/);
   assert.match(caixa.rodar([CMD, 'enem']).saida, /Uso:/);
@@ -27,7 +28,7 @@ test('confere tudo e grava as duas fichas; pede uma só; prova que não existe m
 
 test('defeitos plantados numa questão: FALHA em cada um', () => {
   const r = comDefeito('obmep', (l) => {
-    Object.assign(l[0], { id: 'x1', tema: 'x', parte: 'x', caderno: 3, dificuldade: 'x', dica: 'x', explicacao_acerto: ' ', enunciado: 'um '.repeat(71) });
+    Object.assign(l[0], { id: 'x1', tema: 'x', parte: 'x', caderno: 4, dificuldade: 'x', dica: 'x', explicacao_acerto: ' ', enunciado: 'um '.repeat(71) });
     delete l[1].resolucao; l[2].tipo = 'numerica'; l[3].figura = { molde: 'nada', dados: {} }; l[4].id = l[5].id;
     l[6].alternativas.pop(); l[7].enunciado = '<img src=x>'; l[8].prova = 'enem';
   });
@@ -58,9 +59,9 @@ test('montagem do simulado: falta questão, dificuldade, tema, letra e pontos', 
   }).saida, /simulado 2: letra A é a certa em 8[\s\S]*letra B é a certa em 0/);
 });
 
-test('publicar leva as 80 só para o app e para em defeito', () => {
+test('publicar leva as 100 só para o app e para em defeito', () => {
   assert.equal(caixa.rodar(['ferramentas/publicar-conteudo.mjs']).status, 0);
-  assert.equal(caixa.lerJson('app-matematica-9ano/js/data/2027/olimpiadas.json').length, 80);
+  assert.equal(caixa.lerJson('app-matematica-9ano/js/data/2027/olimpiadas.json').length, 100);
   assert.throws(() => caixa.ler('painel-professor-9ano/js/data/2027/olimpiadas.json'));
   assert.match(comDefeito('olitef', (l) => { l[0].caderno = 9; }, ['ferramentas/publicar-conteudo.mjs']).saida, /FALHA\s+olitef_q01/);
 });

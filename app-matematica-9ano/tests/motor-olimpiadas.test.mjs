@@ -2,15 +2,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { CADERNOS, PROVAS, corrigirSimulado, doSimulado, doTema, idsDoTreino, pontosDe, quantasCertas, textoDuracao, textoRelogio } from '../js/motor/olimpiadas.js';
+import { CADERNOS, PROVAS, SO_TREINO, corrigirSimulado, doSimulado, doTema, idsDoTreino, pontosDe, quantasCertas, textoDuracao, textoRelogio } from '../js/motor/olimpiadas.js';
 
 const lista = JSON.parse(readFileSync(new URL('../js/data/2027/olimpiadas.json', import.meta.url), 'utf8'));
 const gabarito = (l) => Object.fromEntries(l.map((q) => [q.id, q.correta]));
 
-test('cada tema tem 8 questões, das fáceis para as difíceis', () => {
+test('cada tema tem 10 questões (8 dos simulados e 2 só de treino), das fáceis para as difíceis', () => {
   for (const p of Object.values(PROVAS)) for (const t of p.temas) {
     const l = doTema(lista, p.id, t.id);
-    assert.equal(l.length, 8, t.id);
+    assert.deepEqual([l.length, l.filter((q) => q.caderno === SO_TREINO).length], [10, 2], t.id);
     const niveis = l.map((q) => ['facil', 'media', 'dificil'].indexOf(q.dificuldade));
     assert.deepEqual(niveis, [...niveis].sort());
   }
@@ -41,7 +41,7 @@ test('treino: só as que faltam acertar; com tudo certo, o tema inteiro', () => 
   const l = doTema(lista, 'obmep', 'logica'), certas = { [l[0].id]: true, [l[3].id]: true };
   assert.equal(quantasCertas(l, certas), 2);
   assert.deepEqual(idsDoTreino(l, certas), l.filter((_, i) => i !== 0 && i !== 3).map((q) => q.id));
-  assert.equal(idsDoTreino(l, Object.fromEntries(l.map((q) => [q.id, true]))).length, 8);
+  assert.equal(idsDoTreino(l, Object.fromEntries(l.map((q) => [q.id, true]))).length, 10);
 });
 
 test('relógio e duração em texto', () => {

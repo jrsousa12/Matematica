@@ -342,3 +342,5 @@ _Erro:_ A resposta certa é 48. Os múltiplos de 15 (que são 8) devem ser retir
 ---
 **Aprovado em 2026-12-30:** 21 questões entraram no banco.
 IDs definitivos: 9A2.1_q111 → 9A2.1_q111; 9A2.3_q087 → 9A2.3_q087; 9E2.1_q086 → 9E2.1_q086; 9E2.1_q087 → 9E2.1_q087; 9E2.4_q111 → 9E2.4_q111; 9G2.3_q089 → 9G2.3_q089; 9G2.4_q089 → 9G2.4_q089; 9M2.3_q086 → 9M2.3_q086; 9M2.4_q086 → 9M2.4_q086; 9N1.4_q098 → 9N1.4_q098; 9N2.1_q087 → 9N2.1_q087; 9N2.1_q088 → 9N2.1_q088; 9N2.2_q086 → 9N2.2_q086; 9N2.3_q139 → 9N2.3_q139; 9N2.3_q140 → 9N2.3_q140; 9N2.3_q141 → 9N2.3_q141; 9N2.3_q142 → 9N2.3_q142; 9N2.3_q143 → 9N2.3_q143; 9N2.3_q144 → 9N2.3_q144; 9N2.3_q145 → 9N2.3_q145; 9N2.4_q125 → 9N2.4_q125
+
+**Revisão do professor aplicada em 30/12/2026 (app 3.8.0):** a `9A2.1_q111` passou a ter 12 horas e 4 horas (resposta 3), porque repetia a `obmep_q38`. O texto acima é o anterior. Os outros itens da revisão já estavam resolvidos.

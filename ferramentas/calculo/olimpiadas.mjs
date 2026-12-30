@@ -57,6 +57,16 @@ const CONTAS = {
   obmep_q38: () => 1 / (1 / 6 + 1 / 3),
   obmep_q39: () => unico(ate(100).filter((x) => 3 * x + 2 === x + 10)),
   obmep_q40: () => unico(ate(39).map((n) => n / 10).filter((t) => Math.abs((1 - t / 6) - 2 * (1 - t / 4)) < 1e-9)),
+  obmep_q41: () => combinar(ate(3), ate(4)).length,
+  obmep_q42: () => conta(ate(999, 100), (n) => new Set(String(n)).size === 3 && [...String(n)].every((d) => '02457'.includes(d))),
+  obmep_q43: () => ate(50).reduce((h) => (h + 1) % 24, 15),
+  obmep_q44: () => ate(18).find((n) => combinar(ate(6, 0), ate(6, 0), ate(6, 0)).filter((c) => soma(c) === n).every((c) => Math.max(...c) >= 2)),
+  obmep_q45: () => conta(ate(100), (n) => (n % 4 === 0) !== (n % 6 === 0)),
+  obmep_q46: () => ate(500, 11).find((n) => n % 3 === 2 && n % 5 === 2),
+  obmep_q47: () => contorno([[0, 0], [10, 0], [10, 5], [0, 5]]),
+  obmep_q48: () => (unico(ate(144).filter((l) => l * l === 144)) / 2) ** 2,
+  obmep_q49: () => 40 * (1 - 1 / 4 - 1 / 5),
+  obmep_q50: () => 90 * (5 / 3) * (4 / 2),
   olitef_q01: () => 3200 - 900 - 1100 - 450 - 350,
   olitef_q03: () => 2400 * (100 - 30 - 25 - 15 - 10) / 100,
   olitef_q04: () => { const meses = (m) => ate(50).find((n) => 180 + n * m >= 1080); return meses(150) - meses(180); },
@@ -83,11 +93,18 @@ const CONTAS = {
   olitef_q31: () => { const d = 12 * 100 - conta(ate(12), (m) => m >= 6) * 150; return `${d > 0 ? 'Ana' : 'Bruno'}, com R$ ${Math.abs(d)},00 a mais`; },
   olitef_q35: () => unico(ate(100).filter((t) => Math.abs(1000 * (1 + t / 100) ** 2 - 1254.4) < 1e-6)),
   olitef_q39: () => { let total = 0, mes = 0, novos = 1; while (total <= 10000) { mes += 1; novos *= 5; total += novos; } return `No ${mes}º mês`; },
-  olitef_q40: () => 10 * 20 - 10 * 17
+  olitef_q40: () => 10 * 20 - 10 * 17,
+  olitef_q41: () => { const s = 2800 - 2950; return `${s < 0 ? 'Faltou' : 'Sobrou'} R$ ${Math.abs(s)},00`; },
+  olitef_q42: () => 1800 * (100 - 50 - 30) / 100,
+  olitef_q43: () => `O pacote de ${12 / 0.4 < 27 ? '400 g' : '1 kg'}`,
+  olitef_q44: () => 6 * 215 - 1200 * 0.95,
+  olitef_q45: () => unico(ate(100).filter((t) => Math.abs(200 * (1 + t / 100) - 230) < 1e-9)),
+  olitef_q46: () => Math.round((112 / 104 - 1) * 1000) / 10,
+  olitef_q48: () => 2000 * 1.05 ** 2
 };
 // Sem conta: a resposta é um conceito, conferido pelo professor
 export const CONCEITO = ['olitef_q02', 'olitef_q06', 'olitef_q10', 'olitef_q14', 'olitef_q25', 'olitef_q28', 'olitef_q29', 'olitef_q32',
-  'olitef_q33', 'olitef_q34', 'olitef_q36', 'olitef_q37', 'olitef_q38'];
+  'olitef_q33', 'olitef_q34', 'olitef_q36', 'olitef_q37', 'olitef_q38', 'olitef_q47', 'olitef_q49', 'olitef_q50'];
 
 // "R$ 1.331,00" → 1331; "4,5 horas" → 4.5; sem número → null
 export function numeroDe(texto) {

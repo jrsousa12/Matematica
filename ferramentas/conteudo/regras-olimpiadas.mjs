@@ -1,11 +1,11 @@
 // Regras das questões de olimpíada (B3 e C1): conteudo-2027/olimpiadas/obmep.json e olitef.json.
-// Formato: { id: "obmep_q01", prova, tema, parte (só OLITEF), caderno: 1 | 2, dificuldade, tipo: "multipla_escolha", enunciado, figura?,
+// Formato: { id: "obmep_q01", prova, tema, parte (só OLITEF), caderno: 1 | 2 | 3, dificuldade, tipo: "multipla_escolha", enunciado, figura?,
 // alternativas (5), correta, explicacao_alternativas, explicacao_acerto, explicacao_erro, resolucao (obrigatória) }.
-// Cada caderno é um simulado completo; a distribuição da OLITEF é a do regulamento de 2025 (6.4 e 6.6).
+// Os cadernos 1 e 2 são simulados completos e o 3 é só de treino; a distribuição da OLITEF é a do regulamento de 2025 (6.4 e 6.6).
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { validar } from '../../app-matematica-9ano/js/figuras/figuras.js';
-import { CADERNOS, DIFICULDADES, POR_SIMULADO, PROVAS, corrigirSimulado, doSimulado } from '../../app-matematica-9ano/js/motor/olimpiadas.js';
+import { CADERNOS, DIFICULDADES, POR_SIMULADO, PROVAS, SO_TREINO, corrigirSimulado, doSimulado } from '../../app-matematica-9ano/js/motor/olimpiadas.js';
 import { LETRAS, problemasDoTipo } from './regras-questao.mjs';
 import { problemasDaResolucao } from './regras-resolucao.mjs';
 import { palavras, problemasDeTexto } from './regras-texto.mjs';
@@ -33,7 +33,7 @@ export function problemasDaQuestao(q) {
   if (!new RegExp(`^${q.prova}_q\\d{2,3}$`).test(q.id)) p.push(`"id" precisa ser como ${q.prova}_q01`);
   if (!prova.temas.some((t) => t.id === q.tema)) p.push(`tema "${q.tema}" não existe`);
   if (!COMPOSICAO[q.prova][q.parte ?? '']) p.push(`"parte" "${q.parte ?? ''}" não existe na prova`);
-  if (!CADERNOS.includes(q.caderno)) p.push('"caderno" precisa ser 1 ou 2');
+  if (![...CADERNOS, SO_TREINO].includes(q.caderno)) p.push('"caderno" precisa ser 1, 2 ou 3 (só treino)');
   if (!DIFICULDADES.includes(q.dificuldade)) p.push('"dificuldade" fora do padrão');
   const estranhos = Object.keys(q).filter((k) => !CAMPOS.includes(k));
   if (estranhos.length) p.push(`campo(s) que não existem: ${estranhos.join(', ')}`);

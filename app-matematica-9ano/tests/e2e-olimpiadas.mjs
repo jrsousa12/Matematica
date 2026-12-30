@@ -1,9 +1,9 @@
 // Ponta a ponta das Olimpíadas (B2, B3 e C1): Praticar, escolha da prova, treino com solução comentada, continuar depois,
-// simulado com relógio, troca de resposta, entrega, resultado, tempo que acaba e as 80 questões desenhadas sem vazar.
+// simulado com relógio, troca de resposta, entrega, resultado, tempo que acaba e as 100 questões desenhadas sem vazar.
 // Uso: servidor na porta 8080 e  node tests/e2e-olimpiadas.mjs [--fotos]  (fotos em ferramentas/saida/fotos-olimpiadas/)
 import { mkdirSync, readFileSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
-import { doSimulado, doTema } from '../js/motor/olimpiadas.js';
+import { PROVAS, SO_TREINO, doSimulado, doTema } from '../js/motor/olimpiadas.js';
 
 const { ok, estado } = conferidor();
 const FOTOS = process.argv.includes('--fotos'), PASTA = new URL('../../ferramentas/saida/fotos-olimpiadas/', import.meta.url).pathname;
@@ -52,9 +52,9 @@ async function acertarTudo() {
   await tela('t-olimpiada-fim');
 }
 await acertarTudo();
-ok((await texto('.contas-placar')) === '7 de 8' && (await texto('#t-olimpiada-fim')).includes('Faltam 1') === false, 'fim do treino: 7 de 8, sem "Faltam 1"');
+ok((await texto('.contas-placar')) === '9 de 10' && (await texto('#t-olimpiada-fim')).includes('Faltam 1') === false, 'fim do treino: 9 de 10, sem "Faltam 1"');
 await page.click('#t-olimpiada-fim .botao'); await tela('t-olimpiada');
-ok((await texto('[data-tema="contagem"]')).includes('7 de 8'), 'trilha: 7 de 8 certas');
+ok((await texto('[data-tema="contagem"]')).includes('9 de 10'), 'trilha: 9 de 10 certas');
 await page.click('[data-tema="contagem"]'); await tela('t-fazer-olimpiada');
 ok((await daTela()).id === errou && await page.locator('.pontos span').count() === 1, 'próximo treino: só a que faltou');
 await acertarTudo();
@@ -112,7 +112,7 @@ await P.abrir('#/fazer-olimpiada/enem/x'); await tela('t-olimpiadas'); ok(true, 
 await P.abrir('#/fazer-olimpiada/olitef/simulado/2/fim'); await tela('t-olimpiada'); ok(true, 'resultado que não existe: volta para a trilha');
 ok(P.erros.length === 0, `sem erros no console${P.erros.length ? `: ${P.erros[0]}` : ''}`);
 
-// ---- As 80 questões no celular pequeno: nada vaza, 5 alternativas, figura desenhada
+// ---- As 100 questões no celular pequeno: nada vaza, 5 alternativas, figura desenhada
 await page.setViewportSize({ width: 320, height: 640 });
 const ruins = [];
 for (const [prov, c] of [['obmep', 1], ['obmep', 2], ['olitef', 1], ['olitef', 2]]) {
@@ -125,7 +125,21 @@ for (const [prov, c] of [['obmep', 1], ['obmep', 2], ['olitef', 1], ['olitef', 2
     if (FOTOS && x.figura) await page.locator('.card--questao').screenshot({ path: `${PASTA}q-${x.id}.png` });
   }
 }
-ok(!ruins.length, `as 80 questões cabem em 320 px, com figura e 5 alternativas${ruins.length ? `: ${ruins.join(', ')}` : ''}`);
+// As 20 extras só existem no treino: guarda um treino com elas e responde uma a uma
+for (const p of Object.values(PROVAS)) for (const { id: tema } of p.temas) {
+  const extras = doTema(lista, p.id, tema).filter((x) => x.caderno === SO_TREINO), g = await guardado();
+  g.treinos[`${p.id}:${tema}`] = { ids: extras.map((x) => x.id), respostas: [], fim: null };
+  await P.gravar('config', [{ key: 'olimpiadas', value: g }]);
+  await P.abrir(`#/fazer-olimpiada/${p.id}/${tema}`); await tela('t-fazer-olimpiada');
+  for (const x of extras) {
+    await page.waitForFunction((id) => document.querySelector('[data-questao]')?.dataset.questao === id, x.id);
+    await tocar(errada(x)); await page.waitForSelector('#proxima');
+    if (await page.locator('.alternativa').count() !== 5 || await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) ruins.push(x.id);
+    await page.click('#proxima');
+  }
+  await tela('t-olimpiada-fim');
+}
+ok(!ruins.length, `as 100 questões cabem em 320 px, com figura e 5 alternativas${ruins.length ? `: ${ruins.join(', ')}` : ''}`);
 await page.emulateMedia({ colorScheme: 'dark' }); await page.setViewportSize({ width: 390, height: 800 });
 await P.abrir('#/olimpiadas/obmep'); await tela('t-olimpiada'); await foto('escuro-obmep');
 await P.abrir('#/fazer-olimpiada/obmep/simulado/2'); await tela('t-simulado-olimpiada'); await tocar('C'); await foto('escuro-simulado');

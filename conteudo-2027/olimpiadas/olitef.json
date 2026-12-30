@@ -762,7 +762,7 @@
    "A": "É o valor do desconto, e não o preço final.",
    "B": "Tirou R$ 15,00, em vez de 15%.",
    "C": "Somou o desconto, em vez de tirar.",
-   "E": "Tirou só 10%."
+   "E": "Tirou só 10% (R$ 8,00), esquecendo os outros 5% (R$ 4,00)."
   },
   "explicacao_acerto": "Isso! O desconto é de R$ 12,00.",
   "explicacao_erro": "Calcule 15% de R$ 80,00 e tire do preço.",
@@ -1575,7 +1575,7 @@
   "caderno": 2,
   "dificuldade": "dificil",
   "tipo": "multipla_escolha",
-  "enunciado": "Num golpe de pirâmide, 5 pessoas entram no 1º mês. A cada mês, cada pessoa que acabou de entrar precisa trazer outras 5. Se todos os que entram moram numa cidade de 10.000 habitantes, em que mês começa a faltar gente?",
+  "enunciado": "Num golpe de pirâmide, 5 pessoas entram no 1º mês. A cada mês, cada pessoa que acabou de entrar precisa trazer outras 5. Se todos os que entram moram numa cidade de 10.000 habitantes, em que mês começa a faltar gente? (Considere que ninguém entra mais de uma vez.)",
   "alternativas": [
    "No 6º mês",
    "No 4º mês",
@@ -1648,6 +1648,369 @@
    {
     "texto": "O prejuízo é a diferença: R$ 30,00.",
     "conta": "200 - 170 = 30"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q41",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma família tem renda mensal de R$ 2.800,00. No mês passado gastou R$ 2.950,00. Qual foi o saldo do orçamento nesse mês?",
+  "alternativas": [
+   "Sobrou R$ 150,00",
+   "Faltou R$ 150,00",
+   "Faltou R$ 250,00",
+   "Saldo zero",
+   "Sobrou R$ 50,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Inverteu o sinal: o gasto foi maior que a renda.",
+   "C": "Errou a diferença entre 2.950 e 2.800.",
+   "D": "O saldo só seria zero se gastos e renda fossem iguais.",
+   "E": "O resultado foi negativo (déficit), não positivo."
+  },
+  "explicacao_acerto": "Isso! Gastar mais do que entra gera um déficit de R$ 150,00.",
+  "explicacao_erro": "Compare o que entrou (2.800) com o que saiu (2.950).",
+  "resolucao": [
+   {
+    "texto": "Subtraia os gastos da renda."
+   },
+   {
+    "texto": "Como o gasto é maior, faltaram R$ 150,00.",
+    "conta": "2950 - 2800 = 150"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q42",
+  "prova": "olitef",
+  "tema": "orcamento",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Rafa ganha R$ 1.800,00 por mês e quer aplicar a regra 50-30-20 (50% para essenciais, 30% para desejos e 20% para poupar). Quanto ele deve poupar por mês?",
+  "alternativas": [
+   "R$ 360,00",
+   "R$ 540,00",
+   "R$ 900,00",
+   "R$ 200,00",
+   "R$ 180,00"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou 30%, que é a parte dos desejos.",
+   "C": "Calculou 50%, que é a parte dos gastos essenciais.",
+   "D": "Usou R$ 200,00 fixos em vez de 20% da renda.",
+   "E": "Calculou apenas 10% da renda."
+  },
+  "explicacao_acerto": "Isso! 20% de R$ 1.800,00 corresponde a R$ 360,00 por mês.",
+  "explicacao_erro": "Na regra 50-30-20, poupar é 20%: calcule o dobro de 10% de 1.800.",
+  "resolucao": [
+   {
+    "texto": "10% de R$ 1.800,00 é R$ 180,00.",
+    "conta": "1800 ÷ 10 = 180"
+   },
+   {
+    "texto": "20% é o dobro: R$ 360,00.",
+    "conta": "2 × 180 = 360"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q43",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um produto custa R$ 12,00 no pacote de 400 g e R$ 27,00 no pacote de 1 kg da mesma marca. Qual opção tem menor preço por quilograma?",
+  "alternativas": [
+   "O pacote de 400 g",
+   "Os dois custam igual",
+   "Depende da cor da embalagem",
+   "O pacote de 1 kg",
+   "Não dá para comparar"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "No pacote de 400 g, o quilo sai a R$ 30,00, mais caro que R$ 27,00.",
+   "B": "R$ 30,00/kg é diferente de R$ 27,00/kg.",
+   "C": "A cor não muda o preço por quilograma.",
+   "E": "Basta passar os dois para a mesma unidade (1 kg)."
+  },
+  "explicacao_acerto": "Isso! O pacote de 1 kg sai mais barato por quilograma (R$ 27,00 contra R$ 30,00).",
+  "explicacao_erro": "Compare sempre na mesma unidade: calcule quanto custaria 1 kg no pacote de 400 g.",
+  "resolucao": [
+   {
+    "texto": "Cada 100 g do pacote menor custa R$ 3,00.",
+    "conta": "12 ÷ 4 = 3"
+   },
+   {
+    "texto": "Logo, 1 kg (10 vezes 100 g) custa R$ 30,00 no menor, contra R$ 27,00 no maior.",
+    "conta": "3 × 10 = 30"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q44",
+  "prova": "olitef",
+  "tema": "consumo",
+  "parte": "basica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um celular custa R$ 1.200,00 à vista. A loja oferece 5% de desconto no Pix ou pagamento em 6 parcelas iguais de R$ 215,00. Qual é a diferença em reais entre pagar parcelado e pagar no Pix?",
+  "alternativas": [
+   "R$ 90,00",
+   "R$ 150,00",
+   "R$ 60,00",
+   "R$ 120,00",
+   "R$ 180,00"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Comparou o parcelado com o preço cheio (1.200), esquecendo o desconto do Pix.",
+   "C": "É apenas o valor do desconto no Pix (5% de 1.200).",
+   "D": "Errou a soma entre o desconto e os juros do parcelamento.",
+   "E": "Calculou R$ 30,00 a mais na diferença."
+  },
+  "explicacao_acerto": "Isso! No Pix sai R$ 1.140,00 e parcelado sai R$ 1.290,00: diferença de R$ 150,00.",
+  "explicacao_erro": "Calcule os dois totais separados (no Pix e parcelado) e depois subtraia.",
+  "resolucao": [
+   {
+    "texto": "No Pix há 5% de desconto: R$ 60,00.",
+    "conta": "1200 × 0,05 = 60"
+   },
+   {
+    "texto": "Preço no Pix: R$ 1.140,00.",
+    "conta": "1200 - 60 = 1140"
+   },
+   {
+    "texto": "Total parcelado em 6 vezes: R$ 1.290,00.",
+    "conta": "6 × 215 = 1290"
+   },
+   {
+    "texto": "Diferença entre as duas formas: R$ 150,00.",
+    "conta": "1290 - 1140 = 150"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q45",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma conta de luz subiu de R$ 200,00 para R$ 230,00. Qual foi o aumento percentual?",
+  "alternativas": [
+   "30%",
+   "13%",
+   "15%",
+   "20%",
+   "12%"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Confundiu o aumento em reais (R$ 30,00) com a porcentagem.",
+   "B": "Dividiu 30 por 230 (valor final) em vez de 200 (valor inicial).",
+   "D": "Superestimou a porcentagem.",
+   "E": "Subestimou a razão 30/200."
+  },
+  "explicacao_acerto": "Isso! Um aumento de R$ 30,00 sobre R$ 200,00 equivale a 15%.",
+  "explicacao_erro": "Divida o aumento (30) pelo valor inicial (200) e transforme em porcentagem.",
+  "resolucao": [
+   {
+    "texto": "O aumento em reais foi de R$ 30,00.",
+    "conta": "230 - 200 = 30"
+   },
+   {
+    "texto": "Compare com o valor inicial de R$ 200,00: 15%.",
+    "conta": "(30 ÷ 200) × 100 = 15"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q46",
+  "prova": "olitef",
+  "tema": "porcentagem",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um título de renda fixa rendeu 12% em 1 ano, enquanto a inflação foi de 4%. Qual é o valor mais próximo do ganho real nesse ano?",
+  "alternativas": [
+   "16,0%",
+   "8,0%",
+   "3,0%",
+   "7,7%",
+   "6,2%"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Somou as taxas em vez de descontar a inflação.",
+   "B": "Apenas subtraiu 12% − 4%. O ganho real exato usa divisão de fatores.",
+   "C": "Dividiu 12 por 4, o que não calcula ganho real.",
+   "E": "Subestimou o valor de 1,12 ÷ 1,04 − 1."
+  },
+  "explicacao_acerto": "Isso! Dividindo 1,12 por 1,04 obtemos cerca de 1,0769, ou aproximadamente 7,7%.",
+  "explicacao_erro": "Use os fatores multiplicativos: divida (1 + rendimento) por (1 + inflação).",
+  "resolucao": [
+   {
+    "texto": "Fator de rendimento: 1,12. Fator de inflação: 1,04."
+   },
+   {
+    "texto": "Divida um pelo outro.",
+    "conta": "1,12 ÷ 1,04 ≈ 1,0769"
+   },
+   {
+    "texto": "Tirando 1 e passando para %, dá cerca de 7,7%."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q47",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "No Tesouro Direto, qual característica descreve o Tesouro Selic em comparação com títulos de prazo mais longo e prefixados?",
+  "alternativas": [
+   "Tem alto risco de perda no curto prazo",
+   "Acompanha a taxa básica de juros e tem alta liquidez",
+   "Só pode ser comprado por empresas",
+   "Nunca cobra imposto sobre o lucro",
+   "Não pode ser resgatado antes de 10 anos"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "É justamente o título mais estável para o curto prazo.",
+   "C": "Qualquer pessoa física pode investir no Tesouro Direto.",
+   "D": "Há Imposto de Renda sobre o rendimento no resgate ou vencimento.",
+   "E": "O Tesouro Selic permite pedir o resgate antes do vencimento."
+  },
+  "explicacao_acerto": "Isso! Por acompanhar a taxa Selic e ter baixa variação no dia a dia, é muito usado para reserva de emergência.",
+  "explicacao_erro": "O Tesouro Selic é conhecido pela segurança e pela facilidade de resgate.",
+  "resolucao": [
+   {
+    "texto": "O Tesouro Selic rende de acordo com a taxa básica de juros (Selic)."
+   },
+   {
+    "texto": "Ele tem baixa oscilação e pode ser resgatado rapidamente quando necessário."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q48",
+  "prova": "olitef",
+  "tema": "poupar",
+  "parte": "fixa",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um capital de R$ 2.000,00 foi aplicado a juros compostos de 5% ao ano durante 2 anos. Qual será o montante final?",
+  "alternativas": [
+   "R$ 2.100,00",
+   "R$ 2.200,00",
+   "R$ 2.205,00",
+   "R$ 2.210,00",
+   "R$ 2.300,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "É o montante após apenas 1 ano.",
+   "B": "É o montante em juros simples (R$ 100,00 por ano).",
+   "D": "Somou R$ 5,00 a mais no segundo ano.",
+   "E": "Superestimou o rendimento do período."
+  },
+  "explicacao_acerto": "Isso! No 2º ano, os 5% rendem sobre R$ 2.100,00 (+ R$ 105,00), chegando a R$ 2.205,00.",
+  "explicacao_erro": "Calcule ano por ano: aplique os 5% do 2º ano sobre o saldo do 1º ano.",
+  "resolucao": [
+   {
+    "texto": "Após o 1º ano: R$ 2.100,00.",
+    "conta": "2000 × 1,05 = 2100"
+   },
+   {
+    "texto": "Após o 2º ano: R$ 2.205,00.",
+    "conta": "2100 × 1,05 = 2205"
+   }
+  ]
+ },
+ {
+  "id": "olitef_q49",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O que significa diversificar os investimentos?",
+  "alternativas": [
+   "Colocar todo o dinheiro em uma única ação",
+   "Não guardar dinheiro e gastar tudo",
+   "Deixar tudo parado em dinheiro vivo",
+   "Pedir empréstimo para investir mais",
+   "Distribuir o dinheiro entre diferentes tipos de investimento para reduzir riscos"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Isso concentra o risco em um único lugar, o oposto de diversificar.",
+   "B": "Gastar tudo impede formar patrimônio.",
+   "C": "Dinheiro vivo perde valor com a inflação.",
+   "D": "Investir com dinheiro emprestado aumenta muito o risco de dívida."
+  },
+  "explicacao_acerto": "Isso! Espalhar os recursos evita que um problema em um único ativo comprometa todo o dinheiro.",
+  "explicacao_erro": "Diversificar é não colocar todos os ovos na mesma cesta.",
+  "resolucao": [
+   {
+    "texto": "Diversificar é dividir o dinheiro entre investimentos diferentes."
+   },
+   {
+    "texto": "Assim, a queda de um pode ser compensada pelo bom resultado de outro."
+   }
+  ]
+ },
+ {
+  "id": "olitef_q50",
+  "prova": "olitef",
+  "tema": "riscos",
+  "parte": "variavel",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Em geral, no mercado financeiro, qual é a relação esperada entre risco e retorno potencial?",
+  "alternativas": [
+   "Maior risco costuma acompanhar maior potencial de retorno (e de perda)",
+   "Quanto menor o risco, maior é sempre o lucro",
+   "Risco e retorno nunca têm relação",
+   "Todo investimento de alto risco garante lucro certo",
+   "Renda variável nunca pode dar prejuízo"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Investimentos mais seguros costumam pagar retornos mais moderados.",
+   "C": "Existe relação direta entre risco assumido e retorno esperado.",
+   "D": "Se o lucro fosse garantido, não haveria alto risco.",
+   "E": "Na renda variável, o preço pode subir ou cair."
+  },
+  "explicacao_acerto": "Isso! Retornos potenciais maiores costumam exigir aceitar maior risco de oscilação.",
+  "explicacao_erro": "Promessa de retorno alto com risco zero é um sinal de alerta.",
+  "resolucao": [
+   {
+    "texto": "Para aceitar mais incerteza, o investidor espera um potencial de retorno maior."
+   },
+   {
+    "texto": "Mas nada é garantido: também pode haver perda."
    }
   ]
  }

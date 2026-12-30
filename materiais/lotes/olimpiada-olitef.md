@@ -1,6 +1,6 @@
 # Questões no estilo da OLITEF
 
-40 questões próprias, escritas pelo Claude no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. Para o app principal, falta a sua revisão.**
+50 questões próprias, escritas no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. As dos simulados 1 e 2 você revisou em 30/12/2026; as marcadas "só treino" entraram depois e esperam o seu "pode ir" para o app principal.**
 As contas já foram conferidas por outro caminho. O que falta ver é a parte pedagógica: clareza, dificuldade e se as erradas são erros que o aluno comete mesmo.
 
 **Mensagem para o Gemini (copiar):**
@@ -84,6 +84,23 @@ Errou: Antes de cortar ou de investir, é preciso conhecer a situação.
 
 Resposta de conceito, sem conta: conferir com atenção.
 
+### olitef_q41 · fácil · só treino
+
+Uma família tem renda mensal de R$ 2.800,00. No mês passado gastou R$ 2.950,00. Qual foi o saldo do orçamento nesse mês?
+
+- A) Sobrou R$ 150,00 (Inverteu o sinal: o gasto foi maior que a renda.)
+- B) Faltou R$ 150,00 **(certa)**
+- C) Faltou R$ 250,00 (Errou a diferença entre 2.950 e 2.800.)
+- D) Saldo zero (O saldo só seria zero se gastos e renda fossem iguais.)
+- E) Sobrou R$ 50,00 (O resultado foi negativo (déficit), não positivo.)
+
+Acertou: Isso! Gastar mais do que entra gera um déficit de R$ 150,00.
+
+Errou: Compare o que entrou (2.800) com o que saiu (2.950).
+
+- Passo 1: Subtraia os gastos da renda.
+- Passo 2: Como o gasto é maior, faltaram R$ 150,00. **2950 - 2800 = 150**
+
 ### olitef_q03 · média · simulado 1
 
 Paulo recebe R$ 2.400,00 por mês e divide o dinheiro como mostra a tabela. O que não está na tabela ele guarda. Quanto ele guarda por mês?
@@ -123,6 +140,23 @@ Errou: Compare tudo o que entrou com tudo o que saiu nos quatro meses.
 - Passo 1: Em quatro meses ela recebeu 4 vezes R$ 1.000,00. **4 × 1000 = 4000**
 - Passo 2: Some os gastos do gráfico, de dois em dois meses. **1750 + 1850 = 3600**
 - Passo 3: A diferença é o que ficou guardado: R$ 400,00. **4000 - 3600 = 400**
+
+### olitef_q42 · média · só treino
+
+Rafa ganha R$ 1.800,00 por mês e quer aplicar a regra 50-30-20 (50% para essenciais, 30% para desejos e 20% para poupar). Quanto ele deve poupar por mês?
+
+- A) R$ 360,00 **(certa)**
+- B) R$ 540,00 (Calculou 30%, que é a parte dos desejos.)
+- C) R$ 900,00 (Calculou 50%, que é a parte dos gastos essenciais.)
+- D) R$ 200,00 (Usou R$ 200,00 fixos em vez de 20% da renda.)
+- E) R$ 180,00 (Calculou apenas 10% da renda.)
+
+Acertou: Isso! 20% de R$ 1.800,00 corresponde a R$ 360,00 por mês.
+
+Errou: Na regra 50-30-20, poupar é 20%: calcule o dobro de 10% de 1.800.
+
+- Passo 1: 10% de R$ 1.800,00 é R$ 180,00. **1800 ÷ 10 = 180**
+- Passo 2: 20% é o dobro: R$ 360,00. **2 × 180 = 360**
 
 ### olitef_q04 · difícil · simulado 1
 
@@ -239,6 +273,23 @@ Errou: Anúncios com pressa são feitos para que a gente não pense.
 
 Resposta de conceito, sem conta: conferir com atenção.
 
+### olitef_q43 · fácil · só treino
+
+Um produto custa R$ 12,00 no pacote de 400 g e R$ 27,00 no pacote de 1 kg da mesma marca. Qual opção tem menor preço por quilograma?
+
+- A) O pacote de 400 g (No pacote de 400 g, o quilo sai a R$ 30,00, mais caro que R$ 27,00.)
+- B) Os dois custam igual (R$ 30,00/kg é diferente de R$ 27,00/kg.)
+- C) Depende da cor da embalagem (A cor não muda o preço por quilograma.)
+- D) O pacote de 1 kg **(certa)**
+- E) Não dá para comparar (Basta passar os dois para a mesma unidade (1 kg).)
+
+Acertou: Isso! O pacote de 1 kg sai mais barato por quilograma (R$ 27,00 contra R$ 30,00).
+
+Errou: Compare sempre na mesma unidade: calcule quanto custaria 1 kg no pacote de 400 g.
+
+- Passo 1: Cada 100 g do pacote menor custa R$ 3,00. **12 ÷ 4 = 3**
+- Passo 2: Logo, 1 kg (10 vezes 100 g) custa R$ 30,00 no menor, contra R$ 27,00 no maior. **3 × 10 = 30**
+
 ### olitef_q11 · média · simulado 1
 
 Uma loja faz a promoção “leve 4 e pague 3”. Quem leva 4 unidades recebe um desconto de quantos por cento sobre o preço normal?
@@ -311,6 +362,25 @@ Errou: Calcule o gasto total de antes e o de depois.
 - Passo 2: Depois, passou a R$ 116,00. **3 × 22 + 5 × 10 = 116**
 - Passo 3: Subiu R$ 16,00 em R$ 100,00: 16%. **16/100 = 0,16**
 
+### olitef_q44 · difícil · só treino
+
+Um celular custa R$ 1.200,00 à vista. A loja oferece 5% de desconto no Pix ou pagamento em 6 parcelas iguais de R$ 215,00. Qual é a diferença em reais entre pagar parcelado e pagar no Pix?
+
+- A) R$ 90,00 (Comparou o parcelado com o preço cheio (1.200), esquecendo o desconto do Pix.)
+- B) R$ 150,00 **(certa)**
+- C) R$ 60,00 (É apenas o valor do desconto no Pix (5% de 1.200).)
+- D) R$ 120,00 (Errou a soma entre o desconto e os juros do parcelamento.)
+- E) R$ 180,00 (Calculou R$ 30,00 a mais na diferença.)
+
+Acertou: Isso! No Pix sai R$ 1.140,00 e parcelado sai R$ 1.290,00: diferença de R$ 150,00.
+
+Errou: Calcule os dois totais separados (no Pix e parcelado) e depois subtraia.
+
+- Passo 1: No Pix há 5% de desconto: R$ 60,00. **1200 × 0,05 = 60**
+- Passo 2: Preço no Pix: R$ 1.140,00. **1200 - 60 = 1140**
+- Passo 3: Total parcelado em 6 vezes: R$ 1.290,00. **6 × 215 = 1290**
+- Passo 4: Diferença entre as duas formas: R$ 150,00. **1290 - 1140 = 150**
+
 ## Porcentagem e juros
 
 ### olitef_q17 · fácil · simulado 1
@@ -321,7 +391,7 @@ Uma camiseta de R$ 80,00 está com 15% de desconto. Quanto se paga por ela?
 - B) R$ 65,00 (Tirou R$ 15,00, em vez de 15%.)
 - C) R$ 92,00 (Somou o desconto, em vez de tirar.)
 - D) R$ 68,00 **(certa)**
-- E) R$ 72,00 (Tirou só 10%.)
+- E) R$ 72,00 (Tirou só 10% (R$ 8,00), esquecendo os outros 5% (R$ 4,00).)
 
 Acertou: Isso! O desconto é de R$ 12,00.
 
@@ -418,6 +488,23 @@ Errou: O imposto não incide sobre o dinheiro aplicado, só sobre o rendimento.
 - Passo 2: Calcule o imposto: 15% do rendimento. **15/100 × 200 = 30**
 - Passo 3: Some ao valor aplicado o que sobrou. São R$ 2.670,00. **2500 + 200 - 30 = 2670**
 
+### olitef_q45 · média · só treino
+
+Uma conta de luz subiu de R$ 200,00 para R$ 230,00. Qual foi o aumento percentual?
+
+- A) 30% (Confundiu o aumento em reais (R$ 30,00) com a porcentagem.)
+- B) 13% (Dividiu 30 por 230 (valor final) em vez de 200 (valor inicial).)
+- C) 15% **(certa)**
+- D) 20% (Superestimou a porcentagem.)
+- E) 12% (Subestimou a razão 30/200.)
+
+Acertou: Isso! Um aumento de R$ 30,00 sobre R$ 200,00 equivale a 15%.
+
+Errou: Divida o aumento (30) pelo valor inicial (200) e transforme em porcentagem.
+
+- Passo 1: O aumento em reais foi de R$ 30,00. **230 - 200 = 30**
+- Passo 2: Compare com o valor inicial de R$ 200,00: 15%. **(30 ÷ 200) × 100 = 15**
+
 ### olitef_q20 · difícil · simulado 1
 
 Um investimento de R$ 1.000,00 rende 10% ao ano a juros compostos, isto é, os juros de cada ano também rendem no ano seguinte. Qual é o valor total depois de 3 anos?
@@ -453,6 +540,24 @@ Errou: Conte quantas caixas dá para comprar antes e depois.
 - Passo 1: Depois de um ano, cada caixa custa R$ 11,00. **1210 ÷ 11 = 110**
 - Passo 2: Antes eram 100 caixas. São 10 a mais. **110 - 100 = 10**
 - Passo 3: São 10 em 100, isto é, 10%. É o ganho de verdade, descontada a alta do preço. **10/100 = 0,1**
+
+### olitef_q46 · difícil · só treino
+
+Um título de renda fixa rendeu 12% em 1 ano, enquanto a inflação foi de 4%. Qual é o valor mais próximo do ganho real nesse ano?
+
+- A) 16,0% (Somou as taxas em vez de descontar a inflação.)
+- B) 8,0% (Apenas subtraiu 12% − 4%. O ganho real exato usa divisão de fatores.)
+- C) 3,0% (Dividiu 12 por 4, o que não calcula ganho real.)
+- D) 7,7% **(certa)**
+- E) 6,2% (Subestimou o valor de 1,12 ÷ 1,04 − 1.)
+
+Acertou: Isso! Dividindo 1,12 por 1,04 obtemos cerca de 1,0769, ou aproximadamente 7,7%.
+
+Errou: Use os fatores multiplicativos: divida (1 + rendimento) por (1 + inflação).
+
+- Passo 1: Fator de rendimento: 1,12. Fator de inflação: 1,04.
+- Passo 2: Divida um pelo outro. **1,12 ÷ 1,04 ≈ 1,0769**
+- Passo 3: Tirando 1 e passando para %, dá cerca de 7,7%.
 
 ## Poupar e investir
 
@@ -566,6 +671,25 @@ Errou: Ação é um pedacinho da empresa.
 
 Resposta de conceito, sem conta: conferir com atenção.
 
+### olitef_q47 · fácil · só treino
+
+No Tesouro Direto, qual característica descreve o Tesouro Selic em comparação com títulos de prazo mais longo e prefixados?
+
+- A) Tem alto risco de perda no curto prazo (É justamente o título mais estável para o curto prazo.)
+- B) Acompanha a taxa básica de juros e tem alta liquidez **(certa)**
+- C) Só pode ser comprado por empresas (Qualquer pessoa física pode investir no Tesouro Direto.)
+- D) Nunca cobra imposto sobre o lucro (Há Imposto de Renda sobre o rendimento no resgate ou vencimento.)
+- E) Não pode ser resgatado antes de 10 anos (O Tesouro Selic permite pedir o resgate antes do vencimento.)
+
+Acertou: Isso! Por acompanhar a taxa Selic e ter baixa variação no dia a dia, é muito usado para reserva de emergência.
+
+Errou: O Tesouro Selic é conhecido pela segurança e pela facilidade de resgate.
+
+- Passo 1: O Tesouro Selic rende de acordo com a taxa básica de juros (Selic).
+- Passo 2: Ele tem baixa oscilação e pode ser resgatado rapidamente quando necessário.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
 ### olitef_q27 · média · simulado 1
 
 O gráfico mostra o valor de um investimento no fim de cada mês, sem novos depósitos. De janeiro a maio, de quantos por cento foi o rendimento?
@@ -602,6 +726,23 @@ Errou: Conte os meses de junho a dezembro, incluindo os dois.
 - Passo 1: Ana guarda durante 12 meses. **12 × 100 = 1200**
 - Passo 2: De junho a dezembro são 7 meses. **7 × 150 = 1050**
 - Passo 3: Compare: Ana tem R$ 150,00 a mais. **1200 - 1050 = 150**
+
+### olitef_q48 · média · só treino
+
+Um capital de R$ 2.000,00 foi aplicado a juros compostos de 5% ao ano durante 2 anos. Qual será o montante final?
+
+- A) R$ 2.100,00 (É o montante após apenas 1 ano.)
+- B) R$ 2.200,00 (É o montante em juros simples (R$ 100,00 por ano).)
+- C) R$ 2.205,00 **(certa)**
+- D) R$ 2.210,00 (Somou R$ 5,00 a mais no segundo ano.)
+- E) R$ 2.300,00 (Superestimou o rendimento do período.)
+
+Acertou: Isso! No 2º ano, os 5% rendem sobre R$ 2.100,00 (+ R$ 105,00), chegando a R$ 2.205,00.
+
+Errou: Calcule ano por ano: aplique os 5% do 2º ano sobre o saldo do 1º ano.
+
+- Passo 1: Após o 1º ano: R$ 2.100,00. **2000 × 1,05 = 2100**
+- Passo 2: Após o 2º ano: R$ 2.205,00. **2100 × 1,05 = 2205**
 
 ## Tesouro Direto, riscos e golpes
 
@@ -680,6 +821,44 @@ Errou: Compare tudo o que ele pagou com tudo o que recebeu.
 - Passo 2: Calcule o que ele recebeu. **10 × 17 = 170**
 - Passo 3: O prejuízo é a diferença: R$ 30,00. **200 - 170 = 30**
 
+### olitef_q49 · fácil · só treino
+
+O que significa diversificar os investimentos?
+
+- A) Colocar todo o dinheiro em uma única ação (Isso concentra o risco em um único lugar, o oposto de diversificar.)
+- B) Não guardar dinheiro e gastar tudo (Gastar tudo impede formar patrimônio.)
+- C) Deixar tudo parado em dinheiro vivo (Dinheiro vivo perde valor com a inflação.)
+- D) Pedir empréstimo para investir mais (Investir com dinheiro emprestado aumenta muito o risco de dívida.)
+- E) Distribuir o dinheiro entre diferentes tipos de investimento para reduzir riscos **(certa)**
+
+Acertou: Isso! Espalhar os recursos evita que um problema em um único ativo comprometa todo o dinheiro.
+
+Errou: Diversificar é não colocar todos os ovos na mesma cesta.
+
+- Passo 1: Diversificar é dividir o dinheiro entre investimentos diferentes.
+- Passo 2: Assim, a queda de um pode ser compensada pelo bom resultado de outro.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
+### olitef_q50 · fácil · só treino
+
+Em geral, no mercado financeiro, qual é a relação esperada entre risco e retorno potencial?
+
+- A) Maior risco costuma acompanhar maior potencial de retorno (e de perda) **(certa)**
+- B) Quanto menor o risco, maior é sempre o lucro (Investimentos mais seguros costumam pagar retornos mais moderados.)
+- C) Risco e retorno nunca têm relação (Existe relação direta entre risco assumido e retorno esperado.)
+- D) Todo investimento de alto risco garante lucro certo (Se o lucro fosse garantido, não haveria alto risco.)
+- E) Renda variável nunca pode dar prejuízo (Na renda variável, o preço pode subir ou cair.)
+
+Acertou: Isso! Retornos potenciais maiores costumam exigir aceitar maior risco de oscilação.
+
+Errou: Promessa de retorno alto com risco zero é um sinal de alerta.
+
+- Passo 1: Para aceitar mais incerteza, o investidor espera um potencial de retorno maior.
+- Passo 2: Mas nada é garantido: também pode haver perda.
+
+Resposta de conceito, sem conta: conferir com atenção.
+
 ### olitef_q34 · média · simulado 1
 
 Carla quer guardar dinheiro por muitos anos e ter certeza de que ele vai render mais do que o aumento dos preços, se ela esperar até o vencimento. Qual opção combina com esse objetivo?
@@ -738,7 +917,7 @@ Errou: Teste as alternativas: aplique a taxa duas vezes seguidas.
 
 ### olitef_q39 · difícil · simulado 2
 
-Num golpe de pirâmide, 5 pessoas entram no 1º mês. A cada mês, cada pessoa que acabou de entrar precisa trazer outras 5. Se todos os que entram moram numa cidade de 10.000 habitantes, em que mês começa a faltar gente?
+Num golpe de pirâmide, 5 pessoas entram no 1º mês. A cada mês, cada pessoa que acabou de entrar precisa trazer outras 5. Se todos os que entram moram numa cidade de 10.000 habitantes, em que mês começa a faltar gente? (Considere que ninguém entra mais de uma vez.)
 
 - A) No 6º mês **(certa)**
 - B) No 4º mês (Até aí entraram só 780 pessoas.)

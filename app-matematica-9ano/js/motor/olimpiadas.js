@@ -17,8 +17,9 @@ export const PROVAS = {
       { id: 'poupar', nome: 'Poupar e investir' }, { id: 'riscos', nome: 'Tesouro Direto, riscos e golpes' }] }
 };
 export const CADERNOS = [1, 2];
+export const SO_TREINO = 3; // "caderno" das questões extras: aparecem no treino por tema e em nenhum simulado
 export const POR_SIMULADO = 20;
-export const MOEDAS_TEMA = 10; // uma vez por tema, quando as 8 estiverem certas
+export const MOEDAS_TEMA = 10; // uma vez por tema, quando todas estiverem certas
 export const MOEDAS_SIMULADO = 20; // uma vez por simulado, ao entregar
 
 const ordem = (prova) => (a, b) => (PROVAS[prova].partes.indexOf(a.parte ?? '') - PROVAS[prova].partes.indexOf(b.parte ?? ''))

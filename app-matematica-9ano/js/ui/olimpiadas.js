@@ -44,7 +44,7 @@ function trilha(container, p, { questoes, estado }) {
     <h2 class="titulo-secao">Treino por tema</h2>
     <ul class="olimpiada-temas">${p.temas.map((t) => htmlTema(p, t, questoes, estado.certas)).join('')}</ul>
     <h2 class="titulo-secao">Simulado</h2>
-    <section class="card"><p class="pequeno">Como na prova: ${textoDuracao(p.minutos)} de relógio e correção só no fim. ${comoVale(p)} Errar não desconta. As questões são as mesmas do treino: para se testar de verdade, faça antes de treinar.</p></section>
+    <section class="card"><p class="pequeno">Como na prova: ${textoDuracao(p.minutos)} de relógio e correção só no fim. ${comoVale(p)} Errar não desconta. As questões dele também aparecem no treino: para se testar de verdade, faça antes de treinar.</p></section>
     <div class="olimpiada-simulados">${CADERNOS.map((c) => htmlSimulado(p, c, questoes, estado.simulados[`${p.id}:${c}`])).join('')}</div>
     <p class="pequeno centro">Questões feitas para este app, no estilo da prova.</p>
     <a class="botao botao--secundario" href="https://${p.site}" target="_blank" rel="noopener noreferrer">Site oficial: ${p.site}</a></div>`;

@@ -2976,21 +2976,21 @@
       "tipo": "autoral",
       "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
     },
-    "enunciado": "Ana pinta um muro sozinha em 6 horas. Beto pinta o mesmo muro sozinho em 3 horas. Trabalhando juntos, mantendo o mesmo ritmo, em quantas horas eles pintam o muro inteiro?",
+    "enunciado": "Ana pinta um muro sozinha em 12 horas. Beto pinta o mesmo muro sozinho em 4 horas. Trabalhando juntos, mantendo o mesmo ritmo, em quantas horas eles pintam o muro inteiro?",
     "alternativas": [
+      "3",
+      "8",
       "2",
-      "4,5",
-      "1,5",
-      "3"
+      "4"
     ],
     "correta": "A",
-    "conta": "1 ÷ (1/6 + 1/3)",
-    "explicacao_acerto": "Correto! Em 1 hora, Ana faz <span class=\"frac\"><span>1</span><span>6</span></span> do muro e Beto faz <span class=\"frac\"><span>1</span><span>3</span></span>. Juntos fazem <span class=\"frac\"><span>1</span><span>6</span></span> + <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span> por hora, terminando em 2 horas.",
-    "explicacao_erro": "A resposta certa é 2. Some as frações do muro pintadas em 1 hora (<span class=\"frac\"><span>1</span><span>6</span></span> + <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>) e inverta o resultado.",
+    "conta": "1 ÷ (1/12 + 1/4)",
+    "explicacao_acerto": "Correto! Em 1 hora, Ana faz <span class=\"frac\"><span>1</span><span>12</span></span> do muro e Beto faz <span class=\"frac\"><span>1</span><span>4</span></span>. Juntos fazem <span class=\"frac\"><span>1</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span> por hora, terminando em 3 horas.",
+    "explicacao_erro": "A resposta certa é 3. Some as frações do muro pintadas em 1 hora (<span class=\"frac\"><span>1</span><span>12</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>) e inverta o resultado.",
     "explicacao_alternativas": {
-      "B": "4,5 é a média de 6 e 3, mas trabalhando juntos o tempo tem de ser menor que o de cada um sozinho.",
-      "C": "1,5 subestima o tempo; em 1 hora eles completam metade do muro, não dois terços.",
-      "D": "3 é o tempo de Beto sozinho. Com a ajuda de Ana, leva menos tempo."
+      "B": "8 é a média de 12 e 4, mas trabalhando juntos o tempo tem de ser menor que o de cada um sozinho.",
+      "C": "Em 2 horas eles pintam só <span class=\"frac\"><span>2</span><span>3</span></span> do muro. Falta mais 1 hora.",
+      "D": "4 é o tempo de Beto sozinho. Com a ajuda de Ana, leva menos tempo."
     }
   }
 ]

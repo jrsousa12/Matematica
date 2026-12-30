@@ -1,6 +1,6 @@
 # Questões no estilo da OBMEP
 
-40 questões próprias, escritas pelo Claude no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. Para o app principal, falta a sua revisão.**
+50 questões próprias, escritas no estilo da prova (nenhuma é cópia de prova oficial). **Estão só no app de teste. As dos simulados 1 e 2 você revisou em 30/12/2026; as marcadas "só treino" entraram depois e esperam o seu "pode ir" para o app principal.**
 As contas já foram conferidas por outro caminho. O que falta ver é a parte pedagógica: clareza, dificuldade e se as erradas são erros que o aluno comete mesmo.
 
 **Mensagem para o Gemini (copiar):**
@@ -42,6 +42,23 @@ Errou: Multiplique as opções de cada posição. De 0 a 9 há 10 algarismos.
 
 - Passo 1: Cada letra tem 3 opções, e elas podem se repetir. **3 × 3 = 9**
 - Passo 2: O algarismo tem 10 opções, de 0 a 9. **9 × 10 = 90**
+
+### obmep_q41 · fácil · só treino
+
+Para montar um lanche, Clara escolhe 1 fruta (maçã, banana ou pera) e 1 bebida (suco, leite, água ou vitamina). De quantas maneiras diferentes ela pode montar o lanche?
+
+- A) 7 (Somou 3 + 4. Cada fruta combina com todas as bebidas, então multiplica.)
+- B) 12 **(certa)**
+- C) 10 (Contou 2 opções a menos na multiplicação.)
+- D) 9 (Fez 3 × 3, esquecendo a quarta opção de bebida.)
+- E) 14 (Contou 2 combinações a mais do que o produto 3 × 4.)
+
+Acertou: Isso! Cada uma das 3 frutas pode ser combinada com as 4 bebidas.
+
+Errou: Quando fazemos duas escolhas seguidas, multiplicamos as quantidades: 3 × 4.
+
+- Passo 1: Há 3 opções de fruta e 4 opções de bebida.
+- Passo 2: Multiplique as possibilidades. **3 × 4 = 12**
 
 ### obmep_q02 · média · simulado 1
 
@@ -150,6 +167,24 @@ Errou: Organize a contagem pela altura: primeiro os de altura 1, depois os de al
 - Passo 1: Numa fileira há 3 retângulos de largura 1, 2 de largura 2 e 1 de largura 3. **3 + 2 + 1 = 6**
 - Passo 2: São 2 fileiras com altura 1. **2 × 6 = 12**
 - Passo 3: Com altura 2, há mais 6, um para cada largura. **12 + 6 = 18**
+
+### obmep_q42 · difícil · só treino
+
+Quantos números naturais de três algarismos distintos podem ser formados usando apenas os algarismos 0, 2, 4, 5 e 7?
+
+- A) 125 (Permitiu repetir algarismos e ainda colocou o 0 na centena.)
+- B) 60 (Esqueceu que o algarismo 0 não pode ocupar a casa das centenas.)
+- C) 36 (Deixou o 0 de fora também nas dezenas: 4 × 3 × 3.)
+- D) 48 **(certa)**
+- E) 50 (Contou 2 números a mais do que o total correto.)
+
+Acertou: Isso! Na centena não pode ir o 0, mas ele volta a valer na dezena.
+
+Errou: A centena tem só 4 opções (sem o 0). Depois, a dezena também tem 4 (o 0 entra).
+
+- Passo 1: A centena não pode ser 0: restam 4 opções (2, 4, 5 ou 7).
+- Passo 2: Na dezena, o 0 pode entrar e 1 algarismo já foi usado: restam 4 opções.
+- Passo 3: Na unidade restam 3 opções. Multiplique tudo. **4 × 4 × 3 = 48**
 
 ## Lógica e padrões
 
@@ -260,6 +295,24 @@ Errou: Escreva as primeiras potências de 3 e observe o último algarismo.
 - Passo 2: Veja a posição do expoente 2027 no ciclo. **4 × 506 + 3 = 2027**
 - Passo 3: O resto é 3, então o final é o terceiro do ciclo: 7.
 
+### obmep_q43 · média · só treino
+
+Um relógio está marcando exatamente 15 horas. Que horas ele marcará daqui a 50 horas?
+
+- A) 17 horas **(certa)**
+- B) 15 horas (Seriam 15 horas apenas se 50 fosse múltiplo de 24.)
+- C) 19 horas (Avançou 4 horas em vez de 2 (o resto de 50 por 24 é 2).)
+- D) 13 horas (Voltou 2 horas em vez de avançar.)
+- E) 16 horas (Avançou apenas 1 hora depois de dois dias inteiros.)
+
+Acertou: Isso! Dois dias completos somam 48 horas, então sobram só 2 horas.
+
+Errou: O relógio repete a cada 24 horas: veja quanto sobra na divisão de 50 por 24.
+
+- Passo 1: A cada 24 horas o relógio volta ao mesmo horário. **2 × 24 = 48**
+- Passo 2: Sobram 2 horas além dos dois dias inteiros. **50 - 48 = 2**
+- Passo 3: Duas horas depois das 15h são 17 horas. **15 + 2 = 17**
+
 ### obmep_q12 · difícil · simulado 1
 
 Só uma de três caixas tem um prêmio. Na caixa 1 está escrito: “O prêmio está aqui”. Na caixa 2: “O prêmio não está aqui”. Na caixa 3: “O prêmio não está na caixa 1”. Só uma das frases é verdadeira. Onde está o prêmio?
@@ -296,6 +349,23 @@ Errou: Suponha um culpado por vez e conte quantas frases ficam verdadeiras.
 - Passo 2: Se foi Davi, Bia e Caio falam a verdade. Também não serve.
 - Passo 3: Se foi Caio, só Davi fala a verdade. Foi Caio.
 
+### obmep_q44 · difícil · só treino
+
+Em uma gaveta escura há 6 meias brancas, 6 meias pretas e 6 meias azuis, todas soltas. Qual é o número mínimo de meias que Bia deve retirar, sem olhar, para ter certeza de formar pelo menos um par da mesma cor?
+
+- A) 2 (Com 2 meias, podem sair uma de cada cor.)
+- B) 3 (Com 3 meias, pode sair exatamente uma branca, uma preta e uma azul.)
+- C) 7 (7 garante muitas repetições, mas não é o mínimo necessário.)
+- D) 4 **(certa)**
+- E) 13 (Com 13 já saem as três cores com certeza, mas basta um par da mesma cor.)
+
+Acertou: Isso! No pior caso saem 3 cores diferentes; a 4ª meia obrigatoriamente repete uma delas.
+
+Errou: Pense no pior caso: primeiro saem uma meia de cada cor. Só depois uma cor se repete.
+
+- Passo 1: No pior caso, as 3 primeiras meias têm cores diferentes: 1 branca, 1 preta e 1 azul.
+- Passo 2: A 4ª meia tem que ser de uma dessas 3 cores, formando um par. **3 + 1 = 4**
+
 ## Números e divisibilidade
 
 ### obmep_q17 · fácil · simulado 1
@@ -331,6 +401,23 @@ Errou: Em três números seguidos, o do meio é a soma dividida por 3.
 
 - Passo 1: O número do meio é a média dos três. **72 ÷ 3 = 24**
 - Passo 2: O maior é o seguinte. **24 + 1 = 25**
+
+### obmep_q46 · fácil · só treino
+
+Qual é o menor número natural maior que 10 que deixa resto 2 tanto quando dividido por 3 quanto quando dividido por 5?
+
+- A) 15 (15 é divisível por 3 e por 5 (resto 0).)
+- B) 16 (16 deixa resto 1 na divisão por 3 e por 5.)
+- C) 17 **(certa)**
+- D) 20 (20 deixa resto 0 na divisão por 5.)
+- E) 22 (22 deixa resto 1 na divisão por 3.)
+
+Acertou: Isso! 15 é múltiplo comum de 3 e 5, então 15 + 2 = 17 deixa resto 2 nos dois casos.
+
+Errou: Encontre o primeiro múltiplo comum de 3 e 5 maior que 10 e some 2.
+
+- Passo 1: O menor múltiplo comum positivo de 3 e 5 é 15. **3 × 5 = 15**
+- Passo 2: Para deixar resto 2 nas duas divisões, some 2. **15 + 2 = 17**
 
 ### obmep_q18 · média · simulado 1
 
@@ -399,6 +486,24 @@ Errou: Procure o maior número que divide 84 e 60 sem sobra.
 
 - Passo 1: Divisores de 60, do maior para o menor: 60, 30, 20, 15, 12. O primeiro que divide 84 é 12.
 - Passo 2: Cada kit tem 7 lápis e 5 canetas. **84 ÷ 12 = 7**
+
+### obmep_q45 · média · só treino
+
+Quantos números inteiros positivos de 1 até 100 são divisíveis por 4 ou por 6, mas não por ambos ao mesmo tempo?
+
+- A) 41 (Somou 25 + 16 sem tirar os múltiplos de 12.)
+- B) 33 (Tirou os 8 múltiplos de 12 apenas uma vez.)
+- C) 25 **(certa)**
+- D) 17 (Tirou 8 a mais do que o necessário.)
+- E) 26 (Errou a contagem dos múltiplos de 6 até 100 (são 16, não 17).)
+
+Acertou: Isso! Há 25 múltiplos de 4, 16 de 6 e 8 de 12 (ambos). Excluindo os 8 de cada grupo, ficam 25.
+
+Errou: Retire os múltiplos de 12 (8 números) tanto da lista do 4 quanto da lista do 6.
+
+- Passo 1: Até 100, há 25 múltiplos de 4 e 16 múltiplos de 6. **25 + 16 = 41**
+- Passo 2: O mmc(4, 6) é 12; há 8 múltiplos de 12 até 100. **8 × 12 = 96**
+- Passo 3: Tire esses 8 dos dois grupos. **41 - 16 = 25**
 
 ### obmep_q20 · difícil · simulado 1
 
@@ -516,6 +621,23 @@ Errou: Ache os ângulos B e C e depois olhe só o triângulo BDC.
 - Passo 2: A bissetriz divide o ângulo B ao meio. **70 ÷ 2 = 35**
 - Passo 3: No triângulo BDC, falta o ângulo em D: 75°. **180 - 70 - 35 = 75**
 
+### obmep_q47 · média · só treino
+
+Dois quadrados iguais de lado 5 cm são colados lado a lado, sem sobreposição, formando um retângulo. Qual é o perímetro desse retângulo?
+
+- A) 40 cm (Somou os perímetros dos dois quadrados sem descontar o lado colado por dentro.)
+- B) 35 cm (Descontou apenas um lado de 5 cm em vez de dois.)
+- C) 25 cm (Descontou três lados de 5 cm em vez de dois.)
+- D) 20 cm (É o perímetro de apenas um dos quadrados.)
+- E) 30 cm **(certa)**
+
+Acertou: Isso! O retângulo formado mede 10 cm por 5 cm, então seu contorno soma 30 cm.
+
+Errou: Os dois lados colados ficam por dentro e não entram no contorno.
+
+- Passo 1: O retângulo tem base igual a dois lados do quadrado. **5 + 5 = 10**
+- Passo 2: A altura continua 5 cm. Some os quatro lados. **10 + 5 + 10 + 5 = 30**
+
 ### obmep_q27 · difícil · simulado 1
 
 O quadrado maior tem 8 cm de lado. Ligando os pontos médios dos lados, formamos outro quadrado. Repetindo, formamos um terceiro, o menor da figura. Qual é a área dele?
@@ -596,6 +718,24 @@ Errou: Pense onde ficam: os que têm duas faces pintadas estão nas arestas, for
 - Passo 2: Cada aresta tem 3 cubinhos, e 2 são cantos. **3 - 2 = 1**
 - Passo 3: O cubo tem 12 arestas. **12 × 1 = 12**
 
+### obmep_q48 · difícil · só treino
+
+Um quadrado tem 144 cm² de área. Outro quadrado tem lado igual à metade do lado do primeiro. Qual é a área do quadrado menor?
+
+- A) 72 cm² (Dividiu a área por 2. Quando o lado cai pela metade, a área cai para a quarta parte.)
+- B) 48 cm² (Dividiu a área por 3 em vez de por 4.)
+- C) 24 cm² (Calculou o perímetro do quadrado menor (4 × 6), não a área.)
+- D) 18 cm² (Dividiu a área por 8.)
+- E) 36 cm² **(certa)**
+
+Acertou: Isso! O lado do maior é 12 cm, o do menor é 6 cm e a área do menor é 36 cm².
+
+Errou: Ache primeiro o lado do quadrado maior e depois divida esse lado por 2.
+
+- Passo 1: O lado do quadrado maior é a raiz quadrada de 144: 12 cm. **12 × 12 = 144**
+- Passo 2: O lado do menor é metade. **12 ÷ 2 = 6**
+- Passo 3: A área do menor é 36 cm². **6 × 6 = 36**
+
 ## Frações e proporção
 
 ### obmep_q33 · fácil · simulado 1
@@ -635,6 +775,24 @@ Errou: Se 3 das 5 partes são meninas, as outras 2 são os meninos.
 
 - Passo 1: Os meninos são as outras 2 partes das 5. Cada parte tem 6 alunos. **12 ÷ 2 = 6**
 - Passo 2: A turma tem as 5 partes. **5 × 6 = 30**
+
+### obmep_q49 · fácil · só treino
+
+Numa caixa havia 40 balas. Davi comeu 1/4 delas e deu 1/5 do total inicial para sua irmã. Quantas balas sobraram na caixa?
+
+- A) 22 **(certa)**
+- B) 18 (É a quantidade de balas retiradas (10 + 8), não a que sobrou.)
+- C) 24 (Calculou apenas 40 − 16.)
+- D) 20 (Tirou apenas metade do total.)
+- E) 16 (Descontou uma parte a mais do que o pedido.)
+
+Acertou: Isso! Saíram 10 + 8 = 18 balas e sobraram 22.
+
+Errou: Calcule 1/4 de 40 e 1/5 de 40, some e subtraia do total.
+
+- Passo 1: Davi comeu 1/4 de 40 balas. **40 ÷ 4 = 10**
+- Passo 2: A irmã recebeu 1/5 de 40 balas. **40 ÷ 5 = 8**
+- Passo 3: Subtraia do total inicial. **40 - 10 - 8 = 22**
 
 ### obmep_q34 · média · simulado 1
 
@@ -707,6 +865,24 @@ Errou: Tire o mesmo dos dois pratos até sobrar só caixa de um lado e só peso 
 - Passo 1: Tire uma caixa de cada prato. À esquerda ficam 2 caixas e 2 kg; à direita, 10 kg.
 - Passo 2: Tire 2 kg de cada prato. **10 - 2 = 8**
 - Passo 3: Duas caixas pesam 8 kg. Cada uma pesa 4 kg. **8 ÷ 2 = 4**
+
+### obmep_q50 · média · só treino
+
+Se 3 máquinas iguais produzem 90 peças em 2 horas, quantas peças 5 dessas mesmas máquinas produzem em 4 horas?
+
+- A) 150 (Considerou só 2 horas de trabalho em vez de 4.)
+- B) 300 **(certa)**
+- C) 180 (Dobrou o tempo, mas manteve apenas 3 máquinas.)
+- D) 250 (Usou uma produção de 12,5 peças por hora por máquina em vez de 15.)
+- E) 240 (Errou a multiplicação de 5 × 4 × 15.)
+
+Acertou: Isso! Cada máquina faz 15 peças por hora; 5 máquinas em 4 horas fazem 300 peças.
+
+Errou: Descubra primeiro quantas peças 1 máquina faz em 1 hora.
+
+- Passo 1: Em 2 horas, 1 máquina faz um terço de 90 peças. **90 ÷ 3 = 30**
+- Passo 2: Em 1 hora, 1 máquina faz 15 peças. **30 ÷ 2 = 15**
+- Passo 3: Cinco máquinas em 4 horas fazem 300 peças. **5 × 4 × 15 = 300**
 
 ### obmep_q36 · difícil · simulado 1
 

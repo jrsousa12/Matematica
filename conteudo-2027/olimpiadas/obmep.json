@@ -1777,5 +1777,375 @@
     "conta": "2 × 1/4 = 1/2"
    }
   ]
+ },
+ {
+  "id": "obmep_q41",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Para montar um lanche, Clara escolhe 1 fruta (maçã, banana ou pera) e 1 bebida (suco, leite, água ou vitamina). De quantas maneiras diferentes ela pode montar o lanche?",
+  "alternativas": [
+   "7",
+   "12",
+   "10",
+   "9",
+   "14"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Somou 3 + 4. Cada fruta combina com todas as bebidas, então multiplica.",
+   "C": "Contou 2 opções a menos na multiplicação.",
+   "D": "Fez 3 × 3, esquecendo a quarta opção de bebida.",
+   "E": "Contou 2 combinações a mais do que o produto 3 × 4."
+  },
+  "explicacao_acerto": "Isso! Cada uma das 3 frutas pode ser combinada com as 4 bebidas.",
+  "explicacao_erro": "Quando fazemos duas escolhas seguidas, multiplicamos as quantidades: 3 × 4.",
+  "resolucao": [
+   {
+    "texto": "Há 3 opções de fruta e 4 opções de bebida."
+   },
+   {
+    "texto": "Multiplique as possibilidades.",
+    "conta": "3 × 4 = 12"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q42",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos números naturais de três algarismos distintos podem ser formados usando apenas os algarismos 0, 2, 4, 5 e 7?",
+  "alternativas": [
+   "125",
+   "60",
+   "36",
+   "48",
+   "50"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Permitiu repetir algarismos e ainda colocou o 0 na centena.",
+   "B": "Esqueceu que o algarismo 0 não pode ocupar a casa das centenas.",
+   "C": "Deixou o 0 de fora também nas dezenas: 4 × 3 × 3.",
+   "E": "Contou 2 números a mais do que o total correto."
+  },
+  "explicacao_acerto": "Isso! Na centena não pode ir o 0, mas ele volta a valer na dezena.",
+  "explicacao_erro": "A centena tem só 4 opções (sem o 0). Depois, a dezena também tem 4 (o 0 entra).",
+  "resolucao": [
+   {
+    "texto": "A centena não pode ser 0: restam 4 opções (2, 4, 5 ou 7)."
+   },
+   {
+    "texto": "Na dezena, o 0 pode entrar e 1 algarismo já foi usado: restam 4 opções."
+   },
+   {
+    "texto": "Na unidade restam 3 opções. Multiplique tudo.",
+    "conta": "4 × 4 × 3 = 48"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q43",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um relógio está marcando exatamente 15 horas. Que horas ele marcará daqui a 50 horas?",
+  "alternativas": [
+   "17 horas",
+   "15 horas",
+   "19 horas",
+   "13 horas",
+   "16 horas"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Seriam 15 horas apenas se 50 fosse múltiplo de 24.",
+   "C": "Avançou 4 horas em vez de 2 (o resto de 50 por 24 é 2).",
+   "D": "Voltou 2 horas em vez de avançar.",
+   "E": "Avançou apenas 1 hora depois de dois dias inteiros."
+  },
+  "explicacao_acerto": "Isso! Dois dias completos somam 48 horas, então sobram só 2 horas.",
+  "explicacao_erro": "O relógio repete a cada 24 horas: veja quanto sobra na divisão de 50 por 24.",
+  "resolucao": [
+   {
+    "texto": "A cada 24 horas o relógio volta ao mesmo horário.",
+    "conta": "2 × 24 = 48"
+   },
+   {
+    "texto": "Sobram 2 horas além dos dois dias inteiros.",
+    "conta": "50 - 48 = 2"
+   },
+   {
+    "texto": "Duas horas depois das 15h são 17 horas.",
+    "conta": "15 + 2 = 17"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q44",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Em uma gaveta escura há 6 meias brancas, 6 meias pretas e 6 meias azuis, todas soltas. Qual é o número mínimo de meias que Bia deve retirar, sem olhar, para ter certeza de formar pelo menos um par da mesma cor?",
+  "alternativas": [
+   "2",
+   "3",
+   "7",
+   "4",
+   "13"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Com 2 meias, podem sair uma de cada cor.",
+   "B": "Com 3 meias, pode sair exatamente uma branca, uma preta e uma azul.",
+   "C": "7 garante muitas repetições, mas não é o mínimo necessário.",
+   "E": "Com 13 já saem as três cores com certeza, mas basta um par da mesma cor."
+  },
+  "explicacao_acerto": "Isso! No pior caso saem 3 cores diferentes; a 4ª meia obrigatoriamente repete uma delas.",
+  "explicacao_erro": "Pense no pior caso: primeiro saem uma meia de cada cor. Só depois uma cor se repete.",
+  "resolucao": [
+   {
+    "texto": "No pior caso, as 3 primeiras meias têm cores diferentes: 1 branca, 1 preta e 1 azul."
+   },
+   {
+    "texto": "A 4ª meia tem que ser de uma dessas 3 cores, formando um par.",
+    "conta": "3 + 1 = 4"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q45",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos números inteiros positivos de 1 até 100 são divisíveis por 4 ou por 6, mas não por ambos ao mesmo tempo?",
+  "alternativas": [
+   "41",
+   "33",
+   "25",
+   "17",
+   "26"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou 25 + 16 sem tirar os múltiplos de 12.",
+   "B": "Tirou os 8 múltiplos de 12 apenas uma vez.",
+   "D": "Tirou 8 a mais do que o necessário.",
+   "E": "Errou a contagem dos múltiplos de 6 até 100 (são 16, não 17)."
+  },
+  "explicacao_acerto": "Isso! Há 25 múltiplos de 4, 16 de 6 e 8 de 12 (ambos). Excluindo os 8 de cada grupo, ficam 25.",
+  "explicacao_erro": "Retire os múltiplos de 12 (8 números) tanto da lista do 4 quanto da lista do 6.",
+  "resolucao": [
+   {
+    "texto": "Até 100, há 25 múltiplos de 4 e 16 múltiplos de 6.",
+    "conta": "25 + 16 = 41"
+   },
+   {
+    "texto": "O mmc(4, 6) é 12; há 8 múltiplos de 12 até 100.",
+    "conta": "8 × 12 = 96"
+   },
+   {
+    "texto": "Tire esses 8 dos dois grupos.",
+    "conta": "41 - 16 = 25"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q46",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual é o menor número natural maior que 10 que deixa resto 2 tanto quando dividido por 3 quanto quando dividido por 5?",
+  "alternativas": [
+   "15",
+   "16",
+   "17",
+   "20",
+   "22"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "15 é divisível por 3 e por 5 (resto 0).",
+   "B": "16 deixa resto 1 na divisão por 3 e por 5.",
+   "D": "20 deixa resto 0 na divisão por 5.",
+   "E": "22 deixa resto 1 na divisão por 3."
+  },
+  "explicacao_acerto": "Isso! 15 é múltiplo comum de 3 e 5, então 15 + 2 = 17 deixa resto 2 nos dois casos.",
+  "explicacao_erro": "Encontre o primeiro múltiplo comum de 3 e 5 maior que 10 e some 2.",
+  "resolucao": [
+   {
+    "texto": "O menor múltiplo comum positivo de 3 e 5 é 15.",
+    "conta": "3 × 5 = 15"
+   },
+   {
+    "texto": "Para deixar resto 2 nas duas divisões, some 2.",
+    "conta": "15 + 2 = 17"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q47",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Dois quadrados iguais de lado 5 cm são colados lado a lado, sem sobreposição, formando um retângulo. Qual é o perímetro desse retângulo?",
+  "alternativas": [
+   "40 cm",
+   "35 cm",
+   "25 cm",
+   "20 cm",
+   "30 cm"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Somou os perímetros dos dois quadrados sem descontar o lado colado por dentro.",
+   "B": "Descontou apenas um lado de 5 cm em vez de dois.",
+   "C": "Descontou três lados de 5 cm em vez de dois.",
+   "D": "É o perímetro de apenas um dos quadrados."
+  },
+  "explicacao_acerto": "Isso! O retângulo formado mede 10 cm por 5 cm, então seu contorno soma 30 cm.",
+  "explicacao_erro": "Os dois lados colados ficam por dentro e não entram no contorno.",
+  "resolucao": [
+   {
+    "texto": "O retângulo tem base igual a dois lados do quadrado.",
+    "conta": "5 + 5 = 10"
+   },
+   {
+    "texto": "A altura continua 5 cm. Some os quatro lados.",
+    "conta": "10 + 5 + 10 + 5 = 30"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q48",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um quadrado tem 144 cm² de área. Outro quadrado tem lado igual à metade do lado do primeiro. Qual é a área do quadrado menor?",
+  "alternativas": [
+   "72 cm²",
+   "48 cm²",
+   "24 cm²",
+   "18 cm²",
+   "36 cm²"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividiu a área por 2. Quando o lado cai pela metade, a área cai para a quarta parte.",
+   "B": "Dividiu a área por 3 em vez de por 4.",
+   "C": "Calculou o perímetro do quadrado menor (4 × 6), não a área.",
+   "D": "Dividiu a área por 8."
+  },
+  "explicacao_acerto": "Isso! O lado do maior é 12 cm, o do menor é 6 cm e a área do menor é 36 cm².",
+  "explicacao_erro": "Ache primeiro o lado do quadrado maior e depois divida esse lado por 2.",
+  "resolucao": [
+   {
+    "texto": "O lado do quadrado maior é a raiz quadrada de 144: 12 cm.",
+    "conta": "12 × 12 = 144"
+   },
+   {
+    "texto": "O lado do menor é metade.",
+    "conta": "12 ÷ 2 = 6"
+   },
+   {
+    "texto": "A área do menor é 36 cm².",
+    "conta": "6 × 6 = 36"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q49",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa caixa havia 40 balas. Davi comeu 1/4 delas e deu 1/5 do total inicial para sua irmã. Quantas balas sobraram na caixa?",
+  "alternativas": [
+   "22",
+   "18",
+   "24",
+   "20",
+   "16"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "É a quantidade de balas retiradas (10 + 8), não a que sobrou.",
+   "C": "Calculou apenas 40 − 16.",
+   "D": "Tirou apenas metade do total.",
+   "E": "Descontou uma parte a mais do que o pedido."
+  },
+  "explicacao_acerto": "Isso! Saíram 10 + 8 = 18 balas e sobraram 22.",
+  "explicacao_erro": "Calcule 1/4 de 40 e 1/5 de 40, some e subtraia do total.",
+  "resolucao": [
+   {
+    "texto": "Davi comeu 1/4 de 40 balas.",
+    "conta": "40 ÷ 4 = 10"
+   },
+   {
+    "texto": "A irmã recebeu 1/5 de 40 balas.",
+    "conta": "40 ÷ 5 = 8"
+   },
+   {
+    "texto": "Subtraia do total inicial.",
+    "conta": "40 - 10 - 8 = 22"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q50",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Se 3 máquinas iguais produzem 90 peças em 2 horas, quantas peças 5 dessas mesmas máquinas produzem em 4 horas?",
+  "alternativas": [
+   "150",
+   "300",
+   "180",
+   "250",
+   "240"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Considerou só 2 horas de trabalho em vez de 4.",
+   "C": "Dobrou o tempo, mas manteve apenas 3 máquinas.",
+   "D": "Usou uma produção de 12,5 peças por hora por máquina em vez de 15.",
+   "E": "Errou a multiplicação de 5 × 4 × 15."
+  },
+  "explicacao_acerto": "Isso! Cada máquina faz 15 peças por hora; 5 máquinas em 4 horas fazem 300 peças.",
+  "explicacao_erro": "Descubra primeiro quantas peças 1 máquina faz em 1 hora.",
+  "resolucao": [
+   {
+    "texto": "Em 2 horas, 1 máquina faz um terço de 90 peças.",
+    "conta": "90 ÷ 3 = 30"
+   },
+   {
+    "texto": "Em 1 hora, 1 máquina faz 15 peças.",
+    "conta": "30 ÷ 2 = 15"
+   },
+   {
+    "texto": "Cinco máquinas em 4 horas fazem 300 peças.",
+    "conta": "5 × 4 × 15 = 300"
+   }
+  ]
  }
 ]
