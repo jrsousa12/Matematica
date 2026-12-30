@@ -284,6 +284,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 132 questões; esperam o professor.
 
+**30/12:** plano de operações básicas, OBMEP e OLITEF proposto (`materiais/plano-base-e-olimpiadas.md`); espera as decisões do professor. Aprovado, o treino de contas vem primeiro.
+
 **Falta, na ordem:**
 0. **Agora:** professor passa os 11 pedidos ao Gemini; Claude recebe, confere e monta as fichas. Depois, os pedidos do 2º ao 4º bimestre.
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
