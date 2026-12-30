@@ -301,6 +301,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **30/12 (sem versão):** plano do novo painel do professor (`materiais/plano-painel.md`), esperando aprovação.
 - **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "Avisar erro nesta questão" no app e cartão "Avisos de erro" na aba Turma do painel; o painel passa a levar o `olimpiadas.json`.
 - **30/12, app 3.10.0 (`teste`):** lotes 3, 4 e 5 da OLITEF aprovados pelo professor e no app; os 5 lotes da cobertura completos.
 - **30/12, sem versão nova: lotes 3, 4 e 5 da OLITEF** (150 questões) recebidos; contas independentes em `calculo/olimpiadas-lotes-345.mjs`; alternativas certas longas demais e explicações de erro corrigidas; em rascunho.

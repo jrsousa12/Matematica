@@ -320,3 +320,5 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **30/12:** "avisar erro na questão": prévia em `materiais/pranchas-aviso-de-erro.html`, esperando as 4 decisões do professor; sem código.
 
 **30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "avisar erro na questão" feito (decisões tudo A); falta o professor testar no celular. Os 4 textos dos motivos entram na fila de revisão com o Gemini junto com os textos do app.
+
+**30/12:** plano do novo painel do professor em `materiais/plano-painel.md`, esperando aprovação.
