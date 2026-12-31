@@ -1876,7 +1876,7 @@
     "tipo": "lacuna",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Segundo a tabela da figura, o fio cuja espessura lê-se 'duzentos e cinco milésimos de milímetro' é o fio ___.",
+    "enunciado": "Segundo a tabela da figura, o fio cuja espessura se lê 'duzentos e cinco milésimos de milímetro' é o fio ___.",
     "imagem": {
       "descricao": "Tabela com quatro fios e espessuras em milímetros: A 0,25; B 0,025; C 2,5; D 0,205.",
       "arquivo": "9N1.1_q104.svg",
@@ -2030,7 +2030,7 @@
     "tipo": "lacuna",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Na tabela da figura, o tempo que lê-se 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.",
+    "enunciado": "Na tabela da figura, o tempo que se lê 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.",
     "imagem": {
       "descricao": "Tabela com tempos de quatro atletas em segundos: Ana 11,045; Bia 11,450; Cida 11,405; Duda 11,054.",
       "arquivo": "9N1.1_q109.svg",
@@ -2632,7 +2632,7 @@
       "O denominador é 100 (centésimos).",
       "Preciso colocar duas casas após a vírgula.",
       "Logo, escrevo 0,30.",
-      "Isso lê-se trinta centésimos."
+      "Isso se lê trinta centésimos."
     ],
     "correta": 3,
     "explicacao_alternativas": {

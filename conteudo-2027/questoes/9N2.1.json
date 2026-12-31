@@ -4198,7 +4198,7 @@
       "10¹",
       "10³"
     ],
-    "explicacao_acerto": "Correto! 0,01 < 1 < 10 < 1000.",
+    "explicacao_acerto": "Correto! 0,01 < 1 < 10 < 1.000.",
     "explicacao_erro": "Em potências de 10, quanto maior o expoente, maior o número: −2 < 0 < 1 < 3.",
     "uso": "pratica",
     "ativa": true,
@@ -4896,17 +4896,17 @@
     "alternativas": [
       "positivo e menor que 1 (0,005).",
       "negativo.",
-      "maior que 5000.",
+      "maior que 5.000.",
       "igual a −15."
     ],
     "correta": "A",
     "explicacao_alternativas": {
       "B": "Expoente negativo em potência de 10 não torna o número negativo; ele deixa o número pequeno.",
-      "C": "5000 seria 5 × 10³, com expoente positivo.",
+      "C": "5.000 seria 5 × 10³, com expoente positivo.",
       "D": "Não se multiplica 5 por −3."
     },
     "explicacao_acerto": "Correto! 10⁻³ = 0,001, então 5 × 10⁻³ = 0,005, positivo e menor que 1.",
-    "explicacao_erro": "Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1000 = 0,005.",
+    "explicacao_erro": "Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1.000 = 0,005.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {

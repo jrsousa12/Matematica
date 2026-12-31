@@ -4969,7 +4969,7 @@
     "tipo": "predicao",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele ia ___.",
+    "enunciado": "Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele iria ___.",
     "alternativas": [
       "diminuir R$ 8,00.",
       "diminuir R$ 2,00.",

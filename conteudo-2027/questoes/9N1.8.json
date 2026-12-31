@@ -2800,7 +2800,7 @@
     "tipo": "ligar_pares",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "A figura mostra três frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.",
+    "enunciado": "A figura mostra quatro frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.",
     "correta": [
       [
         "Item A",

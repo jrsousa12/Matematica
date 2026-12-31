@@ -5432,7 +5432,7 @@
     "tipo": "analise_erro",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Em uma turma de 40 alunos, 8 faltaram. Julia calculou a porcentagem de faltas. Toque na linha em que ela errou.",
+    "enunciado": "Em uma turma de 40 alunos, 8 faltaram. Júlia calculou a porcentagem de faltas. Toque na linha em que ela errou.",
     "linhas": [
       "Total = 40 alunos",
       "Faltas = 8 alunos",

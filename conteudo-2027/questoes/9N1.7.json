@@ -2513,7 +2513,7 @@
     "tipo": "analise_erro",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Cada barra da figura representa 1 chocolate inteiro. Lucas escreveu o total em forma mista. Toque na linha em que ele errou.",
+    "enunciado": "Cada barra da figura representa 1 chocolate inteiro. Lucas tentou escrever o total em fração imprópria. Toque na linha em que ele errou.",
     "imagem": {
       "descricao": "Três barras idênticas divididas em 4 partes iguais: as barras 1 e 2 estão inteiramente hachuradas e a barra 3 tem 3 partes hachuradas.",
       "arquivo": "9N1.7_q129.svg",

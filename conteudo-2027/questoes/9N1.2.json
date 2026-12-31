@@ -3042,7 +3042,7 @@
     "correta": "B",
     "conta": "3,95 + 0,05",
     "explicacao_alternativas": {
-      "A": "Não fez o transporte do 100 centésimos para 1 unidade.",
+      "A": "Não fez o transporte dos 100 centésimos para 1 unidade.",
       "C": "Somou 5 milésimos em vez de 5 centésimos.",
       "D": "Somou 10 centésimos."
     },

@@ -2701,7 +2701,7 @@
     "tipo": "ordenar",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Coloque as porcentagens e frações abaixo em ordem decrescente (da maior para a menor).",
+    "enunciado": "Coloque os números abaixo em ordem decrescente (da maior para a menor).",
     "correta": [
       "1",
       "75%",
@@ -2851,7 +2851,7 @@
       ]
     ],
     "explicacao_acerto": "Correto! 0,333... = 3/9 = 1/3; 0,222... = 2/9; 0,555... = 5/9; e 0,111... = 1/9.",
-    "explicacao_erro": "Dízima simples de 1 algarismo periódico d = d/9 (depois simplifique se der).",
+    "explicacao_erro": "Dízima simples de 1 algarismo periódico 0,ddd... = d/9 (depois simplifique se der).",
     "imagem": {
       "descricao": "Tabela com quatro dízimas periódicas: Item A = 0,333..., Item B = 0,222..., Item C = 0,555..., Item D = 0,111...",
       "arquivo": "9N1.9_q136.svg",

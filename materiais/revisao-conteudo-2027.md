@@ -1560,7 +1560,7 @@ Obs.: ____________________
     - Erro: Faça da esquerda para a direita: primeiro 36 ÷ 6 = 6, depois 6 × 3 = 18.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q128** (predição, fácil, contextualizada, fonte: ia) Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele ia ___.
+- [ ] **9N1.5_q128** (predição, fácil, contextualizada, fonte: ia) Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele iria ___.
     - A) diminuir R$ 8,00. (por que está errada: Pagar menos por caderno faz sobrar mais dinheiro, não menos.)
     - B) diminuir R$ 2,00. (por que está errada: São 4 cadernos, não apenas 1, e o troco aumenta.)
     - C) aumentar R$ 2,00. (por que está errada: Falta multiplicar a economia de R$ 2,00 pelos 4 cadernos.)
@@ -2706,7 +2706,7 @@ Obs.: ____________________
 
 - [ ] **9N2.1_q102** (ordenar, fácil, fonte: ia) Coloque as potências de 10 abaixo em ordem crescente.
     - Ordem certa: 10⁻² → 10⁰ → 10¹ → 10³
-    - Acerto: Correto! 0,01 < 1 < 10 < 1000.
+    - Acerto: Correto! 0,01 < 1 < 10 < 1.000.
     - Erro: Em potências de 10, quanto maior o expoente, maior o número: −2 < 0 < 1 < 3.
     - Obs.: ____________________
 
@@ -2904,10 +2904,10 @@ Obs.: ____________________
 - [ ] **9N2.1_q126** (predição, fácil, fonte: ia) Se multiplicarmos 5 por 10⁻³, o resultado será um número ___.
     - A) positivo e menor que 1 (0,005).  **(correta)**
     - B) negativo. (por que está errada: Expoente negativo em potência de 10 não torna o número negativo; ele deixa o número pequeno.)
-    - C) maior que 5000. (por que está errada: 5000 seria 5 × 10³, com expoente positivo.)
+    - C) maior que 5.000. (por que está errada: 5.000 seria 5 × 10³, com expoente positivo.)
     - D) igual a −15. (por que está errada: Não se multiplica 5 por −3.)
     - Acerto: Correto! 10⁻³ = 0,001, então 5 × 10⁻³ = 0,005, positivo e menor que 1.
-    - Erro: Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1000 = 0,005.
+    - Erro: Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1.000 = 0,005.
     - Obs.: ____________________
 
 - [ ] **9N2.1_q127** (cálculo guiado, fácil, fonte: ia) Calcule (2 + 3)² − 10 em dois passos.
@@ -3519,7 +3519,7 @@ Obs.: ____________________
     - Erro: Observe a última casa ocupada por 5: é a casa dos centésimos, não dos décimos.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q104** (lacuna, média, contextualizada, fonte: ia) Segundo a tabela da figura, o fio cuja espessura lê-se 'duzentos e cinco milésimos de milímetro' é o fio ___.
+- [ ] **9N1.1_q104** (lacuna, média, contextualizada, fonte: ia) Segundo a tabela da figura, o fio cuja espessura se lê 'duzentos e cinco milésimos de milímetro' é o fio ___.
     - A) A (por que está errada: Lê-se vinte e cinco centésimos.)
     - B) B (por que está errada: Lê-se vinte e cinco milésimos.)
     - C) C (por que está errada: Lê-se dois inteiros e cinco décimos.)
@@ -3561,7 +3561,7 @@ Obs.: ____________________
     - Erro: Da direita para a esquerda na reta: N, L, M e K.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q109** (lacuna, difícil, contextualizada, fonte: ia) Na tabela da figura, o tempo que lê-se 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.
+- [ ] **9N1.1_q109** (lacuna, difícil, contextualizada, fonte: ia) Na tabela da figura, o tempo que se lê 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.
     - A) Ana (por que está errada: 11,045 lê-se onze inteiros e quarenta e cinco milésimos.)
     - B) Bia (por que está errada: 11,450 lê-se onze inteiros e quatrocentos e cinquenta milésimos.)
     - C) Cida  **(correta)**
@@ -3723,7 +3723,7 @@ Obs.: ____________________
     - Linha 1: O denominador é 100 (centésimos). (por que está certa: O denominador 100 realmente indica centésimos.)
     - Linha 2: Preciso colocar duas casas após a vírgula. (por que está certa: São mesmo duas casas após a vírgula.)
     - Linha 3: Logo, escrevo 0,30.  **(o erro está aqui)**
-    - Linha 4: Isso lê-se trinta centésimos. (por que está certa: Segue o valor errado da linha 3.)
+    - Linha 4: Isso se lê trinta centésimos. (por que está certa: Segue o valor errado da linha 3.)
     - Acerto: Correto! O 3 deve ficar na casa dos centésimos: 0,03, e não 0,30.
     - Erro: (3/100) é 0,03 (três centésimos), não 0,30.
     - Obs.: ____________________
@@ -4689,7 +4689,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9N1.2_q141** (predição, média, fonte: ia) Se somarmos 5 centésimos ao número 3,95, qual será o resultado?
-    - A) 3,100 (por que está errada: Não fez o transporte do 100 centésimos para 1 unidade.)
+    - A) 3,100 (por que está errada: Não fez o transporte dos 100 centésimos para 1 unidade.)
     - B) 4  **(correta)**
     - C) 3,955 (por que está errada: Somou 5 milésimos em vez de 5 centésimos.)
     - D) 4,05 (por que está errada: Somou 10 centésimos.)
@@ -5491,7 +5491,7 @@ Obs.: ____________________
     - Erro: Multiplique numerador e denominador de (3/4) por 2 para ver que é igual a (6/8).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q129** (análise do erro, média, contextualizada, fonte: ia) Cada barra da figura representa 1 chocolate inteiro. Lucas escreveu o total em forma mista. Toque na linha em que ele errou.
+- [ ] **9N1.7_q129** (análise do erro, média, contextualizada, fonte: ia) Cada barra da figura representa 1 chocolate inteiro. Lucas tentou escrever o total em fração imprópria. Toque na linha em que ele errou.
     - Linha 1: As barras 1 e 2 formam 2 chocolates inteiros. (por que está certa: As duas primeiras barras estão realmente completas.)
     - Linha 2: A barra 3 mostra 3 partes de 4, isto é, (3/4). (por que está certa: Três de 4 partes representam três quartos.)
     - Linha 3: Como 2 inteiros equivalem a (6/4), temos (6/4) + (3/4).  **(o erro está aqui)**
@@ -6479,7 +6479,7 @@ Obs.: ____________________
     - Erro: Como as duas são equivalentes a 3/5, o valor é igual; a de denominador 30 só precisa de um numerador maior (18 contra 12).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q131** (ligar pares, difícil, fonte: ia) A figura mostra três frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.
+- [ ] **9N1.8_q131** (ligar pares, difícil, fonte: ia) A figura mostra quatro frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.
     - Par: Item A ↔ 15/60
     - Par: Item B ↔ 24/60
     - Par: Item C ↔ 35/60
@@ -7416,7 +7416,7 @@ Obs.: ____________________
     - Erro: Converta: C = 1/5 (0,2), A = 3/8 (0,375) e B = 2/3 (0,666...). Ordem: C, A, B.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q131** (ordenar, fácil, fonte: ia) Coloque as porcentagens e frações abaixo em ordem decrescente (da maior para a menor).
+- [ ] **9N1.9_q131** (ordenar, fácil, fonte: ia) Coloque os números abaixo em ordem decrescente (da maior para a menor).
     - Ordem certa: 1 → 75% → 0,5 → 1/5
     - Acerto: Correto! Em decimal: 1 > 0,75 > 0,5 > 0,2.
     - Erro: Converta para decimal: 1; 75% = 0,75; 0,5; e 1/5 = 0,2.
@@ -7461,7 +7461,7 @@ Obs.: ____________________
     - Par: Item C ↔ 5/9
     - Par: Item D ↔ 1/9
     - Acerto: Correto! 0,333... = 3/9 = 1/3; 0,222... = 2/9; 0,555... = 5/9; e 0,111... = 1/9.
-    - Erro: Dízima simples de 1 algarismo periódico d = d/9 (depois simplifique se der).
+    - Erro: Dízima simples de 1 algarismo periódico 0,ddd... = d/9 (depois simplifique se der).
     - Obs.: ____________________
 
 - [ ] **9N1.9_q137** (cálculo guiado, média, contextualizada, fonte: ia) O círculo da figura mostra a parte de uma horta plantada com verduras. Converta para fração irredutível e porcentagem em dois passos.
@@ -9933,7 +9933,7 @@ Obs.: ____________________
     - Erro: Como a base é 200, cada 1% vale 2. Multiplique a porcentagem por 2.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q191** (análise do erro, média, contextualizada, fonte: ia) Em uma turma de 40 alunos, 8 faltaram. Julia calculou a porcentagem de faltas. Toque na linha em que ela errou.
+- [ ] **9N2.3_q191** (análise do erro, média, contextualizada, fonte: ia) Em uma turma de 40 alunos, 8 faltaram. Júlia calculou a porcentagem de faltas. Toque na linha em que ela errou.
     - Linha 1: Total = 40 alunos (por que está certa: O total de alunos está correto.)
     - Linha 2: Faltas = 8 alunos (por que está certa: O número de faltas está correto.)
     - Linha 3: Taxa = 40 ÷ 8 = 5%  **(o erro está aqui)**
@@ -10712,9 +10712,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9N1.11_q151** (análise do erro, fácil, fonte: ia) Enzo listou os divisores naturais de 12. Toque na linha em que ele errou.
-    - Linha 1: 12 ÷ 1 = 12 (divisor 1 e 12) (por que está certa: 1 e 12 são divisores de 12.)
-    - Linha 2: 12 ÷ 2 = 6 (divisor 2 e 6) (por que está certa: 2 e 6 são divisores de 12.)
-    - Linha 3: 12 ÷ 3 = 4 (divisor 3 e 4) (por que está certa: 3 e 4 são divisores de 12.)
+    - Linha 1: 12 ÷ 1 = 12 (divisores 1 e 12) (por que está certa: 1 e 12 são divisores de 12.)
+    - Linha 2: 12 ÷ 2 = 6 (divisores 2 e 6) (por que está certa: 2 e 6 são divisores de 12.)
+    - Linha 3: 12 ÷ 3 = 4 (divisores 3 e 4) (por que está certa: 3 e 4 são divisores de 12.)
     - Linha 4: 12 ÷ 5 = 2 (divisor 5)  **(o erro está aqui)**
     - Acerto: Correto! A divisão 12 ÷ 5 deixa resto 2, então 5 não é divisor de 12.
     - Erro: 5 não divide 12 exatamente (sobra resto 2).
@@ -10723,7 +10723,7 @@ Obs.: ____________________
 - [ ] **9N1.11_q152** (predição, difícil, fonte: ia) A tabela mostra um número P fatorado em primos. Se dobrarmos o expoente do fator 2 (de 2¹ para 2²), o valor de P vai ___.
     - A) dobrar.  **(correta)**
     - B) triplicar. (por que está errada: A base que aumentou foi o 2, não o 3.)
-    - C) ficar quatro vezes maior. (por que está errada: Só quadruplicaria se multiplicássemos por 2² = 4, mas o fator 2 aumentou apenas uma potência.)
+    - C) ficar quatro vezes maior. (por que está errada: Só quadruplicaria se multiplicássemos por 2² = 4, mas o expoente do 2 aumentou apenas 1 unidade (de 2¹ para 2², multiplicando por 2).)
     - D) ficar igual. (por que está errada: Aumentar o expoente altera o valor.)
     - Acerto: Correto! Passar de 2¹ para 2² equivale a multiplicar por mais um fator 2, então o valor de P dobra (de 30 para 60).
     - Erro: De 2¹ × 3 × 5 = 30 para 2² × 3 × 5 = 60, o valor dobra.
@@ -36231,10 +36231,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O que é "tabulação" em uma pesquisa?
-    - A) Inventar novos dados (por que está errada: Errado.)
-    - B) Jogar os dados fora (por que está errada: Errado.)
+    - A) Inventar novos dados (por que está errada: Tabular é contar e organizar os dados já coletados em tabelas, não inventá-los.)
+    - B) Jogar os dados fora (por que está errada: Tabular é organizar os dados coletados em tabelas, não descartá-los.)
     - C) Organizar os dados coletados em tabelas  **(correta)**
-    - D) Fazer propaganda (por que está errada: Errado.)
+    - D) Fazer propaganda (por que está errada: Tabular é organizar as respostas em tabelas para análise, não fazer propaganda.)
     - Acerto: Correto! Tabular significa contar e dispor as respostas em tabelas.
     - Erro: Tabulação facilita a leitura e os cálculos.
     - Obs.: ____________________
@@ -36705,10 +36705,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Dizer "em média o brasileiro tem 2 filhos" significa que:
-    - A) ninguém tem 1 filho (por que está errada: Falso.)
-    - B) toda família tem exatamente 2 filhos (por que está errada: Falso.)
+    - A) ninguém tem 1 filho (por que está errada: A média permite valores menores que 2; há famílias com 1 filho.)
+    - B) toda família tem exatamente 2 filhos (por que está errada: A média resume o conjunto, mas cada família pode ter quantidades diferentes.)
     - C) é um resumo numérico, não uma regra para toda família  **(correta)**
-    - D) ninguém tem 3 filhos (por que está errada: Falso.)
+    - D) ninguém tem 3 filhos (por que está errada: A média permite valores maiores que 2; há famílias com 3 ou mais filhos.)
     - Acerto: Correto! A média resume o conjunto sem descrever cada caso individual.
     - Erro: Há famílias com 0, 1, 2, 3 ou mais filhos.
     - Obs.: ____________________
@@ -36752,8 +36752,8 @@ Obs.: ____________________
     - Figura: tabela
     - A) Porque a taxa de Y (80%) é maior que a de X (40%)  **(correta)**
     - B) Porque X tem menos alunos (por que está errada: X tem mais alunos (200 contra 75).)
-    - C) Porque 60 > 80 (por que está errada: Falso.)
-    - D) Porque tabelas não mostram aprovação (por que está errada: Mostram.)
+    - C) Porque 60 > 80 (por que está errada: 80 é maior que 60, não o contrário.)
+    - D) Porque tabelas não mostram aprovação (por que está errada: A tabela mostra os aprovados e o total de alunos, permitindo calcular a taxa.)
     - Acerto: Correto! X: 80/200 = 40%; Y: 60/75 = 80%.
     - Erro: Comparar absolutos sem considerar o total induz ao erro.
     - Obs.: ____________________

@@ -2484,9 +2484,9 @@
     "contextualizada": false,
     "enunciado": "Enzo listou os divisores naturais de 12. Toque na linha em que ele errou.",
     "linhas": [
-      "12 ÷ 1 = 12 (divisor 1 e 12)",
-      "12 ÷ 2 = 6 (divisor 2 e 6)",
-      "12 ÷ 3 = 4 (divisor 3 e 4)",
+      "12 ÷ 1 = 12 (divisores 1 e 12)",
+      "12 ÷ 2 = 6 (divisores 2 e 6)",
+      "12 ÷ 3 = 4 (divisores 3 e 4)",
       "12 ÷ 5 = 2 (divisor 5)"
     ],
     "correta": 4,
@@ -2519,7 +2519,7 @@
     "correta": "A",
     "explicacao_alternativas": {
       "B": "A base que aumentou foi o 2, não o 3.",
-      "C": "Só quadruplicaria se multiplicássemos por 2² = 4, mas o fator 2 aumentou apenas uma potência.",
+      "C": "Só quadruplicaria se multiplicássemos por 2² = 4, mas o expoente do 2 aumentou apenas 1 unidade (de 2¹ para 2², multiplicando por 2).",
       "D": "Aumentar o expoente altera o valor."
     },
     "explicacao_acerto": "Correto! Passar de 2¹ para 2² equivale a multiplicar por mais um fator 2, então o valor de P dobra (de 30 para 60).",
