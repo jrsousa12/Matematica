@@ -10,7 +10,7 @@ import { montarSnapshot2 } from '../../app-matematica-9ano/js/export/montador-2.
 
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const ler = (f) => JSON.parse(readFileSync(join(aqui, 'js', 'data', '2027', f), 'utf8'));
-const comum = ler('bimestre-1.json').questoes.find((q) => q.tipo === 'multipla_escolha').id;
+const comum = ler('bimestre-1.json').questoes.find((q) => q.tipo === 'multipla_escolha' && q.enunciado.includes('class="frac"')).id; // com fração no enunciado
 const olimpiada = ler('olimpiadas.json')[0].id;
 
 const pasta = mkdtempSync(join(tmpdir(), 'avisos-'));
@@ -55,6 +55,7 @@ try {
   await ver.click();
   await linha(comum).locator('.mensagem', { hasText: 'Certa:' }).waitFor();
   confere('"Ver questão" mostra o enunciado e a certa', await ver.getAttribute('aria-expanded') === 'true');
+  confere('o enunciado não mostra código', !/<span|class=/.test(await linha(comum).locator('.mensagem').innerText()));
   await ver.click();
   confere('e esconde de novo', await linha(comum).locator('.mensagem').isHidden());
   await linha(olimpiada).locator('[data-ver]').click();

@@ -28,10 +28,11 @@ function htmlTema(p, t, questoes, certas) {
 
 function htmlSimulado(p, c, questoes, s) {
   const maximo = doSimulado(questoes, p.id, c).reduce((t, q) => t + p.pontos[q.dificuldade], 0);
+  const feito = s?.melhor != null; // sem "ultimo" quando foi feito em outro celular
   const feitas = Object.keys(s?.aberto?.respostas ?? {}).length;
-  const texto = s?.aberto ? `No meio: ${feitas} de ${POR_SIMULADO} respondidas.` : s?.ultimo ? `Melhor resultado: ${s.melhor} de ${maximo} pontos.` : 'Ainda não feito.';
+  const texto = s?.aberto ? `No meio: ${feitas} de ${POR_SIMULADO} respondidas.` : feito ? `Melhor resultado: ${s.melhor} de ${maximo} pontos.` : 'Ainda não feito.';
   return `<section class="card pilha-sm" data-simulado="${c}"><h3>Simulado ${c}</h3><p class="pequeno suave">${texto}</p>
-    <a class="botao ${s?.ultimo && !s.aberto ? 'botao--secundario' : ''}" href="#/fazer-olimpiada/${p.id}/simulado/${c}">${s?.aberto ? 'Continuar' : s?.ultimo ? 'Fazer de novo' : 'Começar'}</a>
+    <a class="botao ${feito && !s.aberto ? 'botao--secundario' : ''}" href="#/fazer-olimpiada/${p.id}/simulado/${c}">${s?.aberto ? 'Continuar' : feito ? 'Fazer de novo' : 'Começar'}</a>
     ${s?.ultimo ? `<a class="botao botao--fantasma" href="#/fazer-olimpiada/${p.id}/simulado/${c}/fim">Ver o último resultado</a>` : ''}</section>`;
 }
 

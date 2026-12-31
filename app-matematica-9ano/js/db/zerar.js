@@ -5,7 +5,7 @@ import { aplicarTema } from './loja-repo.js';
 
 const TABELAS = ['perfil', 'progresso', 'sessoes', 'respostas', 'dominio_bloco', 'dominio_habilidade', 'fila_revisao',
   'revisao', 'revisao_hab', 'badges', 'eventos', 'export_log'];
-const CONFIG_QUE_FICA = ['calendario', 'migracao_habilidades'];
+const CONFIG_QUE_FICA = ['calendario', 'calendario_nuvem', 'migracao_habilidades'];
 
 export async function zerarProgresso() {
   await db.transaction('rw', [...TABELAS.map((t) => db[t]), db.config], async () => {

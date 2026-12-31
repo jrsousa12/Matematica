@@ -3,6 +3,7 @@
 
 import { diferencaDias, somarDias } from '../util/datas.js';
 import { detectarRisco } from './risk-detector.js';
+import { pausasDoEstado } from '../planejar/calendario.js';
 import { dominioDoAluno } from './habilidades.js';
 
 const DIAS_ATIVO = 7;
@@ -38,7 +39,15 @@ function diasSemExportar(item, hojeDia) {
   return Math.max(0, diferencaDias(dia(ultima), hojeDia));
 }
 
+// Dias depois de "de" até "ate" que caem em férias, recesso ou feriado (Liberação, "pausas").
+function diasDePausa(pausas, de, ate) {
+  let n = 0;
+  for (let d = somarDias(de, 1); pausas.length && d <= ate; d = somarDias(d, 1)) if (pausas.some((p) => d >= p.de && d <= p.ate)) n += 1;
+  return n;
+}
+
 function calcularAluno(item, periodo, semanas, hojeDia, config) {
+  const pausas = pausasDoEstado(config.liberacao ?? {});
   const missoes = item.sessoes.filter((s) => s.tipo === 'missao' && noPeriodo(s.data, periodo));
   const respostas = item.respostas.filter((r) => noPeriodo(r.respondida_em, periodo));
   const acertos = respostas.filter((r) => r.correta).length;
@@ -52,22 +61,25 @@ function calcularAluno(item, periodo, semanas, hojeDia, config) {
   const hojeMenos6 = somarDias(hojeDia, -6);
   const ate = (iso) => dia(iso) <= hojeDia;
   const todasMissoes = item.sessoes.filter((s) => s.tipo === 'missao' && ate(s.data));
-  const ultimaMissao = todasMissoes.reduce((m, s) => (dia(s.data) > m ? dia(s.data) : m), '');
+  // Estudar é qualquer atividade: missão, treino, simulado, desafio ou resposta solta.
+  const ultimoEstudo = [...item.sessoes.map((s) => s.data), ...item.respostas.map((r) => r.respondida_em)].filter(ate).map(dia).reduce((m, d) => (d > m ? d : m), '');
   const semana = item.respostas.filter((r) => dia(r.respondida_em) >= hojeMenos6 && ate(r.respondida_em));
   const sinais = {
-    diasSemEstudar: ultimaMissao ? diferencaDias(ultimaMissao, hojeDia) : null,
+    diasSemEstudar: ultimoEstudo ? diferencaDias(ultimoEstudo, hojeDia) : null,
     missoes7: todasMissoes.filter((s) => dia(s.data) >= hojeMenos6).length,
     respostas7: semana.length,
     acerto7: semana.length ? Math.round((semana.filter((r) => r.correta).length / semana.length) * 100) : null,
     diasSemExportar: exportar
   };
+  const enviou = dia(item.export_log?.ultima_exportacao ?? item.aluno.exported_at);
+  const parado = { estudo: ultimoEstudo ? diasDePausa(pausas, ultimoEstudo, hojeDia) : 0, envio: diasDePausa(pausas, enviou, hojeDia), semana: diasDePausa(pausas, somarDias(hojeDia, -7), hojeDia) };
   return {
     ra: item.aluno.ra, nome: item.aluno.nome, origem: item.aluno.origem ?? 'arquivo', sessoes: missoes.length, sessoesPorSemana,
     faixa: faixaDeUso(sessoesPorSemana), acerto, acertos, respostas: respostas.length, ativo, streak,
-    ultimaExportacao: dia(item.export_log?.ultima_exportacao ?? item.aluno.exported_at), diasSemExportar: exportar,
+    ultimaExportacao: enviou, diasSemExportar: exportar,
     habilidadeAtual: item.progresso?.habilidade_atual ?? null, dominio,
     dominadas: Object.values(dominio).filter((d) => d.situacao === 'dominada').length,
-    ...sinais, risco: detectarRisco(sinais, config)
+    ...sinais, risco: detectarRisco(sinais, config, parado)
   };
 }
 

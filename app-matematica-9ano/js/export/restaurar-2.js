@@ -72,8 +72,8 @@ export function paraBanco(s, habilidades = []) {
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
-      ...(s.avisos ? { avisos: normalizarAvisos(s.avisos) } : {}),
-      ...(lerResumoOlimpiadas(s.olimpiadas) ? { olimpiadas: comResumoOlimpiadas(null, lerResumoOlimpiadas(s.olimpiadas)) } : {}),
+      avisos: normalizarAvisos(s.avisos), // sempre, como as abertas: o que era de quem usava o celular antes sai
+      olimpiadas: comResumoOlimpiadas(null, lerResumoOlimpiadas(s.olimpiadas)),
       abertas: lerEnvios(s.abertas), // sempre: sem o campo, as respostas que estavam no celular saem
       contas: s.contas ? { treino: normalizarTreino(s.contas) ?? treinoNovo(), rodada: null } : null, // sempre, pelo mesmo motivo
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),

@@ -120,7 +120,11 @@ try {
   await ir('importar'); await page.setInputFiles('#arquivos', [{ name: 'olimpiadas.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(comOlimpiadas)) }]);
   await espera(/1 arquivo\(s\) lido\(s\)[\s\S]*1 atualizado/, '#relatorio');
   await ir('painel'); await espera(/Olimpíadas\s*1/, '#cards');
+  // o filtro da visita anterior esconde o aluno, e a ficha pedida abre mesmo assim; o endereço fica limpo
+  await ir('painel?situacao=ok'); await page.waitForFunction(() => document.querySelector('#filtros [name=situacao]')?.value === 'ok'); await page.fill('#filtros [name=busca]', 'ninguém com este nome');
+  await ir('hoje'); await page.waitForSelector('.turma-viva');
   await ir(`painel?aluno=${comOlimpiadas.perfil.ra}`); await page.waitForSelector('#modal-aluno[open]');
+  confere('a ficha abre com o filtro escondendo o aluno, e o endereço fica limpo', (await page.locator('#tabela [data-ra]').count()) === 0 && page.url().endsWith('#/painel'), page.url());
   const ficha = await texto('#modal-aluno');
   confere('a ficha mostra as olimpíadas', /OBMEP[\s\S]*2 questões acertadas[\s\S]*Simulado 1: melhor 12 de 30 pontos[\s\S]*OLITEF[\s\S]*0 questões[\s\S]*Simulado 2: melhor 7 pontos/.test(ficha), ficha.slice(0, 200));
 

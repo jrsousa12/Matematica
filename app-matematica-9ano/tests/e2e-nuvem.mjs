@@ -102,6 +102,9 @@ try {
   await gravar(DONO, ['turmas/9A-2027/publico/calendario', { texto: '{estragado', publicado_em: '2027-03-11T12:00:00Z' }]);
   await P.abrir(); await page.waitForTimeout(800);
   ok(await emUso() === '2027-03-10', 'publicação com defeito é ignorada');
+  await gravar(DONO, ['turmas/9A-2027/publico/calendario', null]);
+  await P.abrir(); for (let i = 0; i < 40 && vale === '2027-03-10'; i++) { await page.waitForTimeout(250); vale = await emUso(); }
+  ok(vale && vale !== '2027-03-10', 'o professor tirou a publicação: volta a valer o arquivo');
   await rota('perfil'); await cartao(/Enviado hoje/);
 
   // Sem internet: guarda; voltou: vai sozinho

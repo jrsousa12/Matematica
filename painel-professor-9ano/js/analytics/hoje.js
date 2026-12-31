@@ -7,8 +7,9 @@ export const ACERTO_FIRME = 80; // daqui para cima a turma domina: não precisa 
 const dia = (iso) => String(iso).slice(0, 10);
 const PESO = { risco: 0, atencao: 1, ok: 2 };
 
-export const porNivel = (alunos) => [...alunos].sort((a, b) => PESO[a.risco.nivel] - PESO[b.risco.nivel]
-  || b.risco.motivos.length - a.risco.motivos.length || a.nome.localeCompare(b.nome, 'pt-BR'));
+export const compararNivel = (a, b) => PESO[a.risco.nivel] - PESO[b.risco.nivel]
+  || b.risco.motivos.length - a.risco.motivos.length || a.nome.localeCompare(b.nome, 'pt-BR');
+export const porNivel = (alunos) => [...alunos].sort(compararNivel);
 
 function contar(respostas) {
   const por = new Map();

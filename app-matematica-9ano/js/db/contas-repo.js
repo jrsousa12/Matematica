@@ -17,7 +17,9 @@ const semente = async () => { const p = await repo.obterPerfil(); return `${p?.r
 // A rodada de ontem que ficou pela metade some, sem perder nada. A sondagem continua no outro dia.
 export async function obterContas() {
   const g = await ler();
-  return { ...g, rodada: g.rodada?.tipo === 'sondagem' || g.rodada?.dia === hoje() ? g.rodada : null };
+  // Sondagem no meio, mas o treino já veio do outro celular: ela não vale mais (senão trocaria o degrau que ele tem).
+  const vale = g.rodada?.tipo === 'sondagem' ? !g.treino.comecou || g.rodada.fim : g.rodada?.dia === hoje();
+  return { ...g, rodada: vale ? g.rodada : null };
 }
 
 // Abre a rodada: continua a que está no meio ou monta outra (a sondagem, na primeira vez; depois, as 10 contas).
@@ -46,7 +48,7 @@ export async function responderConta(digitado) {
     if (rodada.tipo === 'sondagem') {
       const proxima = contaDaSondagem(rodada.respostas, quem);
       if (proxima) rodada.ids = [...rodada.ids, proxima.id];
-      else { treino = comecarTreino(treino, rodada.respostas); rodada.fim = { degrau: treino.degrau }; }
+      else { if (!treino.comecou) treino = comecarTreino(treino, rodada.respostas); rodada.fim = { degrau: treino.degrau }; }
     } else if (rodada.respostas.length === rodada.ids.length) {
       const { treino: novo, ...fim } = fecharDia(treino, rodada.dia, rodada.respostas);
       treino = novo;

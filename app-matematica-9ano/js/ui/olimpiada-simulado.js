@@ -31,7 +31,8 @@ export async function renderSimulado(container, p, caderno, noFim, questoes, ctx
     entregando = true;
     await guardarSimulado(p.id, caderno, { usado: s.usado });
     await entregarSimulado(p.id, caderno);
-    ctx.navegar(`fazer-olimpiada/${p.id}/simulado/${caderno}/fim`);
+    // Troca a prova pelo resultado no histórico: o voltar do celular cai na trilha, e não numa prova nova com o relógio andando.
+    if (container.isConnected) location.replace(`#/fazer-olimpiada/${p.id}/simulado/${caderno}/fim`);
   };
 
   const pintarGrade = () => { el('.olimpiada-grade').innerHTML = lista.map((q, i) => `<button type="button" data-ir="${i}" class="${s.respostas[q.id] ? 'tem-resposta' : ''}"${i === s.atual ? ' aria-current="step"' : ''} aria-label="Questão ${i + 1}, ${s.respostas[q.id] ? `marcada ${s.respostas[q.id]}` : 'em branco'}">${i + 1}</button>`).join(''); };

@@ -88,6 +88,8 @@ await foto('entregar', false);
 await page.click('[data-nao]'); ok(await page.locator('.modal').count() === 0, 'dá para voltar à prova');
 const moedasAntes = await moedas();
 await page.click('#entregar'); await page.click('[data-sim]'); await tela('t-simulado-olimpiada-fim');
+await page.goBack(); await tela('t-olimpiada'); ok(true, 'voltar do resultado cai na trilha, sem abrir outra prova');
+await page.goForward(); await tela('t-simulado-olimpiada-fim');
 ok((await texto('.contas-placar')) === '1 de 20' && (await texto('.card')).includes('3 de 74 pontos') && await moedas() === moedasAntes + 20, 'resultado: 1 de 20, 3 de 74 pontos e 20 moedas');
 ok(await page.locator('[data-rever]').count() === 19 && (await texto(`[data-rever="${prova[1].id}"]`)).includes(prova[1].explicacao_alternativas[errada(prova[1])]) && (await texto(`[data-rever="${prova[2].id}"]`)).includes('em branco'), 'revê as 19 que faltaram, com o motivo');
 await page.click(`[data-rever="${prova[2].id}"] [data-passos]`); await page.waitForSelector('.pp-quadro[open]'); await page.keyboard.press('Escape');

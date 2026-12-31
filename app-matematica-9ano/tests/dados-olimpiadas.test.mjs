@@ -59,3 +59,11 @@ test('simulado: guarda respostas e tempo, entrega uma vez, melhor nota e moedas 
 test('as questões de olimpíada não entram no banco comum', () => {
   for (const b of [1, 2, 3, 4]) assert.ok(!readFileSync(new URL(`../js/data/2027/bimestre-${b}.json`, import.meta.url), 'utf8').includes('"prova":'));
 });
+
+test('treino no meio com uma questão que saiu do banco: começa outra rodada', async () => {
+  await zerar();
+  const t = await O.abrirTreino('obmep', 'numeros'), e = await estado();
+  await repo.definirConfig('olimpiadas', { ...e, treinos: { 'obmep:numeros': { ...t, ids: ['obmep_q999', ...t.ids.slice(1)] } } });
+  const novo = await O.abrirTreino('obmep', 'numeros');
+  assert.ok(novo.ids.every((id) => lista.some((q) => q.id === id)) && novo.respostas.length === 0);
+});

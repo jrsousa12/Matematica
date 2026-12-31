@@ -4,6 +4,7 @@
 import { lerBase } from '../db/teacher-repo.js';
 import { lerConfig } from '../db/schema.js';
 import { calcularTurma, META_EXPORTACAO } from '../analytics/metrics.js';
+import { compararNivel } from '../analytics/hoje.js';
 import { corSituacao } from '../analytics/risk-detector.js';
 import { SITUACOES } from '../analytics/habilidades.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
@@ -11,7 +12,7 @@ import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, NIVEIS, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
 import { cartaoOlimpiadas } from './olimpiadas-aluno.js';
-import { parametros } from '../util/endereco.js';
+import { usarParametros } from '../util/endereco.js';
 import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
 import { alunosComPista } from '../analytics/pistas.js';
 import { htmlQuadroMedalhas } from './quadro-medalhas.js';
@@ -20,7 +21,7 @@ import { montarParticipacao } from './participacao.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
 const ORDENS = {
-  risco: (a, b) => b.risco.motivos.length - a.risco.motivos.length || a.nome.localeCompare(b.nome, 'pt-BR'),
+  risco: compararNivel,
   nome: (a, b) => a.nome.localeCompare(b.nome, 'pt-BR'),
   uso: (a, b) => b.sessoesPorSemana - a.sessoesPorSemana,
   acerto: (a, b) => (a.acerto ?? 101) - (b.acerto ?? 101)
@@ -93,8 +94,8 @@ function htmlTabela(alunos, ordem) {
 const filtros = { tipo: 'inicio', de: '', ate: '', busca: '', situacao: 'todos', ordem: 'risco' };
 
 export async function renderizar(el) {
+  const veio = usarParametros(); // da tela Hoje ou da busca: ?aluno=código ou ?situacao=risco
   const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
-  const veio = parametros(); // da tela Hoje ou da busca: ?aluno=código ou ?situacao=risco
   if (veio.get('situacao')) Object.assign(filtros, { situacao: veio.get('situacao'), busca: '' });
   // Chegou novidade da nuvem: refaz a tela, menos com o professor digitando ou com uma ficha aberta.
   const aoReceber = ({ novidades }) => { if (novidades && !el.contains(document.activeElement) && !document.querySelector('dialog[open]')) renderizar(el); };
@@ -142,13 +143,16 @@ export async function renderizar(el) {
   el.querySelector('#tabela').addEventListener('click', (e) => {
     const botao = e.target.closest('[data-ra]');
     if (!botao || !ultimaTurma) return;
-    const calc = ultimaTurma.alunos.find((a) => a.ra === botao.dataset.ra);
-    abrirModalAluno(base.find((i) => i.aluno.ra === botao.dataset.ra), calc, conteudo.habilidades);
+    abrirFicha(botao.dataset.ra);
   });
+  const abrirFicha = (ra) => {
+    const calc = ultimaTurma.alunos.find((a) => a.ra === ra);
+    if (calc) abrirModalAluno(base.find((i) => i.aluno.ra === ra), calc, conteudo.habilidades);
+  };
   form.addEventListener('input', desenhar);
   form.addEventListener('submit', (e) => e.preventDefault());
   desenhar();
-  // A tela ainda não está na página: a ficha pedida no endereço abre logo depois.
-  if (veio.get('aluno')) setTimeout(() => el.querySelector(`[data-ra="${CSS.escape(veio.get('aluno'))}"]`)?.click());
+  // A tela ainda não está na página: a ficha pedida no endereço abre logo depois, mesmo que o filtro esconda o aluno.
+  if (veio.get('aluno')) setTimeout(() => abrirFicha(veio.get('aluno')));
   montarParticipacao(el.querySelector('#participacao'), base, config.participacao);
 }

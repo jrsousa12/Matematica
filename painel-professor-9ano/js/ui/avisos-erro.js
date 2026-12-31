@@ -7,6 +7,7 @@ import { respostaCerta } from '../compartilhado/motor/avaliar.js';
 import { carregarConteudo, carregarOlimpiadas } from '../conteudo/carregar.js';
 import { isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
+import { htmlFigura } from './imagem-questao.js';
 
 const lerResolvidos = async () => (await db.config.get('avisos_resolvidos'))?.value ?? {};
 
@@ -54,7 +55,7 @@ export async function montarAvisos(el) {
       caixa.hidden = !caixa.hidden;
       b.setAttribute('aria-expanded', String(!caixa.hidden));
       const q = await acharQuestao(b.dataset.ver);
-      caixa.innerHTML = q ? `<p>${esc(q.enunciado)}</p><p><strong>Certa:</strong> ${esc(respostaCerta(q))}</p>` : '<p>Esta questão não está mais no banco.</p>';
+      caixa.innerHTML = q ? `<p>${q.enunciado}</p>${htmlFigura(q)}<p><strong>Certa:</strong> ${esc(respostaCerta(q))}</p>` : '<p>Esta questão não está mais no banco.</p>';
     }
   });
 }

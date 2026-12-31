@@ -47,7 +47,38 @@ export function rodarUnitarios() {
 // Roda os testes de ponta a ponta medindo as telas (Chrome) e o lado do Node (NODE_V8_COVERAGE).
 // repeticoes > 0: o teste que falha roda de novo até N vezes; se passar numa delas é instável.
 // pararNaFalha: para no primeiro teste que falhar (o veredito antes do main).
+// Rodam 3 de cada vez (PISTAS), nunca juntos os que sobem servidor ou emulador na mesma porta (portasDoTeste).
 export const destinoE2eNode = () => join(SAIDA, 'e2e-node');
+const PISTAS = 3;
+
+// Portas que um teste ocupa sozinho. 8080 é o app servido para todos; 8000 aparece como tempo de espera.
+export function portasDoTeste(texto) {
+  const portas = new Set((texto.match(/\b8[01]\d\d\b/g) ?? []).filter((p) => p !== '8080' && p !== '8000'));
+  if (/auxiliar-(painel-)?nuvem|emulador/.test(texto) && ![...portas].some((p) => p.startsWith('818'))) portas.add('8185'); // porta de sempre do emulador
+  if (texto.includes("'snapshots-2.0'")) portas.add('alunos fictícios'); // os que criam a mesma pasta de alunos de mentira também não rodam juntos
+  return portas;
+}
+
+// Roda os itens em até "pistas" ao mesmo tempo, sem juntar dois que usem a mesma porta. fazer() devolve false para não começar mais nenhum.
+export async function emPistas(itens, pistas, fazer) {
+  const fila = [...itens], usando = new Set(), rodando = new Set();
+  while (fila.length || rodando.size) {
+    const i = rodando.size < pistas ? fila.findIndex((t) => ![...t.portas].some((p) => usando.has(p))) : -1;
+    if (i < 0) { await Promise.race(rodando); continue; }
+    const [item] = fila.splice(i, 1);
+    item.portas.forEach((p) => usando.add(p));
+    const vez = fazer(item).then((segue) => { rodando.delete(vez); item.portas.forEach((p) => usando.delete(p)); if (segue === false) fila.length = 0; });
+    rodando.add(vez);
+  }
+}
+
+// O teste num processo próprio: { status, saida }. Passou de 400 s, é parado e conta como falha.
+const processo = (arquivo, env) => new Promise((resolve) => {
+  const p = spawn('node', [arquivo], { cwd: join(arquivo, '..', '..'), env, timeout: 400000 });
+  let saida = '';
+  for (const canal of [p.stdout, p.stderr]) canal.setEncoding('utf8').on('data', (t) => { saida += t; });
+  p.on('close', (status) => resolve({ status, saida }));
+});
 
 export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararNaFalha = false } = {}) {
   const destino = join(SAIDA, 'e2e');
@@ -60,27 +91,27 @@ export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararN
   const falhas = [];
   let instavel = false;
   try {
-    for (const arquivo of lista) {
+    await emPistas(lista.map((arquivo) => ({ arquivo, portas: portasDoTeste(readFileSync(arquivo, 'utf8')) })), PISTAS, async ({ arquivo }) => {
       const nome = arquivo.split('/').pop().replace('.mjs', '');
       for (const velho of listar(destino, (n) => n.startsWith(`${nome}--`))) rmSync(velho);
       const env = { ...process.env, COBERTURA_E2E: destino, COBERTURA_NOME: nome, NODE_V8_COVERAGE: destinoE2eNode() };
-      const correr = () => {
-        const r = spawnSync('node', [arquivo], { cwd: join(arquivo, '..', '..'), env, encoding: 'utf8', timeout: 400000 });
-        if (r.status !== 0) appendFileSync(join(SAIDA, 'falhas-e2e.txt'), `\n===== ${nome}, ${new Date().toLocaleString('pt-BR')}\n${r.stdout}${r.stderr}`); // para descobrir o motivo depois
+      const correr = async () => {
+        const r = await processo(arquivo, env);
+        if (r.status !== 0) appendFileSync(join(SAIDA, 'falhas-e2e.txt'), `\n===== ${nome}, ${new Date().toLocaleString('pt-BR')}\n${r.saida}`); // para descobrir o motivo depois
         return r.status === 0;
       };
-      const ok = correr();
+      const ok = await correr();
       console.log(`${ok ? 'passou' : 'FALHOU'}  ${relative(RAIZ, arquivo)}`);
-      if (ok) continue;
+      if (ok) return true;
       let passou = false;
       for (let i = 0; i < repeticoes && !passou; i++) {
-        passou = correr();
-        console.log(`  repetição ${i + 1}: ${passou ? 'passou' : 'falhou'}`);
+        passou = await correr();
+        console.log(`  ${nome}, repetição ${i + 1}: ${passou ? 'passou' : 'falhou'}`);
       }
       instavel = instavel || passou;
       falhas.push(relative(RAIZ, arquivo));
-      if (pararNaFalha) break;
-    }
+      return !pararNaFalha;
+    });
   } finally {
     servidor.kill();
   }

@@ -27,7 +27,7 @@ const risco = (muda) => detectarRisco({ ...bem, ...muda }, CONFIG);
 
 test('quem precisa do professor: parou de estudar ou está errando muito', () => {
   assert.deepEqual(risco({}), { motivos: [], nivel: 'ok' });
-  assert.deepEqual(risco({ diasSemEstudar: null, missoes7: 0 }), { motivos: ['Nunca fez uma missão'], nivel: 'risco' });
+  assert.deepEqual(risco({ diasSemEstudar: null, missoes7: 0 }), { motivos: ['Ainda não começou a estudar'], nivel: 'risco' });
   assert.deepEqual(risco({ diasSemEstudar: 9, missoes7: 0 }), { motivos: ['Sem estudar há 9 dias'], nivel: 'risco' });
   const r = risco({ acerto7: 38, diasSemExportar: 12 });
   assert.equal(r.nivel, 'risco');
@@ -106,4 +106,20 @@ test('desafio diário não conta como sessão de prática', () => {
 test('turma vazia não quebra', () => {
   const t = calcularTurma([], { tipo: 'inicio' }, HOJE, CONFIG);
   assert.deepEqual(t.resumo, { total: 0, ativos: 0, sessoesPorSemana: null, acertoMedio: null, emRisco: 0, exportaram: 0, taxaExportacao: null });
+});
+
+test('treino e simulado também são estudar', () => {
+  const a = aluno('1', { dias: ['2026-03-05'], desafio: ['2026-03-18'] });
+  const [r] = calcularTurma([a], { tipo: 'inicio' }, HOJE, CONFIG).alunos;
+  assert.deepEqual([r.diasSemEstudar, r.risco.nivel, r.risco.motivos], [2, 'atencao', ['0 de 3 missões nesta semana']]);
+  a.sessoes = []; a.respostas = [{ id: 'r', correta: true, habilidade: '9N1.5', respondida_em: `${HOJE}T09:00:00-03:00` }];
+  assert.equal(calcularTurma([a], { tipo: 'inicio' }, HOJE, CONFIG).alunos[0].diasSemEstudar, 0);
+});
+
+test('férias e recessos não contam como dias sem estudar, e a meta da semana encolhe', () => {
+  const com = (de, ate, dados) => calcularTurma([aluno('1', dados)], { tipo: 'inicio' }, HOJE, { ...CONFIG, liberacao: { pausas: [{ de, ate }] } }).alunos[0].risco;
+  assert.deepEqual(com('2026-03-06', '2026-03-20', { dias: ['2026-03-05'], exportou: '2026-03-05' }), { motivos: [], nivel: 'ok' });
+  assert.deepEqual(com('2026-03-16', '2026-03-20', { dias: ['2026-03-13'] }).motivos, ['0 de 1 missão nesta semana']);
+  assert.deepEqual(com('2026-03-02', '2026-03-03', { dias: ['2026-03-01'], exportou: '2026-03-01' }).motivos,
+    ['Sem estudar há 17 dias, sem contar a pausa', 'Sem enviar há 17 dias, sem contar a pausa']);
 });

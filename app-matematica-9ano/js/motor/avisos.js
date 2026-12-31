@@ -10,7 +10,7 @@ export const MOTIVOS = {
 export const MAXIMO = 200; // por aluno; passou disso, saem os mais antigos
 
 export const avisoValido = (a) => Boolean(a) && typeof a.questao_id === 'string' && /^[A-Za-z0-9._-]{1,40}$/.test(a.questao_id)
-  && Object.hasOwn(MOTIVOS, a.motivo) && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(String(a.em));
+  && Object.hasOwn(MOTIVOS, a.motivo) && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(a.em) && typeof a.em === 'string';
 
 // Um por questão (vale o primeiro), em ordem de data, só com os três campos.
 export function normalizarAvisos(lista) {

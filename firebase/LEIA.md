@@ -30,7 +30,7 @@ Tudo o que não está escrito nas regras é negado.
   `resposta_em`, a hora do envio corrigido. O texto que o aluno escreve vai em `extras`, junto com a situação dele.
 
 - `turmas/{turma}/publico/calendario` (30/12/2026): a liberação publicada pelo painel (`texto` em JSON, igual ao `calendario.json`, até 20.000 letras, e
-  `publicado_em`). Só o professor escreve; o celular ligado àquela turma lê. Não tem nada de aluno. No app ela vale no lugar do arquivo.
+  `publicado_em`). Só o professor escreve; o celular ligado àquela turma lê. Não tem nada de aluno. No app vale a mais nova entre ela e o arquivo; se for apagada, volta a valer o arquivo.
 
 ## Como o professor entra no painel (N3)
 

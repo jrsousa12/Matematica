@@ -41,9 +41,11 @@ export function listarE2e(raiz = RAIZ) {
   return [APP, PAINEL].flatMap((p) => listar(join(raiz, p, 'tests'), (n) => /^e2e-.*\.mjs$/.test(n))).sort();
 }
 
+// O portão de cobertura do verificar olha a medição guardada, que pode estar pela metade (rodada interrompida). Aqui ele não conta:
+// esta rodada mede tudo de novo e, no fim, exige 100%, o que inclui qualquer arquivo sem teste.
 function rodarVerificar() {
   const r = spawnSync('node', [join(RAIZ, 'ferramentas', 'verificar.mjs')], { cwd: RAIZ, encoding: 'utf8' });
-  return r.stdout.split('\n').filter((l) => l.startsWith('FALHA')).map((l) => l.replace(/^FALHA\s+/, ''));
+  return r.stdout.split('\n').filter((l) => /^FALHA(?!\s+cobertura:)/.test(l)).map((l) => l.replace(/^FALHA\s+/, ''));
 }
 
 // Mede o que os testes executaram, grava o relatório e a lista de lacunas, e confere os 100%.

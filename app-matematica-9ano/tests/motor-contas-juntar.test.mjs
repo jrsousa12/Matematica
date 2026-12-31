@@ -57,3 +57,7 @@ test('exportar, nuvem e restaurar: o treino vai e volta; arquivo sem ele limpa o
   assert.equal('contas' in sem, false);
   assert.equal(paraBanco(sem).config.contas, null);
 });
+
+test('conta de sinais com soma também volta para treinar', () => {
+  assert.deepEqual(normalizarTreino(T({ degrau: 9, voltam: ['sinais:-9:+:4', 'sinais:-9:-:4'] })).voltam, ['sinais:-9:+:4', 'sinais:-9:-:4']);
+});

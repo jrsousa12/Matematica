@@ -9,7 +9,7 @@ const unicos = (lista, teste) => [...new Set((Array.isArray(lista) ? lista : [])
 
 // Aceita só o que tem o formato certo (arquivo e nuvem podem vir mexidos). null quando não sobra nada.
 export function lerResumoOlimpiadas(x) {
-  const simulados = (Array.isArray(x?.simulados) ? x.simulados : []).filter((s) => s && SIMULADO.test(s.chave) && numero(s.melhor) !== null)
+  const simulados = (Array.isArray(x?.simulados) ? x.simulados : []).filter((s) => typeof s?.chave === 'string' && SIMULADO.test(s.chave) && numero(s.melhor) !== null)
     .slice(0, 40).map((s) => ({ chave: s.chave, melhor: s.melhor, ...(numero(s.maximo) !== null ? { maximo: s.maximo } : {}), ...(DIA.test(s.dia) ? { dia: s.dia } : {}) }));
   const r = { certas: unicos(x?.certas, ID), temas: unicos(x?.temas, TEMA), simulados };
   return r.certas.length || r.temas.length || r.simulados.length ? r : null;

@@ -56,5 +56,8 @@ test('o arquivo leva o resumo e a restauração traz de volta', () => {
   assert.deepEqual(s.olimpiadas.certas, ['obmep_q01', 'obmep_q02']);
   assert.deepEqual(paraBanco(s).config.olimpiadas.certas, { obmep_q01: true, obmep_q02: true });
   assert.ok(!('olimpiadas' in montarSnapshot2({ ...base, olimpiadas: null })));
-  assert.ok(!('olimpiadas' in paraBanco(montarSnapshot2(base)).config));
+  // arquivo sem o resumo: o que era de quem usava o celular antes sai
+  assert.deepEqual(paraBanco(montarSnapshot2(base)).config.olimpiadas, { certas: {}, erradas: {}, temas: {}, treinos: {}, simulados: {} });
+  assert.deepEqual(paraBanco(montarSnapshot2(base)).config.avisos, []);
+  assert.equal(lerResumoOlimpiadas({ simulados: [{ chave: ['obmep:1'], melhor: 3 }] }), null, 'lista no lugar do texto');
 });

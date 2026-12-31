@@ -77,7 +77,9 @@ test('zerar progresso apaga o que é do aluno e guarda conteúdo, calendário e 
   await db.respostas.put({ id: 'r1', questao_id: 'b01_q01' });
   await repo.definirConfig('loja', { dicas: 2, tema: 'aurora' });
   document.documentElement.dataset.temaCeu = 'aurora';
+  await repo.definirConfig('calendario_nuvem', { publicado_em: '2027-03-01T00:00:00Z', calendario: {} });
   await zerarProgresso();
+  assert.ok(await db.config.get('calendario_nuvem'), 'a liberação publicada pelo painel continua');
   assert.equal(await repo.obterPerfil(), undefined);
   assert.equal(await db.respostas.count(), 0);
   assert.equal((await repo.obterProgresso()).xp_total, 0);

@@ -33,3 +33,10 @@ test('sem banco, sem cadastro ou com o banco bloqueado: null, sem quebrar a tela
   comBancos(null);
   assert.equal(await sequenciaDoAluno(1), null);
 });
+
+test('recesso publicado pelo painel não zera a sequência na lista de alunos', async () => {
+  const pausas = [{ de: somarDias(hoje(), -19), ate: somarDias(hoje(), -1) }];
+  comBancos({ app_matematica_9ano: { ...aluno(6, 20), config: { calendario: { value: { versao: '2026-01-01' } },
+    calendario_nuvem: { value: { publicado_em: new Date().toISOString(), calendario: { pausas } } } } } });
+  assert.equal(await sequenciaDoAluno(1), 6);
+});

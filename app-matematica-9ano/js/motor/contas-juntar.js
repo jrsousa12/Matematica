@@ -7,7 +7,7 @@ const DIA = /^\d{4}-\d{2}-\d{2}$/, CHAVE = /^[a-z]+:[a-z_]+$/;
 const objeto = (x) => (x && typeof x === 'object' && !Array.isArray(x) ? x : {});
 const degrauOk = (n) => Number.isInteger(n) && n >= 1 && n <= DEGRAUS.length;
 // Conta que o motor sabe montar; código mexido é ignorado
-const contaOk = (id) => { try { return /^[a-z]+(:[a-z0-9_,/-]+)+$/.test(id) && /^[\d−,/]+$/.test(contaDe(id)?.certa); } catch { return false; } };
+const contaOk = (id) => { try { return /^[a-z]+(:[a-z0-9_,/+-]+)+$/.test(id) && /^[\d−,/]+$/.test(contaDe(id)?.certa); } catch { return false; } };
 const contagemOk = (n) => Number.isInteger(n) && n > 0 && n <= 1000;
 // Em ordem, para os dois celulares gravarem o mesmo texto
 const filtrar = (mapa, ok) => Object.fromEntries(Object.entries(objeto(mapa)).filter(ok).sort(([a], [b]) => a.localeCompare(b)));

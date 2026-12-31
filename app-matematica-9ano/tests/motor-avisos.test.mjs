@@ -36,7 +36,7 @@ test('dois celulares somam os avisos; o arquivo leva e a troca de celular traz d
   const s = montarSnapshot2({ ...base, avisos: [a('q1')] });
   assert.deepEqual(s.avisos, [a('q1')]);
   assert.deepEqual(paraBanco(s).config.avisos, [a('q1')]);
-  assert.ok(!('avisos' in paraBanco(montarSnapshot2(base)).config));
+  assert.deepEqual(paraBanco(montarSnapshot2(base)).config.avisos, [], 'arquivo sem avisos: os de quem usava o celular antes saem');
 });
 
 test('gravar no celular: um por questão, e dá para saber se já avisou', async () => {

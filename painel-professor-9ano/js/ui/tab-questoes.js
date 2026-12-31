@@ -4,18 +4,12 @@
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { esc } from './comum.js';
 import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
-import { htmlImagem } from './imagem-questao.js';
+import { htmlFigura } from './imagem-questao.js';
 import { parametros } from '../util/endereco.js';
 
 const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 
 const DIFICULDADE = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
-
-// O texto da questão já traz HTML próprio do conteúdo (frações em <span class="frac">); só a figura vira descrição.
-function htmlFigura(q) {
-  if (q.imagem) return htmlImagem(q);
-  return q.figura?.descricao ? `<p class="questao-figura suave">Figura: ${esc(q.figura.descricao)}</p>` : '';
-}
 
 function htmlAlternativas(q) {
   if (COMO_MULTIPLA.includes(q.tipo)) {

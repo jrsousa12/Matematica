@@ -24,8 +24,8 @@ const mudar = (tarefa) => db.transaction('rw', [db.config, db.progresso], async 
 export async function abrirTreino(prova, tema) {
   const questoes = doTema(await carregarOlimpiadas(), prova, tema), chave = `${prova}:${tema}`;
   return mudar((e) => {
-    const t = e.treinos[chave];
-    if (!t || t.fim) e.treinos[chave] = { ids: idsDoTreino(questoes, e.certas, e.erradas), respostas: [], fim: null };
+    const t = e.treinos[chave], sumiu = t?.ids.some((id) => !questoes.some((q) => q.id === id)); // questão retirada do banco
+    if (!t || t.fim || sumiu) e.treinos[chave] = { ids: idsDoTreino(questoes, e.certas, e.erradas), respostas: [], fim: null };
     return e.treinos[chave];
   });
 }

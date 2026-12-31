@@ -89,3 +89,19 @@ test('desenho: frações empilhadas, algarismo por coluna, "vai um", parcelas e 
   assert.match(htmlConta(contaDe('tabuada:7:8')), /conta-deitada/);
   assert.doesNotMatch(htmlResolvida(contaDe('tabuada:7:8')), /class="pe"/);
 });
+
+test('sondagem no meio e o treino chega do outro celular: vale o degrau que ele já tinha', async () => {
+  const rodada = await C.abrirRodada();
+  await C.responderConta(C.contaDaVez(rodada).certa);
+  const daNuvem = { ...(await C.obterContas()).treino, comecou: true, degrau: 7 };
+  await repo.definirConfig('contas', { ...await repo.obterConfig('contas'), treino: daNuvem });
+  // quem estava com a sondagem aberta na tela termina, sem trocar o degrau
+  const guardado = await repo.obterConfig('contas');
+  let r = guardado;
+  while (!r.rodada.fim) r = await C.responderConta(null);
+  assert.deepEqual([r.rodada.fim.degrau, (await C.obterContas()).treino.degrau], [7, 7]);
+  // e quem abre depois já recebe as contas do dia
+  await repo.definirConfig('contas', guardado);
+  assert.equal((await C.obterContas()).rodada, null);
+  assert.equal((await C.abrirRodada()).tipo, 'dia');
+});
