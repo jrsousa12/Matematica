@@ -41,9 +41,9 @@ test('contexto: o que o aluno consegue fazer hoje sai do estado e das lições',
   await novoAluno();
   const estado = await hab.carregarEstado();
   const ctx = contexto(estado, await hab.listarLicoesHab());
-  assert.deepEqual(ctx, { semLiberacao: false, podeMissao: true, errosNoCaderno: 0, temEstudo: true, podeRelampago: true });
+  assert.deepEqual(ctx, { semLiberacao: false, podeMissao: true, errosNoCaderno: 0, temEstudo: true, podeRelampago: true, podeContas: true });
   const vazio = contexto({ ...estado, liberadas: [] });
-  assert.deepEqual(vazio, { semLiberacao: true, podeMissao: false, errosNoCaderno: 0, temEstudo: false, podeRelampago: false });
+  assert.deepEqual(vazio, { semLiberacao: true, podeMissao: false, errosNoCaderno: 0, temEstudo: false, podeRelampago: false, podeContas: true });
 });
 
 test('1ª vez do dia sorteia e grava; no mesmo dia devolve o mesmo; no dia seguinte sorteia de novo', async () => {
@@ -63,7 +63,7 @@ test('1ª vez do dia sorteia e grava; no mesmo dia devolve o mesmo; no dia segui
 test('sem nada liberado, só sobram as missões que não dependem de habilidade aberta', async () => {
   await novoAluno('2099-01-01');
   const r = await missoes.obterMissoesHoje();
-  assert.deepEqual(r.lista, []);
+  assert.deepEqual(r.lista.map((m) => m.id), ['contas']); // aberta desde o primeiro dia
   assert.equal(r.todas, false);
 });
 

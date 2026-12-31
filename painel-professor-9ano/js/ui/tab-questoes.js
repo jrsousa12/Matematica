@@ -3,19 +3,13 @@
 
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { esc } from './comum.js';
-import { respostaCerta } from '../compartilhado/motor/avaliar.js';
-import { htmlImagem } from './imagem-questao.js';
+import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
+import { htmlFigura } from './imagem-questao.js';
+import { parametros } from '../util/endereco.js';
 
 const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 
-const LETRAS = ['A', 'B', 'C', 'D'];
 const DIFICULDADE = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
-
-// O texto da questão já traz HTML próprio do conteúdo (frações em <span class="frac">); só a figura vira descrição.
-function htmlFigura(q) {
-  if (q.imagem) return htmlImagem(q);
-  return q.figura?.descricao ? `<p class="questao-figura suave">Figura: ${esc(q.figura.descricao)}</p>` : '';
-}
 
 function htmlAlternativas(q) {
   if (COMO_MULTIPLA.includes(q.tipo)) {
@@ -65,10 +59,15 @@ function abrirProjetor(lista, inicio, codigoHab) {
       ${revelar ? `<p class="projetor-resp">${esc(resp)}</p>` : ''}
     </div>`;
   };
+  // Fecha com o botão, com Esc ou ao trocar de tela (senão ficaria na frente da tela nova).
+  const fechar = () => { ov.remove(); removeEventListener('hashchange', fechar); removeEventListener('keydown', tecla); };
+  const tecla = (e) => { if (e.key === 'Escape') fechar(); };
+  addEventListener('hashchange', fechar);
+  addEventListener('keydown', tecla);
   ov.addEventListener('click', (e) => {
     const a = e.target.closest('[data-p]')?.dataset.p;
     if (!a) return;
-    if (a === 'fechar') { ov.remove(); return; }
+    if (a === 'fechar') { fechar(); return; }
     if (a === 'ant' && idx > 0) { idx--; revelar = false; }
     if (a === 'prox' && idx < lista.length - 1) { idx++; revelar = false; }
     if (a === 'rev') revelar = !revelar;
@@ -110,9 +109,16 @@ export async function renderizar(el) {
     el.querySelector('#q-anterior').disabled = indice === 0;
     el.querySelector('#q-proxima').disabled = indice === lista.length - 1;
   };
+  // De "Retomar em aula" e da busca: ?hab=código, ?q=id e ?projetar=1.
+  const veio = parametros();
+  const pedida = conteudo.questoes.find((q) => q.id === veio.get('q') && q.ativa !== false);
+  const hab = pedida?.habilidade ?? veio.get('hab');
+  if (porHab.has(hab)) sel.value = hab;
+  if (pedida) indice = porHab.get(hab).indexOf(pedida);
   sel.addEventListener('change', () => { indice = 0; desenhar(); });
   el.querySelector('#q-anterior').addEventListener('click', () => { indice--; desenhar(); });
   el.querySelector('#q-projetor').addEventListener('click', () => abrirProjetor(porHab.get(sel.value), indice, sel.value));
   el.querySelector('#q-proxima').addEventListener('click', () => { indice++; desenhar(); });
   desenhar();
+  if (veio.get('projetar')) abrirProjetor(porHab.get(sel.value), indice, sel.value);
 }

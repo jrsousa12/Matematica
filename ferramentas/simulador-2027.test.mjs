@@ -5,6 +5,8 @@ import assert from 'node:assert/strict';
 import { simularAluno2, ordemHabilidades } from './simulador-2027.mjs';
 import { criarRng } from './simulador.mjs';
 import { escolherResposta, pesosDosErros } from './distratores.mjs';
+import { treinoFicticio } from './simulador-contas.mjs';
+import { normalizarTreino } from '../app-matematica-9ano/js/motor/contas-juntar.js';
 import { lerConteudo } from './conteudo/leitor.mjs';
 import { validarSnapshot } from '../painel-professor-9ano/js/import/validator.js';
 
@@ -25,6 +27,16 @@ test('o arquivo do aluno fictício é um 2.0 válido para o painel', () => {
   assert.ok(s.respostas.every((x) => x.resposta !== null));
   assert.ok(s.respostas.some((x) => x.origem === 'revisao'));
   assert.equal(s.resumo_respostas.length, 0);
+});
+
+test('contas do dia: treino com as regras do app; um em cada 6 ainda não começou', () => {
+  const s = simular('2026-03-20'), t = s.contas;
+  assert.deepEqual(normalizarTreino(t), t, 'o treino passa inteiro pela conferência');
+  assert.ok(t.degrau >= 1 && Object.keys(t.dias).length > 5 && t.ultimoDia <= '2026-03-20');
+  assert.ok(Object.values(t.erros).some((e) => Object.keys(e).length));
+  const de = (ra, fim = '2026-03-20') => treinoFicticio({ ra, acerto: 0.6, inicio: '2026-03-01', fim });
+  assert.equal(de('900000'), null);
+  assert.equal(de('900001', '2026-02-28'), null, 'sem dia nenhum, não começou');
 });
 
 test('mesma semente, mesmo arquivo', () => {
@@ -53,6 +65,14 @@ test('distratores realistas: um atrai mais e alguns nunca saem', () => {
   assert.equal(Object.entries(conta).sort((a, b) => b[1] - a[1])[0][0], maisEscolhido);
   assert.equal(conta[nunca], undefined);
   assert.equal(conta[q.correta], undefined);
+});
+
+test('distratores numa questão de 5 alternativas: 4 erradas, pesos somam 1', () => {
+  for (let i = 0; i < 12; i++) {
+    const pesos = pesosDosErros({ id: `q${i}`, tipo: 'multipla_escolha', correta: 'E', alternativas: ['1', '2', '3', '4', '5'] });
+    assert.deepEqual(pesos.map(([l]) => l).sort(), ['A', 'B', 'C', 'D']);
+    assert.ok(Math.abs(pesos.reduce((t, [, p]) => t + p, 0) - 1) < 1e-9);
+  }
 });
 
 test('bimestre encerrado vira resumo por questão, sem perder respostas', () => {

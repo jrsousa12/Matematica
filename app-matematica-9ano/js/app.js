@@ -20,6 +20,7 @@ import { sincronizarNome } from './db/alunos-aparelho.js';
 import { hoje } from './util/datas.js';
 import { marcarAmbiente } from './util/ambiente.js';
 import { ligarImagens } from './ui/imagem-ampliar.js';
+import { ligarAvisoErro } from './ui/aviso-erro.js';
 import { ligarEnvioAutomatico } from './nuvem/envio.js';
 import { sincronizarImagens } from './util/imagens-offline.js';
 
@@ -94,6 +95,7 @@ async function boot(carga) {
   ligarImagens();
   await iniciarRouter(); // a abertura só sai com a primeira tela desenhada
   carga.terminar();
+  ligarAvisoErro(); // "Avisar erro nesta questão"
   ligarEnvioAutomatico(); // nuvem: envia o que ficou guardado e quando a internet volta
   medirFluidez(); // P1d: celular lento liga o modo leve (vale já e nas próximas aberturas)
   sincronizarImagens().catch(() => { /* sem internet ou sem imagens: segue sem avisar */ });

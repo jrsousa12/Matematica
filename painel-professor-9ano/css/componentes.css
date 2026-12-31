@@ -1,5 +1,5 @@
 /* Componentes do painel: dropzone, tabelas, etiquetas, botões e mini-mapa das habilidades. */
-h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
+h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); font-weight: 600; letter-spacing: -0.01em; }
 .cartao h2 { margin-top: 0; }
 
 .dropzone {
@@ -23,25 +23,32 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .pilula--vermelho { background: var(--cor-vermelho-suave); color: var(--cor-vermelho); }
 .pilula--cinza { background: var(--cor-cinza-suave); color: var(--cor-cinza); }
 
-.botao { padding: var(--esp-2) var(--esp-4); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); background: var(--cor-superficie); color: var(--cor-texto); font: inherit; font-weight: 600; cursor: pointer; }
+.botao { min-height: 40px; padding: var(--esp-2) var(--esp-4); border: 1px solid var(--cor-borda-forte); border-radius: var(--raio-sm); background: var(--cor-superficie); color: var(--cor-texto); font: inherit; font-weight: 600; cursor: pointer; }
 .botao:hover { background: var(--cor-superficie-2); }
+.botao--primario { background: var(--cor-primaria); border-color: var(--cor-primaria); color: var(--cor-sobre-primaria); }
+.botao--primario:hover { background: var(--cor-primaria-forte); }
+input, select, textarea { font: inherit; color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda-forte); border-radius: var(--raio-sm); }
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select { min-height: 40px; padding: var(--esp-2) var(--esp-3); }
+textarea { width: 100%; padding: var(--esp-3); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 1px; }
+a { color: var(--cor-primaria); }
 .botao--perigo { color: var(--cor-vermelho); border-color: var(--cor-vermelho); }
 .botao:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
 
 .barra-acao { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); margin: 0 0 var(--esp-4); }
 
 /* Cards de resumo, filtros e mini-mapa de blocos (aba Painel). */
-.resumo { display: flex; flex-direction: column; gap: var(--esp-1); border-left: 6px solid var(--cor-cinza); padding: var(--esp-4); }
-.resumo--verde { border-left-color: var(--cor-verde); }
-.resumo--amarelo { border-left-color: var(--cor-amarelo); }
-.resumo--vermelho { border-left-color: var(--cor-vermelho); }
-.resumo--cinza { border-left-color: var(--cor-cinza); }
+.resumo { display: flex; flex-direction: column; gap: var(--esp-1); border-top: 3px solid var(--cor-cinza); padding: var(--esp-4); }
+.resumo--verde { border-top-color: var(--cor-verde); }
+.resumo--amarelo { border-top-color: var(--cor-amarelo); }
+.resumo--vermelho { border-top-color: var(--cor-vermelho); }
+.resumo--cinza { border-top-color: var(--cor-cinza); }
 .resumo__titulo { font-size: var(--texto-sm); font-weight: 600; color: var(--cor-texto-suave); }
-.resumo__valor { font-size: var(--texto-xl); line-height: 1.2; }
+.resumo__valor { font-size: 1.9rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .resumo__detalhe { font-size: var(--texto-xs); }
 
 .filtros { display: flex; flex-wrap: wrap; gap: var(--esp-3); align-items: end; margin: var(--esp-5) 0 var(--esp-2); }
-.filtros label { display: flex; flex-direction: column; gap: var(--esp-1); font-size: var(--texto-xs); font-weight: 600; color: var(--cor-texto-suave); }
+.filtros label { min-width: 0; max-width: 100%; display: flex; flex-direction: column; gap: var(--esp-1); font-size: var(--texto-xs); font-weight: 600; color: var(--cor-texto-suave); }
 .filtros input, .filtros select { padding: var(--esp-2) var(--esp-3); font: inherit; font-size: var(--texto-sm); color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
 .so-personalizado { display: none !important; }
 .periodo-personalizado .so-personalizado { display: flex !important; }
@@ -50,13 +57,13 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .mapa { display: inline-flex; gap: 3px; }
 .mapa__bloco { display: block; width: 14px; height: 14px; border-radius: 3px; }
 .mapa__bloco--verde { background: var(--cor-verde); }
-.mapa__bloco--amarelo { background: #d9a400; }
+.mapa__bloco--amarelo { background: var(--cor-amarelo-marca); }
 .mapa__bloco--vermelho { background: var(--cor-vermelho); }
 .mapa__bloco--cinza { background: var(--cor-cinza-suave); border: 1px solid var(--cor-borda); }
 
 /* Modal de detalhe do aluno. */
 .modal { width: min(760px, 94vw); max-height: 90vh; padding: var(--esp-5); color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio); }
-.modal::backdrop { background: rgba(0, 0, 0, 0.45); }
+.modal::backdrop { background: var(--cor-veu); }
 .modal__topo { display: flex; justify-content: space-between; align-items: start; gap: var(--esp-3); }
 .modal h2 { margin: 0; }
 .modal h3 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-md); }
@@ -67,6 +74,7 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .lista-blocos { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
 .lista-blocos li { display: grid; grid-template-columns: minmax(150px, 1.4fr) 2fr 12em; gap: var(--esp-3); align-items: center; font-size: var(--texto-sm); }
 .lista-blocos__valor { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .lista-blocos li { grid-template-columns: minmax(0, 1fr) auto; } .lista-blocos .barra { grid-column: 1 / -1; grid-row: 2; } }
 .barra { display: block; height: 10px; background: var(--cor-cinza-suave); border-radius: 5px; overflow: hidden; }
 .barra__preenchida { display: block; height: 100%; }
 .badges { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
@@ -86,3 +94,49 @@ a.botao { display: inline-block; text-decoration: none; }
 
 /* Faixa do app tester (endereço /teste/, js/util/ambiente.js): sempre visível no topo */
 .faixa-teste { position: sticky; top: 0; z-index: 1000; padding: 4px var(--esp-3, 12px); background: var(--teste-fundo); color: var(--teste-texto); font-size: 0.8rem; font-weight: 700; text-align: center; }
+
+/* No celular, as tabelas marcadas viram uma lista de cartões: o nome da coluna vai na frente de cada valor. */
+@media (max-width: 640px) {
+  .tabela--cartoes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tabela--cartoes, .tabela--cartoes tbody, .tabela--cartoes tr, .tabela--cartoes td { display: block; width: 100%; }
+  .tabela--cartoes tr { padding: var(--esp-3); margin-bottom: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); background: var(--cor-superficie); }
+  .tabela--cartoes td { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--esp-2); border: 0; padding: 3px 0; text-align: right; }
+  .tabela--cartoes td::before { content: attr(data-rotulo); font-size: var(--texto-xs); color: var(--cor-texto-suave); text-align: left; }
+  .tabela--cartoes td:first-child { display: block; text-align: left; margin-bottom: var(--esp-1); font-weight: 600; }
+  .tabela--cartoes td:first-child::before { content: none; }
+}
+
+.filtros select, .filtros input { max-width: 100%; }
+@media (max-width: 560px) { .resumo { padding: var(--esp-3); } .resumo__valor { font-size: 1.5rem; } .filtros label:has(select) { width: 100%; } }
+
+/* Escolha de um entre poucos (bimestre). */
+.segmentos { display: flex; flex-wrap: wrap; gap: var(--esp-1); margin: var(--esp-3) 0; }
+.segmentos button { min-height: 40px; padding: 0 var(--esp-3); font: inherit; font-size: var(--texto-sm); color: var(--cor-texto-suave); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: 999px; cursor: pointer; }
+.segmentos button[aria-pressed="true"] { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); color: var(--cor-primaria-forte); font-weight: 600; }
+
+/* Habilidades no celular: cada uma em um cartão baixo, com os números lado a lado. */
+@media (max-width: 640px) {
+  #tabela-habilidades tr { display: flex; flex-wrap: wrap; gap: var(--esp-1) var(--esp-3); }
+  #tabela-habilidades td { width: auto; justify-content: flex-start; align-items: center; gap: var(--esp-1); }
+  #tabela-habilidades td:first-child { width: 100%; }
+  #tabela-habilidades td[data-rotulo="Bimestre"] { display: none; }
+  #tabela-habilidades td br { display: none; }
+}
+
+/* Ficha do aluno: no celular ocupa a tela toda. */
+.nota-aluno { display: grid; gap: var(--esp-1); margin: var(--esp-3) 0; }
+.nota-aluno label { font-size: var(--texto-sm); font-weight: 600; }
+.nota-aluno textarea { width: 100%; box-sizing: border-box; resize: vertical; }
+@media (max-width: 640px) {
+  #modal-aluno { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; padding: var(--esp-4); border: 0; border-radius: 0; }
+  #modal-aluno .modal__topo { flex-wrap: wrap; }
+}
+
+/* Celulares estreitos: nada empurra a página para o lado. */
+.filtros label:has(select) { flex: 0 1 auto; }
+@media (max-width: 360px) {
+  .filtros label:has(select), .filtros select, .navegacao-questoes { width: 100%; }
+  .navegacao-questoes { flex-wrap: wrap; }
+}
+#form-simulado fieldset { min-width: 0; margin-inline: 0; }
+.opcao span { min-width: 0; overflow-wrap: anywhere; }

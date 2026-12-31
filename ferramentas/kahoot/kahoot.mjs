@@ -17,6 +17,7 @@ export function converterQuestoes(questoes) {
     let respostas;
     let certa;
     if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) {
+      if (q.alternativas.length > 4) { puladas.push({ id: q.id, motivo: 'tem 5 alternativas (a planilha do Kahoot só aceita 4)' }); continue; }
       respostas = q.alternativas.map(textoPlano);
       certa = 'ABCD'.indexOf(q.correta) + 1;
     } else if (q.tipo === 'verdadeiro_falso') {

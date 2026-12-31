@@ -9,7 +9,7 @@ import { listarLicoesHab } from '../db/hab-repo.js';
 import { situacaoExtra } from '../motor/sessao-extra.js';
 import { MOEDAS_EXTRA } from '../motor/recomposicao.js';
 
-const ICONE = { trilha: 'estrela', seguidas: 'raio', erros: 'refazer', estudo: 'livro', relampago: 'raio' };
+const ICONE = { trilha: 'estrela', seguidas: 'raio', erros: 'refazer', estudo: 'livro', relampago: 'raio', contas: 'contas' };
 
 function textoCartao(p) {
   if (p.todas) return 'Todas feitas!';
@@ -40,7 +40,7 @@ function htmlLinha(m, licao) {
 // "Ir" leva direto à tarefa. data-acao é atendido pela Início (home-acoes.js); os outros são endereços.
 function botaoIr(m, licao) {
   const nome = `aria-label="Ir: ${esc(m.titulo)}"`;
-  const href = { erros: '#/caderno', relampago: '#/praticar/relampago', estudo: licao ? `#/licao/${esc(licao)}` : '#/estudar' }[m.id];
+  const href = { erros: '#/caderno', relampago: '#/praticar/relampago', contas: '#/contas', estudo: licao ? `#/licao/${esc(licao)}` : '#/estudar' }[m.id];
   return href ? `<a class="botao botao--compacto missao-ir" href="${href}" ${nome}>Ir</a>`
     : `<button type="button" class="botao botao--compacto missao-ir" data-acao="missao" ${nome}>Ir</button>`;
 }
@@ -66,7 +66,7 @@ export function abrirFolhaMissoes(raiz, p, origem, fala = Promise.resolve(''), {
   raiz.querySelector('.folha-no')?.fechar();
   const folha = document.createElement('div');
   folha.className = 'folha-no';
-  const grande = p.todas ? 'Você ganhou o baú grande de hoje.' : 'Feche as 3 missões para abrir: moedas e sempre um prêmio.';
+  const grande = p.todas ? 'Você ganhou o baú grande de hoje.' : `Feche ${p.lista.length === 1 ? 'a missão' : `as ${p.lista.length} missões`} para abrir: moedas e sempre um prêmio.`;
   folha.innerHTML = `<div class="folha-no__fundo" data-fechar></div>
     <section class="folha-no__janela pilha-sm folha-missoes" role="dialog" aria-modal="true" aria-label="Missões de hoje" tabindex="-1">
       <div class="linha linha--entre"><h2>Missões de hoje</h2>

@@ -10,6 +10,8 @@ import { receber } from './nuvem/receber.js';
 import { definirVolta } from './ui/tab-turma.js';
 import { guardarRetomada } from './ui/janela-apagar.js';
 import { marcarAmbiente } from './util/ambiente.js';
+import { aplicarTema } from './ui/aparencia.js';
+import { ligarBusca } from './ui/busca.js';
 
 marcarAmbiente(); // painel tester (/teste/): faixa no topo e dados separados
 
@@ -18,6 +20,8 @@ async function iniciar() {
   try {
     await pedirPinSeNecessario();
     await garantirConfigPadrao();
+    await aplicarTema();
+    ligarBusca();
     const config = await lerConfig();
     document.getElementById('topo-turma').textContent = `${config.turma_nome} · ${config.turma_codigo}`;
     if (volta) {

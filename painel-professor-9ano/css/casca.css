@@ -1,0 +1,60 @@
+/* Casca do painel: topo com a busca, as 4 áreas (barra embaixo no celular, lateral no tablet e no monitor) e as telas de cada área. */
+.topo {
+  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3);
+  padding: var(--esp-3) var(--esp-4); background: var(--cor-barra); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--cor-borda);
+}
+.topo__marca { display: flex; flex-direction: column; min-width: 0; }
+.topo__titulo { font-size: var(--texto-lg); font-weight: 650; letter-spacing: -0.01em; }
+.topo__sub { font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.busca-botao {
+  display: inline-flex; align-items: center; gap: var(--esp-2); min-height: 44px; padding: 0 var(--esp-4); font: inherit; font-size: var(--texto-sm);
+  color: var(--cor-texto-suave); background: var(--cor-superficie); border: 1px solid var(--cor-borda-forte); border-radius: 999px; cursor: pointer;
+}
+.busca-botao:hover { border-color: var(--cor-primaria); color: var(--cor-texto); }
+.busca-botao kbd { display: none; font: inherit; font-size: var(--texto-xs); border: 1px solid var(--cor-borda); border-radius: 6px; padding: 0 6px; }
+
+.areas {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(4, 1fr);
+  padding-bottom: env(safe-area-inset-bottom); background: var(--cor-barra); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--cor-borda);
+}
+.areas a {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: var(--barra-baixo);
+  font-size: var(--texto-xs); font-weight: 500; color: var(--cor-texto-suave); text-decoration: none;
+}
+.areas svg { width: 24px; height: 24px; padding: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.areas a .marca { display: grid; place-items: center; width: 52px; height: 28px; border-radius: 999px; transition: background 0.18s; }
+.areas a[aria-current="true"] { color: var(--cor-primaria-forte); font-weight: 650; }
+.areas a[aria-current="true"] .marca { background: var(--cor-primaria-suave); }
+
+.abas { display: flex; gap: var(--esp-2); overflow-x: auto; scrollbar-width: none; padding: var(--esp-3) var(--esp-4) 0; }
+.abas::-webkit-scrollbar { display: none; }
+.abas[data-vazia] { display: none; }
+.abas a {
+  flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--esp-4); border: 1px solid var(--cor-borda);
+  border-radius: 999px; background: var(--cor-superficie); color: var(--cor-texto-suave); font-size: var(--texto-sm); font-weight: 500; text-decoration: none;
+}
+.abas a[hidden] { display: none; }
+.abas a:hover { border-color: var(--cor-borda-forte); color: var(--cor-texto); }
+.abas a[aria-current="page"] { background: var(--cor-texto); border-color: var(--cor-texto); color: var(--cor-superficie); }
+
+.areas a:focus-visible, .abas a:focus-visible, .busca-botao:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+
+main { max-width: var(--largura-max); margin: 0 auto; padding: var(--esp-4); padding-bottom: calc(var(--barra-baixo) + var(--esp-6) + env(safe-area-inset-bottom)); }
+main:focus { outline: none; }
+
+@media (min-width: 760px) {
+  body { padding-left: var(--lateral); }
+  .areas {
+    top: 0; right: auto; width: var(--lateral); grid-template-columns: 1fr; grid-auto-rows: 76px; align-content: start;
+    padding-top: var(--esp-6); border-top: 0; border-right: 1px solid var(--cor-borda);
+  }
+  .topo { padding: var(--esp-3) var(--esp-6); }
+  .abas { max-width: var(--largura-max); margin: 0 auto; padding: var(--esp-4) var(--esp-6) 0; }
+  main { padding: var(--esp-4) var(--esp-6) var(--esp-6); }
+  .busca-botao { min-width: 280px; }
+  .busca-botao kbd { display: inline; margin-left: auto; }
+  .faixa-versao { left: calc(50% + var(--lateral) / 2); }
+}
+@media print { .topo, .areas, .abas { display: none !important; } body { padding-left: 0; } }

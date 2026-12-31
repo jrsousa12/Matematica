@@ -1,0 +1,22 @@
+/* Contas do dia no painel (A4, prévia): degraus da turma, erros e ficha do aluno. Só var(), sobre o CSS do painel. */
+.degraus { list-style: none; margin: var(--esp-4) 0 0; padding: 0; }
+.degraus li { display: grid; grid-template-columns: 15em 7em minmax(0, 1fr); gap: var(--esp-2) var(--esp-4); align-items: center; padding: var(--esp-3) 0; border-top: 1px solid var(--cor-borda); }
+.degraus__nome { font-weight: 600; }
+.degraus__nome i { display: inline-grid; place-items: center; width: 1.9em; height: 1.9em; margin-right: var(--esp-2); border-radius: 50%; background: var(--cor-primaria-suave); color: var(--cor-primaria-forte); font-style: normal; font-size: var(--texto-xs); font-weight: 700; }
+.degraus__conta { display: flex; align-items: center; gap: var(--esp-2); font-weight: 700; font-variant-numeric: tabular-nums; }
+.degraus__conta .barra { flex: 1; }
+.degraus .barra__preenchida, .erros-barra .barra__preenchida { background: var(--cor-primaria); }
+.degraus__alunos { display: flex; flex-wrap: wrap; gap: 6px; }
+.aluno-chip { padding: 4px 10px; border: 1px solid var(--cor-borda); border-radius: 999px; background: var(--cor-superficie); color: var(--cor-texto); font: inherit; font-size: var(--texto-sm); cursor: pointer; }
+.aluno-chip:hover { background: var(--cor-superficie-2); }
+.aluno-chip:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+.aluno-chip--travado { border-color: var(--cor-amarelo); background: var(--cor-amarelo-suave); color: var(--cor-amarelo); font-weight: 600; }
+.erros-exemplo { white-space: nowrap; }
+.erros-exemplo s { color: var(--cor-vermelho); }
+.erros-exemplo b { color: var(--cor-verde); }
+.caminho { display: flex; flex-wrap: wrap; gap: 6px; margin: var(--esp-2) 0 var(--esp-3); }
+.caminho span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-size: var(--texto-xs); font-weight: 700; background: var(--cor-cinza-suave); color: var(--cor-cinza); }
+.caminho .ok { background: var(--cor-verde-suave); color: var(--cor-verde); }
+.caminho .agora { background: var(--cor-primaria); color: var(--cor-sobre-primaria); }
+@media (max-width: 760px) { .degraus li { grid-template-columns: minmax(0, 1fr) 7em; } .degraus__alunos { grid-column: 1 / -1; } }
+@media (max-width: 760px) { .tabela-erros td:first-child { min-width: 180px; } }

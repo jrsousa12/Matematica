@@ -11,6 +11,8 @@ import { paraBanco } from '../export/restaurar-2.js';
 import { contasParaEnviar, juntar, novoAparelho } from '../motor/juntar.js';
 import { marcasDosDias } from '../motor/nuvem.js';
 import { hoje, isoLocal } from '../util/datas.js';
+import { obterCalendario } from './hab-repo.js';
+import { comResumoOlimpiadas } from '../motor/olimpiadas-envio.js';
 
 const CHAVE = 'nuvem_junta';
 const lerJunta = async (raiz) => {
@@ -50,10 +52,12 @@ async function gravarArquivo(a, preferencias) {
   await db.revisao_hab.bulkPut(b.revisao);
   await db.badges.bulkPut(b.badges);
   const codigos = new Map([...b.config.codigos_liberacao, ...(await repo.obterConfig('codigos_liberacao'))].map((c) => [c.codigo, c]));
-  const { loja, desafios, selos, cartas_bau, acessorios, acabamentos, feitos } = b.config;
-  const config = { loja, selos, cartas_bau, acessorios, acabamentos, feitos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
+  const { loja, desafios, selos, cartas_bau, acessorios, acabamentos, feitos, avisos = [] } = b.config;
+  const config = { avisos, loja, selos, cartas_bau, acessorios, acabamentos, feitos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
   for (const [chave, valor] of Object.entries(config)) await repo.definirConfig(chave, valor);
+  if (a.contas) await repo.definirConfig('contas', { ...await repo.obterConfig('contas'), treino: a.contas }); // a rodada de hoje continua a deste celular
   await gravarEnvios(b.config.abertas);
+  if (a.olimpiadas) await repo.definirConfig('olimpiadas', comResumoOlimpiadas(await repo.obterConfig('olimpiadas'), a.olimpiadas));
 }
 
 // Bimestre de cada diagnóstica feita no outro celular, para não pedir de novo.
@@ -68,7 +72,7 @@ export async function juntarNoBanco({ uid, raiz, nuvem, dias, marcas, perfilNovo
   const r = await db.transaction('rw', db.tables, async () => {
     const ligacao = await lerNuvem();
     if (ligacao?.uid !== uid) return null;
-    const [local, junta, freeze, calendario] = await Promise.all([arquivoLocal(perfilNovo), lerJunta(raiz), repo.obterConfig('freeze_automatico'), repo.obterConfig('calendario')]);
+    const [local, junta, freeze, calendario] = await Promise.all([arquivoLocal(perfilNovo), lerJunta(raiz), repo.obterConfig('freeze_automatico'), obterCalendario()]);
     const j = juntar(local, nuvem, junta, { hoje: hoje(), freeze, pausas: calendario?.pausas });
     const primeira = !ligacao.visto;
     const { visual, ...daNuvem } = nuvem.preferencias ?? {};

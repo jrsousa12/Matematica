@@ -8,6 +8,7 @@ import { montarSnapshot2, resumirRespostas } from '../app-matematica-9ano/js/exp
 import { somarDias, diferencaDias, parseDia, isoLocal } from '../app-matematica-9ano/js/util/datas.js';
 import { dominioPorHabilidade } from '../painel-professor-9ano/js/import/conversor-1-para-2.js';
 import { criarRng } from './simulador.mjs';
+import { treinoFicticio } from './simulador-contas.mjs';
 import { escolherResposta } from './distratores.mjs';
 // Visual do app (parte D do V6): pelo RA, sem gastar sorteio, para não mudar o resto dos alunos fictícios.
 const VISUAIS_FICTICIOS = ['ceu', 'ceu', 'ceu', 'arquipelago'];
@@ -138,6 +139,7 @@ export function simularAluno2({ perfil, inicio, fim, questoes, turma, versoes, r
     },
     preferencias: { leitura_voz: rngLetra() < 0.15, letra_grande: rngLetra() < 0.1, visual: VISUAIS_FICTICIOS[(Number(perfil.ra) || 0) % 4] },
     sessoes, respostas, resumo, dominio, revisao, badges,
+    contas: treinoFicticio({ ra: perfil.ra, acerto: perfil.acerto, inicio, fim: diaExport }),
     log: { total_exportacoes: semanas - 1 }
   });
 }

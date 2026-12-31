@@ -12,17 +12,17 @@ import { VISUAIS } from '../js/ui/visual.js';
 const ler = (arquivo) => readFileSync(new URL(`../js/${arquivo}`, import.meta.url), 'utf8');
 const semCorFixa = (svg, nome) => assert.doesNotMatch(svg, /#[0-9a-f]{3,8}\b|undefined|NaN/i, `${nome}: só cores dos tokens`);
 
-test('18 desenhos, todos diferentes, sem cor fixa', () => {
-  assert.equal(NOMES_ILUSTRADOS.length, 18);
+test('22 desenhos, todos diferentes, sem cor fixa', () => {
+  assert.equal(NOMES_ILUSTRADOS.length, 22);
   const desenhos = NOMES_ILUSTRADOS.map((n) => iconeIlustrado(n));
-  assert.equal(new Set(desenhos).size, 18);
+  assert.equal(new Set(desenhos).size, 22);
   desenhos.forEach((d, i) => semCorFixa(d, NOMES_ILUSTRADOS[i]));
   assert.equal(iconeIlustrado('nome-que-nao-existe'), iconeIlustrado('extras'), 'nome errado mostra a mochila, não um buraco');
 });
 
 test('Praticar, Estudar e Perfil só pedem ícones que existem', () => {
   const pedidos = ['praticar', 'estudar', 'perfil'].flatMap((t) => [...ler(`ui/${t}.js`).matchAll(/bloco\(\{[^}]*icone: '(\w+)'/g)].map((m) => m[1]));
-  assert.equal(pedidos.length, 12);
+  assert.equal(pedidos.length, 14);
   pedidos.forEach((n) => assert.ok(NOMES_ILUSTRADOS.includes(n), n));
   assert.match(bloco({ href: '#/x', icone: 'lab', titulo: 'T' }), /bloco-aba__icone"><svg class="ilustra/);
 });
@@ -44,10 +44,10 @@ test('barra de baixo: os cinco botões da Constelação usam a família nova', (
   assert.equal(icones.livro, iconeIlustrado('licoes'));
 });
 
-test('ícones pequenos: 17 diferentes, só com cores dos tokens e sem atributo repetido (que apagava o contorno)', () => {
+test('ícones pequenos: 18 diferentes, só com cores dos tokens e sem atributo repetido (que apagava o contorno)', () => {
   const nomes = Object.keys(ICONES_CEU);
-  assert.equal(nomes.length, 17);
-  assert.equal(new Set(Object.values(ICONES_CEU)).size, 17);
+  assert.equal(nomes.length, 18);
+  assert.equal(new Set(Object.values(ICONES_CEU)).size, 18);
   for (const n of nomes) {
     semCorFixa(ICONES_CEU[n], n);
     for (const [peca] of ICONES_CEU[n].matchAll(/<[a-z][^>]*>/g)) {

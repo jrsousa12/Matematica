@@ -220,6 +220,15 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Resolução passo a passo (F10.2): piloto de 10 questões da 9N1.5 e da 9A1.1 | `materiais/lotes/passos-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Atividades abertas (F10.4): 8 do 1º bimestre, com a resposta esperada | `materiais/lotes/abertas-piloto.md` | antes de publicar no app de teste | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
+| Textos das "Contas do dia" (A2): explicações e nomes dos erros, 53 contas de exemplo | `materiais/lotes/textos-contas.md` | antes de as telas (A3, prontas no `teste`) irem para o `main` | ✅ revisada e aplicada em 30/12 (app 3.8.1, painel 1.24.3, `teste`) |
+| Nomes dos erros das "Contas do dia" no painel (A4), 59 nomes | `materiais/lotes/nomes-erros-painel.md` | antes de o painel 1.23.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (app 3.8.1, painel 1.24.3, `teste`) |
+| 21 questões no estilo das olimpíadas para o banco comum (lote `estilo-olimpiadas-1`) | `materiais/lotes/estilo-olimpiadas-1.md` | no `teste` desde 30/12 (app 3.7.1); antes do `main` | ✅ revisada e aplicada em 30/12 (app 3.8.0, `teste`) |
+| 40 questões da OBMEP (B3) | `materiais/lotes/olimpiada-obmep.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada em 30/12, sem correções |
+| 40 questões da OLITEF (C1) | `materiais/lotes/olimpiada-olitef.md` | antes de o app 3.7.0 ir para o `main` | ✅ revisada e aplicada em 30/12 (2 textos, app 3.8.0, `teste`) |
+| 20 questões extras das olimpíadas, enviadas pelo professor (`obmep_q41` a `q50`, `olitef_q41` a `q50`) | as mesmas duas fichas, marcadas "só treino" | sem prazo | ✅ no `main` desde 31/12, por ordem do professor |
+| OLITEF, lote 1 de 5 (orçamento): 50 questões (`olitef_q51` a `q100`) | `materiais/lotes/olitef-lote-1.md` | no `main` desde 31/12; antes de a turma começar | a revisar |
+| OLITEF, lotes 3 a 5: 150 questões (`olitef_q151` a `q300`), no app de teste | `materiais/lotes/olitef-lote-3.md` a `-5.md` | no `main` desde 31/12; antes de a turma começar | a revisar |
+| OLITEF, lote 2 de 5 (consumo): 50 questões (`olitef_q101` a `q150`) | `materiais/lotes/olitef-lote-2.md` | no `main` desde 31/12; antes de a turma começar | a revisar |
 | Fichas do pacote de 20/12 do 2º bimestre (15 habilidades) | `materiais/lotes/revisao-2bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.1, `teste`) |
 | Fichas do pacote de 20/12 do 3º bimestre (17 habilidades) | `materiais/lotes/revisao-3bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (app 3.3.2, `teste`) |
 | Fichas do pacote de 20/12 do 4º bimestre (14 habilidades) | `materiais/lotes/revisao-4bim-pacote-2026-12-20.md` | até 3 semanas antes do bimestre | ✅ revisada e aplicada em 29/12 (textos e 77 figuras, app 3.3.4, `teste`) |
@@ -233,11 +242,13 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos das lições antigas b05, b07, b08 e b09 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-2.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.13, `teste`) |
 | Textos das lições do 2º ao 4º bimestre (50 lições: 19, 17 e 14; revisados pelo Claude, a pedido do professor em 29/12) | `materiais/lotes/revisao-licoes-2bim-lote-1.md` e `-2.md` | até 3 semanas antes de cada bimestre | lote 1 (9A2.2, 9A1.4, 9A1.3 e 9A1.1) ✅ em 29/12 (app 3.3.15, `teste`); lote 2 (9N1.3, 9N1.10, 9N1.6, 9M2.1 e 9A1.2) ✅ em 29/12 (app 3.3.16, `teste`); lote 3 (9A2.3, 9A2.1, 9N2.2 e 9E2.4) ✅ em 29/12 (app 3.3.17, `teste`); lote 4 (9E1.2, 9E2.1, 9E1.5 e 9E1.4, fecha o 2º bimestre) ✅ em 29/12 (app 3.3.18, `teste`); lote 5 (o 1º do 3º bimestre: 9G1.9, 9G1.10, 9G1.5, 9G1.6, 9G1.4 e 9G2.3) ✅ em 29/12 (app 3.3.19, `teste`); lote 6 (o 2º do 3º bimestre: 9M2.2, 9M2.3, 9G1.7, 9G2.5, 9G2.6 e 9G2.4) ✅ em 29/12 (app 3.3.20, `teste`); lote 7 (o último do 3º bimestre: 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4) ✅ em 29/12 (app 3.3.21, `teste`); lote 8 (o 1º do 4º bimestre: 9G2.8, 9G1.1, 9G2.1, 9A1.5 e 9A1.8) ✅ em 29/12 (app 3.3.22, `teste`); lote 9 (o 2º do 4º bimestre: 9A2.5, 9A1.6, 9A1.7, com o título do exemplo 1 corrigido, 9A2.4 e 9G2.2) ✅ em 29/12 (app 3.3.23, `teste`); lote 10 (o último do ano: 9E1.1, 9E1.3, 9E2.3 e 9E2.2) ✅ em 29/12 (app 3.3.24, `teste`); **concluído: as 50 lições, no `main` desde 29/12 (3.3.24)** |
 | Figuras das lições do 3º bimestre (17) | `materiais/lotes/figuras-licoes-3bim.md` | até 3 semanas antes do bimestre | ✅ aprovadas em 29/12, no `main` desde 29/12 (3.3.26) |
-| Fala do astronauta temporária, por cima dos outros itens | https://claude.ai/artifact/KFw2WzdEBCT2ABujGYhtx3 | sem prazo | ✅ aprovada em 29/12 (app 3.3.29, `teste`) |
+| Fala do astronauta temporária, por cima dos outros itens | https://claude.ai/artifact/KFw2WzdEBCT2ABujGYhtx3 | sem prazo | ✅ aprovada em 29/12 no `main` desde 29/12 (3.3.29) |
 | Ajustes da tela Início (sete, das fotos do professor) | https://claude.ai/artifact/GWGc8RSBshKpdv6tSpuqkV | sem prazo | ✅ aprovados em 29/12 no `main` desde 29/12 (3.3.28) |
 | Figura da `9N1.3_q005` (apoio visual: 59 de 59 habilidades na meta) | `materiais/lotes/figuras-9N1.3.md` | sem prazo | ✅ aprovada em 29/12 no `main` desde 29/12 (3.3.28) |
 | Figuras das lições do 4º bimestre (14) | `materiais/lotes/figuras-licoes-4bim.md` | até 3 semanas antes do bimestre | ✅ aprovadas em 29/12, no `main` desde 29/12 (3.3.26) |
 | Símbolos detalhados das habilidades (59) | `materiais/pranchas-simbolos-detalhados/` | sem prazo | Números (15) ✅ aprovados em 29/12 (app 3.3.13, `teste`); Álgebra (13), Medidas (4), Geometria (18) e Estatística (9) ✅ aprovados em 29/12 (app 3.3.14, `teste`) |
+| Textos do "Avisar erro" (botão, 4 motivos, agradecimento e o cartão do painel) | `app-matematica-9ano/js/motor/avisos.js` e `js/ui/aviso-erro.js` | no `main` desde 31/12; antes de a turma começar | ⬜ na fila |
+| Textos do painel novo (telas Hoje, busca, resumo da semana, níveis "Precisa de você", "Acompanhar" e "Em dia") | `painel-professor-9ano/js/analytics/hoje.js`, `risk-detector.js` e `js/ui/tab-hoje.js` | no `main` desde 31/12; antes de a turma começar | ⬜ na fila |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
@@ -282,8 +293,35 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE). Aprovadas a resolução passo a passo (F10.2, código no `teste`, app 2.66.0; piloto em revisão) e as atividades abertas (F10.4, código no `teste`, app 2.67.0 e painel 1.21.0; 8 atividades em revisão); editor de questões excluído (`materiais/plano-ideias-futuras.md`). Contorno fino em todos os botões: feito (app 2.68.0, no `teste`). Linhas finas e escuras também nos desenhos dos ícones: feito (app 2.69.0). **App 3.0.0 e painel 1.21.1 passados ao principal em 28/12** (`antes-do-main`: PODE).
 
+**30/12:** 11 pedidos ao Gemini só de tipos novos de questão (F6), 1º bimestre, 550 questões (50 cada, a pedido do professor); esperam o professor.
+
+**30/12, cobertura da OLITEF:** 5 pedidos de 50 questões ao Gemini (`materiais/plano-olitef-cobertura.md`); em janeiro, conferir com o conteúdo oficial, ampliar e revisar tudo com mais detalhe.
+
+**30/12:** plano de operações básicas, OBMEP e OLITEF aprovado, tudo A (`materiais/plano-base-e-olimpiadas.md`). Prévia do treino de contas (A1) aprovada motor (A2) e telas com a missão do dia (A3) feitos, e aba "Contas" no painel (A4) feita, app 3.5.0 e painel 1.23.0 no `teste`; questões com 5 alternativas (B1) feitas, app 3.6.0 e painel 1.24.0 no `teste`; olimpíadas (B2, B3 e C1: tela, 80 questões e 4 simulados) feitas, app 3.7.0 no `teste`. **Plano concluído** e revisado pelo professor em 30/12, com mais 20 questões só de treino (app 3.8.0, `teste`).
+
 **Falta, na ordem:**
+0. **Agora:** professor passa os 11 pedidos ao Gemini; Claude recebe, confere e monta as fichas. Depois, os pedidos do 2º ao 4º bimestre.
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
 3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).
 4. **Sem data:** ~~miniaturas de jogos e laboratórios~~ (feitas em 25/12, app 2.29.0, no `teste`); ~~figuras nas 2 habilidades abaixo da metade com apoio visual (9N1.5 e 9N2.1)~~ (66 aprovadas em 25/12, app 2.30.0, no `teste`).
+
+**30/12, app 3.9.0 (`teste`):** treino das olimpíadas em rodadas de 10 e lotes 1 e 2 da OLITEF no app; faltam os lotes 3 a 5.
+
+**30/12:** ferramenta de recebimento dos lotes da OLITEF pronta (`ferramentas/receber-olimpiada.mjs`).
+
+**30/12:** 3 figuras (9N1.4, 9N2.2, 9M2.4) em rascunho, esperando o "aprovado".
+
+**30/12, app 3.9.1 (`teste`):** 3 figuras aprovadas e no app (as 59 habilidades com metade de apoio visual) e correção do molde do sólido.
+
+**30/12:** lotes 3 a 5 da OLITEF recebidos, conferidos e corrigidos (150 questões, em rascunho).
+
+**30/12, app 3.10.0 (`teste`):** lotes 3 a 5 da OLITEF no app; cobertura de 5 lotes completa, falta a revisão com o Gemini.
+
+**30/12:** "avisar erro na questão": prévia em `materiais/pranchas-aviso-de-erro.html`, esperando as 4 decisões do professor; sem código.
+
+**30/12, app 3.11.0 e painel 1.25.0 (`teste`):** "avisar erro na questão" feito (decisões tudo A); falta o professor testar no celular. Os 4 textos dos motivos entram na fila de revisão com o Gemini junto com os textos do app.
+
+**31/12:** tudo o que estava no `teste` passou para o `main`, por ordem do professor (app 3.12.1, painel 2.0.1). As fichas da fila marcadas "antes do `main`" e ainda por revisar (OLITEF lotes 1 a 5, textos do "Avisar erro" e do painel novo) já estão no ar: revisar com o Gemini antes de a turma começar.
+
+**30/12:** novo painel do professor feito inteiro (painel 2.0.0, app 3.12.0; `materiais/plano-painel.md`), no `main` desde 31/12. Quando criar o projeto do Firebase, publicar também a regra nova da liberação (`turmas/{turma}/publico/calendario`).

@@ -515,7 +515,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?",
+    "enunciado": "A tabela mostra a cota que quatro mergulhadores atingiram em relação ao nível do mar. Qual mergulhador desceu mais fundo (menor cota)?",
     "explicacao_acerto": "Correto! Igualando as casas decimais: −18,50 < −18,45 < −18,40 < −18,09, logo Fábio desceu mais fundo.",
     "explicacao_erro": "A resposta certa é Fábio. Quanto mais negativo o valor, maior a profundidade: −18,50 m é o menor número.",
     "alternativas": [
@@ -535,6 +535,35 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Mergulho",
+        "cabecalho": [
+          "Mergulhador",
+          "Cota (m)"
+        ],
+        "linhas": [
+          [
+            "Caio",
+            "−18,4"
+          ],
+          [
+            "Davi",
+            "−18,09"
+          ],
+          [
+            "Enzo",
+            "−18,45"
+          ],
+          [
+            "Fábio",
+            "−18,5"
+          ]
+        ]
+      },
+      "descricao": "Tabela de cotas em metros: Caio −18,4; Davi −18,09; Enzo −18,45; Fábio −18,5."
     }
   },
   {
@@ -1833,5 +1862,22 @@
     },
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9N1.4_q098",
+    "habilidade": "9N1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Não existe nenhuma fração maior que <span class=\"frac\"><span>1</span><span>3</span></span> e menor que <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa. Um exemplo é <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4, que fica entre <span class=\"frac\"><span>1</span><span>3</span></span> (0,333...) e <span class=\"frac\"><span>1</span><span>2</span></span> (0,5).",
+    "explicacao_erro": "A afirmação é falsa. Compare na forma decimal: <span class=\"frac\"><span>1</span><span>3</span></span> é 0,333... e <span class=\"frac\"><span>1</span><span>2</span></span> é 0,5. Entre eles está 0,4, que é <span class=\"frac\"><span>2</span><span>5</span></span>."
   }
 ]

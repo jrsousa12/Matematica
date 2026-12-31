@@ -197,3 +197,18 @@ test('correção de atividade aberta: só o professor escreve, só o aluno dono 
   await nao(gravar(prof, [`${A1}/correcoes/9N2.3_a01`, boa()]), 'aluno sem nada na nuvem');
   await nao(gravar(entrar('prof', 'google.com', { minutosAtras: 61 }), [c, null]), 'apagar pede login recente'); await sim(gravar(prof, [c, null]));
 });
+
+test('liberação publicada: só o professor escreve; o celular ligado à turma lê', async () => {
+  const c = 'turmas/9A-2027/publico/calendario';
+  const boa = (extra = {}) => ({ texto: '{"versao":"2027-03-10","habilidades":[]}', publicado_em: AGORA, ...extra });
+  await sim(gravar(prof, [c, boa()])); await sim(gravar(prof, [c, boa()]), 'publicar de novo');
+  await sim(ler(ana, c)); await sim(ler(bia, c)); await sim(ler(prof, c));
+  for (const quem of [null, entrar('outro', 'anonymous'), entrar('ana', 'password'), entrar('outro', 'google.com')]) {
+    await nao(ler(quem, c)); await nao(gravar(quem, [c, boa()])); await nao(gravar(quem, [c, null]));
+  }
+  await nao(ler(ana, 'turmas/9B-2027/publico/calendario'), 'outra turma');
+  await nao(gravar(ana, [c, boa()]), 'aluno não publica'); await nao(gravar(ana, [c, null]));
+  for (const r of [{ texto: 'x'.repeat(20001) }, { texto: 5 }, { publicado_em: emDias(-1) }, { nome: 'Ana' }]) await nao(gravar(prof, [c, boa(r)]), Object.keys(r)[0]);
+  await nao(gravar(prof, ['turmas/9A-2027/publico/outra', boa()]), 'só o calendário');
+  await nao(gravar(entrar('prof', 'google.com', { minutosAtras: 61 }), [c, null]), 'apagar pede login recente'); await sim(gravar(prof, [c, null]));
+});

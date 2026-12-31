@@ -39,6 +39,8 @@ test('schema 2.1: respostas dos tipos novos são aceitas; tipo desconhecido não
   assert.equal(r.ok, true, r.erros.join(' | '));
   s.respostas.push({ ...base, id: 'r_n7', tipo: 'desenho', resposta: 'x' });
   assert.equal(validar(s, { versoes: VERSOES_IMPORTAVEIS }).ok, false);
+  assert.equal(respostaCoerente('multipla_escolha', 'E'), true, 'questão de olimpíada tem 5 alternativas');
+  assert.equal(respostaCoerente('multipla_escolha', 'F'), false);
   assert.equal(respostaCoerente('lacuna', 'E'), false);
   assert.equal(respostaCoerente('analise_erro', 'linha 2'), false);
 });
@@ -57,7 +59,7 @@ for (const [nome, estragar] of ESTRUTURA) {
 }
 
 const VALORES = [
-  ['letra E na múltipla escolha', (s) => { s.respostas[0].resposta = 'E'; }],
+  ['letra F na múltipla escolha', (s) => { s.respostas[0].resposta = 'F'; }],
   ['"X" no verdadeiro ou falso', (s) => { s.respostas[1].resposta = 'X'; }],
   ['numérica vazia', (s) => { s.respostas[3].resposta = ' '; }],
   ['habilidade no código antigo (D19)', (s) => { s.respostas[2].habilidade = 'D19'; }],

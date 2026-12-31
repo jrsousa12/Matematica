@@ -1,10 +1,12 @@
 // Regras do schema 2.0 (ano por habilidades), níveis 2 e 3 do validador. Formato: materiais/schema-2.0.md.
 
 import { MAX_TEXTO } from '../compartilhado/motor/abertas.js';
+import { avisoValido } from '../compartilhado/motor/avisos.js';
+import { LETRAS } from '../compartilhado/motor/avaliar.js';
 import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
-const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas'];
+const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas', 'avisos'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
 export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias',
@@ -23,7 +25,7 @@ export function estrutura2(s) {
   for (const lista of LISTAS_OPCIONAIS) {
     if (s[lista] !== undefined && !Array.isArray(s[lista])) erros.push(`"${lista}" deveria ser uma lista.`);
   }
-  for (const bloco of ['liberacao', 'preferencias']) {
+  for (const bloco of ['liberacao', 'preferencias', 'contas']) {
     if (s[bloco] !== undefined && !ehObjeto(s[bloco])) erros.push(`"${bloco}" deveria ser um objeto.`);
   }
   return erros;
@@ -33,7 +35,8 @@ export function estrutura2(s) {
 // cálculo guiado gravam um texto curto ("a | b | c"), como a numérica.
 export function respostaCoerente(tipo, resposta) {
   if (resposta === null) return true;
-  if (['multipla_escolha', 'lacuna', 'predicao'].includes(tipo)) return ['A', 'B', 'C', 'D'].includes(resposta);
+  if (tipo === 'multipla_escolha') return LETRAS.includes(resposta); // E: só nas de olimpíada
+  if (tipo === 'lacuna' || tipo === 'predicao') return LETRAS.slice(0, 4).includes(resposta);
   if (tipo === 'analise_erro') return /^[1-9]$/.test(resposta);
   if (tipo === 'verdadeiro_falso') return resposta === 'V' || resposta === 'F';
   return ehTexto(resposta);
@@ -84,7 +87,8 @@ const CONFERENCIAS = [
   ['resumo_respostas', resumo, 'Resumo', 'questão, habilidade, vezes, acertos e escolhas'],
   ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data'],
   ['desafios', desafio, 'Desafio', 'código D-, bimestre e até 3 tentativas com acertos, total e dia'],
-  ['abertas', aberta, 'Atividade aberta', 'atividade, texto de até 1.000 letras e data']
+  ['abertas', aberta, 'Atividade aberta', 'atividade, texto de até 1.000 letras e data'],
+  ['avisos', avisoValido, 'Aviso de erro', 'questão, motivo e data']
 ];
 
 export function valores2(s) {

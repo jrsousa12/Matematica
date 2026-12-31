@@ -17,9 +17,9 @@ async function garantirBibliotecas() {
   return window.jspdf.jsPDF;
 }
 
-const COR_SITUACAO = { 'Em dia': [220, 242, 225], 'Atenção': [255, 243, 205], 'Em risco': [248, 215, 218] };
+const COR_SITUACAO = { 'Em dia': [220, 242, 225], Acompanhar: [255, 243, 205], 'Precisa de você': [248, 215, 218] };
 
-// colunaSituacao: índice da coluna pintada pela situação (Em dia, Atenção, Em risco), ou -1.
+// colunaSituacao: índice da coluna pintada pela situação (Em dia, Acompanhar, Precisa de você), ou -1.
 export async function gerarPdf({ titulo, geradoEm, linhas, nome, colunas = COLUNAS, cabecalho = 'Relatório da turma - Matemática 9º ano', contagem = 'aluno(s)', colunaSituacao = 2 }) {
   const JsPDF = await garantirBibliotecas();
   const doc = new JsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });

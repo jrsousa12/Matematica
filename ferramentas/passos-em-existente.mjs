@@ -44,7 +44,7 @@ if (!problemas.length && args.includes('--aprovar')) {
   for (const [id, r] of lista) {
     const q = questoes.get(id);
     if (!q) continue;
-    const certa = q.tipo === 'numerica' ? q.resposta : q.alternativas ? `${q.correta}) ${limparEnunciado(q.alternativas['ABCD'.indexOf(q.correta)])}` : JSON.stringify(q.correta);
+    const certa = q.tipo === 'numerica' ? q.resposta : q.alternativas ? `${q.correta}) ${limparEnunciado(q.alternativas['ABCDE'.indexOf(q.correta)])}` : JSON.stringify(q.correta);
     md.push(`## ${id}`, '', `**Questão:** ${limparEnunciado(q.enunciado)}`, '', ...(q.figura?.descricao ? [`*Figura:* ${q.figura.descricao}`, ''] : []),
       `**Resposta:** ${certa}`, '', ...linhasDaResolucao(Array.isArray(r) ? r : []).map((l) => `- ${l}`), '');
   }

@@ -7,7 +7,11 @@ import { normalizarSelos } from '../motor/selos.js';
 import { normalizarGanhos } from '../motor/acessorios.js';
 import { normalizarFeitos } from '../motor/conquistas-contagem.js';
 import { lerEnvios } from '../motor/abertas.js';
+import { normalizarAvisos } from '../motor/avisos.js';
+import { comResumoOlimpiadas, lerResumoOlimpiadas } from '../motor/olimpiadas-envio.js';
+import { normalizarTreino } from '../motor/contas-juntar.js';
 import { normalizarEscolhas } from '../motor/acabamentos.js';
+import { treinoNovo } from '../motor/contas-treino.js';
 import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
@@ -68,7 +72,10 @@ export function paraBanco(s, habilidades = []) {
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
+      avisos: normalizarAvisos(s.avisos), // sempre, como as abertas: o que era de quem usava o celular antes sai
+      olimpiadas: comResumoOlimpiadas(null, lerResumoOlimpiadas(s.olimpiadas)),
       abertas: lerEnvios(s.abertas), // sempre: sem o campo, as respostas que estavam no celular saem
+      contas: s.contas ? { treino: normalizarTreino(s.contas) ?? treinoNovo(), rodada: null } : null, // sempre, pelo mesmo motivo
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),
       ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {}),
       ...(s.acabamentos ? { acabamentos: normalizarEscolhas(s.acabamentos) } : {}),

@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.22.25';
+const VERSAO = 'painel-v2.0.1';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -11,13 +11,15 @@ const CACHE = PREFIXO + VERSAO;
 const ARQUIVOS = [
   'js/util/ambiente.js',
   'css/abertas.css', 'js/ui/tab-abertas.js', 'js/analytics/abertas.js', 'js/db/abertas-repo.js', 'js/nuvem/correcoes.js',
-  'js/compartilhado/motor/abertas.js', 'js/data/2027/abertas.json',
+  'js/compartilhado/motor/abertas.js', 'js/data/2027/abertas.json', 'js/data/2027/olimpiadas.json', 'js/compartilhado/motor/avisos.js', 'js/analytics/avisos.js', 'js/ui/avisos-erro.js',
   'css/turma.css', 'js/nuvem/config.js', 'js/nuvem/rede.js', 'js/nuvem/entrada.js', 'js/nuvem/receber.js', 'js/nuvem/codigos.js',
   'js/planejar/chamada.js', 'js/import/reconferir.js', 'js/import/montar-da-nuvem.js', 'js/db/turma-repo.js',
   'js/ui/tab-turma.js', 'js/ui/turma-janela.js', 'js/ui/faixa-nuvem.js',
   'js/db/apagar-repo.js', 'js/nuvem/apagar.js', 'js/ui/janela.js', 'js/ui/janela-apagar.js', 'js/ui/lembrete-copia.js', 'js/ui/cartoes-dados.js',
   './',
   'css/componentes.css',
+  'css/casca.css', 'css/hoje.css', 'fontes/lexend.woff2', 'fontes/OFL-lexend.txt', 'js/ui/tab-hoje.js', 'js/analytics/hoje.js', 'js/analytics/busca.js', 'js/ui/busca.js',
+  'js/ui/resumo-semana.js', 'js/ui/nota-aluno.js', 'js/nuvem/calendario.js', 'js/compartilhado/motor/olimpiadas-envio.js', 'js/ui/olimpiadas-aluno.js', 'js/ui/publicar-liberacao.js', 'js/ui/aparencia.js', 'js/util/endereco.js',
   'css/layout.css',
   'css/planejar.css',
   'css/questoes.css',
@@ -90,6 +92,11 @@ const ARQUIVOS = [
   'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
   'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
   'js/planejar/desafios.js',
+  'css/contas.css', 'js/ui/tab-contas.js', 'js/ui/contas-aluno.js', 'js/analytics/contas.js', 'js/analytics/contas-erros.js',
+  'js/compartilhado/motor/contas.js', 'js/compartilhado/motor/contas-numeros.js', 'js/compartilhado/motor/contas-colunas.js',
+  'js/compartilhado/motor/contas-inteiros.js', 'js/compartilhado/motor/contas-decimais.js', 'js/compartilhado/motor/contas-fracoes.js',
+  'js/compartilhado/motor/contas-sinais.js', 'js/compartilhado/motor/contas-treino.js', 'js/compartilhado/motor/contas-juntar.js',
+  'js/compartilhado/motor/embaralhar.js', 'js/compartilhado/motor/lab-numeros.js',
   'js/compartilhado/motor/desafio.js', 'js/compartilhado/motor/conquistas-lista.js',
   'js/util/datas.js',
   'manifest.webmanifest',
@@ -153,6 +160,6 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/');
+  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/') || url.pathname.includes('/fontes/');
   event.respondWith(estatico ? cachePrimeiro(request) : redePrimeiro(request));
 });

@@ -1,0 +1,5 @@
+/* Decisão 1, opção B: as 5 opções mais baixas (deitado já é baixo e fica como está). Só esta parte iria para o app. */
+@media (min-height: 541px) {
+  [data-altura=b] .alternativas:has(> :nth-child(5)) { gap: var(--esp-2); }
+  [data-altura=b] .alternativas:has(> :nth-child(5)) .alternativa { min-height: 52px; padding-block: 5px; }
+}

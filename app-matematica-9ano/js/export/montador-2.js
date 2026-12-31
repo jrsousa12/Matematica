@@ -33,6 +33,9 @@ const escolher = (obj, campos) => Object.fromEntries(campos.map((c) => [c, obj[c
 // bau (opcional): cartas e acessórios que saíram do baú, para a troca de celular; some quando não há nenhum.
 // feitos (opcional): lições lidas, jogos usados, dias completos e questões que saíram do caderno, para as conquistas; o painel ignora.
 // abertas (F10.4, opcional): [{ atividade, texto, enviada_em }], o que o aluno enviou nas atividades de escrever; o rascunho não vai.
+// olimpiadas (opcional): { certas, temas, simulados }, o resumo das olimpíadas (motor/olimpiadas-envio.js).
+// avisos (opcional): [{ questao_id, motivo, em }], os erros que o aluno avisou (motor/avisos.js).
+// contas (A4, opcional): o treino das "Contas do dia" (motor/contas-treino.js), para o painel e para a troca de celular.
 // acabamentos (opcional): acabamento escolhido em cada figurinha e carta; some quando o aluno não escolheu nenhum.
 export function montarSnapshot2(dados) {
   const { quando, meta = {}, perfil, progresso, log = {} } = dados;
@@ -57,6 +60,9 @@ export function montarSnapshot2(dados) {
     ...(dados.loja ? { loja: dados.loja } : {}),
     ...(dados.desafios?.length ? { desafios: dados.desafios.map(limparDesafio) } : {}),
     ...(dados.abertas?.length ? { abertas: dados.abertas } : {}),
+    ...(dados.avisos?.length ? { avisos: dados.avisos } : {}),
+    ...(dados.olimpiadas ? { olimpiadas: dados.olimpiadas } : {}),
+    ...(dados.contas ? { contas: dados.contas } : {}),
     ...(dados.selos ? { selos: dados.selos } : {}),
     ...(dados.bau?.cartas.length || dados.bau?.acessorios.length ? { bau: dados.bau } : {}),
     ...(Object.keys(dados.acabamentos || {}).length ? { acabamentos: dados.acabamentos } : {}),

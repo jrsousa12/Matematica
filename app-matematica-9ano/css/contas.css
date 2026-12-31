@@ -1,0 +1,53 @@
+/* Contas do dia (A3, prévia aprovada em materiais/pranchas-contas/). Só var(). */
+.mascote.contas-heroi { width: 150px; height: auto; margin: var(--esp-2) auto 0; }
+.contas-fala { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
+.contas-fala p { margin: 0; }
+.contas-regras { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-3); counter-reset: regra; }
+.contas-regras li { counter-increment: regra; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
+.contas-regras li::before { content: counter(regra); display: grid; place-items: center; height: 34px; border-radius: 50%; background: var(--cor-primaria-suave); color: var(--cor-primaria); font-family: var(--fonte-titulo); }
+
+/* A conta grande: em pé, um algarismo por coluna, ou deitada */
+.conta-grande { display: grid; place-items: center; min-height: 150px; text-align: center; font-size: 44px; line-height: 1.1; }
+.conta-deitada, .pe { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+.pe { display: inline-grid; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.pe span { text-align: center; }
+.pe .pe__risco { grid-column: 1 / -1; height: 3px; margin: 4px 0; border-radius: 2px; background: currentColor; }
+.pe .pe__vai { font-size: 0.46em; color: var(--cor-erro); }
+.pe .pe__res { color: var(--cor-sucesso); }
+.contas-conta-n { margin: 0; }
+.conta-corrigida :is(.teclado, #conferir, #dica-digitada, .dica-teclado) { display: none; }
+.conta-corrigida.conta-em-pe-na-explicacao .conta-grande { display: none; } /* a mesma conta já aparece resolvida embaixo */
+.conta-corrigida .conta-grande { min-height: 0; padding: var(--esp-2) 0; }
+/* sem 170 px para os passos, eles descem para baixo da conta */
+.conta-exp { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-4); align-items: center; margin-top: var(--esp-2); padding: var(--esp-3); border-radius: 14px; background: var(--cor-superficie); font-size: var(--texto-sm); }
+.conta-exp .pe { flex: none; font-size: 30px; }
+.conta-exp ol { flex: 1 1 170px; min-width: 0; margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+/* O caminho dos 10 degraus: estrelas no céu, do 1 (embaixo) ao 10 (no alto) */
+.contas-ceu { position: relative; max-width: 460px; width: 100%; margin-inline: auto; color: var(--carga-texto); }
+.contas-ceu > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.contas-ceu line { stroke-width: 3; stroke-linecap: round; stroke: var(--carga-trilho); stroke-dasharray: 2 9; }
+.contas-ceu .degrau-fio--ok { stroke: var(--carga-estrela-cheia); stroke-dasharray: none; }
+.contas-ceu ol { list-style: none; margin: 0; padding: 0; }
+.degrau { --bola: 56px; position: absolute; left: calc(60% - var(--bola) / 2); max-width: calc(40% + var(--bola) / 2); transform: translateY(-50%); }
+.degrau--esq { left: auto; right: calc(60% - var(--bola) / 2); text-align: right; }
+.degrau, .degrau button { display: flex; align-items: center; gap: var(--esp-2); }
+.degrau button { padding: 0; border: 0; background: none; box-shadow: none; color: inherit; font: inherit; text-align: inherit; cursor: pointer; }
+.degrau--esq, .degrau--esq button { flex-direction: row-reverse; }
+.degrau i { flex: none; width: var(--bola); height: var(--bola); display: grid; place-items: center; border-radius: 50%; font: normal var(--peso-titulo) 23px var(--fonte-titulo); background: var(--carga-contorno); color: var(--carga-texto-suave); border: 1.5px solid var(--carga-trilho); }
+.degrau span { min-width: 0; }
+.degrau b { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 17px; line-height: 1.15; }
+.degrau small { display: block; font-size: 13px; color: var(--carga-texto-suave); }
+.degrau--ok i { background: var(--carga-estrela-cheia); color: var(--carga-contorno); border-color: var(--carga-contorno); }
+.degrau--agora { --bola: 70px; }
+.degrau--agora i { font-size: 29px; background: var(--carga-anel); color: var(--carga-contorno); box-shadow: 0 0 0 7px color-mix(in srgb, var(--carga-anel) 20%, transparent); }
+.contas-fixo { position: sticky; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); z-index: 6; }
+
+/* Fim do dia */
+.contas-placar { margin: 0; font: var(--peso-titulo) 58px/1 var(--fonte-titulo); }
+.contas-dias { display: flex; gap: var(--esp-3); justify-content: center; }
+.contas-dias span { display: grid; place-items: center; width: 104px; padding: 10px 6px; border-radius: 16px; background: var(--cor-superficie-2); color: var(--cor-texto-suave); font-size: var(--texto-sm); }
+.contas-dias b { font: var(--peso-titulo) 26px var(--fonte-titulo); }
+.contas-dias .ok { background: var(--cor-sucesso-suave); color: var(--cor-sucesso); }
+.contas-voltam { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--esp-2); }
+.contas-voltam li { padding: 6px 12px; border-radius: 10px; background: var(--cor-superficie-2); font: var(--peso-titulo) 18px var(--fonte-titulo); }

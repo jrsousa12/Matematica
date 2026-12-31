@@ -86,10 +86,26 @@ try {
   ok(JSON.parse(hoje.sessoes.stringValue).length === 1 && JSON.parse(hoje.respostas.stringValue).length > 0, 'terminar a missão envia o dia sozinho');
 
   // Nada mudou: abrir o app não gasta gravação
-  await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/); await page.waitForTimeout(500);
+  await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
+  const filaVazia = () => page.evaluate(async () => (await import('./js/nuvem/envio.js')).enviar()); // espera o envio da abertura acabar
+  await filaVazia();
   const gravacoes = () => pedidos.filter((u) => u.endsWith(':commit')).length;
-  const antes = gravacoes(); await P.abrir(); await page.waitForTimeout(800);
+  const antes = gravacoes(); await P.abrir(); await filaVazia();
   ok(gravacoes() === antes, 'sem novidade, nenhum envio');
+
+  // O professor publica a liberação pelo painel: o app passa a usar a da nuvem
+  const lib = { versao: '2027-03-10', origem: 'painel', habilidades: [{ codigo: '9N2.3', desde: '2027-02-16' }], provas: [], pausas: [] };
+  await gravar(DONO, ['turmas/9A-2027/publico/calendario', { texto: JSON.stringify(lib), publicado_em: '2027-03-10T12:00:00Z' }]);
+  const emUso = () => page.evaluate(async () => (await (await import('./js/db/hab-repo.js')).obterCalendario())?.versao);
+  await P.abrir(); let vale; for (let i = 0; i < 40 && vale !== '2027-03-10'; i++) { await page.waitForTimeout(250); vale = await emUso(); }
+  ok(vale === '2027-03-10', 'a liberação publicada pelo professor vale no lugar do arquivo');
+  await gravar(DONO, ['turmas/9A-2027/publico/calendario', { texto: '{estragado', publicado_em: '2027-03-11T12:00:00Z' }]);
+  await P.abrir(); await page.waitForTimeout(800);
+  ok(await emUso() === '2027-03-10', 'publicação com defeito é ignorada');
+  await gravar(DONO, ['turmas/9A-2027/publico/calendario', null]);
+  await P.abrir(); for (let i = 0; i < 40 && vale === '2027-03-10'; i++) { await page.waitForTimeout(250); vale = await emUso(); }
+  ok(vale && vale !== '2027-03-10', 'o professor tirou a publicação: volta a valer o arquivo');
+  await rota('perfil'); await cartao(/Enviado hoje/);
 
   // Sem internet: guarda; voltou: vai sozinho
   rede.falha = () => 'cai'; await ctx.setOffline(true); await estudou('r8', local(-5)); await rota('mapa'); await rota('perfil'); await cartao(/1 dia guardado/); await foto('8-guardado');

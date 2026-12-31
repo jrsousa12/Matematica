@@ -1,7 +1,7 @@
 // Mede até onde os testes automatizados chegam no código (cobertura de linhas).
 // Uso (na raiz do repositório):
 //   node ferramentas/cobertura/medir.mjs              unitários + a última medição de ponta a ponta, se houver
-//   node ferramentas/cobertura/medir.mjs --e2e        também roda TODOS os testes de ponta a ponta (~15 min)
+//   node ferramentas/cobertura/medir.mjs --e2e        também roda TODOS os testes de ponta a ponta (~20 min, 3 de cada vez)
 //   node ferramentas/cobertura/medir.mjs --e2e e2e-loja.mjs e2e-aluno.mjs   só esses (os outros ficam como estavam)
 //   node ferramentas/cobertura/medir.mjs --so-relatorio   só refaz o relatório com as medições guardadas
 //   ... --gravar-base   grava a medição como nova base do portão (ferramentas/cobertura/base.json; exige ponta a ponta)

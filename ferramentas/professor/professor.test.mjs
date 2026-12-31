@@ -60,6 +60,18 @@ test('fonte diferente de autoral vira "publica" com a referência', () => {
   assert.deepEqual(itens[0].fonte, { tipo: 'publica', referencia: 'SAEB 2019, item 12' });
 });
 
+test('questão de olimpíada: "Prova:" pede 5 alternativas, de A a E', () => {
+  const corpo = (prova, e) => base(`Tipo: multipla\n${prova}Dificuldade: dificil\nEnunciado: x\nA) 1\nB) 2\nC) 3\nD) 4\n${e}Erro A: a\nErro B: b\nErro C: c\nErro D: d\nAcertou: a\nErrou: b`);
+  const { itens, erros } = converterTexto(corpo('Prova: OBMEP\n', 'E) 5 *\n'));
+  assert.deepEqual(erros, []);
+  assert.equal(itens[0].prova, 'obmep');
+  assert.equal(itens[0].correta, 'E');
+  assert.equal(itens[0].alternativas.length, 5);
+  assert.ok(converterTexto(corpo('Prova: OLITEF\n', '')).erros.some((x) => /necessárias 5 alternativas/.test(x)));
+  assert.ok(converterTexto(corpo('', 'E) 5 *\n')).erros.some((x) => /necessárias 4 alternativas/.test(x)));
+  assert.ok(converterTexto(corpo('Prova: ENEM\n', 'E) 5 *\n')).erros.some((x) => /OBMEP ou OLITEF/.test(x)));
+});
+
 test('erros de digitação saem com o número da linha', () => {
   const r = converterTexto(base('Tipo: multipla\nDificuldade: facil\nEnunciado: x\nA) 1\nB) 2 *\nC) 3\nAcertou: a\nErrou: b'));
   assert.ok(r.erros.some((e) => /linha \d+: são necessárias 4 alternativas/.test(e)));

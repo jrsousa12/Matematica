@@ -81,5 +81,6 @@ export const apagarTurma = (aoAndar) => tentar(async (passo) => {
     feitos += 1;
   }
   aoAndar(feitos, alunos.size);
+  await apagarTodos(token, [`turmas/${turma}/publico/calendario`]); // a liberação publicada
   await resetarDados();
 });

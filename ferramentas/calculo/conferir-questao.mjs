@@ -4,6 +4,7 @@
 // Numérica (2027): a conta tem de dar o valor de "resposta". Verdadeiro ou falso: não há conta, só é contado.
 import { avaliar, valorAlternativa, ultimoNumero } from './racional.mjs';
 import { resolverDireto, limparEnunciado } from './auto.mjs';
+import { quantasAlternativas } from '../conteudo/regras-questao.mjs';
 import { SOLUCOES as ANTIGAS, LIDAS as LIDAS_ANTIGAS } from './solucoes.mjs';
 import { SOLUCOES_2027, LIDAS_2027 } from './solucoes-2027.mjs';
 import { SOLUCOES_COMPACTAS, LIDAS_COMPACTAS } from './solucoes-compactas.mjs';
@@ -57,13 +58,14 @@ function valorDeExpressao(texto) {
 function conferirMultipla(q, { cont, falha, detalhe }) {
   // Alternativa com expressão (2 × 3^2) vale o resultado da conta; frase com '=' continua sem valor.
   const valores = q.alternativas.map((a) => valorAlternativa(limparEnunciado(a)) ?? valorDeExpressao(limparEnunciado(a)));
-  const certa = 'ABCD'.indexOf(q.correta);
-  // Estrutura: 4 alternativas, letra valida, sem alternativas repetidas.
-  if (q.alternativas.length !== 4 || certa < 0) return falha(q, 'alternativas/letra invalidas');
+  const certa = 'ABCDE'.indexOf(q.correta);
+  // Estrutura: 4 alternativas (5 nas de olimpíada), letra valida, sem alternativas repetidas.
+  const n = quantasAlternativas(q);
+  if (q.alternativas.length !== n || certa < 0) return falha(q, 'alternativas/letra invalidas');
   const textos = q.alternativas.map((a) => limparEnunciado(a));
-  if (new Set(textos).size < 4) falha(q, 'alternativas repetidas');
+  if (new Set(textos).size < n) falha(q, 'alternativas repetidas');
   const nums = valores.filter(Boolean).map(String);
-  if (nums.length === 4 && new Set(nums).size < 4) cont.repetidas.push(q.id);
+  if (nums.length === n && new Set(nums).size < n) cont.repetidas.push(q.id);
 
   if (LIDAS[q.id] && !q.conta) {   // leitura à mão (resposta em palavra, raiz): vale antes do automático
     cont.lida++;
@@ -85,9 +87,9 @@ function conferirMultipla(q, { cont, falha, detalhe }) {
   // "Forma irredutível": as alternativas equivalentes ainda simplificáveis são distratores legítimos; só a certa pode ser irredutível.
   const forma = r.irredutivel || /irredut/i.test(q.enunciado) ? irredutivel : /fatores primos\?\s*$/i.test(q.enunciado) ? fatoresPrimos : null;
   if (!achadas.length) falha(q, `[${origem}] ${r.expr} = ${r.valor} nao esta nas alternativas`);
-  else if (!achadas.includes(certa)) falha(q, `[${origem}] ${r.expr} = ${r.valor} esta na letra ${'ABCD'[achadas[0]]}, mas o gabarito diz ${q.correta}`);
+  else if (!achadas.includes(certa)) falha(q, `[${origem}] ${r.expr} = ${r.valor} esta na letra ${'ABCDE'[achadas[0]]}, mas o gabarito diz ${q.correta}`);
   else if (forma && !forma(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta na forma pedida`);
-  else if (achadas.length > 1 && !(forma && achadas.filter((i) => forma(textos[i])).length === 1)) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
+  else if (achadas.length > 1 && !(forma && achadas.filter((i) => forma(textos[i])).length === 1)) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCDE'[i]).join(' e ')} (duas respostas certas)`);
   else if (!consistente(textos[certa])) falha(q, `a alternativa certa "${textos[certa]}" tem conta e resultado diferentes`);
   else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
 }

@@ -1,6 +1,6 @@
 // Regras do conjunto (equilíbrio por habilidade). Desequilíbrio é AVISO (o professor decide).
 // conferirConjunto(questoes) -> lista de avisos (as regras das lições ficam em regras-licao.mjs).
-import { LETRAS } from './regras-questao.mjs';
+import { LETRAS, quantasAlternativas } from './regras-questao.mjs';
 
 // Proporção de dificuldade por habilidade, no banco inteiro, nos lotes e no pedido ao Gemini (diretriz do professor,
 // 19/12/2026, meta de 50 questões por habilidade; antes 8/4/3 a cada 15): 50% fáceis, 30% médias e 20% difíceis (25/15/10).
@@ -23,10 +23,11 @@ export function conferirConjunto(questoes) {
         if (Math.abs(n / qs.length - alvo) > FOLGA) avisos.push(`${hab}: ${n} de ${qs.length} questões ${NOMES[d]} (alvo ~${Math.round(alvo * qs.length)})`);
       });
     }
-    const me = qs.filter((q) => q.tipo === 'multipla_escolha');
-    if (me.length >= MINIMO_LETRAS) {
-      const media = me.length / 4, tol = Math.max(2, media * 0.3);
-      LETRAS.forEach((l) => {
+    for (const total of [4, 5]) {      // as de olimpíada (A a E) são equilibradas à parte
+      const me = qs.filter((q) => q.tipo === 'multipla_escolha' && quantasAlternativas(q) === total);
+      if (me.length < MINIMO_LETRAS) continue;
+      const media = me.length / total, tol = Math.max(2, media * 0.3);
+      LETRAS.slice(0, total).forEach((l) => {
         const n = me.filter((q) => q.correta === l).length;
         if (Math.abs(n - media) > tol) avisos.push(`${hab}: letra ${l} é a certa em ${n} de ${me.length} questões de múltipla escolha; redistribuir`);
       });

@@ -40,6 +40,12 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   Sem mudar o `schema_version`: arquivo sem o campo vale e o painel mostra "Não fez". A troca de celular devolve os desafios.
 - `abertas` (opcional, desde o app 2.67.0 e o painel 1.21.0; atividades abertas, F10.4): `[{ atividade, texto, enviada_em }]`, até 2 envios por
   atividade (`9N2.3_a01`), texto de até 1.000 letras. O rascunho e a correção não vão. Sem mudar o `schema_version`. A troca de celular devolve.
+- `avisos` (opcional, desde o app 3.11.0 e o painel 1.25.0; "Avisar erro nesta questão"): `[{ questao_id, motivo, em }]`, um por questão, até 200.
+- `olimpiadas` (opcional, desde o app 3.12.0 e o painel 2.0.0): `{ certas: [ids], temas: ["obmep:contagem"], simulados: [{ chave: "obmep:1", melhor, maximo?, dia? }] }`. O treino ou o simulado em andamento não vai.
+  `motivo`: `gabarito`, `enunciado`, `figura` ou `escrita`. Sem mudar o `schema_version`; o painel antigo ignora. A troca de celular devolve.
+- `contas` (opcional, desde o app 3.5.0 e o painel 1.23.0; "Contas do dia"): o treino do aluno: `comecou`, `degrau` (1 a 10), `completo`, `ultimoDia`,
+  `bons` (`[{ dia, acertos }]`), `voltam` (contas erradas que voltam), `dias` (`{ "2027-03-01": degrau treinado }`) e `erros`
+  (`{ "2027-03-01": { "soma:sem_vai_um": 2 } }`, só os 28 últimos dias). Sem mudar o `schema_version`; o que vier fora do formato é ignorado. A troca de celular devolve.
 - `selos` (opcional, desde o app 2.24.0): por área (`N`, `A`, `G`, `M`, `E`), `perfeitas` (rodadas perfeitas) e `datas` (dia em que
   cada selo foi ganho, do Bronze ao Lendário). Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.
 - `feitos` (opcional, desde o app 2.51.0): `{ "licoes": [ids lidos até o fim], "usados": [jogos e laboratórios], "dias": [dias com todas as missões], "caderno": [questões que saíram do caderno de erros, desde a 2.52.0], "labs": [desafios de laboratório feitos, como "pizza-1", desde a 2.55.0] }`, para as conquistas e para não pagar o mesmo desafio duas vezes. O painel ignora.
@@ -125,5 +131,5 @@ O arquivo 1.0 é convertido para o 2.0 ao entrar, sem mudar o arquivo original:
 ## 10. Regras que o validador confere (parte 2b, feita: `js/import/regras-2.js`)
 
 Mantém os 4 níveis de hoje (JSON válido, estrutura, tipos e valores, turma). No nível 3 do 2.0 entram:
-`resposta` coerente com o `tipo` (letra A a D, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,
+`resposta` coerente com o `tipo` (letra A a D, ou A a E na múltipla escolha de olimpíada, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,
 `tipo`, `origem`, `situacao` e `medalha` dentro das listas acima, e `acertos` nunca maior que `total`.

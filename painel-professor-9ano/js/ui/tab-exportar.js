@@ -24,7 +24,7 @@ export async function renderizar(el) {
       <label>Período<select name="tipo"><option value="inicio">Desde o início</option><option value="30d">Últimos 30 dias</option><option value="personalizado">Personalizado</option></select></label>
       <label class="so-personalizado">De<input type="date" name="de"></label>
       <label class="so-personalizado">Até<input type="date" name="ate"></label>
-      <label>Situação<select name="situacao"><option value="todos">Todos os alunos</option><option value="risco">Atenção e em risco</option><option value="atencao">Só atenção</option><option value="ok">Só em dia</option></select></label>
+      <label>Situação<select name="situacao"><option value="todos">Todos os alunos</option><option value="risco">Todos que não estão em dia</option><option value="atencao">Só acompanhar</option><option value="ok">Só em dia</option></select></label>
     </form>
     <p class="suave" id="previa" aria-live="polite"></p>
     <p><button type="button" class="botao" id="csv">Baixar CSV</button> <button type="button" class="botao" id="pdf">Baixar PDF</button></p>

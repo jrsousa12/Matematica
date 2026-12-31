@@ -1,0 +1,22 @@
+/* Olimpíadas (B2): trilha da OBMEP e da OLITEF, simulado com relógio e resultado. Só var(). */
+.olimpiada-temas, .olimpiada-notas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-3); }
+.olimpiada-tema { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-2) var(--esp-3); align-items: center; color: var(--cor-texto); text-decoration: none; }
+.olimpiada-tema__nome { font: var(--peso-titulo) var(--texto-lg)/1.15 var(--fonte-titulo); }
+.olimpiada-tema .barra-progresso, .olimpiada-notas .barra-progresso { grid-column: 1 / -1; display: block; height: 8px; }
+#t-olimpiada-fim .barra-progresso { display: block; height: 10px; }
+.olimpiada-tema:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.olimpiada-simulados { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--esp-3); }
+.olimpiada-notas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px var(--esp-3); }
+.olimpiada-meta { margin: 0; }
+#t-olimpiada > h2 { margin-top: var(--esp-5); }
+#t-olimpiada > h2 + * { margin-top: var(--esp-3); }
+
+.olimpiada-relogio { flex: 1; min-width: 0; margin: 0; text-align: center; font: var(--peso-titulo) 1.5rem/1 var(--fonte-titulo); font-variant-numeric: tabular-nums; }
+.questao-topo > #entregar { flex: none; width: auto; }
+.modo-prova .alternativa.alternativa--marcada { border-color: var(--cor-primaria); background: var(--cor-primaria-suave); box-shadow: 0 0 0 2px var(--cor-primaria); }
+.modo-prova .alternativa--marcada .alternativa__letra { background: var(--cor-primaria); color: var(--cor-superficie); }
+.olimpiada-passar { display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-3); }
+.olimpiada-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: var(--esp-2); }
+.olimpiada-grade button { display: grid; place-items: center; min-height: 44px; padding: 0; border: 1.5px solid var(--cor-borda); border-radius: 12px; background: var(--cor-superficie); color: var(--cor-texto); font: var(--peso-titulo) 1rem var(--fonte-titulo); cursor: pointer; }
+.olimpiada-grade .tem-resposta { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); }
+.olimpiada-grade [aria-current] { outline: 3px solid var(--cor-foco); outline-offset: 1px; }

@@ -47,11 +47,17 @@ export async function guardarPacotes(numero, { dias, situacao, cursor }) {
   });
 }
 
+// Se o registro novo já tem anotação, ficam as duas.
+async function levarNota(de, para) {
+  const [antiga, nova] = [await db.notas.get(de), await db.notas.get(para)];
+  if (antiga) await db.notas.put({ ...antiga, ra: para, texto: [antiga.texto, nova?.texto].filter(Boolean).join('\n') });
+}
+
 // O aluno entrou no painel. Trocou de celular (código interno novo)? O registro antigo sai: os dias já vieram juntos,
-// e as correções das atividades abertas passam para o novo.
+// e as correções das atividades abertas e a anotação do professor passam para o novo.
 export async function terminarMontagem(numero, ra) {
   const atual = await db.nuvem_alunos.get(numero);
-  if (ra && atual.ra && atual.ra !== ra) { await mudarDeAluno(atual.ra, ra); await apagarDeVez(atual.ra); }
+  if (ra && atual.ra && atual.ra !== ra) { await mudarDeAluno(atual.ra, ra); await levarNota(atual.ra, ra); await apagarDeVez(atual.ra); }
   await db.nuvem_alunos.put({ ...atual, ra: ra ?? atual.ra, montar: false });
 }
 

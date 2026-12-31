@@ -3,7 +3,7 @@ import { limparEnunciado } from '../calculo/auto.mjs';
 import { NOME_TIPO } from '../conteudo/descrever-tipos.mjs';
 
 const gabarito = (q) => (q.tipo === 'numerica' ? `resposta ${q.resposta}` : q.tipo === 'verdadeiro_falso' ? (q.correta ? 'verdadeiro' : 'falso')
-  : `${q.correta}) ${limparEnunciado(q.alternativas[`ABCD`.indexOf(q.correta)])}`);
+  : `${q.correta}) ${limparEnunciado(q.alternativas[`ABCDE`.indexOf(q.correta)])}`);
 
 export function fichaDasFiguras({ lote, habilidade, data, novas, antes, total, sem, trocar = false }) {
   const cont = (campo) => Object.entries(novas.reduce((o, q) => ({ ...o, [q[campo]]: (o[q[campo]] ?? 0) + 1 }), {})).map(([k, v]) => `${k} ${v}`).join(', ');

@@ -7,12 +7,11 @@ import { carregarConteudo } from '../conteudo/carregar.js';
 import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, resultadosSimulados, gabaritoDaProva, QUANTIDADES } from '../planejar/simulados.js';
 import { formatarDataHoraBr, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
-import { respostaCerta } from '../compartilhado/motor/avaliar.js';
+import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
 import { htmlImagem } from './imagem-questao.js';
 import { montarDesafios } from './desafios-painel.js';
 import { ehDesafio } from '../planejar/desafios.js';
 
-const LETRAS = ['A', 'B', 'C', 'D'];
 const pct = (v) => (v === null || v === undefined ? '-' : `${v}%`);
 const cor = (v) => (v === null ? 'cinza' : v >= 70 ? 'verde' : v >= 50 ? 'amarelo' : 'vermelho');
 

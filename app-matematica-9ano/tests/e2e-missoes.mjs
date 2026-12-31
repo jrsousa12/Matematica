@@ -103,7 +103,7 @@ ok(await page.locator('.bau-tela').count() === 0, 'voltar à Início não abre o
 
 // ---- Baú grande: as 3 missões cumpridas (a contagem é escrita no banco)
 const m = (await P.ler('config', 'missoes_dia')).value;
-await P.gravar('config', [{ key: 'missoes_dia', value: { ...m, contagem: { trilha: 1, seguidas: 9, atual: 9, erros: 9, estudo: 1, relampago: 1 } } }]);
+await P.gravar('config', [{ key: 'missoes_dia', value: { ...m, contagem: { trilha: 1, seguidas: 9, atual: 9, erros: 9, estudo: 1, relampago: 1, contas: 10 } } }]);
 await P.abrir('#/inicio');
 await page.locator('.bau-tela--grande').waitFor({ timeout: 4000 });
 ok(await page.locator('.bau-tela--grande').count() === 1, 'com as 3 missões cumpridas, o baú grande aparece onde o aluno está (na Início)');

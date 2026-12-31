@@ -11,6 +11,7 @@ const LINHA = {
   estrela: svg('<path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z" fill="currentColor" fill-opacity=".25"/>'),
   moeda: svg('<circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity=".25"/><path d="M12 7.5v9M9.5 10a2.5 2 0 0 1 5 0M14.5 14a2.5 2 0 0 1-5 0"/>'),
   alvo: svg('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'),
+  contas: svg('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h18M7.5 5.5v4M5.5 7.5h4M14.5 7.5h4M6 15l3 3M9 15l-3 3M14.5 16.5h4M16.5 14.5v.01M16.5 18.5v.01"/>'),
   raio: svg('<path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor" fill-opacity=".25"/>'),
   livro: svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
   certo: svg('<path d="m5 12.5 4.5 4.5L19 7.5" stroke-width="3"/>'),

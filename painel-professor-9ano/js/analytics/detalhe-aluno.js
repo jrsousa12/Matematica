@@ -6,6 +6,8 @@ import { visualDoAluno, nomeDoVisual } from './visuais.js';
 import { pistaRapidas } from './pistas.js';
 import { BADGES } from '../compartilhado/motor/conquistas-lista.js';
 import { abertasDoAluno } from './abertas.js';
+import { contasDoAluno } from './contas.js';
+import { hoje } from '../util/datas.js';
 import { desafiosParaFicha } from '../planejar/desafios.js';
 
 // Nome de cada conquista do app (cópia da lista dele em js/compartilhado/).
@@ -35,6 +37,7 @@ export function montarDetalhe(item, calc, habilidades = []) {
     trilhaAdaptada: item.liberacao?.preferencias?.trilha_adaptada === true,
     desafios: desafiosParaFicha(item),
     abertas: abertasDoAluno(item),
+    contas: contasDoAluno(item, hoje()),
     totalSessoes: item.sessoes.length, totalRespostas: item.respostas.length,
     tempoMedio: tempos.length ? Math.round(tempos.reduce((a, b) => a + b, 0) / tempos.length) : null,
     pistaRapidas: pistaRapidas(item.respostas),

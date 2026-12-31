@@ -2963,5 +2963,34 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A2.1_q111",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Ana pinta um muro sozinha em 12 horas. Beto pinta o mesmo muro sozinho em 4 horas. Trabalhando juntos, mantendo o mesmo ritmo, em quantas horas eles pintam o muro inteiro?",
+    "alternativas": [
+      "3",
+      "8",
+      "2",
+      "4"
+    ],
+    "correta": "A",
+    "conta": "1 ÷ (1/12 + 1/4)",
+    "explicacao_acerto": "Correto! Em 1 hora, Ana faz <span class=\"frac\"><span>1</span><span>12</span></span> do muro e Beto faz <span class=\"frac\"><span>1</span><span>4</span></span>. Juntos fazem <span class=\"frac\"><span>1</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span> por hora, terminando em 3 horas.",
+    "explicacao_erro": "A resposta certa é 3. Some as frações do muro pintadas em 1 hora (<span class=\"frac\"><span>1</span><span>12</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>) e inverta o resultado.",
+    "explicacao_alternativas": {
+      "B": "8 é a média de 12 e 4, mas trabalhando juntos o tempo tem de ser menor que o de cada um sozinho.",
+      "C": "Em 2 horas eles pintam só <span class=\"frac\"><span>2</span><span>3</span></span> do muro. Falta mais 1 hora.",
+      "D": "4 é o tempo de Beto sozinho. Com a ajuda de Ana, leva menos tempo."
+    }
   }
 ]

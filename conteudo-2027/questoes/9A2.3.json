@@ -1900,5 +1900,34 @@
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
     }
+  },
+  {
+    "id": "9A2.3_q087",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Uma caixa com 3 bolas azuis e 2 vermelhas pesa 440 g. Outra caixa com 1 bola azul e 2 vermelhas pesa 280 g. Desprezando o peso das caixas, quanto pesa cada bola azul?",
+    "alternativas": [
+      "60 g",
+      "100 g",
+      "120 g",
+      "80 g"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A diferença entre as duas caixas é de 2 bolas azuis e 440 − 280 = 160 g. Logo, cada bola azul pesa 160 ÷ 2 = 80 g.",
+    "explicacao_erro": "A resposta certa é 80 g. Subtraia o peso da segunda caixa do da primeira para eliminar as 2 bolas vermelhas.",
+    "explicacao_alternativas": {
+      "A": "60 g daria uma diferença de 120 g entre as caixas, e não 160 g.",
+      "B": "100 g é o peso de cada bola vermelha: (280 − 80) ÷ 2 = 100 g.",
+      "C": "120 g somado em dobro daria 240 g de diferença entre as caixas."
+    },
+    "conta": "(440 - 280) ÷ 2"
   }
 ]

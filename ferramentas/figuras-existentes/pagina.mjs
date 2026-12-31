@@ -8,7 +8,7 @@ const DIF = { facil: 'fácil', media: 'média', dificil: 'difícil' };
 const respostas = (q) => {
   if (q.tipo === 'numerica') return `<p class="gab">Resposta: ${q.resposta}</p>`;
   if (q.tipo === 'verdadeiro_falso') return `<p class="gab">Resposta: ${q.correta ? 'verdadeiro' : 'falso'}</p>`;
-  return `<ul class="alts">${q.alternativas.map((a, i) => { const l = 'ABCD'[i], certa = l === q.correta; return `<li${certa ? ' class="certa"' : ''}>${l}) ${a}${certa ? ' (certa)' : ''}</li>`; }).join('')}</ul>`;
+  return `<ul class="alts">${q.alternativas.map((a, i) => { const l = 'ABCDE'[i], certa = l === q.correta; return `<li${certa ? ' class="certa"' : ''}>${l}) ${a}${certa ? ' (certa)' : ''}</li>`; }).join('')}</ul>`;
 };
 
 export function cartao(q, antes) {

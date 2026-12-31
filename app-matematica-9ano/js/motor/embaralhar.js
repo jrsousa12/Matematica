@@ -17,9 +17,12 @@ function sorteador(semente) {
   };
 }
 
+// Sorteio repetível a partir de um texto: a mesma semente dá sempre os mesmos números (contas do dia).
+export const sorteioDe = (texto) => sorteador(sementeDe(texto));
+
 export function embaralhar(lista, semente) {
   const r = [...lista];
-  const prox = sorteador(sementeDe(semente));
+  const prox = sorteioDe(semente);
   for (let i = r.length - 1; i > 0; i -= 1) {
     const j = Math.floor(prox() * (i + 1));
     [r[i], r[j]] = [r[j], r[i]];

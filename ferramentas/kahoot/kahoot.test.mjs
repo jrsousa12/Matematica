@@ -14,6 +14,12 @@ test('converte escolha e V/F; pula numérica, figura, imagem e texto longo', () 
   assert.deepEqual(r.puladas.map((p) => p.id), ['n', 'f', 'i', 'l', 'r']);
 });
 
+test('questão de 5 alternativas é pulada, com aviso', () => {
+  const r = converterQuestoes([mc('e', { alternativas: ['1', '2', '3', '4', '5'] })]);
+  assert.deepEqual(r.linhas, []);
+  assert.match(r.puladas[0].motivo, /5 alternativas/);
+});
+
 test('frações viram a/b no texto', () => {
   const r = converterQuestoes([mc('a', { alternativas: ['<span class="frac"><span>1</span><span>2</span></span>', '2', '3', '4'] })]);
   assert.equal(r.linhas[0].respostas[0], '1/2');

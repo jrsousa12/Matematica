@@ -1,9 +1,10 @@
-// Parte do pedido ao Gemini para os tipos novos de questão (Etapa 6). Só entra com --tipos-novos (gerar-pedido-ia.mjs).
+// Parte do pedido ao Gemini para os tipos novos de questão (Etapa 6). Entra com --tipos-novos ou --so-tipos-novos (gerar-pedido-ia.mjs).
 export const TIPOS_NOVOS_PEDIDO = ['lacuna', 'predicao', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado'];
 export const NOMES_NOVOS = {
   lacuna: 'lacuna', predicao: 'predição', analise_erro: 'análise do erro', ordenar: 'ordenar', ligar_pares: 'ligar pares', calculo_guiado: 'cálculo guiado',
 };
 export const FRACAO_DE_NOVOS = 0.3;   // cerca de 30% das questões pedidas são de tipos novos, repartidas entre os 6
+export const SO_NOVOS = 'so';          // --so-tipos-novos: o lote inteiro é de tipos novos (habilidade que já tem 50 das comuns)
 
 const ALTS = '"alternativas": ["texto A", "texto B", "texto C", "texto D"],\n    "correta": "C",\n    "explicacao_alternativas": { "A": "motivo", "B": "motivo", "D": "motivo" },';
 const COMUM = '"dificuldade": "media",\n    "contextualizada": false,';
@@ -58,15 +59,18 @@ export const MODELO_NOVOS = `[
   }
 ]`;
 
-export const REGRAS_NOVOS = `
-## Tipos novos (valem junto com as regras acima)
-
+const MODELOS_JUNTO = `
 Além dos três modelos acima, use também estes (todos com o mesmo "explicacao_acerto" e "explicacao_erro"):
 
 \`\`\`json
 ${MODELO_NOVOS}
 \`\`\`
+`;
 
+// so = true: os modelos já estão no começo do pedido, então aqui vão só as regras de cada tipo.
+export const regrasNovos = (so = false) => `
+## Tipos novos (valem junto com as regras acima)
+${so ? '' : MODELOS_JUNTO}
 - **lacuna:** igual à múltipla escolha, mas o enunciado tem "___" (três traços) no lugar do que falta.
 - **predicao:** igual à múltipla escolha; o enunciado pergunta o que vai acontecer se algo mudar (o aluno prevê antes de calcular).
 - **analise_erro:** "linhas" é a resolução de um colega, de 3 a 6 linhas, com **exatamente um** erro; "correta" é o número (inteiro, sem aspas)

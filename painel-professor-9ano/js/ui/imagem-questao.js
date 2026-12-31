@@ -12,3 +12,9 @@ export function htmlImagem(q) {
   return `<figure class="questao-imagem"><img src="${esc(url)}" alt="${d}" loading="lazy" decoding="async">
     <figcaption class="suave">Imagem: ${d}</figcaption></figure>`;
 }
+
+// O texto da questão já traz HTML próprio do conteúdo (frações em <span class="frac">); só a figura vira descrição.
+export function htmlFigura(q) {
+  if (q.imagem) return htmlImagem(q);
+  return q.figura?.descricao ? `<p class="questao-figura suave">Figura: ${esc(q.figura.descricao)}</p>` : '';
+}

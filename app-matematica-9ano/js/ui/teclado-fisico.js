@@ -1,9 +1,9 @@
-// Teclado do computador nas questões (parte V5d): A, B, C, D (ou 1 a 4) escolhem a alternativa; V e F no
+// Teclado do computador nas questões (parte V5d): A, B, C, D (ou 1 a 4; E ou 5 nas de olimpíada) escolhem a alternativa; V e F no
 // verdadeiro ou falso; na numérica, números, vírgula, sinal de menos e barra vão para o visor, Backspace apaga e
 // Enter confere. Depois da correção, o Enter aperta "Próxima questão" (o botão já recebe o foco em pratica.js).
 // O ouvinte fica no documento e se desliga sozinho quando a questão sai da tela.
 
-const LETRAS = { a: 'A', b: 'B', c: 'C', d: 'D', 1: 'A', 2: 'B', 3: 'C', 4: 'D' };
+const LETRAS = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E', 1: 'A', 2: 'B', 3: 'C', 4: 'D', 5: 'E' };
 const VF = { v: 'V', f: 'F' };
 const DIGITAVEIS = /^[0-9,/-]$/;
 

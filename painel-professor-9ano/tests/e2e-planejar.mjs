@@ -59,6 +59,8 @@ try {
   await page.click('#aplicar-data');
   await page.waitForFunction(() => [...document.querySelectorAll('#tabela-abertas input')].every((i) => i.value === '2026-02-16'));
   confere('código L- igual ao do app', (await page.textContent('#codigo-liberacao')) === codigoLiberacao(5), await page.textContent('#codigo-liberacao'));
+  confere('sem a nuvem, o cartão de publicar explica', /arquivo calendario.json/.test(await page.textContent('#publicar')));
+  await page.click('details.cartao summary');
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
   const calendario = JSON.parse(readFileSync(await dl.path(), 'utf8'));
   confere('calendario.json com o nome certo e 5 habilidades de 16/02', dl.suggestedFilename() === 'calendario.json' && calendario.habilidades.length === 5 && calendario.habilidades.every((h) => h.desde === '2026-02-16'));
@@ -79,6 +81,7 @@ try {
   }
   await page.click('[data-tirar="0"]');
   await page.waitForFunction(() => !document.querySelector('#lista-pausas').textContent.includes('Carnaval'));
+  await page.click('details.cartao summary'); // a página foi recarregada: o cartão do arquivo volta fechado
   const [dlp] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
   const comPausas = JSON.parse(readFileSync(await dlp.path(), 'utf8'));
   confere('calendario.json leva a pausa que ficou', JSON.stringify(comPausas.pausas) === JSON.stringify([{ nome: 'Recesso', de: '2026-07-13', ate: '2026-07-31' }]), JSON.stringify(comPausas.pausas));
@@ -143,7 +146,7 @@ try {
   confere('resultado: 2 de 3, melhor nota 9/10 e liberou o par', /2 de 3/.test(linhaAluno) && /9\/10 \(90%\)/.test(linhaAluno) && /Liberou o par/.test(linhaAluno), linhaAluno);
   confere('resultado: os outros 23 alunos aparecem como "Não fez"', (await page.$$eval('#resultado-desafio tbody tr', (l) => l.filter((r) => /Não fez/.test(r.textContent)).length)) === 23);
   confere('resumo da turma com 1 que liberou e nota da turma', /1 fizeram/.test(await page.textContent('#resultado-desafios')) && /1 liberaram o par/.test(await page.textContent('#resultado-desafios')) && /90%/.test(await page.textContent('#resultado-desafios')));
-  await page.goto('http://localhost:8082/#/');
+  await page.goto('http://localhost:8082/#/painel');
   await page.waitForSelector('.link-aluno');
   await page.click(`.link-aluno:has-text("${des.nome}")`);
   await page.waitForSelector('#modal-aluno[open]');

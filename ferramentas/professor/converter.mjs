@@ -2,6 +2,7 @@
 // converterTexto(texto) -> { itens: [{ habilidade, ...questão, _linha }], erros: ["linha 12: ..."] }. Função pura (testada em professor.test.mjs).
 // Frações escritas como 3/4 viram a fração desenhada; x^2 vira potência; -3/4 usa o sinal de menos tipográfico.
 import { MENOS, frac } from '../geradores/util.mjs';
+import { PROVAS, quantasAlternativas } from '../conteudo/regras-questao.mjs';
 
 const SEM_ACENTO = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').trim().toLowerCase();
 const TIPOS = {
@@ -12,7 +13,7 @@ const TIPOS = {
 const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 const DIFICULDADES = { facil: 'facil', media: 'media', dificil: 'dificil' };
 const FORMAS = { 'fracao irredutivel': 'fracao_irredutivel', fracao_irredutivel: 'fracao_irredutivel', fracao: 'fracao_irredutivel', decimal: 'decimal' };
-const ROTULOS = ['habilidade', 'fonte', 'tipo', 'dificuldade', 'contexto', 'contextualizada', 'enunciado', 'resposta', 'forma', 'gabarito', 'conta', 'acertou', 'errou', 'ordem'];
+const ROTULOS = ['habilidade', 'fonte', 'tipo', 'dificuldade', 'contexto', 'contextualizada', 'enunciado', 'resposta', 'forma', 'gabarito', 'conta', 'acertou', 'errou', 'ordem', 'prova'];
 const SIM = ['sim', 's', 'true'], NAO = ['nao', 'n', 'false', ''];
 
 // Texto do professor -> HTML do app.
@@ -29,7 +30,7 @@ function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, al
   for (const { n, t } of linhas) {
     if (!t.trim()) { atual = null; continue; }
     let m;
-    if ((m = t.match(/^([A-D])\)\s*(.*?)(\s*\*)?\s*$/))) { alts.push({ letra: m[1], texto: m[2], certa: !!m[3], n }); atual = null; continue; }
+    if ((m = t.match(/^([A-E])\)\s*(.*?)(\s*\*)?\s*$/))) { alts.push({ letra: m[1], texto: m[2], certa: !!m[3], n }); atual = null; continue; }
     if ((m = t.match(/^Linha\s+(\d+):\s*(.*)$/i))) { linhasErro.push({ num: Number(m[1]), texto: m[2], n }); atual = null; continue; }
     if ((m = t.match(/^Passo\s+(\d+):\s*(.*)$/i))) { passos.push({ num: Number(m[1]), partes: m[2].split('|').map((x) => x.trim()), n }); atual = null; continue; }
     if ((m = t.match(/^Resolu[cç][aã]o\s+(\d+):\s*(.*)$/i))) { resolucao.push({ num: Number(m[1]), partes: m[2].split(/\s\|(?:\s|$)/).map((x) => x.trim()) }); atual = null; continue; }
@@ -39,7 +40,7 @@ function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, al
       const nome = SEM_ACENTO(m[1]);
       campos.set(nome, { valor: m[2], n }); atual = campos.get(nome); continue;
     }
-    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte, Ordem, Linha N, Passo N, Par, Resolução N)`); atual = null; continue; }
+    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte, Prova, Ordem, Linha N, Passo N, Par, Resolução N)`); atual = null; continue; }
     if (atual) { if (atual.item) atual.item.motivo += ` ${t.trim()}`; else atual.valor += ` ${t.trim()}`; continue; }
     problemas.push(`linha ${n}: não entendi "${t.trim().slice(0, 40)}" (use um rótulo como Enunciado:, Tipo:, Resposta:, A), Erro A:)`);
   }
@@ -64,13 +65,16 @@ function montarQuestao(bloco, cabecalho) {
   const fonte = SEM_ACENTO(fonteTxt) === 'autoral' ? { tipo: 'autoral' } : { tipo: 'publica', referencia: fonteTxt };
   const q = { habilidade, tipo, dificuldade, contextualizada: SIM.includes(ctx), enunciado: paraHtml(v('enunciado')), fonte };
   if (v('conta')) q.conta = v('conta');
+  if (v('prova')) q.prova = SEM_ACENTO(v('prova'));      // OBMEP ou OLITEF: 5 alternativas
+  if (q.prova && !PROVAS.includes(q.prova)) p.push(`${onde('prova')}: "Prova:" precisa ser OBMEP ou OLITEF (veio "${v('prova')}")`);
   if (COMO_MULTIPLA.includes(tipo)) {
-    if (alts.length !== 4 || alts.map((a) => a.letra).join('') !== 'ABCD') p.push(`linha ${bloco.n}: são necessárias 4 alternativas A), B), C) e D) nessa ordem (achei ${alts.length})`);
+    const n = quantasAlternativas(q);
+    if (alts.map((a) => a.letra).join('') !== 'ABCDE'.slice(0, n)) p.push(`linha ${bloco.n}: são necessárias ${n} alternativas ${n === 5 ? 'A), B), C), D) e E)' : 'A), B), C) e D)'} nessa ordem (achei ${alts.length})`);
     const certas = alts.filter((a) => a.certa);
     if (certas.length !== 1) p.push(`linha ${bloco.n}: marque a alternativa certa com * no fim da linha (achei ${certas.length} marcadas)`);
     const motivos = {};
     for (const e of erros) {
-      if (!/^[A-D]$/.test(e.chave)) p.push(`linha ${e.n}: em múltipla escolha use "Erro A:", "Erro B:"... (veio "Erro ${e.chave}:")`);
+      if (!/^[A-E]$/.test(e.chave)) p.push(`linha ${e.n}: em múltipla escolha use "Erro A:", "Erro B:"... (veio "Erro ${e.chave}:")`);
       else motivos[e.chave] = paraHtml(e.motivo);
     }
     Object.assign(q, { alternativas: alts.map((a) => paraHtml(a.texto)), correta: certas[0]?.letra, explicacao_alternativas: motivos });

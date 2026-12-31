@@ -35,7 +35,7 @@ before(() => {
   for (const f of readdirSync(join(RAIZ, 'ferramentas/cobertura')).filter((n) => n.endsWith('.mjs') && !n.endsWith('.test.mjs'))) {
     cpSync(join(RAIZ, 'ferramentas/cobertura', f), join(mini, 'ferramentas/cobertura', f));
   }
-  escrever('ferramentas/verificar.mjs', "console.log(process.env.MINI_VERIFICAR ? 'FALHA  defeito plantado' : 'OK     tudo');\n");
+  escrever('ferramentas/verificar.mjs', "console.log(process.env.MINI_VERIFICAR ? 'FALHA  defeito plantado' : 'FALHA  cobertura: medição pela metade (não para a rodada)');\n");
   escrever('firebase/testes/regras.test.mjs', "import test from 'node:test';\ntest('regras', () => { if (process.env.MINI_REGRAS) throw new Error('x'); });\n");
   escrever('ferramentas/tests/ok.test.mjs', "import test from 'node:test';\ntest('ok', () => {});\n");
   escrever('app-matematica-9ano/js/soma.js', 'export const soma = (a, b) => a + b;\n');

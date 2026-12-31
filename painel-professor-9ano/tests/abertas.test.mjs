@@ -79,8 +79,13 @@ test('ida e volta com a nuvem: pendente só de quem tem o celular ligado', async
 test('celular novo: as correções vão para o código novo', async () => {
   await substituirSnapshot(aluno([envio()]), H1); await corrigir('parte');
   await db.nuvem_alunos.put({ numero: 1, ra: 'RA1', montar: true });
+  await db.notas.put({ ra: 'RA1', texto: 'senta na frente' });
   await terminarMontagem(1, 'RA9');
   assert.deepEqual([(await minhas()).length, (await minhas('RA9')).length], [0, 1]);
+  assert.deepEqual([await db.notas.get('RA1'), (await db.notas.get('RA9')).texto], [undefined, 'senta na frente'], 'a anotação vai junto');
+  await db.notas.put({ ra: 'RA10', texto: 'nova' });
+  await terminarMontagem(1, 'RA10');
+  assert.equal((await db.notas.get('RA10')).texto, 'senta na frente\nnova', 'com anotação nos dois, ficam as duas');
 });
 
 test('apagado só da nuvem: a correção já devolvida volta a ficar pendente, para quando ele ligar de novo', async () => {

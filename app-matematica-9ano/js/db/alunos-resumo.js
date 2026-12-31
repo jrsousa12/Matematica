@@ -3,6 +3,7 @@
 import { nomeDoBanco } from '../util/aluno-ativo.js';
 import { hoje } from '../util/datas.js';
 import { avaliarDiasPerdidos } from '../motor/streak.js';
+import { escolherCalendario } from '../motor/calendario-nuvem.js';
 import { normalizarLoja } from '../motor/loja.js';
 
 /* global Dexie */
@@ -26,9 +27,9 @@ export async function sequenciaDoAluno(n) {
     const ler = async (loja, chave) => banco.table(loja).get(chave);
     if (!(await ler('perfil', 'aluno'))) return null;
     const progresso = await ler('progresso', 'aluno');
-    const [freeze, loja, calendario] = await Promise.all(['freeze_automatico', 'loja', 'calendario']
+    const [freeze, loja, arquivo, nuvem] = await Promise.all(['freeze_automatico', 'loja', 'calendario', 'calendario_nuvem']
       .map(async (c) => (await ler('config', c))?.value));
-    const { progresso: p } = avaliarDiasPerdidos(progresso, hoje(), freeze !== false, normalizarLoja(loja).protecoes, calendario?.pausas);
+    const { progresso: p } = avaliarDiasPerdidos(progresso, hoje(), freeze !== false, normalizarLoja(loja).protecoes, escolherCalendario(arquivo, nuvem)?.pausas);
     return p.streak_atual || 0;
   } catch {
     return null;

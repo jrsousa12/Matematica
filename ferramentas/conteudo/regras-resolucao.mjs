@@ -22,7 +22,7 @@ export function contaCerta(conta) {
 
 // O número da resposta certa, quando ela é um número só (senão null: nada a conferir).
 function numeroDaResposta(q) {
-  const certa = q.tipo === 'numerica' ? q.resposta : Array.isArray(q.alternativas) ? q.alternativas['ABCD'.indexOf(q.correta)] : null;
+  const certa = q.tipo === 'numerica' ? q.resposta : Array.isArray(q.alternativas) ? q.alternativas['ABCDE'.indexOf(q.correta)] : null;
   const achados = simples(certa ?? '').match(/-?\(?\d[\d.,]*(?:\/\d+)?/g) ?? [];
   return achados.length === 1 ? achados[0].replace('(', '') : null;
 }

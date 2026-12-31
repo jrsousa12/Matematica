@@ -39,6 +39,24 @@ test('múltipla escolha: alternativas, letra e motivos', () => {
   tem({ ...me, alternativas: ['2', '2', '1', '11'] }, 'repetidas');
 });
 
+const cinco = { ...me, prova: 'obmep', alternativas: ['1', '2', '3', '4', '5'], correta: 'E', explicacao_alternativas: { A: 'a', B: 'b', C: 'c', D: 'd' } };
+
+test('questão de olimpíada: 5 alternativas, de A a E; sem "prova" continuam 4', () => {
+  assert.deepEqual(conferirQuestao(cinco, ctx), []);
+  tem({ ...cinco, alternativas: ['1', '2', '3', '4'] }, '5 alternativas');
+  tem({ ...cinco, prova: undefined }, '4 alternativas');
+  tem({ ...cinco, correta: 'F' }, 'A, B, C, D ou E');
+  tem({ ...cinco, explicacao_alternativas: { A: 'a', B: 'b', C: 'c' } }, 'alternativa D sem motivo');
+  tem({ ...cinco, prova: 'enem' }, '"prova" precisa ser obmep ou olitef');
+});
+
+test('letras equilibradas: as de 5 alternativas são contadas à parte', () => {
+  const dif = (i) => (i < 10 ? 'facil' : i < 16 ? 'media' : 'dificil');
+  const lote = (f) => Array.from({ length: 20 }, (_, i) => ({ ...cinco, id: `9N1.5_q${400 + i}`, dificuldade: dif(i), correta: f(i) }));
+  assert.deepEqual(conferirConjunto(lote((i) => 'ABCDE'[i % 5])), []);
+  assert.ok(conferirConjunto(lote((i) => 'ABCD'[i % 4])).some((a) => a.includes('letra E é a certa em 0 de 20')));
+});
+
 test('numérica: resposta legível, forma e erros previstos', () => {
   tem({ ...num, resposta: 'dois' }, 'consiga ler');
   tem({ ...num, resposta: '4/2', forma: 'fracao_irredutivel' }, 'forma pedida');

@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "obmep_q01",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma lanchonete monta sanduíches com 1 tipo de pão, 1 recheio e 1 molho. Há 3 pães, 4 recheios e 2 molhos. Quantos sanduíches diferentes dá para montar?",
+  "alternativas": [
+   "9",
+   "12",
+   "24",
+   "14",
+   "8"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou 3 + 4 + 2. Cada pão combina com todos os recheios e molhos, então multiplica.",
+   "B": "Combinou só pães e recheios e esqueceu os molhos.",
+   "D": "Fez 3 × 4 + 2. O molho também multiplica.",
+   "E": "Combinou só recheios e molhos e esqueceu os pães."
+  },
+  "explicacao_acerto": "Isso! Para cada pão há 4 recheios, e para cada par há 2 molhos.",
+  "explicacao_erro": "Quando as escolhas são feitas uma depois da outra, multiplique as quantidades.",
+  "resolucao": [
+   {
+    "texto": "Escolha o pão e depois o recheio.",
+    "conta": "3 × 4 = 12"
+   },
+   {
+    "texto": "Para cada um desses 12 pares, há 2 molhos.",
+    "conta": "12 × 2 = 24"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q02",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Usando só os algarismos 1, 2, 3, 4 e 5, sem repetir nenhum, quantos números pares de três algarismos podemos formar?",
+  "alternativas": [
+   "60",
+   "50",
+   "12",
+   "36",
+   "24"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Contou todos os números de três algarismos diferentes, também os ímpares.",
+   "B": "Permitiu repetir algarismos.",
+   "C": "Contou só os que terminam em um dos dois algarismos pares.",
+   "D": "Contou os ímpares: os que terminam em 1, 3 ou 5."
+  },
+  "explicacao_acerto": "Isso! Começar pela última casa, que tem a restrição, deixa a conta simples.",
+  "explicacao_erro": "Comece pela casa que tem restrição: a das unidades só aceita 2 ou 4.",
+  "resolucao": [
+   {
+    "texto": "Para ser par, a última casa só pode ser 2 ou 4: são 2 opções."
+   },
+   {
+    "texto": "Sobram 4 algarismos para a primeira casa e depois 3 para a do meio.",
+    "conta": "2 × 4 × 3 = 24"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q03",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Num torneio com 8 times, cada time joga uma única vez contra cada um dos outros. Quantos jogos há no torneio?",
+  "alternativas": [
+   "56",
+   "64",
+   "28",
+   "36",
+   "16"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Contou cada jogo duas vezes: A contra B e B contra A são o mesmo jogo.",
+   "B": "Fez 8 × 8, como se cada time também jogasse contra ele mesmo.",
+   "D": "Somou 1 + 2 + … + 8. O último time já não tem adversário novo.",
+   "E": "Fez 8 × 2. Cada time joga 7 vezes, e não 2."
+  },
+  "explicacao_acerto": "Isso! São 7 jogos por time, e cada jogo envolve dois times.",
+  "explicacao_erro": "Cada um dos 8 times joga 7 vezes, mas assim todo jogo é contado duas vezes.",
+  "resolucao": [
+   {
+    "texto": "Cada um dos 8 times enfrenta 7 adversários.",
+    "conta": "8 × 7 = 56"
+   },
+   {
+    "texto": "Cada jogo foi contado duas vezes, uma por time.",
+    "conta": "56 ÷ 2 = 28"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q04",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Na malha, uma formiga vai de A até B andando sobre as linhas, sempre para a direita ou para cima. Ela precisa passar pelo ponto C. Quantos caminhos diferentes ela pode fazer?",
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 6,
+    "linhas": 5,
+    "pontos": [
+     {
+      "x": 1,
+      "y": 1,
+      "rotulo": "A"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "rotulo": "C"
+     },
+     {
+      "x": 5,
+      "y": 4,
+      "rotulo": "B"
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "35",
+   "9",
+   "12",
+   "7",
+   "18"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Contou todos os caminhos de A até B, também os que não passam por C.",
+   "B": "Somou os caminhos: 3 + 6. Cada começo combina com todos os finais, então multiplica.",
+   "C": "Contou só 4 caminhos de C até B. São 6.",
+   "D": "Contou quantos passos há no caminho, e não quantos caminhos existem."
+  },
+  "explicacao_acerto": "Isso! São 3 caminhos até C e, para cada um, 6 caminhos até B.",
+  "explicacao_erro": "Separe em duas partes, de A até C e de C até B, e multiplique.",
+  "resolucao": [
+   {
+    "texto": "De A até C são 3 passos, e só um é para cima: ele pode ser o 1º, o 2º ou o 3º. São 3 caminhos."
+   },
+   {
+    "texto": "De C até B são 2 passos para a direita e 2 para cima. Listando as ordens, são 6 caminhos."
+   },
+   {
+    "texto": "Cada começo combina com cada final.",
+    "conta": "3 × 6 = 18"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q05",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A senha de um cadeado tem 2 letras seguidas de 1 algarismo. As letras são escolhidas entre A, B e C e podem se repetir; o algarismo vai de 0 a 9. Quantas senhas existem?",
+  "alternativas": [
+   "60",
+   "90",
+   "16",
+   "81",
+   "30"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Não deixou repetir as letras, mas o enunciado permite.",
+   "C": "Somou 3 + 3 + 10. As escolhas se combinam, então multiplica.",
+   "D": "Contou só 9 algarismos. De 0 a 9 são 10.",
+   "E": "Contou só uma letra."
+  },
+  "explicacao_acerto": "Isso! São 3 opções, 3 opções e 10 opções.",
+  "explicacao_erro": "Multiplique as opções de cada posição. De 0 a 9 há 10 algarismos.",
+  "resolucao": [
+   {
+    "texto": "Cada letra tem 3 opções, e elas podem se repetir.",
+    "conta": "3 × 3 = 9"
+   },
+   {
+    "texto": "O algarismo tem 10 opções, de 0 a 9.",
+    "conta": "9 × 10 = 90"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q06",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Ana, Bia, Caio, Davi e Eva vão formar uma fila. Ana e Bia querem ficar uma ao lado da outra. De quantas maneiras a fila pode ser formada?",
+  "alternativas": [
+   "48",
+   "120",
+   "24",
+   "60",
+   "96"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Contou todas as filas, também aquelas em que Ana e Bia ficam separadas.",
+   "C": "Esqueceu que Ana e Bia podem trocar de lugar entre si.",
+   "D": "Dividiu o total de filas por 2. Ana e Bia não ficam juntas em metade das filas.",
+   "E": "Dobrou duas vezes. A troca entre Ana e Bia conta uma vez só."
+  },
+  "explicacao_acerto": "Isso! Juntar as duas num bloco só transforma o problema em 4 lugares.",
+  "explicacao_erro": "Trate Ana e Bia como uma pessoa só e, no fim, conte a troca entre elas.",
+  "resolucao": [
+   {
+    "texto": "Junte Ana e Bia num bloco. Agora há 4 peças para pôr em fila.",
+    "conta": "4 × 3 × 2 × 1 = 24"
+   },
+   {
+    "texto": "Dentro do bloco, pode ser Ana e Bia ou Bia e Ana.",
+    "conta": "24 × 2 = 48"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q07",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma bandeira tem 3 faixas verticais, lado a lado. Cada faixa recebe uma de 4 cores, e faixas vizinhas não podem ter a mesma cor. De quantas maneiras ela pode ser pintada?",
+  "alternativas": [
+   "64",
+   "24",
+   "12",
+   "36",
+   "27"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Deixou faixas vizinhas com a mesma cor.",
+   "B": "Usou três cores diferentes. A 1ª e a 3ª faixa podem ser iguais, porque não são vizinhas.",
+   "C": "Contou só as duas primeiras faixas.",
+   "E": "Usou só 3 cores também na 1ª faixa, que pode ter qualquer uma das 4."
+  },
+  "explicacao_acerto": "Isso! A 3ª faixa só precisa ser diferente da 2ª.",
+  "explicacao_erro": "Cada faixa só precisa ser diferente da faixa ao lado.",
+  "resolucao": [
+   {
+    "texto": "A 1ª faixa pode ter 4 cores. A 2ª, qualquer uma menos a da 1ª.",
+    "conta": "4 × 3 = 12"
+   },
+   {
+    "texto": "A 3ª faixa só não pode repetir a 2ª: são 3 opções.",
+    "conta": "12 × 3 = 36"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q08",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A figura é um retângulo dividido em 6 quadradinhos. Contando os de todos os tamanhos, quantos retângulos há nela? Lembre: todo quadrado também é retângulo.",
+  "figura": {
+   "molde": "retangulo",
+   "dados": {
+    "base": 3,
+    "altura": 2,
+    "rotuloBase": " ",
+    "rotuloAltura": " ",
+    "malha": true
+   }
+  },
+  "alternativas": [
+   "18",
+   "6",
+   "8",
+   "12",
+   "17"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Contou só os quadradinhos.",
+   "C": "Contou só os quadrados: 6 pequenos e 2 maiores.",
+   "D": "Contou só os que têm um quadradinho de altura.",
+   "E": "Esqueceu o retângulo maior, a figura inteira."
+  },
+  "explicacao_acerto": "Isso! Cada retângulo é uma escolha de duas linhas deitadas e duas em pé.",
+  "explicacao_erro": "Organize a contagem pela altura: primeiro os de altura 1, depois os de altura 2.",
+  "resolucao": [
+   {
+    "texto": "Numa fileira há 3 retângulos de largura 1, 2 de largura 2 e 1 de largura 3.",
+    "conta": "3 + 2 + 1 = 6"
+   },
+   {
+    "texto": "São 2 fileiras com altura 1.",
+    "conta": "2 × 6 = 12"
+   },
+   {
+    "texto": "Com altura 2, há mais 6, um para cada largura.",
+    "conta": "12 + 6 = 18"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q09",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "As figuras seguem sempre o mesmo padrão: cada uma ganha uma fileira com uma bolinha a mais. Quantas bolinhas tem a 10ª figura?",
+  "figura": {
+   "molde": "sequencia",
+   "dados": {
+    "termos": [
+     1,
+     3,
+     6,
+     10
+    ],
+    "arranjo": "triangulo",
+    "proxima": true
+   }
+  },
+  "alternativas": [
+   "55",
+   "30",
+   "45",
+   "66",
+   "100"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Fez 10 × 3. O número de bolinhas acrescentadas muda a cada figura.",
+   "C": "Parou na 9ª figura.",
+   "D": "Passou para a 11ª figura.",
+   "E": "Fez 10 × 10, como se a figura fosse um quadrado."
+  },
+  "explicacao_acerto": "Isso! A 10ª figura tem fileiras de 1 até 10 bolinhas.",
+  "explicacao_erro": "A figura de número 10 tem 10 fileiras: 1, 2, 3 e assim por diante, até 10.",
+  "resolucao": [
+   {
+    "texto": "A 10ª figura tem fileiras com 1, 2, 3, até 10 bolinhas."
+   },
+   {
+    "texto": "Junte as pontas: 1 + 10, 2 + 9, 3 + 8. São 5 pares de 11.",
+    "conta": "5 × 11 = 55"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q10",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa corrida, Edu chegou em primeiro. Ana chegou antes de Beto. Caio chegou depois de Beto e antes de Duda. Só os cinco correram. Quem chegou em terceiro lugar?",
+  "alternativas": [
+   "Ana",
+   "Beto",
+   "Caio",
+   "Duda",
+   "Edu"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Ana chegou em segundo, logo depois de Edu.",
+   "C": "Caio chegou depois de Beto, em quarto.",
+   "D": "Duda chegou depois de Caio, em último.",
+   "E": "O enunciado diz que Edu chegou em primeiro."
+  },
+  "explicacao_acerto": "Isso! A ordem é Edu, Ana, Beto, Caio e Duda.",
+  "explicacao_erro": "Monte a fila aos poucos, colocando um nome por informação.",
+  "resolucao": [
+   {
+    "texto": "Edu é o primeiro. Ana vem antes de Beto, e Beto vem antes de Caio."
+   },
+   {
+    "texto": "Caio vem antes de Duda. A ordem é Edu, Ana, Beto, Caio, Duda, e o terceiro é Beto."
+   }
+  ]
+ },
+ {
+  "id": "obmep_q11",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Hoje é quarta-feira. Que dia da semana será daqui a 100 dias?",
+  "alternativas": [
+   "Quinta-feira",
+   "Quarta-feira",
+   "Sábado",
+   "Sexta-feira",
+   "Segunda-feira"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Avançou 1 dia. O resto de 100 por 7 é 2.",
+   "B": "Seria quarta se 100 fosse múltiplo de 7.",
+   "C": "Avançou 3 dias, talvez contando hoje como o primeiro.",
+   "E": "Voltou 2 dias em vez de avançar."
+  },
+  "explicacao_acerto": "Isso! A cada 7 dias o dia da semana se repete, e sobram 2.",
+  "explicacao_erro": "Os dias se repetem de 7 em 7: só o resto da divisão por 7 importa.",
+  "resolucao": [
+   {
+    "texto": "A semana se repete a cada 7 dias. Veja quantas semanas cabem em 100 dias.",
+    "conta": "7 × 14 + 2 = 100"
+   },
+   {
+    "texto": "Sobram 2 dias depois de 14 semanas. Dois dias depois de quarta-feira é sexta-feira."
+   }
+  ]
+ },
+ {
+  "id": "obmep_q12",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Só uma de três caixas tem um prêmio. Na caixa 1 está escrito: “O prêmio está aqui”. Na caixa 2: “O prêmio não está aqui”. Na caixa 3: “O prêmio não está na caixa 1”. Só uma das frases é verdadeira. Onde está o prêmio?",
+  "alternativas": [
+   "Na caixa 2",
+   "Na caixa 1",
+   "Na caixa 3",
+   "Na caixa 1 ou na 3, sem dar para decidir",
+   "Em nenhuma das três"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Assim as frases das caixas 1 e 2 seriam verdadeiras: duas, e não uma.",
+   "C": "Assim as frases das caixas 2 e 3 seriam verdadeiras: duas, e não uma.",
+   "D": "Nos dois casos haveria duas frases verdadeiras.",
+   "E": "O enunciado garante que uma das caixas tem o prêmio."
+  },
+  "explicacao_acerto": "Isso! Só com o prêmio na caixa 2 fica uma única frase verdadeira.",
+  "explicacao_erro": "Teste uma caixa de cada vez e conte quantas frases ficam verdadeiras.",
+  "resolucao": [
+   {
+    "texto": "Prêmio na caixa 1: as frases 1 e 2 são verdadeiras. Não serve."
+   },
+   {
+    "texto": "Prêmio na caixa 3: as frases 2 e 3 são verdadeiras. Não serve."
+   },
+   {
+    "texto": "Prêmio na caixa 2: só a frase 3 é verdadeira. É esta."
+   }
+  ]
+ },
+ {
+  "id": "obmep_q13",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A sequência 2, 5, 11, 23, 47, … segue sempre a mesma regra. Qual é o próximo número?",
+  "alternativas": [
+   "71",
+   "94",
+   "93",
+   "96",
+   "95"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Somou 24 de novo. O aumento dobra a cada passo.",
+   "B": "Dobrou o 47 e esqueceu de somar 1.",
+   "C": "Dobrou e tirou 1, em vez de somar.",
+   "D": "Dobrou e somou 2, em vez de 1."
+  },
+  "explicacao_acerto": "Isso! Cada número é o dobro do anterior mais 1.",
+  "explicacao_erro": "Compare cada número com o dobro do anterior.",
+  "resolucao": [
+   {
+    "texto": "Dobre o 2 e some 1: dá 5. Dobre o 5 e some 1: dá 11. A regra é essa."
+   },
+   {
+    "texto": "Aplique a regra ao 47.",
+    "conta": "2 × 47 + 1 = 95"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q14",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Com palitos iguais, montamos quadrados em fila. A figura mostra 3 quadrados, feitos com 10 palitos. Quantos palitos são necessários para uma fila de 20 quadrados?",
+  "figura": {
+   "molde": "retangulo",
+   "dados": {
+    "base": 3,
+    "altura": 1,
+    "rotuloBase": " ",
+    "rotuloAltura": " ",
+    "malha": true
+   }
+  },
+  "alternativas": [
+   "80",
+   "60",
+   "61",
+   "64",
+   "58"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Contou 4 palitos por quadrado, mas os vizinhos dividem um palito.",
+   "B": "Contou 3 palitos por quadrado e esqueceu o que fecha a fila.",
+   "D": "Contou um quadrado a mais.",
+   "E": "Contou um quadrado a menos."
+  },
+  "explicacao_acerto": "Isso! O primeiro quadrado usa 4 palitos, e cada novo usa só 3.",
+  "explicacao_erro": "Cada quadrado novo aproveita um lado do anterior: precisa de só 3 palitos.",
+  "resolucao": [
+   {
+    "texto": "O 1º quadrado usa 4 palitos. Cada um dos outros 19 usa só 3.",
+    "conta": "19 × 3 = 57"
+   },
+   {
+    "texto": "Some os 4 palitos do primeiro.",
+    "conta": "57 + 4 = 61"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q15",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual é o algarismo das unidades de 3<sup>2027</sup>?",
+  "alternativas": [
+   "1",
+   "3",
+   "9",
+   "7",
+   "5"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o final quando o expoente é múltiplo de 4, como 2028.",
+   "B": "É o final quando o expoente deixa resto 1 na divisão por 4.",
+   "C": "É o final quando o expoente deixa resto 2 na divisão por 4.",
+   "E": "Nenhuma potência de 3 termina em 5."
+  },
+  "explicacao_acerto": "Isso! Os finais se repetem de 4 em 4.",
+  "explicacao_erro": "Escreva as primeiras potências de 3 e observe o último algarismo.",
+  "resolucao": [
+   {
+    "texto": "As potências 3, 9, 27, 81, 243 terminam em 3, 9, 7, 1, 3. Os finais se repetem de 4 em 4."
+   },
+   {
+    "texto": "Veja a posição do expoente 2027 no ciclo.",
+    "conta": "4 × 506 + 3 = 2027"
+   },
+   {
+    "texto": "O resto é 3, então o final é o terceiro do ciclo: 7."
+   }
+  ]
+ },
+ {
+  "id": "obmep_q16",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um dos cinco amigos quebrou o vaso. Ana diz: “Foi Bia”. Bia diz: “Foi Davi”. Caio diz: “Não fui eu”. Davi diz: “Não fui eu”. Eva diz: “Foi Ana”. Só um deles falou a verdade. Quem quebrou o vaso?",
+  "alternativas": [
+   "Ana",
+   "Caio",
+   "Bia",
+   "Davi",
+   "Eva"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Assim Caio, Davi e Eva teriam falado a verdade.",
+   "C": "Assim Ana, Caio e Davi teriam falado a verdade.",
+   "D": "Assim Bia e Caio teriam falado a verdade.",
+   "E": "Assim Caio e Davi teriam falado a verdade."
+  },
+  "explicacao_acerto": "Isso! Com Caio culpado, só Davi fala a verdade.",
+  "explicacao_erro": "Suponha um culpado por vez e conte quantas frases ficam verdadeiras.",
+  "resolucao": [
+   {
+    "texto": "Se não foi Caio nem Davi, os dois falam a verdade. São duas verdades: não serve."
+   },
+   {
+    "texto": "Se foi Davi, Bia e Caio falam a verdade. Também não serve."
+   },
+   {
+    "texto": "Se foi Caio, só Davi fala a verdade. Foi Caio."
+   }
+  ]
+ },
+ {
+  "id": "obmep_q17",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual destes números é divisível por 3 e por 4 ao mesmo tempo?",
+  "alternativas": [
+   "114",
+   "124",
+   "134",
+   "132",
+   "142"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É divisível por 3, mas 14 não é múltiplo de 4.",
+   "B": "É divisível por 4, mas a soma dos algarismos é 7.",
+   "C": "Não é divisível por 3 nem por 4.",
+   "E": "Não é divisível por 3 nem por 4."
+  },
+  "explicacao_acerto": "Isso! A soma dos algarismos é 6, e 32 é múltiplo de 4.",
+  "explicacao_erro": "Por 3: some os algarismos. Por 4: olhe os dois últimos.",
+  "resolucao": [
+   {
+    "texto": "Por 4, os dois últimos algarismos formam um múltiplo de 4: servem 124 e 132."
+   },
+   {
+    "texto": "Por 3, a soma dos algarismos é múltipla de 3. No 132, serve.",
+    "conta": "1 + 3 + 2 = 6"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q18",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um número natural, dividido por 12, deixa resto 7. Que resto ele deixa na divisão por 4?",
+  "alternativas": [
+   "3",
+   "7",
+   "0",
+   "1",
+   "2"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "O resto da divisão por 4 precisa ser menor que 4.",
+   "C": "O 12 é múltiplo de 4, mas o 7 que sobra não é.",
+   "D": "Trocou o resto pelo quociente: 7 dividido por 4 dá 1.",
+   "E": "Conferiu mal: o número 7, por exemplo, deixa outro resto."
+  },
+  "explicacao_acerto": "Isso! A parte múltipla de 12 também é múltipla de 4: só o 7 importa.",
+  "explicacao_erro": "Teste com um exemplo: 19 dividido por 12 deixa resto 7.",
+  "resolucao": [
+   {
+    "texto": "O número é um múltiplo de 12 mais 7. Todo múltiplo de 12 é múltiplo de 4."
+   },
+   {
+    "texto": "Então basta dividir o 7 por 4. O resto é 3.",
+    "conta": "4 × 1 + 3 = 7"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q19",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Dois ônibus saem juntos do terminal às 6h. Um sai de novo a cada 18 minutos e o outro, a cada 24 minutos. A que horas eles saem juntos de novo pela primeira vez?",
+  "alternativas": [
+   "6h42",
+   "6h36",
+   "13h12",
+   "6h06",
+   "7h12"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Somou 18 + 24. É preciso um múltiplo comum dos dois.",
+   "B": "É múltiplo de 18, mas não de 24.",
+   "C": "Multiplicou 18 × 24. Dá certo, mas não é a primeira vez.",
+   "D": "Usou o maior divisor comum, e não o menor múltiplo comum."
+  },
+  "explicacao_acerto": "Isso! O menor múltiplo comum de 18 e 24 é 72 minutos.",
+  "explicacao_erro": "Procure o menor número que é múltiplo de 18 e de 24.",
+  "resolucao": [
+   {
+    "texto": "Múltiplos de 24: 24, 48, 72. O primeiro que também é múltiplo de 18 é 72.",
+    "conta": "18 × 4 = 72"
+   },
+   {
+    "texto": "São 72 minutos depois das 6h, ou seja, 1 hora e 12 minutos: 7h12.",
+    "conta": "60 + 12 = 72"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q20",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos divisores positivos tem o número 360?",
+  "alternativas": [
+   "6",
+   "24",
+   "9",
+   "12",
+   "23"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Multiplicou os expoentes 3, 2 e 1. É preciso somar 1 a cada expoente antes.",
+   "C": "Somou 4 + 3 + 2 em vez de multiplicar.",
+   "D": "Contou pares de divisores, como 1 e 360. Cada par tem dois.",
+   "E": "Esqueceu de contar o próprio 360."
+  },
+  "explicacao_acerto": "Isso! Cada divisor é uma escolha de expoentes para 2, 3 e 5.",
+  "explicacao_erro": "Fatore 360 e conte as escolhas para o expoente de cada primo.",
+  "resolucao": [
+   {
+    "texto": "Fatore o 360 em primos.",
+    "conta": "2<sup>3</sup> × 3<sup>2</sup> × 5 = 360"
+   },
+   {
+    "texto": "No divisor, o expoente do 2 vai de 0 a 3, o do 3 de 0 a 2 e o do 5 de 0 a 1."
+   },
+   {
+    "texto": "São 4, 3 e 2 opções.",
+    "conta": "4 × 3 × 2 = 24"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q21",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A soma de três números naturais consecutivos é 72. Qual é o maior deles?",
+  "alternativas": [
+   "24",
+   "23",
+   "26",
+   "36",
+   "25"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "É o número do meio.",
+   "B": "É o menor dos três.",
+   "C": "Somou 2 ao número do meio. Os três são seguidos.",
+   "D": "Dividiu 72 por 2, mas são três números."
+  },
+  "explicacao_acerto": "Isso! O do meio é a terça parte da soma.",
+  "explicacao_erro": "Em três números seguidos, o do meio é a soma dividida por 3.",
+  "resolucao": [
+   {
+    "texto": "O número do meio é a média dos três.",
+    "conta": "72 ÷ 3 = 24"
+   },
+   {
+    "texto": "O maior é o seguinte.",
+    "conta": "24 + 1 = 25"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q22",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "No número de quatro algarismos 47A2, a letra A representa um algarismo. O número é divisível por 9. Quanto vale A?",
+  "alternativas": [
+   "2",
+   "8",
+   "5",
+   "4",
+   "7"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "A soma seria 15: divisível por 3, mas não por 9.",
+   "B": "A soma seria 21: divisível por 3, mas não por 9.",
+   "D": "A soma seria 17, que não é múltiplo de 9.",
+   "E": "A soma seria 20, que não é múltiplo de 9."
+  },
+  "explicacao_acerto": "Isso! A soma dos algarismos fica 18, múltiplo de 9.",
+  "explicacao_erro": "Um número é divisível por 9 quando a soma dos algarismos é múltipla de 9.",
+  "resolucao": [
+   {
+    "texto": "Some os algarismos conhecidos.",
+    "conta": "4 + 7 + 2 = 13"
+   },
+   {
+    "texto": "O próximo múltiplo de 9 é 18. O seguinte, 27, pediria A = 14, que não é algarismo.",
+    "conta": "18 - 13 = 5"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q23",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma professora tem 84 lápis e 60 canetas. Ela quer montar o maior número possível de kits iguais, sem sobrar nada. Quantos kits ela monta?",
+  "alternativas": [
+   "6",
+   "4",
+   "24",
+   "12",
+   "420"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Divide os dois, mas não é o maior divisor comum.",
+   "B": "Divide os dois, mas não é o maior divisor comum.",
+   "C": "Não divide 84 nem 60 sem sobra.",
+   "E": "Calculou o menor múltiplo comum: daria mais kits que lápis."
+  },
+  "explicacao_acerto": "Isso! Cada kit fica com 7 lápis e 5 canetas.",
+  "explicacao_erro": "Procure o maior número que divide 84 e 60 sem sobra.",
+  "resolucao": [
+   {
+    "texto": "Divisores de 60, do maior para o menor: 60, 30, 20, 15, 12. O primeiro que divide 84 é 12."
+   },
+   {
+    "texto": "Cada kit tem 7 lápis e 5 canetas.",
+    "conta": "84 ÷ 12 = 7"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q24",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos algarismos tem o resultado de 2<sup>10</sup> × 5<sup>8</sup>?",
+  "alternativas": [
+   "9",
+   "8",
+   "10",
+   "11",
+   "18"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Contou só os zeros e esqueceu o 4 da frente.",
+   "C": "Contou um zero a mais: os pares de 2 e 5 são 8.",
+   "D": "Usou 10 zeros, mas só há 8 fatores 5 para formar pares.",
+   "E": "Somou os expoentes 10 e 8."
+  },
+  "explicacao_acerto": "Isso! O resultado é 400.000.000.",
+  "explicacao_erro": "Junte cada 2 com um 5: cada par vale 10.",
+  "resolucao": [
+   {
+    "texto": "Cada 2 com um 5 forma um 10. Há oito 5, então são 8 pares, e sobram dois 2.",
+    "conta": "2 × 2 = 4"
+   },
+   {
+    "texto": "O resultado é 4 seguido de 8 zeros: são 9 algarismos.",
+    "conta": "1 + 8 = 9"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q25",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Na malha, o lado de cada quadradinho mede 1 cm. Quanto mede o contorno (perímetro) da figura pintada?",
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 6,
+    "linhas": 6,
+    "figuras": [
+     {
+      "pontos": [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        1,
+        5
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "12 cm",
+   "14 cm",
+   "8 cm",
+   "16 cm",
+   "20 cm"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Contou os quadradinhos: isso é a área, em cm².",
+   "B": "Esqueceu um dos lados de 2 cm.",
+   "C": "Somou só o lado de baixo e o da esquerda.",
+   "E": "Contou também a linha de dentro, que não faz parte do contorno."
+  },
+  "explicacao_acerto": "Isso! Basta dar a volta na figura somando os lados.",
+  "explicacao_erro": "Percorra o contorno com o dedo e some cada lado.",
+  "resolucao": [
+   {
+    "texto": "Comece embaixo e dê a volta: os lados medem 4, 2, 2, 2, 2 e 4."
+   },
+   {
+    "texto": "Some todos. O contorno mede 16 cm.",
+    "conta": "4 + 2 + 2 + 2 + 2 + 4 = 16"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q26",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um quadrado de 48 cm de perímetro foi cortado em 3 retângulos iguais, como na figura. Qual é o perímetro de cada retângulo?",
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 6,
+    "linhas": 6,
+    "figuras": [
+     {
+      "pontos": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     },
+     {
+      "pontos": [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        2,
+        6
+       ]
+      ]
+     },
+     {
+      "pontos": [
+       [
+        4,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        4,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "16 cm",
+   "48 cm",
+   "28 cm",
+   "24 cm",
+   "32 cm"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividiu o perímetro por 3. Os cortes criam lados novos.",
+   "B": "Calculou a área: 12 × 4 = 48, em cm².",
+   "C": "Somou só três lados do retângulo.",
+   "D": "Somou só os dois lados maiores."
+  },
+  "explicacao_acerto": "Isso! Cada retângulo mede 12 cm por 4 cm.",
+  "explicacao_erro": "Descubra primeiro o lado do quadrado e depois as medidas de cada retângulo.",
+  "resolucao": [
+   {
+    "texto": "O lado do quadrado é a quarta parte do perímetro.",
+    "conta": "48 ÷ 4 = 12"
+   },
+   {
+    "texto": "Cada retângulo tem 12 cm de altura e um terço de 12 cm de largura.",
+    "conta": "12 ÷ 3 = 4"
+   },
+   {
+    "texto": "Some os quatro lados. O perímetro é 32 cm.",
+    "conta": "12 + 4 + 12 + 4 = 32"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q27",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "O quadrado maior tem 8 cm de lado. Ligando os pontos médios dos lados, formamos outro quadrado. Repetindo, formamos um terceiro, o menor da figura. Qual é a área dele?",
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 8,
+    "linhas": 8,
+    "figuras": [
+     {
+      "pontos": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        0,
+        8
+       ]
+      ]
+     },
+     {
+      "pontos": [
+       [
+        4,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     },
+     {
+      "pontos": [
+       [
+        2,
+        2
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        2,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "32 cm²",
+   "16 cm²",
+   "8 cm²",
+   "4 cm²",
+   "48 cm²"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "É a área do segundo quadrado.",
+   "C": "Dividiu por 2 uma vez a mais.",
+   "D": "Dividiu o lado por 2 a cada quadrado. É a área que cai pela metade.",
+   "E": "Subtraiu 16 de 64: é a área que fica de fora do menor."
+  },
+  "explicacao_acerto": "Isso! A cada passo a área cai pela metade.",
+  "explicacao_erro": "Dobre os quatro cantos do quadrado para dentro: eles cobrem o quadrado de dentro.",
+  "resolucao": [
+   {
+    "texto": "A área do quadrado maior é o lado vezes o lado.",
+    "conta": "8 × 8 = 64"
+   },
+   {
+    "texto": "Os quatro cantos, dobrados para dentro, cobrem o segundo quadrado. Então ele tem metade da área.",
+    "conta": "64 ÷ 2 = 32"
+   },
+   {
+    "texto": "Pelo mesmo motivo, o terceiro tem metade do segundo.",
+    "conta": "32 ÷ 2 = 16"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q28",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "A figura mostra um pentágono regular ABCDE e as diagonais que saem de A. Quanto mede o ângulo entre o lado AB e a diagonal AC?",
+  "figura": {
+   "molde": "poligono",
+   "dados": {
+    "lados": 5,
+    "nomes": true,
+    "diagonais": true
+   }
+  },
+  "alternativas": [
+   "108°",
+   "54°",
+   "36°",
+   "72°",
+   "45°"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "É o ângulo interno do pentágono, em B.",
+   "B": "É a metade do ângulo interno. As diagonais dividem o ângulo A em três partes.",
+   "D": "É o que sobra para os dois ângulos iguais juntos. Falta dividir por 2.",
+   "E": "Seria o ângulo da diagonal num quadrado."
+  },
+  "explicacao_acerto": "Isso! O triângulo ABC tem dois lados iguais, então dois ângulos iguais.",
+  "explicacao_erro": "Olhe o triângulo ABC: AB e BC são lados do pentágono, portanto iguais.",
+  "resolucao": [
+   {
+    "texto": "A soma dos ângulos internos do pentágono é 540°. Cada um mede a quinta parte.",
+    "conta": "540 ÷ 5 = 108"
+   },
+   {
+    "texto": "No triângulo ABC, o ângulo B mede 108°. Sobram 72° para os outros dois.",
+    "conta": "180 - 108 = 72"
+   },
+   {
+    "texto": "Como AB = BC, os dois são iguais: 36° cada um.",
+    "conta": "72 ÷ 2 = 36"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q29",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um terreno retangular tem 48 m de perímetro. O comprimento é o dobro da largura. Qual é a área do terreno?",
+  "figura": {
+   "molde": "retangulo",
+   "dados": {
+    "base": 2,
+    "altura": 1,
+    "rotuloBase": "2x",
+    "rotuloAltura": "x"
+   }
+  },
+  "alternativas": [
+   "512 m²",
+   "128 m²",
+   "64 m²",
+   "24 m²",
+   "256 m²"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Usou 48 como a soma de só dois lados. São quatro.",
+   "C": "Multiplicou a largura por ela mesma.",
+   "D": "Somou comprimento e largura: 16 + 8. A área é o produto.",
+   "E": "Multiplicou o comprimento por ele mesmo."
+  },
+  "explicacao_acerto": "Isso! O terreno mede 16 m por 8 m.",
+  "explicacao_erro": "No contorno cabem 6 larguras: duas em cada comprimento e uma em cada largura.",
+  "resolucao": [
+   {
+    "texto": "Cada comprimento vale 2 larguras. No contorno inteiro cabem 6 larguras.",
+    "conta": "48 ÷ 6 = 8"
+   },
+   {
+    "texto": "O comprimento é o dobro.",
+    "conta": "2 × 8 = 16"
+   },
+   {
+    "texto": "A área é comprimento vezes largura: 128 m².",
+    "conta": "16 × 8 = 128"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q30",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "No triângulo ABC, AB = AC e o ângulo A mede 40°. A bissetriz do ângulo B encontra o lado AC no ponto D. Quanto mede o ângulo BDC?",
+  "figura": {
+   "molde": "triangulo",
+   "dados": {
+    "lados": [
+     5,
+     3.42,
+     5
+    ],
+    "rotulosAngulos": [
+     "40°",
+     null,
+     null
+    ],
+    "cevianas": [
+     {
+      "tipo": "bissetriz",
+      "vertice": "B"
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "35°",
+   "70°",
+   "105°",
+   "75°",
+   "110°"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É a metade do ângulo B.",
+   "B": "É a medida dos ângulos B e C.",
+   "C": "É o ângulo BDA, do outro lado de D.",
+   "E": "Fez 180° − 70° e esqueceu a metade do ângulo B."
+  },
+  "explicacao_acerto": "Isso! No triângulo BDC, os ângulos são 35°, 70° e 75°.",
+  "explicacao_erro": "Ache os ângulos B e C e depois olhe só o triângulo BDC.",
+  "resolucao": [
+   {
+    "texto": "Como AB = AC, os ângulos B e C são iguais e dividem 140°.",
+    "conta": "(180 - 40) ÷ 2 = 70"
+   },
+   {
+    "texto": "A bissetriz divide o ângulo B ao meio.",
+    "conta": "70 ÷ 2 = 35"
+   },
+   {
+    "texto": "No triângulo BDC, falta o ângulo em D: 75°.",
+    "conta": "180 - 70 - 35 = 75"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q31",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Na malha, cada quadradinho tem 1 cm² de área. Qual é a área do triângulo pintado?",
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 7,
+    "linhas": 7,
+    "figuras": [
+     {
+      "pontos": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        2,
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "alternativas": [
+   "16 cm²",
+   "18 cm²",
+   "20 cm²",
+   "24 cm²",
+   "36 cm²"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Achou que era a metade do quadrado de 6 por 6.",
+   "C": "É a área que fica fora do triângulo, dentro do quadrado de 6 por 6.",
+   "D": "Descontou só os dois triângulos compridos e esqueceu o do canto.",
+   "E": "É a área do quadrado de 6 por 6 inteiro."
+  },
+  "explicacao_acerto": "Isso! Cercar a figura com um quadrado resolve sem precisar da altura.",
+  "explicacao_erro": "Desenhe o quadrado de 6 por 6 em volta e desconte o que sobra.",
+  "resolucao": [
+   {
+    "texto": "Cerque o triângulo com um quadrado de 6 por 6.",
+    "conta": "6 × 6 = 36"
+   },
+   {
+    "texto": "Fora dele há dois triângulos de lados 6 e 2 e um de lados 4 e 4.",
+    "conta": "6 + 6 + 8 = 20"
+   },
+   {
+    "texto": "Desconte o que ficou de fora: 16 cm².",
+    "conta": "36 - 20 = 16"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q32",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um cubo de madeira com 3 cm de aresta foi pintado por fora e depois cortado em 27 cubinhos de 1 cm. Quantos cubinhos têm exatamente duas faces pintadas?",
+  "figura": {
+   "molde": "solido",
+   "dados": {
+    "tipo": "cubo",
+    "rotulos": {
+     "aresta": "3 cm"
+    }
+   }
+  },
+  "alternativas": [
+   "8",
+   "6",
+   "12",
+   "24",
+   "1"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "São os dos cantos, que têm três faces pintadas.",
+   "B": "São os do centro de cada face, com uma só face pintada.",
+   "D": "Contou cada aresta duas vezes: ela pertence a duas faces.",
+   "E": "É o cubinho do centro, que não tem nenhuma face pintada."
+  },
+  "explicacao_acerto": "Isso! Há um deles no meio de cada uma das 12 arestas.",
+  "explicacao_erro": "Pense onde ficam: os que têm duas faces pintadas estão nas arestas, fora dos cantos.",
+  "resolucao": [
+   {
+    "texto": "Cubinhos com duas faces pintadas ficam nas arestas do cubo, mas não nos cantos."
+   },
+   {
+    "texto": "Cada aresta tem 3 cubinhos, e 2 são cantos.",
+    "conta": "3 - 2 = 1"
+   },
+   {
+    "texto": "O cubo tem 12 arestas.",
+    "conta": "12 × 1 = 12"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q33",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 1,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um tanque estava com 1/4 da capacidade. Depois de receber mais 15 litros, ficou pela metade. Quantos litros cabem no tanque cheio?",
+  "figura": {
+   "molde": "fracao_barra",
+   "dados": {
+    "partes": 4,
+    "pintadas": 1
+   }
+  },
+  "alternativas": [
+   "30 litros",
+   "45 litros",
+   "75 litros",
+   "60 litros",
+   "120 litros"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "É o que há no tanque pela metade.",
+   "B": "É quanto cabe em três quartos do tanque.",
+   "C": "Somou os 15 litros outra vez.",
+   "E": "Achou que 15 litros eram um oitavo do tanque."
+  },
+  "explicacao_acerto": "Isso! De um quarto até a metade há um quarto do tanque.",
+  "explicacao_erro": "De 1/4 até a metade falta 1/4: é isso que os 15 litros enchem.",
+  "resolucao": [
+   {
+    "texto": "A metade é o mesmo que 2/4. De 1/4 a 2/4 falta 1/4 do tanque.",
+    "conta": "2/4 - 1/4 = 1/4"
+   },
+   {
+    "texto": "Então 1/4 do tanque são 15 litros. O tanque cheio tem 60 litros.",
+    "conta": "4 × 15 = 60"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q34",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Três pedreiros levantam um muro em 8 dias. Trabalhando no mesmo ritmo, em quantos dias quatro pedreiros levantam um muro igual?",
+  "alternativas": [
+   "7 dias",
+   "6 dias",
+   "9 dias",
+   "24 dias",
+   "32 dias"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Tirou um dia porque entrou um pedreiro. A relação não é de soma.",
+   "C": "Aumentou os dias. Com mais gente, o tempo diminui.",
+   "D": "É o tempo de um pedreiro sozinho.",
+   "E": "Multiplicou 8 por 4. Com mais gente, o tempo diminui."
+  },
+  "explicacao_acerto": "Isso! O trabalho total é de 24 dias de um pedreiro.",
+  "explicacao_erro": "Calcule quanto tempo um só pedreiro levaria e depois divida.",
+  "resolucao": [
+   {
+    "texto": "Um pedreiro sozinho levaria o triplo do tempo.",
+    "conta": "3 × 8 = 24"
+   },
+   {
+    "texto": "Com quatro, o trabalho se divide por 4: 6 dias.",
+    "conta": "24 ÷ 4 = 6"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q35",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 1,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Para fazer refresco, misturam-se 2 partes de suco concentrado com 5 partes de água. Quanto concentrado há em 3,5 litros de refresco pronto?",
+  "alternativas": [
+   "1 litro",
+   "1,4 litro",
+   "0,7 litro",
+   "2,5 litros",
+   "1,75 litro"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Calculou 2/5 de 3,5. O refresco tem 7 partes no total, e não 5.",
+   "C": "É o tamanho de cada parte se fossem 5. São 7 partes.",
+   "D": "É a quantidade de água.",
+   "E": "Dividiu ao meio, mas as partes não são iguais."
+  },
+  "explicacao_acerto": "Isso! O refresco tem 7 partes de meio litro.",
+  "explicacao_erro": "O total é a soma das partes: 2 de concentrado mais 5 de água.",
+  "resolucao": [
+   {
+    "texto": "O refresco pronto tem 2 + 5 partes iguais.",
+    "conta": "2 + 5 = 7"
+   },
+   {
+    "texto": "Cada parte tem meio litro.",
+    "conta": "3,5 ÷ 7 = 0,5"
+   },
+   {
+    "texto": "São 2 partes de concentrado: 1 litro.",
+    "conta": "2 × 0,5 = 1"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q36",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 1,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Lia gastou 1/3 do dinheiro que tinha com um livro. Depois gastou 1/4 do que sobrou com um lanche. Ficou com R$ 60,00. Quanto ela tinha no começo?",
+  "alternativas": [
+   "R$ 144,00",
+   "R$ 80,00",
+   "R$ 120,00",
+   "R$ 90,00",
+   "R$ 240,00"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou 1/3 e 1/4 do total. O segundo gasto foi 1/4 do que sobrou.",
+   "B": "É o que ela tinha depois de comprar o livro.",
+   "D": "Descontou só o gasto com o livro e esqueceu o lanche.",
+   "E": "Dobrou uma vez a mais."
+  },
+  "explicacao_acerto": "Isso! Ela terminou com metade do que tinha.",
+  "explicacao_erro": "Volte de trás para a frente: primeiro desfaça o lanche, depois o livro.",
+  "resolucao": [
+   {
+    "texto": "Depois do lanche sobraram 3/4, que são R$ 60,00. Então 1/4 são R$ 20,00.",
+    "conta": "60 ÷ 3 = 20"
+   },
+   {
+    "texto": "Antes do lanche ela tinha 4 vezes isso.",
+    "conta": "4 × 20 = 80"
+   },
+   {
+    "texto": "Esses 80 são 2/3 do começo, e 1/3 são 40. No começo, R$ 120,00.",
+    "conta": "3 × 40 = 120"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q37",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 2,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa turma, 3/5 dos alunos são meninas. Os meninos são 12. Quantos alunos há na turma?",
+  "figura": {
+   "molde": "fracao_barra",
+   "dados": {
+    "partes": 5,
+    "pintadas": 3
+   }
+  },
+  "alternativas": [
+   "20",
+   "18",
+   "60",
+   "24",
+   "30"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Usou 12 como 3/5 da turma, mas 12 são os meninos.",
+   "B": "É o número de meninas.",
+   "C": "Multiplicou 12 por 5. Os 12 meninos são 2 partes, e não 1.",
+   "D": "Dobrou o 12, como se metade fosse menino."
+  },
+  "explicacao_acerto": "Isso! Os meninos são 2 das 5 partes.",
+  "explicacao_erro": "Se 3 das 5 partes são meninas, as outras 2 são os meninos.",
+  "resolucao": [
+   {
+    "texto": "Os meninos são as outras 2 partes das 5. Cada parte tem 6 alunos.",
+    "conta": "12 ÷ 2 = 6"
+   },
+   {
+    "texto": "A turma tem as 5 partes.",
+    "conta": "5 × 6 = 30"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q38",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Uma torneira enche um tanque em 6 horas. Outra enche o mesmo tanque em 3 horas. Com as duas abertas ao mesmo tempo, em quanto tempo o tanque enche?",
+  "alternativas": [
+   "9 horas",
+   "2 horas",
+   "4,5 horas",
+   "3 horas",
+   "1,5 hora"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Somou os tempos. Com duas torneiras, enche mais rápido.",
+   "C": "Fez a média. Isso é mais do que a segunda leva sozinha.",
+   "D": "É o tempo da segunda torneira sozinha. A primeira também ajuda.",
+   "E": "Dividiu 3 por 2, como se as duas fossem iguais à mais rápida."
+  },
+  "explicacao_acerto": "Isso! Em 1 hora, juntas, elas enchem metade do tanque.",
+  "explicacao_erro": "Pense em quanto do tanque cada torneira enche em 1 hora.",
+  "resolucao": [
+   {
+    "texto": "Em 1 hora, uma enche 1/6 do tanque e a outra, 1/3.",
+    "conta": "1/6 + 1/3 = 1/2"
+   },
+   {
+    "texto": "Se em 1 hora enchem metade, o tanque todo leva 2 horas.",
+    "conta": "2 × 1/2 = 1"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q39",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 2,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "A balança está em equilíbrio. As caixas marcadas com x têm todas o mesmo peso, e os números são pesos em quilogramas. Quanto pesa cada caixa?",
+  "figura": {
+   "molde": "balanca",
+   "dados": {
+    "esquerda": [
+     "x",
+     "x",
+     "x",
+     2
+    ],
+    "direita": [
+     "x",
+     10
+    ],
+    "valorX": 4
+   }
+  },
+  "alternativas": [
+   "8 kg",
+   "6 kg",
+   "2 kg",
+   "3 kg",
+   "4 kg"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "É o peso de duas caixas. Falta dividir por 2.",
+   "B": "Somou 10 + 2 em vez de tirar 2 dos dois pratos.",
+   "C": "Dividiu 8 pelas quatro caixas dos dois pratos.",
+   "D": "Somou 10 + 2 e dividiu pelas quatro caixas."
+  },
+  "explicacao_acerto": "Isso! Tirar o mesmo dos dois pratos mantém o equilíbrio.",
+  "explicacao_erro": "Tire o mesmo dos dois pratos até sobrar só caixa de um lado e só peso do outro.",
+  "resolucao": [
+   {
+    "texto": "Tire uma caixa de cada prato. À esquerda ficam 2 caixas e 2 kg; à direita, 10 kg."
+   },
+   {
+    "texto": "Tire 2 kg de cada prato.",
+    "conta": "10 - 2 = 8"
+   },
+   {
+    "texto": "Duas caixas pesam 8 kg. Cada uma pesa 4 kg.",
+    "conta": "8 ÷ 2 = 4"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q40",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 2,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Duas velas têm a mesma altura. Uma queima por completo em 4 horas e a outra, em 6 horas, sempre no mesmo ritmo. Acesas juntas, depois de quantas horas uma terá o dobro da altura da outra?",
+  "alternativas": [
+   "2 horas",
+   "1 hora",
+   "3 horas",
+   "5 horas",
+   "2,4 horas"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Restariam 1/2 e 2/3 das velas: uma não é o dobro da outra.",
+   "B": "Restariam 3/4 e 5/6 das velas: uma não é o dobro da outra.",
+   "D": "Fez a média de 4 e 6. Nessa hora, uma das velas já acabou.",
+   "E": "Juntou os ritmos, como em problemas de torneira."
+  },
+  "explicacao_acerto": "Isso! Restam 1/4 de uma e 1/2 da outra.",
+  "explicacao_erro": "Faça uma tabela com a fração que resta de cada vela a cada hora.",
+  "resolucao": [
+   {
+    "texto": "Depois de 3 horas, a vela de 4 horas queimou 3/4.",
+    "conta": "1 - 3/4 = 1/4"
+   },
+   {
+    "texto": "A vela de 6 horas queimou 3/6, a metade.",
+    "conta": "1 - 3/6 = 1/2"
+   },
+   {
+    "texto": "Metade é o dobro de um quarto. Isso acontece depois de 3 horas.",
+    "conta": "2 × 1/4 = 1/2"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q41",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Para montar um lanche, Clara escolhe 1 fruta (maçã, banana ou pera) e 1 bebida (suco, leite, água ou vitamina). De quantas maneiras diferentes ela pode montar o lanche?",
+  "alternativas": [
+   "7",
+   "12",
+   "10",
+   "9",
+   "14"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Somou 3 + 4. Cada fruta combina com todas as bebidas, então multiplica.",
+   "C": "Contou 2 opções a menos na multiplicação.",
+   "D": "Fez 3 × 3, esquecendo a quarta opção de bebida.",
+   "E": "Contou 2 combinações a mais do que o produto 3 × 4."
+  },
+  "explicacao_acerto": "Isso! Cada uma das 3 frutas pode ser combinada com as 4 bebidas.",
+  "explicacao_erro": "Quando fazemos duas escolhas seguidas, multiplicamos as quantidades: 3 × 4.",
+  "resolucao": [
+   {
+    "texto": "Há 3 opções de fruta e 4 opções de bebida."
+   },
+   {
+    "texto": "Multiplique as possibilidades.",
+    "conta": "3 × 4 = 12"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q42",
+  "prova": "obmep",
+  "tema": "contagem",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos números naturais de três algarismos distintos podem ser formados usando apenas os algarismos 0, 2, 4, 5 e 7?",
+  "alternativas": [
+   "125",
+   "60",
+   "36",
+   "48",
+   "50"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Permitiu repetir algarismos e ainda colocou o 0 na centena.",
+   "B": "Esqueceu que o algarismo 0 não pode ocupar a casa das centenas.",
+   "C": "Deixou o 0 de fora também nas dezenas: 4 × 3 × 3.",
+   "E": "Contou 2 números a mais do que o total correto."
+  },
+  "explicacao_acerto": "Isso! Na centena não pode ir o 0, mas ele volta a valer na dezena.",
+  "explicacao_erro": "A centena tem só 4 opções (sem o 0). Depois, a dezena também tem 4 (o 0 entra).",
+  "resolucao": [
+   {
+    "texto": "A centena não pode ser 0: restam 4 opções (2, 4, 5 ou 7)."
+   },
+   {
+    "texto": "Na dezena, o 0 pode entrar e 1 algarismo já foi usado: restam 4 opções."
+   },
+   {
+    "texto": "Na unidade restam 3 opções. Multiplique tudo.",
+    "conta": "4 × 4 × 3 = 48"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q43",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um relógio está marcando exatamente 15 horas. Que horas ele marcará daqui a 50 horas?",
+  "alternativas": [
+   "17 horas",
+   "15 horas",
+   "19 horas",
+   "13 horas",
+   "16 horas"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "Seriam 15 horas apenas se 50 fosse múltiplo de 24.",
+   "C": "Avançou 4 horas em vez de 2 (o resto de 50 por 24 é 2).",
+   "D": "Voltou 2 horas em vez de avançar.",
+   "E": "Avançou apenas 1 hora depois de dois dias inteiros."
+  },
+  "explicacao_acerto": "Isso! Dois dias completos somam 48 horas, então sobram só 2 horas.",
+  "explicacao_erro": "O relógio repete a cada 24 horas: veja quanto sobra na divisão de 50 por 24.",
+  "resolucao": [
+   {
+    "texto": "A cada 24 horas o relógio volta ao mesmo horário.",
+    "conta": "2 × 24 = 48"
+   },
+   {
+    "texto": "Sobram 2 horas além dos dois dias inteiros.",
+    "conta": "50 - 48 = 2"
+   },
+   {
+    "texto": "Duas horas depois das 15h são 17 horas.",
+    "conta": "15 + 2 = 17"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q44",
+  "prova": "obmep",
+  "tema": "logica",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Em uma gaveta escura há 6 meias brancas, 6 meias pretas e 6 meias azuis, todas soltas. Qual é o número mínimo de meias que Bia deve retirar, sem olhar, para ter certeza de formar pelo menos um par da mesma cor?",
+  "alternativas": [
+   "2",
+   "3",
+   "7",
+   "4",
+   "13"
+  ],
+  "correta": "D",
+  "explicacao_alternativas": {
+   "A": "Com 2 meias, podem sair uma de cada cor.",
+   "B": "Com 3 meias, pode sair exatamente uma branca, uma preta e uma azul.",
+   "C": "7 garante muitas repetições, mas não é o mínimo necessário.",
+   "E": "Com 13 já saem as três cores com certeza, mas basta um par da mesma cor."
+  },
+  "explicacao_acerto": "Isso! No pior caso saem 3 cores diferentes; a 4ª meia obrigatoriamente repete uma delas.",
+  "explicacao_erro": "Pense no pior caso: primeiro saem uma meia de cada cor. Só depois uma cor se repete.",
+  "resolucao": [
+   {
+    "texto": "No pior caso, as 3 primeiras meias têm cores diferentes: 1 branca, 1 preta e 1 azul."
+   },
+   {
+    "texto": "A 4ª meia tem que ser de uma dessas 3 cores, formando um par.",
+    "conta": "3 + 1 = 4"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q45",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Quantos números inteiros positivos de 1 até 100 são divisíveis por 4 ou por 6, mas não por ambos ao mesmo tempo?",
+  "alternativas": [
+   "41",
+   "33",
+   "25",
+   "17",
+   "26"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "Somou 25 + 16 sem tirar os múltiplos de 12.",
+   "B": "Tirou os 8 múltiplos de 12 apenas uma vez.",
+   "D": "Tirou 8 a mais do que o necessário.",
+   "E": "Errou a contagem dos múltiplos de 6 até 100 (são 16, não 17)."
+  },
+  "explicacao_acerto": "Isso! Há 25 múltiplos de 4, 16 de 6 e 8 de 12 (ambos). Excluindo os 8 de cada grupo, ficam 25.",
+  "explicacao_erro": "Retire os múltiplos de 12 (8 números) tanto da lista do 4 quanto da lista do 6.",
+  "resolucao": [
+   {
+    "texto": "Até 100, há 25 múltiplos de 4 e 16 múltiplos de 6.",
+    "conta": "25 + 16 = 41"
+   },
+   {
+    "texto": "O mmc(4, 6) é 12; há 8 múltiplos de 12 até 100.",
+    "conta": "8 × 12 = 96"
+   },
+   {
+    "texto": "Tire esses 8 dos dois grupos.",
+    "conta": "41 - 16 = 25"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q46",
+  "prova": "obmep",
+  "tema": "numeros",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Qual é o menor número natural maior que 10 que deixa resto 2 tanto quando dividido por 3 quanto quando dividido por 5?",
+  "alternativas": [
+   "15",
+   "16",
+   "17",
+   "20",
+   "22"
+  ],
+  "correta": "C",
+  "explicacao_alternativas": {
+   "A": "15 é divisível por 3 e por 5 (resto 0).",
+   "B": "16 deixa resto 1 na divisão por 3 e por 5.",
+   "D": "20 deixa resto 0 na divisão por 5.",
+   "E": "22 deixa resto 1 na divisão por 3."
+  },
+  "explicacao_acerto": "Isso! 15 é múltiplo comum de 3 e 5, então 15 + 2 = 17 deixa resto 2 nos dois casos.",
+  "explicacao_erro": "Encontre o primeiro múltiplo comum de 3 e 5 maior que 10 e some 2.",
+  "resolucao": [
+   {
+    "texto": "O menor múltiplo comum positivo de 3 e 5 é 15.",
+    "conta": "3 × 5 = 15"
+   },
+   {
+    "texto": "Para deixar resto 2 nas duas divisões, some 2.",
+    "conta": "15 + 2 = 17"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q47",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Dois quadrados iguais de lado 5 cm são colados lado a lado, sem sobreposição, formando um retângulo. Qual é o perímetro desse retângulo?",
+  "alternativas": [
+   "40 cm",
+   "35 cm",
+   "25 cm",
+   "20 cm",
+   "30 cm"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Somou os perímetros dos dois quadrados sem descontar o lado colado por dentro.",
+   "B": "Descontou apenas um lado de 5 cm em vez de dois.",
+   "C": "Descontou três lados de 5 cm em vez de dois.",
+   "D": "É o perímetro de apenas um dos quadrados."
+  },
+  "explicacao_acerto": "Isso! O retângulo formado mede 10 cm por 5 cm, então seu contorno soma 30 cm.",
+  "explicacao_erro": "Os dois lados colados ficam por dentro e não entram no contorno.",
+  "resolucao": [
+   {
+    "texto": "O retângulo tem base igual a dois lados do quadrado.",
+    "conta": "5 + 5 = 10"
+   },
+   {
+    "texto": "A altura continua 5 cm. Some os quatro lados.",
+    "conta": "10 + 5 + 10 + 5 = 30"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q48",
+  "prova": "obmep",
+  "tema": "geometria",
+  "caderno": 3,
+  "dificuldade": "dificil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Um quadrado tem 144 cm² de área. Outro quadrado tem lado igual à metade do lado do primeiro. Qual é a área do quadrado menor?",
+  "alternativas": [
+   "72 cm²",
+   "48 cm²",
+   "24 cm²",
+   "18 cm²",
+   "36 cm²"
+  ],
+  "correta": "E",
+  "explicacao_alternativas": {
+   "A": "Dividiu a área por 2. Quando o lado cai pela metade, a área cai para a quarta parte.",
+   "B": "Dividiu a área por 3 em vez de por 4.",
+   "C": "Calculou o perímetro do quadrado menor (4 × 6), não a área.",
+   "D": "Dividiu a área por 8."
+  },
+  "explicacao_acerto": "Isso! O lado do maior é 12 cm, o do menor é 6 cm e a área do menor é 36 cm².",
+  "explicacao_erro": "Ache primeiro o lado do quadrado maior e depois divida esse lado por 2.",
+  "resolucao": [
+   {
+    "texto": "O lado do quadrado maior é a raiz quadrada de 144: 12 cm.",
+    "conta": "12 × 12 = 144"
+   },
+   {
+    "texto": "O lado do menor é metade.",
+    "conta": "12 ÷ 2 = 6"
+   },
+   {
+    "texto": "A área do menor é 36 cm².",
+    "conta": "6 × 6 = 36"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q49",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 3,
+  "dificuldade": "facil",
+  "tipo": "multipla_escolha",
+  "enunciado": "Numa caixa havia 40 balas. Davi comeu 1/4 delas e deu 1/5 do total inicial para sua irmã. Quantas balas sobraram na caixa?",
+  "alternativas": [
+   "22",
+   "18",
+   "24",
+   "20",
+   "16"
+  ],
+  "correta": "A",
+  "explicacao_alternativas": {
+   "B": "É a quantidade de balas retiradas (10 + 8), não a que sobrou.",
+   "C": "Calculou apenas 40 − 16.",
+   "D": "Tirou apenas metade do total.",
+   "E": "Descontou uma parte a mais do que o pedido."
+  },
+  "explicacao_acerto": "Isso! Saíram 10 + 8 = 18 balas e sobraram 22.",
+  "explicacao_erro": "Calcule 1/4 de 40 e 1/5 de 40, some e subtraia do total.",
+  "resolucao": [
+   {
+    "texto": "Davi comeu 1/4 de 40 balas.",
+    "conta": "40 ÷ 4 = 10"
+   },
+   {
+    "texto": "A irmã recebeu 1/5 de 40 balas.",
+    "conta": "40 ÷ 5 = 8"
+   },
+   {
+    "texto": "Subtraia do total inicial.",
+    "conta": "40 - 10 - 8 = 22"
+   }
+  ]
+ },
+ {
+  "id": "obmep_q50",
+  "prova": "obmep",
+  "tema": "fracoes",
+  "caderno": 3,
+  "dificuldade": "media",
+  "tipo": "multipla_escolha",
+  "enunciado": "Se 3 máquinas iguais produzem 90 peças em 2 horas, quantas peças 5 dessas mesmas máquinas produzem em 4 horas?",
+  "alternativas": [
+   "150",
+   "300",
+   "180",
+   "250",
+   "240"
+  ],
+  "correta": "B",
+  "explicacao_alternativas": {
+   "A": "Considerou só 2 horas de trabalho em vez de 4.",
+   "C": "Dobrou o tempo, mas manteve apenas 3 máquinas.",
+   "D": "Usou uma produção de 12,5 peças por hora por máquina em vez de 15.",
+   "E": "Errou a multiplicação de 5 × 4 × 15."
+  },
+  "explicacao_acerto": "Isso! Cada máquina faz 15 peças por hora; 5 máquinas em 4 horas fazem 300 peças.",
+  "explicacao_erro": "Descubra primeiro quantas peças 1 máquina faz em 1 hora.",
+  "resolucao": [
+   {
+    "texto": "Em 2 horas, 1 máquina faz um terço de 90 peças.",
+    "conta": "90 ÷ 3 = 30"
+   },
+   {
+    "texto": "Em 1 hora, 1 máquina faz 15 peças.",
+    "conta": "30 ÷ 2 = 15"
+   },
+   {
+    "texto": "Cinco máquinas em 4 horas fazem 300 peças.",
+    "conta": "5 × 4 × 15 = 300"
+   }
+  ]
+ }
+]

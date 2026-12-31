@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v3.3.29';
+const VERSAO = 'mat9-v3.12.1';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -40,7 +40,7 @@ const ARQUIVOS = [
   'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/mascote-fala.js', 'js/ui/trilha.js', 'js/ui/nomes-curtos.js', 'js/ui/topo-voltar.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'css/curiosidade.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/ui/ferias.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/jogo-partida.css', 'css/extras.css', 'css/questao-tipos.css', 'css/passos.css', 'css/abertas.css', 'js/motor/abertas.js', 'js/db/abertas-repo.js', 'js/nuvem/correcoes.js', 'js/ui/explicar.js', 'js/motor/passos.js', 'js/ui/passos.js', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/jogo-partida.css', 'css/extras.css', 'css/questao-tipos.css', 'css/passos.css', 'css/abertas.css', 'js/motor/abertas.js', 'js/db/abertas-repo.js', 'js/nuvem/correcoes.js', 'js/nuvem/calendario.js', 'js/motor/calendario-nuvem.js', 'js/motor/olimpiadas-envio.js', 'js/ui/explicar.js', 'js/motor/passos.js', 'js/ui/passos.js', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -106,6 +106,9 @@ const ARQUIVOS = [
   'js/motor/gamification.js',
   'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js', 'js/motor/sessao-extra.js', 'js/motor/recomposicao.js',
   'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/acabamentos.js', 'js/db/acabamentos-repo.js', 'js/ui/acabamento-escolha.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
+  'js/db/contas-repo.js', 'js/ui/contas.js', 'js/ui/contas-fazer.js', 'js/ui/contas-fim.js', 'js/ui/contas-desenho.js', 'css/contas.css',
+  'js/motor/contas.js', 'js/motor/contas-treino.js', 'js/motor/contas-juntar.js', 'js/motor/contas-numeros.js', 'js/motor/contas-colunas.js', 'js/motor/contas-inteiros.js', 'js/motor/contas-decimais.js', 'js/motor/contas-fracoes.js', 'js/motor/contas-sinais.js',
+  'js/motor/olimpiadas.js', 'js/db/olimpiadas-repo.js', 'js/ui/olimpiadas.js', 'js/ui/olimpiada-treino.js', 'js/ui/olimpiada-simulado.js', 'css/olimpiadas.css', 'js/data/2027/olimpiadas.json', 'css/aviso-erro.css', 'js/motor/avisos.js', 'js/db/avisos-repo.js', 'js/ui/aviso-erro.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
   'js/motor/resposta-numerica.js',

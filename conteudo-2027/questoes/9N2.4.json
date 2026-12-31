@@ -1949,5 +1949,34 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N2.4_q125",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "enunciado": "Quantos números inteiros positivos de 1 até 120 são múltiplos de 3 ou de 5, mas não de ambos ao mesmo tempo?",
+    "alternativas": [
+      "56",
+      "48",
+      "64",
+      "40"
+    ],
+    "correta": "B",
+    "conta": "40 + 24 - 2 × 8",
+    "explicacao_acerto": "Correto! Há 40 múltiplos de 3, 24 múltiplos de 5 e 8 múltiplos de 15 (ambos). Excluindo os 8 dos dois grupos: (40 − 8) + (24 − 8) = 32 + 16 = 48.",
+    "explicacao_erro": "A resposta certa é 48. Os múltiplos de 15 (que são 8) devem ser retirados tanto dos múltiplos de 3 (40) quanto dos de 5 (24).",
+    "explicacao_alternativas": {
+      "A": "56 inclui os 8 múltiplos de 15 uma vez. A pergunta pede apenas os que são múltiplos de um só.",
+      "C": "64 apenas soma 40 + 24, sem descontar os múltiplos de 15.",
+      "D": "40 corresponde apenas ao total de múltiplos de 3."
+    }
   }
 ]

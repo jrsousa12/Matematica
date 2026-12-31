@@ -1835,5 +1835,39 @@
         ]
       }
     }
+  },
+  {
+    "id": "9M2.3_q086",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "Estilo OBMEP (questão autoral, 9º ano)"
+    },
+    "imagem": {
+      "arquivo": "9M2.3_q086.svg",
+      "descricao": "Quadrado de lado 20 cm com dois semicírculos brancos em lados opostos e região central azul.",
+      "fonte": "gemini"
+    },
+    "enunciado": "Na figura, um quadrado de lado 20 cm tem dois semicírculos brancos apoiados em lados opostos. Usando π = 3,14, qual é a área da região pintada?",
+    "alternativas": [
+      "96 cm²",
+      "86 cm²",
+      "243 cm²",
+      "314 cm²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Os dois semicírculos formam 1 círculo de raio 10 cm, com área 3,14 × 100 = 314 cm². Subtraindo do quadrado (400 cm²), sobram 86 cm².",
+    "explicacao_erro": "A resposta certa é 86 cm². Calcule a área do quadrado (400 cm²) e subtraia a área do círculo completo de raio 10 cm (314 cm²).",
+    "explicacao_alternativas": {
+      "A": "Errou a subtração: 400 − 314 é 86, não 96.",
+      "C": "Tirou só um dos semicírculos: 400 − 157 = 243. São dois.",
+      "D": "314 cm² é a área da parte branca (os dois semicírculos), não da parte pintada."
+    },
+    "conta": "20 × 20 - 3,14 × 10 × 10"
   }
 ]

@@ -9,6 +9,7 @@ import { obterPerfil } from '../db/progress-repo.js';
 import { prepararEnvio } from '../db/juntar-repo.js';
 import { aplicar, baixar, raizDe, receber } from './receber.js';
 import { buscarCorrecoes } from './correcoes.js';
+import { buscarCalendario } from './calendario.js';
 import { gravarTudo, outroGravou } from './lotes.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
@@ -153,6 +154,10 @@ export async function enviar() {
   const resultado = await naFila(enviarAgora);
   // Correções do professor: sem internet, ou com as regras antigas no banco, ficam para a próxima vez.
   if (['em_dia', 'parcial'].includes(resultado)) await naFila(async () => buscarCorrecoes(await contexto())).catch((e) => { if (!e.tipo) console.error(e); });
+  // A liberação publicada pelo painel: com o que ela mudar, as telas abertas se atualizam.
+  if (['em_dia', 'parcial'].includes(resultado) && await naFila(async () => buscarCalendario(await contexto())).catch(() => false)) {
+    window.dispatchEvent(new CustomEvent(CHEGOU));
+  }
   window.dispatchEvent(new CustomEvent(AVISO, { detail: resultado }));
   return resultado;
 }

@@ -4,6 +4,7 @@
 import { db, CHAVE_ALUNO } from './schema.js';
 import * as repo from './progress-repo.js';
 import { hoje } from '../util/datas.js';
+import { escolherCalendario } from '../motor/calendario-nuvem.js';
 import { habilidadesLiberadas, lerCodigo } from '../motor/liberacao.js';
 
 export const listarHabilidades = () => db.habilidades.orderBy('ordem').toArray()
@@ -21,7 +22,8 @@ export async function obterMetaConteudo() {
 }
 
 // ---------- Liberação ----------
-export const obterCalendario = () => repo.obterConfig('calendario');
+// A mais nova entre a que o professor publicou pelo painel (nuvem) e o arquivo calendario.json.
+export const obterCalendario = async () => escolherCalendario(await repo.obterConfig('calendario'), await repo.obterConfig('calendario_nuvem'));
 export const salvarCalendario = (calendario) => repo.definirConfig('calendario', calendario);
 export const listarCodigos = () => repo.obterConfig('codigos_liberacao');
 export const salvarCodigos = (lista) => repo.definirConfig('codigos_liberacao', lista);

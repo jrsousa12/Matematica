@@ -6,9 +6,11 @@ import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
 import { htmlTrilhaAdaptada, mostrarCodigoTrilha } from './trilha-adaptada.js';
 import { htmlSenhaAluno, mostrarCodigoSenha } from './senha-esquecida.js';
-import { esc, pilula, numeroBr, FAIXAS, SITUACAO_ABERTA } from './comum.js';
+import { htmlContasDoAluno } from './contas-aluno.js';
+import { htmlNota, salvarNota } from './nota-aluno.js';
+import { htmlOlimpiadas } from './olimpiadas-aluno.js';
+import { esc, pilula, numeroBr, NIVEIS, FAIXAS, SITUACAO_ABERTA } from './comum.js';
 
-const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
 
 const fato = (rotulo, valor) => `<div class="fato"><dt>${rotulo}</dt><dd>${valor}</dd></div>`;
 
@@ -30,7 +32,7 @@ function htmlSessoes(recentes) {
       <td>${esc(s.habilidades)}</td><td class="num">${s.acertos}/${s.total}</td><td class="num">${esc(s.xp ?? '-')}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
-function htmlDetalhe(d) {
+function htmlDetalhe(d, item) {
   const [rotuloRisco, corRisco] = NIVEIS[d.risco.nivel];
   const [rotuloFaixa, corFaixa] = FAIXAS[d.faixa];
   const p = d.progresso;
@@ -38,12 +40,13 @@ function htmlDetalhe(d) {
     <span><button type="button" class="botao botao--secundario" data-imprimir>Imprimir</button> <button type="button" class="botao" data-fechar>Fechar</button></span></header>
     <p>${pilula(rotuloRisco, corRisco)} ${pilula(rotuloFaixa, corFaixa)}</p>
     ${d.risco.motivos.length ? `<ul class="motivos-lista">${d.risco.motivos.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
+    ${htmlNota(item)}
     <dl class="fatos">
       ${fato('Nível', esc(p.nivel ?? '-'))}${fato('XP total', numeroBr(p.xp_total ?? 0))}${fato('Moedas', numeroBr(p.moedas ?? 0))}
       ${fato('Streak atual', esc(p.streak_atual ?? 0))}${fato('Recorde de streak', esc(p.streak_recorde ?? 0))}${fato('Habilidade atual', esc(p.habilidade_atual ?? '-'))}
       ${fato('Sessões', d.totalSessoes)}${fato('Sessões por semana', numeroBr(d.sessoesPorSemana, 1))}${fato('Acerto no período', d.acerto === null ? '-' : `${d.acerto}%`)}
       ${fato('Respostas', d.totalRespostas)}${fato('Tempo médio por questão', d.tempoMedio === null ? '-' : `${d.tempoMedio} s`)}
-      ${fato('Último envio', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
+      ${fato('Último envio', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar === 1 ? '1 dia' : `${d.diasSemExportar} dias`})`)}
       ${fato('Exportações feitas', esc(d.exportacoes ?? '-'))}${fato('Habilidades abertas no celular', d.liberadas)}${fato('Visual do app', esc(d.visual))}
       ${fato('Respostas muito rápidas (até 4 s)', `${d.pistaRapidas.rapidas}, das quais ${d.pistaRapidas.chutes} erradas`)}
     </dl>
@@ -51,6 +54,8 @@ function htmlDetalhe(d) {
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
     ${htmlDesafios(d.desafios)}
     ${htmlAbertas(d.abertas)}
+    ${htmlContasDoAluno(d.contas)}
+    ${htmlOlimpiadas(item.progresso?.olimpiadas)}
     ${htmlTrilhaAdaptada(d.trilhaAdaptada)}
     ${htmlSenhaAluno(d.ra)}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
@@ -74,6 +79,7 @@ function htmlAbertas(lista) {
     `<span class="ab-na-ficha">${esc(x.ultimo.texto)}</span>`)).join('')}</dl>`;
 }
 
+let aberto = null; // o aluno da ficha que está na janela
 export function abrirModalAluno(item, calc, habilidades) {
   let dialogo = document.getElementById('modal-aluno');
   if (!dialogo) {
@@ -84,10 +90,12 @@ export function abrirModalAluno(item, calc, habilidades) {
     dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close();
       else if (e.target.closest('[data-trilha]')) mostrarCodigoTrilha(e.target.closest('[data-trilha]'));
       else if (e.target.closest('[data-senha-ra]')) mostrarCodigoSenha(e.target.dataset.senhaRa, dialogo.querySelector('#senha-aluno output'));
+      else if (e.target.closest('[data-nota]')) salvarNota(e.target.closest('[data-nota]'), aberto);
       else if (e.target.closest('[data-imprimir]')) window.print(); // F12.9: o CSS de impressão deixa só o resumo do aluno
     });
     document.body.append(dialogo);
   }
-  dialogo.innerHTML = htmlDetalhe(montarDetalhe(item, calc, habilidades));
+  aberto = item;
+  dialogo.innerHTML = htmlDetalhe(montarDetalhe(item, calc, habilidades), item);
   dialogo.showModal();
 }

@@ -49,11 +49,21 @@ db.version(4).stores({
   correcoes: '[ra+atividade], ra'
 });
 
+// Versão 5: os erros que os alunos avisaram nas questões (um por aluno e questão).
+db.version(5).stores({
+  avisos: '[ra+questao_id], ra'
+});
+
+// Versão 6: anotações do professor na ficha de cada aluno (só neste computador e na cópia de segurança).
+db.version(6).stores({
+  notas: 'ra'
+});
+
 export const CONFIG_PADRAO = {
   turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',
   meta_sessoes_semana: 3,
-  meta_streak: 3,
+  dias_sem_estudar: 7,
   risco_acerto_minimo: 50,
   risco_dias_sem_exportar: 10
 };

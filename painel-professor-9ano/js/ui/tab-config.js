@@ -8,13 +8,14 @@ import { esc } from './comum.js';
 import { htmlDados, ligarDados } from './cartoes-dados.js';
 import { htmlRecado } from './lembrete-copia.js';
 import { cartaoSenhaEsquecida } from './senha-esquecida.js';
+import { cartaoAparencia } from './aparencia.js';
 import { temPin, definirPin, removerPin } from '../util/pin.js';
 
 const NUMEROS = [
   ['meta_sessoes_semana', 'Meta de sessões por semana', 1, 14],
-  ['meta_streak', 'Meta de streak (dias seguidos)', 1, 60],
-  ['risco_acerto_minimo', 'Acerto mínimo antes de risco (%)', 1, 100],
-  ['risco_dias_sem_exportar', 'Dias sem exportar antes de risco', 1, 60]
+  ['dias_sem_estudar', 'Dias sem estudar para pedir sua ajuda', 1, 60],
+  ['risco_acerto_minimo', 'Acerto mínimo na semana (%)', 1, 100],
+  ['risco_dias_sem_exportar', 'Dias sem enviar para acompanhar', 1, 60]
 ];
 
 // Confere o formulário e devolve { valores } ou { erro }.
@@ -68,7 +69,7 @@ export async function renderizar(el, recado = '') {
 
   const pinCard = document.createElement('section');
   pinCard.className = 'cartao';
-  pinCard.innerHTML = `<h2>PIN do painel (F11.1)</h2><p class="suave">Salvo só neste aparelho (hash SHA-256), nunca vai para o Git.</p>
+  pinCard.innerHTML = `<h2>PIN do painel</h2><p class="suave">Salvo só neste aparelho (hash SHA-256), nunca vai para o Git.</p>
     <div class="filtros"><label>Novo PIN (4 a 8 dígitos)<input id="novo-pin" type="password" inputmode="numeric" maxlength="8"></label>
     <button type="button" class="botao" id="salvar-pin">Salvar PIN</button>
     ${temPin() ? '<button type="button" class="botao botao--secundario" id="remover-pin">Remover PIN</button>' : ''}</div>
@@ -81,6 +82,8 @@ export async function renderizar(el, recado = '') {
   pinCard.querySelector('#remover-pin')?.addEventListener('click', () => {
     removerPin(); pinCard.querySelector('#aviso-pin').textContent = 'PIN removido.';
   });
+
+  el.querySelector('#form-config').closest('section').after(cartaoAparencia());
 
   ligarDados(el, async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); });
 }

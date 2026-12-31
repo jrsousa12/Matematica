@@ -5,7 +5,7 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
-const TELAS = ['home', 'mapa', 'praticar', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario', 'colinhas', 'tabelas',
+const TELAS = ['home', 'mapa', 'praticar', 'contas', 'fazer-contas', 'olimpiadas', 'olimpiadas/olitef', 'fazer-olimpiada/obmep/contagem', 'fazer-olimpiada/obmep/simulado/1', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario', 'colinhas', 'tabelas',
   'album', 'cartas', 'ranking', 'jogos', 'labs', 'labs/pizza', 'labs/porcentagem', 'labs/mercadinho', 'labs/medidas', 'labs/cartesiano', 'labs/equacao', 'labs/espaco', 'labs/sorte', 'labs/funcao', 'labs/queme', 'labs/sequencia', 'labs/barras', 'flashcards', 'extras', 'sobre', 'adicionar-aluno', 'pratica/missao'];
 
 const medir = () => {

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Questões com 5 alternativas</title>
+<meta name="claude:search" content="Prévia de uma mudança num app de Matemática: questões de múltipla escolha com cinco alternativas, de A a E. Um aparelho simulado responde ao toque, em celular comum, pequeno, deitado, tablet e painel do professor, claro e escuro, e a página lista três decisões.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(fontes/baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(fontes/lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0b1240,#1b1160 60%,#341470);color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}p{margin:0}
+main{max-width:1180px;margin:auto;padding:clamp(24px,4vw,52px) max(4vw,14px);display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);align-items:flex-start}
+.lado{flex:1 1 380px;display:grid;gap:18px}h1{font-size:clamp(32px,4.6vw,46px)}h2{font-size:25px}.sv{color:#c9d2ff;max-width:58ch}
+.esc{display:grid;gap:6px}.esc div{display:flex;flex-wrap:wrap;gap:8px}
+button{font:700 16px "Baloo 2";color:#fff;background:#ffffff14;border:1.5px solid #a0b9ff88;border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer}
+[aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33}:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.palco{flex:0 1 auto;max-width:100%;margin:0 auto}
+.fone{border:10px solid #05071f;border-radius:34px;overflow:hidden;box-shadow:0 24px 60px #0007;background:#0b1240;transform-origin:0 0;box-sizing:content-box}
+iframe{display:block;width:100%;height:100%;border:0}
+.dec{flex:1 1 100%;display:grid;gap:18px}dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}dt{font-weight:700}dd{margin:2px 0 0;color:#dfe5ff}dd b{color:#ffd23f}
+</style></head><body><main>
+<div class="lado">
+<h1>Questões com 5 alternativas</h1>
+<p class="sv">A OBMEP e a OLITEF usam alternativas de A a E. Toque numa resposta para ver a correção; “Entendi” recomeça.</p>
+<div class="esc"><span>Questão</span><div data-g="qual"><button data-v="figura">Com figura</button><button data-v="texto">Texto longo</button></div></div>
+<div class="esc"><span>Aparelho</span><div data-g="ap"><button data-v="comum">Celular comum</button><button data-v="pequeno">Celular pequeno</button><button data-v="deitado">Deitado</button><button data-v="tablet">Tablet</button><button data-v="painel">Painel do professor</button></div></div>
+<div class="esc"><span>Tema</span><div data-g="tema"><button data-v="claro">Claro</button><button data-v="escuro">Escuro</button></div></div>
+<div class="esc"><span>Decisão 1: altura das opções</span><div data-g="altura"><button data-v="a">A: como hoje</button><button data-v="b">B: mais baixas</button></div></div>
+<div class="esc"><span>Decisão 2: a dica risca</span><div data-g="dica"><button data-v="0">Sem dica</button><button data-v="1">A: uma errada</button><button data-v="2">B: duas erradas</button></div></div>
+</div>
+<div class="palco"><div class="fone"><iframe src="tela.html#app-figura-b-claro-0" title="Aparelho com a tela do app"></iframe></div></div>
+<section class="dec"><h2>O que decidir</h2><dl>
+<div><dt>1. Altura das opções</dt><dd>A: iguais às de hoje (66 px); com figura, ocupam o celular comum inteiro. B: um pouco mais baixas (52 px) só quando são 5; cabem com folga, e no celular pequeno a rolagem diminui. <b>Recomendo B.</b> Deitado não muda.</dd></div>
+<div><dt>2. O que a dica risca</dt><dd>A: uma errada, e sobram 4. B: duas erradas, e sobram 3, como acontece hoje nas questões de 4. <b>Recomendo B.</b></dd></div>
+<div><dt>3. Onde pode haver 5 alternativas</dt><dd>A: só nas questões de OBMEP e OLITEF; as habilidades continuam com 4, como o SAEB. B: em qualquer questão. <b>Recomendo A.</b></dd></div>
+</dl><p class="sv">As duas questões são exemplos inventados para esta prévia e não entram no app. As questões que já existem continuam com 4 alternativas e com a aparência de hoje.</p></section>
+</main><script>{
+const f=document.querySelector('iframe'),fone=document.querySelector('.fone'),palco=document.querySelector('.palco');
+const TAM={comum:[390,760],pequeno:[320,568],deitado:[740,360],tablet:[768,960],painel:[700,860]};
+const s={qual:'figura',ap:'comum',tema:'claro',altura:'b',dica:'0'};
+const medir=()=>{const [w,h]=TAM[s.ap],k=Math.min(1,(document.querySelector('main').clientWidth-2*parseFloat(getComputedStyle(document.querySelector('main')).paddingLeft))/(w+20),s.ap==='tablet'||s.ap==='painel'?.72:1);
+fone.style.cssText=`width:${w}px;height:${h}px;transform:scale(${k})`;palco.style.cssText=`width:${(w+20)*k}px;height:${(h+20)*k}px`};
+const vai=()=>{medir();f.contentWindow.location.hash=[s.ap==='painel'?'painel':'app',s.qual,s.altura,s.tema,s.dica].join('-');
+document.querySelectorAll('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(s[b.parentNode.dataset.g]===b.dataset.v)))};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-g] button');if(!b)return;s[b.parentNode.dataset.g]=b.dataset.v;vai()});
+addEventListener('resize',medir);vai();
+}</script></body></html>
