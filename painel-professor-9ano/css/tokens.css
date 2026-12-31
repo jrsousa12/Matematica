@@ -6,6 +6,13 @@
   --teste-fundo: #b91c1c; /* faixa do app tester (/teste/); texto branco, contraste 6,5:1 */
   --teste-texto: #ffffff;
   --cor-fundo: #f5f6f9;
+  /* Figuras desenhadas (as mesmas do app): sempre sobre branco, como as imagens. */
+  --fig-destaque: #2552e0; --fig-preenche: #9db4f0; --fig-suave: #e3e9fb; --fig-grade: #c9d1e3;
+  --fig-fundo: #ffffff; --fig-alerta: #c2410c; --fig-traco: #151a27;
+  /* Projeção da revisão: fundo escuro nos dois temas, para ler do fundo da sala. */
+  --proj-fundo: #0b1240; --proj-texto: #ffffff; --proj-suave: #c9d2ff;
+  --proj-linha: rgba(160, 185, 255, 0.45); --proj-caixa: rgba(255, 255, 255, 0.08);
+  --proj-certa: #2fbf71; --proj-sobre-certa: #0a0e33;
   --cor-superficie: #ffffff;
   --imagem-fundo: #ffffff; /* o desenho do Gemini é feito para fundo branco, em qualquer tema */
   --cor-superficie-2: #f0f2f7;

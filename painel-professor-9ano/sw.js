@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v2.1.1';
+const VERSAO = 'painel-v2.2.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -72,6 +72,26 @@ const ARQUIVOS = [
   'js/import/validator.js',
   'js/planejar/calendario.js',
   'js/planejar/simulados.js',
+  'js/planejar/revisoes.js',
+  'js/compartilhado/motor/codigo-revisao.js',
+  'js/ui/projetar-revisao.js',
+  'js/compartilhado/figuras/figuras.js',
+  'js/compartilhado/figuras/moldes-algebra.js',
+  'js/compartilhado/figuras/moldes-explicacao.js',
+  'js/compartilhado/figuras/moldes-geometria.js',
+  'js/compartilhado/figuras/moldes-graficos.js',
+  'js/compartilhado/figuras/moldes-numeros.js',
+  'js/compartilhado/figuras/moldes-planificacao.js',
+  'js/compartilhado/figuras/moldes-plano.js',
+  'js/compartilhado/figuras/moldes-raizes.js',
+  'js/compartilhado/figuras/moldes-retas.js',
+  'js/compartilhado/figuras/moldes-semelhanca.js',
+  'js/compartilhado/figuras/moldes-solidos.js',
+  'js/compartilhado/figuras/moldes-sorteio.js',
+  'js/compartilhado/figuras/moldes-tabela.js',
+  'js/compartilhado/figuras/pecas.js',
+  'js/compartilhado/figuras/regras.js',
+  'js/ui/tab-revisao.js',
   'js/reports/csv-exporter.js',
   'js/reports/dados-relatorio.js',
   'js/reports/pdf-exporter.js',

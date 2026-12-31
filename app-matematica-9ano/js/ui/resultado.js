@@ -7,7 +7,7 @@ import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
 import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, htmlMedalha, toast } from './comum.js';
-import { blocoSimulado } from './resultado-simulado.js';
+import { blocoSimulado, porHabilidade } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, esconderPartes, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
@@ -26,7 +26,7 @@ import { renderDesafio } from './resultado-desafio.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   extra: 'Missão extra concluída', mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
-  desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias concluída' };
+  desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias concluída', revisao: 'Revisão feita' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
 function mensagem(r) {
@@ -108,7 +108,7 @@ export async function render(container, params, { navegar } = {}) {
         ${fala || `<p class="suave">${sub}</p>`}${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
-      ${r.jaFeito || r.refazer || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
+      ${r.jaFeito || r.refazer || r.repetida || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
         <div class="indicador indicador--xp"><strong>+${r.xp}</strong><span class="pequeno">XP</span></div>
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
@@ -124,10 +124,11 @@ export async function render(container, params, { navegar } = {}) {
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
       ${carta.html}
       ${blocoRelampago(r)}
-      ${diag ? '' : blocoTreinou(r, titulos)}
+      ${diag || r.revisao ? '' : blocoTreinou(r, titulos)}
       ${blocoRevisar(r)}
       ${diag && r.diagnostica ? blocoDiagnostica(r, titulos) : ''}
       ${simulado}
+      ${r.revisao ? porHabilidade([...r.revisao].sort((a, b) => a.acertos / a.total - b.acertos / b.total), titulos, new Map(habs.map((h) => [h.codigo, h.bimestre])), 'O que vale estudar mais') : ''}
       ${blocoConquistasNovas(badges)}
       <div class="pilha resultado-fim">
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}

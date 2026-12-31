@@ -1,7 +1,7 @@
 // Bloco "Continuar" da Início (P3b): qual texto e qual botão aparecem, conforme o momento do aluno. Regra pura.
 
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão', desafio_bimestre: 'Desafio', ferias: 'Missão de férias' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão', desafio_bimestre: 'Desafio', ferias: 'Missão de férias', revisao: 'Revisão' };
 
 // Tempo aproximado da missão: 8 questões levam uns 10 minutos.
 export const minutosDe = (total) => Math.round((total * 10) / 8);

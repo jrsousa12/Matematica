@@ -17,8 +17,8 @@ function textoResposta(q, valor) {
   return esc(valor);
 }
 
-function porHabilidade(lista, titulos, bimestres) {
-  return `<section class="card pilha-sm"><h2>Acertos por habilidade</h2>
+export function porHabilidade(lista, titulos, bimestres, titulo = 'Acertos por habilidade') {
+  return `<section class="card pilha-sm"><h2>${titulo}</h2>
     <ul class="lista-simples barras-hab">${lista.map((h) => `<li style="--bim: var(--bim-${bimestres.get(h.habilidade) || 1}, var(--cor-primaria))">
       <div class="linha linha--entre"><strong>${esc(titulos.get(h.habilidade) || h.habilidade)}</strong>
         <span class="nowrap">${h.acertos} de ${h.total}</span></div>

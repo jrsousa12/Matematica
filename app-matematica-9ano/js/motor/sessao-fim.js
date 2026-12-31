@@ -145,13 +145,15 @@ export async function concluirSessao(sessao) {
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
+    repetida: !!sessao.repetida,
     extra: Boolean(sessao.extra),
     relampago,
-    erradas: ['missao', 'treino', 'desafio', 'ferias'].includes(sessao.tipo)
+    erradas: ['missao', 'treino', 'desafio', 'ferias', 'revisao'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
     simulado: simulado || ehDesafioBim ? resumoSimulado(sessao.itens) : null,
     chefao,
+    revisao: sessao.tipo === 'revisao' ? resumoSimulado(sessao.itens).porHabilidade : null,
     selos: rodada.novos,
     desafio
   };

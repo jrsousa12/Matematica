@@ -213,6 +213,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 | O que revisar | Onde está | Prazo | Situação |
 | :--- | :--- | :--- | :---: |
+| Textos das telas da Revisão com código (app e painel), app 3.14.0 | `app-matematica-9ano/js/ui/praticar-revisao.js`, `painel-professor-9ano/js/ui/tab-revisao.js` | antes de ir para o `main` | pendente |
 | Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |
 | Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | já no `main` desde 28/12 | ✅ revisada em 28/12, no `main` desde 29/12 (3.2.0) |

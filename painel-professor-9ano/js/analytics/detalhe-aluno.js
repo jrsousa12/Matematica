@@ -15,7 +15,7 @@ export const NOMES_BADGES = Object.fromEntries(BADGES.map((b) => [b.id, b.titulo
 
 export const TIPOS_SESSAO = {
   missao: 'Missão', desafio: 'Desafio', treino: 'Treino livre', mini_simulado: 'Mini-simulado',
-  simulado_codigo: 'Simulado com código', diagnostica: 'Diagnóstica', ferias: 'Férias',
+  simulado_codigo: 'Simulado com código', diagnostica: 'Diagnóstica', ferias: 'Férias', revisao: 'Revisão com código',
   chefao: 'Chefão do bimestre', desafio_bimestre: 'Desafio do bimestre'
 };
 const RECENTES = 10;

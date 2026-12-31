@@ -11,7 +11,9 @@ import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
 import { htmlImagem } from './imagem-questao.js';
 import { montarDesafios } from './desafios-painel.js';
 import { ehDesafio } from '../planejar/desafios.js';
+import { ehRevisao } from '../planejar/revisoes.js';
 
+const soSimulado = (s) => !ehDesafio(s) && !ehRevisao(s);
 const pct = (v) => (v === null || v === undefined ? '-' : `${v}%`);
 const cor = (v) => (v === null ? 'cinza' : v >= 70 ? 'verde' : v >= 50 ? 'amarelo' : 'vermelho');
 
@@ -69,7 +71,7 @@ function htmlResultado(r, titulos) {
 }
 
 export async function renderizar(el) {
-  const [conteudo, base, salvos] = await Promise.all([carregarConteudo(), lerBase(), db.simulados.toArray().then((l) => l.filter((s) => !ehDesafio(s)))]);
+  const [conteudo, base, salvos] = await Promise.all([carregarConteudo(), lerBase(), db.simulados.toArray().then((l) => l.filter(soSimulado))]);
   const titulos = new Map(conteudo.habilidades.map((h) => [h.codigo, h.titulo]));
   el.innerHTML = `<h1>Simulados</h1>
     <section class="cartao nao-imprimir"><h2>Montar um simulado</h2>
@@ -107,7 +109,7 @@ export async function renderizar(el) {
       semente: sementeAleatoria(), conteudo, agora: isoLocal()
     });
     await db.simulados.put(sim);
-    resultados = resultadosSimulados(base, (await db.simulados.toArray()).filter((s) => !ehDesafio(s)));
+    resultados = resultadosSimulados(base, (await db.simulados.toArray()).filter(soSimulado));
     $('aviso-simulado').textContent = `Código ${sim.codigo} gerado e guardado.`;
     desenharLista();
     mostrarProva(sim);

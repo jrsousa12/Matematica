@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v3.13.1';
+const VERSAO = 'mat9-v3.14.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -86,7 +86,7 @@ const ARQUIVOS = [
   'js/motor/missao.js',
   'js/motor/missoes-dia.js', 'js/motor/bau.js', 'js/motor/desafio.js',
   'js/motor/simulado.js',
-  'js/motor/codigo-simulado.js',
+  'js/motor/codigo-simulado.js', 'js/motor/codigo-revisao.js', 'js/motor/sessao-revisao.js', 'js/ui/praticar-revisao.js',
   'js/motor/sessao-simulado.js',
   'js/motor/dominio.js',
   'js/motor/banco.js',

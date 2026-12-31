@@ -62,7 +62,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | Campo | O que é |
 | :--- | :--- |
 | `id`, `data` | Identificador e quando terminou. |
-| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica`, `ferias`, `chefao` ou `desafio_bimestre` (os dois últimos aceitos pelo painel desde 20/12/2026; `desafio_bimestre` leva `codigo`). |
+| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica`, `ferias`, `revisao` (desde 31/12/2026, leva `codigo` R-), `chefao` ou `desafio_bimestre` (os dois últimos aceitos pelo painel desde 20/12/2026; `desafio_bimestre` leva `codigo`). |
 | `codigo` | Só em `simulado_codigo`: o código que o aluno digitou (ex.: `S-7QK2`). |
 | `content_version` | Versão do conteúdo quando a sessão foi feita. **Garante o significado das letras gravadas** se o conteúdo mudar depois. |
 | `habilidades` | Habilidades que apareceram na sessão. |

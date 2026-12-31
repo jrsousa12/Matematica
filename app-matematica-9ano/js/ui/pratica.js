@@ -24,7 +24,7 @@ import { ligarReveja } from './reveja.js';
 import { ehRelampago, precisaPronto, telaPronto, ligarPronto, htmlRelogio, ligarRelogio, pararRelogio } from './relogio.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre', desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre', desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias', revisao: 'Revisão com código' };
 const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica', simulado: 'Simulado', chefao: 'Chefão' };
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
@@ -74,7 +74,7 @@ function telaQuestao(sessao, questao, titulos) {
       ${ehRelampago(sessao) ? htmlRelogio(sessao) : ''}
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
       <div class="linha linha--entre pequeno suave questao-meta">
-        <span class="questao-hab"><span class="questao-hab__txt">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}</span> ${dif}</span>
+        <span class="questao-hab"><span class="questao-hab__txt">${sessao.tipo === 'revisao' ? 'Revisão' : ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}</span> ${dif}</span>
         ${seguidosHtml(sessao, prova)}<span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>

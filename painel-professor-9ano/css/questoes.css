@@ -11,6 +11,10 @@
 .explicacao { margin-top: var(--esp-3); padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-superficie-2); font-size: 1.1rem; }
 .questao-figura { font-style: italic; }
 .questao-imagem { margin: var(--esp-3) 0; display: grid; gap: var(--esp-1); justify-items: start; }
+.figura { margin: var(--esp-2) 0; justify-self: start; width: min(100%, 460px); padding: var(--esp-2); color: var(--fig-traco); background: var(--imagem-fundo); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
+.figura svg { display: block; max-width: 100%; height: auto; }
+.projetor-corpo .figura { width: min(100%, 640px); }
+.projecao .figura { width: min(100%, 720px); }
 .questao-imagem img { max-width: min(100%, 420px); max-height: 280px; padding: var(--esp-2); background: var(--imagem-fundo); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
 .projetor-corpo .questao-imagem img { max-width: min(100%, 640px); max-height: 50vh; }
 

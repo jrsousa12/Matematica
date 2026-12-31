@@ -2,6 +2,7 @@
 export const ACOES = [
   ['Liberar habilidades', '#/liberacao', 'liberar abrir conteudo calendario codigo'],
   ['Montar um simulado', '#/simulados', 'simulado prova codigo desafio'],
+  ['Montar uma revisão', '#/revisao', 'revisao codigo projetar sala habilidades'],
   ['Projetar uma questão', '#/questoes', 'projetor projetar questao sala'],
   ['Corrigir atividades abertas', '#/abertas', 'corrigir abertas respostas explicar'],
   ['Lista da chamada e códigos dos alunos', '#/turma', 'chamada codigos ligar termo senha'],

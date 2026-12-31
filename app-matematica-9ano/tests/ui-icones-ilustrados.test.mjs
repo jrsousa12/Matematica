@@ -22,7 +22,7 @@ test('22 desenhos, todos diferentes, sem cor fixa', () => {
 
 test('Praticar, Estudar e Perfil só pedem ícones que existem', () => {
   const pedidos = ['praticar', 'estudar', 'perfil'].flatMap((t) => [...ler(`ui/${t}.js`).matchAll(/bloco\(\{[^}]*icone: '(\w+)'/g)].map((m) => m[1]));
-  assert.equal(pedidos.length, 14);
+  assert.equal(pedidos.length, 15);
   pedidos.forEach((n) => assert.ok(NOMES_ILUSTRADOS.includes(n), n));
   assert.match(bloco({ href: '#/x', icone: 'lab', titulo: 'T' }), /bloco-aba__icone"><svg class="ilustra/);
 });

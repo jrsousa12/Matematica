@@ -9,7 +9,7 @@ const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
 const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas', 'avisos'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
-export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias',
+export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias', 'revisao',
   'chefao', 'desafio_bimestre']; // chefão (V6) e desafio do bimestre (P6d)
 export const TIPOS_QUESTAO = ['multipla_escolha', 'numerica', 'verdadeiro_falso',
   'lacuna', 'predicao', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado']; // os 6 últimos: schema 2.1
