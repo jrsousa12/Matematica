@@ -1,6 +1,6 @@
 # Plano do novo painel do professor
 
-Situação: **feito em 30/12/2026 (painel 2.0.0 e app 3.12.0, no `teste`)**: etapas 1 a 6 e as 6 funções novas (N1 a N6). A direção de visual foi escolhida pelo Claude, a pedido do professor. Falta ele ver no celular, no tablet e no monitor.
+Situação: **feito em 30/12/2026 (painel 2.0.0 e app 3.12.0), no `main` desde 31/12 (painel 2.0.1)**: etapas 1 a 6 e as 6 funções novas (N1 a N6). A direção de visual foi escolhida pelo Claude, a pedido do professor.
 
 ## Para que e por quê
 
