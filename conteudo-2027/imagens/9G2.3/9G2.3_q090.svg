@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Triângulo com bissetriz dividindo um ângulo de 70° em dois ângulos iguais α.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <polygon points="80,225 320,225 200,65" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="200" y1="65" x2="200" y2="225" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="180" y="128" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">α</text>
+  <text x="220" y="128" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">α</text>
+  <text x="200" y="50" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">70°</text>
+</svg>

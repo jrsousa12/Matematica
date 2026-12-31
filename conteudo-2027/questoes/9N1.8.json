@@ -2026,5 +2026,1459 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.8_q106",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A parte pintada da barra da figura representa uma fração. Uma fração equivalente a ela com denominador 12 é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>12</span></span>",
+      "<span class=\"frac\"><span>5</span><span>12</span></span>",
+      "<span class=\"frac\"><span>6</span><span>12</span></span>",
+      "<span class=\"frac\"><span>8</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "conta": "6 / 12",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>4</span><span>12</span></span> equivale a <span class=\"frac\"><span>1</span><span>3</span></span>, não à metade da barra.",
+      "B": "<span class=\"frac\"><span>5</span><span>12</span></span> é menor que a metade.",
+      "D": "<span class=\"frac\"><span>8</span><span>12</span></span> equivale a <span class=\"frac\"><span>2</span><span>3</span></span>, maior que a parte pintada."
+    },
+    "explicacao_acerto": "Correto! A barra mostra <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, e multiplicando numerador e denominador por 2 obtemos <span class=\"frac\"><span>6</span><span>12</span></span>.",
+    "explicacao_erro": "A figura tem 3 partes pintadas de 6 (<span class=\"frac\"><span>3</span><span>6</span></span>). Multiplique por 2 em cima e embaixo: <span class=\"frac\"><span>6</span><span>12</span></span>.",
+    "imagem": {
+      "descricao": "Barra dividida em 6 partes iguais com 3 partes pintadas.",
+      "arquivo": "9N1.8_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q107",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O círculo da figura mostra a fração 2/5. Se dividirmos apenas as fatias pintadas ao meio (sem dividir as brancas), a fração de área pintada ___.",
+    "alternativas": [
+      "dobra de valor.",
+      "cai pela metade.",
+      "vira uma fração imprópria.",
+      "continua representando a mesma fração 2/5."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Dividir uma fatia não aumenta a área pintada.",
+      "B": "A área pintada não muda de tamanho quando é riscada ao meio.",
+      "C": "A parte pintada continua menor que o círculo inteiro."
+    },
+    "explicacao_acerto": "Correto! A área pintada não mudou; ela só ficou com mais linhas divisórias, então continua sendo 2/5 do todo.",
+    "explicacao_erro": "Traçar divisões dentro da parte pintada não altera a quantidade de área ocupada em relação ao todo: continua sendo 2/5.",
+    "imagem": {
+      "descricao": "Círculo dividido em 5 fatias iguais com 2 fatias pintadas.",
+      "arquivo": "9N1.8_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q108",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra frações equivalentes para a concentração de suco em jarras diferentes. Descubra o valor de k em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível equivalente à primeira linha (6/15)?",
+      "Qual número deve ficar no lugar de k na terceira linha (k/35)?"
+    ],
+    "correta": [
+      "2/5",
+      "14"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      null
+    ],
+    "conta": "(6 / 15) × 35",
+    "explicacao_acerto": "Correto! Simplificando <span class=\"frac\"><span>6</span><span>15</span></span> por 3 obtemos <span class=\"frac\"><span>2</span><span>5</span></span>. Como 5 × 7 = 35, temos k = 2 × 7 = 14.",
+    "explicacao_erro": "Divida 6 e 15 por 3 para achar <span class=\"frac\"><span>2</span><span>5</span></span>. Depois multiplique o 2 por 7 (já que 5 × 7 = 35): k = 14.",
+    "imagem": {
+      "descricao": "Tabela com três linhas de frações equivalentes: Jarra A 6/15, Jarra B 10/25 e Jarra C k/35.",
+      "arquivo": "9N1.8_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q109",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na malha da figura, a fração irredutível equivalente à parte pintada é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "conta": "4 / 12",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>1</span><span>2</span></span> seriam 6 quadradinhos pintados de 12.",
+      "C": "<span class=\"frac\"><span>2</span><span>3</span></span> seriam 8 quadradinhos pintados de 12.",
+      "D": "<span class=\"frac\"><span>3</span><span>6</span></span> equivale a <span class=\"frac\"><span>1</span><span>2</span></span>, e não está na forma irredutível."
+    },
+    "explicacao_acerto": "Correto! São 4 quadradinhos pintados de 12: <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span> (dividindo por 4).",
+    "explicacao_erro": "Conte os quadradinhos: 4 pintados de 12. Simplifique dividindo numerador e denominador por 4: <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "imagem": {
+      "descricao": "Malha 4 por 3 (12 quadrados) com 4 quadrados pintados.",
+      "arquivo": "9N1.8_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q110",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe as barras A, B e C na figura. Ligue cada barra à sua fração irredutível equivalente.",
+    "correta": [
+      [
+        "Barra A",
+        "1/2"
+      ],
+      [
+        "Barra B",
+        "1/4"
+      ],
+      [
+        "Barra C",
+        "3/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = 2/4 = 1/2, B = 2/8 = 1/4 e C = 6/8 = 3/4.",
+    "explicacao_erro": "Conte as partes pintadas de cada barra e simplifique: A = 2/4 = 1/2, B = 2/8 = 1/4 e C = 6/8 = 3/4.",
+    "imagem": {
+      "descricao": "Três barras: A com 2 de 4 pintadas, B com 2 de 8 pintadas e C com 6 de 8 pintadas.",
+      "arquivo": "9N1.8_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q111",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra três círculos divididos em partes iguais. Coloque as frações equivalentes às partes pintadas em ordem crescente.",
+    "correta": [
+      "B",
+      "C",
+      "A"
+    ],
+    "explicacao_acerto": "Correto! B = 2/8 = 1/4, C = 2/4 = 1/2 e A = 6/8 = 3/4.",
+    "explicacao_erro": "Simplifique cada círculo: B = 2/8 = 1/4, C = 2/4 = 1/2 e A = 6/8 = 3/4. Ordem: B, C, A.",
+    "imagem": {
+      "descricao": "Três círculos: A com 6 de 8 pintados, B com 2 de 8 pintados e C com 2 de 4 pintados.",
+      "arquivo": "9N1.8_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q112",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o intervalo entre 0 e 1 está dividido em 12 partes iguais. Ligue cada ponto à sua fração irredutível.",
+    "correta": [
+      [
+        "Ponto P",
+        "1/4"
+      ],
+      [
+        "Ponto Q",
+        "1/2"
+      ],
+      [
+        "Ponto R",
+        "2/3"
+      ],
+      [
+        "Ponto S",
+        "5/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! P = 3/12 = 1/4, Q = 6/12 = 1/2, R = 8/12 = 2/3 e S = 10/12 = 5/6.",
+    "explicacao_erro": "Conte os espaços até cada ponto (de 12) e simplifique: 3/12 = 1/4, 6/12 = 1/2, 8/12 = 2/3 e 10/12 = 5/6.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 12 partes com os pontos P em 3/12, Q em 6/12, R em 8/12 e S em 10/12.",
+      "arquivo": "9N1.8_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q113",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na malha da figura, há um retângulo pintado. Queremos construir outra fração equivalente cuja soma do numerador com o denominador seja 32. Resolva em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível da parte pintada na malha?",
+      "Qual é o numerador da fração equivalente cuja soma (numerador + denominador) é 32?"
+    ],
+    "correta": [
+      "3/5",
+      "12"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      null
+    ],
+    "conta": "(32 / (3 + 5)) × 3",
+    "explicacao_acerto": "Correto! A malha mostra <span class=\"frac\"><span>9</span><span>15</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span>. Como 3 + 5 = 8 e 32 ÷ 8 = 4, o novo numerador é 3 × 4 = 12.",
+    "explicacao_erro": "Simplifique <span class=\"frac\"><span>9</span><span>15</span></span> para <span class=\"frac\"><span>3</span><span>5</span></span>. A soma 3 + 5 = 8 cabe 4 vezes em 32; logo o numerador é 3 × 4 = 12.",
+    "imagem": {
+      "descricao": "Malha 5 por 3 (15 quadrados) com 9 quadrados pintados.",
+      "arquivo": "9N1.8_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q114",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações abaixo em ordem crescente.",
+    "correta": [
+      "2/10",
+      "3/6",
+      "6/8",
+      "10/10"
+    ],
+    "explicacao_acerto": "Correto! Simplificando: 1/5, 1/2, 3/4 e 1.",
+    "explicacao_erro": "Simplifique cada fração: 2/10 = 1/5, 3/6 = 1/2, 6/8 = 3/4 e 10/10 = 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q115",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se somarmos 2 ao numerador e 2 ao denominador da fração <span class=\"frac\"><span>1</span><span>3</span></span>, a nova fração será ___.",
+    "alternativas": [
+      "equivalente a <span class=\"frac\"><span>1</span><span>3</span></span>.",
+      "maior que <span class=\"frac\"><span>1</span><span>3</span></span>.",
+      "menor que <span class=\"frac\"><span>1</span><span>3</span></span>.",
+      "igual a 1."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somar o mesmo número em cima e embaixo não mantém equivalência: <span class=\"frac\"><span>3</span><span>5</span></span> ≠ <span class=\"frac\"><span>1</span><span>3</span></span>.",
+      "C": "<span class=\"frac\"><span>3</span><span>5</span></span> = 0,6 é maior que <span class=\"frac\"><span>1</span><span>3</span></span> ≈ 0,33.",
+      "D": "O resultado é <span class=\"frac\"><span>3</span><span>5</span></span>, menor que 1."
+    },
+    "explicacao_acerto": "Correto! Obtemos <span class=\"frac\"><span>3</span><span>5</span></span> = 0,6, que é maior que <span class=\"frac\"><span>1</span><span>3</span></span> (≈ 0,33). Para manter equivalência, multiplicamos, não somamos.",
+    "explicacao_erro": "Somando 2 em cima e embaixo dá <span class=\"frac\"><span>3</span><span>5</span></span>, que é maior que <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q116",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A barra da figura mostra uma fração. Se multiplicarmos o total de partes e a quantidade de partes pintadas por 3, o que acontece?",
+    "alternativas": [
+      "O valor da fração triplica.",
+      "Obtemos uma fração equivalente, com o mesmo valor.",
+      "A fração vira irredutível.",
+      "O valor da fração cai para um terço."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só triplica se multiplicarmos apenas o numerador.",
+      "C": "Multiplicar por 3 deixa a fração simplificável, não irredutível.",
+      "D": "Só cai para um terço se multiplicarmos apenas o denominador."
+    },
+    "explicacao_acerto": "Correto! A barra mostra <span class=\"frac\"><span>2</span><span>5</span></span>. Multiplicando numerador e denominador por 3, obtemos <span class=\"frac\"><span>6</span><span>15</span></span>, que é equivalente.",
+    "explicacao_erro": "Multiplicar numerador e denominador pelo mesmo número (diferente de zero) gera sempre uma fração equivalente.",
+    "imagem": {
+      "descricao": "Barra dividida em 5 partes iguais com 2 partes pintadas.",
+      "arquivo": "9N1.8_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q117",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as frações de votos obtidas por duas chapas. Sabendo que as duas frações são equivalentes, o valor de x é ___.",
+    "alternativas": [
+      "12",
+      "15",
+      "18",
+      "24"
+    ],
+    "correta": "C",
+    "conta": "(3 × 42) / 7",
+    "explicacao_alternativas": {
+      "A": "12 corresponde a multiplicar 3 por 4 em vez de por 6.",
+      "B": "15 vem de usar 5 em vez de 6 como fator.",
+      "D": "24 erra o fator de 7 para 42 (que é 6, não 8)."
+    },
+    "explicacao_acerto": "Correto! Como 7 × 6 = 42, multiplicamos o numerador por 6: x = 3 × 6 = 18.",
+    "explicacao_erro": "Divida 42 por 7 para achar o fator 6. Depois multiplique o 3 por 6: x = 18.",
+    "imagem": {
+      "descricao": "Tabela com duas chapas: Chapa A com 3/7 e Chapa B com x/42.",
+      "arquivo": "9N1.8_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q118",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na barra da figura, Mateus quis encontrar uma fração equivalente com denominador 15. Toque na linha em que ele errou.",
+    "linhas": [
+      "Barra: <span class=\"frac\"><span>3</span><span>5</span></span>",
+      "5 + 10 = 15",
+      "3 + 10 = 13, logo <span class=\"frac\"><span>13</span><span>15</span></span>"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A barra realmente tem 3 partes pintadas de 5.",
+      "3": "Seguir a soma da linha 2 gera 13/15, mas a regra correta usa multiplicação."
+    },
+    "explicacao_acerto": "Correto! Não se soma 10; multiplica-se por 3 (5 × 3 = 15). O certo é <span class=\"frac\"><span>3 × 3</span><span>5 × 3</span></span> = <span class=\"frac\"><span>9</span><span>15</span></span>.",
+    "explicacao_erro": "Descubra o fator por multiplicação: 5 × 3 = 15. Então 3 × 3 = 9, dando <span class=\"frac\"><span>9</span><span>15</span></span>.",
+    "imagem": {
+      "descricao": "Barra dividida em 5 partes iguais com 3 pintadas.",
+      "arquivo": "9N1.8_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q119",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe o círculo na figura. Encontre uma fração equivalente com denominador 24 em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível da parte pintada do círculo?",
+      "Qual é o numerador da fração equivalente com denominador 24?"
+    ],
+    "correta": [
+      "1/3",
+      "8"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      null
+    ],
+    "conta": "(2 / 6) × 24",
+    "explicacao_acerto": "Correto! O círculo mostra <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>. Como 3 × 8 = 24, o numerador é 1 × 8 = 8.",
+    "explicacao_erro": "Simplifique <span class=\"frac\"><span>2</span><span>6</span></span> para <span class=\"frac\"><span>1</span><span>3</span></span>. Depois multiplique cima e baixo por 8: <span class=\"frac\"><span>8</span><span>24</span></span>.",
+    "imagem": {
+      "descricao": "Círculo dividido em 6 fatias iguais com 2 pintadas.",
+      "arquivo": "9N1.8_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q120",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Clara simplificou a fração <span class=\"frac\"><span>18</span><span>24</span></span>. Toque na linha em que ela errou.",
+    "linhas": [
+      "<span class=\"frac\"><span>18</span><span>24</span></span>",
+      "= <span class=\"frac\"><span>9</span><span>12</span></span> (dividiu por 2)",
+      "= <span class=\"frac\"><span>3</span><span>6</span></span> (dividiu por 3)"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A fração inicial foi copiada certa.",
+      "2": "Dividir 18 e 24 por 2 dá mesmo 9/12."
+    },
+    "explicacao_acerto": "Correto! 12 ÷ 3 = 4, não 6. A forma irredutível é <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Dividindo 9 e 12 por 3 obtemos <span class=\"frac\"><span>3</span><span>4</span></span> (e não <span class=\"frac\"><span>3</span><span>6</span></span>).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q121",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro frações que devem ser simplificadas. Ligue cada linha à sua fração irredutível.",
+    "correta": [
+      [
+        "Linha 1",
+        "2/3"
+      ],
+      [
+        "Linha 2",
+        "3/5"
+      ],
+      [
+        "Linha 3",
+        "3/4"
+      ],
+      [
+        "Linha 4",
+        "5/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 14/21 = 2/3, 18/30 = 3/5, 27/36 = 3/4 e 25/30 = 5/6.",
+    "explicacao_erro": "Divida numerador e denominador pelo MDC: 7, 6, 9 e 5 respectivamente.",
+    "imagem": {
+      "descricao": "Tabela com quatro linhas: Linha 1 = 14/21, Linha 2 = 18/30, Linha 3 = 27/36, Linha 4 = 25/30.",
+      "arquivo": "9N1.8_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q122",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na malha da figura, Lucas simplificou a fração pintada. Toque na linha em que ele errou.",
+    "linhas": [
+      "Total: <span class=\"frac\"><span>6</span><span>16</span></span>",
+      "= <span class=\"frac\"><span>3</span><span>8</span></span> (dividiu por 2)",
+      "= <span class=\"frac\"><span>1</span><span>4</span></span> (dividiu por 2)"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A malha 4 × 4 tem mesmo 6 quadradinhos pintados de 16.",
+      "2": "Dividir 6 e 16 por 2 dá corretamente 3/8."
+    },
+    "explicacao_acerto": "Correto! 3 não é divisível por 2; <span class=\"frac\"><span>3</span><span>8</span></span> já é a fração irredutível.",
+    "explicacao_erro": "Pare em <span class=\"frac\"><span>3</span><span>8</span></span>, pois 3 e 8 não têm fator comum maior que 1.",
+    "imagem": {
+      "descricao": "Malha 4 por 4 (16 quadrados) com 6 quadrados pintados.",
+      "arquivo": "9N1.8_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q123",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto M está exatamente na posição de uma fração. A fração com denominador 16 equivalente a M é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>16</span></span>",
+      "<span class=\"frac\"><span>8</span><span>16</span></span>",
+      "<span class=\"frac\"><span>10</span><span>16</span></span>",
+      "<span class=\"frac\"><span>12</span><span>16</span></span>"
+    ],
+    "correta": "D",
+    "conta": "(3 / 4) × (4 / 4)",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>16</span></span> = <span class=\"frac\"><span>3</span><span>8</span></span>, menor que <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "B": "<span class=\"frac\"><span>8</span><span>16</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, na metade da reta.",
+      "C": "<span class=\"frac\"><span>10</span><span>16</span></span> = <span class=\"frac\"><span>5</span><span>8</span></span>, antes do ponto M."
+    },
+    "explicacao_acerto": "Correto! M representa <span class=\"frac\"><span>3</span><span>4</span></span>. Multiplicando por 4 em cima e embaixo, obtemos <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "explicacao_erro": "O ponto M está em <span class=\"frac\"><span>3</span><span>4</span></span>. Como 4 × 4 = 16, faça 3 × 4 = 12, dando <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 4 partes iguais com o ponto M em 3/4.",
+      "arquivo": "9N1.8_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q124",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se dividirmos o numerador e o denominador de <span class=\"frac\"><span>10</span><span>20</span></span> por 5, o resultado será ___.",
+    "alternativas": [
+      "uma fração equivalente a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "um número inteiro.",
+      "uma fração maior que 1.",
+      "zero."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O resultado é <span class=\"frac\"><span>2</span><span>4</span></span>, que não é inteiro.",
+      "C": "O numerador continua menor que o denominador.",
+      "D": "Dividir 10 e 20 por 5 não dá zero."
+    },
+    "explicacao_acerto": "Correto! Dividindo 10 e 20 por 5, obtemos <span class=\"frac\"><span>2</span><span>4</span></span>, que continua equivalente a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Simplificar uma fração nunca muda o valor dela: <span class=\"frac\"><span>10</span><span>20</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q125",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Duas pizzas de mesmo tamanho foram divididas: uma em 4 fatias e outra em 8 fatias. Se João comer 2 fatias da primeira e Maria comer 4 da segunda, quem comeu mais?",
+    "alternativas": [
+      "João comeu mais.",
+      "Os dois comeram a mesma quantidade.",
+      "Maria comeu mais.",
+      "Não dá para saber."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "As fatias de João são maiores, mas ele comeu metade da pizza, assim como Maria.",
+      "C": "Maria comeu mais fatias, mas cada fatia é metade do tamanho das de João.",
+      "D": "As pizzas têm o mesmo tamanho, então dá para comparar."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>4</span></span> e <span class=\"frac\"><span>4</span><span>8</span></span> são frações equivalentes: ambas equivalem a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Compare as frações: <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>. Os dois comeram metade da pizza.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q126",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe as barras A e B na figura. Ambas representam a mesma fração, mas B está dividida em mais partes. Resolva em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível da parte pintada de A?",
+      "Se uma barra C fosse dividida em 24 partes iguais, quantas partes seriam pintadas para equivaler a A?"
+    ],
+    "correta": [
+      "2/3",
+      "16"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      null
+    ],
+    "conta": "(4 / 6) × 24",
+    "explicacao_acerto": "Correto! A mostra <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>. Como 3 × 8 = 24, precisamos de 2 × 8 = 16 partes.",
+    "explicacao_erro": "Simplifique <span class=\"frac\"><span>4</span><span>6</span></span> para <span class=\"frac\"><span>2</span><span>3</span></span>. Depois multiplique por 8 em cima e embaixo: <span class=\"frac\"><span>16</span><span>24</span></span>.",
+    "imagem": {
+      "descricao": "Duas barras de mesmo tamanho: A com 4 de 6 pintadas e B com 8 de 12 pintadas.",
+      "arquivo": "9N1.8_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q127",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra pares de frações equivalentes. Descubra o valor de m em dois passos.",
+    "passos": [
+      "Por qual número natural o denominador 8 foi multiplicado para virar 40?",
+      "Qual é o valor de m na fração m/40 equivalente a 5/8?"
+    ],
+    "correta": [
+      "5",
+      "25"
+    ],
+    "conta": "(5 / 8) × 40",
+    "explicacao_acerto": "Correto! 40 ÷ 8 = 5, então multiplicamos o numerador por 5: m = 5 × 5 = 25.",
+    "explicacao_erro": "Divida 40 por 8 para encontrar o fator 5. Depois calcule m = 5 × 5 = 25.",
+    "imagem": {
+      "descricao": "Tabela de frações equivalentes: 5/8 = m/40.",
+      "arquivo": "9N1.8_q127.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q128",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um pintor usa a fração de lata de tinta indicada na tabela para cada parede. Para pintar no mesmo ritmo, a fração que completa a Parede 3 é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>10</span><span>15</span></span>",
+      "<span class=\"frac\"><span>8</span><span>15</span></span>",
+      "<span class=\"frac\"><span>12</span><span>15</span></span>"
+    ],
+    "correta": "B",
+    "conta": "10 / 15",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>, diferente de <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "<span class=\"frac\"><span>8</span><span>15</span></span> não é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "D": "<span class=\"frac\"><span>12</span><span>15</span></span> = <span class=\"frac\"><span>4</span><span>5</span></span>, maior que <span class=\"frac\"><span>2</span><span>3</span></span>."
+    },
+    "explicacao_acerto": "Correto! Todas as paredes equivalem a <span class=\"frac\"><span>2</span><span>3</span></span>: <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>10</span><span>15</span></span>.",
+    "explicacao_erro": "Reduza as frações da tabela: <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span> e <span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>. Com denominador 15, temos <span class=\"frac\"><span>10</span><span>15</span></span>.",
+    "imagem": {
+      "descricao": "Tabela com Parede 1 = 4/6, Parede 2 = 6/9 e Parede 3 = ?/15.",
+      "arquivo": "9N1.8_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q129",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A forma irredutível da fração <span class=\"frac\"><span>20</span><span>30</span></span> é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>10</span><span>15</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "C",
+    "conta": "20 / 30",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>10</span><span>15</span></span> ainda pode ser simplificada por 5.",
+      "B": "<span class=\"frac\"><span>4</span><span>6</span></span> ainda pode ser simplificada por 2.",
+      "D": "<span class=\"frac\"><span>1</span><span>2</span></span> equivale a <span class=\"frac\"><span>15</span><span>30</span></span>, não a <span class=\"frac\"><span>20</span><span>30</span></span>."
+    },
+    "explicacao_acerto": "Correto! Dividindo numerador e denominador por 10, obtemos <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Divida 20 e 30 pelo maior divisor comum (10) para chegar a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q130",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Duas frações são equivalentes a <span class=\"frac\"><span>3</span><span>5</span></span>. Se uma delas tem denominador 20 e a outra tem denominador 30, a que tem denominador 30 terá ___.",
+    "alternativas": [
+      "numerador maior, mas o mesmo valor da outra.",
+      "numerador menor e valor menor.",
+      "o mesmo numerador da que tem denominador 20.",
+      "valor maior que a que tem denominador 20."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Denominador maior exige numerador maior para manter a equivalência.",
+      "C": "<span class=\"frac\"><span>12</span><span>20</span></span> e <span class=\"frac\"><span>12</span><span>30</span></span> não são equivalentes.",
+      "D": "Ambas são equivalentes a 3/5, então têm o mesmo valor."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>12</span><span>20</span></span> e <span class=\"frac\"><span>18</span><span>30</span></span> têm numeradores diferentes, mas ambas valem <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "Como as duas são equivalentes a 3/5, o valor é igual; a de denominador 30 só precisa de um numerador maior (18 contra 12).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q131",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra três frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.",
+    "correta": [
+      [
+        "Item A",
+        "15/60"
+      ],
+      [
+        "Item B",
+        "24/60"
+      ],
+      [
+        "Item C",
+        "35/60"
+      ],
+      [
+        "Item D",
+        "45/60"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1/4 = 15/60, 2/5 = 24/60, 7/12 = 35/60 e 3/4 = 45/60.",
+    "explicacao_erro": "Multiplique para chegar a denominador 60: 1/4 (×15), 2/5 (×12), 7/12 (×5) e 3/4 (×15).",
+    "imagem": {
+      "descricao": "Tabela com Item A = 1/4, Item B = 2/5, Item C = 7/12 e Item D = 3/4.",
+      "arquivo": "9N1.8_q131.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q132",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Simplifique as frações 4/8, 6/9, 5/15 e 9/12 e ligue cada uma à sua forma irredutível.",
+    "correta": [
+      [
+        "4/8",
+        "1/2"
+      ],
+      [
+        "6/9",
+        "2/3"
+      ],
+      [
+        "5/15",
+        "1/3"
+      ],
+      [
+        "9/12",
+        "3/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Simplificando por 4, 3, 5 e 3, obtemos 1/2, 2/3, 1/3 e 3/4.",
+    "explicacao_erro": "Divida numerador e denominador pelo mesmo fator até não poder mais simplificar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q133",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Olhando o círculo da figura, Rafael quis verificar se a parte pintada era equivalente a 3/5. Toque na linha em que ele errou.",
+    "linhas": [
+      "Parte pintada: <span class=\"frac\"><span>4</span><span>10</span></span>",
+      "Simplificando por 2: <span class=\"frac\"><span>2</span><span>5</span></span>",
+      "Logo <span class=\"frac\"><span>4</span><span>10</span></span> é equivalente a <span class=\"frac\"><span>3</span><span>5</span></span>"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O círculo tem 4 fatias pintadas de 10.",
+      "2": "Dividindo 4 e 10 por 2 dá corretamente 2/5."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>5</span></span> não é equivalente a <span class=\"frac\"><span>3</span><span>5</span></span>. Ele deveria ter concluído que não são equivalentes.",
+    "explicacao_erro": "Como a forma irredutível de <span class=\"frac\"><span>4</span><span>10</span></span> é <span class=\"frac\"><span>2</span><span>5</span></span>, ela não equivale a <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "imagem": {
+      "descricao": "Círculo dividido em 10 fatias iguais com 4 fatias pintadas.",
+      "arquivo": "9N1.8_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q134",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Simplifique primeiro e depois coloque em ordem crescente as frações 6/9, 2/8, 8/8 e 4/8.",
+    "correta": [
+      "2/8",
+      "4/8",
+      "6/9",
+      "8/8"
+    ],
+    "explicacao_acerto": "Correto! Simplificando: 1/4, 1/2, 2/3 e 1.",
+    "explicacao_erro": "Simplifique: 2/8 = 1/4, 4/8 = 1/2, 6/9 = 2/3 e 8/8 = 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q135",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Das frações abaixo, apenas UMA NÃO é equivalente à parte pintada da barra da figura. Essa fração é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>8</span><span>12</span></span>",
+      "<span class=\"frac\"><span>10</span><span>15</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>4</span><span>6</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "B": "<span class=\"frac\"><span>8</span><span>12</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "<span class=\"frac\"><span>10</span><span>15</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>."
+    },
+    "explicacao_acerto": "Correto! A barra representa <span class=\"frac\"><span>2</span><span>3</span></span>, e <span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>, que é diferente de <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Simplifique cada opção: apenas <span class=\"frac\"><span>9</span><span>12</span></span> dá <span class=\"frac\"><span>3</span><span>4</span></span> em vez de <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "imagem": {
+      "descricao": "Barra dividida em 3 partes iguais com 2 partes pintadas.",
+      "arquivo": "9N1.8_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q136",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra duas frações equivalentes. Gustavo resolveu achar o valor de n. Toque na linha em que ele errou.",
+    "linhas": [
+      "<span class=\"frac\"><span>3</span><span>8</span></span> = <span class=\"frac\"><span>12</span><span>n</span></span>",
+      "12 ÷ 3 = 4",
+      "n = 8 + 4 = 12"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A proporção está copiada corretamente da tabela.",
+      "2": "De 3 para 12 o fator é mesmo 4 (12 ÷ 3 = 4)."
+    },
+    "explicacao_acerto": "Correto! Deve-se multiplicar pelo fator 4, não somar: n = 8 × 4 = 32.",
+    "explicacao_erro": "Na linha 3, multiplique o denominador por 4: n = 8 × 4 = 32.",
+    "imagem": {
+      "descricao": "Tabela com duas frações: 3/8 e 12/n.",
+      "arquivo": "9N1.8_q136.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q137",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto P está em 5/8. Queremos uma fração equivalente a P com denominador 40. Resolva em dois passos.",
+    "passos": [
+      "Por qual número multiplicamos 8 para chegar a 40?",
+      "Qual é o numerador dessa fração equivalente com denominador 40?"
+    ],
+    "correta": [
+      "5",
+      "25"
+    ],
+    "conta": "(5 / 8) × 40",
+    "explicacao_acerto": "Correto! 40 ÷ 8 = 5, então o numerador é 5 × 5 = 25, formando <span class=\"frac\"><span>25</span><span>40</span></span>.",
+    "explicacao_erro": "Ache o fator: 40 ÷ 8 = 5. Depois multiplique o 5 por 5 para obter 25.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 8 partes iguais com o ponto P na quinta marca.",
+      "arquivo": "9N1.8_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q138",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na malha da figura, Helena tentou encontrar a fração irredutível da parte pintada. Toque na linha em que ela errou.",
+    "linhas": [
+      "Total pintado: <span class=\"frac\"><span>6</span><span>12</span></span>",
+      "= <span class=\"frac\"><span>3</span><span>6</span></span> (dividiu por 2)",
+      "= <span class=\"frac\"><span>1</span><span>3</span></span> (dividiu por 2)"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A malha 4 × 3 tem mesmo 6 quadrados pintados de 12.",
+      "2": "Dividir 6 e 12 por 2 resulta corretamente em 3/6."
+    },
+    "explicacao_acerto": "Correto! 3 não divide por 2; deve-se dividir por 3, obtendo <span class=\"frac\"><span>1</span><span>2</span></span> (e não <span class=\"frac\"><span>1</span><span>3</span></span>).",
+    "explicacao_erro": "Divida 3 e 6 por 3 para encontrar a forma irredutível: <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "imagem": {
+      "descricao": "Malha 4 por 3 com 6 quadrados pintados.",
+      "arquivo": "9N1.8_q138.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q139",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva uma fração equivalente a <span class=\"frac\"><span>3</span><span>4</span></span> com denominador 20 em dois passos.",
+    "passos": [
+      "Por quanto multiplicamos 4 para obter 20?",
+      "Qual é o novo numerador?"
+    ],
+    "correta": [
+      "5",
+      "15"
+    ],
+    "conta": "(3 / 4) × 20",
+    "explicacao_acerto": "Correto! 20 ÷ 4 = 5, então o novo numerador é 3 × 5 = 15, dando <span class=\"frac\"><span>15</span><span>20</span></span>.",
+    "explicacao_erro": "Divida 20 por 4 (dá 5) e multiplique o 3 por 5: 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q140",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque 3/6, 9/10, 1/4 e 6/8 em ordem decrescente (da maior para a menor).",
+    "correta": [
+      "9/10",
+      "6/8",
+      "3/6",
+      "1/4"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,9 > 0,75 > 0,5 > 0,25.",
+    "explicacao_erro": "Compare convertendo ou simplificando: 9/10 (0,9), 6/8 = 3/4 (0,75), 3/6 = 1/2 (0,5) e 1/4 (0,25).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q141",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma receita, a medida é 3/4 de xícara de óleo. Uma fração equivalente com denominador 16 é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>16</span></span>",
+      "<span class=\"frac\"><span>8</span><span>16</span></span>",
+      "<span class=\"frac\"><span>10</span><span>16</span></span>",
+      "<span class=\"frac\"><span>12</span><span>16</span></span>"
+    ],
+    "correta": "D",
+    "conta": "(3 / 4) × (4 / 4)",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>16</span></span> equivale a <span class=\"frac\"><span>3</span><span>8</span></span>.",
+      "B": "<span class=\"frac\"><span>8</span><span>16</span></span> equivale a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "C": "<span class=\"frac\"><span>10</span><span>16</span></span> equivale a <span class=\"frac\"><span>5</span><span>8</span></span>."
+    },
+    "explicacao_acerto": "Correto! Como 4 × 4 = 16, fazemos 3 × 4 = 12, obtendo <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "explicacao_erro": "Multiplique numerador e denominador por 4: <span class=\"frac\"><span>3 × 4</span><span>4 × 4</span></span> = <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q142",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se multiplicarmos o numerador e o denominador de uma fração por 10, o valor decimal dela ___.",
+    "alternativas": [
+      "permanece exatamente igual.",
+      "fica 10 vezes maior.",
+      "fica 10 vezes menor.",
+      "fica 100 vezes maior."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Só multiplicaria por 10 se alterássemos apenas o numerador.",
+      "C": "Só dividiria por 10 se alterássemos apenas o denominador.",
+      "D": "Não houve aumento de valor, apenas uma fração equivalente."
+    },
+    "explicacao_acerto": "Correto! Por exemplo, <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>10</span><span>20</span></span> = 0,5. A fração é equivalente, então o decimal não muda.",
+    "explicacao_erro": "Multiplicar em cima e embaixo pelo mesmo número não altera o resultado da divisão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q143",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Daniel tentou simplificar <span class=\"frac\"><span>10</span><span>25</span></span>. Toque na linha em que ele errou.",
+    "linhas": [
+      "<span class=\"frac\"><span>10</span><span>25</span></span>",
+      "Dividir em cima e embaixo por 5",
+      "= <span class=\"frac\"><span>2</span><span>4</span></span>"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A fração inicial foi copiada corretamente.",
+      "2": "O fator 5 divide tanto 10 quanto 25."
+    },
+    "explicacao_acerto": "Correto! 25 ÷ 5 = 5, não 4. O certo é <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_erro": "Calcule com atenção: 10 ÷ 5 = 2 e 25 ÷ 5 = 5, dando <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q144",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração à sua equivalente com denominador 100.",
+    "correta": [
+      [
+        "1/4",
+        "25/100"
+      ],
+      [
+        "2/5",
+        "40/100"
+      ],
+      [
+        "3/10",
+        "30/100"
+      ],
+      [
+        "3/4",
+        "75/100"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1/4 = 25/100, 2/5 = 40/100, 3/10 = 30/100 e 3/4 = 75/100.",
+    "explicacao_erro": "Multiplique até o denominador virar 100: ×25, ×20, ×10 e ×25 respectivamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q145",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para que <span class=\"frac\"><span>2</span><span>7</span></span> e ___/21 sejam equivalentes, o número que falta na lacuna é:",
+    "alternativas": [
+      "6",
+      "7",
+      "14",
+      "16"
+    ],
+    "correta": "A",
+    "conta": "(2 / 7) × 21",
+    "explicacao_alternativas": {
+      "B": "7 é o denominador da primeira fração, não o novo numerador.",
+      "C": "14 viria de multiplicar 2 por 7 em vez de por 3.",
+      "D": "16 vem de somar 14 ao numerador (2 + 14)."
+    },
+    "explicacao_acerto": "Correto! Como 7 × 3 = 21, multiplicamos o 2 por 3 e obtemos 6.",
+    "explicacao_erro": "Ache o fator: 21 ÷ 7 = 3. Depois multiplique o 2 por 3: 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q146",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A fração <span class=\"frac\"><span>7</span><span>11</span></span> já está irredutível. Se alguém quiser encontrar uma fração equivalente a ela, o denominador precisará ser ___.",
+    "alternativas": [
+      "um número par qualquer.",
+      "um múltiplo de 11.",
+      "um número menor que 11.",
+      "um múltiplo de 7."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Por exemplo, 10 é par mas não é múltiplo de 11.",
+      "C": "Como 7 e 11 não têm fator comum, não há equivalente com denominador menor.",
+      "D": "O numerador precisa ser múltiplo de 7, e o denominador múltiplo de 11."
+    },
+    "explicacao_acerto": "Correto! Todas as equivalentes de uma fração irredutível têm denominador múltiplo do denominador original (11, 22, 33...).",
+    "explicacao_erro": "Como 7/11 é irredutível, qualquer fração equivalente vem de multiplicar 7 e 11 pelo mesmo inteiro, gerando múltiplos de 11 no denominador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q147",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração irredutível a uma fração equivalente a ela.",
+    "correta": [
+      [
+        "1/5",
+        "3/15"
+      ],
+      [
+        "2/7",
+        "6/21"
+      ],
+      [
+        "3/8",
+        "6/16"
+      ],
+      [
+        "4/9",
+        "8/18"
+      ]
+    ],
+    "explicacao_acerto": "Correto! As equivalências vêm de multiplicar por 3, 3, 2 e 2 respectivamente.",
+    "explicacao_erro": "Verifique por qual número numerador e denominador foram multiplicados em cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q148",
+    "habilidade": "9N1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma escola, 12 de 18 alunos de uma turma votaram em vôlei. Se outra turma com o dobro de alunos (36) tivesse a mesma fração de votos em vôlei, ela teria ___.",
+    "alternativas": [
+      "12 votos em vôlei.",
+      "18 votos em vôlei.",
+      "24 votos em vôlei.",
+      "30 votos em vôlei."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "12 votos de 36 seria metade da fração original.",
+      "B": "18 votos de 36 equivale a 1/2, não a 2/3.",
+      "D": "30 votos somam 18 em vez de dobrar o 12."
+    },
+    "explicacao_acerto": "Correto! Para manter a fração equivalente <span class=\"frac\"><span>12</span><span>18</span></span> = <span class=\"frac\"><span>24</span><span>36</span></span>, dobramos o numerador também: 24 votos.",
+    "explicacao_erro": "Como o total dobrou (de 18 para 36), o número de votos também dobra: 12 × 2 = 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q149",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "As frações 4/6, 1/6, 5/6 e 2/6 têm o mesmo denominador. Coloque-as em ordem crescente.",
+    "correta": [
+      "1/6",
+      "2/6",
+      "4/6",
+      "5/6"
+    ],
+    "explicacao_acerto": "Correto! Como os denominadores são iguais, basta ordenar os numeradores: 1 < 2 < 4 < 5.",
+    "explicacao_erro": "Com o mesmo denominador (6), quanto maior o numerador, maior a fração.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q150",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações equivalentes a 1/2, 1/3, 1/4 e 3/4 em ordem crescente de valor.",
+    "correta": [
+      "3/12",
+      "4/12",
+      "6/12",
+      "9/12"
+    ],
+    "explicacao_acerto": "Correto! 3/12 (1/4) < 4/12 (1/3) < 6/12 (1/2) < 9/12 (3/4).",
+    "explicacao_erro": "Como todas têm denominador 12, ordene pelos numeradores: 3 < 4 < 6 < 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q151",
+    "habilidade": "9N1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela da figura, Júlia quis saber se 12/18 e 15/21 são equivalentes. Toque na linha em que ela errou.",
+    "linhas": [
+      "Simplifica <span class=\"frac\"><span>12</span><span>18</span></span> por 6 = <span class=\"frac\"><span>2</span><span>3</span></span>",
+      "Simplifica <span class=\"frac\"><span>15</span><span>21</span></span> por 3 = <span class=\"frac\"><span>5</span><span>7</span></span>",
+      "Como 2 + 3 = 5 e 3 + 4 = 7, são equivalentes"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Dividir 12 e 18 por 6 dá corretamente 2/3.",
+      "2": "Dividir 15 e 21 por 3 dá corretamente 5/7."
+    },
+    "explicacao_acerto": "Correto! Somar números diferentes não prova equivalência. Como <span class=\"frac\"><span>2</span><span>3</span></span> ≠ <span class=\"frac\"><span>5</span><span>7</span></span>, elas NÃO são equivalentes.",
+    "explicacao_erro": "Depois de simplificar, compare as frações irredutíveis: <span class=\"frac\"><span>2</span><span>3</span></span> é diferente de <span class=\"frac\"><span>5</span><span>7</span></span>, então não são equivalentes.",
+    "imagem": {
+      "descricao": "Tabela com duas linhas: Fração X = 12/18 e Fração Y = 15/21.",
+      "arquivo": "9N1.8_q151.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q152",
+    "habilidade": "9N1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração à sua equivalente com o menor denominador possível.",
+    "correta": [
+      [
+        "10/12",
+        "5/6"
+      ],
+      [
+        "14/16",
+        "7/8"
+      ],
+      [
+        "6/10",
+        "3/5"
+      ],
+      [
+        "8/12",
+        "2/3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Simplificando por 2, 2, 2 e 4, obtemos 5/6, 7/8, 3/5 e 2/3.",
+    "explicacao_erro": "Divida numerador e denominador pelo MDC até obter a forma irredutível.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q153",
+    "habilidade": "9N1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Uma fração equivalente a <span class=\"frac\"><span>4</span><span>7</span></span> tem soma do numerador com o denominador igual a 55. Descubra o denominador dela em dois passos.",
+    "passos": [
+      "Quantas vezes a soma (4 + 7 = 11) cabe em 55?",
+      "Qual é o denominador dessa fração equivalente?"
+    ],
+    "correta": [
+      "5",
+      "35"
+    ],
+    "conta": "(55 / (4 + 7)) × 7",
+    "explicacao_acerto": "Correto! 55 ÷ 11 = 5, então o denominador é 7 × 5 = 35 (a fração é <span class=\"frac\"><span>20</span><span>35</span></span>).",
+    "explicacao_erro": "Divida 55 pela soma 4 + 7 = 11 (dá 5). Depois multiplique 7 por 5: 35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q154",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quatro garrafas iguais estão com 7/10, 2/10, 9/10 e 3/10 da capacidade. Coloque as frações em ordem crescente.",
+    "correta": [
+      "2/10",
+      "3/10",
+      "7/10",
+      "9/10"
+    ],
+    "explicacao_acerto": "Correto! Como todas têm denominador 10, basta ordenar os numeradores: 2 < 3 < 7 < 9.",
+    "explicacao_erro": "Com denominadores iguais, a fração menor é a que tem menor numerador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q155",
+    "habilidade": "9N1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As frações 3/5, 1/3, 7/8 e 1/2 têm denominadores diferentes. Coloque-as em ordem crescente.",
+    "correta": [
+      "1/3",
+      "1/2",
+      "3/5",
+      "7/8"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,33... < 0,5 < 0,6 < 0,875.",
+    "explicacao_erro": "Transforme em decimal aproximado ou use denominador comum: 1/3 ≈ 0,33; 1/2 = 0,5; 3/5 = 0,6; 7/8 = 0,875.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

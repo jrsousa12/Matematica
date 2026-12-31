@@ -1879,5 +1879,1436 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa. Um exemplo é <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4, que fica entre <span class=\"frac\"><span>1</span><span>3</span></span> (0,333...) e <span class=\"frac\"><span>1</span><span>2</span></span> (0,5).",
     "explicacao_erro": "A afirmação é falsa. Compare na forma decimal: <span class=\"frac\"><span>1</span><span>3</span></span> é 0,333... e <span class=\"frac\"><span>1</span><span>2</span></span> é 0,5. Entre eles está 0,4, que é <span class=\"frac\"><span>2</span><span>5</span></span>."
+  },
+  {
+    "id": "9N1.4_q099",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Enzo comparou os pontos P e Q na reta numérica da figura. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Reta numérica de −3 a 3 com o ponto P em −2 e o ponto Q em 1.",
+      "arquivo": "9N1.4_q099.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "O ponto P está em −2.",
+      "O ponto Q está em 1.",
+      "Como 2 é maior que 1, concluo que P é maior que Q.",
+      "Portanto, −2 > 1."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "P realmente está em −2.",
+      "2": "Q realmente está em 1.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! Não se deve ignorar o sinal negativo: na reta, Q (1) está à direita de P (−2), logo −2 < 1.",
+    "explicacao_erro": "Todo número positivo é maior que qualquer número negativo: −2 < 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q100",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela da figura mostra temperaturas mínimas de quatro cidades. Calcule em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de temperaturas em graus Celsius: A 5, B −3, C 1 e D −7.",
+      "arquivo": "9N1.4_q100.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Qual foi a menor temperatura registrada (em °C)?",
+      "Qual é a diferença entre a maior e a menor temperatura (em °C)?"
+    ],
+    "correta": [
+      "-7",
+      "12"
+    ],
+    "conta": "5 - (-7)",
+    "explicacao_acerto": "Correto! A menor é −7 °C e a maior é 5 °C; a diferença é 5 − (−7) = 12 °C.",
+    "explicacao_erro": "A menor é −7 °C; de −7 até 5 são 12 graus.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q101",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Entre as potências de 10, a mais próxima do ponto A da reta numérica da figura é ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 100 de 10 em 10, com o ponto A marcado em 70.",
+      "arquivo": "9N1.4_q101.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10",
+      "50",
+      "100",
+      "1.000"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A está em 70, a 60 unidades de 10 e a só 30 unidades de 100.",
+      "B": "50 não é potência de 10.",
+      "D": "1.000 fica a 930 unidades de 70, muito longe de A."
+    },
+    "explicacao_acerto": "Correto! A está em 70: fica a 60 unidades de 10 e a 30 unidades de 100.",
+    "explicacao_erro": "A está em 70. Compare as distâncias: até 10 são 60 unidades e até 100 são 30 unidades.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q102",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela da figura traz a população de três bairros. Responda em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de habitantes: Sol 3.420; Lua 1.890; Rio 4.680.",
+      "arquivo": "9N1.4_q102.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Arredondando Lua (1.890) para o milhar mais próximo, qual valor obtemos?",
+      "Qual é a diferença entre o maior e o menor bairro (valores exatos)?"
+    ],
+    "correta": [
+      "2000",
+      "2790"
+    ],
+    "conta": "4680 - 1890",
+    "explicacao_acerto": "Correto! 1.890 arredonda para 2.000; 4.680 − 1.890 = 2.790 habitantes.",
+    "explicacao_erro": "Subtraia 1.890 de 4.680 para obter 2.790.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q103",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico da figura mostra livros lidos por quatro alunos. Calcule em dois passos.",
+    "imagem": {
+      "descricao": "Gráfico de barras com livros lidos: Ana 12, Bia 18, Caio 9 e Davi 24.",
+      "arquivo": "9N1.4_q103.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantos livros leu o aluno com MENOR leitura?",
+      "Quantos livros o maior leitor leu a mais que o menor?"
+    ],
+    "correta": [
+      "9",
+      "15"
+    ],
+    "conta": "24 - 9",
+    "explicacao_acerto": "Correto! Caio leu 9 e Davi leu 24; 24 − 9 = 15 livros.",
+    "explicacao_erro": "Subtraia o menor valor (9) do maior (24): 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q104",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto da reta numérica da figura à sua posição exata.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 4 dividida em meios, com pontos A (0,5), B (2,5) e C (3,5).",
+      "arquivo": "9N1.4_q104.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Ponto A",
+        "0,5"
+      ],
+      [
+        "Ponto B",
+        "2,5"
+      ],
+      [
+        "Ponto C",
+        "3,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada traço menor é metade (0,5): A = 0,5; B = 2,5; C = 3,5.",
+    "explicacao_erro": "Cada intervalo médio soma 0,5 ao inteiro à esquerda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q105",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto M representa um número irracional logo após o 3. Sabendo que 3<sup>2</sup> = 9 e 4<sup>2</sup> = 16, o valor que melhor representa M é ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 2 a 4 com o ponto M logo à direita do 3.",
+      "arquivo": "9N1.4_q105.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "√10",
+      "√15",
+      "√8",
+      "√20"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "√15 fica bem próximo de 4.",
+      "C": "√8 é menor que 3.",
+      "D": "√20 é maior que 4."
+    },
+    "explicacao_acerto": "Correto! 10 está logo acima de 9, então √10 ≈ 3,16 fica logo à direita do 3.",
+    "explicacao_erro": "Compare o radicando com 9 (3²) e 16 (4²): 10 está bem perto de 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q106",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número da tabela da figura à centena exata mais próxima.",
+    "imagem": {
+      "descricao": "Tabela com três números: A 284, B 512 e C 760.",
+      "arquivo": "9N1.4_q106.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Item A",
+        "300"
+      ],
+      [
+        "Item B",
+        "500"
+      ],
+      [
+        "Item C",
+        "800"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 284 → 300, 512 → 500 e 760 → 800.",
+    "explicacao_erro": "Se os dois últimos algarismos forem 50 ou mais, arredonde para a centena acima.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q107",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto X representa o número ___.",
+    "imagem": {
+      "descricao": "Reta numérica de −2 a 2 dividida em quartos com o ponto X um quarto à esquerda de −1.",
+      "arquivo": "9N1.4_q107.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "−0,75",
+      "−1,25",
+      "−1,75",
+      "1,25"
+    ],
+    "correta": "B",
+    "conta": "-1 - 1/4",
+    "explicacao_alternativas": {
+      "A": "−0,75 fica entre −1 e 0.",
+      "C": "−1,75 fica mais próximo de −2.",
+      "D": "Ignorou o sinal negativo."
+    },
+    "explicacao_acerto": "Correto! Um quarto à esquerda de −1 é −1 − 0,25 = −1,25.",
+    "explicacao_erro": "À esquerda de −1 os valores ficam mais negativos: −1,25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q108",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número da tabela da figura à potência de 10 mais próxima.",
+    "imagem": {
+      "descricao": "Tabela com três números: A 89, B 640 e C 8.200.",
+      "arquivo": "9N1.4_q108.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Item A",
+        "100"
+      ],
+      [
+        "Item B",
+        "1.000"
+      ],
+      [
+        "Item C",
+        "10.000"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 89 está mais perto de 100; 640 de 1.000; 8.200 de 10.000.",
+    "explicacao_erro": "Compare a distância de cada número até as potências de 10 vizinhas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q109",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Entre os números −5, −2, 0 e 3, o menor deles é ___.",
+    "alternativas": [
+      "−2",
+      "−5",
+      "0",
+      "3"
+    ],
+    "correta": "B",
+    "conta": "-5",
+    "explicacao_alternativas": {
+      "A": "−2 está mais à direita que −5 na reta.",
+      "C": "0 é maior que qualquer negativo.",
+      "D": "3 é o maior da lista."
+    },
+    "explicacao_acerto": "Correto! −5 é o número mais à esquerda na reta numérica.",
+    "explicacao_erro": "Quanto mais negativo, menor é o número: −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q110",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos na reta numérica da figura. Coloque as letras em ordem decrescente (do maior para o menor).",
+    "imagem": {
+      "descricao": "Reta numérica de −2 a 2 dividida em quartos com os pontos R (−7/4), S (−1/2), T (3/4) e U (5/4).",
+      "arquivo": "9N1.4_q110.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "U",
+      "T",
+      "S",
+      "R"
+    ],
+    "explicacao_acerto": "Correto! Da direita para a esquerda: U > T > S > R.",
+    "explicacao_erro": "Os valores maiores ficam mais à direita na reta numérica.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q111",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela da figura mostra o saldo de quatro contas. Se a Conta C receber um depósito de R$ 100,00, ela continuará sendo a de pior saldo?",
+    "imagem": {
+      "descricao": "Tabela de saldos bancários em reais: A −120, B −45, C −210 e D 15.",
+      "arquivo": "9N1.4_q111.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Não, passará a ter saldo melhor que a Conta A",
+      "Sim, pois −110 é menor que −120",
+      "Sim, pois ficará em −210",
+      "Não, ficará com saldo positivo"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "−110 é maior que −120, não menor.",
+      "C": "Receber depósito aumenta o saldo.",
+      "D": "−210 + 100 = −110 ainda é negativo."
+    },
+    "explicacao_acerto": "Correto! −210 + 100 = −110, que é maior (melhor) que −120 da Conta A.",
+    "explicacao_erro": "Calcule −210 + 100 = −110 e compare com −120.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q112",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Arredonde o número 473 em dois passos.",
+    "passos": [
+      "Qual é a dezena exata mais próxima de 473?",
+      "Qual é a centena exata mais próxima de 473?"
+    ],
+    "correta": [
+      "470",
+      "500"
+    ],
+    "conta": "500",
+    "explicacao_acerto": "Correto! 473 fica mais perto de 470 (dezena) e de 500 (centena).",
+    "explicacao_erro": "Como termina em 3, desce para 470; como 73 ≥ 50, sobe para 500.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q113",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número à dezena exata mais próxima.",
+    "correta": [
+      [
+        "32",
+        "30"
+      ],
+      [
+        "68",
+        "70"
+      ],
+      [
+        "84",
+        "80"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 32 → 30, 68 → 70 e 84 → 80.",
+    "explicacao_erro": "Terminações de 1 a 4 descem; de 5 a 9 sobem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q114",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se aproximarmos o ponto P da figura (4,7) para o inteiro mais próximo, obteremos:",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 10 com o ponto P entre 4 e 5, mais próximo do 5.",
+      "arquivo": "9N1.4_q114.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "4,5"
+    ],
+    "correta": "B",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "A": "4,7 está mais longe do 4 (0,7) do que do 5 (0,3).",
+      "C": "Está a mais de 1 unidade do 6.",
+      "D": "4,5 não é número inteiro."
+    },
+    "explicacao_acerto": "Correto! Como 0,7 ≥ 0,5, arredondamos 4,7 para 5.",
+    "explicacao_erro": "A distância até 5 (0,3) é menor que a distância até 4 (0,7).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q115",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Usando a tabela da figura, Gustavo ordenou três números irracionais. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Tabela de aproximações decimais: raiz de 2 ≈ 1,41; raiz de 3 ≈ 1,73; pi ≈ 3,14.",
+      "arquivo": "9N1.4_q115.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "√2 vale aproximadamente 1,41.",
+      "√3 vale aproximadamente 1,73.",
+      "π vale aproximadamente 3,14.",
+      "Em ordem decrescente: √2 > √3 > π."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "A aproximação de √2 está correta.",
+      "2": "A aproximação de √3 está correta.",
+      "3": "A aproximação de π está correta."
+    },
+    "explicacao_acerto": "Correto! Decrescente começa no maior: π > √3 > √2.",
+    "explicacao_erro": "3,14 > 1,73 > 1,41, logo π > √3 > √2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q116",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Compare as frações 2/3 e 3/4 colocando no mesmo denominador (12) em dois passos.",
+    "passos": [
+      "Qual é o numerador equivalente a 2/3 com denominador 12?",
+      "Qual é o numerador equivalente a 3/4 com denominador 12?"
+    ],
+    "correta": [
+      "8",
+      "9"
+    ],
+    "conta": "12 × 3 / 4",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>; logo <span class=\"frac\"><span>3</span><span>4</span></span> é maior.",
+    "explicacao_erro": "Multiplique 2×4 = 8 e 3×3 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q117",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se dois números negativos forem comparados, qual regra sempre vale?",
+    "alternativas": [
+      "O mais próximo de zero é o maior",
+      "O mais distante de zero é o maior",
+      "Eles têm sempre o mesmo valor",
+      "O de maior módulo é sempre positivo"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Mais à esquerda na reta significa menor.",
+      "C": "Números diferentes ocupam pontos diferentes.",
+      "D": "O sinal continua negativo."
+    },
+    "explicacao_acerto": "Correto! Quanto mais perto de zero, mais à direita está na reta e maior é o número.",
+    "explicacao_erro": "Exemplo: −1 está mais perto de 0 que −5, então −1 > −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q118",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Coloque os cartões da figura em ordem crescente de valor.",
+    "imagem": {
+      "descricao": "Quatro cartões: A raiz de 9, B 7/2, C pi (≈3,14) e D 2,8.",
+      "arquivo": "9N1.4_q118.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! D (2,8) < A (3) < C (≈3,14) < B (3,5).",
+    "explicacao_erro": "Converta: √9 = 3; 7/2 = 3,5; π ≈ 3,14.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q119",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O ponto Q na reta da figura está em 480. Se avançarmos 50 unidades para a direita, a qual marca ele ficará mais próximo?",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1.000 com marcas de 200 em 200 e o ponto Q entre 400 e 600, perto de 480.",
+      "arquivo": "9N1.4_q119.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "200",
+      "400",
+      "800",
+      "600"
+    ],
+    "correta": "D",
+    "conta": "600",
+    "explicacao_alternativas": {
+      "A": "530 está longe de 200.",
+      "B": "530 passou do meio (500).",
+      "C": "530 ainda está longe de 800."
+    },
+    "explicacao_acerto": "Correto! 480 + 50 = 530, que está mais perto de 600 do que de 400.",
+    "explicacao_erro": "Some 480 + 50 = 530; acima de 500 fica mais perto de 600.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q120",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Beatriz analisou os saltos da tabela da figura. Toque na linha em que ela errou.",
+    "imagem": {
+      "descricao": "Tabela de saltos em metros: Lia 1,82; Mia 1,9; Noa 1,75; Pia 1,88.",
+      "arquivo": "9N1.4_q120.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "Lia saltou 1,82 m e Noa saltou 1,75 m.",
+      "Pia saltou 1,88 m.",
+      "Como 1,88 tem mais casas que 1,9, Pia deu o maior salto.",
+      "Logo, Pia venceu a competição."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Os valores de Lia e Noa batem com a tabela.",
+      "2": "O valor de Pia bate com a tabela.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! Iguale as casas: Mia = 1,90 m, que é maior que 1,88 m de Pia.",
+    "explicacao_erro": "1,9 = 1,90 > 1,88, então Mia venceu.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q121",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Hugo comparou A e B na reta numérica da figura. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Reta numérica de −4 a 0 com o ponto A em −3 e o ponto B em −1.",
+      "arquivo": "9N1.4_q121.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "A está localizado em −3.",
+      "B está localizado em −1.",
+      "A distância de A até o zero é 3 unidades.",
+      "Logo, A é maior que B por estar mais longe do zero."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "A realmente está em −3.",
+      "2": "B realmente está em −1.",
+      "3": "A distância até zero é mesmo 3."
+    },
+    "explicacao_acerto": "Correto! Em negativos, estar mais longe do zero torna o número MENOR: −3 < −1.",
+    "explicacao_erro": "O maior é quem está mais à direita na reta (B = −1).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q122",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Fernanda arredondou 6.420 para o milhar mais próximo. Toque na linha em que ela errou.",
+    "linhas": [
+      "O número 6.420 está entre 6.000 e 7.000.",
+      "O ponto médio entre 6.000 e 7.000 é 6.500.",
+      "Como 6.420 < 6.500, ele está mais perto de 7.000.",
+      "Portanto, o arredondamento é 7.000."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Realmente fica entre 6.000 e 7.000.",
+      "2": "A metade é mesmo 6.500.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! Se é menor que 6.500, está mais perto de 6.000.",
+    "explicacao_erro": "6.420 está a 420 de 6.000 e a 580 de 7.000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q123",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela da figura, o submarino que está MAIS PERTO da superfície (maior cota) é o ___.",
+    "imagem": {
+      "descricao": "Tabela de cotas de quatro submarinos: Alfa −35 m, Beta −18 m, Gama −52 m e Delta −9 m.",
+      "arquivo": "9N1.4_q123.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Alfa",
+      "Beta",
+      "Gama",
+      "Delta"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "−35 m é mais fundo que −9 m.",
+      "B": "−18 m é mais fundo que −9 m.",
+      "C": "Gama é o mais profundo (−52 m)."
+    },
+    "explicacao_acerto": "Correto! −9 é o maior número da tabela, ou seja, mais próximo de zero.",
+    "explicacao_erro": "A maior cota é o número negativo mais próximo de zero: −9 m (Delta).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q124",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se multiplicarmos 4,5 por 10, o resultado ficará entre quais dezenas exatas?",
+    "alternativas": [
+      "40 e 50",
+      "4 e 5",
+      "400 e 500",
+      "30 e 40"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Não multiplicou por 10.",
+      "C": "Multiplicou por 100.",
+      "D": "45 é maior que 40."
+    },
+    "explicacao_acerto": "Correto! 4,5 × 10 = 45, exatamente no meio entre 40 e 50.",
+    "explicacao_erro": "4,5 × 10 = 45, que fica entre 40 e 50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q125",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Diego quis dizer qual inteiro vem imediatamente antes de −4,3. Toque na linha em que ele errou.",
+    "linhas": [
+      "O número −4,3 é negativo.",
+      "Ele está localizado entre −4 e −5 na reta numérica.",
+      "Como 4 é menor que 5, o número à esquerda de −4,3 é −4.",
+      "Logo, −4 < −4,3."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "−4,3 é negativo.",
+      "2": "Está realmente entre −5 e −4.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! À esquerda de −4,3 está −5 (pois −5 < −4,3 < −4).",
+    "explicacao_erro": "O número menor que −4,3 é −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q126",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Alice comparou <span class=\"frac\"><span>5</span><span>6</span></span> e <span class=\"frac\"><span>5</span><span>8</span></span>. Toque na linha em que ela errou.",
+    "linhas": [
+      "As duas frações têm o mesmo numerador (5).",
+      "Os denominadores são 6 e 8.",
+      "Como 8 é maior que 6, cada oitavo é maior que cada sexto.",
+      "Por isso, <span class=\"frac\"><span>5</span><span>8</span></span> > <span class=\"frac\"><span>5</span><span>6</span></span>."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Ambas têm numerador 5.",
+      "2": "Os denominadores são 6 e 8.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! Quanto maior o denominador, menores são as fatias: <span class=\"frac\"><span>5</span><span>6</span></span> > <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_erro": "Dividir em 6 partes dá pedaços maiores que dividir em 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q127",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada trilha da tabela da figura à sua classificação de comprimento.",
+    "imagem": {
+      "descricao": "Tabela de trilhas: P 2,4 km; Q 2,08 km; R 2,75 km.",
+      "arquivo": "9N1.4_q127.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Trilha P",
+        "intermediária"
+      ],
+      [
+        "Trilha Q",
+        "mais curta"
+      ],
+      [
+        "Trilha R",
+        "mais longa"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2,08 < 2,40 < 2,75.",
+    "explicacao_erro": "Compare com duas casas: 2,08; 2,40 e 2,75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q128",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Coloque os pontos da tabela da figura em ordem crescente (do menor para o maior).",
+    "imagem": {
+      "descricao": "Tabela com quatro números negativos: E −1,2; F −0,75; G −1,05; H −0,5.",
+      "arquivo": "9N1.4_q128.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "E",
+      "G",
+      "F",
+      "H"
+    ],
+    "explicacao_acerto": "Correto! −1,20 < −1,05 < −0,75 < −0,50.",
+    "explicacao_erro": "Nos negativos, comece pelo mais afastado de zero: E (−1,2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q129",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número 2.300 está mais próximo da potência de 10 igual a ___.",
+    "alternativas": [
+      "1.000",
+      "100",
+      "10.000",
+      "10"
+    ],
+    "correta": "A",
+    "conta": "1000",
+    "explicacao_alternativas": {
+      "B": "Está a 2.200 de 100.",
+      "C": "Está a 7.700 de 10.000.",
+      "D": "Está muito longe de 10."
+    },
+    "explicacao_acerto": "Correto! 2.300 está a 1.300 de 1.000 e a 7.700 de 10.000.",
+    "explicacao_erro": "Entre 1.000 e 10.000, o mais próximo de 2.300 é 1.000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q130",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números inteiros em ordem crescente.",
+    "correta": [
+      "-8",
+      "-3",
+      "0",
+      "4"
+    ],
+    "explicacao_acerto": "Correto! −8 < −3 < 0 < 4.",
+    "explicacao_erro": "Negativos vêm antes do zero, do mais negativo para o mais próximo de zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q131",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico da figura mostra visitantes em quatro dias. Responda em dois passos.",
+    "imagem": {
+      "descricao": "Gráfico de barras de visitantes: Seg 32, Ter 45, Qua 28 e Qui 50.",
+      "arquivo": "9N1.4_q131.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Arredonde o número de visitantes de terça-feira (45) para a dezena acima.",
+      "Qual foi o total de visitantes nos dois dias mais cheios (Ter e Qui)?"
+    ],
+    "correta": [
+      "50",
+      "95"
+    ],
+    "conta": "45 + 50",
+    "explicacao_acerto": "Correto! 45 arredonda para 50, e 45 + 50 = 95 visitantes.",
+    "explicacao_erro": "Some os dois maiores valores: 45 + 50 = 95.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q132",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque os cartões da figura em ordem decrescente.",
+    "imagem": {
+      "descricao": "Quatro cartões: A 3,42; B 3,09; C 3,4; D 3,19.",
+      "arquivo": "9N1.4_q132.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! 3,42 > 3,40 > 3,19 > 3,09.",
+    "explicacao_erro": "Escreva 3,4 como 3,40 para comparar os centésimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q133",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número decimal 0,048 arredondado para a casa dos centésimos é ___.",
+    "alternativas": [
+      "0,04",
+      "0,5",
+      "0,48",
+      "0,05"
+    ],
+    "correta": "D",
+    "conta": "0,05",
+    "explicacao_alternativas": {
+      "A": "Descartou o 8 sem arredondar para cima.",
+      "B": "Mudou a ordem para décimos.",
+      "C": "Deslocou a vírgula uma casa."
+    },
+    "explicacao_acerto": "Correto! Como o milésimo é 8 (≥ 5), arredonda-se para 0,05.",
+    "explicacao_erro": "Olhe a 3ª casa (8): como é 5 ou mais, suba o 4 para 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q134",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se dobrarmos o número −2, o novo valor ficará:",
+    "alternativas": [
+      "Mais perto de zero",
+      "Mais à esquerda na reta (menor: −4)",
+      "Igual a 4 positivo",
+      "Exatamente no zero"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Dobrar negativo o afasta do zero.",
+      "C": "2 × (−2) continua negativo.",
+      "D": "−2 + 2 = 0, não 2 × (−2)."
+    },
+    "explicacao_acerto": "Correto! 2 × (−2) = −4, que fica mais à esquerda que −2.",
+    "explicacao_erro": "Dobrar −2 dá −4, menor que −2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q135",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número √25 é exatamente igual a ___.",
+    "alternativas": [
+      "25",
+      "12,5",
+      "2,5",
+      "5"
+    ],
+    "correta": "D",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "A": "Não tirou a raiz.",
+      "B": "Dividiu por 2 em vez de achar a raiz quadrada.",
+      "C": "2,5² = 6,25."
+    },
+    "explicacao_acerto": "Correto! 5 × 5 = 25, logo √25 = 5.",
+    "explicacao_erro": "Procure o número positivo que multiplicado por si mesmo dá 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q136",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Compare os preços da tabela da figura em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de preços em reais: L1 48,50; L2 51,20; L3 46,80; L4 49,00.",
+      "arquivo": "9N1.4_q136.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Qual é o menor preço da tabela (em reais)?",
+      "Qual é a economia ao comprar na loja mais barata em vez da mais cara?"
+    ],
+    "correta": [
+      "46,8",
+      "4,4"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "51,2 - 46,8",
+    "explicacao_acerto": "Correto! Menor: R$ 46,80 (L3); maior: R$ 51,20 (L2); economia R$ 4,40.",
+    "explicacao_erro": "Subtraia 46,80 de 51,20 para encontrar R$ 4,40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q137",
+    "habilidade": "9N1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre o ponto médio entre 2 e 6 em dois passos.",
+    "passos": [
+      "Qual é a soma 2 + 6?",
+      "Qual é a metade dessa soma (ponto médio)?"
+    ],
+    "correta": [
+      "8",
+      "4"
+    ],
+    "conta": "(2 + 6) / 2",
+    "explicacao_acerto": "Correto! (2 + 6) ÷ 2 = 4.",
+    "explicacao_erro": "Some 2 + 6 = 8 e divida por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q138",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as potências de 10 em ordem crescente.",
+    "correta": [
+      "10",
+      "100",
+      "1000",
+      "10000"
+    ],
+    "explicacao_acerto": "Correto! 10¹ < 10² < 10³ < 10⁴.",
+    "explicacao_erro": "Ordene pelo número de zeros: 1, 2, 3 e 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q139",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os inteiros 0, −1, 2 e −10 em ordem crescente (do menor para o maior).",
+    "correta": [
+      "-10",
+      "-1",
+      "0",
+      "2"
+    ],
+    "explicacao_acerto": "Correto! −10 < −1 < 0 < 2.",
+    "explicacao_erro": "Comece pelo menor negativo (−10) e termine no positivo (2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q140",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O ponto Z da figura está em 5,6. Se subtrairmos 0,8 de Z, o novo ponto ficará:",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 10 com o ponto Z em 5,6, pouco à direita do 5.",
+      "arquivo": "9N1.4_q140.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Entre 5 e 6",
+      "Exatamente em 5",
+      "Entre 4 e 5",
+      "Entre 6 e 7"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Subtrair 0,8 faz passar abaixo de 5.",
+      "B": "5,6 − 0,6 = 5, mas subtraímos 0,8.",
+      "D": "Subtrair move para a esquerda."
+    },
+    "explicacao_acerto": "Correto! 5,6 − 0,8 = 4,8, que fica entre 4 e 5.",
+    "explicacao_erro": "5,6 − 0,8 = 4,8, à esquerda do 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q141",
+    "habilidade": "9N1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Marcos arredondou 342 para a centena exata mais próxima. Toque na linha em que ele errou.",
+    "linhas": [
+      "342 está entre 300 e 400.",
+      "O meio entre 300 e 400 é 350.",
+      "342 é menor que 350.",
+      "Logo, arredondo 342 para 400."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Realmente fica entre 300 e 400.",
+      "2": "O meio é 350.",
+      "3": "342 < 350."
+    },
+    "explicacao_acerto": "Correto! Sendo menor que 350, o arredondamento é 300.",
+    "explicacao_erro": "342 está mais perto de 300 do que de 400.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q142",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Entre dois inteiros consecutivos como 3 e 4, em qual intervalo fica o número √14?",
+    "alternativas": [
+      "Entre 2 e 3",
+      "Entre 4 e 5",
+      "Entre 3 e 4, mais perto do 4",
+      "Exatamente em 3,5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "2² = 4 e 3² = 9, ambos menores que 14.",
+      "B": "4² = 16 já passou de 14.",
+      "D": "3,5² = 12,25, menor que 14."
+    },
+    "explicacao_acerto": "Correto! 9 < 14 < 16 e 14 está mais perto de 16 (diferença 2) que de 9 (diferença 5).",
+    "explicacao_erro": "Compare 14 com 9 (3²) e 16 (4²).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q143",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada raiz quadrada aos dois inteiros consecutivos que a cercam.",
+    "correta": [
+      [
+        "√5",
+        "entre 2 e 3"
+      ],
+      [
+        "√12",
+        "entre 3 e 4"
+      ],
+      [
+        "√20",
+        "entre 4 e 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 4 < 5 < 9; 9 < 12 < 16; 16 < 20 < 25.",
+    "explicacao_erro": "Compare cada número com os quadrados perfeitos: 4, 9, 16 e 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q144",
+    "habilidade": "9N1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O número 768 arredondado para a centena exata mais próxima é ___.",
+    "alternativas": [
+      "700",
+      "760",
+      "800",
+      "770"
+    ],
+    "correta": "C",
+    "conta": "800",
+    "explicacao_alternativas": {
+      "A": "768 já passou de 750.",
+      "B": "760 é dezena, não centena.",
+      "D": "770 é dezena, não centena."
+    },
+    "explicacao_acerto": "Correto! Como 68 ≥ 50, arredonda-se para cima: 800.",
+    "explicacao_erro": "Entre 700 e 800, 768 está mais perto de 800.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q145",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número ao múltiplo de 1.000 mais próximo.",
+    "correta": [
+      [
+        "2.340",
+        "2.000"
+      ],
+      [
+        "4.610",
+        "5.000"
+      ],
+      [
+        "8.920",
+        "9.000"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2.340 → 2.000; 4.610 → 5.000; 8.920 → 9.000.",
+    "explicacao_erro": "Observe as centenas: abaixo de 500 desce; 500 ou mais sobe.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q146",
+    "habilidade": "9N1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número negativo ao número positivo de mesmo valor absoluto (oposto).",
+    "correta": [
+      [
+        "−3/4",
+        "0,75"
+      ],
+      [
+        "−1/5",
+        "0,2"
+      ],
+      [
+        "−3/2",
+        "1,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Basta trocar o sinal e converter a fração para decimal.",
+    "explicacao_erro": "Converta: 3/4 = 0,75; 1/5 = 0,2; 3/2 = 1,5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q147",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os decimais 0,4; 0,35; 0,45 e 0,3 têm quantidades diferentes de casas. Coloque-os em ordem crescente.",
+    "correta": [
+      "0,3",
+      "0,35",
+      "0,4",
+      "0,45"
+    ],
+    "explicacao_acerto": "Correto! 0,30 < 0,35 < 0,40 < 0,45.",
+    "explicacao_erro": "Iguale as casas decimais com zero à direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.4_q148",
+    "habilidade": "9N1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se somarmos 1 a todos os números de uma lista ordenada (do menor para o maior), o que acontece com a ordem?",
+    "alternativas": [
+      "A ordem se inverte",
+      "A ordem permanece exatamente a mesma",
+      "Todos ficam iguais",
+      "Os negativos sempre passam a ser os maiores"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somar constante não inverte ordem.",
+      "C": "Todos avançam 1 unidade igual.",
+      "D": "Continuam menores que os positivos."
+    },
+    "explicacao_acerto": "Correto! Somar o mesmo número desloca todos para a direita sem alterar a ordem.",
+    "explicacao_erro": "Se a < b, então a + 1 < b + 1 sempre.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

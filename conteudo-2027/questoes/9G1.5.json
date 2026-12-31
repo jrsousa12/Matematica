@@ -1570,5 +1570,186 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.5_q090",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo externo do triângulo mede 125° e um dos ângulos internos não adjacentes mede 50°. Qual é a medida do ângulo x?",
+    "alternativas": [
+      "55°",
+      "75°",
+      "175°",
+      "65°"
+    ],
+    "correta": "B",
+    "conta": "125 - 50",
+    "explicacao_alternativas": {
+      "A": "55° é o ângulo suplementar de 125° (180° − 125°), não o ângulo x.",
+      "C": "Somou 125° + 50° em vez de subtrair.",
+      "D": "Errou a subtração 125° − 50°."
+    },
+    "imagem": {
+      "descricao": "Triângulo com ângulos internos 50° e x, e ângulo externo adjacente ao terceiro vértice medindo 125°.",
+      "arquivo": "9G1.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O ângulo externo é igual à soma dos dois internos não adjacentes: 50° + x = 125° → x = 75°.",
+    "explicacao_erro": "Use o teorema do ângulo externo: x = 125° − 50° = 75°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q091",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No triângulo da figura, dois ângulos internos medem 60° e 70°. Qual é a medida do ângulo y?",
+    "alternativas": [
+      "60°",
+      "130°",
+      "40°",
+      "50°"
+    ],
+    "correta": "D",
+    "conta": "180 - (60 + 70)",
+    "explicacao_alternativas": {
+      "A": "60° daria soma total de 190°.",
+      "B": "130° é a soma dos dois ângulos dados (60° + 70°).",
+      "C": "40° daria soma total de 170°."
+    },
+    "imagem": {
+      "descricao": "Triângulo com ângulos internos de 60°, 70° e y.",
+      "arquivo": "9G1.5_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos internos é 180°: y = 180° − (60° + 70°) = 50°.",
+    "explicacao_erro": "Subtraia a soma de 60° + 70° de 180°: 180° − 130° = 50°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q092",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No triângulo isósceles da figura, o ângulo do vértice mede 40° e os dois ângulos da base medem x cada um. Qual é o valor de x (em graus)? Escreva apenas o número.",
+    "resposta": "70",
+    "forma": "decimal",
+    "conta": "(180 - 40) ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "140",
+        "motivo": "Calculou 180° − 40° sem dividir por 2."
+      },
+      {
+        "resposta": "50",
+        "motivo": "Considerou soma total diferente de 180°."
+      }
+    ],
+    "imagem": {
+      "descricao": "Triângulo isósceles com dois lados iguais marcados, ângulo do topo de 40° e ângulos da base marcados como x.",
+      "arquivo": "9G1.5_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Temos 2x + 40° = 180° → 2x = 140° → x = 70°.",
+    "explicacao_erro": "Subtraia 40° de 180° e divida igualmente entre os dois ângulos x: 140° ÷ 2 = 70°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q093",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo tem dois ângulos internos medindo 45° e 90°. Qual é a medida do terceiro ângulo interno (em graus)? Escreva apenas o número.",
+    "resposta": "45",
+    "forma": "decimal",
+    "conta": "180 - 45 - 90",
+    "erros_previstos": [
+      {
+        "resposta": "135",
+        "motivo": "Somou 45° + 90° sem subtrair de 180°."
+      },
+      {
+        "resposta": "55",
+        "motivo": "Errou a subtração 90° − 45°."
+      }
+    ],
+    "explicacao_acerto": "Correto! 180° − (45° + 90°) = 180° − 135° = 45°.",
+    "explicacao_erro": "A soma dos três ângulos é 180°: 180° − 135° = 45°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q094",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Com quais das medidas abaixo NÃO é possível construir um triângulo?",
+    "alternativas": [
+      "2 cm, 3 cm e 6 cm",
+      "3 cm, 4 cm e 5 cm",
+      "5 cm, 5 cm e 8 cm",
+      "4 cm, 6 cm e 7 cm"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 + 4 = 7 > 5, forma triângulo.",
+      "C": "5 + 5 = 10 > 8, forma triângulo.",
+      "D": "4 + 6 = 10 > 7, forma triângulo."
+    },
+    "explicacao_acerto": "Correto! Pela condição de existência, 2 + 3 = 5, que é menor que 6, logo não fecha um triângulo.",
+    "explicacao_erro": "A soma dos dois menores lados deve ser maior que o maior lado. Em 2, 3 e 6: 2 + 3 < 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q095",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em todo triângulo, ao maior ângulo interno sempre se opõe:",
+    "alternativas": [
+      "O menor lado",
+      "O lado intermediário",
+      "O maior lado",
+      "Um lado igual à soma dos outros dois"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Ao menor lado opõe-se o menor ângulo.",
+      "B": "Ao lado intermediário opõe-se o ângulo intermediário.",
+      "D": "Nenhum lado pode ser igual à soma dos outros dois."
+    },
+    "explicacao_acerto": "Correto! Em qualquer triângulo, o maior ângulo está sempre oposto ao maior lado.",
+    "explicacao_erro": "Quanto maior a abertura do ângulo, maior é o lado oposto a ele.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

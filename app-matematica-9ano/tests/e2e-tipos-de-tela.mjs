@@ -41,7 +41,7 @@ async function conferirQuestao(P, t, q, foto) {
   const enunciado = await caixa(page, '.enunciado-linha');
   const resposta = await caixa(page, '.card--questao > :is(.alternativas, .digitada, [data-novo])');
   const aoLado = resposta.x >= enunciado.x + enunciado.width;
-  ok(aoLado === Boolean(t.deitado || (t.colunas && q.figura)), `${onde}: resposta ${aoLado ? 'ao lado do' : 'embaixo do'} enunciado`);
+  ok(aoLado === Boolean(t.deitado || (t.colunas && (q.figura || q.imagem))), `${onde}: resposta ${aoLado ? 'ao lado do' : 'embaixo do'} enunciado`);
   if (t.deitado && !t.letra && ['multipla_escolha', 'numerica'].includes(q.tipo)) {
     const fim = await caixa(page, q.tipo === 'numerica' ? '.tecla[data-tecla="0"]' : '.alternativas');
     ok(fim.y + fim.height <= t.h, `${onde}: a resposta inteira cabe sem rolar (termina em ${Math.round(fim.y + fim.height)} de ${t.h})`);

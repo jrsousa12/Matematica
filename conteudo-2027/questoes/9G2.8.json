@@ -2224,5 +2224,287 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.8_q089",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos A(1, 1) e B(5, 4) representados no plano cartesiano da figura? Escreva apenas o número.",
+    "resposta": "5",
+    "forma": "decimal",
+    "conta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou Δx + Δy (4 + 3) em vez de aplicar Pitágoras."
+      }
+    ],
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento ligando os pontos A(1, 1) e B(5, 4).",
+      "arquivo": "9G2.8_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Δx = 4 e Δy = 3, logo d = √(4² + 3²) = √25 = 5.",
+    "explicacao_erro": "Use d = √((5 − 1)² + (4 − 1)²) = √(16 + 9) = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q090",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio M do segmento AB mostrado na figura, com A(0, 2) e B(4, 4)?",
+    "alternativas": [
+      "(2, 2)",
+      "(2, 3)",
+      "(4, 6)",
+      "(1, 3)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Errou a média das coordenadas y: (2 + 4) ÷ 2 = 3.",
+      "C": "Somou as coordenadas sem dividir por 2.",
+      "D": "Errou a média de x: (0 + 4) ÷ 2 = 2."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento ligando A(0, 2) a B(4, 4).",
+      "arquivo": "9G2.8_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! M = ((0 + 4) ÷ 2, (2 + 4) ÷ 2) = (2, 3).",
+    "explicacao_erro": "Calcule a média de cada coordenada: ((0 + 4) ÷ 2, (2 + 4) ÷ 2) = (2, 3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q091",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre P(−2, 1) e Q(4, 1) no plano cartesiano da figura?",
+    "alternativas": [
+      "6",
+      "2",
+      "4",
+      "8"
+    ],
+    "correta": "A",
+    "conta": "4 - (-2)",
+    "explicacao_alternativas": {
+      "B": "Subtraiu 4 − 2 ignorando o sinal negativo de −2.",
+      "C": "Informou apenas a coordenada x de Q.",
+      "D": "Somou 2 unidades a mais."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento horizontal ligando P(−2, 1) a Q(4, 1).",
+      "arquivo": "9G2.8_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como y é igual em ambos, d = 4 − (−2) = 6 unidades.",
+    "explicacao_erro": "Subtraia as coordenadas x: 4 − (−2) = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q092",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos A(−3, −2) e B(3, 6) mostrados na figura? Escreva apenas o número.",
+    "resposta": "10",
+    "forma": "decimal",
+    "conta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou Δx + Δy (6 + 8) em vez de aplicar Pitágoras."
+      }
+    ],
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento ligando A(−3, −2) a B(3, 6).",
+      "arquivo": "9G2.8_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Δx = 6 e Δy = 8, logo d = √(6² + 8²) = √100 = 10.",
+    "explicacao_erro": "Use d = √((3 − (−3))² + (6 − (−2))²) = √(36 + 64) = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q093",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio do segmento MN da figura, com M(2, 0) e N(2, 4)?",
+    "alternativas": [
+      "(2, 4)",
+      "(0, 2)",
+      "(2, 2)",
+      "(4, 4)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Esse é o próprio ponto N.",
+      "B": "Inverteu x e y.",
+      "D": "Somou as coordenadas sem dividir por 2."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento vertical ligando M(2, 0) a N(2, 4).",
+      "arquivo": "9G2.8_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A média de x é 2 e a média de y é (0 + 4) ÷ 2 = 2: ponto médio (2, 2).",
+    "explicacao_erro": "Calcule ((2 + 2) ÷ 2, (0 + 4) ÷ 2) = (2, 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q094",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio do segmento AB da figura, sabendo que A(−2, 3) e B(4, −1)?",
+    "alternativas": [
+      "(2, 2)",
+      "(1, 1)",
+      "(3, 2)",
+      "(−1, 1)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou as coordenadas sem dividir por 2.",
+      "C": "Errou a soma −2 + 4 ou 3 − 1.",
+      "D": "Trocou o sinal da coordenada x."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento ligando A(−2, 3) a B(4, −1).",
+      "arquivo": "9G2.8_q094.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! xM = (−2 + 4) ÷ 2 = 1 e yM = (3 + (−1)) ÷ 2 = 1, logo M(1, 1).",
+    "explicacao_erro": "Faça a média das coordenadas: ((−2 + 4) ÷ 2, (3 − 1) ÷ 2) = (1, 1).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q095",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A distância entre a origem (0, 0) e o ponto (3, 4) no plano cartesiano é exatamente 5 unidades.",
+    "correta": true,
+    "explicacao_acerto": "Correto! d = √(3² + 4²) = √25 = 5 unidades.",
+    "explicacao_erro": "É verdadeiro: pelo teorema de Pitágoras, √(9 + 16) = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q096",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio do segmento de extremos (0, 0) e (6, 8)?",
+    "alternativas": [
+      "(6, 8)",
+      "(2, 4)",
+      "(3, 8)",
+      "(3, 4)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não dividiu por 2.",
+      "B": "Dividiu x por 3 em vez de 2.",
+      "C": "Dividiu apenas x por 2."
+    },
+    "explicacao_acerto": "Correto! M = (6 ÷ 2, 8 ÷ 2) = (3, 4).",
+    "explicacao_erro": "Divida ambas as coordenadas por 2: (3, 4).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q097",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos (2, 1) e (2, 6)?",
+    "alternativas": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "correta": "A",
+    "conta": "6 - 1",
+    "explicacao_alternativas": {
+      "B": "Somou 6 + 1 em vez de subtrair.",
+      "C": "Errou a subtração 6 − 1.",
+      "D": "Informou apenas a coordenada final y."
+    },
+    "explicacao_acerto": "Correto! Como x é igual nos dois pontos, d = 6 − 1 = 5.",
+    "explicacao_erro": "Calcule 6 − 1 = 5 unidades.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q098",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A distância entre a origem (0, 0) e o ponto (6, 8) é igual a quantas unidades? Escreva apenas o número.",
+    "resposta": "10",
+    "forma": "decimal",
+    "conta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou 6 + 8 em vez de aplicar Pitágoras."
+      }
+    ],
+    "explicacao_acerto": "Correto! d = √(6² + 8²) = √(36 + 64) = √100 = 10.",
+    "explicacao_erro": "Aplique Pitágoras: √(6² + 8²) = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Quatro cartões com múltiplos de 7 fora de ordem: 28, 14, 42 e 21.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <rect x="45" y="55" width="140" height="80" rx="10" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="115" y="102" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a1f36">28</text>
+  <rect x="215" y="55" width="140" height="80" rx="10" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="285" y="102" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a1f36">14</text>
+  <rect x="45" y="165" width="140" height="80" rx="10" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="115" y="212" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a1f36">42</text>
+  <rect x="215" y="165" width="140" height="80" rx="10" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="285" y="212" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a1f36">21</text>
+</svg>

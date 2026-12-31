@@ -1739,5 +1739,159 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.7_q090",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Os dois retângulos da figura são semelhantes. Se o menor mede 4 cm × 6 cm e a altura do maior é 10 cm, qual é a medida x da base do retângulo maior?",
+    "alternativas": [
+      "12 cm",
+      "14 cm",
+      "16 cm",
+      "15 cm"
+    ],
+    "correta": "D",
+    "conta": "(6 × 10) ÷ 4",
+    "explicacao_alternativas": {
+      "A": "12 cm é o dobro de 6, mas a razão é 10 ÷ 4 = 2,5.",
+      "B": "Somou 6 + 6 + 2 ou fez 6 + 8.",
+      "C": "Errou a multiplicação 6 × 2,5."
+    },
+    "imagem": {
+      "descricao": "Dois retângulos semelhantes: o menor tem altura 4 e base 6 cm; o maior tem altura 10 e base x.",
+      "arquivo": "9G1.7_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A razão de semelhança é 10 ÷ 4 = 2,5. Assim, x = 6 × 2,5 = 15 cm.",
+    "explicacao_erro": "Monte a proporção: 4 ÷ 10 = 6 ÷ x → 4x = 60 → x = 15 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q091",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos retângulos da figura são semelhantes. Qual é o valor de x? Escreva apenas o número.",
+    "resposta": "8",
+    "forma": "decimal",
+    "conta": "(4 × 6) ÷ 3",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 3 + 4 em vez de usar a razão de semelhança (dobro)."
+      },
+      {
+        "resposta": "10",
+        "motivo": "Somou 6 + 4."
+      }
+    ],
+    "imagem": {
+      "descricao": "Dois triângulos retângulos semelhantes: o menor com catetos 3 e 4; o maior com catetos 6 e x.",
+      "arquivo": "9G1.7_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como o cateto vertical dobrou (de 3 para 6), o horizontal também dobra: x = 4 × 2 = 8.",
+    "explicacao_erro": "Use a razão 6 ÷ 3 = 2. Multiplicando 4 por 2, temos x = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q092",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em dois polígonos semelhantes, os lados correspondentes são proporcionais e os ângulos correspondentes são:",
+    "alternativas": [
+      "Multiplicados pela razão de semelhança",
+      "Congruentes (têm a mesma medida)",
+      "Suplementares (somam 180°)",
+      "Sempre retos (90°)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Ampliar ou reduzir uma figura não muda a abertura dos seus ângulos.",
+      "C": "Ângulos correspondentes são iguais, não somam 180°.",
+      "D": "Polígonos semelhantes podem ter ângulos agudos ou obtusos."
+    },
+    "explicacao_acerto": "Correto! Na semelhança de polígonos, os ângulos correspondentes mantêm sempre a mesma medida.",
+    "explicacao_erro": "A semelhança preserva a forma, logo os ângulos correspondentes são congruentes (iguais).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q093",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos da figura são semelhantes, sendo o maior o dobro do menor em todas as medidas lineares. Se o ângulo correspondente no triângulo menor mede 52°, quanto mede o ângulo α?",
+    "alternativas": [
+      "104°",
+      "26°",
+      "52°",
+      "128°"
+    ],
+    "correta": "C",
+    "conta": "52",
+    "explicacao_alternativas": {
+      "A": "Dobrou o ângulo, mas ângulos não mudam na semelhança.",
+      "B": "Dividiu o ângulo por 2.",
+      "D": "Calculou o suplemento 180° − 52°."
+    },
+    "imagem": {
+      "descricao": "Dois triângulos semelhantes com um par de ângulos correspondentes marcados como 52° e α.",
+      "arquivo": "9G1.7_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Ângulos correspondentes em triângulos semelhantes são sempre iguais: α = 52°.",
+    "explicacao_erro": "Na semelhança, apenas os lados são multiplicados por 2; o ângulo permanece 52°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q094",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um quadrado de lado 3 cm foi ampliado para um quadrado semelhante de lado 9 cm. Qual é a razão de semelhança da ampliação (maior ÷ menor)?",
+    "alternativas": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ],
+    "correta": "A",
+    "conta": "9 ÷ 3",
+    "explicacao_alternativas": {
+      "B": "6 é a diferença 9 − 3, não a razão.",
+      "C": "9 é a medida do lado maior.",
+      "D": "27 é o produto 3 × 9."
+    },
+    "explicacao_acerto": "Correto! A razão de semelhança é 9 ÷ 3 = 3.",
+    "explicacao_erro": "Divida o lado da figura maior pelo lado correspondente da menor: 9 ÷ 3 = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

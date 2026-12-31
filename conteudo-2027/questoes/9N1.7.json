@@ -1702,5 +1702,1459 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.7_q102",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada barra da figura à fração que representa a parte hachurada.",
+    "imagem": {
+      "descricao": "Três barras horizontais divididas em partes iguais: A com 3 de 4 hachuradas, B com 2 de 5 e C com 5 de 6.",
+      "arquivo": "9N1.7_q102.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Barra A",
+        "3/4"
+      ],
+      [
+        "Barra B",
+        "2/5"
+      ],
+      [
+        "Barra C",
+        "5/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A tem 3 de 4 (<span class=\"frac\"><span>3</span><span>4</span></span>), B tem 2 de 5 (<span class=\"frac\"><span>2</span><span>5</span></span>) e C tem 5 de 6 (<span class=\"frac\"><span>5</span><span>6</span></span>).",
+    "explicacao_erro": "Conte o total de divisões iguais de cada barra (denominador) e quantas partes estão hachuradas (numerador).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q103",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Três pizzas de mesmo tamanho foram divididas em fatias iguais, como mostra a figura. Ligue cada pizza à fração consumida (hachurada).",
+    "imagem": {
+      "descricao": "Três círculos divididos em setores iguais: A com 1 de 3 hachurado, B com 5 de 8 e C com 3 de 5.",
+      "arquivo": "9N1.7_q103.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Pizza A",
+        "1/3"
+      ],
+      [
+        "Pizza B",
+        "5/8"
+      ],
+      [
+        "Pizza C",
+        "3/5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A representa <span class=\"frac\"><span>1</span><span>3</span></span>, B representa <span class=\"frac\"><span>5</span><span>8</span></span> e C representa <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "Em cada círculo, o denominador é o total de setores e o numerador é a quantidade hachurada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q104",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, cada barra vale 1 inteiro. Tiago tentou escrever a fração imprópria da parte hachurada. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Duas barras inteiras idênticas divididas em 5 partes iguais cada: a barra 1 está toda hachurada e a barra 2 tem 2 partes hachuradas.",
+      "arquivo": "9N1.7_q104.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "Cada barra inteira está dividida em 5 partes iguais.",
+      "No total há 7 partes hachuradas em 10 partes desenhadas.",
+      "Então a fração imprópria representada é <span class=\"frac\"><span>7</span><span>10</span></span>.",
+      "Em forma mista, isso corresponde a 0 inteiros e 7 décimos."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Cada barra realmente tem 5 divisões iguais.",
+      "2": "De fato há 7 partes hachuradas e 10 divisões somando as duas barras.",
+      "4": "Segue de forma coerente o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! O denominador é o número de partes de UMA barra (5), não das duas juntas. A fração certa é <span class=\"frac\"><span>7</span><span>5</span></span>.",
+    "explicacao_erro": "O inteiro tem 5 partes, então 7 partes hachuradas formam <span class=\"frac\"><span>7</span><span>5</span></span>, e não <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q105",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na barra da figura, a fração que FALTA hachurar para completar o inteiro é ___.",
+    "imagem": {
+      "descricao": "Uma barra horizontal dividida em 8 partes iguais, com 5 partes hachuradas e 3 em branco.",
+      "arquivo": "9N1.7_q105.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "C",
+    "conta": "3/8",
+    "explicacao_alternativas": {
+      "A": "Essa é a fração já hachurada, não a que falta.",
+      "B": "Dividiu as partes em branco pelas hachuradas, não pelo total.",
+      "D": "Metade de 8 partes seriam 4 partes em branco, não 3."
+    },
+    "explicacao_acerto": "Correto! Há 3 partes em branco de 8 no total, ou seja, <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_erro": "Subtraia 5 de 8: faltam 3 partes de 8, dando <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q106",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um painel de azulejos está representado na figura. Determine, em dois passos, a fração irredutível da área hachurada.",
+    "imagem": {
+      "descricao": "Malha retangular com 4 colunas e 3 linhas de quadradinhos iguais, sendo 9 quadradinhos hachurados.",
+      "arquivo": "9N1.7_q106.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantos quadradinhos há ao todo no painel?",
+      "Qual é a fração irredutível hachurada?"
+    ],
+    "correta": [
+      "12",
+      "3/4"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "9 / 12",
+    "explicacao_acerto": "Correto! O painel tem 4 × 3 = 12 quadradinhos, e <span class=\"frac\"><span>9</span><span>12</span></span> simplificado por 3 dá <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Multiplique 4 × 3 = 12. Depois simplifique <span class=\"frac\"><span>9</span><span>12</span></span> dividindo por 3 para obter <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q107",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, cada barra vale 1 inteiro. Ligue cada linha (A, B e C) à fração imprópria correspondente à parte hachurada.",
+    "imagem": {
+      "descricao": "Três linhas com duas barras unitárias cada: A tem 7 quartos hachurados, B tem 5 terços e C tem 11 sextos.",
+      "arquivo": "9N1.7_q107.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Linha A",
+        "7/4"
+      ],
+      [
+        "Linha B",
+        "5/3"
+      ],
+      [
+        "Linha C",
+        "11/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = <span class=\"frac\"><span>7</span><span>4</span></span>, B = <span class=\"frac\"><span>5</span><span>3</span></span> e C = <span class=\"frac\"><span>11</span><span>6</span></span>.",
+    "explicacao_erro": "Mantenha o número de divisões de uma única barra no denominador e some todas as partes hachuradas da linha no numerador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q108",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto P corresponde à fração imprópria ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 3 com cada unidade dividida em 4 partes iguais e o ponto P marcado no primeiro traço após o 2.",
+      "arquivo": "9N1.7_q108.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>4</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>7</span><span>4</span></span>",
+      "<span class=\"frac\"><span>5</span><span>2</span></span>"
+    ],
+    "correta": "A",
+    "conta": "2 + 1/4",
+    "explicacao_alternativas": {
+      "B": "Dividiu pelo total de traços até o 3 em vez do número de divisões de uma unidade.",
+      "C": "É o ponto um traço antes do 2.",
+      "D": "Corresponde a 2,5, que fica no segundo traço após o 2."
+    },
+    "explicacao_acerto": "Correto! 2 inteiros são <span class=\"frac\"><span>8</span><span>4</span></span>; mais <span class=\"frac\"><span>1</span><span>4</span></span> resulta em <span class=\"frac\"><span>9</span><span>4</span></span>.",
+    "explicacao_erro": "Cada unidade tem 4 quartos, então 2 + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q109",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Bia simplificou a fração hachurada do hexágono da figura. Toque na linha em que ela cometeu um erro.",
+    "imagem": {
+      "descricao": "Hexágono regular dividido em 6 triângulos congruentes a partir do centro, com 4 triângulos hachurados.",
+      "arquivo": "9N1.7_q109.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "O hexágono está dividido em 6 triângulos iguais.",
+      "Há 4 triângulos hachurados na figura.",
+      "A fração inicial é <span class=\"frac\"><span>4</span><span>6</span></span>.",
+      "Dividindo o numerador por 2 e o denominador por 3, obtemos <span class=\"frac\"><span>2</span><span>2</span></span>."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "O hexágono tem 6 triângulos congruentes.",
+      "2": "Quatro desses triângulos estão hachurados.",
+      "3": "A fração inicial está correta: <span class=\"frac\"><span>4</span><span>6</span></span>."
+    },
+    "explicacao_acerto": "Correto! Para simplificar é preciso dividir numerador e denominador pelo mesmo número (2), obtendo <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Divida os dois termos por 2: <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q110",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Cada disco na figura representa uma torta dividida em 6 fatias iguais. Escreva a quantidade total hachurada em dois passos.",
+    "imagem": {
+      "descricao": "Dois círculos idênticos divididos em 6 setores iguais: o primeiro está totalmente hachurado e o segundo tem 3 setores hachurados.",
+      "arquivo": "9N1.7_q110.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantas fatias hachuradas há no total?",
+      "Qual é a fração irredutível imprópria de tortas hachuradas?"
+    ],
+    "correta": [
+      "9",
+      "3/2"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "9 / 6",
+    "explicacao_acerto": "Correto! São 6 + 3 = 9 fatias, que formam <span class=\"frac\"><span>9</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "explicacao_erro": "Some 6 + 3 = 9 fatias de 6 por torta; simplificando <span class=\"frac\"><span>9</span><span>6</span></span> por 3 obtemos <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q111",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se cada uma das 6 partes da barra da figura for cortada ao meio, o que acontece com a fração que representa a parte hachurada?",
+    "imagem": {
+      "descricao": "Uma barra horizontal dividida em 6 partes iguais, com 2 partes hachuradas à esquerda.",
+      "arquivo": "9N1.7_q111.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Dobra e vira <span class=\"frac\"><span>4</span><span>6</span></span>",
+      "Cai pela metade e vira <span class=\"frac\"><span>2</span><span>12</span></span>",
+      "Continua equivalente a <span class=\"frac\"><span>1</span><span>3</span></span> (escrita como <span class=\"frac\"><span>4</span><span>12</span></span>)",
+      "Passa a ser <span class=\"frac\"><span>1</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O total de partes também dobra, não só as hachuradas.",
+      "B": "As partes hachuradas também dobram (de 2 para 4).",
+      "D": "A quantidade hachurada não diminui ao subdividir."
+    },
+    "explicacao_acerto": "Correto! A parte hachurada vira <span class=\"frac\"><span>4</span><span>12</span></span>, que é equivalente a <span class=\"frac\"><span>2</span><span>6</span></span> e a <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "Dobrar o número de cortes multiplica numerador e denominador por 2: <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q112",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto da reta numérica da figura à fração correspondente.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 2 dividida em 5 partes por unidade, com os pontos A no 2º traço, B no 6º e C no 9º.",
+      "arquivo": "9N1.7_q112.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Ponto A",
+        "2/5"
+      ],
+      [
+        "Ponto B",
+        "6/5"
+      ],
+      [
+        "Ponto C",
+        "9/5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada traço vale <span class=\"frac\"><span>1</span><span>5</span></span>, logo A = <span class=\"frac\"><span>2</span><span>5</span></span>, B = <span class=\"frac\"><span>6</span><span>5</span></span> e C = <span class=\"frac\"><span>9</span><span>5</span></span>.",
+    "explicacao_erro": "Conte quantos traços cada ponto está à direita do zero; cada intervalo vale um quinto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q113",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para representar a fração <span class=\"frac\"><span>5</span><span>3</span></span> em barras divididas em 3 partes iguais, siga os dois passos.",
+    "passos": [
+      "Quantas partes de um terço precisam ser pintadas?",
+      "Quantas barras inteiras são necessárias no mínimo para conter todas essas partes?"
+    ],
+    "correta": [
+      "5",
+      "2"
+    ],
+    "conta": "2",
+    "explicacao_acerto": "Correto! São 5 partes; como cada barra tem 3 partes, 1 barra não basta e precisamos de 2 barras.",
+    "explicacao_erro": "Uma barra tem 3 partes, então 5 partes exigem 2 barras inteiras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q114",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração imprópria à quantidade de inteiros e parte fracionária equivalente.",
+    "correta": [
+      [
+        "5/4",
+        "1 inteiro e 1/4"
+      ],
+      [
+        "7/3",
+        "2 inteiros e 1/3"
+      ],
+      [
+        "9/2",
+        "4 inteiros e 1/2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividindo o numerador pelo denominador: <span class=\"frac\"><span>5</span><span>4</span></span> = 1 e <span class=\"frac\"><span>1</span><span>4</span></span>, <span class=\"frac\"><span>7</span><span>3</span></span> = 2 e <span class=\"frac\"><span>1</span><span>3</span></span>, <span class=\"frac\"><span>9</span><span>2</span></span> = 4 e <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Divida o numerador pelo denominador: o quociente é o número de inteiros e o resto é o novo numerador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q115",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque as barras da figura em ordem crescente da parte hachurada (da menor para a maior).",
+    "imagem": {
+      "descricao": "Quatro barras de mesmo tamanho divididas em partes iguais: A tem 2 de 4 hachuradas, B tem 5 de 6, C tem 2 de 3 e D tem 1 de 4.",
+      "arquivo": "9N1.7_q115.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! Da menor para a maior: D (0,25), A (0,50), C (0,67) e B (0,83).",
+    "explicacao_erro": "Compare o comprimento pintado em cada barra da esquerda para a direita: D, A, C e B.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q116",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um retângulo tem 10 quadradinhos iguais. Para pintar <span class=\"frac\"><span>3</span><span>5</span></span> desse retângulo, devemos colorir ___ quadradinhos.",
+    "alternativas": [
+      "3",
+      "5",
+      "8",
+      "6"
+    ],
+    "correta": "D",
+    "conta": "10 × 3 / 5",
+    "explicacao_alternativas": {
+      "A": "Usou apenas o numerador sem ajustar para 10 partes.",
+      "B": "Pintaria metade do retângulo.",
+      "C": "Somou 3 e 5 em vez de calcular a fração."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>5</span></span> de 10 é (10 ÷ 5) × 3 = 6 quadradinhos.",
+    "explicacao_erro": "Divida 10 por 5 (dá 2) e multiplique por 3 (dá 6).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q117",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Cada recipiente da figura comporta 1 litro de suco e está dividido em 5 faixas iguais. O total de litros hachurado é ___.",
+    "imagem": {
+      "descricao": "Três recipientes de 1 litro divididos em 5 faixas iguais: dois completamente hachurados e o terceiro com 2 faixas hachuradas.",
+      "arquivo": "9N1.7_q117.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>12</span><span>15</span></span>",
+      "<span class=\"frac\"><span>7</span><span>5</span></span>",
+      "<span class=\"frac\"><span>12</span><span>5</span></span>",
+      "<span class=\"frac\"><span>10</span><span>5</span></span>"
+    ],
+    "correta": "C",
+    "conta": "12/5",
+    "explicacao_alternativas": {
+      "A": "Somou as 15 faixas dos 3 recipientes no denominador.",
+      "B": "Contou apenas 1 recipiente inteiro mais 2 faixas.",
+      "D": "Ignorou as 2 faixas do terceiro recipiente."
+    },
+    "explicacao_acerto": "Correto! 2 inteiros são <span class=\"frac\"><span>10</span><span>5</span></span>; mais <span class=\"frac\"><span>2</span><span>5</span></span> dá <span class=\"frac\"><span>12</span><span>5</span></span> litros.",
+    "explicacao_erro": "Cada litro tem 5 faixas: 5 + 5 + 2 = 12 faixas de quinto, isto é, <span class=\"frac\"><span>12</span><span>5</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q118",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações em ordem crescente (da menor para a maior).",
+    "correta": [
+      "1/6",
+      "1/3",
+      "2/3",
+      "5/6"
+    ],
+    "explicacao_acerto": "Correto! Em sextos, ficam <span class=\"frac\"><span>1</span><span>6</span></span>, <span class=\"frac\"><span>2</span><span>6</span></span>, <span class=\"frac\"><span>4</span><span>6</span></span> e <span class=\"frac\"><span>5</span><span>6</span></span>.",
+    "explicacao_erro": "Reescreva com denominador 6: <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>2</span><span>6</span></span> e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q119",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma cartela tem 15 adesivos iguais e 9 já foram colados no caderno. Determine a fração restante em dois passos.",
+    "passos": [
+      "Quantos adesivos ainda faltam colar?",
+      "Qual é a fração irredutível dos adesivos que faltam?"
+    ],
+    "correta": [
+      "6",
+      "2/5"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "(15 - 9) / 15",
+    "explicacao_acerto": "Correto! Faltam 15 − 9 = 6 adesivos, e <span class=\"frac\"><span>6</span><span>15</span></span> simplificado por 3 é <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_erro": "Subtraia 15 − 9 = 6 e simplifique <span class=\"frac\"><span>6</span><span>15</span></span> dividindo por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q120",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma receita pede <span class=\"frac\"><span>7</span><span>4</span></span> de copo de leite. Descubra o número de copos inteiros e a parte que sobra em dois passos.",
+    "passos": [
+      "Quantos copos inteiros cabem em 7 quartos?",
+      "Qual fração de copo sobra além do copo inteiro?"
+    ],
+    "correta": [
+      "1",
+      "3/4"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "3/4",
+    "explicacao_acerto": "Correto! 7 dividido por 4 dá 1 inteiro e resto 3, ou seja, 1 copo e <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Tire <span class=\"frac\"><span>4</span><span>4</span></span> (1 inteiro) de <span class=\"frac\"><span>7</span><span>4</span></span>: sobram <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q121",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma barra de 24 quadradinhos vai representar a fração <span class=\"frac\"><span>5</span><span>8</span></span>. Responda em dois passos.",
+    "passos": [
+      "Quantos quadradinhos há em um oitavo da barra?",
+      "Quantos quadradinhos devem ser pintados ao todo?"
+    ],
+    "correta": [
+      "3",
+      "15"
+    ],
+    "conta": "24 × 5 / 8",
+    "explicacao_acerto": "Correto! 24 ÷ 8 = 3 quadradinhos por oitavo; em 5 oitavos são 3 × 5 = 15.",
+    "explicacao_erro": "Primeiro divida 24 por 8 (= 3); depois multiplique por 5 (= 15).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q122",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na malha da figura (20 quadradinhos), 8 estão hachurados. Se pintarmos mais 2 quadradinhos em branco, o que acontece com a fração hachurada?",
+    "imagem": {
+      "descricao": "Malha de 5 colunas por 4 linhas com 8 quadradinhos hachurados nas duas primeiras linhas.",
+      "arquivo": "9N1.7_q122.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Passa a ser <span class=\"frac\"><span>1</span><span>3</span></span>",
+      "Aumenta exatamente em um quarto do total",
+      "Diminui para <span class=\"frac\"><span>3</span><span>10</span></span>",
+      "Passa a representar exatamente metade (<span class=\"frac\"><span>1</span><span>2</span></span>) da malha"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "10 de 20 não equivale a um terço.",
+      "B": "Dois quadradinhos de 20 correspondem a um décimo, não um quarto.",
+      "C": "Pintar mais quadradinhos aumenta a fração."
+    },
+    "explicacao_acerto": "Correto! Com 8 + 2 = 10 de 20 quadradinhos, a parte hachurada passa a ser <span class=\"frac\"><span>10</span><span>20</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Some 8 + 2 = 10 quadradinhos hachurados sobre 20 no total: <span class=\"frac\"><span>10</span><span>20</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q123",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Cada bloco da figura representa 1 inteiro com 6 quadradinhos. A fração irredutível que falta hachurar para completar exatamente 2 inteiros é ___.",
+    "imagem": {
+      "descricao": "Dois blocos retangulares idênticos de 3 por 2 quadradinhos: o bloco 1 está todo hachurado e o bloco 2 tem 4 de 6 quadradinhos hachurados.",
+      "arquivo": "9N1.7_q123.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>12</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "D",
+    "conta": "2/6",
+    "explicacao_alternativas": {
+      "A": "Dividiu pelo total de quadradinhos dos dois blocos juntos.",
+      "B": "Essa é a parte já pintada no bloco 2.",
+      "C": "É a forma simplificada da parte já pintada no bloco 2."
+    },
+    "explicacao_acerto": "Correto! Faltam 2 quadradinhos de 6 por inteiro: <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "No bloco 2 há 2 quadradinhos em branco em um inteiro de 6: <span class=\"frac\"><span>2</span><span>6</span></span> simplifica para <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q124",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações abaixo em ordem decrescente (da maior para a menor).",
+    "correta": [
+      "7/4",
+      "5/4",
+      "3/4",
+      "1/4"
+    ],
+    "explicacao_acerto": "Correto! Com denominadores iguais, basta ordenar os numeradores do maior para o menor: 7, 5, 3 e 1.",
+    "explicacao_erro": "Como todas têm denominador 4, comece pelo maior numerador (7) e termine no menor (1).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q125",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, cada disco representa 1 inteiro. Coloque os grupos A, B, C e D em ordem crescente da quantidade hachurada.",
+    "imagem": {
+      "descricao": "Quatro pares de discos unitários: A mostra 1 inteiro e 2 quintos, B mostra 1 inteiro e 3 sextos, C mostra 1 inteiro e 1 quarto e D mostra 1 inteiro e 5 sextos.",
+      "arquivo": "9N1.7_q125.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "explicacao_acerto": "Correto! C = 1,25; A = 1,40; B = 1,50; D = 1,83.",
+    "explicacao_erro": "Compare só as partes fracionárias: <span class=\"frac\"><span>1</span><span>4</span></span> < <span class=\"frac\"><span>2</span><span>5</span></span> < <span class=\"frac\"><span>3</span><span>6</span></span> < <span class=\"frac\"><span>5</span><span>6</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q126",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma torta foi dividida em 8 fatias iguais e restam 2 fatias. Se cortarmos cada fatia restante em 2 pedaços menores, o que acontece com a quantidade total de torta que sobrou?",
+    "alternativas": [
+      "Dobra de tamanho",
+      "Permanece a mesma fração da torta",
+      "Cai pela metade",
+      "Aumenta em 2 fatias inteiras"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Cortar não cria mais torta.",
+      "C": "A área total das fatias continua igual.",
+      "D": "O número de pedaços muda, não o tamanho total."
+    },
+    "explicacao_acerto": "Correto! Cortar apenas subdivide a mesma quantidade: <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>4</span><span>16</span></span>.",
+    "explicacao_erro": "Subdividir em pedaços menores não altera a quantidade total de torta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q127",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No quadrado da figura, três quadrantes estão inteiramente hachurados e o quarto quadrante foi dividido em 4 partes iguais, com 2 hachuradas. A fração total hachurada do quadrado grande é ___.",
+    "imagem": {
+      "descricao": "Quadrado dividido em 4 quadrantes iguais: três quadrantes estão totalmente hachurados e o quarto está dividido em 4 quadradinhos menores, sendo 2 hachurados.",
+      "arquivo": "9N1.7_q127.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>7</span><span>8</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>"
+    ],
+    "correta": "C",
+    "conta": "3/4 + 2/16",
+    "explicacao_alternativas": {
+      "A": "Considerou apenas metade do quadrado mais um oitavo.",
+      "B": "Esqueceu os dois quadradinhos hachurados no quarto quadrante.",
+      "D": "Contou 5 regiões pintadas sobre 7 regiões desenhadas de tamanhos diferentes."
+    },
+    "explicacao_acerto": "Correto! Cada quadradinho menor vale <span class=\"frac\"><span>1</span><span>16</span></span>. Somando: <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>16</span></span> = <span class=\"frac\"><span>12</span><span>16</span></span> + <span class=\"frac\"><span>2</span><span>16</span></span> = <span class=\"frac\"><span>14</span><span>16</span></span> = <span class=\"frac\"><span>7</span><span>8</span></span>.",
+    "explicacao_erro": "Divida todo o quadrado em 16 quadradinhos iguais: há 12 + 2 = 14 hachurados, dando <span class=\"frac\"><span>14</span><span>16</span></span> = <span class=\"frac\"><span>7</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q128",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Duas barras de mesmo tamanho foram divididas em 4 e em 8 partes iguais. Se pintarmos 3 partes na primeira e 6 na segunda, o que acontece?",
+    "alternativas": [
+      "As duas barras ficam com a mesma parte pintada",
+      "A segunda barra fica com o dobro da parte pintada",
+      "A primeira barra fica com mais parte pintada",
+      "As duas somam menos de um inteiro"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Embora tenha o dobro de pedaços, cada pedaço é metade do tamanho.",
+      "C": "<span class=\"frac\"><span>3</span><span>4</span></span> e <span class=\"frac\"><span>6</span><span>8</span></span> representam a mesma parte.",
+      "D": "A soma é 1 inteiro e meio."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> e <span class=\"frac\"><span>6</span><span>8</span></span> são frações equivalentes e cobrem exatamente a mesma região.",
+    "explicacao_erro": "Multiplique numerador e denominador de <span class=\"frac\"><span>3</span><span>4</span></span> por 2 para ver que é igual a <span class=\"frac\"><span>6</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q129",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Cada barra da figura representa 1 chocolate inteiro. Lucas escreveu o total em forma mista. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Três barras idênticas divididas em 4 partes iguais: as barras 1 e 2 estão inteiramente hachuradas e a barra 3 tem 3 partes hachuradas.",
+      "arquivo": "9N1.7_q129.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "As barras 1 e 2 formam 2 chocolates inteiros.",
+      "A barra 3 mostra 3 partes de 4, isto é, <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "Como 2 inteiros equivalem a <span class=\"frac\"><span>6</span><span>4</span></span>, temos <span class=\"frac\"><span>6</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "O total em fração imprópria é <span class=\"frac\"><span>9</span><span>4</span></span>."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "As duas primeiras barras estão realmente completas.",
+      "2": "Três de 4 partes representam três quartos.",
+      "4": "A soma está coerente com o erro cometido na linha 3."
+    },
+    "explicacao_acerto": "Correto! Dois inteiros divididos em quartos são <span class=\"frac\"><span>8</span><span>4</span></span>, não <span class=\"frac\"><span>6</span><span>4</span></span>. O total é <span class=\"frac\"><span>11</span><span>4</span></span>.",
+    "explicacao_erro": "Multiplique 2 × 4 = 8 quartos, some 3 quartos e obtenha <span class=\"frac\"><span>11</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q130",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada malha da figura à fração irredutível que representa a parte hachurada.",
+    "imagem": {
+      "descricao": "Três grades retangulares: A (4 por 3) com 4 quadradinhos hachurados, B (5 por 2) com 6 e C (4 por 3) com 9.",
+      "arquivo": "9N1.7_q130.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Malha A",
+        "1/3"
+      ],
+      [
+        "Malha B",
+        "3/5"
+      ],
+      [
+        "Malha C",
+        "3/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A: <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>; B: <span class=\"frac\"><span>6</span><span>10</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span>; C: <span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Conte os quadradinhos hachurados sobre o total de cada malha e simplifique cada fração.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q131",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Rafaela quis transformar o número misto 3 <span class=\"frac\"><span>1</span><span>2</span></span> em fração imprópria. Toque na linha em que ela errou.",
+    "linhas": [
+      "Cada inteiro vale 2 meios.",
+      "Em 3 inteiros há 3 + 2 = 5 meios.",
+      "Somando mais <span class=\"frac\"><span>1</span><span>2</span></span>, obtemos <span class=\"frac\"><span>6</span><span>2</span></span>.",
+      "Esse valor corresponde a 3 inteiros."
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Um inteiro equivale realmente a 2 meios.",
+      "3": "Somou corretamente a partir do valor errado da linha 2.",
+      "4": "Segue o resultado da linha 3."
+    },
+    "explicacao_acerto": "Correto! Em 3 inteiros há 3 × 2 = 6 meios, não 3 + 2 = 5. A fração certa é <span class=\"frac\"><span>7</span><span>2</span></span>.",
+    "explicacao_erro": "Multiplique 3 × 2 = 6 e depois some 1 para obter <span class=\"frac\"><span>7</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q132",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma fração própria tem numerador positivo e menor que o denominador. Se representarmos <span class=\"frac\"><span>5</span><span>6</span></span> em uma barra, o que é certo prever?",
+    "alternativas": [
+      "Precisaremos de duas barras inteiras",
+      "Uma única barra basta e sobra espaço em branco",
+      "A barra ficará completamente pintada",
+      "Não dá para representar em barra"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só se precisa de mais de uma barra quando o numerador é maior que o denominador.",
+      "C": "Para pintar a barra toda seria <span class=\"frac\"><span>6</span><span>6</span></span>.",
+      "D": "Toda fração positiva pode ser representada em barra."
+    },
+    "explicacao_acerto": "Correto! Como 5 < 6, uma barra dividida em 6 partes basta e 1 parte fica em branco.",
+    "explicacao_erro": "Frações menores que 1 ocupam menos de uma barra inteira.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q133",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A barra da figura tem 12 partes iguais: 4 com hachura azul e 3 com hachura laranja. Descubra a fração que sobrou em branco em dois passos.",
+    "imagem": {
+      "descricao": "Barra horizontal dividida em 12 partes iguais: 4 com hachura azul, 3 com hachura laranja e 5 em branco.",
+      "arquivo": "9N1.7_q133.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantas partes estão hachuradas ao todo?",
+      "Qual é a fração da barra que permanece em branco?"
+    ],
+    "correta": [
+      "7",
+      "5/12"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "(12 - 7) / 12",
+    "explicacao_acerto": "Correto! 4 + 3 = 7 hachuradas; restam 12 − 7 = 5 em branco, ou <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_erro": "Subtraia 7 de 12 para achar as 5 partes em branco: <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q134",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada situação do dia a dia à fração correspondente.",
+    "correta": [
+      [
+        "3 dias de uma semana",
+        "3/7"
+      ],
+      [
+        "5 meses de um ano",
+        "5/12"
+      ],
+      [
+        "15 minutos de uma hora",
+        "1/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Semana tem 7 dias (<span class=\"frac\"><span>3</span><span>7</span></span>), ano tem 12 meses (<span class=\"frac\"><span>5</span><span>12</span></span>) e 15 de 60 minutos é <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "Coloque o total da unidade de tempo no denominador (7, 12 e 60) e simplifique 15/60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q135",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Cada disco na figura representa 1 inteiro. O total hachurado nos três discos corresponde à fração imprópria ___.",
+    "imagem": {
+      "descricao": "Três discos iguais divididos em 4 setores: dois inteiramente hachurados e o terceiro com 1 setor hachurado.",
+      "arquivo": "9N1.7_q135.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>4</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>5</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "A",
+    "conta": "9/4",
+    "explicacao_alternativas": {
+      "B": "Somou os 12 setores de todos os discos no denominador.",
+      "C": "Contou apenas um disco inteiro mais um setor.",
+      "D": "Ignorou os dois discos inteiros."
+    },
+    "explicacao_acerto": "Correto! São 4 + 4 + 1 = 9 setores de quarto, isto é, <span class=\"frac\"><span>9</span><span>4</span></span>.",
+    "explicacao_erro": "O denominador é 4 (partes de 1 disco). Somando 9 setores hachurados: <span class=\"frac\"><span>9</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q136",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Davi quis representar a fração <span class=\"frac\"><span>2</span><span>5</span></span> em um retângulo e anotou seu raciocínio. Toque na linha em que ele errou.",
+    "linhas": [
+      "Divido um retângulo em 5 partes iguais.",
+      "Pinto 2 dessas partes.",
+      "A parte em branco corresponde a 3 partes iguais.",
+      "Portanto, a parte em branco vale <span class=\"frac\"><span>3</span><span>2</span></span> do retângulo."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "O denominador 5 indica 5 partes iguais.",
+      "2": "O numerador 2 indica 2 partes pintadas.",
+      "3": "5 − 2 = 3 partes ficam em branco."
+    },
+    "explicacao_acerto": "Correto! O denominador continua sendo o total de partes (5), então a parte em branco é <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "A parte em branco sobre o total de 5 partes é <span class=\"frac\"><span>3</span><span>5</span></span>, e não <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q137",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Cada barra da figura representa 1 inteiro dividido em terços. Se dividirmos cada terço em 2 partes iguais, que fração representará o mesmo total hachurado?",
+    "imagem": {
+      "descricao": "Duas barras unitárias divididas em 3 partes iguais: a primeira está totalmente hachurada e a segunda tem 2 partes hachuradas.",
+      "arquivo": "9N1.7_q137.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>10</span><span>6</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>",
+      "<span class=\"frac\"><span>10</span><span>3</span></span>",
+      "<span class=\"frac\"><span>5</span><span>12</span></span>"
+    ],
+    "correta": "A",
+    "conta": "5/3",
+    "explicacao_alternativas": {
+      "B": "Dobrou o denominador mas esqueceu de dobrar o numerador.",
+      "C": "Dobrou o numerador mas manteve o denominador.",
+      "D": "Dividiu pelas 12 subdivisões das duas barras juntas."
+    },
+    "explicacao_acerto": "Correto! De <span class=\"frac\"><span>5</span><span>3</span></span>, dobramos o número de divisões e de partes pintadas: <span class=\"frac\"><span>10</span><span>6</span></span>.",
+    "explicacao_erro": "Multiplique numerador e denominador por 2: <span class=\"frac\"><span>5</span><span>3</span></span> = <span class=\"frac\"><span>10</span><span>6</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q138",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um álbum tem páginas de 10 figurinhas. Se Beatriz já preencheu 2 páginas completas e mais 7 figurinhas da terceira, a fração de páginas preenchidas é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>27</span><span>30</span></span>",
+      "<span class=\"frac\"><span>27</span><span>10</span></span>",
+      "<span class=\"frac\"><span>17</span><span>10</span></span>",
+      "<span class=\"frac\"><span>9</span><span>10</span></span>"
+    ],
+    "correta": "B",
+    "conta": "27/10",
+    "explicacao_alternativas": {
+      "A": "Dividiu pelo total de figurinhas de 3 páginas.",
+      "C": "Contou apenas 1 página completa mais 7 figurinhas.",
+      "D": "Somou 2 e 7 sem converter as páginas em décimos."
+    },
+    "explicacao_acerto": "Correto! 2 páginas dão 20 figurinhas; mais 7 dá 27 décimos, isto é, <span class=\"frac\"><span>27</span><span>10</span></span>.",
+    "explicacao_erro": "Converta 2 inteiros em <span class=\"frac\"><span>20</span><span>10</span></span> e some <span class=\"frac\"><span>7</span><span>10</span></span>: resultado <span class=\"frac\"><span>27</span><span>10</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q139",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos na reta numérica da figura. Coloque as letras em ordem decrescente (da maior fração para a menor).",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 8 partes iguais com os pontos C (1º traço), A (3º), D (5º) e B (7º).",
+      "arquivo": "9N1.7_q139.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! Da direita para a esquerda: B (<span class=\"frac\"><span>7</span><span>8</span></span>), D (<span class=\"frac\"><span>5</span><span>8</span></span>), A (<span class=\"frac\"><span>3</span><span>8</span></span>) e C (<span class=\"frac\"><span>1</span><span>8</span></span>).",
+    "explicacao_erro": "Na reta numérica, os números maiores ficam mais à direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q140",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois amigos têm barras de chocolate idênticas. O primeiro comeu 2 quartos da sua; o segundo comeu 4 oitavos da sua. O que é correto afirmar?",
+    "alternativas": [
+      "O segundo comeu o dobro do primeiro",
+      "O primeiro comeu mais porque os pedaços são maiores",
+      "Juntos comeram mais de uma barra inteira",
+      "Ambos comeram exatamente a mesma quantidade (meia barra)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Comeu o dobro de pedaços, mas cada pedaço vale metade.",
+      "B": "Pedaços maiores em menor número resultam no mesmo total.",
+      "C": "Meia barra mais meia barra dá exatamente 1 barra inteira."
+    },
+    "explicacao_acerto": "Correto! Tanto <span class=\"frac\"><span>2</span><span>4</span></span> quanto <span class=\"frac\"><span>4</span><span>8</span></span> equivalem a <span class=\"frac\"><span>1</span><span>2</span></span> da barra.",
+    "explicacao_erro": "Simplifique as duas frações: <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span> e <span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q141",
+    "habilidade": "9N1.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na malha retangular da figura, determine a fração irredutível da parte hachurada em dois passos.",
+    "imagem": {
+      "descricao": "Malha retangular de 6 colunas por 3 linhas com as duas primeiras linhas inteiramente hachuradas (12 quadradinhos).",
+      "arquivo": "9N1.7_q141.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantos quadradinhos há ao todo na malha?",
+      "Qual é a fração irredutível da região hachurada?"
+    ],
+    "correta": [
+      "18",
+      "2/3"
+    ],
+    "formas": [
+      null,
+      "fracao_irredutivel"
+    ],
+    "conta": "12 / 18",
+    "explicacao_acerto": "Correto! A malha tem 6 × 3 = 18 quadradinhos, e <span class=\"frac\"><span>12</span><span>18</span></span> simplificado por 6 é <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Multiplique 6 × 3 = 18. Depois simplifique <span class=\"frac\"><span>12</span><span>18</span></span> dividindo por 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q142",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações impróprias em ordem crescente (da menor para a maior).",
+    "correta": [
+      "5/4",
+      "4/3",
+      "3/2",
+      "7/4"
+    ],
+    "explicacao_acerto": "Correto! Em decimais: 1,25 < 1,33 < 1,50 < 1,75.",
+    "explicacao_erro": "Converta para denominador 12: <span class=\"frac\"><span>15</span><span>12</span></span> < <span class=\"frac\"><span>16</span><span>12</span></span> < <span class=\"frac\"><span>18</span><span>12</span></span> < <span class=\"frac\"><span>21</span><span>12</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q143",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No triângulo da figura, 3 dos 4 triângulos iguais estão hachurados. Se cada um dos 4 triângulos for dividido em 4 triângulos menores iguais, quantos triângulos menores ficarão hachurados?",
+    "imagem": {
+      "descricao": "Triângulo grande dividido em 4 triângulos congruentes menores, com os 3 triângulos dos vértices hachurados e o central em branco.",
+      "arquivo": "9N1.7_q143.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "9",
+      "12",
+      "15",
+      "6"
+    ],
+    "correta": "B",
+    "conta": "3 × 4",
+    "explicacao_alternativas": {
+      "A": "Multiplicou 3 por 3 em vez de 4.",
+      "C": "Contou quase todo o triângulo (15 de 16).",
+      "D": "Dividiu cada triângulo por 2 em vez de 4."
+    },
+    "explicacao_acerto": "Correto! Cada um dos 3 triângulos hachurados vira 4 menores: 3 × 4 = 12 (de 16, mantendo <span class=\"frac\"><span>3</span><span>4</span></span>).",
+    "explicacao_erro": "Multiplique os 3 triângulos hachurados por 4 subdivisões cada: 3 × 4 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q144",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No caderno, Pedro comparou as frações <span class=\"frac\"><span>3</span><span>8</span></span> e <span class=\"frac\"><span>3</span><span>4</span></span> usando barras de mesmo tamanho. Toque na linha em que ele errou.",
+    "linhas": [
+      "Desenho duas barras horizontais de mesmo comprimento.",
+      "Divido a primeira em 8 partes e a segunda em 4 partes.",
+      "Cada oitavo é maior que cada quarto porque 8 é maior que 4.",
+      "Por isso, concluo que <span class=\"frac\"><span>3</span><span>8</span></span> é maior que <span class=\"frac\"><span>3</span><span>4</span></span>."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Para comparar frações, as barras precisam ter o mesmo tamanho.",
+      "2": "As divisões correspondem aos denominadores.",
+      "4": "Segue logicamente o erro cometido na linha 3."
+    },
+    "explicacao_acerto": "Correto! Quanto mais partes dividimos o mesmo inteiro, menor é cada parte. Logo <span class=\"frac\"><span>1</span><span>8</span></span> < <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "Dividir em 8 partes gera pedaços menores do que dividir em 4 partes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q145",
+    "habilidade": "9N1.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração à sua forma equivalente simplificada.",
+    "correta": [
+      [
+        "6/9",
+        "2/3"
+      ],
+      [
+        "12/15",
+        "4/5"
+      ],
+      [
+        "9/12",
+        "3/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividindo por 3: <span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>, <span class=\"frac\"><span>12</span><span>15</span></span> = <span class=\"frac\"><span>4</span><span>5</span></span> e <span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Divida o numerador e o denominador de cada fração por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q146",
+    "habilidade": "9N1.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma garrafa cheia tem 1 litro. Marina já bebeu <span class=\"frac\"><span>2</span><span>3</span></span> do litro. Se ela beber mais <span class=\"frac\"><span>1</span><span>6</span></span> do litro, o que acontecerá?",
+    "alternativas": [
+      "Ainda restará <span class=\"frac\"><span>1</span><span>6</span></span> de litro na garrafa",
+      "A garrafa ficará exatamente vazia",
+      "Passará de 1 litro",
+      "Restará exatamente <span class=\"frac\"><span>1</span><span>3</span></span> de litro"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somando <span class=\"frac\"><span>2</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span> dá <span class=\"frac\"><span>5</span><span>6</span></span>, não 1 inteiro.",
+      "C": "A soma é menor que 1 litro.",
+      "D": "Restaria <span class=\"frac\"><span>1</span><span>3</span></span> se ela não tivesse bebido o último <span class=\"frac\"><span>1</span><span>6</span></span>."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>; somando <span class=\"frac\"><span>1</span><span>6</span></span> temos <span class=\"frac\"><span>5</span><span>6</span></span> bebidos e resta <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "explicacao_erro": "Converta <span class=\"frac\"><span>2</span><span>3</span></span> para <span class=\"frac\"><span>4</span><span>6</span></span>. Ela bebeu <span class=\"frac\"><span>4</span><span>6</span></span> + <span class=\"frac\"><span>1</span><span>6</span></span> = <span class=\"frac\"><span>5</span><span>6</span></span>; sobra <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q147",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma bandeja tem 12 bombons e 9 foram comidos. Ana escreveu a fração dos bombons que sobraram. Toque na linha em que ela errou.",
+    "linhas": [
+      "A bandeja começou com 12 bombons.",
+      "Sobraram 12 − 9 = 3 bombons.",
+      "A fração que sobrou é <span class=\"frac\"><span>3</span><span>12</span></span>.",
+      "Simplificando por 3, obtenho <span class=\"frac\"><span>1</span><span>3</span></span>."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "O total inicial é 12.",
+      "2": "Realmente restaram 3 bombons.",
+      "3": "A fração inicial <span class=\"frac\"><span>3</span><span>12</span></span> está correta."
+    },
+    "explicacao_acerto": "Correto! 12 ÷ 3 = 4, não 3. A fração irredutível correta é <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "Divida numerador e denominador por 3: <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q148",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Compare <span class=\"frac\"><span>1</span><span>2</span></span> com as frações de denominador 5 dadas abaixo e coloque as quatro em ordem crescente (da menor para a maior).",
+    "correta": [
+      "2/5",
+      "1/2",
+      "3/5",
+      "4/5"
+    ],
+    "explicacao_acerto": "Correto! Em decimais: 0,4 < 0,5 < 0,6 < 0,8.",
+    "explicacao_erro": "Compare com metade (<span class=\"frac\"><span>1</span><span>2</span></span>): <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4 fica abaixo; <span class=\"frac\"><span>3</span><span>5</span></span> e <span class=\"frac\"><span>4</span><span>5</span></span> ficam acima.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q149",
+    "habilidade": "9N1.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para representar a fração imprópria <span class=\"frac\"><span>19</span><span>6</span></span> em hexágonos divididos em 6 triângulos iguais, são necessários 3 hexágonos inteiros e mais ___ triângulos do quarto hexágono.",
+    "alternativas": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correta": "B",
+    "conta": "19 - 3 × 6",
+    "explicacao_alternativas": {
+      "A": "3 × 6 + 2 daria 20 sextos.",
+      "C": "3 × 6 + 3 daria 21 sextos.",
+      "D": "3 × 6 + 4 daria 22 sextos."
+    },
+    "explicacao_acerto": "Correto! Três hexágonos têm 3 × 6 = 18 triângulos; falta apenas 1 triângulo para chegar a 19.",
+    "explicacao_erro": "Subtraia 18 (três hexágonos completos) de 19: sobra 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q150",
+    "habilidade": "9N1.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Júlia tentou dividir um círculo em quartos traçando três retas paralelas verticais. Toque na linha em que ela errou.",
+    "linhas": [
+      "Três retas verticais dividem o círculo em 4 faixas.",
+      "Como existem 4 faixas, todas têm exatamente a mesma área.",
+      "Portanto, pintar 1 faixa da ponta representa <span class=\"frac\"><span>1</span><span>4</span></span> do círculo.",
+      "As duas faixas da ponta juntas valem metade do círculo."
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Três cortes paralelos realmente criam 4 faixas.",
+      "3": "Segue o erro cometido na linha 2.",
+      "4": "Segue o erro cometido na linha 2."
+    },
+    "explicacao_acerto": "Correto! Em um círculo, as faixas das pontas são menores que as faixas centrais; não têm a mesma área.",
+    "explicacao_erro": "Para formar quartos iguais em um círculo, as divisões precisam passar pelo centro em ângulos iguais (90°).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q151",
+    "habilidade": "9N1.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as quantidades abaixo em ordem decrescente (da maior para a menor).",
+    "correta": [
+      "11/5",
+      "8/5",
+      "5/5",
+      "2/5"
+    ],
+    "explicacao_acerto": "Correto! Com o mesmo denominador 5, basta ordenar os numeradores: 11 > 8 > 5 > 2.",
+    "explicacao_erro": "Como todas são quintos, a maior é a de maior numerador (11/5).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

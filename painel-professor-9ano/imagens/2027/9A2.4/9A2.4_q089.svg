@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Dois quadrados iguais de lado x unidos lado a lado, com área total de 98 m².">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <rect x="80" y="85" width="120" height="120" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <rect x="200" y="85" width="120" height="120" fill="#9db4f0" stroke="#1a1f36" stroke-width="3"/>
+  <text x="140" y="232" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="260" y="232" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="66" y="150" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="200" y="68" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be">Área total = 98 m²</text>
+</svg>

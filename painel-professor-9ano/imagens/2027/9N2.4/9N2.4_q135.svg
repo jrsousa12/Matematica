@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Árvore de fatores do número 24 abrindo em 4 e 6, depois em 2, 2, 2 e 3.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="200" y1="68" x2="120" y2="128" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="200" y1="68" x2="280" y2="128" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="280" y1="168" x2="230" y2="225" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="280" y1="168" x2="330" y2="225" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="200" cy="52" r="24" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="58" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">24</text>
+  <circle cx="120" cy="148" r="22" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120" y="154" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a1f36">4</text>
+  <circle cx="280" cy="148" r="22" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="280" y="154" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a1f36">6</text>
+  <circle cx="230" cy="242" r="20" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="230" y="248" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">2</text>
+  <circle cx="330" cy="242" r="20" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="330" y="248" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">3</text>
+  <line x1="120" y1="168" x2="70" y2="225" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="120" y1="168" x2="170" y2="225" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="70" cy="242" r="20" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="70" y="248" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">2</text>
+  <circle cx="170" cy="242" r="20" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="170" y="248" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">2</text>
+</svg>

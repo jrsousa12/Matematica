@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Malha quadriculada com 5 colunas e 4 linhas, totalizando 20 quadradinhos.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <rect x="95.0" y="66.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="137.0" y="66.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="179.0" y="66.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="221.0" y="66.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="263.0" y="66.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="95.0" y="108.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="137.0" y="108.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="179.0" y="108.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="221.0" y="108.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="263.0" y="108.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="95.0" y="150.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="137.0" y="150.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="179.0" y="150.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="221.0" y="150.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="263.0" y="150.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="95.0" y="192.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="137.0" y="192.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="179.0" y="192.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="221.0" y="192.0" width="42" height="42" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="263.0" y="192.0" width="42" height="42" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+</svg>

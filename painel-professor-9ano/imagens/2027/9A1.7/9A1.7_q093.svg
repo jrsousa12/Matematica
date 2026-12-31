@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela com coeficientes a = 1, b = −10 e c = 21.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <rect x="40.0" y="55" width="160.0" height="48" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120.0" y="86" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Coeficiente</text>
+  <rect x="200.0" y="55" width="160.0" height="48" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="280.0" y="86" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Valor</text>
+  <rect x="40.0" y="103" width="160.0" height="48" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120.0" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">a</text>
+  <rect x="200.0" y="103" width="160.0" height="48" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="280.0" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">1</text>
+  <rect x="40.0" y="151" width="160.0" height="48" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120.0" y="182" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">b</text>
+  <rect x="200.0" y="151" width="160.0" height="48" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="280.0" y="182" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">−10</text>
+  <rect x="40.0" y="199" width="160.0" height="48" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120.0" y="230" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">c</text>
+  <rect x="200.0" y="199" width="160.0" height="48" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="280.0" y="230" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">21</text>
+</svg>

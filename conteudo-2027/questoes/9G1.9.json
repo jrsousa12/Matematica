@@ -1678,5 +1678,297 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.9_q092",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "As retas r e s mostradas na figura formam um ângulo reto (90°) ao se cruzar. Como elas são classificadas?",
+    "alternativas": [
+      "Paralelas",
+      "Coincidentes",
+      "Perpendiculares",
+      "Reversas"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Retas paralelas não se cruzam em um ponto.",
+      "B": "Retas coincidentes ocupam exatamente a mesma posição.",
+      "D": "Retas reversas não estão no mesmo plano."
+    },
+    "imagem": {
+      "descricao": "Duas retas r e s se cruzando em ângulo reto marcado com o símbolo de 90 graus.",
+      "arquivo": "9G1.9_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Duas retas que se interceptam formando 90° são perpendiculares.",
+    "explicacao_erro": "Quando o cruzamento forma ângulo de 90°, as retas são perpendiculares.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q093",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Duas retas concorrentes formam dois ângulos adjacentes suplementares medindo 62° e x, como na figura. Qual é o valor de x (em graus)? Escreva apenas o número.",
+    "resposta": "118",
+    "forma": "decimal",
+    "conta": "180 - 62",
+    "erros_previstos": [
+      {
+        "resposta": "62",
+        "motivo": "Tratou ângulos adjacentes como se fossem opostos pelo vértice."
+      },
+      {
+        "resposta": "28",
+        "motivo": "Subtraiu 62° de 90° em vez de 180°."
+      }
+    ],
+    "imagem": {
+      "descricao": "Duas retas concorrentes com dois ângulos adjacentes suplementares marcados como 62° e x.",
+      "arquivo": "9G1.9_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como formam meia volta juntos: x = 180° − 62° = 118°.",
+    "explicacao_erro": "Ângulos adjacentes sobre uma reta somam 180°: 180° − 62° = 118°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q094",
+    "habilidade": "9G1.9",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No retângulo ABCD da figura, o segmento AB é paralelo ao segmento DC e perpendicular ao segmento AD.",
+    "correta": true,
+    "imagem": {
+      "descricao": "Retângulo ABCD com ângulo reto indicado no vértice D.",
+      "arquivo": "9G1.9_q094.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Lados opostos de um retângulo são paralelos e lados vizinhos são perpendiculares.",
+    "explicacao_erro": "É verdadeiro: AB // DC e AB ⊥ AD.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q095",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No mapa da figura, a Rua A e a Rua B são paralelas entre si, e a Rua C cruza ambas formando 90°. Qual afirmação está correta?",
+    "alternativas": [
+      "Rua C é perpendicular tanto à Rua A quanto à Rua B",
+      "Rua A é perpendicular à Rua B",
+      "Rua C é paralela à Rua B",
+      "As três ruas são paralelas entre si"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "As ruas A e B são paralelas, não se cruzam.",
+      "C": "A Rua C cruza a Rua B formando 90°.",
+      "D": "A Rua C corta as outras duas."
+    },
+    "imagem": {
+      "descricao": "Croqui mostrando a Rua A paralela à Rua B e a Rua C cruzando ambas perpendicularmente.",
+      "arquivo": "9G1.9_q095.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Uma reta perpendicular a uma de duas paralelas também é perpendicular à outra.",
+    "explicacao_erro": "Como Rua A // Rua B e Rua C ⊥ Rua A, então Rua C também é perpendicular à Rua B.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q096",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em quantos pontos distintos se cruzam duas retas paralelas distintas no mesmo plano? Escreva apenas o número.",
+    "resposta": "0",
+    "forma": "decimal",
+    "conta": "0",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Confundiu retas paralelas com retas concorrentes."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Duas retas distintas nunca se cruzam em 2 pontos."
+      }
+    ],
+    "explicacao_acerto": "Correto! Retas paralelas distintas mantêm distância constante e têm 0 pontos em comum.",
+    "explicacao_erro": "Retas paralelas distintas nunca se encontram, logo têm 0 pontos de interseção.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q097",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Os trilhos de uma linha de trem reta e nivelada representam um exemplo de segmentos de reta:",
+    "alternativas": [
+      "Perpendiculares",
+      "Concorrentes",
+      "Coincidentes",
+      "Paralelos"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Trilhos não se cruzam formando 90°.",
+      "B": "Se fossem concorrentes, o trem descarrilaria.",
+      "C": "São dois trilhos separados lado a lado."
+    },
+    "explicacao_acerto": "Correto! Os trilhos mantêm sempre a mesma distância entre si, sendo paralelos.",
+    "explicacao_erro": "Trilhos de trem lado a lado não se cruzam e são paralelos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q098",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as retas t e u são ambas perpendiculares à reta r, e a reta s é paralela à reta r. Podemos afirmar que:",
+    "alternativas": [
+      "t e u são perpendiculares entre si",
+      "t e u são paralelas entre si, e ambas são perpendiculares a s",
+      "t é paralela a s",
+      "u é paralela a r"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Ambas são verticais em relação a r, logo são paralelas entre si.",
+      "C": "t cruza s formando 90°.",
+      "D": "u cruza r formando 90°."
+    },
+    "imagem": {
+      "descricao": "Retas horizontais paralelas r e s cortadas perpendicularmente pelas retas verticais t e u.",
+      "arquivo": "9G1.9_q098.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Duas retas perpendiculares a uma mesma reta são paralelas entre si e perpendiculares a qualquer paralela a r.",
+    "explicacao_erro": "Como t ⊥ r e u ⊥ r, então t // u. E como s // r, tanto t quanto u são perpendiculares a s.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q099",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Os ponteiros de um relógio marcando exatamente 3h00min formam um ângulo reto. Eles lembram retas:",
+    "alternativas": [
+      "Paralelas",
+      "Coincidentes",
+      "Perpendiculares",
+      "Oblíquas sem encontro"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Os ponteiros partem do mesmo centro e formam 90°.",
+      "B": "Só coincidem quando estão exatamente sobrepostos.",
+      "D": "Eles se encontram no centro do mostrador."
+    },
+    "explicacao_acerto": "Correto! Às 3h00, o ponteiro das horas e o dos minutos formam 90°, sendo perpendiculares.",
+    "explicacao_erro": "Dois segmentos que se encontram formando 90° são perpendiculares.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q100",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um ângulo reto mede exatamente quantos graus? Escreva apenas o número.",
+    "resposta": "90",
+    "forma": "decimal",
+    "conta": "360 ÷ 4",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é um ângulo raso (meia volta)."
+      },
+      {
+        "resposta": "45",
+        "motivo": "45° é metade de um ângulo reto."
+      }
+    ],
+    "explicacao_acerto": "Correto! Um ângulo reto corresponde a um quarto de volta: 360° ÷ 4 = 90°.",
+    "explicacao_erro": "O ângulo reto formado por retas perpendiculares mede 90°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q101",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No hexágono regular ABCDEF mostrado na figura, qual segmento é paralelo ao lado AB?",
+    "alternativas": [
+      "DE",
+      "BC",
+      "CD",
+      "AF"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "BC é consecutivo a AB e forma 120° com ele.",
+      "C": "CD está inclinado em relação a AB.",
+      "D": "AF é consecutivo a AB e forma 120° com ele."
+    },
+    "imagem": {
+      "descricao": "Hexágono regular ABCDEF com vértices nomeados em sentido horário.",
+      "arquivo": "9G1.9_q101.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Em um hexágono regular, os lados opostos são paralelos: AB é paralelo a DE.",
+    "explicacao_erro": "O lado exatamente oposto a AB na figura é DE.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

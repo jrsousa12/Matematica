@@ -1853,5 +1853,267 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A1.7_q089",
+    "habilidade": "9A1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A equação x² − 9 = 0, representada pela parábola da figura, possui exatamente duas raízes reais opostas: −3 e 3.",
+    "correta": true,
+    "imagem": {
+      "descricao": "Parábola no plano cartesiano cortando o eixo x nos pontos −3 e 3 e o eixo y em −9.",
+      "arquivo": "9A1.7_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A curva cruza o eixo x em −3 e 3, pois (−3)² − 9 = 0 e 3² − 9 = 0.",
+    "explicacao_erro": "É verdadeiro: resolvendo x² = 9, obtemos x = −3 e x = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q090",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela da figura, quais são as duas raízes da equação x² − 4x − 5 = 0?",
+    "alternativas": [
+      "−2 e 0",
+      "0 e 5",
+      "1 e 5",
+      "−1 e 5"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Para x = −2, o resultado da expressão é 7, não 0.",
+      "B": "Para x = 0, o resultado da expressão é −5, não 0.",
+      "C": "Para x = 1, 1 − 4 − 5 = −8 ≠ 0."
+    },
+    "imagem": {
+      "descricao": "Tabela com valores de x (−2, −1, 0 e 5) e os correspondentes resultados de x² − 4x − 5 (7, 0, −5 e 0).",
+      "arquivo": "9A1.7_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! As raízes são os valores de x que zeram a expressão: x = −1 e x = 5.",
+    "explicacao_erro": "Procure na tabela as linhas em que a segunda coluna é 0: x = −1 e x = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q091",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No triângulo retângulo da figura, os catetos medem x e (x + 1) e a hipotenusa mede 5. Sabendo que x² + (x + 1)² = 25, qual é o valor positivo de x?",
+    "alternativas": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correta": "A",
+    "conta": "3",
+    "explicacao_alternativas": {
+      "B": "4 é o valor do outro cateto (x + 1), não de x.",
+      "C": "Para x = 2, 2² + 3² = 13 ≠ 25.",
+      "D": "5 é a medida da hipotenusa."
+    },
+    "imagem": {
+      "descricao": "Triângulo retângulo com catetos x e x + 1 e hipotenusa igual a 5.",
+      "arquivo": "9A1.7_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Substituindo x = 3: 3² + 4² = 9 + 16 = 25.",
+    "explicacao_erro": "A resposta certa é x = 3, formando o triângulo pitagórico 3, 4 e 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q092",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor da maior raiz da equação x² − 11x + 18 = 0? Escreva apenas o número.",
+    "resposta": "9",
+    "forma": "decimal",
+    "conta": "(11 + 7) ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Informou a menor raiz em vez da maior."
+      },
+      {
+        "resposta": "11",
+        "motivo": "Informou a soma das raízes em vez da maior raiz."
+      }
+    ],
+    "explicacao_acerto": "Correto! As raízes são 2 e 9 (2 + 9 = 11 e 2 × 9 = 18). A maior raiz é 9.",
+    "explicacao_erro": "Fatorando (x − 2)(x − 9) = 0, as raízes são 2 e 9. A maior é 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q093",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela na figura mostra os coeficientes a, b e c de uma equação do 2º grau. Qual é o produto das duas raízes dessa equação?",
+    "alternativas": [
+      "−10",
+      "10",
+      "21",
+      "−21"
+    ],
+    "correta": "C",
+    "conta": "21 ÷ 1",
+    "explicacao_alternativas": {
+      "A": "−10 é o coeficiente b.",
+      "B": "10 é a soma das raízes (−b ÷ a), não o produto.",
+      "D": "Trocou o sinal na fórmula do produto P = c ÷ a."
+    },
+    "imagem": {
+      "descricao": "Tabela com os coeficientes a = 1, b = −10 e c = 21.",
+      "arquivo": "9A1.7_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Pelas relações de Girard, o produto das raízes é c ÷ a = 21 ÷ 1 = 21.",
+    "explicacao_erro": "Use P = c ÷ a = 21 ÷ 1 = 21.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q094",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o conjunto solução da equação incompleta 5x² − 20x = 0?",
+    "alternativas": [
+      "{−4, 0}",
+      "{0, 4}",
+      "{−2, 2}",
+      "{0, 5}"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Trocou o sinal ao resolver x − 4 = 0.",
+      "C": "Resolveu como se fosse 5x² − 20 = 0.",
+      "D": "Confundiu o coeficiente 5 com a raiz 4."
+    },
+    "explicacao_acerto": "Correto! Fatorando: 5x(x − 4) = 0, logo x = 0 ou x = 4.",
+    "explicacao_erro": "Coloque 5x em evidência: 5x(x − 4) = 0. As soluções são 0 e 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q095",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um canteiro quadrado de lado x metros tem área de 64 m² (x² = 64). Por ser uma medida de comprimento, qual é o único valor aceito para x?",
+    "alternativas": [
+      "8 m",
+      "−8 m",
+      "32 m",
+      "16 m"
+    ],
+    "correta": "A",
+    "conta": "8",
+    "explicacao_alternativas": {
+      "B": "Um lado de canteiro não pode ter medida negativa.",
+      "C": "Dividiu 64 por 2 em vez de tirar a raiz quadrada.",
+      "D": "Dividiu 64 por 4 (como se fosse perímetro)."
+    },
+    "explicacao_acerto": "Correto! Embora x² = 64 tenha raízes −8 e 8, apenas x = 8 m faz sentido como medida de lado.",
+    "explicacao_erro": "A raiz positiva de 64 é 8, pois 8 × 8 = 64.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q096",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O retângulo da figura tem lados (x + 3) e (x − 1) e área igual a 32 m². Sabendo que x é positivo, qual é o valor de x? Escreva apenas o número.",
+    "resposta": "5",
+    "forma": "decimal",
+    "conta": "(-2 + 12) ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "-7",
+        "motivo": "Informou a raiz negativa, que não serve para medir um lado."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Informou a altura (x − 1) em vez de x."
+      }
+    ],
+    "imagem": {
+      "descricao": "Retângulo com base x + 3, altura x − 1 e área marcada como 32.",
+      "arquivo": "9A1.7_q096.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! (x + 3)(x − 1) = 32 → x² + 2x − 35 = 0. As raízes são −7 e 5; como x > 0, temos x = 5.",
+    "explicacao_erro": "Expanda (x + 3)(x − 1) = 32 para obter x² + 2x − 35 = 0. A raiz positiva é x = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q097",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Resolvendo a equação (x + 2)² = 25, quais são os dois valores reais de x?",
+    "alternativas": [
+      "3 e 7",
+      "−7 e 3",
+      "−3 e 7",
+      "−5 e 5"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a solução negativa x + 2 = −5.",
+      "C": "Trocou os sinais ao passar +2 para o outro lado.",
+      "D": "São os valores de (x + 2), não de x."
+    },
+    "explicacao_acerto": "Correto! Extraindo a raiz: x + 2 = 5 (dando x = 3) ou x + 2 = −5 (dando x = −7).",
+    "explicacao_erro": "Faça x + 2 = ±5: para +5, x = 3; para −5, x = −7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

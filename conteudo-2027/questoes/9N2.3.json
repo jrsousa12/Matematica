@@ -4107,5 +4107,1450 @@
     ],
     "explicacao_acerto": "Correto! 10% de R$ 120,00 equivale a R$ 12,00 descontados de imposto.",
     "explicacao_erro": "A resposta certa é 12. Calcule 10% de 120: basta dividir por 10."
+  },
+  {
+    "id": "9N2.3_q146",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A etiqueta da figura mostra o preço de uma jaqueta com desconto de 25%. Calcule o novo preço em dois passos.",
+    "passos": [
+      "Qual é o valor do desconto (em reais)?",
+      "Qual é o novo preço da jaqueta (em reais)?"
+    ],
+    "correta": [
+      "40",
+      "120"
+    ],
+    "conta": "160 - 0,25 × 160",
+    "explicacao_acerto": "Correto! 25% de 160 = 40, então 160 − 40 = R$ 120,00.",
+    "explicacao_erro": "Calcule 25% (um quarto) de 160 = 40 e subtraia: 160 − 40 = R$ 120,00.",
+    "imagem": {
+      "descricao": "Etiqueta de jaqueta com preço R$ 160,00 e selo −25%.",
+      "arquivo": "9N2.3_q146.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q147",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra da figura mostra 40% concluído. Se o progresso dobrar, a porcentagem concluída será ___.",
+    "alternativas": [
+      "40%",
+      "80%",
+      "100%",
+      "60%"
+    ],
+    "correta": "B",
+    "conta": "40 × 2",
+    "explicacao_alternativas": {
+      "A": "40% é o valor atual, sem dobrar.",
+      "C": "100% seria se aumentasse 60 pontos percentuais.",
+      "D": "60% é apenas o que falta para completar 100%."
+    },
+    "explicacao_acerto": "Correto! O dobro de 40% é 2 × 40% = 80%.",
+    "explicacao_erro": "Multiplique a porcentagem atual por 2: 40% × 2 = 80%.",
+    "imagem": {
+      "descricao": "Barra de progresso horizontal preenchida até 40%.",
+      "arquivo": "9N2.3_q147.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q148",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de uma assinatura de revista que teve aumento de 10%. Calcule o novo valor em dois passos.",
+    "passos": [
+      "De quantos reais foi o aumento?",
+      "Qual é o novo valor mensal (em reais)?"
+    ],
+    "correta": [
+      "6",
+      "66"
+    ],
+    "conta": "60 + 0,1 × 60",
+    "explicacao_acerto": "Correto! 10% de 60 = 6, e 60 + 6 = R$ 66,00.",
+    "explicacao_erro": "Ache 10% de 60 (6) e some ao valor inicial: 60 + 6 = R$ 66,00.",
+    "imagem": {
+      "descricao": "Tabela com Assinatura = R$ 60,00 e Reajuste = +10%.",
+      "arquivo": "9N2.3_q148.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q149",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o número de alunos de três turmas. Na turma B, 50% são meninas. Calcule em dois passos.",
+    "passos": [
+      "Quantos alunos há na turma B?",
+      "Quantas meninas há na turma B?"
+    ],
+    "correta": [
+      "30",
+      "15"
+    ],
+    "conta": "30 × 0,5",
+    "explicacao_acerto": "Correto! A turma B tem 30 alunos, e 50% (metade) de 30 é 15.",
+    "explicacao_erro": "Leia no gráfico que B = 30. Depois calcule 50% de 30 = 15.",
+    "imagem": {
+      "descricao": "Gráfico de barras com Turma A = 20, Turma B = 30 e Turma C = 40.",
+      "arquivo": "9N2.3_q149.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q150",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A etiqueta da figura mostra um fone de ouvido com 10% de desconto. O valor do desconto é R$ ___.",
+    "alternativas": [
+      "8,00",
+      "10,00",
+      "81,00",
+      "9,00"
+    ],
+    "correta": "D",
+    "conta": "90 × 0,1",
+    "explicacao_alternativas": {
+      "A": "R$ 8,00 seria 10% de R$ 80,00.",
+      "B": "R$ 10,00 confunde a taxa de 10% com R$ 10,00.",
+      "C": "R$ 81,00 é o preço final com desconto, não o valor do desconto."
+    },
+    "explicacao_acerto": "Correto! 10% de R$ 90,00 é 90 ÷ 10 = R$ 9,00.",
+    "explicacao_erro": "Para achar 10%, divida o preço por 10: 90 ÷ 10 = R$ 9,00.",
+    "imagem": {
+      "descricao": "Etiqueta de fone de ouvido com preço R$ 90,00 e selo −10%.",
+      "arquivo": "9N2.3_q150.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q151",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra dois aumentos seguidos sobre R$ 100,00. Lucas calculou o preço final. Toque na linha em que ele errou.",
+    "linhas": [
+      "Valor inicial: R$ 100,00",
+      "Aumento de 20% + 10% = 30%",
+      "100 × 1,30 = R$ 130,00"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "O valor inicial da tabela é realmente R$ 100,00.",
+      "3": "Seguir os 30% da linha 2 daria R$ 130,00, mas o erro está na soma das taxas."
+    },
+    "explicacao_acerto": "Correto! Aumentos sucessivos não se somam. O certo é 100 × 1,20 = 120 e 120 × 1,10 = R$ 132,00 (32% no total).",
+    "explicacao_erro": "Aplique um aumento sobre o resultado do outro: 100 + 20% = 120; 120 + 10% = R$ 132,00.",
+    "imagem": {
+      "descricao": "Tabela com Valor = R$ 100,00, 1º aumento = +20% e 2º aumento = +10%.",
+      "arquivo": "9N2.3_q151.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q152",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um desconto de 20% seguido de outro desconto de 20%. Comparado a um desconto único de 40%, o desconto final será ___.",
+    "alternativas": [
+      "igual a 40%.",
+      "menor que 40% (36%).",
+      "maior que 40% (44%).",
+      "igual a 20%."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O segundo desconto incide sobre um valor já reduzido, não sobre os 100% iniciais.",
+      "C": "Descontos sucessivos nunca dão mais que a soma deles.",
+      "D": "O segundo desconto também reduz o preço."
+    },
+    "explicacao_acerto": "Correto! 0,80 × 0,80 = 0,64, ou seja, desconto total de 1 − 0,64 = 36% (menor que 40%).",
+    "explicacao_erro": "Teste com R$ 100: cai para 80 e depois para 80 − 16 = 64. O desconto real é 36%, menor que 40%.",
+    "imagem": {
+      "descricao": "Tabela com 1º desconto = −20% e 2º desconto = −20%.",
+      "arquivo": "9N2.3_q152.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q153",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de um celular antes e depois de uma promoção. A taxa percentual de desconto foi de ___.",
+    "alternativas": [
+      "10%",
+      "12%",
+      "15%",
+      "20%"
+    ],
+    "correta": "C",
+    "conta": "(120 / 800) × 100",
+    "explicacao_alternativas": {
+      "A": "10% de 800 seria R$ 80,00 de desconto.",
+      "B": "12% de 800 seria R$ 96,00 de desconto.",
+      "D": "20% de 800 seria R$ 160,00 de desconto."
+    },
+    "explicacao_acerto": "Correto! O desconto foi 800 − 680 = R$ 120,00. Logo (120 ÷ 800) × 100 = 15%.",
+    "explicacao_erro": "Ache o desconto em reais (800 − 680 = 120) e divida pelo preço inicial: 120 ÷ 800 = 0,15 = 15%.",
+    "imagem": {
+      "descricao": "Tabela com Preço anterior = R$ 800,00 e Preço atual = R$ 680,00.",
+      "arquivo": "9N2.3_q153.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q154",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um valor sofreu aumento de 20% e passou a ser R$ 180,00. O valor original antes do aumento era R$ ___.",
+    "alternativas": [
+      "144,00",
+      "160,00",
+      "150,00",
+      "216,00"
+    ],
+    "correta": "C",
+    "conta": "180 / 1,2",
+    "explicacao_alternativas": {
+      "A": "R$ 144,00 calcula 20% sobre 180 (180 − 36), o que está errado.",
+      "B": "R$ 160,00 apenas subtrai R$ 20,00.",
+      "D": "R$ 216,00 aplica mais 20% sobre 180 em vez de achar o valor inicial."
+    },
+    "explicacao_acerto": "Correto! Se o valor final é 120% (1,2) do inicial, fazemos 180 ÷ 1,2 = R$ 150,00.",
+    "explicacao_erro": "Divida o valor aumentado por 1,20: 180 ÷ 1,20 = R$ 150,00.",
+    "imagem": {
+      "descricao": "Tabela com Antes = ?, Aumento = +20% e Depois = R$ 180,00.",
+      "arquivo": "9N2.3_q154.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q155",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a meta e o total arrecadado em uma campanha (em kg). A porcentagem da meta já alcançada é ___.",
+    "alternativas": [
+      "50%",
+      "60%",
+      "70%",
+      "80%"
+    ],
+    "correta": "B",
+    "conta": "(30 / 50) × 100",
+    "explicacao_alternativas": {
+      "A": "50% seriam 25 kg.",
+      "C": "70% seriam 35 kg.",
+      "D": "80% seriam 40 kg."
+    },
+    "explicacao_acerto": "Correto! 30 ÷ 50 = 0,6 = 60%.",
+    "explicacao_erro": "Divida o arrecadado pela meta: 30 ÷ 50 = 0,6 = 60%.",
+    "imagem": {
+      "descricao": "Gráfico de barras com Arrecadado = 30 kg e Meta = 50 kg.",
+      "arquivo": "9N2.3_q155.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q156",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um aumento de 25% em uma mensalidade. Pedro tentou calcular o novo valor. Toque na linha em que ele errou.",
+    "linhas": [
+      "Valor atual: R$ 200,00",
+      "25% de 200 = 200 ÷ 4 = 50",
+      "Novo valor = 200 − 50 = R$ 150,00"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O valor atual está copiado corretamente da tabela.",
+      "2": "25% de 200 é realmente 50."
+    },
+    "explicacao_acerto": "Correto! Como é aumento, deve-se somar 50 (e não subtrair): 200 + 50 = R$ 250,00.",
+    "explicacao_erro": "Na linha 3, some o aumento ao preço inicial: 200 + 50 = R$ 250,00.",
+    "imagem": {
+      "descricao": "Tabela com Mensalidade = R$ 200,00 e Reajuste = +25%.",
+      "arquivo": "9N2.3_q156.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q157",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A etiqueta mostra um produto de R$ 120,00 com acréscimo de 5%. Sem calcular o valor exato, o novo preço será ___.",
+    "alternativas": [
+      "menor que R$ 120,00.",
+      "entre R$ 120,00 e R$ 132,00.",
+      "maior que R$ 180,00.",
+      "igual a R$ 120,00."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Acréscimo aumenta o preço.",
+      "C": "R$ 180,00 seria um aumento de 50%, não de 5%.",
+      "D": "O acréscimo de 5% altera o valor."
+    },
+    "explicacao_acerto": "Correto! Como 10% de 120 é R$ 12,00, 5% é metade disso (R$ 6,00), ficando em R$ 126,00.",
+    "explicacao_erro": "5% é menor que 10% (R$ 12,00), então o preço fica entre R$ 120,00 e R$ 132,00.",
+    "imagem": {
+      "descricao": "Etiqueta de produto com R$ 120,00 e selo +5%.",
+      "arquivo": "9N2.3_q157.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q158",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra dois descontos sucessivos sobre um casaco de R$ 200,00. O preço final do casaco será R$ ___.",
+    "alternativas": [
+      "144,00",
+      "140,00",
+      "150,00",
+      "160,00"
+    ],
+    "correta": "A",
+    "conta": "200 × 0,9 × 0,8",
+    "explicacao_alternativas": {
+      "B": "R$ 140,00 soma 10% + 20% = 30% de desconto.",
+      "C": "R$ 150,00 aplica 25% de desconto.",
+      "D": "R$ 160,00 aplica apenas o desconto de 20%."
+    },
+    "explicacao_acerto": "Correto! 200 × 0,90 = 180; depois 180 × 0,80 = R$ 144,00.",
+    "explicacao_erro": "Aplique um desconto por vez: 200 − 10% = 180; depois 180 − 20% (36) = R$ 144,00.",
+    "imagem": {
+      "descricao": "Tabela com Casaco = R$ 200,00, 1º desconto = −10% e 2º desconto = −20%.",
+      "arquivo": "9N2.3_q158.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q159",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro variações percentuais. Ligue cada item ao seu fator multiplicativo correspondente.",
+    "correta": [
+      [
+        "I (+15%)",
+        "1,15"
+      ],
+      [
+        "II (−15%)",
+        "0,85"
+      ],
+      [
+        "III (+5%)",
+        "1,05"
+      ],
+      [
+        "IV (−35%)",
+        "0,65"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Aumentar soma à base 1 (1,15 e 1,05); diminuir subtrai de 1 (0,85 e 0,65).",
+    "explicacao_erro": "Para aumento use 1 + i; para desconto use 1 − i.",
+    "imagem": {
+      "descricao": "Tabela com I = +15%, II = −15%, III = +5% e IV = −35%.",
+      "arquivo": "9N2.3_q159.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q160",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Carla calculou 20% de 150. Toque na linha em que ela errou.",
+    "linhas": [
+      "20% = 0,2",
+      "0,2 × 150 = 300",
+      "Resposta: 300"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "20% em decimal é realmente 0,2.",
+      "3": "Repetiu o erro vindo da linha 2."
+    },
+    "explicacao_acerto": "Correto! 0,2 × 150 = 30 (e não 300, que esqueceu a vírgula).",
+    "explicacao_erro": "20% é um quinto: 150 ÷ 5 = 30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q161",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 50% de 40, 10% de 50, 100% de 30 e 25% de 40 e coloque essas expressões em ordem crescente de resultado.",
+    "correta": [
+      "10% de 50",
+      "25% de 40",
+      "50% de 40",
+      "100% de 30"
+    ],
+    "explicacao_acerto": "Correto! Os resultados são 5, 10, 20 e 30.",
+    "explicacao_erro": "Calcule: 10% de 50 = 5; 25% de 40 = 10; 50% de 40 = 20; 100% de 30 = 30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q162",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada porcentagem ao jeito rápido de calculá-la mentalmente.",
+    "correta": [
+      [
+        "50%",
+        "dividir por 2"
+      ],
+      [
+        "25%",
+        "dividir por 4"
+      ],
+      [
+        "20%",
+        "dividir por 5"
+      ],
+      [
+        "10%",
+        "dividir por 10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 50% = 1/2, 25% = 1/4, 20% = 1/5 e 10% = 1/10.",
+    "explicacao_erro": "Escreva cada porcentagem sobre 100 e simplifique.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q163",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno acertou 18 de 20 questões. Tiago calculou o percentual. Toque na linha em que ele errou.",
+    "linhas": [
+      "Razão = 18 ÷ 20",
+      "= 0,9",
+      "Porcentagem = 9%"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A razão de acertos sobre o total está certa.",
+      "2": "18 ÷ 20 = 0,9 está correto."
+    },
+    "explicacao_acerto": "Correto! 0,9 × 100 = 90%, e não 9%.",
+    "explicacao_erro": "Multiplique o decimal por 100 para converter em porcentagem: 90%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q164",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada desconto sobre R$ 100,00 ao preço final.",
+    "correta": [
+      [
+        "10% de desconto",
+        "R$ 90,00"
+      ],
+      [
+        "15% de desconto",
+        "R$ 85,00"
+      ],
+      [
+        "30% de desconto",
+        "R$ 70,00"
+      ],
+      [
+        "40% de desconto",
+        "R$ 60,00"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Como a base é R$ 100,00, cada porcentagem equivale exatamente ao mesmo valor em reais.",
+    "explicacao_erro": "Subtraia o percentual de 100 em cada caso.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q165",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma mochila custa R$ 80,00 e teve desconto de 15%. Calcule em dois passos.",
+    "passos": [
+      "Quanto vale 15% de 80 (em reais)?",
+      "Qual é o preço final da mochila (em reais)?"
+    ],
+    "correta": [
+      "12",
+      "68"
+    ],
+    "conta": "80 - 0,15 × 80",
+    "explicacao_acerto": "Correto! 10% = 8 e 5% = 4, então 15% = 12. Logo 80 − 12 = R$ 68,00.",
+    "explicacao_erro": "Calcule 15% de 80 (12) e subtraia de 80: R$ 68,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q166",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os fatores multiplicativos de desconto em ordem crescente (do maior desconto para o menor desconto).",
+    "correta": [
+      "0,5",
+      "0,75",
+      "0,85",
+      "0,95"
+    ],
+    "explicacao_acerto": "Correto! 0,5 (50% de desconto) < 0,75 (25% de desconto) < 0,85 (15% de desconto) < 0,95 (5% de desconto).",
+    "explicacao_erro": "Quanto menor o fator multiplicativo, maior foi o desconto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q167",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de um livro em duas lojas antes do desconto de 20%. A diferença entre o valor final da Loja A e da Loja B é R$ ___.",
+    "alternativas": [
+      "4,00",
+      "5,00",
+      "6,00",
+      "8,00"
+    ],
+    "correta": "D",
+    "conta": "(60 - 50) × 0,8",
+    "explicacao_alternativas": {
+      "A": "R$ 4,00 é metade da diferença correta.",
+      "B": "R$ 5,00 erra o desconto de 20%.",
+      "C": "R$ 6,00 é o desconto de 10% sobre 60."
+    },
+    "explicacao_acerto": "Correto! Loja A: 60 × 0,8 = 48. Loja B: 50 × 0,8 = 40. Diferença: 48 − 40 = R$ 8,00.",
+    "explicacao_erro": "Aplique 20% de desconto em cada loja (48 e 40) e subtraia: R$ 8,00.",
+    "imagem": {
+      "descricao": "Tabela com Loja A = R$ 60,00 e Loja B = R$ 50,00.",
+      "arquivo": "9N2.3_q167.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q168",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Bruno quis calcular 12% de 500. Toque na linha em que ele errou.",
+    "linhas": [
+      "10% de 500 = 50",
+      "1% de 500 = 5",
+      "12% de 500 = 50 + 5 = 55"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "10% de 500 é realmente 50.",
+      "2": "1% de 500 é realmente 5."
+    },
+    "explicacao_acerto": "Correto! Faltou somar 2% (2 × 5 = 10), e não 1%. O certo é 50 + 10 = 60.",
+    "explicacao_erro": "12% = 10% + 2%. Como 2% de 500 é 10, o resultado é 50 + 10 = 60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q169",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada acréscimo sobre R$ 100,00 ao valor final.",
+    "correta": [
+      [
+        "+5%",
+        "R$ 105,00"
+      ],
+      [
+        "+12%",
+        "R$ 112,00"
+      ],
+      [
+        "+25%",
+        "R$ 125,00"
+      ],
+      [
+        "+50%",
+        "R$ 150,00"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Sobre R$ 100,00 basta somar o valor percentual.",
+    "explicacao_erro": "Some cada porcentagem a 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q170",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A barra da figura mostra 75% de um tanque cheio. Se for consumido 1/4 da capacidade total do tanque, o nível passará a ser ___.",
+    "alternativas": [
+      "25%",
+      "50%",
+      "60%",
+      "70%"
+    ],
+    "correta": "B",
+    "conta": "75 - 25",
+    "explicacao_alternativas": {
+      "A": "25% é a quantidade retirada, não o que sobra.",
+      "C": "1/4 corresponde a 25%, não 15%.",
+      "D": "1/4 corresponde a 25%, não 5%."
+    },
+    "explicacao_acerto": "Correto! Como 1/4 = 25%, temos 75% − 25% = 50%.",
+    "explicacao_erro": "Converta 1/4 para 25% e subtraia de 75%: 50%.",
+    "imagem": {
+      "descricao": "Barra de tanque cheia até 75%.",
+      "arquivo": "9N2.3_q170.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q171",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o salário de um funcionário antes e depois de um aumento. O percentual de aumento foi de ___.",
+    "alternativas": [
+      "20%",
+      "15%",
+      "25%",
+      "30%"
+    ],
+    "correta": "A",
+    "conta": "(300 / 1500) × 100",
+    "explicacao_alternativas": {
+      "B": "15% de 1.500 seria R$ 225,00.",
+      "C": "25% de 1.500 seria R$ 375,00.",
+      "D": "30% de 1.500 seria R$ 450,00."
+    },
+    "explicacao_acerto": "Correto! O aumento foi 1.800 − 1.500 = R$ 300,00. Logo (300 ÷ 1.500) × 100 = 20%.",
+    "explicacao_erro": "Divida o aumento (300) pelo salário antigo (1.500): 0,2 = 20%.",
+    "imagem": {
+      "descricao": "Tabela com Antes = R$ 1.500,00 e Depois = R$ 1.800,00.",
+      "arquivo": "9N2.3_q171.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q172",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Multiplicar um número positivo por 1,08 equivale a aplicar um ___.",
+    "alternativas": [
+      "aumento de 8%.",
+      "aumento de 80%.",
+      "desconto de 8%.",
+      "desconto de 92%."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Aumento de 80% seria multiplicar por 1,80.",
+      "C": "Desconto de 8% seria multiplicar por 0,92.",
+      "D": "1,08 é maior que 1, logo representa aumento."
+    },
+    "explicacao_acerto": "Correto! 1,08 = 1 + 0,08 = 100% + 8%, ou seja, aumento de 8%.",
+    "explicacao_erro": "Subtraia 1 de 1,08: 0,08 = 8% de aumento.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q173",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as porcentagens de 200 em ordem crescente.",
+    "correta": [
+      "5% de 200",
+      "15% de 200",
+      "40% de 200",
+      "75% de 200"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 10, 30, 80 e 150.",
+    "explicacao_erro": "Como a base (200) é igual, ordene pelas taxas: 5% < 15% < 40% < 75%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q174",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A etiqueta mostra um caderno de R$ 40,00 com aumento de 15%. O novo preço do caderno é R$ ___.",
+    "alternativas": [
+      "46,00",
+      "44,00",
+      "45,00",
+      "55,00"
+    ],
+    "correta": "A",
+    "conta": "40 × 1,15",
+    "explicacao_alternativas": {
+      "B": "R$ 44,00 seria aumento de 10%.",
+      "C": "R$ 45,00 erra 15% de 40 (que é 6, não 5).",
+      "D": "R$ 55,00 soma R$ 15,00 em vez de 15%."
+    },
+    "explicacao_acerto": "Correto! 15% de 40 = 6, e 40 + 6 = R$ 46,00.",
+    "explicacao_erro": "Ache 10% (4) + 5% (2) = 6, e some a 40: R$ 46,00.",
+    "imagem": {
+      "descricao": "Etiqueta de caderno com R$ 40,00 e selo +15%.",
+      "arquivo": "9N2.3_q174.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q175",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os fatores multiplicativos de aumento em ordem crescente.",
+    "correta": [
+      "1,02",
+      "1,1",
+      "1,25",
+      "1,5"
+    ],
+    "explicacao_acerto": "Correto! +2% < +10% < +25% < +50%.",
+    "explicacao_erro": "Compare as casas decimais: 1,02 < 1,10 < 1,25 < 1,50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q176",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Os cartões da figura mostram descontos em quatro produtos. Coloque os cartões em ordem crescente do valor do desconto (em reais).",
+    "correta": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! B = R$ 10, D = R$ 15, A = R$ 20 e C = R$ 30.",
+    "explicacao_erro": "Calcule cada desconto: A = 20, B = 10, C = 30 e D = 15.",
+    "imagem": {
+      "descricao": "Quatro cartões: A (10% de 200), B (20% de 50), C (30% de 100) e D (25% de 60).",
+      "arquivo": "9N2.3_q176.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q177",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um desconto de 50% seguido de um aumento de 50%. Em relação ao preço inicial, o preço final é ___.",
+    "alternativas": [
+      "igual ao preço inicial.",
+      "25% maior que o inicial.",
+      "50% menor que o inicial.",
+      "25% menor que o inicial."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Os 50% de aumento incidem sobre a metade do valor, não devolvem tudo.",
+      "B": "O valor final fica menor, não maior.",
+      "C": "O aumento de 50% recupera parte do valor."
+    },
+    "explicacao_acerto": "Correto! 0,50 × 1,50 = 0,75, ou seja, 75% do valor inicial (25% menor).",
+    "explicacao_erro": "Teste com R$ 100: cai para 50, depois sobe 50% de 50 (25), indo para R$ 75 (25% menor).",
+    "imagem": {
+      "descricao": "Tabela com 1ª operação = −50% e 2ª operação = +50%.",
+      "arquivo": "9N2.3_q177.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q178",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um desconto de 25% que reduziu um produto para R$ 90,00. Ana tentou descobrir o preço original. Toque na linha em que ela errou.",
+    "linhas": [
+      "Preço final = 75% do original",
+      "0,75 × x = 90",
+      "x = 90 × 0,75 = R$ 67,50"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Tirar 25% deixa realmente 75% do preço original.",
+      "2": "A equação 0,75x = 90 está certa."
+    },
+    "explicacao_acerto": "Correto! Para isolar x, deve-se DIVIDIR por 0,75: 90 ÷ 0,75 = R$ 120,00.",
+    "explicacao_erro": "Divida 90 por 0,75 em vez de multiplicar: 90 ÷ 0,75 = R$ 120,00.",
+    "imagem": {
+      "descricao": "Tabela com Preço original = ?, Desconto = −25% e Final = R$ 90,00.",
+      "arquivo": "9N2.3_q178.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q179",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um produto de R$ 100,00 que teve aumento de 10% em maio e aumento de 20% em junho. Calcule em dois passos.",
+    "passos": [
+      "Qual foi o preço após maio (em reais)?",
+      "Qual foi o preço final após junho (em reais)?"
+    ],
+    "correta": [
+      "110",
+      "132"
+    ],
+    "conta": "100 × 1,1 × 1,2",
+    "explicacao_acerto": "Correto! 100 × 1,10 = 110; depois 110 × 1,20 = R$ 132,00.",
+    "explicacao_erro": "Em maio: 100 + 10 = 110. Em junho: 110 + 22 = R$ 132,00.",
+    "imagem": {
+      "descricao": "Tabela com Inicial = R$ 100,00, Maio = +10% e Junho = +20%.",
+      "arquivo": "9N2.3_q179.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q180",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o público de um cinema no sábado (200) e no domingo (250). Rafael calculou o aumento percentual. Toque na linha em que ele errou.",
+    "linhas": [
+      "Aumento = 250 − 200 = 50",
+      "Taxa = 50 ÷ 250",
+      "= 0,2 = 20%"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A diferença de público é realmente 50 pessoas.",
+      "3": "A conversão de 0,2 para 20% segue a linha 2."
+    },
+    "explicacao_acerto": "Correto! A taxa de aumento divide pela base INICIAL (200), não pela final (250): 50 ÷ 200 = 25%.",
+    "explicacao_erro": "Divida o aumento (50) pelo valor de sábado (200): 50 ÷ 200 = 0,25 = 25%.",
+    "imagem": {
+      "descricao": "Gráfico de barras com Sábado = 200 e Domingo = 250.",
+      "arquivo": "9N2.3_q180.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q181",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma turma tem 50 alunos e 30% usam óculos. Descubra quantos NÃO usam óculos em dois passos.",
+    "passos": [
+      "Quantos alunos usam óculos?",
+      "Quantos alunos não usam óculos?"
+    ],
+    "correta": [
+      "15",
+      "35"
+    ],
+    "conta": "50 - 0,3 × 50",
+    "explicacao_acerto": "Correto! 30% de 50 = 15. Sobram 50 − 15 = 35 alunos.",
+    "explicacao_erro": "Calcule 30% de 50 (15) e subtraia do total (50): 35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q182",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os preços e os descontos de três produtos. Coloque-os (X, Y e Z) em ordem crescente de preço final.",
+    "correta": [
+      "Y",
+      "X",
+      "Z"
+    ],
+    "explicacao_acerto": "Correto! Y = 100 × 0,6 = 60; X = 80 × 0,9 = 72; e Z = 100 × 0,8 = 80.",
+    "explicacao_erro": "Calcule cada preço final: X = 72, Y = 60 e Z = 80.",
+    "imagem": {
+      "descricao": "Tabela com X (R$ 80, −10%), Y (R$ 100, −40%) e Z (R$ 100, −20%).",
+      "arquivo": "9N2.3_q182.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q183",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque as taxas percentuais abaixo em ordem crescente do seu valor sobre 400.",
+    "correta": [
+      "10%",
+      "25%",
+      "50%",
+      "150%"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 40, 100, 200 e 600.",
+    "explicacao_erro": "Como a base é a mesma, basta ordenar as porcentagens: 10% < 25% < 50% < 150%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q184",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se o preço de um ingresso dobra (passa de R$ 20,00 para R$ 40,00), o percentual de aumento foi de ___.",
+    "alternativas": [
+      "50%.",
+      "200%.",
+      "100%.",
+      "20%."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "50% aumentaria apenas R$ 10,00 (iria para R$ 30,00).",
+      "B": "200% é o novo valor em relação ao antigo, não o aumento.",
+      "D": "20% é o valor em reais que aumentou, não a porcentagem."
+    },
+    "explicacao_acerto": "Correto! O aumento foi igual ao valor original (R$ 20,00), o que corresponde a 100%.",
+    "explicacao_erro": "Aumento = 40 − 20 = 20. Dividindo pelo valor original (20): 1 = 100%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q185",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro pares de aumentos/descontos sucessivos. Ligue cada item à variação percentual equivalente.",
+    "correta": [
+      [
+        "I (+10% e +10%)",
+        "+21%"
+      ],
+      [
+        "II (−10% e −10%)",
+        "−19%"
+      ],
+      [
+        "III (+20% e −20%)",
+        "−4%"
+      ],
+      [
+        "IV (+25% e −20%)",
+        "0%"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1,1×1,1 = 1,21 (+21%); 0,9×0,9 = 0,81 (−19%); 1,2×0,8 = 0,96 (−4%); e 1,25×0,8 = 1,00 (0%).",
+    "explicacao_erro": "Multiplique os fatores de cada item para achar a taxa acumulada.",
+    "imagem": {
+      "descricao": "Tabela com quatro sequências: I (+10%, +10%), II (−10%, −10%), III (+20%, −20%) e IV (+25%, −20%).",
+      "arquivo": "9N2.3_q185.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q186",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada razão ao percentual correspondente.",
+    "correta": [
+      [
+        "3 em 20",
+        "15%"
+      ],
+      [
+        "7 em 25",
+        "28%"
+      ],
+      [
+        "9 em 30",
+        "30%"
+      ],
+      [
+        "3 em 8",
+        "37,5%"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3/20 = 15%, 7/25 = 28%, 9/30 = 30% e 3/8 = 37,5%.",
+    "explicacao_erro": "Divida e multiplique por 100 em cada caso.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q187",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma loja anuncia desconto de 20% em tudo. Se um cliente paga com cupom extra de 10% sobre o preço já descontado, o desconto total é ___.",
+    "alternativas": [
+      "30%.",
+      "32%.",
+      "28%.",
+      "25%."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Descontos sucessivos não se somam diretamente (20% + 10%).",
+      "B": "32% seria o resultado de aumentos sucessivos de 20% e 10%.",
+      "D": "25% é menor que o desconto acumulado real."
+    },
+    "explicacao_acerto": "Correto! 0,80 × 0,90 = 0,72. O desconto total é 1 − 0,72 = 28%.",
+    "explicacao_erro": "Multiplique os fatores de desconto: 0,80 × 0,90 = 0,72 (desconto de 28%).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q188",
+    "habilidade": "9N2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O valor de 30% de 90 é ___.",
+    "alternativas": [
+      "20",
+      "24",
+      "30",
+      "27"
+    ],
+    "correta": "D",
+    "conta": "0,3 × 90",
+    "explicacao_alternativas": {
+      "A": "20 é 20% de 100.",
+      "B": "24 é 30% de 80.",
+      "C": "30 confunde a taxa com o resultado."
+    },
+    "explicacao_acerto": "Correto! 10% de 90 = 9; logo 30% = 3 × 9 = 27.",
+    "explicacao_erro": "Multiplique 0,3 × 90 = 27.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q189",
+    "habilidade": "9N2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Multiplicar um preço por 0,75 equivale a dar um desconto de ___.",
+    "alternativas": [
+      "25%.",
+      "75%.",
+      "0,75%.",
+      "7,5%."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "75% é o que você paga, não o desconto.",
+      "C": "0,75 em decimal vale 75%, não 0,75%.",
+      "D": "7,5% seria 0,075."
+    },
+    "explicacao_acerto": "Correto! 1 − 0,75 = 0,25 = 25% de desconto.",
+    "explicacao_erro": "Se você paga 75% do valor, o desconto foi 100% − 75% = 25%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q190",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada porcentagem de 200 ao resultado correto.",
+    "correta": [
+      [
+        "5% de 200",
+        "10"
+      ],
+      [
+        "10% de 200",
+        "20"
+      ],
+      [
+        "25% de 200",
+        "50"
+      ],
+      [
+        "50% de 200",
+        "100"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 10, 20, 50 e 100.",
+    "explicacao_erro": "Como a base é 200, cada 1% vale 2. Multiplique a porcentagem por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q191",
+    "habilidade": "9N2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma turma de 40 alunos, 8 faltaram. Julia calculou a porcentagem de faltas. Toque na linha em que ela errou.",
+    "linhas": [
+      "Total = 40 alunos",
+      "Faltas = 8 alunos",
+      "Taxa = 40 ÷ 8 = 5%"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O total de alunos está correto.",
+      "2": "O número de faltas está correto."
+    },
+    "explicacao_acerto": "Correto! Ela inverteu a divisão. O certo é 8 ÷ 40 = 0,2 = 20%.",
+    "explicacao_erro": "Divida a parte (8) pelo todo (40): 8 ÷ 40 = 0,2 = 20%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q192",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ingresso custa R$ 40,00 e teve acréscimo de 25% na bilheteria. Calcule em dois passos.",
+    "passos": [
+      "De quantos reais foi o acréscimo?",
+      "Qual é o valor final do ingresso (em reais)?"
+    ],
+    "correta": [
+      "10",
+      "50"
+    ],
+    "conta": "40 × 1,25",
+    "explicacao_acerto": "Correto! 25% de 40 = 10, então 40 + 10 = R$ 50,00.",
+    "explicacao_erro": "Divida 40 por 4 (10) e some a 40: R$ 50,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q193",
+    "habilidade": "9N2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "De um total de 200 páginas, Lucas já leu 35%. Calcule em dois passos.",
+    "passos": [
+      "Quantas páginas Lucas já leu?",
+      "Quantas páginas ainda faltam para ler?"
+    ],
+    "correta": [
+      "70",
+      "130"
+    ],
+    "conta": "200 - 0,35 × 200",
+    "explicacao_acerto": "Correto! 35% de 200 = 70 páginas lidas; faltam 200 − 70 = 130 páginas.",
+    "explicacao_erro": "Calcule 35% de 200 (70) e subtraia de 200: 130.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q194",
+    "habilidade": "9N2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada taxa percentual ao seu fator de aumento.",
+    "correta": [
+      [
+        "+10%",
+        "1,1"
+      ],
+      [
+        "+20%",
+        "1,2"
+      ],
+      [
+        "+30%",
+        "1,3"
+      ],
+      [
+        "+100%",
+        "2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Some a taxa em decimal a 1: 1,1; 1,2; 1,3 e 2.",
+    "explicacao_erro": "Aumentar 100% dobra o valor (fator 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q195",
+    "habilidade": "9N2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os resultados abaixo em ordem crescente.",
+    "correta": [
+      "10% de 80",
+      "20% de 60",
+      "50% de 30",
+      "100% de 25"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 8, 12, 15 e 25.",
+    "explicacao_erro": "Calcule: 10% de 80 = 8; 20% de 60 = 12; 50% de 30 = 15; 100% de 25 = 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

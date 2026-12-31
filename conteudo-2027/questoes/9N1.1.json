@@ -1737,5 +1737,1462 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.1_q100",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada barra da figura à escrita em língua materna da parte hachurada.",
+    "imagem": {
+      "descricao": "Três barras divididas em 10 partes iguais: A tem 3 hachuradas, B tem 7 e C tem 9.",
+      "arquivo": "9N1.1_q100.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Barra A",
+        "três décimos"
+      ],
+      [
+        "Barra B",
+        "sete décimos"
+      ],
+      [
+        "Barra C",
+        "nove décimos"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Como cada barra tem 10 partes iguais, A é três décimos, B é sete décimos e C é nove décimos.",
+    "explicacao_erro": "Conte as partes hachuradas de cada barra e use o nome décimos, pois cada barra está dividida em 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q101",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe o quadro de ordens decimais na figura. Ligue cada linha à sua leitura correta.",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais: A tem 0 unidade e 4 décimos; B tem 2 unidades e 5 centésimos; C tem 8 milésimos.",
+      "arquivo": "9N1.1_q101.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Linha A",
+        "quatro décimos"
+      ],
+      [
+        "Linha B",
+        "dois inteiros e cinco centésimos"
+      ],
+      [
+        "Linha C",
+        "oito milésimos"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = 0,4 (quatro décimos), B = 2,05 (dois inteiros e cinco centésimos) e C = 0,008 (oito milésimos).",
+    "explicacao_erro": "Leia até a última ordem com algarismo diferente de zero: décimos (1ª casa), centésimos (2ª) ou milésimos (3ª).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q102",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto P lê-se ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 2 dividida em décimos, com o ponto P marcado no terceiro traço após o 1.",
+      "arquivo": "9N1.1_q102.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "um inteiro e três décimos",
+      "um inteiro e três centésimos",
+      "treze centésimos",
+      "três décimos"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Cada intervalo entre 1 e 2 vale um décimo, não um centésimo.",
+      "C": "Treze centésimos é 0,13, muito menor que 1.",
+      "D": "Ignorou a unidade inteira antes do ponto."
+    },
+    "explicacao_acerto": "Correto! P está em 1,3, que se lê um inteiro e três décimos.",
+    "explicacao_erro": "O ponto está três décimos à direita do 1: 1,3 (um inteiro e três décimos).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q103",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Caio leu o número representado no quadro da figura. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais indicando 3 unidades, 0 décimos, 5 centésimos e 0 milésimos.",
+      "arquivo": "9N1.1_q103.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "Há 3 unidades inteiras antes da vírgula.",
+      "Na casa dos décimos aparece o algarismo 0.",
+      "Na casa dos centésimos aparece o algarismo 5.",
+      "Portanto, o número lê-se três inteiros e cinco décimos."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "O quadro realmente mostra 3 unidades.",
+      "2": "A ordem dos décimos é 0.",
+      "3": "A ordem dos centésimos é 5."
+    },
+    "explicacao_acerto": "Correto! Como o 5 está nos centésimos, lê-se três inteiros e cinco centésimos (3,05).",
+    "explicacao_erro": "Observe a última casa ocupada por 5: é a casa dos centésimos, não dos décimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q104",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Segundo a tabela da figura, o fio cuja espessura lê-se 'duzentos e cinco milésimos de milímetro' é o fio ___.",
+    "imagem": {
+      "descricao": "Tabela com quatro fios e espessuras em milímetros: A 0,25; B 0,025; C 2,5; D 0,205.",
+      "arquivo": "9N1.1_q104.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Lê-se vinte e cinco centésimos.",
+      "B": "Lê-se vinte e cinco milésimos.",
+      "C": "Lê-se dois inteiros e cinco décimos."
+    },
+    "explicacao_acerto": "Correto! 0,205 mm lê-se duzentos e cinco milésimos de milímetro.",
+    "explicacao_erro": "Duzentos e cinco milésimos tem 3 casas decimais: 0,205 (fio D).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q105",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Mariana escreveu o número do quadro da figura na forma fracionária decimal. Toque na linha em que ela errou.",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais mostrando 1 dezena, 2 unidades, 0 décimos, 4 centésimos e 8 milésimos.",
+      "arquivo": "9N1.1_q105.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "O número decimal representado no quadro é 12,048.",
+      "Como há 3 casas decimais, o denominador é 1.000.",
+      "A fração decimal correspondente é <span class=\"frac\"><span>1248</span><span>1000</span></span>.",
+      "Em língua materna, lê-se um inteiro e duzentos e quarenta e oito milésimos."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "As ordens realmente formam 12,048.",
+      "2": "Três casas decimais correspondem a milésimos (1.000).",
+      "4": "Segue o erro cometido na linha 3."
+    },
+    "explicacao_acerto": "Correto! Retirar a vírgula preserva o zero interno: o numerador é 12.048, formando <span class=\"frac\"><span>12048</span><span>1000</span></span>.",
+    "explicacao_erro": "O zero dos décimos não pode sumir: 12,048 = <span class=\"frac\"><span>12048</span><span>1000</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q106",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra da figura mostra seis décimos (0,6). Se mais 4 partes forem hachuradas, como se escreverá o novo valor?",
+    "imagem": {
+      "descricao": "Barra horizontal dividida em 10 partes iguais, sendo 6 partes hachuradas.",
+      "arquivo": "9N1.1_q106.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "dez centésimos (0,10)",
+      "um inteiro (1)",
+      "seis vírgula quatro (6,4)",
+      "dez inteiros (10)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "10 partes de 10 formam 1 inteiro, não 0,10.",
+      "C": "Juntou algarismos como se fossem inteiros.",
+      "D": "Esqueceu que cada parte vale um décimo."
+    },
+    "explicacao_acerto": "Correto! 0,6 + 0,4 = 1,0, ou seja, um inteiro.",
+    "explicacao_erro": "Seis décimos mais quatro décimos completam dez décimos, que equivalem a 1 inteiro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q107",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A medida exibida no visor digital da figura lê-se ___ metros.",
+    "imagem": {
+      "descricao": "Visor digital de uma trena mostrando a medida 4,09 m.",
+      "arquivo": "9N1.1_q107.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "quatro inteiros e nove centésimos",
+      "quatro inteiros e nove décimos",
+      "quarenta e nove décimos",
+      "quatro inteiros e nove milésimos"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Seria 4,9 m.",
+      "C": "Seria 4,9 m.",
+      "D": "Seria 4,009 m."
+    },
+    "explicacao_acerto": "Correto! O 9 ocupa a segunda casa decimal (centésimos): quatro inteiros e nove centésimos.",
+    "explicacao_erro": "Duas casas decimais indicam centésimos: 4,09 lê-se quatro inteiros e nove centésimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q108",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos na reta da figura. Coloque as letras em ordem decrescente (do maior número decimal para o menor).",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em décimos com pontos K (2º traço), M (5º), L (8º) e N (9º).",
+      "arquivo": "9N1.1_q108.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "N",
+      "L",
+      "M",
+      "K"
+    ],
+    "explicacao_acerto": "Correto! N (0,9) > L (0,8) > M (0,5) > K (0,2).",
+    "explicacao_erro": "Da direita para a esquerda na reta: N, L, M e K.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q109",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela da figura, o tempo que lê-se 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.",
+    "imagem": {
+      "descricao": "Tabela com tempos de quatro atletas em segundos: Ana 11,045; Bia 11,450; Cida 11,405; Duda 11,054.",
+      "arquivo": "9N1.1_q109.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Ana",
+      "Bia",
+      "Cida",
+      "Duda"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "11,045 lê-se onze inteiros e quarenta e cinco milésimos.",
+      "B": "11,450 lê-se onze inteiros e quatrocentos e cinquenta milésimos.",
+      "D": "11,054 lê-se onze inteiros e cinquenta e quatro milésimos."
+    },
+    "explicacao_acerto": "Correto! Cida fez 11,405 s (onze inteiros e quatrocentos e cinco milésimos).",
+    "explicacao_erro": "Quatrocentos e cinco milésimos corresponde a ,405: Cida.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q110",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os cartões da figura em ordem crescente de valor.",
+    "imagem": {
+      "descricao": "Quatro cartões com números decimais: A vale 0,3; B vale 0,7; C vale 0,1; D vale 0,9.",
+      "arquivo": "9N1.1_q110.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "explicacao_acerto": "Correto! C (0,1) < A (0,3) < B (0,7) < D (0,9).",
+    "explicacao_erro": "Compare os décimos: 1 < 3 < 7 < 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q111",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada barra da figura à escrita decimal correspondente à parte hachurada.",
+    "imagem": {
+      "descricao": "Três barras horizontais divididas em partes iguais: A com 2 de 5 hachuradas, B com 3 de 4 e C com 1 de 8.",
+      "arquivo": "9N1.1_q111.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Barra A",
+        "0,4"
+      ],
+      [
+        "Barra B",
+        "0,75"
+      ],
+      [
+        "Barra C",
+        "0,125"
+      ]
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4; <span class=\"frac\"><span>3</span><span>4</span></span> = 0,75; <span class=\"frac\"><span>1</span><span>8</span></span> = 0,125.",
+    "explicacao_erro": "Divida o numerador pelo denominador de cada barra: 2÷5, 3÷4 e 1÷8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q112",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão em língua materna à sua forma decimal.",
+    "correta": [
+      [
+        "sete centésimos",
+        "0,07"
+      ],
+      [
+        "sete décimos",
+        "0,7"
+      ],
+      [
+        "sete milésimos",
+        "0,007"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Décimos têm 1 casa, centésimos têm 2 e milésimos têm 3.",
+    "explicacao_erro": "Conte quantas casas decimais vêm após a vírgula: 1 para décimos, 2 para centésimos e 3 para milésimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q113",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se acrescentarmos um zero à direita do número 0,8 (escrevendo 0,80), o que acontece com o seu valor?",
+    "alternativas": [
+      "Fica dez vezes maior",
+      "Fica dez vezes menor",
+      "Vira oito inteiros",
+      "Permanece o mesmo valor"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Zeros finais após a vírgula não multiplicam por 10.",
+      "B": "Zeros à direita não diminuem o valor decimal.",
+      "C": "Oito inteiros é 8, não 0,80."
+    },
+    "explicacao_acerto": "Correto! Oito décimos (0,8) e oitenta centésimos (0,80) representam exatamente a mesma quantidade.",
+    "explicacao_erro": "Acrescentar zeros à direita na parte decimal não altera o valor do número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q114",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada valor monetário à sua escrita por extenso.",
+    "correta": [
+      [
+        "R$ 0,50",
+        "cinquenta centavos"
+      ],
+      [
+        "R$ 0,05",
+        "cinco centavos"
+      ],
+      [
+        "R$ 5,00",
+        "cinco reais"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0,50 é cinquenta centavos, 0,05 é cinco centavos e 5,00 é cinco reais.",
+    "explicacao_erro": "Os centavos ocupam as duas casas após a vírgula: 05 é cinco centavos e 50 é cinquenta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q115",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Cada barra da figura vale 1 inteiro dividido em 10 partes. Escreva o total hachurado em dois passos.",
+    "imagem": {
+      "descricao": "Duas barras unitárias divididas em 10 partes iguais: a barra 1 está toda hachurada e a barra 2 tem 4 partes hachuradas.",
+      "arquivo": "9N1.1_q115.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantos décimos estão hachurados no total?",
+      "Escreva esse valor na forma decimal."
+    ],
+    "correta": [
+      "14",
+      "1,4"
+    ],
+    "formas": [
+      null,
+      "decimal"
+    ],
+    "conta": "14 / 10",
+    "explicacao_acerto": "Correto! 10 + 4 = 14 décimos, que equivalem a 1,4.",
+    "explicacao_erro": "Divida 14 por 10 para obter 1,4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q116",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Henrique escreveu 'três inteiros e quinze milésimos' em algarismos. Toque na linha em que ele errou.",
+    "linhas": [
+      "A parte inteira antes da vírgula é 3.",
+      "Milésimos exigem 3 casas depois da vírgula.",
+      "Logo, devo escrever 3,15.",
+      "Esse número fica entre 3 e 4."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A parte inteira é mesmo 3.",
+      "2": "Milésimos ocupam 3 casas decimais.",
+      "4": "Tanto 3,15 quanto 3,015 estão entre 3 e 4."
+    },
+    "explicacao_acerto": "Correto! Faltou o zero dos décimos: o correto é 3,015.",
+    "explicacao_erro": "Para ter 3 casas decimais, preencha os décimos com zero: 3,015.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q117",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração decimal à escrita por extenso correspondente.",
+    "correta": [
+      [
+        "9/10",
+        "nove décimos"
+      ],
+      [
+        "23/100",
+        "vinte e três centésimos"
+      ],
+      [
+        "41/1000",
+        "quarenta e um milésimos"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Os denominadores 10, 100 e 1.000 dão os nomes décimos, centésimos e milésimos.",
+    "explicacao_erro": "Leia o numerador e acrescente o nome do denominador decimal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q118",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número 'cento e dois milésimos' escrito em algarismos na forma decimal é ___.",
+    "alternativas": [
+      "1,02",
+      "0,102",
+      "0,012",
+      "10,2"
+    ],
+    "correta": "B",
+    "conta": "102 / 1000",
+    "explicacao_alternativas": {
+      "A": "Lê-se um inteiro e dois centésimos.",
+      "C": "Lê-se doze milésimos.",
+      "D": "Lê-se dez inteiros e dois décimos."
+    },
+    "explicacao_acerto": "Correto! 102 dividido por 1.000 é 0,102.",
+    "explicacao_erro": "Posicione 102 nas três primeiras casas após a vírgula: 0,102.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q119",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe as massas dos três pacotes na tabela da figura. Resolva em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de massas em quilogramas: Café 0,5 kg; Açúcar 1,25 kg; Sal 0,75 kg.",
+      "arquivo": "9N1.1_q119.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Qual é a massa total dos três pacotes juntos, em quilogramas?",
+      "Qual é o dobro dessa massa total, em quilogramas?"
+    ],
+    "correta": [
+      "2,5",
+      "5"
+    ],
+    "formas": [
+      "decimal",
+      null
+    ],
+    "conta": "(0,5 + 1,25 + 0,75) × 2",
+    "explicacao_acerto": "Correto! 0,5 + 1,25 + 0,75 = 2,5 kg; o dobro é 5 kg.",
+    "explicacao_erro": "Some 0,5 + 1,25 + 0,75 = 2,5 e multiplique por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q120",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe o ponto A na reta numérica da figura. Determine seu valor em dois passos.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 5 partes iguais com o ponto A marcado no terceiro traço.",
+      "arquivo": "9N1.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Qual é o valor decimal de cada pequena divisão?",
+      "Qual número decimal corresponde ao ponto A?"
+    ],
+    "correta": [
+      "0,2",
+      "0,6"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "3 / 5",
+    "explicacao_acerto": "Correto! Cada divisão vale 1 ÷ 5 = 0,2; no 3º traço temos 3 × 0,2 = 0,6.",
+    "explicacao_erro": "Divida 1 por 5 (= 0,2) e multiplique por 3 (= 0,6).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q121",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A parte hachurada da malha da figura corresponde ao número decimal ___.",
+    "imagem": {
+      "descricao": "Malha retangular com 5 colunas e 4 linhas (20 quadradinhos iguais), com 7 quadradinhos hachurados.",
+      "arquivo": "9N1.1_q121.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,35",
+      "0,7",
+      "0,27",
+      "0,72"
+    ],
+    "correta": "A",
+    "conta": "7 / 20",
+    "explicacao_alternativas": {
+      "B": "Seria se a malha tivesse 10 quadradinhos.",
+      "C": "Juntou 7 e 20 incorretamente.",
+      "D": "Inverteu os algarismos."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>7</span><span>20</span></span> = <span class=\"frac\"><span>35</span><span>100</span></span> = 0,35.",
+    "explicacao_erro": "Multiplique numerador e denominador de 7/20 por 5 para achar 35/100 = 0,35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q122",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração à escrita decimal equivalente.",
+    "correta": [
+      [
+        "1/2",
+        "0,5"
+      ],
+      [
+        "1/4",
+        "0,25"
+      ],
+      [
+        "1/5",
+        "0,2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1÷2 = 0,5; 1÷4 = 0,25; 1÷5 = 0,2.",
+    "explicacao_erro": "Faça a divisão do numerador pelo denominador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q123",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada leitura em língua materna à fração correspondente.",
+    "correta": [
+      [
+        "um oitavo",
+        "1/8"
+      ],
+      [
+        "cinco nonos",
+        "5/9"
+      ],
+      [
+        "sete sextos",
+        "7/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Primeiro escrevemos o numerador e embaixo o denominador.",
+    "explicacao_erro": "O primeiro termo é o numerador; o segundo indica o denominador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q124",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números decimais em ordem crescente.",
+    "correta": [
+      "0,08",
+      "0,15",
+      "0,4",
+      "0,62"
+    ],
+    "explicacao_acerto": "Correto! Comparando com 2 casas: 0,08 < 0,15 < 0,40 < 0,62.",
+    "explicacao_erro": "Iguale as casas decimais: 0,4 = 0,40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q125",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No quadro da figura está o número 0,4. Se movermos o algarismo 4 uma casa para a direita (para os centésimos), o que acontece com o número?",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais mostrando 0 unidade, 4 décimos, 0 centésimos e 0 milésimos.",
+      "arquivo": "9N1.1_q125.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Fica dez vezes maior (4)",
+      "Não muda de valor (0,40)",
+      "Fica dez vezes menor (0,04)",
+      "Aumenta quatro centésimos"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Mover para a esquerda multiplica por 10.",
+      "B": "Passa de quatro décimos para quatro centésimos.",
+      "D": "Na verdade diminui de 0,4 para 0,04."
+    },
+    "explicacao_acerto": "Correto! Deslocar uma ordem para a direita divide o valor por 10: 0,4 vira 0,04.",
+    "explicacao_erro": "Cada casa para a direita vale um décimo da casa anterior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q126",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Com os comprimentos da tabela da figura, descubra a soma e a diferença em dois passos.",
+    "imagem": {
+      "descricao": "Tabela mostrando o comprimento de duas barras: X mede 1,08 m e Y mede 0,24 m.",
+      "arquivo": "9N1.1_q126.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quanto medem as duas barras juntas, em metros?",
+      "Qual é a diferença entre o comprimento de X e o de Y, em metros?"
+    ],
+    "correta": [
+      "1,32",
+      "0,84"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "1,08 - 0,24",
+    "explicacao_acerto": "Correto! 1,08 + 0,24 = 1,32 m e 1,08 − 0,24 = 0,84 m.",
+    "explicacao_erro": "Alinhe vírgula sob vírgula: 1,08 − 0,24 = 0,84.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q127",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Determine a representação decimal da parte hachurada da barra da figura em dois passos.",
+    "imagem": {
+      "descricao": "Barra horizontal dividida em 8 partes iguais com 6 partes hachuradas.",
+      "arquivo": "9N1.1_q127.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Escreva a fração irredutível correspondente à parte hachurada.",
+      "Escreva esse mesmo valor na forma decimal."
+    ],
+    "correta": [
+      "3/4",
+      "0,75"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      "decimal"
+    ],
+    "conta": "6 / 8",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>6</span><span>8</span></span> simplificado dá <span class=\"frac\"><span>3</span><span>4</span></span>, que vale 0,75.",
+    "explicacao_erro": "Divida 6 por 8: 6 ÷ 8 = 0,75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q128",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Entre dois números decimais como 0,2 e 0,3, quantos outros números decimais finitos podem existir?",
+    "alternativas": [
+      "Infinitos números (como 0,21; 0,25; 0,205)",
+      "Nenhum número",
+      "Apenas um número (0,25)",
+      "Exatamente nove números"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Podemos sempre usar mais casas decimais.",
+      "C": "Entre 0,2 e 0,3 há também 0,21, 0,22 e muitos outros.",
+      "D": "Há nove com 2 casas decimais, mas infinitos usando 3, 4 ou mais casas."
+    },
+    "explicacao_acerto": "Correto! Sempre podemos criar centésimos, milésimos e assim por diante entre 0,2 e 0,3.",
+    "explicacao_erro": "Os números racionais são densos: entre quaisquer dois existem infinitos outros.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q129",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Bruno converteu <span class=\"frac\"><span>3</span><span>100</span></span> para decimal. Toque na linha em que ele errou.",
+    "linhas": [
+      "O denominador é 100 (centésimos).",
+      "Preciso colocar duas casas após a vírgula.",
+      "Logo, escrevo 0,30.",
+      "Isso lê-se trinta centésimos."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O denominador 100 realmente indica centésimos.",
+      "2": "São mesmo duas casas após a vírgula.",
+      "4": "Segue o valor errado da linha 3."
+    },
+    "explicacao_acerto": "Correto! O 3 deve ficar na casa dos centésimos: 0,03, e não 0,30.",
+    "explicacao_erro": "<span class=\"frac\"><span>3</span><span>100</span></span> é 0,03 (três centésimos), não 0,30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q130",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Sofia leu o número 5,02 em voz alta. Toque na linha em que ela cometeu um erro.",
+    "linhas": [
+      "Antes da vírgula há 5 inteiros.",
+      "Depois da vírgula há o zero e o dois.",
+      "A leitura correta é cinco inteiros e dois décimos.",
+      "Esse valor é maior que 5 e menor que 6."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A parte inteira é 5.",
+      "2": "Após a vírgula aparecem os algarismos 0 e 2.",
+      "4": "O número realmente está entre 5 e 6."
+    },
+    "explicacao_acerto": "Correto! O algarismo 2 está nos centésimos: cinco inteiros e dois centésimos.",
+    "explicacao_erro": "Como há duas casas decimais, lê-se cinco inteiros e dois centésimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q131",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a fração <span class=\"frac\"><span>9</span><span>20</span></span> na forma decimal em dois passos.",
+    "passos": [
+      "Multiplicando o denominador por 5 para virar 100, qual é o novo numerador?",
+      "Qual é o número decimal final?"
+    ],
+    "correta": [
+      "45",
+      "0,45"
+    ],
+    "formas": [
+      null,
+      "decimal"
+    ],
+    "conta": "9 / 20",
+    "explicacao_acerto": "Correto! 9 × 5 = 45, formando <span class=\"frac\"><span>45</span><span>100</span></span> = 0,45.",
+    "explicacao_erro": "9/20 = 45/100 = 0,45.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q132",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um técnico registrou a massa da balança da figura em gramas. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Visor de balança digital exibindo a massa 2,035 kg.",
+      "arquivo": "9N1.1_q132.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "O visor mostra 2,035 kg.",
+      "Cada quilograma equivale a 1.000 gramas.",
+      "Em língua materna, lê-se dois inteiros e trinta e cinco milésimos de quilograma.",
+      "Convertendo para gramas, isso dá exatamente 235 g."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "O visor exibe realmente 2,035 kg.",
+      "2": "1 kg = 1.000 g.",
+      "3": "A leitura por extenso está correta."
+    },
+    "explicacao_acerto": "Correto! Multiplicando 2,035 por 1.000 obtemos 2.035 g, não 235 g.",
+    "explicacao_erro": "O zero dos décimos deve ser mantido: 2,035 × 1.000 = 2.035 g.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q133",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Igor quis comparar 0,12 e 0,9. Toque na linha em que ele errou.",
+    "linhas": [
+      "O número 0,12 tem dois algarismos depois da vírgula.",
+      "O número 0,9 tem um algarismo depois da vírgula.",
+      "Como 12 é maior que 9, concluo que 0,12 é maior que 0,9.",
+      "Portanto, 0,12 ficaria à direita de 0,9 na reta."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "0,12 realmente tem 2 casas decimais.",
+      "2": "0,9 realmente tem 1 casa decimal.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! É preciso igualar as casas: 0,9 = 0,90, que é maior que 0,12.",
+    "explicacao_erro": "Compare 0,12 com 0,90: 0,9 é maior que 0,12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q134",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe o ponto T na reta numérica da figura. Como se escreve o oposto de T em língua materna?",
+    "imagem": {
+      "descricao": "Reta numérica de −1 a 0 dividida em 4 partes iguais com o ponto T no primeiro traço à esquerda do 0.",
+      "arquivo": "9N1.1_q134.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "menos vinte e cinco centésimos",
+      "menos um quarto",
+      "vinte e cinco milésimos",
+      "vinte e cinco centésimos positivos (um quarto)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Esse é o próprio T, não o oposto dele.",
+      "B": "Esse também é o próprio T.",
+      "C": "Faltou um zero: 0,25 é centésimos, não milésimos."
+    },
+    "explicacao_acerto": "Correto! T = −0,25 (−1/4); seu oposto é +0,25 (vinte e cinco centésimos ou um quarto).",
+    "explicacao_erro": "O oposto troca o sinal: o oposto de −0,25 é +0,25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q135",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Cada barra da figura vale 1 inteiro dividido em 4 partes. Escreva o total hachurado em dois passos.",
+    "imagem": {
+      "descricao": "Três barras unitárias divididas em 4 partes iguais: duas totalmente hachuradas e a terceira com 3 partes hachuradas.",
+      "arquivo": "9N1.1_q135.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quantos quartos estão hachurados ao todo?",
+      "Escreva esse total na forma decimal."
+    ],
+    "correta": [
+      "11",
+      "2,75"
+    ],
+    "formas": [
+      null,
+      "decimal"
+    ],
+    "conta": "11 / 4",
+    "explicacao_acerto": "Correto! São 4 + 4 + 3 = 11 quartos; 11 ÷ 4 = 2,75.",
+    "explicacao_erro": "Dois inteiros são 2,00 e três quartos são 0,75: total 2,75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q136",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração <span class=\"frac\"><span>3</span><span>4</span></span> pode ser lida em centésimos como ___.",
+    "alternativas": [
+      "trinta e quatro centésimos",
+      "setenta e cinco centésimos",
+      "sete décimos e cinco milésimos",
+      "quatro terços"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Apenas juntou 3 e 4.",
+      "C": "Sete décimos e cinco milésimos é 0,705, e não 0,75.",
+      "D": "Inverteu numerador e denominador."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>75</span><span>100</span></span> = 0,75 (setenta e cinco centésimos).",
+    "explicacao_erro": "Multiplique 3 e 4 por 25 para obter 75/100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q137",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Compare 1,05; 0,5; 0,05 e 0,55 e coloque-os em ordem crescente (do menor para o maior).",
+    "correta": [
+      "0,05",
+      "0,5",
+      "0,55",
+      "1,05"
+    ],
+    "explicacao_acerto": "Correto! 0,05 < 0,50 < 0,55 < 1,05.",
+    "explicacao_erro": "Escreva todos com duas casas decimais antes de ordenar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q138",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se escrevermos o número 'quarenta centésimos' em forma de fração irredutível, qual será o denominador?",
+    "alternativas": [
+      "100",
+      "40",
+      "10",
+      "5"
+    ],
+    "correta": "D",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "A": "100 é o denominador antes de simplificar.",
+      "B": "40 é o numerador inicial.",
+      "C": "4/10 ainda pode ser simplificada por 2."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>40</span><span>100</span></span> = <span class=\"frac\"><span>4</span><span>10</span></span> = <span class=\"frac\"><span>2</span><span>5</span></span>, logo o denominador irredutível é 5.",
+    "explicacao_erro": "Simplifique 40/100 dividindo por 20: dá 2/5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q139",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os três cartões da tabela da figura. Cada cartão é multiplicado por 10 em relação ao anterior. Qual valor teria um hipotético Cartão 4 seguindo o mesmo padrão?",
+    "imagem": {
+      "descricao": "Tabela com três cartões numéricos: 1 vale 0,05; 2 vale 0,5; 3 vale 5,0.",
+      "arquivo": "9N1.1_q139.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "5,5",
+      "50",
+      "500",
+      "0,005"
+    ],
+    "correta": "B",
+    "conta": "5 × 10",
+    "explicacao_alternativas": {
+      "A": "Somou 0,5 em vez de multiplicar por 10.",
+      "C": "Multiplicou por 100.",
+      "D": "Dividiu o primeiro por 10."
+    },
+    "explicacao_acerto": "Correto! 5,0 × 10 = 50 (cinquenta inteiros).",
+    "explicacao_erro": "Desloque a vírgula uma casa para a direita: 5,0 vira 50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q140",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O quadro da figura representa 0,125. Se multiplicarmos esse número por 8, o que obteremos?",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais mostrando 0 unidade, 1 décimo, 2 centésimos e 5 milésimos.",
+      "arquivo": "9N1.1_q140.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Um décimo (0,1)",
+      "Oito décimos (0,8)",
+      "Um inteiro exato (1)",
+      "Cem inteiros (100)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "0,125 × 8 é maior que 0,1.",
+      "B": "Esqueceu o produto de 0,025 × 8 (= 0,2).",
+      "D": "Deslocou a vírgula duas casas a mais."
+    },
+    "explicacao_acerto": "Correto! 0,125 equivale a <span class=\"frac\"><span>1</span><span>8</span></span>; multiplicando por 8 obtemos exatamente 1 inteiro.",
+    "explicacao_erro": "125 × 8 = 1.000; como são milésimos, dá 1,000 = 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q141",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A leitura 'seis inteiros e quatorze centésimos' corresponde ao número ___.",
+    "alternativas": [
+      "6,14",
+      "6,014",
+      "61,4",
+      "0,614"
+    ],
+    "correta": "A",
+    "conta": "6 + 14/100",
+    "explicacao_alternativas": {
+      "B": "Seria seis inteiros e quatorze milésimos.",
+      "C": "Seria sessenta e um inteiros e quatro décimos.",
+      "D": "Não tem parte inteira."
+    },
+    "explicacao_acerto": "Correto! 6 + 0,14 = 6,14.",
+    "explicacao_erro": "Centésimos ocupam duas casas decimais: 6,14.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q142",
+    "habilidade": "9N1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um parafuso mede 0,5 cm de diâmetro e outro mede 0,50 cm. O que acontecerá se compararmos as duas espessuras?",
+    "alternativas": [
+      "O segundo é dez vezes mais grosso",
+      "Os dois parafusos têm exatamente a mesma espessura",
+      "O primeiro é mais grosso",
+      "O segundo é mais fino"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O zero à direita não altera o valor.",
+      "C": "Cinco décimos e cinquenta centésimos são iguais.",
+      "D": "As duas medidas são equivalentes."
+    },
+    "explicacao_acerto": "Correto! 0,5 cm = 0,50 cm (ambos equivalem a meio centímetro).",
+    "explicacao_erro": "Acrescentar zero ao final da parte decimal não muda a medida.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q143",
+    "habilidade": "9N1.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto R corresponde ao decimal exato ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 8 partes iguais com o ponto R no quinto traço após o 0.",
+      "arquivo": "9N1.1_q143.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,58",
+      "0,5",
+      "0,625",
+      "0,75"
+    ],
+    "correta": "C",
+    "conta": "5 / 8",
+    "explicacao_alternativas": {
+      "A": "Apenas juntou 5 e 8 após a vírgula.",
+      "B": "Seria no quarto traço (4/8).",
+      "D": "Seria no sexto traço (6/8)."
+    },
+    "explicacao_acerto": "Correto! 5 ÷ 8 = 0,625 (seiscentos e vinte e cinco milésimos).",
+    "explicacao_erro": "Cada oitavo vale 0,125; cinco oitavos são 5 × 0,125 = 0,625.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q144",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números racionais em ordem decrescente (do maior para o menor).",
+    "correta": [
+      "1,2",
+      "3/4",
+      "0,625",
+      "1/2"
+    ],
+    "explicacao_acerto": "Correto! Em decimais: 1,2 > 0,75 > 0,625 > 0,5.",
+    "explicacao_erro": "Converta as frações: 3/4 = 0,75 e 1/2 = 0,5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q145",
+    "habilidade": "9N1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Lívia leu a fração imprópria sete meios em forma decimal. Toque na linha em que ela errou.",
+    "linhas": [
+      "A fração dada é <span class=\"frac\"><span>7</span><span>2</span></span>.",
+      "Metade de 7 é 3 inteiros e sobra 1.",
+      "Dividindo o resto 1 por 2, obtemos 5 centésimos (0,05).",
+      "Portanto, o resultado final é 3,05."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A fração correta é <span class=\"frac\"><span>7</span><span>2</span></span>.",
+      "2": "7 ÷ 2 dá quociente 3 e resto 1.",
+      "4": "Segue o erro cometido na linha 3."
+    },
+    "explicacao_acerto": "Correto! 1 ÷ 2 = 0,5 (cinco décimos), então 7/2 = 3,5.",
+    "explicacao_erro": "Meio é 0,5, não 0,05.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q146",
+    "habilidade": "9N1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Decomponha e some o número 'quatro inteiros, dois décimos e sete centésimos' em dois passos.",
+    "passos": [
+      "Escreva esse número na forma decimal.",
+      "Quanto falta para ele completar exatamente 5 inteiros?"
+    ],
+    "correta": [
+      "4,27",
+      "0,73"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "5 - 4,27",
+    "explicacao_acerto": "Correto! O número é 4,27 e 5,00 − 4,27 = 0,73.",
+    "explicacao_erro": "Subtraia 4,27 de 5,00 para encontrar 0,73.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q147",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números em ordem decrescente.",
+    "correta": [
+      "2,5",
+      "2,2",
+      "1,9",
+      "1,4"
+    ],
+    "explicacao_acerto": "Correto! 2,5 > 2,2 > 1,9 > 1,4.",
+    "explicacao_erro": "Compare primeiro a parte inteira e depois os décimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q148",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque os números negativos em ordem crescente (do menor para o maior).",
+    "correta": [
+      "-1,5",
+      "-0,8",
+      "-0,3",
+      "-0,1"
+    ],
+    "explicacao_acerto": "Correto! Nos negativos, quanto mais longe do zero, menor é o número.",
+    "explicacao_erro": "Na reta numérica, −1,5 fica mais à esquerda e −0,1 mais perto do 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.1_q149",
+    "habilidade": "9N1.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os números 0,9; 0,09; 0,19 e 0,009 são parecidos na escrita, mas têm valores diferentes. Coloque-os em ordem crescente.",
+    "correta": [
+      "0,009",
+      "0,09",
+      "0,19",
+      "0,9"
+    ],
+    "explicacao_acerto": "Correto! Em milésimos: 0,009 < 0,090 < 0,190 < 0,900.",
+    "explicacao_erro": "Complete com zeros até 3 casas decimais para comparar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

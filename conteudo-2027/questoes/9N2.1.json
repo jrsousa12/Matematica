@@ -3794,5 +3794,1446 @@
       "C": "R$ 600,00 esqueceu de somar os R$ 300,00 que Sofia já tinha guardados."
     },
     "conta": "1500 - 300 - 10 × 90"
+  },
+  {
+    "id": "9N2.1_q089",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra dois números em notação científica. Lucas tentou somar A + B. Toque na linha em que ele errou.",
+    "linhas": [
+      "A + B = 3 × 10⁴ + 2 × 10³",
+      "= (3 + 2) × 10⁴",
+      "= 5 × 10⁴"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Os valores de A e B foram copiados corretamente da tabela.",
+      "3": "A simplificação (3 + 2) × 10⁴ = 5 × 10⁴ segue a linha 2."
+    },
+    "explicacao_acerto": "Correto! Não podemos somar os coeficientes com expoentes diferentes: 2 × 10³ = 0,2 × 10⁴, então a soma é 3,2 × 10⁴.",
+    "explicacao_erro": "Iguale as potências de 10 antes de somar: 3 × 10⁴ + 0,2 × 10⁴ = 3,2 × 10⁴.",
+    "imagem": {
+      "descricao": "Tabela com A = 3 × 10⁴ e B = 2 × 10³.",
+      "arquivo": "9N2.1_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q090",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os cartões da figura mostram potências. Coloque os cartões em ordem crescente de valor.",
+    "correta": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! B = 1, D = 4, A = 8 e C = 9.",
+    "explicacao_erro": "Calcule cada potência: A = 2³ = 8, B = 5⁰ = 1, C = 3² = 9 e D = 2² = 4.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = 2³, B = 5⁰, C = 3² e D = 2².",
+      "arquivo": "9N2.1_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q091",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O quadrado da figura representa um pequeno pátio de área 25 m². Descubra o lado e o perímetro em dois passos.",
+    "passos": [
+      "Quanto mede cada lado do quadrado (em m)?",
+      "Qual é o perímetro total do pátio (em m)?"
+    ],
+    "correta": [
+      "5",
+      "20"
+    ],
+    "conta": "5 × 4",
+    "explicacao_acerto": "Correto! Como 5 × 5 = 25, o lado mede 5 m e o perímetro é 4 × 5 = 20 m.",
+    "explicacao_erro": "Tire a raiz quadrada de 25 para achar o lado (5 m). Depois multiplique por 4 para achar o perímetro: 20 m.",
+    "imagem": {
+      "descricao": "Quadrado com área indicada internamente como 25 m².",
+      "arquivo": "9N2.1_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q092",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra um quadrado de lado 6 cm. Pedro calculou a área. Toque na linha em que ele errou.",
+    "linhas": [
+      "Área = lado²",
+      "= 6²",
+      "= 6 × 2",
+      "= 12 cm²"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A fórmula da área do quadrado está certa.",
+      "2": "Substituir o lado por 6 está certo.",
+      "4": "6 × 2 = 12 segue a conta errada da linha 3."
+    },
+    "explicacao_acerto": "Correto! 6² significa 6 × 6 = 36 cm², e não 6 × 2.",
+    "explicacao_erro": "Elevado ao quadrado é multiplicar o número por ele mesmo: 6 × 6 = 36 cm².",
+    "imagem": {
+      "descricao": "Quadrado com lado medindo 6 cm.",
+      "arquivo": "9N2.1_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q093",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um número em notação científica. Clara elevou N ao quadrado. Toque na linha em que ela errou.",
+    "linhas": [
+      "N² = (3 × 10⁴)²",
+      "= 3² × (10⁴)²",
+      "= 9 × 10⁶"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A expressão inicial está copiada corretamente.",
+      "2": "Distribuir o expoente 2 para o 3 e para o 10⁴ está correto."
+    },
+    "explicacao_acerto": "Correto! Em potência de potência, multiplicam-se os expoentes: (10⁴)² = 10⁸. O certo é 9 × 10⁸.",
+    "explicacao_erro": "Multiplique os expoentes: 4 × 2 = 8 (não 4 + 2 = 6). Resultado: 9 × 10⁸.",
+    "imagem": {
+      "descricao": "Tabela com N = 3 × 10⁴.",
+      "arquivo": "9N2.1_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q094",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro medidas em notação científica. Coloque as letras em ordem crescente.",
+    "correta": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! C = 0,004; A = 0,05; D = 200; e B = 3.000.",
+    "explicacao_erro": "Compare primeiro as potências de 10: 10⁻³ (C) < 10⁻² (A) < 10² (D) < 10³ (B).",
+    "imagem": {
+      "descricao": "Tabela com A = 5 × 10⁻², B = 3 × 10³, C = 4 × 10⁻³ e D = 2 × 10².",
+      "arquivo": "9N2.1_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q095",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os cartões da figura mostram raízes quadradas. Coloque-os em ordem crescente.",
+    "correta": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! √16 = 4, √36 = 6, √49 = 7 e √100 = 10.",
+    "explicacao_erro": "Calcule cada raiz: A = 6, B = 10, C = 4 e D = 7.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = √36, B = √100, C = √16 e D = √49.",
+      "arquivo": "9N2.1_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q096",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro números decimais grandes ou pequenos. Ligue cada letra à sua notação científica.",
+    "correta": [
+      [
+        "A",
+        "4 × 10³"
+      ],
+      [
+        "B",
+        "4 × 10⁻³"
+      ],
+      [
+        "C",
+        "2,5 × 10⁴"
+      ],
+      [
+        "D",
+        "2,5 × 10⁻²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Conte quantas casas a vírgula andou: 3 à esquerda (+3), 3 à direita (−3), 4 à esquerda (+4) e 2 à direita (−2).",
+    "explicacao_erro": "Andar a vírgula à esquerda gera expoente positivo; andar à direita gera expoente negativo.",
+    "imagem": {
+      "descricao": "Tabela com A = 4000, B = 0,004, C = 25000 e D = 0,025.",
+      "arquivo": "9N2.1_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q097",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as áreas de dois terrenos quadrados. A soma dos lados dos dois terrenos mede ___.",
+    "alternativas": [
+      "17 m",
+      "13 m",
+      "15 m",
+      "19 m"
+    ],
+    "correta": "A",
+    "conta": "8 + 9",
+    "explicacao_alternativas": {
+      "B": "13 m corresponde a √64 + √25, não √81.",
+      "C": "15 m erra uma das raízes quadradas.",
+      "D": "19 m erra o lado do terreno de 81 m² ou de 64 m²."
+    },
+    "explicacao_acerto": "Correto! √64 = 8 m e √81 = 9 m. A soma dos lados é 8 + 9 = 17 m.",
+    "explicacao_erro": "Tire a raiz de cada área: √64 = 8 m e √81 = 9 m. Somando: 17 m.",
+    "imagem": {
+      "descricao": "Tabela com Terreno A de 64 m² e Terreno B de 81 m².",
+      "arquivo": "9N2.1_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q098",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra um quadrado de lado 4 cm. Se o lado dobrar para 8 cm, o que acontecerá com a área?",
+    "alternativas": [
+      "Vai dobrar.",
+      "Vai triplicar.",
+      "Vai ficar quatro vezes maior.",
+      "Vai continuar igual."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Quem dobra é o perímetro, não a área.",
+      "B": "A área cresce com o quadrado do fator (2² = 4).",
+      "D": "Mudar o lado sempre muda a área."
+    },
+    "explicacao_acerto": "Correto! 4² = 16 cm² e 8² = 64 cm²: a área fica 4 vezes maior.",
+    "explicacao_erro": "Como a área depende do lado ao quadrado, dobrar o lado multiplica a área por 2² = 4.",
+    "imagem": {
+      "descricao": "Quadrado com lado de 4 cm.",
+      "arquivo": "9N2.1_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q099",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um número em notação científica. Se multiplicarmos esse número por 10², o expoente da potência de 10 vai ___.",
+    "alternativas": [
+      "diminuir 2 unidades.",
+      "aumentar 2 unidades (virar 10⁵).",
+      "multiplicar por 2 (virar 10⁶).",
+      "ficar igual."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Diminuir acontece na divisão por 10², não na multiplicação.",
+      "C": "Na multiplicação de potências de mesma base, somam-se os expoentes, não se multiplicam.",
+      "D": "Multiplicar por 10² = 100 sempre altera o expoente."
+    },
+    "explicacao_acerto": "Correto! 10³ × 10² = 10³⁺² = 10⁵, mantendo o coeficiente 4,5.",
+    "explicacao_erro": "Na multiplicação de potências de base 10, some os expoentes: 3 + 2 = 5.",
+    "imagem": {
+      "descricao": "Tabela com o número 4,5 × 10³.",
+      "arquivo": "9N2.1_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q100",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A reta numérica mostra os pontos A = −3 e B = 2. Rafael calculou A² + B³. Toque na linha em que ele errou.",
+    "linhas": [
+      "(−3)² + 2³",
+      "= −9 + 8",
+      "= −1"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Os valores A = −3 e B = 2 foram substituídos corretamente.",
+      "3": "A conta −9 + 8 = −1 está certa a partir da linha 2."
+    },
+    "explicacao_acerto": "Correto! (−3)² = (−3) × (−3) = +9 (não −9). O certo é 9 + 8 = 17.",
+    "explicacao_erro": "Número negativo com parênteses elevado a expoente par dá positivo: (−3)² = 9. Logo 9 + 8 = 17.",
+    "imagem": {
+      "descricao": "Reta numérica de −4 a 4 com A em −3 e B em 2.",
+      "arquivo": "9N2.1_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q101",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra quatro cartões com expressões envolvendo potências e raízes. Coloque-os em ordem crescente de valor.",
+    "correta": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! D = −8, A = −4, C = 4 e B = 9.",
+    "explicacao_erro": "Calcule com atenção aos sinais: A = −2² = −4, B = (−3)² = 9, C = √16 = 4 e D = (−2)³ = −8.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = −2², B = (−3)², C = √16 e D = (−2)³.",
+      "arquivo": "9N2.1_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q102",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as potências de 10 abaixo em ordem crescente.",
+    "correta": [
+      "10⁻²",
+      "10⁰",
+      "10¹",
+      "10³"
+    ],
+    "explicacao_acerto": "Correto! 0,01 < 1 < 10 < 1000.",
+    "explicacao_erro": "Em potências de 10, quanto maior o expoente, maior o número: −2 < 0 < 1 < 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q103",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A figura mostra as medidas de uma sala retangular. Ligue cada pergunta ao seu resultado.",
+    "correta": [
+      [
+        "Base × Altura (área em m²)",
+        "24"
+      ],
+      [
+        "2 × (Base + Altura) (perímetro em m)",
+        "20"
+      ],
+      [
+        "Base − Altura (em m)",
+        "2"
+      ],
+      [
+        "Base ÷ Altura",
+        "1,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 6 × 4 = 24, 2 × (6 + 4) = 20, 6 − 4 = 2 e 6 ÷ 4 = 1,5.",
+    "explicacao_erro": "Use Base = 6 m e Altura = 4 m em cada fórmula.",
+    "imagem": {
+      "descricao": "Retângulo representando uma sala com base 6 m e altura 4 m.",
+      "arquivo": "9N2.1_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q104",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule √36 + 2³ em dois passos.",
+    "passos": [
+      "Quanto vale √36?",
+      "Quanto vale √36 + 2³?"
+    ],
+    "correta": [
+      "6",
+      "14"
+    ],
+    "conta": "6 + 2 × 2 × 2",
+    "explicacao_acerto": "Correto! √36 = 6 e 2³ = 8. Somando: 6 + 8 = 14.",
+    "explicacao_erro": "Primeiro calcule √36 = 6 e 2³ = 8. Depois some: 6 + 8 = 14.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q105",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se elevarmos o número −2 a um expoente natural ÍMPAR, o resultado será sempre ___.",
+    "alternativas": [
+      "positivo.",
+      "negativo.",
+      "igual a zero.",
+      "igual a 1."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só fica positivo com expoente par.",
+      "C": "A base −2 não é zero.",
+      "D": "Expoente ímpar positivo nunca resulta em 1 para base −2."
+    },
+    "explicacao_acerto": "Correto! Base negativa elevada a expoente ímpar sempre dá resultado negativo (ex.: (−2)³ = −8).",
+    "explicacao_erro": "Expoente ímpar preserva o sinal negativo da base.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q106",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada potência ao seu valor.",
+    "correta": [
+      [
+        "2⁵",
+        "32"
+      ],
+      [
+        "3³",
+        "27"
+      ],
+      [
+        "4²",
+        "16"
+      ],
+      [
+        "5²",
+        "25"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2⁵ = 32, 3³ = 27, 4² = 16 e 5² = 25.",
+    "explicacao_erro": "Multiplique a base por ela mesma conforme o expoente: 32, 27, 16 e 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q107",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A raiz quadrada de 50 não é exata. Sem calculadora, sabemos que √50 está entre quais dois números inteiros consecutivos?",
+    "alternativas": [
+      "5 e 6.",
+      "6 e 7.",
+      "7 e 8.",
+      "8 e 9."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "5² = 25 e 6² = 36, ambos menores que 50.",
+      "B": "6² = 36 e 7² = 49, ambos menores que 50.",
+      "D": "8² = 64 e 9² = 81, ambos maiores que 50."
+    },
+    "explicacao_acerto": "Correto! Como 7² = 49 < 50 < 64 = 8², temos 7 < √50 < 8.",
+    "explicacao_erro": "Compare 50 com os quadrados perfeitos vizinhos: 49 (7²) e 64 (8²).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q108",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada raiz quadrada ao seu resultado.",
+    "correta": [
+      [
+        "√9",
+        "3"
+      ],
+      [
+        "√25",
+        "5"
+      ],
+      [
+        "√64",
+        "8"
+      ],
+      [
+        "√121",
+        "11"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3² = 9, 5² = 25, 8² = 64 e 11² = 121.",
+    "explicacao_erro": "Procure o número positivo que multiplicado por si mesmo dá o radicando.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q109",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Mariana calculou 10⁰ + 10². Toque na linha em que ela errou.",
+    "linhas": [
+      "10⁰ + 10²",
+      "= 0 + 100",
+      "= 100"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A expressão foi copiada corretamente.",
+      "3": "A soma 0 + 100 = 100 segue a linha 2."
+    },
+    "explicacao_acerto": "Correto! Todo número diferente de zero elevado a 0 é 1 (não 0). O certo é 1 + 100 = 101.",
+    "explicacao_erro": "Lembre que 10⁰ = 1. Portanto, 1 + 100 = 101.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q110",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão com potências de 10 ao seu resultado em notação decimal.",
+    "correta": [
+      [
+        "2 × 10²",
+        "200"
+      ],
+      [
+        "2 × 10¹",
+        "20"
+      ],
+      [
+        "2 × 10⁻¹",
+        "0,2"
+      ],
+      [
+        "2 × 10⁻²",
+        "0,02"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Os expoentes positivos multiplicam por 10 ou 100; os negativos dividem por 10 ou 100.",
+    "explicacao_erro": "Desloque a vírgula conforme o sinal e o valor do expoente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q111",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as dimensões em notação científica de um microchip retangular. A área desse microchip é ___ mm².",
+    "alternativas": [
+      "6 × 10⁻³",
+      "6 × 10⁻⁵",
+      "6 × 10⁻⁶",
+      "5 × 10⁻⁵"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O expoente correto vem da soma (−2) + (−3) = −5, não −3.",
+      "C": "Multiplicou os expoentes (−2 × −3 = 6) em vez de somar.",
+      "D": "Somou os coeficientes (2 + 3 = 5) em vez de multiplicar."
+    },
+    "explicacao_acerto": "Correto! (2 × 10⁻²) × (3 × 10⁻³) = (2 × 3) × 10⁻²⁻³ = 6 × 10⁻⁵ mm².",
+    "explicacao_erro": "Multiplique os coeficientes (2 × 3 = 6) e some os expoentes (−2 + (−3) = −5): 6 × 10⁻⁵ mm².",
+    "imagem": {
+      "descricao": "Tabela com Comprimento = 2 × 10⁻² mm e Largura = 3 × 10⁻³ mm.",
+      "arquivo": "9N2.1_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q112",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra os valores de x e y. O resultado de x ÷ y em notação científica é ___.",
+    "alternativas": [
+      "4 × 10⁸",
+      "4 × 10⁴",
+      "4 × 10³",
+      "6 × 10⁴"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou os expoentes (6 + 2 = 8) em vez de subtrair.",
+      "C": "Errou a subtração dos expoentes (6 − 2 = 4).",
+      "D": "Subtraiu os coeficientes (8 − 2 = 6) em vez de dividir."
+    },
+    "explicacao_acerto": "Correto! (8 × 10⁶) ÷ (2 × 10²) = (8 ÷ 2) × 10⁶⁻² = 4 × 10⁴.",
+    "explicacao_erro": "Divida os coeficientes (8 ÷ 2 = 4) e subtraia os expoentes (6 − 2 = 4): 4 × 10⁴.",
+    "imagem": {
+      "descricao": "Tabela com x = 8 × 10⁶ e y = 2 × 10².",
+      "arquivo": "9N2.1_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q113",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a produção de energia de três painéis solares em um dia (em kWh). Se o painel B dobrasse sua produção, o novo total dos três painéis juntos seria ___.",
+    "alternativas": [
+      "45 kWh",
+      "50 kWh",
+      "60 kWh",
+      "75 kWh"
+    ],
+    "correta": "C",
+    "conta": "10 + 2 × 15 + 20",
+    "explicacao_alternativas": {
+      "A": "45 kWh é a produção atual sem dobrar o painel B.",
+      "B": "50 kWh aumenta apenas 5 kWh no painel B.",
+      "D": "75 kWh dobra os três painéis em vez de apenas o B."
+    },
+    "explicacao_acerto": "Correto! Painel B dobrado = 30 kWh. Total: 10 + 30 + 20 = 60 kWh.",
+    "explicacao_erro": "Some A (10), o dobro de B (30) e C (20): 60 kWh.",
+    "imagem": {
+      "descricao": "Gráfico de barras com Painel A = 10, Painel B = 15 e Painel C = 20.",
+      "arquivo": "9N2.1_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q114",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um número natural maior que 10 está escrito em notação científica como a × 10ⁿ. O expoente n será sempre ___.",
+    "alternativas": [
+      "negativo.",
+      "zero.",
+      "igual a −1.",
+      "inteiro e maior ou igual a 1."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Expoente negativo representa números entre 0 e 1.",
+      "B": "Expoente zero representa números entre 1 e 10.",
+      "C": "10⁻¹ = 0,1, menor que 10."
+    },
+    "explicacao_acerto": "Correto! Como 10 = 1 × 10¹, qualquer número maior que 10 tem expoente n ≥ 1.",
+    "explicacao_erro": "Para valores a partir de 10, o expoente da base 10 é sempre positivo (n ≥ 1).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q115",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os valores de p e q estão nos cartões da figura. O valor de p² − q² é ___.",
+    "alternativas": [
+      "2",
+      "16",
+      "20",
+      "34"
+    ],
+    "correta": "B",
+    "conta": "5 × 5 - 3 × 3",
+    "explicacao_alternativas": {
+      "A": "2 é apenas p − q, sem elevar ao quadrado.",
+      "C": "20 erra o valor de 5² ou 3².",
+      "D": "34 soma p² + q² em vez de subtrair."
+    },
+    "explicacao_acerto": "Correto! 5² − 3² = 25 − 9 = 16.",
+    "explicacao_erro": "Eleve cada um ao quadrado primeiro: 25 − 9 = 16.",
+    "imagem": {
+      "descricao": "Dois cartões: p = 5 e q = 3.",
+      "arquivo": "9N2.1_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q116",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 3² + √16 em dois passos.",
+    "passos": [
+      "Quanto vale 3²?",
+      "Quanto vale 3² + √16?"
+    ],
+    "correta": [
+      "9",
+      "13"
+    ],
+    "conta": "3 × 3 + 4",
+    "explicacao_acerto": "Correto! 3² = 9 e √16 = 4. Somando: 9 + 4 = 13.",
+    "explicacao_erro": "Calcule 3² = 9 e √16 = 4, depois some: 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q117",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a entrada e as parcelas de uma compra. Calcule o valor total (parcelas + entrada) em dois passos.",
+    "passos": [
+      "Quanto somam as 4 parcelas iguais?",
+      "Qual é o valor total pago (entrada + 4 parcelas)?"
+    ],
+    "correta": [
+      "180",
+      "250"
+    ],
+    "conta": "70 + 4 × 45",
+    "explicacao_acerto": "Correto! 4 × 45 = 180 e 70 + 180 = R$ 250,00.",
+    "explicacao_erro": "Multiplique 4 × 45 = 180 e depois some a entrada de 70: R$ 250,00.",
+    "imagem": {
+      "descricao": "Tabela com Entrada = R$ 70,00 e 4 parcelas de R$ 45,00.",
+      "arquivo": "9N2.1_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q118",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número à sua potência de 2 equivalente.",
+    "correta": [
+      [
+        "2",
+        "2¹"
+      ],
+      [
+        "4",
+        "2²"
+      ],
+      [
+        "8",
+        "2³"
+      ],
+      [
+        "16",
+        "2⁴"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2¹=2, 2²=4, 2³=8 e 2⁴=16.",
+    "explicacao_erro": "Vá dobrando a partir de 2: 2, 4, 8, 16.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q119",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O quadrado da figura tem lado 9 m. Se a área desse quadrado fosse 4 vezes menor, o novo lado mediria ___.",
+    "alternativas": [
+      "metade (4,5 m).",
+      "um quarto (2,25 m).",
+      "o mesmo valor (9 m).",
+      "o dobro (18 m)."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Um quarto é o fator da área, não do lado.",
+      "C": "Se a área muda, o lado também muda.",
+      "D": "Área menor exige lado menor."
+    },
+    "explicacao_acerto": "Correto! Como √(1/4) = 1/2, dividir a área por 4 divide o lado por 2: 9 ÷ 2 = 4,5 m.",
+    "explicacao_erro": "O lado varia com a raiz quadrada da área. Raiz de 1/4 é 1/2, então o lado cai pela metade.",
+    "imagem": {
+      "descricao": "Quadrado com lado medindo 9 m.",
+      "arquivo": "9N2.1_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q120",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as expressões abaixo em ordem crescente de valor.",
+    "correta": [
+      "1⁰",
+      "√4",
+      "2²",
+      "√25"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 1, 2, 4 e 5.",
+    "explicacao_erro": "Calcule: 1⁰ = 1, √4 = 2, 2² = 4 e √25 = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q121",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra duas potências. Calcule (a + b) ÷ c em dois passos, usando c = 2.",
+    "passos": [
+      "Quanto vale a + b?",
+      "Quanto vale (a + b) ÷ 2?"
+    ],
+    "correta": [
+      "34",
+      "17"
+    ],
+    "conta": "(25 + 9) / 2",
+    "explicacao_acerto": "Correto! a = 5² = 25 e b = 3² = 9. Assim a + b = 34 e 34 ÷ 2 = 17.",
+    "explicacao_erro": "Calcule 5² = 25 e 3² = 9. Some (34) e divida por 2: 17.",
+    "imagem": {
+      "descricao": "Tabela com a = 5² e b = 3².",
+      "arquivo": "9N2.1_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q122",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O valor da raiz quadrada de 169 é ___.",
+    "alternativas": [
+      "13",
+      "12",
+      "14",
+      "15"
+    ],
+    "correta": "A",
+    "conta": "169 / 13",
+    "explicacao_alternativas": {
+      "B": "12² = 144, não 169.",
+      "C": "14² = 196, não 169.",
+      "D": "15² = 225, não 169."
+    },
+    "explicacao_acerto": "Correto! 13 × 13 = 169, logo √169 = 13.",
+    "explicacao_erro": "Teste os quadrados perto de 169: 13 × 13 = 169.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q123",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela da figura mostra as áreas de três quadrados. Coloque os quadrados (X, Y e Z) em ordem crescente de medida do lado.",
+    "correta": [
+      "Y",
+      "Z",
+      "X"
+    ],
+    "explicacao_acerto": "Correto! Lados: Y = √36 = 6, Z = √49 = 7 e X = √81 = 9.",
+    "explicacao_erro": "Tire a raiz quadrada de cada área: X = 9, Y = 6 e Z = 7.",
+    "imagem": {
+      "descricao": "Tabela com Área de X = 81, Área de Y = 36 e Área de Z = 49.",
+      "arquivo": "9N2.1_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q124",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra dois números em notação científica. Caio calculou (6 × 10⁴) × (5 × 10³). Toque na linha em que ele errou.",
+    "linhas": [
+      "(6 × 10⁴) × (5 × 10³)",
+      "= 30 × 10⁷",
+      "= 3 × 10⁶"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Os dois fatores foram copiados corretamente.",
+      "2": "6 × 5 = 30 e 10⁴ × 10³ = 10⁷ estão certos."
+    },
+    "explicacao_acerto": "Correto! 30 = 3 × 10¹, então 30 × 10⁷ = 3 × 10⁸ (e não 3 × 10⁶).",
+    "explicacao_erro": "Ao reduzir 30 para 3, o expoente da base 10 aumenta em 1: 3 × 10⁸.",
+    "imagem": {
+      "descricao": "Tabela com Fator 1 = 6 × 10⁴ e Fator 2 = 5 × 10³.",
+      "arquivo": "9N2.1_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q125",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o número marcado com A é √10. Esse número fica entre ___.",
+    "alternativas": [
+      "1 e 2",
+      "2 e 3",
+      "4 e 5",
+      "3 e 4"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "1² = 1 e 2² = 4, menores que 10.",
+      "B": "2² = 4 e 3² = 9, ambos menores que 10.",
+      "C": "4² = 16 e 5² = 25, ambos maiores que 10."
+    },
+    "explicacao_acerto": "Correto! Como 3² = 9 < 10 < 16 = 4², temos 3 < √10 < 4.",
+    "explicacao_erro": "Compare 10 com os quadrados perfeitos 9 (3²) e 16 (4²).",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 5 com o ponto A logo depois do 3.",
+      "arquivo": "9N2.1_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q126",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se multiplicarmos 5 por 10⁻³, o resultado será um número ___.",
+    "alternativas": [
+      "positivo e menor que 1 (0,005).",
+      "negativo.",
+      "maior que 5000.",
+      "igual a −15."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Expoente negativo em potência de 10 não torna o número negativo; ele deixa o número pequeno.",
+      "C": "5000 seria 5 × 10³, com expoente positivo.",
+      "D": "Não se multiplica 5 por −3."
+    },
+    "explicacao_acerto": "Correto! 10⁻³ = 0,001, então 5 × 10⁻³ = 0,005, positivo e menor que 1.",
+    "explicacao_erro": "Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1000 = 0,005.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q127",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule (2 + 3)² − 10 em dois passos.",
+    "passos": [
+      "Quanto vale (2 + 3)²?",
+      "Quanto vale (2 + 3)² − 10?"
+    ],
+    "correta": [
+      "25",
+      "15"
+    ],
+    "conta": "(2 + 3) × (2 + 3) - 10",
+    "explicacao_acerto": "Correto! 2 + 3 = 5, 5² = 25 e 25 − 10 = 15.",
+    "explicacao_erro": "Resolva os parênteses (5), eleve ao quadrado (25) e subtraia 10: 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q128",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule √100 ÷ 2 + 4 em dois passos.",
+    "passos": [
+      "Quanto vale √100 ÷ 2?",
+      "Quanto vale √100 ÷ 2 + 4?"
+    ],
+    "correta": [
+      "5",
+      "9"
+    ],
+    "conta": "10 / 2 + 4",
+    "explicacao_acerto": "Correto! √100 = 10, 10 ÷ 2 = 5 e 5 + 4 = 9.",
+    "explicacao_erro": "Tire a raiz (10), divida por 2 (5) e some 4: 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q129",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O valor da expressão 2³ × 3 − √49 é ___.",
+    "alternativas": [
+      "12",
+      "15",
+      "18",
+      "17"
+    ],
+    "correta": "D",
+    "conta": "2 × 2 × 2 × 3 - 7",
+    "explicacao_alternativas": {
+      "A": "12 vem de fazer 2 × 3 × 3 − 6.",
+      "B": "15 erra o valor de 2³ ou √49.",
+      "C": "18 é o valor de 2 × 3 × 3."
+    },
+    "explicacao_acerto": "Correto! 2³ = 8, 8 × 3 = 24 e √49 = 7. Logo 24 − 7 = 17.",
+    "explicacao_erro": "Calcule 8 × 3 = 24 e subtraia √49 = 7: 17.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q130",
+    "habilidade": "9N2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em notação científica, o número 70.000 é escrito como ___.",
+    "alternativas": [
+      "7 × 10³",
+      "70 × 10³",
+      "7 × 10⁴",
+      "7 × 10⁵"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "7 × 10³ = 7.000 (falta um zero).",
+      "B": "70 × 10³ não está em notação científica (o coeficiente deve ficar entre 1 e 10).",
+      "D": "7 × 10⁵ = 700.000 (um zero a mais)."
+    },
+    "explicacao_acerto": "Correto! Contando os 4 zeros após o 7, obtemos 7 × 10⁴.",
+    "explicacao_erro": "Em notação científica, o coeficiente fica entre 1 e 10: 70.000 = 7 × 10⁴.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q131",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno vai calcular (−1)¹⁰⁰. Sem multiplicar cem vezes, o resultado será ___.",
+    "alternativas": [
+      "−100.",
+      "100.",
+      "−1.",
+      "1."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Multiplicou base pelo expoente.",
+      "B": "O valor absoluto de (−1)ⁿ é sempre 1.",
+      "C": "−1 seria se o expoente fosse ímpar."
+    },
+    "explicacao_acerto": "Correto! Como 100 é par, (−1)¹⁰⁰ = +1.",
+    "explicacao_erro": "Base −1 com expoente par sempre resulta em 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q132",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Vitor calculou √(16 + 9). Toque na linha em que ele errou.",
+    "linhas": [
+      "√(16 + 9)",
+      "= √16 + √9",
+      "= 4 + 3 = 7"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A expressão foi copiada corretamente.",
+      "3": "A soma 4 + 3 = 7 segue a separação incorreta da linha 2."
+    },
+    "explicacao_acerto": "Correto! Não se separa a raiz quadrada na soma. O certo é √(16 + 9) = √25 = 5.",
+    "explicacao_erro": "Primeiro some dentro da raiz: 16 + 9 = 25. Depois tire a raiz: √25 = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q133",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro operações com potências de mesma base. Ligue cada item ao seu resultado.",
+    "correta": [
+      [
+        "I (2³ × 2²)",
+        "2⁵"
+      ],
+      [
+        "II (2⁶ ÷ 2²)",
+        "2⁴"
+      ],
+      [
+        "III ((2²)³)",
+        "2⁶"
+      ],
+      [
+        "IV (2⁴ ÷ 2⁴)",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Na multiplicação somam-se expoentes (3+2=5); na divisão subtraem-se (6−2=4); em potência de potência multiplicam-se (2×3=6); e 2⁰ = 1.",
+    "explicacao_erro": "Revise as propriedades das potências de base 2.",
+    "imagem": {
+      "descricao": "Tabela com I = 2³ × 2², II = 2⁶ ÷ 2², III = (2²)³ e IV = 2⁴ ÷ 2⁴.",
+      "arquivo": "9N2.1_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q134",
+    "habilidade": "9N2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números reais abaixo em ordem crescente.",
+    "correta": [
+      "−3²",
+      "−1",
+      "√9",
+      "3²"
+    ],
+    "explicacao_acerto": "Correto! Os valores são −9, −1, 3 e 9.",
+    "explicacao_erro": "Lembre que −3² = −9 (sem parênteses), enquanto 3² = 9 e √9 = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q135",
+    "habilidade": "9N2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão ao seu valor exato.",
+    "correta": [
+      [
+        "2⁻²",
+        "1/4"
+      ],
+      [
+        "3⁻¹",
+        "1/3"
+      ],
+      [
+        "5⁻¹",
+        "1/5"
+      ],
+      [
+        "2⁻³",
+        "1/8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Expoente negativo inverte a base: 1/2² = 1/4, 1/3¹ = 1/3, 1/5¹ = 1/5 e 1/2³ = 1/8.",
+    "explicacao_erro": "Inverta a base e torne o expoente positivo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q136",
+    "habilidade": "9N2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Luiza escreveu 0,006 em notação científica. Toque na linha em que ela errou.",
+    "linhas": [
+      "0,006",
+      "A vírgula anda 3 casas para a direita",
+      "Logo: 6 × 10³"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O número original foi copiado corretamente.",
+      "2": "De 0,006 para 6 a vírgula realmente anda 3 casas à direita."
+    },
+    "explicacao_acerto": "Correto! Como o número é menor que 1, o expoente é negativo: 6 × 10⁻³.",
+    "explicacao_erro": "Andar a vírgula para a direita exige expoente negativo: 6 × 10⁻³.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q137",
+    "habilidade": "9N2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na divisão (6 × 10⁵) ÷ (2 × 10⁸), o expoente final da potência de 10 será ___.",
+    "alternativas": [
+      "negativo (−3).",
+      "positivo (+3).",
+      "igual a 13.",
+      "igual a zero."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Inverteu a ordem da subtração (8 − 5 em vez de 5 − 8).",
+      "C": "Somou os expoentes em vez de subtrair.",
+      "D": "Só seria zero se os expoentes fossem iguais."
+    },
+    "explicacao_acerto": "Correto! Na divisão, subtraímos os expoentes: 5 − 8 = −3, dando 3 × 10⁻³.",
+    "explicacao_erro": "Subtraia o expoente do divisor do expoente do dividendo: 5 − 8 = −3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q138",
+    "habilidade": "9N2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule (√81 + √9) × 3 em dois passos.",
+    "passos": [
+      "Quanto vale √81 + √9?",
+      "Quanto vale (√81 + √9) × 3?"
+    ],
+    "correta": [
+      "12",
+      "36"
+    ],
+    "conta": "(9 + 3) × 3",
+    "explicacao_acerto": "Correto! √81 = 9 e √9 = 3. Então 9 + 3 = 12 e 12 × 3 = 36.",
+    "explicacao_erro": "Calcule as raízes (9 e 3), some (12) e multiplique por 3: 36.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

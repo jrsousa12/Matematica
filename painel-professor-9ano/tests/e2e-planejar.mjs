@@ -124,8 +124,9 @@ try {
   confere('folga das 3 tentativas aparece', /tentativas/.test(await page.textContent('#folga-desafio')));
   await page.selectOption('#form-desafio [name=quantidade]', '40');
   confere('com todas as habilidades do bimestre dá para as 3 tentativas', /sem repetir/.test(await page.textContent('#folga-desafio')));
+  // 9N1.1 tem 100 questões: menos do que as 120 de 3 tentativas de 40 (a 9N1.5 já passa disso)
   const marcadas = await page.$$('#form-desafio input[name=hab-desafio]:checked');
-  for (const c of marcadas.slice(1)) await c.uncheck();
+  for (const c of marcadas) if (await c.getAttribute('value') !== '9N1.1') await c.uncheck();
   confere('com uma habilidade só e 40 questões o painel avisa que vai repetir', /Atenção/.test(await page.textContent('#folga-desafio')));
   for (const c of marcadas.slice(1)) await c.check();
   await page.selectOption('#form-desafio [name=quantidade]', '10');

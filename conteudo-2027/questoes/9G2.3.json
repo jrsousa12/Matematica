@@ -1578,5 +1578,179 @@
       "B": "Com 10 lados, o externo mede 36° e o interno, 144°: o interno é 4 vezes o externo.",
       "D": "Com 12 lados, o externo mede 30° e o interno, 150°: o interno é 5 vezes o externo."
     }
+  },
+  {
+    "id": "9G2.3_q090",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o segmento tracejado é a bissetriz do ângulo de 70° no topo do triângulo. Qual é a medida de cada ângulo α?",
+    "alternativas": [
+      "70°",
+      "140°",
+      "35°",
+      "20°"
+    ],
+    "correta": "C",
+    "conta": "70 ÷ 2",
+    "explicacao_alternativas": {
+      "A": "70° é o ângulo inteiro antes de dividir.",
+      "B": "Dobrou o ângulo em vez de dividir por 2.",
+      "D": "Errou a divisão de 70° por 2."
+    },
+    "imagem": {
+      "descricao": "Triângulo com ângulo superior de 70° dividido ao meio por uma bissetriz tracejada formando dois ângulos α.",
+      "arquivo": "9G2.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A bissetriz divide o ângulo ao meio: 70° ÷ 2 = 35°.",
+    "explicacao_erro": "Divida 70° por 2: 70° ÷ 2 = 35°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q091",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s e os ângulos alternos internos medem (3x − 10°) e (2x + 20°). Qual é o valor de x?",
+    "alternativas": [
+      "30°",
+      "10°",
+      "40°",
+      "20°"
+    ],
+    "correta": "A",
+    "conta": "20 + 10",
+    "explicacao_alternativas": {
+      "B": "Subtraiu 10 de 20 em vez de somar.",
+      "C": "Somou errado ao isolar x.",
+      "D": "Ignorou o termo −10°."
+    },
+    "imagem": {
+      "descricao": "Retas paralelas r e s cortadas por transversal t com ângulos alternos internos 3x − 10° e 2x + 20°.",
+      "arquivo": "9G2.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Alternos internos são iguais: 3x − 10° = 2x + 20° → x = 30°.",
+    "explicacao_erro": "Iguale os dois ângulos: 3x − 10° = 2x + 20° → 3x − 2x = 20° + 10° → x = 30°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q092",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo, a ceviana que sai de um vértice e cai perpendicularmente (formando 90°) no lado oposto é chamada de:",
+    "alternativas": [
+      "Bissetriz",
+      "Altura",
+      "Mediana",
+      "Mediatriz"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "A bissetriz divide um ângulo ao meio.",
+      "C": "A mediana liga o vértice ao ponto médio do lado oposto.",
+      "D": "A mediatriz é perpendicular no ponto médio, mas não precisa passar pelo vértice oposto."
+    },
+    "explicacao_acerto": "Correto! A altura é o segmento que parte do vértice e forma 90° com a reta suporte do lado oposto.",
+    "explicacao_erro": "O segmento perpendicular do vértice ao lado oposto chama-se altura.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q093",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Quanto mede cada ângulo externo de um pentágono regular (como o da figura)?",
+    "alternativas": [
+      "108°",
+      "60°",
+      "90°",
+      "72°"
+    ],
+    "correta": "D",
+    "conta": "360 ÷ 5",
+    "explicacao_alternativas": {
+      "A": "108° é a medida do ângulo interno, não do externo.",
+      "B": "60° é o ângulo externo de um hexágono regular.",
+      "C": "90° é o ângulo externo de um quadrado."
+    },
+    "imagem": {
+      "descricao": "Pentágono regular com indicação de 5 lados iguais.",
+      "arquivo": "9G2.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos externos é 360°: 360° ÷ 5 = 72°.",
+    "explicacao_erro": "Divida 360° pelo número de lados: 360° ÷ 5 = 72°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q094",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma dos ângulos externos de qualquer polígono convexo (em graus)? Escreva apenas o número.",
+    "resposta": "360",
+    "forma": "decimal",
+    "conta": "360",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é a soma dos ângulos internos de um triângulo."
+      }
+    ],
+    "explicacao_acerto": "Correto! Em qualquer polígono convexo, a soma dos ângulos externos é sempre 360°.",
+    "explicacao_erro": "A soma dos ângulos externos de todo polígono convexo vale 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q095",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A mediana de um triângulo divide um lado de 14 cm em duas partes iguais. Quanto mede cada metade (em cm)? Escreva apenas o número.",
+    "resposta": "7",
+    "forma": "decimal",
+    "conta": "14 ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "28",
+        "motivo": "Dobrou a medida em vez de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! A mediana toca o ponto médio do lado: 14 ÷ 2 = 7 cm.",
+    "explicacao_erro": "Divida o comprimento do lado por 2: 14 ÷ 2 = 7 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

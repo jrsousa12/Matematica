@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Trapézio com base menor x, base maior x + 4 e altura x.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <polygon points="120,80 240,80 305,210 120,210" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <rect x="120" y="194" width="16" height="16" fill="none" stroke="#2a52be" stroke-width="2"/>
+  <text x="180" y="66" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="212" y="238" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x + 4</text>
+  <text x="106" y="150" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be">x</text>
+  <text x="200" y="155" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">Área = 35 m²</text>
+</svg>

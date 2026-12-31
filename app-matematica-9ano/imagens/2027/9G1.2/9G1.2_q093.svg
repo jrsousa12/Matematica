@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela de Euler para um prisma hexagonal com F = 8, V = 12 e A desconhecido.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <rect x="40.0" y="60" width="140.0" height="46" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Poliedro</text>
+  <rect x="180.0" y="60" width="60.0" height="46" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="210.0" y="90" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Faces</text>
+  <rect x="240.0" y="60" width="65.0" height="46" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="272.5" y="90" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Vértices</text>
+  <rect x="305.0" y="60" width="55.0" height="46" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="332.5" y="90" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Arestas</text>
+  <rect x="40.0" y="106" width="140.0" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="136" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">Prisma hexagonal</text>
+  <rect x="180.0" y="106" width="60.0" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="210.0" y="136" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">8</text>
+  <rect x="240.0" y="106" width="65.0" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="272.5" y="136" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">12</text>
+  <rect x="305.0" y="106" width="55.0" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="332.5" y="136" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">?</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Malha mostrando o ponto P em (2, 2) e o ponto Q em (2, 4).">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="75" y1="240" x2="75" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="75" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="123" y1="240" x2="123" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="123" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="171" y1="240" x2="171" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="171" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="219" y1="240" x2="219" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="219" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="267" y1="240" x2="267" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="267" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="315" y1="240" x2="315" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="315" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">5</text>
+  <line x1="75" y1="240" x2="315" y2="240" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="61" y="245" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="75" y1="192" x2="315" y2="192" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="61" y="197" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="75" y1="144" x2="315" y2="144" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="61" y="149" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="75" y1="96" x2="315" y2="96" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="61" y="101" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="75" y1="48" x2="315" y2="48" stroke="#c9d1e3" stroke-width="1.5"/>
+  <text x="61" y="53" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <text x="355" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">N</text>
+  <line x1="355" y1="68" x2="355" y2="48" stroke="#1a1f36" stroke-width="2"/>
+  <polygon points="350,52 355,44 360,52" fill="#1a1f36"/>
+  <line x1="171" y1="144" x2="171" y2="48" stroke="#2a52be" stroke-width="3"/>
+  <circle cx="171" cy="144" r="6" fill="#2a52be" stroke="#1a1f36" stroke-width="1.5"/>
+  <text x="157" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">P</text>
+  <circle cx="171" cy="48" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <text x="157" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">Q</text>
+</svg>

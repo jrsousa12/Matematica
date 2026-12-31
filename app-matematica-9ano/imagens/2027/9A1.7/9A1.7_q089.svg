@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico de parábola que cruza o eixo x em −3 e 3 e o eixo y em −9.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="35" y1="140.0" x2="365" y2="140.0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="365,135.0 375,140.0 365,145.0" fill="#1a1f36"/>
+  <text x="370" y="160.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">x</text>
+  <line x1="200.0" y1="275" x2="200.0" y2="30" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="195.0,30 200.0,20 205.0,30" fill="#1a1f36"/>
+  <text x="186.0" y="34" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">y</text>
+  <polyline fill="none" stroke="#2a52be" stroke-width="3" points="56.0,56.0 59.6,65.5 63.2,74.7 66.8,83.7 70.4,92.5 74.0,101.0 77.6,109.3 81.2,117.3 84.8,125.1 88.4,132.7 92.0,140.0 95.6,147.1 99.2,153.9 102.8,160.5 106.4,166.9 110.0,173.0 113.6,178.9 117.2,184.5 120.8,189.9 124.4,195.1 128.0,200.0 131.6,204.7 135.2,209.1 138.8,213.3 142.4,217.3 146.0,221.0 149.6,224.5 153.2,227.7 156.8,230.7 160.4,233.5 164.0,236.0 167.6,238.3 171.2,240.3 174.8,242.1 178.4,243.7 182.0,245.0 185.6,246.1 189.2,246.9 192.8,247.5 196.4,247.9 200.0,248.0 203.6,247.9 207.2,247.5 210.8,246.9 214.4,246.1 218.0,245.0 221.6,243.7 225.2,242.1 228.8,240.3 232.4,238.3 236.0,236.0 239.6,233.5 243.2,230.7 246.8,227.7 250.4,224.5 254.0,221.0 257.6,217.3 261.2,213.3 264.8,209.1 268.4,204.7 272.0,200.0 275.6,195.1 279.2,189.9 282.8,184.5 286.4,178.9 290.0,173.0 293.6,166.9 297.2,160.5 300.8,153.9 304.4,147.1 308.0,140.0 311.6,132.7 315.2,125.1 318.8,117.3 322.4,109.3 326.0,101.0 329.6,92.5 333.2,83.7 336.8,74.7 340.4,65.5 344.0,56.0"/>
+  <circle cx="92.0" cy="140.0" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <text x="78.0" y="162.0" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">−3</text>
+  <circle cx="308.0" cy="140.0" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <text x="322.0" y="162.0" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">3</text>
+  <text x="207.0" y="268.0" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1a1f36">−9</text>
+</svg>

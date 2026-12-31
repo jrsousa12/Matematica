@@ -1944,5 +1944,1447 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.11_q133",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro números na forma de decomposição em fatores primos. Coloque-os (A, B, C e D) em ordem crescente.",
+    "correta": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! C = 28, A = 36, D = 45 e B = 60.",
+    "explicacao_erro": "Calcule cada um: A = 4 × 9 = 36, B = 4 × 3 × 5 = 60, C = 4 × 7 = 28 e D = 9 × 5 = 45. Ordem: C, A, D, B.",
+    "imagem": {
+      "descricao": "Tabela com quatro fatorações: A = 2² × 3², B = 2² × 3 × 5, C = 2² × 7 e D = 3² × 5.",
+      "arquivo": "9N1.11_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q134",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro números compostos. Ligue cada número à sua decomposição em fatores primos.",
+    "correta": [
+      [
+        "72",
+        "2³ × 3²"
+      ],
+      [
+        "90",
+        "2 × 3² × 5"
+      ],
+      [
+        "108",
+        "2² × 3³"
+      ],
+      [
+        "120",
+        "2³ × 3 × 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 8 × 9 = 72; 2 × 9 × 5 = 90; 4 × 27 = 108; e 8 × 3 × 5 = 120.",
+    "explicacao_erro": "Multiplique as potências de cada opção para conferir: 72 = 2³ × 3², 90 = 2 × 3² × 5, 108 = 2² × 3³ e 120 = 2³ × 3 × 5.",
+    "imagem": {
+      "descricao": "Tabela com os números 72, 90, 108 e 120.",
+      "arquivo": "9N1.11_q134.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q135",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os cartões da figura mostram números primos. Coloque os cartões em ordem crescente.",
+    "correta": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! Os números são 7 (B), 13 (D), 17 (A) e 23 (C).",
+    "explicacao_erro": "Compare os valores: B = 7, D = 13, A = 17 e C = 23.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = 17, B = 7, C = 23 e D = 13.",
+      "arquivo": "9N1.11_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q136",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na escada da figura, um colega tentou fatorar o 36. Toque na linha em que ele errou.",
+    "linhas": [
+      "36 ÷ 2 = 18",
+      "18 ÷ 2 = 9",
+      "9 ÷ 3 = 3",
+      "36 = 2 × 2 × 3"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "36 dividido por 2 é 18.",
+      "2": "18 dividido por 2 é 9.",
+      "3": "9 dividido por 3 é 3."
+    },
+    "explicacao_acerto": "Correto! Faltou dividir o último 3 por 3. O certo é 36 = 2 × 2 × 3 × 3 = 2² × 3².",
+    "explicacao_erro": "Confira multiplicando: 2 × 2 × 3 = 12, não 36. Falta outro fator 3: 2² × 3².",
+    "imagem": {
+      "descricao": "Escada de decomposição do número 36: 36|2, 18|2, 9|3, 3|3, 1.",
+      "arquivo": "9N1.11_q136.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q137",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima de N = 2<sup>2</sup> × 3. Se multiplicarmos N por 5, o total de divisores naturais positivos de N vai ___.",
+    "alternativas": [
+      "aumentar em 1.",
+      "dobrar (de 6 para 12).",
+      "permanecer igual.",
+      "aumentar em 5."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Um novo fator primo (5¹) multiplica a quantidade de divisores por (1 + 1) = 2.",
+      "C": "Apenas se não houvesse novo fator primo o número de divisores não mudaria.",
+      "D": "O efeito é multiplicativo (× 2), não de soma."
+    },
+    "explicacao_acerto": "Correto! 12 tem (2 + 1)(1 + 1) = 6 divisores. Com o fator 5¹, passa a ter (2 + 1)(1 + 1)(1 + 1) = 12 divisores.",
+    "explicacao_erro": "Ao introduzir um fator primo novo com expoente 1, a quantidade de divisores sempre dobra: 6 × 2 = 12.",
+    "imagem": {
+      "descricao": "Tabela mostrando N = 2² × 3 = 12.",
+      "arquivo": "9N1.11_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q138",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na árvore de fatores da figura, o número primo que substitui o '?' é ___.",
+    "alternativas": [
+      "7",
+      "5",
+      "3",
+      "11"
+    ],
+    "correta": "A",
+    "conta": "28 / 4",
+    "explicacao_alternativas": {
+      "B": "5 × 4 = 20, não 28.",
+      "C": "3 × 4 = 12, não 28.",
+      "D": "11 × 4 = 44, não 28."
+    },
+    "explicacao_acerto": "Correto! Como 56 = 2 × 28 e 28 = 4 × 7, o fator primo que falta é 7.",
+    "explicacao_erro": "Divida 28 por 4 para encontrar o fator que falta: 28 ÷ 4 = 7.",
+    "imagem": {
+      "descricao": "Árvore de fatores de 56 abrindo em 2 e 28, e 28 abrindo em 4 e ?.",
+      "arquivo": "9N1.11_q138.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q139",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A malha da figura tem 5 colunas e 3 linhas (15 quadrados). Se acrescentarmos mais 1 linha com 5 quadrados, o novo total de quadrados será ___.",
+    "alternativas": [
+      "um número primo.",
+      "um múltiplo de 4 e de 5.",
+      "um número ímpar.",
+      "um divisor de 15."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O novo total é 20, que é composto.",
+      "C": "20 é par, não ímpar.",
+      "D": "20 é maior que 15, então não pode ser divisor de 15."
+    },
+    "explicacao_acerto": "Correto! 5 × 4 = 20, que é múltiplo de 4 e de 5.",
+    "explicacao_erro": "Com 4 linhas de 5 quadrados, o total é 20, múltiplo tanto de 4 quanto de 5.",
+    "imagem": {
+      "descricao": "Malha retangular com 5 colunas e 3 linhas.",
+      "arquivo": "9N1.11_q139.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q140",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a decomposição em fatores primos de um número na escada. Descubra o número e a soma dos seus fatores primos distintos em dois passos.",
+    "passos": [
+      "Qual é o número decomposto na escada?",
+      "Qual é a soma dos dois fatores primos distintos dessa decomposição?"
+    ],
+    "correta": [
+      "45",
+      "8"
+    ],
+    "conta": "3 + 5",
+    "explicacao_acerto": "Correto! A escada mostra 3 × 3 × 5 = 45, e a soma dos fatores distintos (3 e 5) é 8.",
+    "explicacao_erro": "Multiplique os fatores da direita: 3 × 3 × 5 = 45. Os fatores distintos são 3 e 5, cuja soma é 8.",
+    "imagem": {
+      "descricao": "Escada de decomposição com fatores 3, 3 e 5 à direita e valores intermediários 15, 5 e 1 à esquerda.",
+      "arquivo": "9N1.11_q140.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q141",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os quatro pontos marcados na reta numérica da figura. Coloque em ordem crescente os que são múltiplos de 3.",
+    "correta": [
+      "3",
+      "6",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Entre os pontos marcados (3, 5, 6 e 9), os múltiplos de 3 são 3, 6 e 9.",
+    "explicacao_erro": "O 5 não é múltiplo de 3. Apenas 3, 6 e 9 são múltiplos de 3.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 10 com os pontos marcados em 3, 5, 6 e 9.",
+      "arquivo": "9N1.11_q141.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q142",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra um cartão com um número par maior que 2. Todo número natural par maior que 2 sempre é ___.",
+    "alternativas": [
+      "primo.",
+      "múltiplo de 3.",
+      "menor que 10.",
+      "composto."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O único número primo par é o 2.",
+      "B": "Por exemplo, 14 é par e não é múltiplo de 3.",
+      "C": "O 14 já é maior que 10."
+    },
+    "explicacao_acerto": "Correto! Todo par maior que 2 tem pelo menos três divisores (1, 2 e ele mesmo), logo é composto.",
+    "explicacao_erro": "Como é divisível por 2 além de 1 e dele mesmo, todo número par maior que 2 é composto.",
+    "imagem": {
+      "descricao": "Cartão destacado com o número 14.",
+      "arquivo": "9N1.11_q142.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q143",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra dois números fatorados. Se quisermos um número que seja múltiplo comum de A e B ao mesmo tempo, ele precisa ter pelo menos os fatores de ___.",
+    "alternativas": [
+      "2 × 3.",
+      "2² × 3 × 5.",
+      "2 × 5.",
+      "3 × 5."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "2 × 3 = 6 não é múltiplo de A nem de B.",
+      "C": "2 × 5 = 10 não contém o fator 3.",
+      "D": "3 × 5 = 15 não contém o fator 2."
+    },
+    "explicacao_acerto": "Correto! O MMC(A, B) pega os maiores expoentes de cada fator primo: 2² × 3 × 5 = 60.",
+    "explicacao_erro": "Para ser múltiplo de A (2² × 3) e B (2 × 3 × 5), precisamos dos fatores 2², 3 e 5.",
+    "imagem": {
+      "descricao": "Tabela com A = 2² × 3 e B = 2 × 3 × 5.",
+      "arquivo": "9N1.11_q143.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q144",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima de M = 2<sup>3</sup> × 3<sup>2</sup>. Descubra o valor de M e a quantidade de divisores positivos de M.",
+    "passos": [
+      "Qual é o valor de M?",
+      "Quantos divisores naturais positivos M possui?"
+    ],
+    "correta": [
+      "72",
+      "12"
+    ],
+    "conta": "(3 + 1) × (2 + 1)",
+    "explicacao_acerto": "Correto! M = 8 × 9 = 72, e o total de divisores é (3 + 1) × (2 + 1) = 4 × 3 = 12.",
+    "explicacao_erro": "Calcule 2³ × 3² = 72. Depois multiplique os expoentes somados de 1: (3 + 1)(2 + 1) = 12.",
+    "imagem": {
+      "descricao": "Tabela com M = 2³ × 3².",
+      "arquivo": "9N1.11_q144.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q145",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Entre os quatro números nos cartões da figura, o único que é divisor exato de 24 é ___.",
+    "alternativas": [
+      "8",
+      "5",
+      "7",
+      "9"
+    ],
+    "correta": "A",
+    "conta": "24 / 3",
+    "explicacao_alternativas": {
+      "B": "24 ÷ 5 não é exata (resto 4).",
+      "C": "24 ÷ 7 não é exata (resto 3).",
+      "D": "24 ÷ 9 não é exata (resto 6)."
+    },
+    "explicacao_acerto": "Correto! 24 ÷ 8 = 3, divisão exata.",
+    "explicacao_erro": "Teste as divisões de 24: apenas 24 ÷ 8 = 3 é exata.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = 8, B = 5, C = 7 e D = 9.",
+      "arquivo": "9N1.11_q145.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q146",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A árvore de fatores da figura mostra a decomposição do número 45. O valor que completa a base '?' é ___.",
+    "alternativas": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "correta": "C",
+    "conta": "9 / 3",
+    "explicacao_alternativas": {
+      "A": "2 não divide 9 nem 45.",
+      "B": "4 não é primo nem divide 9.",
+      "D": "6 não divide 9."
+    },
+    "explicacao_acerto": "Correto! Como 45 = 5 × 9 e 9 = 3 × 3, o fator primo que falta é 3.",
+    "explicacao_erro": "Divida 9 por 3 para achar o fator que falta: 3.",
+    "imagem": {
+      "descricao": "Árvore de fatores de 45 abrindo em 5 e 9, e 9 abrindo em 3 e ?.",
+      "arquivo": "9N1.11_q146.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q147",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O menor número primo ímpar é ___.",
+    "alternativas": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "1 não é considerado número primo (só tem 1 divisor).",
+      "B": "2 é primo, mas é par.",
+      "D": "5 é primo ímpar, mas não é o menor (o 3 vem antes)."
+    },
+    "explicacao_acerto": "Correto! Os primos começam em 2, 3, 5, 7... Logo o menor primo ímpar é 3.",
+    "explicacao_erro": "Lembre que 1 não é primo e 2 é par; então o menor primo ímpar é 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q148",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre o menor fator primo de 14 e a soma dos seus fatores primos, em dois passos.",
+    "passos": [
+      "Qual é o menor fator primo de 14?",
+      "Qual é a soma dos dois fatores primos de 14?"
+    ],
+    "correta": [
+      "2",
+      "9"
+    ],
+    "conta": "2 + 7",
+    "explicacao_acerto": "Correto! 14 = 2 × 7, então o menor fator primo é 2 e a soma é 2 + 7 = 9.",
+    "explicacao_erro": "Fatore 14 = 2 × 7. O menor fator primo é 2 e a soma 2 + 7 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q149",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os quatro primeiros múltiplos positivos de 6 em ordem crescente.",
+    "correta": [
+      "6",
+      "12",
+      "18",
+      "24"
+    ],
+    "explicacao_acerto": "Correto! 6 × 1 = 6, 6 × 2 = 12, 6 × 3 = 18 e 6 × 4 = 24.",
+    "explicacao_erro": "Multiplique 6 por 1, 2, 3 e 4: 6, 12, 18 e 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q150",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A decomposição do número 28 em fatores primos é ___.",
+    "alternativas": [
+      "2 × 14",
+      "4 × 7",
+      "2² × 7",
+      "2 × 7²"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "14 não é número primo.",
+      "B": "4 não é número primo.",
+      "D": "2 × 7² = 98, não 28."
+    },
+    "explicacao_acerto": "Correto! 28 = 4 × 7 = 2² × 7.",
+    "explicacao_erro": "Divida até só restar primos: 28 = 2 × 2 × 7 = 2² × 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q151",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Enzo listou os divisores naturais de 12. Toque na linha em que ele errou.",
+    "linhas": [
+      "12 ÷ 1 = 12 (divisor 1 e 12)",
+      "12 ÷ 2 = 6 (divisor 2 e 6)",
+      "12 ÷ 3 = 4 (divisor 3 e 4)",
+      "12 ÷ 5 = 2 (divisor 5)"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "1 e 12 são divisores de 12.",
+      "2": "2 e 6 são divisores de 12.",
+      "3": "3 e 4 são divisores de 12."
+    },
+    "explicacao_acerto": "Correto! A divisão 12 ÷ 5 deixa resto 2, então 5 não é divisor de 12.",
+    "explicacao_erro": "5 não divide 12 exatamente (sobra resto 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q152",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um número P fatorado em primos. Se dobrarmos o expoente do fator 2 (de 2¹ para 2²), o valor de P vai ___.",
+    "alternativas": [
+      "dobrar.",
+      "triplicar.",
+      "ficar quatro vezes maior.",
+      "ficar igual."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A base que aumentou foi o 2, não o 3.",
+      "C": "Só quadruplicaria se multiplicássemos por 2² = 4, mas o fator 2 aumentou apenas uma potência.",
+      "D": "Aumentar o expoente altera o valor."
+    },
+    "explicacao_acerto": "Correto! Passar de 2¹ para 2² equivale a multiplicar por mais um fator 2, então o valor de P dobra (de 30 para 60).",
+    "explicacao_erro": "De 2¹ × 3 × 5 = 30 para 2² × 3 × 5 = 60, o valor dobra.",
+    "imagem": {
+      "descricao": "Tabela com P = 2 × 3 × 5.",
+      "arquivo": "9N1.11_q152.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q153",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se um número natural termina no algarismo 5 e é maior que 5, ele sempre será ___.",
+    "alternativas": [
+      "um número primo.",
+      "um número par.",
+      "múltiplo de 10.",
+      "um número composto (múltiplo de 5)."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Ele é divisível por 5, além de 1 e dele mesmo.",
+      "B": "Números terminados em 5 são ímpares.",
+      "C": "Múltiplos de 10 terminam em 0."
+    },
+    "explicacao_acerto": "Correto! Todo natural maior que 5 terminado em 5 é múltiplo de 5, logo tem mais de dois divisores (é composto).",
+    "explicacao_erro": "Critério de divisibilidade por 5: terminar em 5 garante que é divisível por 5, então (se > 5) é composto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q154",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro números. Ligue cada número à sua decomposição em fatores primos.",
+    "correta": [
+      [
+        "16",
+        "2⁴"
+      ],
+      [
+        "27",
+        "3³"
+      ],
+      [
+        "25",
+        "5²"
+      ],
+      [
+        "49",
+        "7²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2⁴ = 16, 3³ = 27, 5² = 25 e 7² = 49.",
+    "explicacao_erro": "Calcule cada potência: 2⁴ = 16, 3³ = 27, 5² = 25 e 7² = 49.",
+    "imagem": {
+      "descricao": "Tabela com quatro números: 16, 27, 25 e 49.",
+      "arquivo": "9N1.11_q154.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q155",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima de quatro números. Ligue cada número à sua quantidade total de divisores naturais positivos.",
+    "correta": [
+      [
+        "A (2² × 3)",
+        "6 divisores"
+      ],
+      [
+        "B (2² × 3²)",
+        "9 divisores"
+      ],
+      [
+        "C (2³ × 3)",
+        "8 divisores"
+      ],
+      [
+        "D (3³)",
+        "4 divisores"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Some 1 a cada expoente e multiplique: A tem 3×2 = 6, B tem 3×3 = 9, C tem 4×2 = 8 e D tem 3+1 = 4.",
+    "explicacao_erro": "Aplique (e1 + 1)(e2 + 1): 2²×3 dá 6; 2²×3² dá 9; 2³×3 dá 8; e 3³ dá 4.",
+    "imagem": {
+      "descricao": "Tabela com quatro fatorações: A = 2² × 3, B = 2² × 3², C = 2³ × 3 e D = 3³.",
+      "arquivo": "9N1.11_q155.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q156",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a escada de decomposição do número 90. Responda em dois passos.",
+    "passos": [
+      "Quantos fatores primos distintos aparecem na coluna da direita?",
+      "Qual é a soma desses fatores primos distintos?"
+    ],
+    "correta": [
+      "3",
+      "10"
+    ],
+    "conta": "2 + 3 + 5",
+    "explicacao_acerto": "Correto! Os fatores distintos são 2, 3 e 5 (3 fatores), e sua soma é 2 + 3 + 5 = 10.",
+    "explicacao_erro": "Conte sem repetir: 2, 3 e 5 (são 3). Somando: 2 + 3 + 5 = 10.",
+    "imagem": {
+      "descricao": "Escada de decomposição do 90 com os fatores 2, 3, 3 e 5 à direita.",
+      "arquivo": "9N1.11_q156.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q157",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número natural à sua classificação.",
+    "correta": [
+      [
+        "11",
+        "primo"
+      ],
+      [
+        "15",
+        "composto"
+      ],
+      [
+        "1",
+        "nem primo nem composto"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 11 só tem divisores 1 e 11 (primo); 15 divide por 3 e 5 (composto); e 1 só tem um divisor.",
+    "explicacao_erro": "Primo tem exatamente 2 divisores, composto tem mais de 2, e 1 tem apenas 1 divisor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q158",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a árvore de fatores do 48. Rafael escreveu a fatoração prima abaixo. Toque na linha em que ele errou.",
+    "linhas": [
+      "48 = 6 × 8",
+      "6 = 2 × 3",
+      "8 = 2 × 4",
+      "Logo 48 = 2 × 2 × 3 × 4"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "6 × 8 = 48 está correto.",
+      "2": "2 × 3 = 6 está correto.",
+      "3": "2 × 4 = 8 está correto."
+    },
+    "explicacao_acerto": "Correto! O 4 não é primo; ele ainda precisa ser fatorado em 2 × 2. O certo é 2⁴ × 3.",
+    "explicacao_erro": "Na decomposição em fatores primos, todos os fatores precisam ser primos. Troque 4 por 2 × 2: 2⁴ × 3.",
+    "imagem": {
+      "descricao": "Árvore de fatores de 48 abrindo em 6 e 8.",
+      "arquivo": "9N1.11_q158.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q159",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número natural tem decomposição 2 × 3 × 5? Resolva em dois passos.",
+    "passos": [
+      "Quanto vale 2 × 3?",
+      "Quanto vale 2 × 3 × 5?"
+    ],
+    "correta": [
+      "6",
+      "30"
+    ],
+    "conta": "2 × 3 × 5",
+    "explicacao_acerto": "Correto! 2 × 3 = 6 e 6 × 5 = 30.",
+    "explicacao_erro": "Multiplique em sequência: 2 × 3 = 6, e 6 × 5 = 30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q160",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra quantos bombons foram feitos por quatro turmas. A única turma com um número PRIMO de bombons é ___.",
+    "alternativas": [
+      "Turma A",
+      "Turma B",
+      "Turma C",
+      "Turma D"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "21 é composto (3 × 7).",
+      "C": "25 é composto (5 × 5).",
+      "D": "27 é composto (3 × 9)."
+    },
+    "explicacao_acerto": "Correto! 19 só é divisível por 1 e 19, sendo o único primo da tabela.",
+    "explicacao_erro": "Teste divisores: 21 = 3×7, 25 = 5×5, 27 = 3×9. Apenas 19 (Turma A) é primo.",
+    "imagem": {
+      "descricao": "Tabela com Turma A = 19, Turma B = 21, Turma C = 25 e Turma D = 27.",
+      "arquivo": "9N1.11_q160.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q161",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número ao seu menor divisor primo.",
+    "correta": [
+      [
+        "14",
+        "2"
+      ],
+      [
+        "21",
+        "3"
+      ],
+      [
+        "25",
+        "5"
+      ],
+      [
+        "49",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 14 é par (2); 21 divide por 3; 25 divide por 5; e 49 divide por 7.",
+    "explicacao_erro": "Teste os primos na ordem 2, 3, 5, 7 para cada número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q162",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Nos cartões da figura, o único número que NÃO é múltiplo de 4 é ___.",
+    "alternativas": [
+      "12",
+      "20",
+      "28",
+      "34"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "12 = 4 × 3.",
+      "B": "20 = 4 × 5.",
+      "C": "28 = 4 × 7."
+    },
+    "explicacao_acerto": "Correto! 34 ÷ 4 = 8 com resto 2, então 34 não é múltiplo de 4.",
+    "explicacao_erro": "Divida cada cartão por 4: apenas 34 não dá divisão exata.",
+    "imagem": {
+      "descricao": "Quatro cartões: A = 12, B = 20, C = 28 e D = 34.",
+      "arquivo": "9N1.11_q162.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q163",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Marina classificou quatro números em primos ou compostos. Toque na linha em que ela errou.",
+    "linhas": [
+      "7 é primo (divisores: 1 e 7)",
+      "9 é primo (porque é ímpar)",
+      "10 é composto (2 × 5)",
+      "11 é primo (divisores: 1 e 11)"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "7 realmente é primo.",
+      "3": "10 = 2 × 5 é composto.",
+      "4": "11 realmente é primo."
+    },
+    "explicacao_acerto": "Correto! Nem todo número ímpar é primo: 9 = 3 × 3 é composto.",
+    "explicacao_erro": "O 9 é divisível por 3, portanto é composto (e não primo).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q164",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra dois números fatorados: X e Y. Sem calcular o valor total, o MDC(X, Y) será ___.",
+    "alternativas": [
+      "igual a X.",
+      "igual a Y.",
+      "divisível por 2 e por 3.",
+      "um número primo."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O MDC não pode ser maior que Y.",
+      "B": "Y tem o fator 7, que não aparece em X.",
+      "D": "O MDC é 2 × 3 = 6, que é composto."
+    },
+    "explicacao_acerto": "Correto! Os fatores comuns a X e Y são 2 e 3, então MDC(X, Y) = 2 × 3 = 6, divisível por 2 e por 3.",
+    "explicacao_erro": "Pegue apenas os fatores primos comuns com os menores expoentes: 2 × 3 = 6.",
+    "imagem": {
+      "descricao": "Tabela com X = 2² × 3 × 5 e Y = 2 × 3 × 7.",
+      "arquivo": "9N1.11_q164.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q165",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os divisores positivos do número 10 em ordem crescente.",
+    "correta": [
+      "1",
+      "2",
+      "5",
+      "10"
+    ],
+    "explicacao_acerto": "Correto! 10 divide exatamente por 1, 2, 5 e 10.",
+    "explicacao_erro": "Liste os divisores de 10 em ordem: 1, 2, 5 e 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q166",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número primo que vem logo depois do 13 é ___.",
+    "alternativas": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "15 = 3 × 5 é composto.",
+      "C": "19 é primo, mas o 17 vem antes.",
+      "D": "21 = 3 × 7 é composto."
+    },
+    "explicacao_acerto": "Correto! 14, 15 e 16 são compostos; o próximo primo após 13 é 17.",
+    "explicacao_erro": "Verifique os números após 13: 14 (par), 15 (3×5), 16 (par), 17 (primo).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q167",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os quatro primeiros números primos em ordem crescente.",
+    "correta": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "explicacao_acerto": "Correto! Os quatro primeiros números primos são 2, 3, 5 e 7.",
+    "explicacao_erro": "Lembre que 1 não é primo, então a lista começa em 2, 3, 5, 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q168",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a reta numérica com o número 12 destacado. Se multiplicarmos 12 por qualquer número natural n ≥ 1, o resultado sempre será ___.",
+    "alternativas": [
+      "um número primo.",
+      "um número ímpar.",
+      "menor que 12.",
+      "um múltiplo de 3 e de 4."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "12 já é composto; qualquer múltiplo dele também é composto.",
+      "B": "12 é par, então qualquer múltiplo de 12 é par.",
+      "C": "Para n ≥ 1, 12 × n é maior ou igual a 12."
+    },
+    "explicacao_acerto": "Correto! Como 12 = 3 × 4, todo múltiplo de 12 também é múltiplo de 3 e de 4.",
+    "explicacao_erro": "Todo divisor de 12 (como 3 e 4) também divide qualquer múltiplo de 12.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 16 com o ponto 12 destacado.",
+      "arquivo": "9N1.11_q168.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q169",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela, Alice procurou o MMC de 4 e 6. Toque na linha em que ela errou.",
+    "linhas": [
+      "4 = 2²",
+      "6 = 2 × 3",
+      "MMC(4, 6) = 2 × 3 = 6"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "4 = 2² está correto.",
+      "2": "6 = 2 × 3 está correto."
+    },
+    "explicacao_acerto": "Correto! Para o MMC, pega-se o maior expoente de cada fator: 2² × 3 = 12 (e não 2 × 3 = 6).",
+    "explicacao_erro": "No MMC use os maiores expoentes: 2² × 3 = 12.",
+    "imagem": {
+      "descricao": "Tabela com os números 4 e 6.",
+      "arquivo": "9N1.11_q169.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q170",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Determine a soma dos divisores positivos de 15 em dois passos.",
+    "passos": [
+      "Quantos divisores positivos o número 15 possui?",
+      "Qual é a soma de todos os divisores positivos de 15?"
+    ],
+    "correta": [
+      "4",
+      "24"
+    ],
+    "conta": "1 + 3 + 5 + 15",
+    "explicacao_acerto": "Correto! Os divisores de 15 são 1, 3, 5 e 15 (4 divisores), e 1 + 3 + 5 + 15 = 24.",
+    "explicacao_erro": "Liste os divisores de 15 (1, 3, 5, 15). São 4 divisores, cuja soma é 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q171",
+    "habilidade": "9N1.11",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um número K fatorado. O menor número natural positivo pelo qual devemos multiplicar K para obter um quadrado perfeito é ___.",
+    "alternativas": [
+      "3",
+      "2",
+      "5",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O expoente do 2 já é par (2²).",
+      "C": "O 5 não aparece na fatoração de K.",
+      "D": "Multiplicar por 6 deixaria o expoente do 2 ímpar (2³)."
+    },
+    "explicacao_acerto": "Correto! Em K = 2² × 3, o expoente do 3 é 1 (ímpar). Multiplicando por 3, obtemos 2² × 3² = 36, um quadrado perfeito.",
+    "explicacao_erro": "Para ser quadrado perfeito, todo expoente primo deve ser par. Só falta mais um fator 3.",
+    "imagem": {
+      "descricao": "Tabela com K = 2² × 3.",
+      "arquivo": "9N1.11_q171.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q172",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre o maior fator primo de 18 e a soma dos seus fatores primos (com repetição), em dois passos.",
+    "passos": [
+      "Qual é o maior fator primo de 18?",
+      "Qual é a soma de todos os fatores primos (com repetição) de 18 = 2 × 3 × 3?"
+    ],
+    "correta": [
+      "3",
+      "8"
+    ],
+    "conta": "2 + 3 + 3",
+    "explicacao_acerto": "Correto! O maior fator primo é 3, e a soma 2 + 3 + 3 = 8.",
+    "explicacao_erro": "Decomponha 18 = 2 × 3 × 3. O maior fator primo é 3 e a soma é 2 + 3 + 3 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q173",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada decomposição em fatores primos ao número correspondente.",
+    "correta": [
+      [
+        "2² × 5",
+        "20"
+      ],
+      [
+        "2 × 3 × 5",
+        "30"
+      ],
+      [
+        "2² × 3 × 3",
+        "36"
+      ],
+      [
+        "2 × 5 × 5",
+        "50"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 4×5 = 20, 6×5 = 30, 4×9 = 36 e 2×25 = 50.",
+    "explicacao_erro": "Multiplique os fatores de cada expressão para conferir o número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q174",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número ao seu par de fatores (ambos menores que 10).",
+    "correta": [
+      [
+        "14",
+        "2 × 7"
+      ],
+      [
+        "15",
+        "3 × 5"
+      ],
+      [
+        "21",
+        "3 × 7"
+      ],
+      [
+        "35",
+        "5 × 7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2×7=14, 3×5=15, 3×7=21 e 5×7=35.",
+    "explicacao_erro": "Confira cada multiplicação na tabuada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q175",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os divisores positivos do número 9 em ordem crescente.",
+    "correta": [
+      "1",
+      "3",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Os divisores positivos de 9 são 1, 3 e 9.",
+    "explicacao_erro": "Teste de 1 a 9: apenas 1, 3 e 9 dividem 9 exatamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q176",
+    "habilidade": "9N1.11",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada par de números ao seu MDC (máximo divisor comum).",
+    "correta": [
+      [
+        "12 e 18",
+        "6"
+      ],
+      [
+        "10 e 15",
+        "5"
+      ],
+      [
+        "8 e 12",
+        "4"
+      ],
+      [
+        "9 e 10",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! MDC(12,18)=6, MDC(10,15)=5, MDC(8,12)=4 e MDC(9,10)=1.",
+    "explicacao_erro": "Pegue os fatores primos comuns com o menor expoente de cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q177",
+    "habilidade": "9N1.11",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se multiplicarmos um número primo por outro número primo diferente dele, o resultado será sempre ___.",
+    "alternativas": [
+      "outro número primo.",
+      "um número composto.",
+      "um número par.",
+      "menor que os dois fatores."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Ele terá os dois primos como divisores, além de 1 e dele mesmo.",
+      "C": "Por exemplo, 3 × 5 = 15 é ímpar.",
+      "D": "O produto de dois primos é sempre maior que ambos."
+    },
+    "explicacao_acerto": "Correto! O produto tem exatamente 4 divisores (1, p, q e p×q), então é sempre composto.",
+    "explicacao_erro": "Como os dois primos dividem o produto, ele tem mais de dois divisores: é composto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q178",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Pedro listou os primeiros múltiplos positivos de 4. Toque na linha em que ele errou.",
+    "linhas": [
+      "4 × 1 = 4",
+      "4 × 2 = 8",
+      "4 × 3 = 14",
+      "4 × 4 = 16"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "4 × 1 = 4 está correto.",
+      "2": "4 × 2 = 8 está correto.",
+      "4": "4 × 4 = 16 está correto."
+    },
+    "explicacao_acerto": "Correto! 4 × 3 = 12, não 14.",
+    "explicacao_erro": "Na tabuada do 4, 4 × 3 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q179",
+    "habilidade": "9N1.11",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Quantos divisores positivos tem o número 28? Resolva em dois passos.",
+    "passos": [
+      "Qual é o expoente do fator 2 na decomposição 28 = 2ⁿ × 7?",
+      "Quantos divisores positivos o número 28 possui?"
+    ],
+    "correta": [
+      "2",
+      "6"
+    ],
+    "conta": "(2 + 1) × (1 + 1)",
+    "explicacao_acerto": "Correto! 28 = 2² × 7¹. O total de divisores é (2 + 1) × (1 + 1) = 3 × 2 = 6.",
+    "explicacao_erro": "Como 28 = 2² × 7¹, o expoente de 2 é 2 e o total de divisores é (2+1)(1+1) = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q180",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Camila decompôs o número 12 em fatores primos. Toque na linha em que ela errou.",
+    "linhas": [
+      "12 = 2 × 6",
+      "6 = 2 × 3",
+      "Logo 12 = 2 × 3"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "2 × 6 = 12 está correto.",
+      "2": "2 × 3 = 6 está correto."
+    },
+    "explicacao_acerto": "Correto! Ela esqueceu um dos fatores 2. O certo é 12 = 2 × 2 × 3 = 2² × 3.",
+    "explicacao_erro": "2 × 3 = 6, não 12. Falta repetir o 2: 12 = 2² × 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q181",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Lucas testou se 27 é número primo. Toque na linha em que ele errou.",
+    "linhas": [
+      "27 não é par, logo não divide por 2",
+      "Soma dos algarismos: 2 + 7 = 9",
+      "Como 9 não é par, 27 é primo"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Realmente 27 é ímpar e não divide por 2.",
+      "2": "A soma dos algarismos está certa: 2 + 7 = 9."
+    },
+    "explicacao_acerto": "Correto! Como a soma 9 é múltipla de 3, o 27 é divisível por 3 (27 = 3 × 9), logo é composto.",
+    "explicacao_erro": "Pelo critério do 3, soma 9 indica divisibilidade por 3: 27 é composto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q182",
+    "habilidade": "9N1.11",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números compostos abaixo em ordem crescente.",
+    "correta": [
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Os quatro menores números compostos são 4, 6, 8 e 9.",
+    "explicacao_erro": "Ordene do menor para o maior: 4, 6, 8 e 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

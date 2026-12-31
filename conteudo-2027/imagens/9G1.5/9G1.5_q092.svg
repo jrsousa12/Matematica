@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Triângulo isósceles com ângulo do vértice superior de 40° e dois ângulos da base iguais a x.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <polygon points="105,225 295,225 200,60" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="145" y1="142" x2="160" y2="136" stroke="#2a52be" stroke-width="2.5"/>
+  <line x1="255" y1="142" x2="240" y2="136" stroke="#2a52be" stroke-width="2.5"/>
+  <text x="200" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">40°</text>
+  <text x="136" y="212" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+  <text x="262" y="212" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+</svg>

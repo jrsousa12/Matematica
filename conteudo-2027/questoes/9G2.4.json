@@ -1656,5 +1656,93 @@
     ],
     "explicacao_acerto": "Correto! Pelo teorema de Pitágoras: d² = 5² + 12² = 25 + 144 = 169, logo d = 13 cm.",
     "explicacao_erro": "A resposta certa é 13. Como o canto forma um ângulo reto, aplique d² = 5² + 12²."
+  },
+  {
+    "id": "9G2.4_q090",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, a altura h relativa à hipotenusa divide-a em projeções de 4 cm e 9 cm. Usando h² = m × n, qual é a medida de h?",
+    "alternativas": [
+      "13 cm",
+      "6 cm",
+      "5 cm",
+      "36 cm"
+    ],
+    "correta": "B",
+    "conta": "6",
+    "explicacao_alternativas": {
+      "A": "Somou 4 + 9 em vez de multiplicar e extrair a raiz.",
+      "C": "Subtraiu 9 − 4.",
+      "D": "Esqueceu de extrair a raiz quadrada de 36."
+    },
+    "imagem": {
+      "descricao": "Triângulo retângulo com altura h tracejada e projeções sobre a hipotenusa de 4 cm e 9 cm.",
+      "arquivo": "9G2.4_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! h² = 4 × 9 = 36, logo h = √36 = 6 cm.",
+    "explicacao_erro": "Use h² = m × n = 4 × 9 = 36 → h = 6 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.4_q091",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma escada de 13 m de comprimento está apoiada em uma parede, com o pé afastado 5 m da base da parede. A que altura (em metros) a escada alcança a parede? Escreva apenas o número.",
+    "resposta": "12",
+    "forma": "decimal",
+    "conta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Subtraiu 13 − 5 em vez de aplicar Pitágoras."
+      },
+      {
+        "resposta": "18",
+        "motivo": "Somou 13 + 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! h² + 5² = 13² → h² = 169 − 25 = 144 → h = 12 m.",
+    "explicacao_erro": "Aplique Pitágoras: h = √(13² − 5²) = √144 = 12 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.4_q092",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos conjuntos de medidas abaixo forma um triângulo retângulo?",
+    "alternativas": [
+      "9, 12 e 15",
+      "4, 5 e 6",
+      "5, 6 e 7",
+      "3, 5 e 6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "4² + 5² = 41 ≠ 6² (36).",
+      "C": "5² + 6² = 61 ≠ 7² (49).",
+      "D": "3² + 5² = 34 ≠ 6² (36)."
+    },
+    "explicacao_acerto": "Correto! 9² + 12² = 81 + 144 = 225 = 15².",
+    "explicacao_erro": "Verifique a² + b² = c²: apenas 9² + 12² = 15² é verdadeiro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]
