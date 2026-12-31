@@ -22,4 +22,4 @@
 
 ## Como foi conferido
 
-Contas pelo conferidor; as 142 sem conta, resolvidas só pelo enunciado e comparadas com o gabarito (`ferramentas/calculo/respostas/pacote-2026-12-31.txt`), sem diferença. Todas as imagens vistas uma a uma. As 686 montadas na tela de verdade, em celular de 320 px: nenhuma vaza, nenhuma imagem falha.
+Contas pelo conferidor; as 147 sem conta, resolvidas só pelo enunciado e comparadas com o gabarito (`ferramentas/calculo/respostas/pacote-2026-12-31.txt`), sem diferença. Todas as imagens vistas uma a uma. As 686 montadas na tela de verdade, em celular de 320 px: nenhuma vaza, nenhuma imagem falha.
