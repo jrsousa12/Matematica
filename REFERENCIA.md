@@ -302,6 +302,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **01/01/2027 (`teste`, só materiais):** recebidos os 17 lotes do 2º bimestre (845 de 850 aceitas, em rascunho): corrigidas 21 recusas de formato, 1 erro de conta (`9N2.2_q116`), respostas à mostra em itens de ordenar e em 8 figuras (retiradas) e potências escritas com `^`.
 - **01/01/2027 (`teste`, só materiais):** 17 pedidos ao Gemini de tipos novos do 2º bimestre (50 por habilidade, lote 6), em `materiais/pedidos-gemini/`.
 - **01/01/2027, app 3.14.0 e painel 2.2.1, no `main` por ordem do professor (antes: 3.12.1 e 2.0.1):** as 686 questões novas e a Revisão com código. Na passagem, corrigido: a projeção da revisão e a prova impressa dos Simulados não desenhavam as figuras das questões (achado pelo `code-review`); três testes instáveis consertados.
 - **31/12, app 3.14.0 e painel 2.2.0 (`teste`):** "Revisão com código" (prévia aprovada, `materiais/pranchas-revisao/`): código `R-` com até 6 habilidades de qualquer bimestre, sessão do tipo `revisao` no app (correção na hora, resultado por habilidade) e aba Revisão no painel (montar, projetar, resultados); o painel passou a desenhar as figuras do app (antes só mostrava a descrição).

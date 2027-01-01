@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "9E1.4_q086",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe os valores da tabela (4, 4, 6, 10) e ligue cada medida ao seu significado.",
+    "correta": [
+      [
+        "Moda (4)",
+        "Valor mais frequente"
+      ],
+      [
+        "Mediana (5)",
+        "Divide os dados ao meio"
+      ],
+      [
+        "Amplitude (6)",
+        "Diferença entre maior e menor"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Moda = 4, mediana = (4+6)/2 = 5 e amplitude = 10−4 = 6.",
+    "explicacao_erro": "Moda é o que mais repete; mediana é o centro; amplitude é máximo − mínimo.",
+    "imagem": {
+      "descricao": "Quatro cartões com 4, 4, 6 e 10.",
+      "arquivo": "9E1.4_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q087",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as notas de um grupo. Calcule a amplitude e interprete quanto variaram.",
+    "passos": [
+      "Qual é a maior nota da tabela?",
+      "Qual é a amplitude das notas?"
+    ],
+    "correta": [
+      "9",
+      "5"
+    ],
+    "conta": "9 - 4",
+    "explicacao_acerto": "Correto! Maior = 9, menor = 4 e amplitude = 5.",
+    "explicacao_erro": "Amplitude = maior valor − menor valor: 9 − 4 = 5.",
+    "imagem": {
+      "descricao": "Tabela com notas 4, 6, 7 e 9.",
+      "arquivo": "9E1.4_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q088",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na lista de salários da figura (R$ 1 500, 1 500, 2 000, 15 000), se o maior salário dobrar, a medida que NÃO mudará será:",
+    "alternativas": [
+      "a mediana e a moda",
+      "a média",
+      "a amplitude",
+      "o total da folha"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A média sobe muito com um valor extremo.",
+      "C": "A amplitude aumenta ainda mais.",
+      "D": "A soma total aumenta."
+    },
+    "explicacao_acerto": "Correto! Mediana e moda não são afetadas por valores extremos.",
+    "explicacao_erro": "Aumentar o maior valor altera média e amplitude, mas preserva moda e mediana.",
+    "imagem": {
+      "descricao": "Quatro cartões com 1 500, 1 500, 2 000 e 15 000.",
+      "arquivo": "9E1.4_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q089",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe os três conjuntos no gráfico (notas de 0 a 10) e coloque as equipes em ordem crescente de regularidade (da menor amplitude para a maior).",
+    "correta": [
+      "Eq. B",
+      "Eq. A",
+      "Eq. C"
+    ],
+    "explicacao_acerto": "Correto! Eq. B variou menos (menor amplitude).",
+    "explicacao_erro": "Quanto menor a amplitude (diferença entre extremos), mais regular é o grupo.",
+    "imagem": {
+      "descricao": "Tabela com amplitudes: Eq. A = 4, Eq. B = 1, Eq. C = 6.",
+      "arquivo": "9E1.4_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q090",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela de temperaturas, a medida que melhor indica o valor mais comum é a ___.",
+    "alternativas": [
+      "amplitude",
+      "moda",
+      "média",
+      "soma"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Amplitude mede espalhamento.",
+      "C": "Média equilibra todos os valores.",
+      "D": "Soma não é medida central."
+    },
+    "explicacao_acerto": "Correto! Moda é o valor que aparece mais vezes (22 °C).",
+    "explicacao_erro": "O valor mais frequente de um conjunto é a moda.",
+    "imagem": {
+      "descricao": "Tabela com temperaturas: 20 °C, 22 °C, 22 °C, 25 °C.",
+      "arquivo": "9E1.4_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q091",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Observe o gráfico de alturas (em cm). Calcule a amplitude entre o mais alto e o mais baixo.",
+    "passos": [
+      "Qual é a maior barra?",
+      "Qual é a amplitude (maior − menor)?"
+    ],
+    "correta": [
+      "170",
+      "20"
+    ],
+    "conta": "170 - 150",
+    "explicacao_acerto": "Correto! 170 − 150 = 20 cm.",
+    "explicacao_erro": "Subtraia a menor altura (150) da maior (170): 20 cm.",
+    "imagem": {
+      "descricao": "Gráfico de barras com alturas: 150, 160 e 170 cm.",
+      "arquivo": "9E1.4_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q092",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Se adicionarmos um valor muito alto (100) ao conjunto da figura, a média será fortemente ___.",
+    "alternativas": [
+      "puxada para cima",
+      "mantida igual",
+      "zerada",
+      "reduzida"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A média muda sempre que entra um valor diferente da média atual.",
+      "C": "Adicionar positivo não zera a média.",
+      "D": "Valor acima da média eleva a média."
+    },
+    "explicacao_acerto": "Correto! A média é sensível a valores extremos (outliers).",
+    "explicacao_erro": "Um valor muito alto puxa a média para cima.",
+    "imagem": {
+      "descricao": "Quatro cartões com 2, 3, 4 e 5.",
+      "arquivo": "9E1.4_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q093",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de notas (6, 6, 8, 10), calcule a amplitude e compare com a nota mais baixa.",
+    "passos": [
+      "Qual é a nota mais baixa?",
+      "Qual é a amplitude das notas?"
+    ],
+    "correta": [
+      "6",
+      "4"
+    ],
+    "conta": "10 - 6",
+    "explicacao_acerto": "Correto! Menor = 6 e amplitude = 10 − 6 = 4.",
+    "explicacao_erro": "Amplitude = maior (10) − menor (6) = 4.",
+    "imagem": {
+      "descricao": "Tabela com notas 6, 6, 8 e 10.",
+      "arquivo": "9E1.4_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q094",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra os gols de um time em 3 jogos. Calcule a diferença entre o melhor e o pior jogo.",
+    "passos": [
+      "Quantos gols houve no melhor jogo?",
+      "Qual é a amplitude de gols?"
+    ],
+    "correta": [
+      "5",
+      "4"
+    ],
+    "conta": "5 - 1",
+    "explicacao_acerto": "Correto! 5 − 1 = 4 gols de amplitude.",
+    "explicacao_erro": "Subtraia o menor número de gols (1) do maior (5).",
+    "imagem": {
+      "descricao": "Gráfico de barras com gols: J1 = 1, J2 = 3, J3 = 5.",
+      "arquivo": "9E1.4_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q095",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque os dados da figura em ordem para achar a mediana.",
+    "correta": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Para encontrar a mediana, sempre ordenamos primeiro.",
+    "explicacao_erro": "Coloque do menor para o maior: 3, 5, 7 e 9.",
+    "imagem": {
+      "descricao": "Quatro cartões com 7, 3, 9 e 5.",
+      "arquivo": "9E1.4_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q096",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe os dados na tabela (5, 5, 8) e ligue cada pergunta à medida adequada.",
+    "correta": [
+      [
+        "Qual o valor mais comum?",
+        "Moda (5)"
+      ],
+      [
+        "Qual a variação total?",
+        "Amplitude (3)"
+      ],
+      [
+        "Qual o equilíbrio geral?",
+        "Média (6)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Moda = 5, amplitude = 8−5 = 3 e média = 18÷3 = 6.",
+    "explicacao_erro": "Cada pergunta pede uma medida diferente.",
+    "imagem": {
+      "descricao": "Tabela com valores 5, 5 e 8.",
+      "arquivo": "9E1.4_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q097",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Com base nas barras da figura, ordene os alunos da menor para a maior nota.",
+    "correta": [
+      "Leo",
+      "Mia",
+      "Bia"
+    ],
+    "explicacao_acerto": "Correto! 5 < 7 < 9.",
+    "explicacao_erro": "Compare a altura das barras: Leo (5), Mia (7) e Bia (9).",
+    "imagem": {
+      "descricao": "Gráfico de barras: Mia 7, Bia 9, Leo 5.",
+      "arquivo": "9E1.4_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q098",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque as idades em ordem crescente antes de calcular a mediana.",
+    "correta": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "explicacao_acerto": "Correto! Ordenado: 12, 13, 14 e 16.",
+    "explicacao_erro": "Para achar a mediana, sempre ordene do menor para o maior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q099",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada termo à sua definição simples.",
+    "correta": [
+      [
+        "Média",
+        "Soma dividida pela quantidade"
+      ],
+      [
+        "Moda",
+        "Valor que mais repete"
+      ],
+      [
+        "Mediana",
+        "Valor do meio (ordenado)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada medida resume o conjunto de um jeito.",
+    "explicacao_erro": "Revise: média = soma/n; moda = mais frequente; mediana = posição central.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q100",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas para encontrar a mediana de uma lista.",
+    "correta": [
+      "Ordenar os valores",
+      "Achar a posição central",
+      "Calcular o valor do meio"
+    ],
+    "explicacao_acerto": "Correto! Nunca se acha mediana sem ordenar antes.",
+    "explicacao_erro": "A ordem certa é: ordenar → localizar o centro → ler ou tirar a média dos dois centrais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q101",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Caio disse algo sobre a amplitude de [4, 4, 4, 4]. Em qual linha errou?",
+    "linhas": [
+      "O maior valor é 4.",
+      "O menor valor é 4.",
+      "A amplitude é 4."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! 4 − 4 = 0, logo não houve variação.",
+    "explicacao_erro": "Amplitude = maior − menor = 4 − 4 = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q102",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra duas turmas com a mesma média (7,0). A turma mais homogênea (notas mais próximas) é a ___.",
+    "alternativas": [
+      "Turma A",
+      "Empate",
+      "Turma B",
+      "Não dá para saber"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A tem amplitude 6 (mais espalhada).",
+      "B": "As amplitudes são diferentes.",
+      "D": "A amplitude já permite comparar."
+    },
+    "explicacao_acerto": "Correto! Turma B tem amplitude menor (2 contra 6).",
+    "explicacao_erro": "Menor amplitude significa valores mais concentrados perto da média.",
+    "imagem": {
+      "descricao": "Tabela com Turma A (média 7, ampl. 6) e B (média 7, ampl. 2).",
+      "arquivo": "9E1.4_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q103",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tirou 5, 7 e 9. Qual é a soma e qual é a amplitude?",
+    "passos": [
+      "Qual é a soma das três notas?",
+      "Qual é a amplitude das notas?"
+    ],
+    "correta": [
+      "21",
+      "4"
+    ],
+    "conta": "9 - 5",
+    "explicacao_acerto": "Correto! Soma = 21 e amplitude = 9 − 5 = 4.",
+    "explicacao_erro": "Some 5+7+9 = 21 e faça 9−5 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q104",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quando todos os números de um grupo são exatamente iguais, a amplitude vale ___.",
+    "alternativas": [
+      "1",
+      "10",
+      "0",
+      "o próprio número"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A diferença entre dois iguais é 0.",
+      "B": "Não depende de 10.",
+      "D": "Um valor subtraído dele mesmo dá 0."
+    },
+    "explicacao_acerto": "Correto! Sem diferença entre máximo e mínimo, amplitude = 0.",
+    "explicacao_erro": "Maior − menor = 0 quando todos são iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q105",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque as amplitudes em ordem crescente (do grupo mais regular ao menos regular).",
+    "correta": [
+      "0",
+      "2",
+      "5",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Quanto menor a amplitude, maior a regularidade.",
+    "explicacao_erro": "Ordene numericamente: 0 < 2 < 5 < 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q106",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um número muito alto (40). Para representar o tamanho típico da turma, a medida menos distorcida é a ___.",
+    "alternativas": [
+      "mediana",
+      "média",
+      "amplitude",
+      "soma"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A média sobe muito por causa do 40.",
+      "C": "Amplitude só mede a distância entre extremos.",
+      "D": "Soma não indica valor típico."
+    },
+    "explicacao_acerto": "Correto! A mediana não sofre distorção pelo valor extremo 40.",
+    "explicacao_erro": "Com valores extremos, prefira mediana ou moda.",
+    "imagem": {
+      "descricao": "Quatro cartões com 2, 3, 3 e 40.",
+      "arquivo": "9E1.4_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q107",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os meses do gráfico da menor para a maior venda.",
+    "correta": [
+      "Fev",
+      "Jan",
+      "Mar"
+    ],
+    "explicacao_acerto": "Correto! 10 < 15 < 25.",
+    "explicacao_erro": "Observe as barras: Fev (10), Jan (15) e Mar (25).",
+    "imagem": {
+      "descricao": "Gráfico de barras: Jan 15, Fev 10, Mar 25.",
+      "arquivo": "9E1.4_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q108",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conjunto da tabela à interpretação correta.",
+    "correta": [
+      [
+        "[5, 5, 5]",
+        "Amplitude zero"
+      ],
+      [
+        "[2, 2, 8]",
+        "Moda = 2"
+      ],
+      [
+        "[1, 5, 9]",
+        "Mediana = 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada conjunto ilustra uma propriedade clara.",
+    "explicacao_erro": "Amplitude 0 = todos iguais; moda = mais repetido; mediana = central.",
+    "imagem": {
+      "descricao": "Tabela com três conjuntos numéricos.",
+      "arquivo": "9E1.4_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q109",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se somarmos 2 pontos a cada nota de uma turma, a amplitude das notas vai:",
+    "alternativas": [
+      "aumentar em 2",
+      "permanecer igual",
+      "dobrar",
+      "diminuir em 2"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Tanto o maior quanto o menor sobem 2.",
+      "C": "Somar não multiplica a diferença.",
+      "D": "A distância entre extremos não muda."
+    },
+    "explicacao_acerto": "Correto! (Max + 2) − (Min + 2) = Max − Min.",
+    "explicacao_erro": "Deslocar todos os valores igualmente não altera a amplitude.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q110",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para uma loja saber qual tamanho de camiseta vende mais, a medida mais útil é a ___.",
+    "alternativas": [
+      "amplitude",
+      "média",
+      "mediana",
+      "moda"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Amplitude mede diferença entre extremos.",
+      "B": "Não faz sentido 'tamanho médio P/M'.",
+      "C": "Mediana só ordena."
+    },
+    "explicacao_acerto": "Correto! Moda indica o item mais escolhido/vendido.",
+    "explicacao_erro": "Em escolhas de categorias (como P, M, G), usamos a moda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q111",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Beto interpretou os salários da tabela. Em qual linha está o erro?",
+    "linhas": [
+      "Os valores são 2, 2, 2 e 14 (mil reais).",
+      "A média é 5 mil reais.",
+      "Logo, quase todos ganham perto de 5 mil."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Confere com a tabela.",
+      "2": "(2+2+2+14)÷4 = 5 mil."
+    },
+    "explicacao_acerto": "Correto! A maioria ganha 2 mil; o valor 14 puxou a média para cima.",
+    "explicacao_erro": "A média não representa bem quando há um valor muito distante dos demais.",
+    "imagem": {
+      "descricao": "Tabela com quatro salários: 2, 2, 2 e 14 (em mil reais).",
+      "arquivo": "9E1.4_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q112",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Mariana analisou a afirmação sobre o gráfico. Em qual linha errou?",
+    "linhas": [
+      "As notas são 4, 6 e 8.",
+      "A média das notas é 6.",
+      "Portanto, ninguém tirou menos que 6."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Confere com o gráfico.",
+      "2": "(4+6+8)÷3 = 6."
+    },
+    "explicacao_acerto": "Correto! Alguém tirou 4; a média permite valores abaixo e acima dela.",
+    "explicacao_erro": "A média é um equilíbrio, não um valor mínimo.",
+    "imagem": {
+      "descricao": "Gráfico de barras com notas: 4, 6 e 8.",
+      "arquivo": "9E1.4_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q113",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "As idades de 3 primos são 10, 12 e 14 anos. Calcule a média e a amplitude.",
+    "passos": [
+      "Qual é a média das idades?",
+      "Qual é a amplitude das idades?"
+    ],
+    "correta": [
+      "12",
+      "4"
+    ],
+    "conta": "14 - 10",
+    "explicacao_acerto": "Correto! Média = 36÷3 = 12 e amplitude = 14−10 = 4.",
+    "explicacao_erro": "Média = (10+12+14)/3 = 12; amplitude = 14−10 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q114",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se uma lista de 4 números tem média 5 e entra mais um número igual a 5, a nova média:",
+    "alternativas": [
+      "aumenta",
+      "fica igual a 5",
+      "diminui",
+      "dobra"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só sobe se entrar número > 5.",
+      "C": "Só cai se entrar número < 5.",
+      "D": "Entrar 5 mantém o equilíbrio."
+    },
+    "explicacao_acerto": "Correto! 20 + 5 = 25; 25 ÷ 5 = 5.",
+    "explicacao_erro": "Adicionar um valor igual à média não altera a média.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q115",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela de notas (4, 6, 8), se substituirmos o 4 por 10, o valor da média vai:",
+    "alternativas": [
+      "diminuir",
+      "ficar igual",
+      "virar 10",
+      "aumentar"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Trocamos por um valor maior.",
+      "B": "A soma sobe de 18 para 24.",
+      "C": "A nova média é 8, não 10."
+    },
+    "explicacao_acerto": "Correto! A média sobe de 6 para 8.",
+    "explicacao_erro": "Trocar o menor valor por um maior aumenta a média.",
+    "imagem": {
+      "descricao": "Fluxograma trocando 4 por 10 no conjunto.",
+      "arquivo": "9E1.4_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q116",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Julia analisou o gráfico e concluiu que a moda é 9. Onde está o erro?",
+    "linhas": [
+      "Nota 6 aparece 4 vezes.",
+      "Nota 9 aparece 2 vezes.",
+      "A moda é 9 porque é o maior valor."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Confere com o gráfico.",
+      "2": "Confere com o gráfico."
+    },
+    "explicacao_acerto": "Correto! Moda é o mais frequente (6), não o maior número (9).",
+    "explicacao_erro": "Moda depende da frequência, não do tamanho do número.",
+    "imagem": {
+      "descricao": "Gráfico de barras: nota 6 (4x), nota 9 (2x).",
+      "arquivo": "9E1.4_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q117",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Se dobrarmos todos os números da tabela (2, 4, 6), a amplitude:",
+    "alternativas": [
+      "fica igual",
+      "aumenta em 2",
+      "dobra (de 4 para 8)",
+      "quadruplica"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "4→8 e 12→4 muda a diferença.",
+      "B": "A amplitude vai de 4 para 8 (+4).",
+      "D": "Não eleva ao quadrado."
+    },
+    "explicacao_acerto": "Correto! 6−2 = 4 e 12−4 = 8 (dobra).",
+    "explicacao_erro": "Multiplicar todos os dados por 2 multiplica a amplitude por 2.",
+    "imagem": {
+      "descricao": "Tabela com valores 2, 4 e 6.",
+      "arquivo": "9E1.4_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q118",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada afirmação à medida correspondente.",
+    "correta": [
+      [
+        "Dizer que quase todos acertaram 7",
+        "Moda ou mediana"
+      ],
+      [
+        "Diferença entre maior e menor nota",
+        "Amplitude"
+      ],
+      [
+        "Dividir a soma de pontos pelos jogos",
+        "Média"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada expressão descreve uma medida estatística.",
+    "explicacao_erro": "Amplitude = diferença dos extremos; média = soma/n.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q119",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe as barras e ligue cada medida ao seu papel neste conjunto.",
+    "correta": [
+      [
+        "Amplitude (4)",
+        "Mede a variação"
+      ],
+      [
+        "Moda (8)",
+        "Valor mais repetido"
+      ],
+      [
+        "Média (6)",
+        "Ponto de equilíbrio"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada conceito resume um aspecto diferente.",
+    "explicacao_erro": "Amplitude mede dispersão; moda mede frequência; média equilibra.",
+    "imagem": {
+      "descricao": "Gráfico de barras com 4, 8 e 8.",
+      "arquivo": "9E1.4_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q120",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Se retirarmos o valor 20 da tabela (2, 4, 6, 20), a média dos três restantes:",
+    "alternativas": [
+      "fica igual",
+      "aumenta muito",
+      "dobra",
+      "cai de 8 para 4"
+    ],
+    "correta": "D",
+    "conta": "(2 + 4 + 6) / 3",
+    "explicacao_alternativas": {
+      "A": "Retirar um extremo muda bastante a média.",
+      "B": "O valor retirado era o maior.",
+      "C": "A média cai."
+    },
+    "explicacao_acerto": "Correto! Com 20: 32÷4 = 8; sem 20: 12÷3 = 4.",
+    "explicacao_erro": "A média sem o 20 cai para (2+4+6)÷3 = 4.",
+    "imagem": {
+      "descricao": "Quatro cartões com 2, 4, 6 e 20.",
+      "arquivo": "9E1.4_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q121",
+    "habilidade": "9E1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque os valores em ordem decrescente.",
+    "correta": [
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "explicacao_acerto": "Correto! 10 > 8 > 6 > 4.",
+    "explicacao_erro": "Ordene do maior para o menor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q122",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma semana, choveu 0, 2 e 10 mm. Qual é a maior chuva e qual é a amplitude?",
+    "passos": [
+      "Qual foi o maior volume de chuva (mm)?",
+      "Qual foi a amplitude (mm)?"
+    ],
+    "correta": [
+      "10",
+      "10"
+    ],
+    "conta": "10 - 0",
+    "explicacao_acerto": "Correto! Maior = 10 e amplitude = 10 − 0 = 10 mm.",
+    "explicacao_erro": "Subtraia o menor (0) do maior (10).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q123",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela (10, 10, 10, 10), se trocarmos um 10 por 18, qual medida aumentará mais?",
+    "alternativas": [
+      "moda",
+      "amplitude",
+      "mediana",
+      "nenhuma"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "A moda continua 10.",
+      "C": "A mediana continua 10.",
+      "D": "A amplitude salta de 0 para 8."
+    },
+    "explicacao_acerto": "Correto! A amplitude salta de 0 para 8, enquanto média sobe só 2.",
+    "explicacao_erro": "Amplitude sobe 8 (de 0 para 8); média sobe apenas 2 (de 10 para 12).",
+    "imagem": {
+      "descricao": "Tabela com quatro valores iguais a 10.",
+      "arquivo": "9E1.4_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q124",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Com base no gráfico (4, 5, 6), se adicionarmos 1 e 9, a mediana:",
+    "alternativas": [
+      "cai para 3",
+      "permanece igual a 5",
+      "sobe para 7",
+      "fica indefinida"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Os dois lados cresceram igualmente.",
+      "C": "O centro continua 5.",
+      "D": "A mediana é sempre definida."
+    },
+    "explicacao_acerto": "Correto! Ordenando (1, 4, 5, 6, 9), o centro continua sendo 5.",
+    "explicacao_erro": "Inserir um valor menor e outro maior mantém o 5 no meio.",
+    "imagem": {
+      "descricao": "Gráfico de barras com 4, 5 e 6.",
+      "arquivo": "9E1.4_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q125",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada característica à ideia que ela expressa.",
+    "correta": [
+      [
+        "Amplitude pequena",
+        "Dados parecidos"
+      ],
+      [
+        "Amplitude grande",
+        "Dados espalhados"
+      ],
+      [
+        "Moda",
+        "Mais frequente"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Amplitude pequena indica regularidade.",
+    "explicacao_erro": "Quanto maior a amplitude, mais distantes estão os extremos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q126",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lucas definiu mediana. Onde está o erro?",
+    "linhas": [
+      "Mediana é uma medida de tendência central.",
+      "Para achá-la, usamos o número do meio.",
+      "Não precisa ordenar os números antes."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! É obrigatório ordenar os dados antes de achar a mediana.",
+    "explicacao_erro": "Sempre coloque em ordem crescente ou decrescente primeiro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q127",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Pedro analisou a média 7 de uma turma. Em qual linha está o erro?",
+    "linhas": [
+      "A média de notas da turma foi 7,0.",
+      "A soma das notas dividida pelos alunos dá 7,0.",
+      "Então exatamente metade dos alunos tirou 7,0."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Definição correta."
+    },
+    "explicacao_acerto": "Correto! Pode até acontecer de nenhum aluno ter tirado exatamente 7,0.",
+    "explicacao_erro": "A média não garante que alguém tenha tirado exatamente aquele valor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q128",
+    "habilidade": "9E1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um grupo teve notas 3, 5, 7 e 9. Calcule a mediana e a amplitude.",
+    "passos": [
+      "Qual é a mediana das notas?",
+      "Qual é a amplitude das notas?"
+    ],
+    "correta": [
+      "6",
+      "6"
+    ],
+    "conta": "9 - 3",
+    "explicacao_acerto": "Correto! Mediana = (5+7)/2 = 6 e amplitude = 9−3 = 6.",
+    "explicacao_erro": "Média dos centrais: (5+7)/2 = 6; extremos: 9−3 = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q129",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A diferença entre o maior e o menor valor de um conjunto chama-se ___.",
+    "alternativas": [
+      "amplitude",
+      "moda",
+      "média",
+      "mediana"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Moda é o valor mais frequente.",
+      "C": "Média é soma dividida por n.",
+      "D": "Mediana é o valor central."
+    },
+    "explicacao_acerto": "Correto! Amplitude = Máximo − Mínimo.",
+    "explicacao_erro": "A medida de dispersão pedida é a amplitude.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q130",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Vitor afirmou sobre a moda. Em qual linha ele errou?",
+    "linhas": [
+      "No conjunto [2, 3, 5, 7] todos aparecem uma vez.",
+      "Não há valor que se repita mais.",
+      "Portanto, a moda é 7."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! Quando nenhum valor se repete, o conjunto é amodal (não tem moda).",
+    "explicacao_erro": "Moda não é o maior número; se não há repetição, não há moda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q131",
+    "habilidade": "9E1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ana comentou sobre um conjunto com amplitude 20. Em qual linha errou?",
+    "linhas": [
+      "A menor temperatura foi 10 °C.",
+      "A amplitude foi 20 °C.",
+      "Logo, a maior temperatura foi 25 °C."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! 10 + 20 = 30 °C, não 25 °C.",
+    "explicacao_erro": "Maior = menor + amplitude = 10 + 20 = 30 °C.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q132",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma lista ordenada de 5 valores, a mediana ocupa a ___ posição.",
+    "alternativas": [
+      "1ª",
+      "2ª",
+      "4ª",
+      "3ª"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "É o menor valor.",
+      "B": "Fica abaixo do centro.",
+      "C": "Fica acima do centro."
+    },
+    "explicacao_acerto": "Correto! A 3ª posição deixa 2 valores antes e 2 depois.",
+    "explicacao_erro": "Em 5 valores, o central é o 3º.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q133",
+    "habilidade": "9E1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A medida que divide um conjunto ordenado em duas metades com a mesma quantidade de dados é a ___.",
+    "alternativas": [
+      "média",
+      "moda",
+      "mediana",
+      "amplitude"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Média equilibra somas.",
+      "B": "Moda olha frequência.",
+      "D": "Amplitude mede extremos."
+    },
+    "explicacao_acerto": "Correto! A mediana separa os 50% menores dos 50% maiores.",
+    "explicacao_erro": "A mediana ocupa a posição central da lista ordenada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q134",
+    "habilidade": "9E1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma empresa aumentou apenas o salário do diretor (que já era o maior). O que acontece com a média e a mediana dos funcionários?",
+    "alternativas": [
+      "a média sobe e a mediana não muda",
+      "ambas caem",
+      "ambas dobram",
+      "a mediana sobe e a média não muda"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Um aumento não reduz a média.",
+      "C": "Só um salário mudou.",
+      "D": "A mediana não se altera pelo maior valor."
+    },
+    "explicacao_acerto": "Correto! Valores extremos puxam a média, mas preservam a mediana.",
+    "explicacao_erro": "A média sobe porque a soma aumentou; o valor central (mediana) continua igual.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.4_q135",
+    "habilidade": "9E1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conjunto à sua amplitude.",
+    "correta": [
+      [
+        "[1, 3, 5]",
+        "4"
+      ],
+      [
+        "[10, 12, 16]",
+        "6"
+      ],
+      [
+        "[2, 2, 10]",
+        "8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5−1 = 4, 16−10 = 6 e 10−2 = 8.",
+    "explicacao_erro": "Subtraia o menor valor do maior em cada conjunto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

@@ -1,0 +1,1358 @@
+[
+  {
+    "id": "9A1.2_q093",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um táxi cobra taxa fixa de R$ 6 mais R$ 3 por km (tabela). Para uma corrida que custou R$ 27, monte a equação e calcule a distância x.",
+    "passos": [
+      "Qual é o valor de 3x (custo só da distância)?",
+      "Quantos km foram percorridos?"
+    ],
+    "correta": [
+      "21",
+      "7"
+    ],
+    "conta": "(27 - 6) / 3",
+    "explicacao_acerto": "Correto! 3x + 6 = 27 → 3x = 21 → x = 7 km.",
+    "explicacao_erro": "Subtraia a taxa fixa (6) de 27 e divida por 3.",
+    "imagem": {
+      "descricao": "Tabela com taxa fixa R$ 6, R$ 3/km e total R$ 27.",
+      "arquivo": "9A1.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q094",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um cinema vendeu x ingressos inteiros (R$ 20) e y meias (R$ 10), totalizando 50 ingressos e R$ 700. Em qual linha do modelo há erro?",
+    "linhas": [
+      "x + y = 50",
+      "20x + 10y = 50",
+      "Sistema com duas incógnitas"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, a arrecadação é R$ 700, então deveria ser 20x + 10y = 700.",
+    "explicacao_erro": "A equação de dinheiro deve ser igualada ao valor total arrecadado (700).",
+    "imagem": {
+      "descricao": "Tabela com ingressos inteiros (20), meia (10), total 50 e R$ 700.",
+      "arquivo": "9A1.2_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q095",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada frase sobre um número x à sua tradução algébrica.",
+    "correta": [
+      [
+        "No máximo 10",
+        "x ≤ 10"
+      ],
+      [
+        "Pelo menos 10",
+        "x ≥ 10"
+      ],
+      [
+        "Mais que 10",
+        "x > 10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! No máximo (≤), pelo menos (≥), mais que (>).",
+    "explicacao_erro": "Atenção aos sinais de desigualdade em cada expressão.",
+    "imagem": {
+      "descricao": "Cartões com os símbolos ≤, ≥ e >.",
+      "arquivo": "9A1.2_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q096",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas para modelar um problema com uma equação.",
+    "correta": [
+      "Definir a incógnita x",
+      "Traduzir o enunciado em expressão",
+      "Igualar ao valor total dado"
+    ],
+    "explicacao_acerto": "Correto! Primeiro escolhemos x, traduzimos as relações e montamos a igualdade.",
+    "explicacao_erro": "Comece sempre definindo o que a incógnita representa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q097",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene as expressões pelo valor de x necessário para atingir 20 (da menor para a maior).",
+    "correta": [
+      "4x = 20",
+      "2x + 6 = 20",
+      "x + 8 = 20"
+    ],
+    "explicacao_acerto": "Correto! 5 < 7 < 12.",
+    "explicacao_erro": "Resolva cada equação para comparar os valores de x.",
+    "imagem": {
+      "descricao": "Cartões com 4x = 20, 2x + 6 = 20 e x + 8 = 20.",
+      "arquivo": "9A1.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q098",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um estacionamento cobra R$ 5 fixo e R$ 4 por hora (h). O cliente pagou no máximo R$ 25. Em qual linha está o erro?",
+    "linhas": [
+      "Custo = 5 + 4h",
+      "Limite: no máximo R$ 25",
+      "Modelo: 5 + 4h > 25"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 'No máximo 25' significa ≤ 25, não > 25.",
+    "explicacao_erro": "No máximo indica que o custo é menor ou igual a 25 (5 + 4h ≤ 25).",
+    "imagem": {
+      "descricao": "Tabela com taxa fixa R$ 5, R$ 4/h e máximo R$ 25.",
+      "arquivo": "9A1.2_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q099",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada problema ao sistema de equações que o modela.",
+    "correta": [
+      [
+        "Soma 12 e diferença 4",
+        "x+y=12 e x−y=4"
+      ],
+      [
+        "Soma 12 e dobro de x é y",
+        "x+y=12 e y=2x"
+      ],
+      [
+        "Diferença 4 e triplo de x é y",
+        "x−y=4 e y=3x"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada par de frases corresponde às duas equações do sistema.",
+    "explicacao_erro": "Leia cada condição separadamente para montar as duas equações.",
+    "imagem": {
+      "descricao": "Cartões com as incógnitas x e y e relações.",
+      "arquivo": "9A1.2_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q100",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada enunciado à equação correta para o número x.",
+    "correta": [
+      [
+        "O dobro mais 5 vale 15",
+        "2x + 5 = 15"
+      ],
+      [
+        "O dobro da soma com 5 vale 15",
+        "2(x + 5) = 15"
+      ],
+      [
+        "A metade menos 5 vale 15",
+        "x/2 − 5 = 15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Os parênteses em 2(x + 5) representam 'o dobro da soma'.",
+    "explicacao_erro": "Preste atenção na ordem das operações descritas no texto.",
+    "imagem": {
+      "descricao": "Tabela com expressões verbais envolvendo x.",
+      "arquivo": "9A1.2_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q101",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma loja vende camisetas a R$ 30 (c) e bonés a R$ 15 (b). Ligue cada condição à expressão certa.",
+    "correta": [
+      [
+        "Total de peças é 20",
+        "c + b = 20"
+      ],
+      [
+        "Gasto total é R$ 450",
+        "30c + 15b = 450"
+      ],
+      [
+        "Gasto menor que R$ 200",
+        "30c + 15b < 200"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Quantidade soma peças; valor multiplica pelos preços.",
+    "explicacao_erro": "Separe equação de quantidade da equação ou inequação de valor.",
+    "imagem": {
+      "descricao": "Tabela com camiseta (R$ 30) e boné (R$ 15).",
+      "arquivo": "9A1.2_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q102",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um retângulo tem lados x e x + 3 e perímetro 26 cm (tabela). Calcule x.",
+    "passos": [
+      "Na equação 4x + 6 = 26, quanto vale 4x?",
+      "Qual é o valor de x?"
+    ],
+    "correta": [
+      "20",
+      "5"
+    ],
+    "conta": "(26 - 6) / 4",
+    "explicacao_acerto": "Correto! 4x = 20 → x = 5 cm.",
+    "explicacao_erro": "Perímetro: x + x + (x+3) + (x+3) = 4x + 6 = 26 → x = 5.",
+    "imagem": {
+      "descricao": "Tabela com largura x, comprimento x+3 e perímetro 26 cm.",
+      "arquivo": "9A1.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q103",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "João tem x reais e Maria tem o dobro menos R$ 10. Juntos têm R$ 80. A equação que modela o problema é ___.",
+    "alternativas": [
+      "x + 2x − 10 = 80",
+      "2x + 10 = 80",
+      "x − 10 = 80",
+      "2x − 10 = 80"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Esqueceu o x de João e trocou o sinal.",
+      "C": "Falta o dobro de Maria.",
+      "D": "Falta somar o dinheiro de João."
+    },
+    "explicacao_acerto": "Correto! João (x) + Maria (2x − 10) = 80.",
+    "explicacao_erro": "Some as duas quantias: x + (2x − 10) = 80.",
+    "imagem": {
+      "descricao": "Tabela com João (x), Maria (2x − 10) e Total (80).",
+      "arquivo": "9A1.2_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q104",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno precisa de média pelo menos 7 em duas provas (notas 6 e x). A inequação correta é:",
+    "alternativas": [
+      "(6 + x)/2 > 7",
+      "(6 + x)/2 ≥ 7",
+      "(6 + x)/2 ≤ 7",
+      "6 + x ≥ 7"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Pelo menos inclui o 7 (≥).",
+      "C": "≤ seria no máximo 7.",
+      "D": "Esqueceu de dividir por 2 na média."
+    },
+    "explicacao_acerto": "Correto! Média = (6 + x)/2 e 'pelo menos 7' é ≥ 7.",
+    "explicacao_erro": "Pelo menos inclui a igualdade: (6 + x)/2 ≥ 7.",
+    "imagem": {
+      "descricao": "Tabela com Prova 1 (6), Prova 2 (x) e Média mínima (7).",
+      "arquivo": "9A1.2_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q105",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O plano A custa R$ 30 fixo mais R$ 2 por GB (x). Se a fatura foi R$ 46 (tabela), quantos GB foram usados?",
+    "passos": [
+      "Quanto custaram os GB extras (2x)?",
+      "Quantos GB foram usados (x)?"
+    ],
+    "correta": [
+      "16",
+      "8"
+    ],
+    "conta": "(46 - 30) / 2",
+    "explicacao_acerto": "Correto! 30 + 2x = 46 → 2x = 16 → x = 8 GB.",
+    "explicacao_erro": "Subtraia 30 de 46 (16) e divida por 2 (8).",
+    "imagem": {
+      "descricao": "Tabela com assinatura R$ 30, R$ 2/GB e total R$ 46.",
+      "arquivo": "9A1.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q106",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em um estacionamento há carros (c, 4 rodas) e motos (m, 2 rodas), num total de 15 veículos e 44 rodas. O sistema correto é:",
+    "alternativas": [
+      "c + m = 44 e 4c + 2m = 15",
+      "c + m = 15 e 4c + 2m = 44",
+      "c + m = 15 e 2c + 4m = 44",
+      "c − m = 15 e 4c + 2m = 44"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Trocou os totais 15 e 44.",
+      "C": "Inverteu as rodas de carros e motos.",
+      "D": "Total de veículos é soma, não diferença."
+    },
+    "explicacao_acerto": "Correto! c + m = 15 veículos e 4c + 2m = 44 rodas.",
+    "explicacao_erro": "Carros têm 4 rodas (4c) e motos têm 2 rodas (2m).",
+    "imagem": {
+      "descricao": "Tabela com carros (4 rodas), motos (2 rodas) e totais.",
+      "arquivo": "9A1.2_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q107",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A soma de dois números consecutivos x e x + 1 é 25 (cartões). Resolva 2x + 1 = 25.",
+    "passos": [
+      "Quanto vale 2x?",
+      "Qual é o menor número (x)?"
+    ],
+    "correta": [
+      "24",
+      "12"
+    ],
+    "conta": "(25 - 1) / 2",
+    "explicacao_acerto": "Correto! 2x = 24 → x = 12 (os números são 12 e 13).",
+    "explicacao_erro": "Subtraia 1 de 25 (24) e divida por 2 (12).",
+    "imagem": {
+      "descricao": "Cartões com x, x + 1 e soma 25.",
+      "arquivo": "9A1.2_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q108",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as inequações da situação mais restritiva (menor limite para x) para a mais ampla.",
+    "correta": [
+      "x ≤ 5",
+      "x ≤ 10",
+      "x ≤ 20"
+    ],
+    "explicacao_acerto": "Correto! Limite 5 é mais restritivo que 10, que é mais restritivo que 20.",
+    "explicacao_erro": "Compare os limites superiores: 5 < 10 < 20.",
+    "imagem": {
+      "descricao": "Cartões com x ≤ 20, x ≤ 5 e x ≤ 10.",
+      "arquivo": "9A1.2_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q109",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um livro custa x reais e um caderno custa R$ 15. Juntos saem por R$ 55. Calcule x.",
+    "passos": [
+      "Que valor subtraímos dos dois lados da equação?",
+      "Qual é o preço do livro?"
+    ],
+    "correta": [
+      "15",
+      "40"
+    ],
+    "conta": "55 - 15",
+    "explicacao_acerto": "Correto! x + 15 = 55 → x = 55 − 15 = R$ 40.",
+    "explicacao_erro": "Subtraia R$ 15 de R$ 55: R$ 40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q110",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O elevador suporta até 480 kg. Já há 300 kg lá dentro e entrarão x caixas de 30 kg (tabela). A inequação é ___.",
+    "alternativas": [
+      "300 + 30x < 480",
+      "300 + 30x ≤ 480",
+      "300 + 30x ≥ 480",
+      "300x + 30 ≤ 480"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "'Até 480' permite ser igual a 480 (≤).",
+      "C": "≥ significaria acima da capacidade.",
+      "D": "Inverteu 300 e 30."
+    },
+    "explicacao_acerto": "Correto! 300 + 30x ≤ 480.",
+    "explicacao_erro": "Use ≤ para 'até 480 kg' e multiplique 30 pela quantidade x de caixas.",
+    "imagem": {
+      "descricao": "Tabela com carga atual 300 kg, caixas 30 kg e limite 480 kg.",
+      "arquivo": "9A1.2_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q111",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de x que satisfazem x ≥ 10 em ordem crescente.",
+    "correta": [
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "explicacao_acerto": "Correto! Todos são ≥ 10 e estão em ordem crescente.",
+    "explicacao_erro": "Ordene do menor para o maior: 10, 12, 15, 20.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q112",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para uma senha ter mais de 6 caracteres (x), a inequação correta é:",
+    "alternativas": [
+      "x > 6",
+      "x ≥ 6",
+      "x < 6",
+      "x = 6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "≥ inclui 6.",
+      "C": "< significa menos que 6.",
+      "D": "= significa exatamente 6."
+    },
+    "explicacao_acerto": "Correto! 'Mais de 6' exclui o 6: x > 6.",
+    "explicacao_erro": "Mais de 6 é estritamente maior: x > 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q113",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Identifique o erro na modelagem de 'o triplo de um número menos 4 é 11'.",
+    "linhas": [
+      "Número = x",
+      "Triplo menos 4 = 3(x − 4)",
+      "Equação: 3(x − 4) = 11"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, sem parênteses: 'o triplo de um número menos 4' é 3x − 4.",
+    "explicacao_erro": "3(x − 4) seria 'o triplo da diferença'; o correto é 3x − 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q114",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada expressão em português à sua forma algébrica.",
+    "correta": [
+      [
+        "Dobro de x",
+        "2x"
+      ],
+      [
+        "Triplo de x",
+        "3x"
+      ],
+      [
+        "Sucessor de x",
+        "x + 1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dobro=2x, triplo=3x, sucessor=x+1.",
+    "explicacao_erro": "Use multiplicação para dobro/triplo e +1 para sucessor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q115",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada termo à palavra que representa uma desigualdade.",
+    "correta": [
+      [
+        "x < 5",
+        "Menor que 5"
+      ],
+      [
+        "x ≤ 5",
+        "No máximo 5"
+      ],
+      [
+        "x > 5",
+        "Maior que 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! < menor que, ≤ no máximo, > maior que.",
+    "explicacao_erro": "O traço embaixo do símbolo indica 'ou igual'.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q116",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ana tem a anos e Pedro tem b anos. Sabendo que Ana é 3 anos mais velha que Pedro, escrevemos:",
+    "alternativas": [
+      "a + b = 3",
+      "a = b + 3",
+      "b = a + 3",
+      "a = 3b"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "3 é a diferença, não a soma.",
+      "C": "Isso diria que Pedro é mais velho.",
+      "D": "Isso seria o triplo da idade."
+    },
+    "explicacao_acerto": "Correto! A idade de Ana é a de Pedro mais 3: a = b + 3.",
+    "explicacao_erro": "Somamos 3 à idade menor (Pedro) para igualar à maior (Ana).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q117",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se a soma de dois números x e y é 30, a equação que representa isso é:",
+    "alternativas": [
+      "x − y = 30",
+      "xy = 30",
+      "x + y = 30",
+      "x/y = 30"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Isso é diferença.",
+      "B": "Isso é produto.",
+      "D": "Isso é quociente."
+    },
+    "explicacao_acerto": "Correto! Soma corresponde ao sinal de +: x + y = 30.",
+    "explicacao_erro": "Soma de x e y é escrita como x + y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q118",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um estacionamento cobra R$ 8 na entrada e R$ 5 por hora (x). Um cliente tem R$ 33 e quer saber quantas horas pode ficar. Onde está o erro?",
+    "linhas": [
+      "Custo: 8 + 5x",
+      "Restrição: 8 + 5x ≤ 33",
+      "Logo x ≤ 8 horas"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 5x ≤ 25 → x ≤ 5 horas (não 8).",
+    "explicacao_erro": "Subtraia 8 de 33 (25) e divida por 5: x ≤ 5 horas.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro final x ≤ 8.",
+      "arquivo": "9A1.2_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q119",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Duas notas (x e y) somam 14 e a diferença entre a maior (x) e a menor (y) é 2. Em qual linha está o erro?",
+    "linhas": [
+      "x + y = 14",
+      "x + y = 2",
+      "Sistema de 1º grau"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, a diferença é x − y = 2, não x + y = 2.",
+    "explicacao_erro": "Diferença usa sinal de menos: x − y = 2.",
+    "imagem": {
+      "descricao": "Tabela com Soma = 14 e Diferença = 2.",
+      "arquivo": "9A1.2_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q120",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo de base b e altura h tem perímetro 40 cm e base igual ao triplo da altura. O sistema que modela isso é ___.",
+    "alternativas": [
+      "2b + 2h = 40 e b = 3h",
+      "b + h = 40 e b = 3h",
+      "b·h = 40 e b = 3h",
+      "2b + 2h = 40 e h = 3b"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Perímetro é 2b + 2h, não b + h.",
+      "C": "b·h é a área.",
+      "D": "Inverteu: a base é 3 vezes a altura."
+    },
+    "explicacao_acerto": "Correto! 2b + 2h = 40 e b = 3h.",
+    "explicacao_erro": "Perímetro soma os 4 lados (2b + 2h) e 'base = triplo da altura' é b = 3h.",
+    "imagem": {
+      "descricao": "Tabela com base b, altura h, perímetro 40 e b = 3h.",
+      "arquivo": "9A1.2_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q121",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma caixa já tem 12 livros e recebe 4 livros por dia (d). Em quantos dias terá 36 livros (tabela)?",
+    "passos": [
+      "Na equação 12 + 4d = 36, quanto vale 4d?",
+      "Quantos dias (d)?"
+    ],
+    "correta": [
+      "24",
+      "6"
+    ],
+    "conta": "(36 - 12) / 4",
+    "explicacao_acerto": "Correto! 4d = 24 → d = 6 dias.",
+    "explicacao_erro": "Subtraia 12 de 36 (24) e divida por 4 (6).",
+    "imagem": {
+      "descricao": "Tabela com inicial 12, taxa 4/dia e meta 36.",
+      "arquivo": "9A1.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q122",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um vendedor ganha R$ 1 200 fixo mais R$ 50 por venda (v). Para ganhar MAIS de R$ 2 000, o modelo é:",
+    "alternativas": [
+      "1200 + 50v > 2000",
+      "1200 + 50v ≥ 2000",
+      "1200 + 50v < 2000",
+      "1200v + 50 > 2000"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "'Mais de' é estritamente maior (>).",
+      "C": "< seria menos de 2 000.",
+      "D": "Inverteu fixo e variável."
+    },
+    "explicacao_acerto": "Correto! 1200 + 50v > 2000.",
+    "explicacao_erro": "Use > para 'mais de R$ 2 000'.",
+    "imagem": {
+      "descricao": "Tabela com fixo R$ 1 200, comissão R$ 50/venda e meta > R$ 2 000.",
+      "arquivo": "9A1.2_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q123",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas para montar um sistema de equações a partir de um problema.",
+    "correta": [
+      "Identificar as duas quantidades desconhecidas (x e y)",
+      "Escrever a 1ª equação (ex.: total de itens)",
+      "Escrever a 2ª equação (ex.: valor total)"
+    ],
+    "explicacao_acerto": "Correto! Primeiro as variáveis, depois cada equação separadamente.",
+    "explicacao_erro": "Comece sempre nomeando as duas incógnitas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q124",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A soma de 3 números consecutivos (x, x+1, x+2) é 30. Onde está o erro na modelagem?",
+    "linhas": [
+      "Números: x, x+1, x+2",
+      "Equação: 3x + 2 = 30",
+      "Termos somados: x + x + x + 1 + 2"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 1 + 2 = 3, então a equação é 3x + 3 = 30.",
+    "explicacao_erro": "Somando as constantes: 1 + 2 = 3, dando 3x + 3 = 30.",
+    "imagem": {
+      "descricao": "Cartões com x, x+1 e x+2.",
+      "arquivo": "9A1.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q125",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A idade de Lucas (x) daqui a 5 anos será 19. A equação correta é ___.",
+    "alternativas": [
+      "x − 5 = 19",
+      "5x = 19",
+      "x/5 = 19",
+      "x + 5 = 19"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "−5 seria há 5 anos.",
+      "B": "5x seria 5 vezes a idade.",
+      "C": "x/5 seria a quinta parte."
+    },
+    "explicacao_acerto": "Correto! Daqui a 5 anos somamos 5: x + 5 = 19.",
+    "explicacao_erro": "Futuro (+5 anos): x + 5 = 19.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q126",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ingresso infantil (x) custa metade do adulto (R$ 40). A equação que representa isso é:",
+    "alternativas": [
+      "2x = 80",
+      "x + 2 = 40",
+      "2x = 40",
+      "x − 2 = 40"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Isso daria x = 40.",
+      "B": "Isso seria R$ 2 a menos.",
+      "D": "Isso seria R$ 2 a mais."
+    },
+    "explicacao_acerto": "Correto! Se x é metade de 40, então 2x = 40 (x = 20).",
+    "explicacao_erro": "Metade de 40 significa que o dobro de x é 40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q127",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O preço de 4 canetas iguais (c) é R$ 12. A equação correta é ___.",
+    "alternativas": [
+      "c + 4 = 12",
+      "c − 4 = 12",
+      "c/4 = 12",
+      "4c = 12"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Seria soma.",
+      "B": "Seria diferença.",
+      "C": "Seria divisão."
+    },
+    "explicacao_acerto": "Correto! 4 canetas custam 4·c = 12.",
+    "explicacao_erro": "Multiplique a quantidade pelo preço unitário: 4c = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q128",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um pacote tem 2 canetas e 1 caderno por R$ 20. Se o caderno custa R$ 12, modele 2x + 12 = 20 e ache x.",
+    "passos": [
+      "Quanto custam as 2 canetas juntas (2x)?",
+      "Quanto custa 1 caneta (x)?"
+    ],
+    "correta": [
+      "8",
+      "4"
+    ],
+    "conta": "(20 - 12) / 2",
+    "explicacao_acerto": "Correto! 2x = 8 → x = R$ 4.",
+    "explicacao_erro": "Subtraia 12 de 20 (8) e divida por 2 (4).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q129",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um reservatório tem 500 L e perde 20 L por minuto (t). Em que momento restarão menos de 100 L?",
+    "alternativas": [
+      "500 + 20t < 100",
+      "500 − 20t > 100",
+      "500 − 20t = 100",
+      "500 − 20t < 100"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Perder água usa sinal de menos.",
+      "B": "> seria mais de 100 L.",
+      "C": "= seria exatamente 100 L."
+    },
+    "explicacao_acerto": "Correto! 500 − 20t < 100.",
+    "explicacao_erro": "Subtrair 20t por minuto e 'menos de 100' usa <.",
+    "imagem": {
+      "descricao": "Tabela com volume inicial 500 L, perda 20 L/min e alvo < 100 L.",
+      "arquivo": "9A1.2_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q130",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno modelou 'Paulo tem pelo menos 18 anos' como x > 18. Em qual linha está a correção?",
+    "linhas": [
+      "Frase: pelo menos 18",
+      "Modelo usado: x > 18",
+      "A frase inclui exatamente 18 anos"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 'pelo menos 18' deve ser escrito como x ≥ 18.",
+    "explicacao_erro": "Pelo menos inclui o 18: use ≥.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q131",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A metade de um número x é igual a 9. A equação correta é ___.",
+    "alternativas": [
+      "x/2 = 9",
+      "2x = 9",
+      "x + 2 = 9",
+      "x − 2 = 9"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2x é o dobro.",
+      "C": "x+2 é soma.",
+      "D": "x−2 é diferença."
+    },
+    "explicacao_acerto": "Correto! Metade de x é x/2 = 9.",
+    "explicacao_erro": "Divida x por 2: x/2 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q132",
+    "habilidade": "9A1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um número x subtraído de 20 dá 7 (20 − x = 7). Calcule x.",
+    "passos": [
+      "Na equação 20 − x = 7, quanto deve sobrar depois de tirar x de 20?",
+      "Qual é o valor de x?"
+    ],
+    "correta": [
+      "7",
+      "13"
+    ],
+    "conta": "20 - 7",
+    "explicacao_acerto": "Correto! x = 20 − 7 = 13.",
+    "explicacao_erro": "Subtraia 7 de 20 para encontrar x = 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q133",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os sinais de desigualdade da esquerda para a direita: menor, menor ou igual, maior ou igual, maior.",
+    "correta": [
+      "<",
+      "≤",
+      "≥",
+      ">"
+    ],
+    "explicacao_acerto": "Correto! <, ≤, ≥, >.",
+    "explicacao_erro": "Siga a ordem: menor (<), menor ou igual (≤), maior ou igual (≥), maior (>).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q134",
+    "habilidade": "9A1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se 3 cadernos (x) mais R$ 5 dão R$ 35, a equação é:",
+    "alternativas": [
+      "3x − 5 = 35",
+      "3x + 5 = 35",
+      "x + 5 = 35",
+      "5x + 3 = 35"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "É soma, não subtração.",
+      "C": "Falta multiplicar por 3.",
+      "D": "Inverteu 3 e 5."
+    },
+    "explicacao_acerto": "Correto! 3x + 5 = 35.",
+    "explicacao_erro": "Multiplique 3 pelo preço x e some 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q135",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os gastos de acordo com o valor da conta (x = 5), do menor para o maior.",
+    "correta": [
+      "2x",
+      "2x + 4",
+      "3x + 2"
+    ],
+    "explicacao_acerto": "Correto! 10 < 14 < 17.",
+    "explicacao_erro": "Substitua x = 5 em cada expressão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q136",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de problema à ferramenta algébrica mais adequada.",
+    "correta": [
+      [
+        "Um único valor exato",
+        "Equação de 1º grau"
+      ],
+      [
+        "Um limite máximo ou mínimo",
+        "Inequação de 1º grau"
+      ],
+      [
+        "Duas incógnitas e duas condições",
+        "Sistema de 1º grau"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Igualdade → equação; desigualdade → inequação; duas condições → sistema.",
+    "explicacao_erro": "Observe se o problema pede igualdade, limite ou duas variáveis.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q137",
+    "habilidade": "9A1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada saldo bancário após um gasto g ao modelo correto (saldo inicial R$ 100).",
+    "correta": [
+      [
+        "Sobraram R$ 40",
+        "100 − g = 40"
+      ],
+      [
+        "Sobraram mais de R$ 40",
+        "100 − g > 40"
+      ],
+      [
+        "Sobraram até R$ 40",
+        "100 − g ≤ 40"
+      ]
+    ],
+    "explicacao_acerto": "Correto! = exato, > mais de, ≤ até.",
+    "explicacao_erro": "Atenção às palavras-chave de comparação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q138",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O perímetro de um quadrado de lado L é 32 cm. A equação é ___.",
+    "alternativas": [
+      "L + 4 = 32",
+      "L² = 32",
+      "2L = 32",
+      "4L = 32"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Perímetro multiplica por 4.",
+      "B": "L² é a área.",
+      "C": "2L são só 2 lados."
+    },
+    "explicacao_acerto": "Correto! O quadrado tem 4 lados iguais: 4L = 32.",
+    "explicacao_erro": "Some os 4 lados: L+L+L+L = 4L = 32.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q139",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Maria tinha x reais, gastou R$ 12 e ficou com R$ 28. A equação é ___.",
+    "alternativas": [
+      "x + 12 = 28",
+      "12 − x = 28",
+      "x − 12 = 28",
+      "12x = 28"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Gastar é subtrair.",
+      "B": "Inverteu a subtração.",
+      "D": "Não é multiplicação."
+    },
+    "explicacao_acerto": "Correto! x − 12 = 28 (logo x = 40).",
+    "explicacao_erro": "Gasto subtrai do valor inicial: x − 12 = 28.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q140",
+    "habilidade": "9A1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene do menor para o maior os números que verificam x < 10.",
+    "correta": [
+      "2",
+      "4",
+      "7",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! Todos são menores que 10 em ordem crescente.",
+    "explicacao_erro": "Ordene os valores em ordem crescente: 2, 4, 7, 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q141",
+    "habilidade": "9A1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois amigos dividem igualmente uma conta de x reais e cada um paga R$ 45. A equação é ___.",
+    "alternativas": [
+      "2x = 45",
+      "x − 2 = 45",
+      "x/2 = 45",
+      "x + 2 = 45"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "2x multiplicaria em vez de dividir.",
+      "B": "Subtração não divide.",
+      "D": "Soma não divide."
+    },
+    "explicacao_acerto": "Correto! x/2 = 45 (logo x = 90).",
+    "explicacao_erro": "Dividir por 2 escreve-se x/2 = 45.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.2_q142",
+    "habilidade": "9A1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Avalie a tradução de 'a diferença entre x e y é 8'. Qual linha tem erro?",
+    "linhas": [
+      "Incógnitas: x e y",
+      "Equação: x + y = 8",
+      "Operação de diferença é subtração"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deveria ser x − y = 8.",
+    "explicacao_erro": "Diferença é representada pelo sinal de menos (−).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

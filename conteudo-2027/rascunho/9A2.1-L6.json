@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "9A2.1_q112",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de cadernos (proporcionalidade direta). Por 5 cadernos pagaremos R$ ___.",
+    "alternativas": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "30 é o preço para menos de 4 cadernos.",
+      "B": "35 não é múltiplo de 8.",
+      "D": "45 seria se cada um custasse R$ 9."
+    },
+    "explicacao_acerto": "Correto! Cada caderno custa R$ 8, logo 5 · 8 = R$ 40.",
+    "explicacao_erro": "Ache o valor unitário (16 ÷ 2 = 8) e multiplique por 5.",
+    "imagem": {
+      "descricao": "Tabela com quantidade 1, 2, 3 e preço 8, 16, 24.",
+      "arquivo": "9A2.1_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q113",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, dobrando o número de pedreiros (mantendo o ritmo), o tempo para erguer o muro:",
+    "alternativas": [
+      "dobra também",
+      "cai pela metade",
+      "não muda",
+      "triplica"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Mais trabalhadores terminam mais rápido.",
+      "C": "Mais pessoas reduzem o tempo.",
+      "D": "Não aumenta."
+    },
+    "explicacao_acerto": "Correto! Trabalhadores e tempo são grandezas inversamente proporcionais.",
+    "explicacao_erro": "Dobrar os pedreiros divide o tempo por 2 (de 12 para 6 dias).",
+    "imagem": {
+      "descricao": "Tabela com 2 pedreiros (12 dias) e 4 pedreiros (? dias).",
+      "arquivo": "9A2.1_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q114",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um mapa de escala 1 : 100 000 (fluxo), uma distância de 2 cm no papel representa ___ km na realidade.",
+    "alternativas": [
+      "0,2",
+      "20",
+      "2",
+      "200"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "100 000 cm = 1 km.",
+      "B": "2 · 1 km = 2 km.",
+      "D": "200 km seria escala 1 : 10 000 000."
+    },
+    "explicacao_acerto": "Correto! 2 · 100 000 cm = 200 000 cm = 2 km.",
+    "explicacao_erro": "Divida centímetros por 100 000 para converter em km.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q115",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um carro mantém velocidade constante (tabela). Calcule a distância percorrida em 4 horas.",
+    "passos": [
+      "Qual é a velocidade em km/h (150 ÷ 2)?",
+      "Quantos km ele percorre em 4 horas?"
+    ],
+    "correta": [
+      "75",
+      "300"
+    ],
+    "conta": "(150 / 2) * 4",
+    "explicacao_acerto": "Correto! 75 km/h × 4 h = 300 km.",
+    "explicacao_erro": "Em 2 h faz 150 km; em 4 h (o dobro) faz 300 km.",
+    "imagem": {
+      "descricao": "Tabela com tempo 2 h (150 km) e 4 h (? km).",
+      "arquivo": "9A2.1_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q116",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as escalas cartográficas da que mostra MAIS detalhes para a que mostra MENOS detalhes.",
+    "correta": [
+      "1 : 100",
+      "1 : 1 000",
+      "1 : 100 000"
+    ],
+    "explicacao_acerto": "Correto! Quanto menor o denominador da escala, maior o detalhe.",
+    "explicacao_erro": "Escala 1:100 amplia muito mais detalhes que 1:100 000.",
+    "imagem": {
+      "descricao": "Cartões com as escalas 1:100 000, 1:100 e 1:1 000.",
+      "arquivo": "9A2.1_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q117",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Três torneiras iguais enchem um tanque em 6 h. Um aluno calculou o tempo para 6 torneiras. Onde está o erro?",
+    "linhas": [
+      "3 torneiras → 6 horas",
+      "Dobrou o número de torneiras",
+      "Logo dobra o tempo: 12 horas"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, mais torneiras enchem mais rápido: cai pela metade (3 horas).",
+    "explicacao_erro": "São inversamente proporcionais: 6 ÷ 2 = 3 horas.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro de proporcionalidade inversa.",
+      "arquivo": "9A2.1_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q118",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual linha contém erro ao verificar se 2/3 e 6/9 formam uma proporção?",
+    "linhas": [
+      "2 · 9 = 18",
+      "3 · 6 = 18",
+      "Logo não são proporcionais"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, como os produtos cruzados são iguais (18 = 18), elas são proporcionais.",
+    "explicacao_erro": "Produtos cruzados iguais confirmam que a proporção é verdadeira.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q119",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se 3 kg de maçã custam R$ 18, quanto custarão 5 kg?",
+    "passos": [
+      "Quanto custa 1 kg?",
+      "Quanto custam 5 kg?"
+    ],
+    "correta": [
+      "6",
+      "30"
+    ],
+    "conta": "(18 / 3) * 5",
+    "explicacao_acerto": "Correto! 18 ÷ 3 = R$ 6/kg; 5 · 6 = R$ 30.",
+    "explicacao_erro": "Divida 18 por 3 (6) e multiplique por 5 (30).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q120",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Dividindo R$ 120 em partes diretamente proporcionais a 2 e 3 (tabela), a MAIOR parte vale R$ ___.",
+    "alternativas": [
+      "48",
+      "72",
+      "60",
+      "80"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "48 é a menor parte (2 partes).",
+      "C": "60 seria divisão igual.",
+      "D": "80 seria proporção 1:2."
+    },
+    "explicacao_acerto": "Correto! Total de partes = 2 + 3 = 5. Cada parte = 120 ÷ 5 = 24. Maior = 3 · 24 = R$ 72.",
+    "explicacao_erro": "Divida 120 por 5 (24) e multiplique pelo maior peso (3): R$ 72.",
+    "imagem": {
+      "descricao": "Tabela de divisão proporcional a 2 e 3 somando R$ 120.",
+      "arquivo": "9A2.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q121",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um receita usa 2 ovos para 1 bolo. Um aluno calculou para 4 bolos. Onde está o erro?",
+    "linhas": [
+      "1 bolo → 2 ovos",
+      "4 bolos → 4 + 2 ovos",
+      "Total: 6 ovos"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deve-se multiplicar (4 · 2 = 8 ovos), não somar.",
+    "explicacao_erro": "Proporcionalidade direta usa multiplicação: 4 · 2 = 8 ovos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q122",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra grandezas inversamente proporcionais (x · y constante). O valor de y quando x = 6 é ___.",
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "6·3 = 18 ≠ 24.",
+      "C": "6·6 = 36 ≠ 24.",
+      "D": "6·8 = 48 ≠ 24."
+    },
+    "explicacao_acerto": "Correto! Produto constante = 2·12 = 3·8 = 24 → 24 ÷ 6 = 4.",
+    "explicacao_erro": "Multiplique x · y = 24 e divida por 6 para achar y = 4.",
+    "imagem": {
+      "descricao": "Tabela com x = 2, 3, 6 e y = 12, 8, ?.",
+      "arquivo": "9A2.1_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q123",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as velocidades médias (taxa de variação) da menor para a maior.",
+    "correta": [
+      "60 km / 2 h",
+      "100 km / 2 h",
+      "160 km / 2 h"
+    ],
+    "explicacao_acerto": "Correto! 30 < 50 < 80 km/h.",
+    "explicacao_erro": "Divida a distância pelo tempo em cada caso.",
+    "imagem": {
+      "descricao": "Cartões com três percursos de 2 horas.",
+      "arquivo": "9A2.1_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q124",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada par de grandezas ao tipo de relação mais comum.",
+    "correta": [
+      [
+        "Velocidade e tempo (mesma distância)",
+        "Inversa"
+      ],
+      [
+        "Número de pães e preço pago",
+        "Direta"
+      ],
+      [
+        "Idade de uma pessoa e seu salário",
+        "Não proporcional"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Mais velocidade = menos tempo (inversa); mais pães = mais caro (direta).",
+    "explicacao_erro": "Verifique se as grandezas variam na mesma razão ou em razões inversas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q125",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as razões da menor para a maior.",
+    "correta": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1/1"
+    ],
+    "explicacao_acerto": "Correto! 0,25 < 0,50 < 0,75 < 1,00.",
+    "explicacao_erro": "Converta para decimal para comparar facilmente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q126",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma máquina produz 120 peças em 3 horas (tabela). Com 2 máquinas iguais trabalhando juntas por 5 horas, serão produzidas ___ peças.",
+    "alternativas": [
+      "200",
+      "240",
+      "300",
+      "400"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "200 é apenas 1 máquina por 5 h.",
+      "B": "240 é 2 máquinas por 3 h.",
+      "C": "Não segue a taxa de 40 peças/h por máquina."
+    },
+    "explicacao_acerto": "Correto! 1 máquina faz 40 peças/h; 2 máquinas fazem 80 peças/h → 80 · 5 = 400 peças.",
+    "explicacao_erro": "Calcule a produção por hora de 1 máquina (40), dobre (80) e multiplique por 5.",
+    "imagem": {
+      "descricao": "Tabela com 1 máquina (3h → 120) e 2 máquinas (5h → ?).",
+      "arquivo": "9A2.1_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q127",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se 1 cm na planta representa 50 cm na vida real, a escala é ___.",
+    "alternativas": [
+      "1 : 5",
+      "1 : 50",
+      "50 : 1",
+      "1 : 500"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Falta um zero.",
+      "C": "Inverteu desenho e real.",
+      "D": "Um zero a mais."
+    },
+    "explicacao_acerto": "Correto! Escala = desenho / real = 1 : 50.",
+    "explicacao_erro": "Escreva a razão entre medida do desenho e medida real: 1 : 50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q128",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ciclista percorre 24 km em 2 horas. Mantendo o ritmo, quanto percorre em 5 horas?",
+    "passos": [
+      "Qual a velocidade em km/h?",
+      "Quantos km em 5 horas?"
+    ],
+    "correta": [
+      "12",
+      "60"
+    ],
+    "conta": "(24 / 2) * 5",
+    "explicacao_acerto": "Correto! 12 km/h × 5 h = 60 km.",
+    "explicacao_erro": "Divida 24 por 2 (12 km/h) e multiplique por 5 (60 km).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q129",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma viagem a 60 km/h dura 4 horas (tabela). Se o motorista for a 80 km/h, a viagem durará:",
+    "alternativas": [
+      "3 horas",
+      "5 horas",
+      "2 horas",
+      "4 horas"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Mais rápido reduz o tempo.",
+      "C": "2 h exigiria 120 km/h.",
+      "D": "A velocidade aumentou."
+    },
+    "explicacao_acerto": "Correto! Distância = 60 · 4 = 240 km → 240 ÷ 80 = 3 horas.",
+    "explicacao_erro": "Multiplique 60 · 4 = 240 km e divida por 80 km/h.",
+    "imagem": {
+      "descricao": "Tabela com velocidade 60 km/h (4 h) e 80 km/h (? h).",
+      "arquivo": "9A2.1_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q130",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma conta de R$ 200 sobe para R$ 240 em 2 anos (taxa linear). Qual foi a taxa média de aumento por ano?",
+    "alternativas": [
+      "R$ 20/ano",
+      "R$ 40/ano",
+      "R$ 10/ano",
+      "R$ 120/ano"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "40 foi o aumento em 2 anos.",
+      "C": "20 ÷ 2 seria 10.",
+      "D": "120 é metade de 240."
+    },
+    "explicacao_acerto": "Correto! (240 − 200) ÷ 2 = 40 ÷ 2 = R$ 20/ano.",
+    "explicacao_erro": "Taxa de variação = variação total ÷ tempo: 40 ÷ 2 = 20.",
+    "imagem": {
+      "descricao": "Tabela com Ano 0 (R$ 200) e Ano 2 (R$ 240).",
+      "arquivo": "9A2.1_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q131",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na escala 1 : 200 (tabela), uma sala mede 4 cm na planta. Qual é o comprimento real em metros?",
+    "passos": [
+      "Quantos cm correspondem a 4 cm na planta?",
+      "Quantos metros são isso?"
+    ],
+    "correta": [
+      "800",
+      "8"
+    ],
+    "conta": "4 * 200 / 100",
+    "explicacao_acerto": "Correto! 4 · 200 = 800 cm = 8 m.",
+    "explicacao_erro": "Multiplique por 200 (800 cm) e divida por 100 (8 m).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q132",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na proporção x/4 = 3/2, o valor de x é ___.",
+    "alternativas": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "4/4 = 1.",
+      "C": "8/4 = 2.",
+      "D": "12/4 = 3."
+    },
+    "explicacao_acerto": "Correto! 2x = 12 → x = 6.",
+    "explicacao_erro": "Multiplique em cruz: 2x = 4 · 3 = 12 → x = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q133",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se 4 litros de tinta pintam 40 m², quantos m² pintam 6 litros?",
+    "passos": [
+      "Quantos m² pinta 1 litro?",
+      "Quantos m² pintam 6 litros?"
+    ],
+    "correta": [
+      "10",
+      "60"
+    ],
+    "conta": "(40 / 4) * 6",
+    "explicacao_acerto": "Correto! 10 m²/L × 6 L = 60 m².",
+    "explicacao_erro": "40 ÷ 4 = 10 m² por litro; 6 · 10 = 60 m².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q134",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada razão à sua forma simplificada.",
+    "correta": [
+      [
+        "4 : 8",
+        "1 : 2"
+      ],
+      [
+        "6 : 9",
+        "2 : 3"
+      ],
+      [
+        "5 : 15",
+        "1 : 3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Simplificando por 4, 3 e 5.",
+    "explicacao_erro": "Divida ambos os termos pelo MDC.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q135",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um prêmio de R$ 300 é dividido em partes proporcionais a 1, 2 e 3 (tabela). A parte de quem tem peso 2 é:",
+    "alternativas": [
+      "R$ 50",
+      "R$ 75",
+      "R$ 100",
+      "R$ 150"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "R$ 50 é peso 1.",
+      "B": "300 ÷ 4 = 75.",
+      "D": "R$ 150 é peso 3."
+    },
+    "explicacao_acerto": "Correto! 1+2+3 = 6 partes → cada parte = 50 → peso 2 = R$ 100.",
+    "explicacao_erro": "Divida 300 por 6 (50) e multiplique por 2 (100).",
+    "imagem": {
+      "descricao": "Tabela com pesos 1, 2 e 3 totalizando R$ 300.",
+      "arquivo": "9A2.1_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q136",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Avalie a conversão de escala 1 : 100 para 5 cm no desenho.",
+    "linhas": [
+      "1 cm → 100 cm",
+      "5 cm → 500 cm",
+      "500 cm = 50 m"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 500 cm ÷ 100 = 5 m (não 50 m).",
+    "explicacao_erro": "1 m = 100 cm, então 500 cm = 5 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q137",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma relação diretamente proporcional y = kx. Quando x = 7, y = ___.",
+    "alternativas": [
+      "14",
+      "21",
+      "28",
+      "35"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Seria k=2.",
+      "B": "Seria k=3.",
+      "C": "Seria k=4."
+    },
+    "explicacao_acerto": "Correto! k = 15 ÷ 3 = 5, logo para x = 7 temos y = 5 · 7 = 35.",
+    "explicacao_erro": "Descubra a constante k = y/x = 5 e multiplique por 7.",
+    "imagem": {
+      "descricao": "Tabela com x = 2, 3, 7 e y = 10, 15, ?.",
+      "arquivo": "9A2.1_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q138",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Para uma distância fixa de 120 km, ligue cada velocidade ao tempo de viagem.",
+    "correta": [
+      [
+        "60 km/h",
+        "2 h"
+      ],
+      [
+        "40 km/h",
+        "3 h"
+      ],
+      [
+        "30 km/h",
+        "4 h"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 60·2 = 40·3 = 30·4 = 120 km.",
+    "explicacao_erro": "Divida 120 km por cada velocidade.",
+    "imagem": {
+      "descricao": "Cartões com velocidades 60, 40 e 30 km/h.",
+      "arquivo": "9A2.1_q138.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q139",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um carro consome 1 L de combustível a cada 12 km. Quantos litros gasta em 60 km?",
+    "passos": [
+      "Quantos quilômetros o carro faz com 1 litro?",
+      "Quantos litros são necessários?"
+    ],
+    "correta": [
+      "12",
+      "5"
+    ],
+    "conta": "60 / 12",
+    "explicacao_acerto": "Correto! 60 ÷ 12 = 5 litros.",
+    "explicacao_erro": "Divida a distância (60) pelo consumo (12 km/L).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q140",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos para resolver um problema de divisão proporcional.",
+    "correta": [
+      "Somar os pesos das partes",
+      "Dividir o total pela soma dos pesos",
+      "Multiplicar o valor de uma parte por cada peso"
+    ],
+    "explicacao_acerto": "Correto! Soma dos pesos → valor unitário k → multiplicar por cada peso.",
+    "explicacao_erro": "Comece somando os números proporcionais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q141",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as grandezas proporcionais pelo valor de x (do menor para o maior).",
+    "correta": [
+      "2x = 10",
+      "3x = 24",
+      "5x = 60"
+    ],
+    "explicacao_acerto": "Correto! 5 < 8 < 12.",
+    "explicacao_erro": "Resolva cada uma para comparar x.",
+    "imagem": {
+      "descricao": "Cartões com 2x=10, 3x=24 e 5x=60.",
+      "arquivo": "9A2.1_q141.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q142",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as receitas pela proporção farinha : água da menos concentrada para a mais concentrada.",
+    "correta": [
+      "1 : 4",
+      "1 : 2",
+      "3 : 4"
+    ],
+    "explicacao_acerto": "Correto! 0,25 < 0,50 < 0,75.",
+    "explicacao_erro": "Divida o 1º número pelo 2º para comparar.",
+    "imagem": {
+      "descricao": "Cartões com razões 3:4, 1:4 e 1:2.",
+      "arquivo": "9A2.1_q142.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q143",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou a tabela y = 4x (x=1→4, x=2→8, x=3→12). Qual linha está errada?",
+    "linhas": [
+      "Razão y/x = 4/1 = 4",
+      "Razão y/x = 8/2 = 4",
+      "Logo são inversamente proporcionais"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, razão y/x constante indica proporcionalidade DIRETA.",
+    "explicacao_erro": "Direta = quociente y/x constante; inversa = produto x·y constante.",
+    "imagem": {
+      "descricao": "Tabela com x = 1, 2, 3 e y = 4, 8, 12.",
+      "arquivo": "9A2.1_q143.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q144",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um valor dobra de x=1 para x=2, mas o produto x·y permanece 36. Quando x = 9, y vale:",
+    "alternativas": [
+      "3",
+      "6",
+      "4",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "9·3=27.",
+      "B": "9·6=54.",
+      "D": "9·9=81."
+    },
+    "explicacao_acerto": "Correto! 36 ÷ 9 = 4.",
+    "explicacao_erro": "Use x · y = 36: y = 36 ÷ 9 = 4.",
+    "imagem": {
+      "descricao": "Tabela com x·y = 36.",
+      "arquivo": "9A2.1_q144.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q145",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Divida R$ 150 em partes inversamente proporcionais a 1 e 2 (isto é, diretamente proporcionais a 2 e 1).",
+    "passos": [
+      "Qual é a soma das partes proporcionais (2 + 1)?",
+      "Qual é a MAIOR parte (em reais)?"
+    ],
+    "correta": [
+      "3",
+      "100"
+    ],
+    "conta": "(150 / 3) * 2",
+    "explicacao_acerto": "Correto! 150 ÷ 3 = 50; maior parte = 2 · 50 = R$ 100.",
+    "explicacao_erro": "Inverso de 1 e 2 equivale à razão 2 : 1 (total 3 partes).",
+    "imagem": {
+      "descricao": "Tabela com pesos 2 e 1 somando R$ 150.",
+      "arquivo": "9A2.1_q145.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q146",
+    "habilidade": "9A2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em duas grandezas diretamente proporcionais, quando uma triplica, a outra ___.",
+    "alternativas": [
+      "triplica",
+      "cai a um terço",
+      "soma 3",
+      "fica igual"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Isso seria inversa.",
+      "C": "Proporção multiplica, não soma.",
+      "D": "Variam juntas."
+    },
+    "explicacao_acerto": "Correto! Na proporcionalidade direta, multiplicam-se pelo mesmo fator.",
+    "explicacao_erro": "Triplicar uma faz triplicar a outra.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q147",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A taxa de variação (inclinação) da tabela (x: 0→2, y: 10→20) é:",
+    "alternativas": [
+      "5",
+      "10",
+      "2",
+      "20"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10 é a variação de y, falta dividir por 2.",
+      "C": "2 é a variação de x.",
+      "D": "20 é apenas o valor final."
+    },
+    "explicacao_acerto": "Correto! Δy / Δx = (20 − 10) / (2 − 0) = 10 / 2 = 5.",
+    "explicacao_erro": "Divida a variação de y (10) pela variação de x (2).",
+    "imagem": {
+      "descricao": "Tabela com x = 0, 2 e y = 10, 20.",
+      "arquivo": "9A2.1_q147.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q148",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou a taxa de variação entre (1, 5) e (3, 13). Onde está o erro?",
+    "linhas": [
+      "Δy = 13 − 5 = 8",
+      "Δx = 3 − 1 = 2",
+      "Taxa = Δx / Δy = 2 / 8"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, a taxa é Δy / Δx = 8 / 2 = 4 (inverteu a fração).",
+    "explicacao_erro": "Sempre divida a variação de y pela variação de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q149",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Avalie a simplificação da razão 10 : 20.",
+    "linhas": [
+      "Razão: 10/20",
+      "Dividir por 10",
+      "Resultado: 2/1"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 10÷10 = 1 e 20÷10 = 2, então o certo é 1/2.",
+    "explicacao_erro": "Não inverta numerador e denominador ao simplificar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q150",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de duas torneiras (30 L/min), enche-se uma piscina em 20 min. Se colocarmos uma vazão total de 40 L/min, o tempo será:",
+    "alternativas": [
+      "30 min",
+      "25 min",
+      "10 min",
+      "15 min"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Mais vazão = menos tempo.",
+      "B": "25·40 = 1 000.",
+      "C": "10·40 = 400."
+    },
+    "explicacao_acerto": "Correto! Volume = 30 · 20 = 600 L → 600 ÷ 40 = 15 min.",
+    "explicacao_erro": "Multiplique vazão × tempo (600 L) e divida por 40 L/min.",
+    "imagem": {
+      "descricao": "Tabela com vazão 30 L/min (20 min) e 40 L/min (? min).",
+      "arquivo": "9A2.1_q150.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q151",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A razão entre 15 minutos e 1 hora (60 minutos) é:",
+    "alternativas": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "1/15"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "15/60 ≠ 20/60.",
+      "C": "30 min é metade da hora.",
+      "D": "Falta usar 60 min."
+    },
+    "explicacao_acerto": "Correto! 15/60 simplifica para 1/4.",
+    "explicacao_erro": "Coloque na mesma unidade (minutos) e simplifique 15/60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q152",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada escala à distância real representada por 1 cm.",
+    "correta": [
+      [
+        "1 : 100",
+        "1 m"
+      ],
+      [
+        "1 : 1 000",
+        "10 m"
+      ],
+      [
+        "1 : 100 000",
+        "1 km"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 100 cm=1 m, 1 000 cm=10 m e 100 000 cm=1 km.",
+    "explicacao_erro": "Divida por 100 para metros e por 100 000 para km.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q153",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os múltiplos de 5 em ordem crescente.",
+    "correta": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "explicacao_acerto": "Correto! 5, 10, 15, 20.",
+    "explicacao_erro": "Multiplique 5 por 1, 2, 3 e 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q154",
+    "habilidade": "9A2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene as situações pelo tempo necessário (da mais rápida para a mais lenta) para uma tarefa de 120 unidades.",
+    "correta": [
+      "6 pessoas × 10 u/h",
+      "4 pessoas × 10 u/h",
+      "2 pessoas × 10 u/h"
+    ],
+    "explicacao_acerto": "Correto! 2 h < 3 h < 6 h.",
+    "explicacao_erro": "Mais pessoas concluem mais rápido.",
+    "imagem": {
+      "descricao": "Cartões com equipes de 2, 4 e 6 pessoas.",
+      "arquivo": "9A2.1_q154.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q155",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada taxa de consumo à distância percorrida com 2 litros.",
+    "correta": [
+      [
+        "10 km/L",
+        "20 km"
+      ],
+      [
+        "12 km/L",
+        "24 km"
+      ],
+      [
+        "15 km/L",
+        "30 km"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique cada taxa por 2.",
+    "explicacao_erro": "Distância = consumo × litros.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q156",
+    "habilidade": "9A2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno resolveu x/6 = 2/3. Em qual linha está o erro?",
+    "linhas": [
+      "3x = 2 · 6",
+      "3x = 12",
+      "x = 12 · 3 = 36"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, deveria dividir por 3: x = 12 ÷ 3 = 4.",
+    "explicacao_erro": "Para isolar x em 3x = 12, dividimos por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q157",
+    "habilidade": "9A2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Três sócios dividem lucro de R$ 900 na razão 2 : 3 : 4. Calcule a maior parte.",
+    "passos": [
+      "Qual é a soma dos pesos (2 + 3 + 4)?",
+      "Quanto recebe o sócio de peso 4?"
+    ],
+    "correta": [
+      "9",
+      "400"
+    ],
+    "conta": "(900 / 9) * 4",
+    "explicacao_acerto": "Correto! 900 ÷ 9 = 100 por parte; 4 · 100 = R$ 400.",
+    "explicacao_erro": "Divida 900 por 9 (100) e multiplique pelo peso 4 (400).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q158",
+    "habilidade": "9A2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se 2 pacotes custam R$ 10, 4 pacotes custarão:",
+    "alternativas": [
+      "R$ 12",
+      "R$ 14",
+      "R$ 18",
+      "R$ 20"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "10+2=12.",
+      "B": "10+4=14.",
+      "C": "18 ≠ 20."
+    },
+    "explicacao_acerto": "Correto! Dobrou a quantidade, dobra o preço: R$ 20.",
+    "explicacao_erro": "Proporção direta: 2 · 10 = R$ 20.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q159",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada proporção ao valor correto de x.",
+    "correta": [
+      [
+        "x/2 = 5/1",
+        "10"
+      ],
+      [
+        "x/4 = 3/2",
+        "6"
+      ],
+      [
+        "x/5 = 4/10",
+        "2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2·5=10, 12÷2=6 e 20÷10=2.",
+    "explicacao_erro": "Use a propriedade fundamental das proporções (produto dos meios = produto dos extremos).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q160",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada grandeza à unidade típica da sua taxa de variação.",
+    "correta": [
+      [
+        "Velocidade",
+        "km/h"
+      ],
+      [
+        "Consumo de carro",
+        "km/L"
+      ],
+      [
+        "Vazão de água",
+        "L/min"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada taxa divide a grandeza principal pelo tempo ou volume.",
+    "explicacao_erro": "Relacione a unidade ao significado físico da taxa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q161",
+    "habilidade": "9A2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada característica à relação correspondente.",
+    "correta": [
+      [
+        "y / x = k (constante)",
+        "Proporcionalidade direta"
+      ],
+      [
+        "x · y = k (constante)",
+        "Proporcionalidade inversa"
+      ],
+      [
+        "Δy / Δx",
+        "Taxa de variação"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Quociente constante (direta), produto constante (inversa), Δy/Δx (taxa).",
+    "explicacao_erro": "Lembre das fórmulas de cada conceito de proporcionalidade.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

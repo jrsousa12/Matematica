@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" role="img" aria-label="Reta numérica de 0 a 1 com ponto A em 0,5.">
+  <rect width="400" height="150" fill="#ffffff"/>
+  <line x1="24" y1="85" x2="376" y2="85" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="380,85 370,79 370,91" fill="#1a1f36"/>
+  <polygon points="20,85 30,79 30,91" fill="#1a1f36"/>
+  <line x1="36.0" y1="78" x2="36.0" y2="92" stroke="#1a1f36" stroke-width="2"/>
+  <text x="36.0" y="111" font-family="sans-serif" font-size="14" fill="#1a1f36" text-anchor="middle">0</text>
+  <line x1="200.0" y1="78" x2="200.0" y2="92" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="111" font-family="sans-serif" font-size="14" fill="#1a1f36" text-anchor="middle">0,5</text>
+  <line x1="364.0" y1="78" x2="364.0" y2="92" stroke="#1a1f36" stroke-width="2"/>
+  <text x="364.0" y="111" font-family="sans-serif" font-size="14" fill="#1a1f36" text-anchor="middle">1</text>
+  <circle cx="200.0" cy="85" r="6" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="67" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be" text-anchor="middle">A</text>
+</svg>

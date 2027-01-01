@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "9N1.10_q086",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração geratriz da dízima periódica mostrada na tabela é ___.",
+    "alternativas": [
+      "2/10",
+      "2/99",
+      "9/2",
+      "2/9"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "2/10 = 0,2 (decimal exato, não dízima).",
+      "B": "2/99 = 0,020202... (período de dois algarismos).",
+      "C": "9/2 = 4,5."
+    },
+    "explicacao_acerto": "Correto! 2 ÷ 9 = 0,222...",
+    "explicacao_erro": "Dízima simples de 1 algarismo no período (2) tem denominador 9: 2/9.",
+    "imagem": {
+      "descricao": "Tabela exibindo a dízima periódica 0,222...",
+      "arquivo": "9N1.10_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q087",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os cartões e coloque as dízimas periódicas em ordem crescente.",
+    "correta": [
+      "0,111...",
+      "0,444...",
+      "0,555...",
+      "0,888..."
+    ],
+    "explicacao_acerto": "Correto! Os períodos 1, 4, 5 e 8 estão em ordem crescente.",
+    "explicacao_erro": "Compare a primeira casa decimal: 0,1 < 0,4 < 0,5 < 0,8.",
+    "imagem": {
+      "descricao": "Quatro cartões com 0,555..., 0,111..., 0,888... e 0,444...",
+      "arquivo": "9N1.10_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q088",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as frações geratrizes da figura em ordem decrescente.",
+    "correta": [
+      "7/9",
+      "5/9",
+      "4/9",
+      "1/9"
+    ],
+    "explicacao_acerto": "Correto! Com mesmo denominador 9, basta ordenar os numeradores: 7 > 5 > 4 > 1.",
+    "explicacao_erro": "Como todas têm denominador 9, a maior tem o maior numerador.",
+    "imagem": {
+      "descricao": "Quatro cartões com as frações 4/9, 7/9, 1/9 e 5/9.",
+      "arquivo": "9N1.10_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q089",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Use a tabela de referência e ligue cada dízima à sua fração geratriz irredutível.",
+    "correta": [
+      [
+        "0,333...",
+        "1/3"
+      ],
+      [
+        "0,666...",
+        "2/3"
+      ],
+      [
+        "0,111...",
+        "1/9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3/9 = 1/3, 6/9 = 2/3 e 1/9 já é irredutível.",
+    "explicacao_erro": "Escreva sobre 9 e simplifique quando possível.",
+    "imagem": {
+      "descricao": "Tabela listando 0,333..., 0,666... e 0,111...",
+      "arquivo": "9N1.10_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q090",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre a fração geratriz de 0,666... usando o fluxograma da figura.",
+    "passos": [
+      "Qual é o numerador quando escrevemos com denominador 9?",
+      "Qual é a fração geratriz irredutível?"
+    ],
+    "correta": [
+      "6",
+      "2/3"
+    ],
+    "conta": "6 / 9",
+    "explicacao_acerto": "Correto! 6/9 simplificado por 3 resulta em 2/3.",
+    "explicacao_erro": "Escreva 6/9 e divida numerador e denominador por 3: 2/3.",
+    "imagem": {
+      "descricao": "Fluxograma convertendo 0,666... para fração sobre 9 e depois simplificando.",
+      "arquivo": "9N1.10_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q091",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Determine a soma da fração geratriz de 0,444... com 0,555..., conforme a tabela.",
+    "passos": [
+      "Qual é o numerador de 0,444... + 0,555... sobre 9?",
+      "Qual é o resultado final da soma?"
+    ],
+    "correta": [
+      "9",
+      "1"
+    ],
+    "conta": "4/9 + 5/9",
+    "explicacao_acerto": "Correto! 4/9 + 5/9 = 9/9 = 1.",
+    "explicacao_erro": "Converta para 4/9 e 5/9; somando obtemos 9/9 = 1.",
+    "imagem": {
+      "descricao": "Tabela com as dízimas 0,444... e 0,555...",
+      "arquivo": "9N1.10_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q092",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada dízima de período com dois algarismos na tabela à sua fração geratriz.",
+    "correta": [
+      [
+        "0,121212...",
+        "4/33"
+      ],
+      [
+        "0,181818...",
+        "2/11"
+      ],
+      [
+        "0,050505...",
+        "5/99"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 12/99 = 4/33, 18/99 = 2/11 e 5/99 é irredutível.",
+    "explicacao_erro": "Use denominador 99 e simplifique por 3 ou 9 quando possível.",
+    "imagem": {
+      "descricao": "Tabela com dízimas de período 12, 18 e 05.",
+      "arquivo": "9N1.10_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q093",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os valores da tabela e ligue cada dízima composta à fração geratriz.",
+    "correta": [
+      [
+        "0,1666...",
+        "1/6"
+      ],
+      [
+        "0,1333...",
+        "2/15"
+      ],
+      [
+        "0,2666...",
+        "4/15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! (16−1)/90 = 15/90 = 1/6; (13−1)/90 = 12/90 = 2/15; (26−2)/90 = 24/90 = 4/15.",
+    "explicacao_erro": "Em dízima composta de 1 dígito no antiperíodo e 1 no período, use (todo − antiperíodo) / 90 e simplifique.",
+    "imagem": {
+      "descricao": "Tabela com 0,1666..., 0,1333... e 0,2666...",
+      "arquivo": "9N1.10_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q094",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No método do quadro, para x = 0,777..., calculamos 10x − x = 7. Portanto, a fração geratriz de x é ___.",
+    "alternativas": [
+      "7/10",
+      "7/99",
+      "7/9",
+      "9/7"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "10x − x = 9x, não 10x.",
+      "B": "99 é usado para período com dois algarismos.",
+      "D": "Ao dividir por 9, o 9 vai no denominador."
+    },
+    "explicacao_acerto": "Correto! 9x = 7 ⇒ x = 7/9.",
+    "explicacao_erro": "Subtraindo: 9x = 7, logo x = 7/9.",
+    "imagem": {
+      "descricao": "Quadro mostrando x = 0,777... e 10x = 7,777...",
+      "arquivo": "9N1.10_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q095",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Use o método do quadro para encontrar a fração geratriz de x = 1,2333... (antiperíodo 2 e período 3).",
+    "passos": [
+      "Quanto vale 100x − 10x (numerador inteiro)?",
+      "Qual é a fração geratriz irredutível de 1,2333...?"
+    ],
+    "correta": [
+      "111",
+      "37/30"
+    ],
+    "conta": "111 / 90",
+    "explicacao_acerto": "Correto! 90x = 123 − 12 = 111 ⇒ x = 111/90 = 37/30.",
+    "explicacao_erro": "Faça 123 − 12 = 111 sobre 90 e simplifique por 3: 37/30.",
+    "imagem": {
+      "descricao": "Quadro mostrando 100x = 123,333... e 10x = 12,333...",
+      "arquivo": "9N1.10_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q096",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada dízima maior que 1 na tabela à sua fração imprópria geratriz.",
+    "correta": [
+      [
+        "1,333...",
+        "4/3"
+      ],
+      [
+        "2,111...",
+        "19/9"
+      ],
+      [
+        "1,666...",
+        "5/3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1 + 1/3 = 4/3; 2 + 1/9 = 19/9; 1 + 2/3 = 5/3.",
+    "explicacao_erro": "Separe a parte inteira e some com a fração geratriz da parte periódica.",
+    "imagem": {
+      "descricao": "Tabela com 1,333..., 2,111... e 1,666...",
+      "arquivo": "9N1.10_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q097",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração 5/9 escrita na forma decimal é ___.",
+    "alternativas": [
+      "0,555...",
+      "0,5",
+      "0,0505...",
+      "0,95"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "0,5 equivale a 5/10, não 5/9.",
+      "C": "0,0505... equivale a 5/99.",
+      "D": "0,95 = 19/20."
+    },
+    "explicacao_acerto": "Correto! 5 ÷ 9 = 0,555...",
+    "explicacao_erro": "Divida 5 por 9: o algarismo 5 se repete infinitamente (0,555...).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q098",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Lucas converteu 0,888... em fração. Em qual linha está o erro?",
+    "linhas": [
+      "x = 0,888...",
+      "10x = 8,888...",
+      "9x = 8",
+      "x = 8/10"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Definição correta.",
+      "2": "Multiplicação por 10 correta.",
+      "3": "Subtração 10x − x = 9x correta."
+    },
+    "explicacao_acerto": "Correto! Se 9x = 8, então x = 8/9, não 8/10.",
+    "explicacao_erro": "Divida ambos os lados por 9: x = 8/9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q099",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A fração irredutível da dízima mostrada no ponto A da reta é ___.",
+    "alternativas": [
+      "3/10",
+      "1/3",
+      "3/99",
+      "1/9"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "3/10 = 0,3 exato.",
+      "C": "3/99 = 0,0303...",
+      "D": "1/9 = 0,111..."
+    },
+    "explicacao_acerto": "Correto! 0,333... = 3/9 = 1/3.",
+    "explicacao_erro": "Escreva 3/9 e simplifique por 3 para obter 1/3.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 com ponto A em 0,333...",
+      "arquivo": "9N1.10_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q100",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na dízima 0,999..., a fração geratriz 9/9 é igual a ___.",
+    "alternativas": [
+      "1",
+      "0,9",
+      "9",
+      "0"
+    ],
+    "correta": "A",
+    "conta": "9 / 9",
+    "explicacao_alternativas": {
+      "B": "0,9 é apenas 9/10.",
+      "C": "9 seria 9/1.",
+      "D": "A razão entre dois números iguais não nulos é 1."
+    },
+    "explicacao_acerto": "Correto! 9 ÷ 9 = 1.",
+    "explicacao_erro": "Como 0,999... = 9/9, seu valor exato é 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q101",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se dobrarmos a dízima 0,222..., obteremos:",
+    "alternativas": [
+      "0,2424...",
+      "0,444...",
+      "0,2222...",
+      "0,4"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "2 × 2/9 = 4/9, não 24/99.",
+      "C": "O número não permanece igual ao dobrar.",
+      "D": "0,4 é decimal finito (4/10)."
+    },
+    "explicacao_acerto": "Correto! 2 × 2/9 = 4/9 = 0,444...",
+    "explicacao_erro": "Multiplique o numerador por 2: 4/9 = 0,444...",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q102",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No fluxograma da figura, se multiplicarmos x = 0,363636... por 100, a parte decimal continuará sendo:",
+    "alternativas": [
+      "0,6363...",
+      "0,363636...",
+      "0,36",
+      "0,03636..."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O período 36 desloca duas casas e se alinha novamente.",
+      "C": "As infinitas repetições não desaparecem.",
+      "D": "Isso ocorre ao dividir por 10."
+    },
+    "explicacao_acerto": "Correto! 100 × 0,363636... = 36,363636..., mantendo a mesma parte decimal.",
+    "explicacao_erro": "Como o período tem 2 algarismos, multiplicar por 100 alinha perfeitamente a parte periódica.",
+    "imagem": {
+      "descricao": "Fluxograma multiplicando 0,363636... por 100.",
+      "arquivo": "9N1.10_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q103",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se somarmos as duas frações da tabela (0,222... + 0,111...), o denominador simplificado será:",
+    "alternativas": [
+      "9",
+      "18",
+      "6",
+      "3"
+    ],
+    "correta": "D",
+    "conta": "9 / 3",
+    "explicacao_alternativas": {
+      "A": "3/9 ainda pode ser simplificado por 3.",
+      "B": "Não se somam os denominadores.",
+      "C": "9 ÷ 3 = 3, não 6."
+    },
+    "explicacao_acerto": "Correto! 2/9 + 1/9 = 3/9 = 1/3, logo o denominador simplificado é 3.",
+    "explicacao_erro": "Some 2/9 + 1/9 = 3/9 e simplifique por 3: 1/3.",
+    "imagem": {
+      "descricao": "Tabela com as dízimas 0,222... e 0,111...",
+      "arquivo": "9N1.10_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q104",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Mariana escreveu a fração geratriz de 0,454545... Em qual linha ela errou?",
+    "linhas": [
+      "x = 0,454545...",
+      "O período tem 2 algarismos",
+      "Logo, x = 45/9",
+      "Simplificando daria 5"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Valor inicial correto.",
+      "2": "Correto: o bloco 45 tem 2 algarismos.",
+      "4": "Segue o erro da linha 3; o certo é 45/99 = 5/11."
+    },
+    "explicacao_acerto": "Correto! Com 2 algarismos no período, o denominador é 99 (45/99 = 5/11).",
+    "explicacao_erro": "Cada algarismo do período pede um 9 no denominador: 45/99 = 5/11.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q105",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os cartões e ligue cada fração à sua dízima correspondente.",
+    "correta": [
+      [
+        "1/3",
+        "0,333..."
+      ],
+      [
+        "1/6",
+        "0,1666..."
+      ],
+      [
+        "1/11",
+        "0,090909..."
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1÷3 = 0,333..., 1÷6 = 0,1666... e 1÷11 = 0,0909...",
+    "explicacao_erro": "Divida o numerador pelo denominador de cada fração.",
+    "imagem": {
+      "descricao": "Três cartões com 1/3, 1/6 e 1/11.",
+      "arquivo": "9N1.10_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q106",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Converta 0,333... + 1 em fração em dois passos.",
+    "passos": [
+      "Qual é o numerador de 1/3 + 3/3?",
+      "Qual é a fração imprópria final?"
+    ],
+    "correta": [
+      "4",
+      "4/3"
+    ],
+    "conta": "1/3 + 1",
+    "explicacao_acerto": "Correto! 1/3 + 3/3 = 4/3.",
+    "explicacao_erro": "Troque 0,333... por 1/3 e some 1 (= 3/3) para obter 4/3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q107",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque em ordem crescente.",
+    "correta": [
+      "0,111...",
+      "0,2",
+      "0,333...",
+      "0,5"
+    ],
+    "explicacao_acerto": "Correto! 0,111... < 0,2 < 0,333... < 0,5.",
+    "explicacao_erro": "Compare casa por casa: 0,11... < 0,20 < 0,33... < 0,50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q108",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Caio simplificou a geratriz de 0,272727... no quadro. Em qual linha está o erro?",
+    "linhas": [
+      "0,272727... = 27/99",
+      "Dividindo por 9: 27 ÷ 9 = 3",
+      "99 ÷ 9 = 10",
+      "Resultado: 3/10"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto: período 27 sobre 99.",
+      "2": "Correto: 27 ÷ 9 = 3.",
+      "4": "Segue o erro da linha 3; o certo é 3/11."
+    },
+    "explicacao_acerto": "Correto! 99 ÷ 9 = 11, não 10; logo a fração é 3/11.",
+    "explicacao_erro": "Divida 99 por 9 corretamente: dá 11, então a fração irredutível é 3/11.",
+    "imagem": {
+      "descricao": "Quadro mostrando 27/99 sendo simplificado por 9.",
+      "arquivo": "9N1.10_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q109",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No gráfico de barras, se somarmos a altura 1/9 com 2/9, o resultado será:",
+    "alternativas": [
+      "3/18",
+      "2/9",
+      "1/2",
+      "1/3"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não se somam os denominadores.",
+      "B": "1 + 2 = 3, não 2.",
+      "C": "3/9 = 1/3, não 1/2."
+    },
+    "explicacao_acerto": "Correto! 1/9 + 2/9 = 3/9 = 1/3.",
+    "explicacao_erro": "Mantenha o denominador 9 e some os numeradores: 3/9 = 1/3.",
+    "imagem": {
+      "descricao": "Gráfico de barras comparando 1/9 (0,11) e 2/9 (0,22).",
+      "arquivo": "9N1.10_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q110",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada dízima da tabela ao seu denominador irredutível.",
+    "correta": [
+      [
+        "0,111...",
+        "9"
+      ],
+      [
+        "0,010101...",
+        "99"
+      ],
+      [
+        "0,25",
+        "4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1/9 tem denominador 9; 1/99 tem 99; 0,25 = 1/4 tem 4.",
+    "explicacao_erro": "Escreva como fração irredutível e leia o denominador.",
+    "imagem": {
+      "descricao": "Tabela com 0,111..., 0,010101... e 0,25.",
+      "arquivo": "9N1.10_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q111",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A soma das frações geratrizes das dízimas da tabela (0,1666... e 0,8333...) é igual a ___.",
+    "alternativas": [
+      "1/2",
+      "5/6",
+      "9/10",
+      "1"
+    ],
+    "correta": "D",
+    "conta": "1/6 + 5/6",
+    "explicacao_alternativas": {
+      "A": "1/6 + 5/6 = 6/6, não 3/6.",
+      "B": "5/6 é apenas a segunda parcela.",
+      "C": "O denominador da geratriz composta não é 10."
+    },
+    "explicacao_acerto": "Correto! 15/90 + 75/90 = 90/90 = 1.",
+    "explicacao_erro": "Converta: 0,1666... = 15/90 e 0,8333... = 75/90; somando dá 90/90 = 1.",
+    "imagem": {
+      "descricao": "Tabela com 0,1666... e 0,8333...",
+      "arquivo": "9N1.10_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q112",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Usando o quadro do método algébrico, a fração geratriz de 0,0454545... é ___.",
+    "alternativas": [
+      "45/99",
+      "1/22",
+      "45/90",
+      "5/99"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o zero antes do período (seria 45/990).",
+      "C": "O denominador para 1 antiperíodo e 2 no período é 990.",
+      "D": "5/99 = 0,0505..."
+    },
+    "explicacao_acerto": "Correto! 45/990 simplificado por 45 dá 1/22.",
+    "explicacao_erro": "Monte 45/990 e simplifique dividindo numerador e denominador por 45: 1/22.",
+    "imagem": {
+      "descricao": "Quadro mostrando 1000x = 45,4545... e 10x = 0,4545...",
+      "arquivo": "9N1.10_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q113",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor decimal exato da expressão da tabela (3 × 0,333... + 9 × 0,111...).",
+    "passos": [
+      "Quanto vale 3 × 0,333...?",
+      "Qual é o resultado da soma final?"
+    ],
+    "correta": [
+      "1",
+      "2"
+    ],
+    "conta": "1 + 1",
+    "explicacao_acerto": "Correto! 3 × 1/3 = 1 e 9 × 1/9 = 1; logo 1 + 1 = 2.",
+    "explicacao_erro": "Use as geratrizes: 3 × (1/3) + 9 × (1/9) = 1 + 1 = 2.",
+    "imagem": {
+      "descricao": "Tabela listando as duas parcelas 3 × 0,333... e 9 × 0,111...",
+      "arquivo": "9N1.10_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q114",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a dízima 0,777... na forma de fração geratriz em dois passos.",
+    "passos": [
+      "Qual é o numerador da fração?",
+      "Qual é o denominador da fração?"
+    ],
+    "correta": [
+      "7",
+      "9"
+    ],
+    "conta": "9",
+    "explicacao_acerto": "Correto! 0,777... = 7/9.",
+    "explicacao_erro": "O período é 7 (numerador) e tem um algarismo, logo o denominador é 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q115",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre a fração geratriz de 0,111... em dois passos.",
+    "passos": [
+      "Qual é o numerador?",
+      "Qual é o denominador?"
+    ],
+    "correta": [
+      "1",
+      "9"
+    ],
+    "conta": "9",
+    "explicacao_acerto": "Correto! 0,111... = 1/9.",
+    "explicacao_erro": "Período 1 sobre denominador 9: 1/9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q116",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração à sua dízima simples.",
+    "correta": [
+      [
+        "2/9",
+        "0,222..."
+      ],
+      [
+        "4/9",
+        "0,444..."
+      ],
+      [
+        "8/9",
+        "0,888..."
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividir por 9 gera a repetição do numerador.",
+    "explicacao_erro": "k/9 = 0,kkk... para k de 1 a 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q117",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se subtrairmos 0,111... de 0,777... (tabela), a fração irredutível resultante será:",
+    "alternativas": [
+      "6/10",
+      "5/9",
+      "2/3",
+      "7/9"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O denominador é 9, não 10.",
+      "B": "7 − 1 = 6, não 5.",
+      "D": "Esqueceu de subtrair 1/9."
+    },
+    "explicacao_acerto": "Correto! 7/9 − 1/9 = 6/9 = 2/3.",
+    "explicacao_erro": "Subtraia 7/9 − 1/9 = 6/9 e simplifique por 3: 2/3.",
+    "imagem": {
+      "descricao": "Tabela exibindo 0,777... e 0,111...",
+      "arquivo": "9N1.10_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q118",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A dízima 0,070707... tem um período de 2 algarismos. O denominador inicial da sua fração geratriz será:",
+    "alternativas": [
+      "9",
+      "99",
+      "90",
+      "100"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "9 vale para período de 1 algarismo.",
+      "C": "90 vale para dízima composta.",
+      "D": "100 vale para decimal exato com 2 casas."
+    },
+    "explicacao_acerto": "Correto! Período de 2 algarismos pede denominador 99: 7/99.",
+    "explicacao_erro": "Cada algarismo do período adiciona um 9 ao denominador: 99.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q119",
+    "habilidade": "9N1.10",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 9 × 0,222... + 3 em dois passos.",
+    "passos": [
+      "Quanto vale 9 × 0,222...?",
+      "Qual é o resultado da soma com 3?"
+    ],
+    "correta": [
+      "2",
+      "5"
+    ],
+    "conta": "2 + 3",
+    "explicacao_acerto": "Correto! 9 × 2/9 = 2 e 2 + 3 = 5.",
+    "explicacao_erro": "Multiplique 9 × (2/9) = 2 e some 3 para obter 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q120",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na tabela temos a = 0,333... e b = 0,666... Se elevarmos (a + b) ao cubo, o resultado será:",
+    "alternativas": [
+      "1",
+      "0,999",
+      "3",
+      "27"
+    ],
+    "correta": "A",
+    "conta": "1 × 1 × 1",
+    "explicacao_alternativas": {
+      "B": "1/3 + 2/3 = 1 exato.",
+      "C": "Não se multiplica 1 por 3.",
+      "D": "Não é 3³."
+    },
+    "explicacao_acerto": "Correto! a + b = 1/3 + 2/3 = 1 e 1³ = 1.",
+    "explicacao_erro": "Converta: 1/3 + 2/3 = 1; elevando ao cubo permanece 1.",
+    "imagem": {
+      "descricao": "Tabela com a = 0,333... e b = 0,666...",
+      "arquivo": "9N1.10_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q121",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque em ordem decrescente.",
+    "correta": [
+      "0,999...",
+      "0,666...",
+      "0,333...",
+      "0,111..."
+    ],
+    "explicacao_acerto": "Correto! 1 > 2/3 > 1/3 > 1/9.",
+    "explicacao_erro": "Compare os numeradores sobre 9: 9 > 6 > 3 > 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q122",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as frações da menor para a maior.",
+    "correta": [
+      "1/9",
+      "1/3",
+      "5/9",
+      "2/3"
+    ],
+    "explicacao_acerto": "Correto! 1/9 < 3/9 < 5/9 < 6/9.",
+    "explicacao_erro": "Passe tudo para denominador 9: 1/9, 3/9, 5/9 e 6/9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q123",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Vitor tentou transformar 0,555... em fração. Em qual linha está o erro?",
+    "linhas": [
+      "O período é 5",
+      "Há 1 algarismo no período",
+      "Então a fração é 5/10"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto: o 5 se repete.",
+      "2": "Correto: período de 1 algarismo."
+    },
+    "explicacao_acerto": "Correto! 5/10 = 0,5 exato; a geratriz de 0,555... é 5/9.",
+    "explicacao_erro": "Dízima periódica usa 9 no denominador, não 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q124",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Julia resolveu 1,222... no quadro. Em qual linha está o erro?",
+    "linhas": [
+      "x = 1,222...",
+      "10x = 12,222...",
+      "9x = 12 − 1",
+      "x = 12/9"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Valor inicial correto.",
+      "2": "Multiplicação correta.",
+      "3": "Montagem correta: 12 − 1 = 11."
+    },
+    "explicacao_acerto": "Correto! 12 − 1 = 11, então x = 11/9 (e não 12/9).",
+    "explicacao_erro": "Não esqueça de subtrair a parte inteira: 12 − 1 = 11, logo 11/9.",
+    "imagem": {
+      "descricao": "Quadro resolvendo x = 1,222... em quatro linhas.",
+      "arquivo": "9N1.10_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q125",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração 2/3 equivale à dízima periódica ___.",
+    "alternativas": [
+      "0,2323...",
+      "0,333...",
+      "0,666...",
+      "0,6"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "23/99 = 0,2323...",
+      "B": "1/3 = 0,333...",
+      "D": "0,6 = 3/5 (exato)."
+    },
+    "explicacao_acerto": "Correto! 2 ÷ 3 = 0,666...",
+    "explicacao_erro": "2/3 = 6/9 = 0,666...",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q126",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Marcos calculou 0,151515... Em qual linha ele errou?",
+    "linhas": [
+      "x = 0,151515...",
+      "100x = 15,151515...",
+      "99x = 15",
+      "x = 15/90"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto.",
+      "3": "Correto: 100x − x = 99x."
+    },
+    "explicacao_acerto": "Correto! O denominador correto é 99 (15/99 = 5/33), não 90.",
+    "explicacao_erro": "Divida 15 por 99 (e simplifique por 3 para 5/33).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q127",
+    "habilidade": "9N1.10",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as dízimas simples em ordem decrescente.",
+    "correta": [
+      "0,888...",
+      "0,777...",
+      "0,555...",
+      "0,222..."
+    ],
+    "explicacao_acerto": "Correto! 8/9 > 7/9 > 5/9 > 2/9.",
+    "explicacao_erro": "Compare o algarismo do período: 8 > 7 > 5 > 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q128",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No fluxograma da figura, se trocarmos 0,121212... por 0,123123123..., o denominador antes da simplificação passará de 99 para:",
+    "alternativas": [
+      "100",
+      "900",
+      "999",
+      "990"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "100 é para decimal finito.",
+      "B": "900 é para dízima composta.",
+      "D": "990 é para dízima composta."
+    },
+    "explicacao_acerto": "Correto! Um período de 3 algarismos pede denominador 999.",
+    "explicacao_erro": "Cada algarismo do período corresponde a um 9 no denominador: 999.",
+    "imagem": {
+      "descricao": "Fluxograma trocando 0,121212... para 0,123123123...",
+      "arquivo": "9N1.10_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q129",
+    "habilidade": "9N1.10",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual será a fração geratriz se multiplicarmos 0,111... por 6 e simplificarmos?",
+    "alternativas": [
+      "2/3",
+      "6/10",
+      "3/9",
+      "1/6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O denominador inicial é 9, não 10.",
+      "C": "6 × 1 = 6, não 3.",
+      "D": "Inverteu a posição da fração."
+    },
+    "explicacao_acerto": "Correto! 6 × 1/9 = 6/9 = 2/3.",
+    "explicacao_erro": "Multiplique 6 × 1/9 = 6/9 e simplifique por 3: 2/3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q130",
+    "habilidade": "9N1.10",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada dízima periódica ao seu período.",
+    "correta": [
+      [
+        "0,444...",
+        "4"
+      ],
+      [
+        "0,232323...",
+        "23"
+      ],
+      [
+        "0,105105...",
+        "105"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O período é o menor bloco que se repete infinitamente.",
+    "explicacao_erro": "Observe os dígitos que se repetem logo após a vírgula.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q131",
+    "habilidade": "9N1.10",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A fração geratriz irredutível da dízima composta 0,2333... é ___.",
+    "alternativas": [
+      "7/30",
+      "23/99",
+      "21/99",
+      "23/90"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "23/99 seria 0,2323...",
+      "C": "O denominador da composta é 90, não 99.",
+      "D": "Esqueceu de subtrair o antiperíodo 2."
+    },
+    "explicacao_acerto": "Correto! (23 − 2)/90 = 21/90 = 7/30.",
+    "explicacao_erro": "Calcule (23 − 2)/90 = 21/90 e simplifique por 3: 7/30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q132",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Sofia simplificou a fração de 0,666... Em qual linha está o erro?",
+    "linhas": [
+      "0,666... = 6/9",
+      "Dividindo por 3: 6 ÷ 3 = 2",
+      "9 ÷ 3 = 3",
+      "Resultado: 3/2"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto.",
+      "3": "Correto."
+    },
+    "explicacao_acerto": "Correto! Numerador e denominador foram invertidos; o certo é 2/3.",
+    "explicacao_erro": "O 2 fica em cima e o 3 embaixo: 2/3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q133",
+    "habilidade": "9N1.10",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Gustavo classificou três dízimas. Em qual linha ele errou?",
+    "linhas": [
+      "0,333... é dízima periódica simples.",
+      "0,1666... é dízima periódica composta.",
+      "0,25 é dízima periódica simples."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto: não há antiperíodo.",
+      "2": "Correto: o 1 é o antiperíodo."
+    },
+    "explicacao_acerto": "Correto! 0,25 termina, então é um decimal exato, não dízima.",
+    "explicacao_erro": "Apenas decimais infinitos com repetição são dízimas periódicas; 0,25 é exato.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

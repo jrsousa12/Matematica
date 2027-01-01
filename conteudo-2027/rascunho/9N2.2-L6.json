@@ -1,0 +1,1421 @@
+[
+  {
+    "id": "9N2.2_q087",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe o cardápio resumido na tabela e ligue cada combinação ao número de escolhas possíveis.",
+    "correta": [
+      [
+        "Suco e salgado",
+        "6"
+      ],
+      [
+        "Suco e doce",
+        "8"
+      ],
+      [
+        "Salgado e doce",
+        "12"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2×3 = 6, 2×4 = 8 e 3×4 = 12.",
+    "explicacao_erro": "Multiplique as quantidades de cada categoria.",
+    "imagem": {
+      "descricao": "Tabela com 2 sucos, 3 salgados e 4 doces.",
+      "arquivo": "9N2.2_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q088",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O quadro mostra as opções de uniforme (camisas e bermudas). Calcule o total de combinações em dois passos.",
+    "passos": [
+      "Quantas camisas aparecem na tabela?",
+      "Quantas combinações de 1 camisa e 1 bermuda existem?"
+    ],
+    "correta": [
+      "3",
+      "6"
+    ],
+    "conta": "3 × 2",
+    "explicacao_acerto": "Correto! 3 camisas × 2 bermudas = 6 combinações.",
+    "explicacao_erro": "Multiplique o número de camisas (3) pelo de bermudas (2): 6.",
+    "imagem": {
+      "descricao": "Tabela com 3 camisas e 2 bermudas.",
+      "arquivo": "9N2.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q089",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Beto contou quantos caminhos vão da casa até a escola passando pela praça (figura). Em qual linha ele errou?",
+    "linhas": [
+      "Da casa à praça há 2 caminhos.",
+      "Da praça à escola há 3 caminhos.",
+      "Total de caminhos = 2 + 3",
+      "Total = 5 caminhos"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Confere com o diagrama.",
+      "2": "Confere com o diagrama.",
+      "4": "Segue o erro da linha 3; o certo é 6."
+    },
+    "explicacao_acerto": "Correto! Pelo princípio multiplicativo, fazemos 2 × 3 = 6 (não 2 + 3).",
+    "explicacao_erro": "Para combinar etapas sucessivas, multiplicamos as opções: 2 × 3 = 6.",
+    "imagem": {
+      "descricao": "Fluxograma com 2 caminhos até a praça e 3 até a escola.",
+      "arquivo": "9N2.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q090",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o total de combinações de três lojas. Coloque as lojas em ordem crescente de opções.",
+    "correta": [
+      "Loja B",
+      "Loja A",
+      "Loja C"
+    ],
+    "explicacao_acerto": "Correto! 6 < 12 < 18.",
+    "explicacao_erro": "Leia a altura de cada barra: B (6), A (12) e C (18).",
+    "imagem": {
+      "descricao": "Gráfico de barras: Loja A = 12, Loja B = 6, Loja C = 18.",
+      "arquivo": "9N2.2_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q091",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de senha usando apenas os algarismos do quadro (1, 2, 3 e 4) à sua quantidade.",
+    "correta": [
+      [
+        "2 dígitos com repetição",
+        "16"
+      ],
+      [
+        "2 dígitos distintos",
+        "12"
+      ],
+      [
+        "1 dígito",
+        "4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 4×4 = 16, 4×3 = 12 e 4.",
+    "explicacao_erro": "Com repetição use 4 × 4; sem repetição use 4 × 3.",
+    "imagem": {
+      "descricao": "Quatro cartões com os algarismos 1, 2, 3 e 4.",
+      "arquivo": "9N2.2_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q092",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra 3 camisetas e 4 calças. Se adicionarmos mais 1 calça, o total de looks possíveis vai:",
+    "alternativas": [
+      "aumentar em 3",
+      "aumentar em 1",
+      "dobrar",
+      "aumentar em 4"
+    ],
+    "correta": "A",
+    "conta": "3 × 1",
+    "explicacao_alternativas": {
+      "B": "Cada nova calça combina com todas as 3 camisetas.",
+      "C": "Dobrar exigiria passar de 4 para 8 calças.",
+      "D": "Aumentar em 4 ocorreria se adicionássemos 1 camiseta."
+    },
+    "explicacao_acerto": "Correto! De 3 × 4 = 12 passa para 3 × 5 = 15 (+3).",
+    "explicacao_erro": "Uma calça extra cria 3 novas combinações (uma com cada camiseta).",
+    "imagem": {
+      "descricao": "Tabela com 3 camisetas e 4 calças.",
+      "arquivo": "9N2.2_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q093",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os cartões e coloque os produtos em ordem crescente.",
+    "correta": [
+      "2 × 3",
+      "2 × 4",
+      "3 × 4",
+      "4 × 4"
+    ],
+    "explicacao_acerto": "Correto! 6 < 8 < 12 < 16.",
+    "explicacao_erro": "Multiplique cada par: 6, 8, 12 e 16.",
+    "imagem": {
+      "descricao": "Quatro cartões com 3×4, 2×3, 4×4 e 2×4.",
+      "arquivo": "9N2.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q094",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Luiza contou senhas de 3 dígitos distintos com 1, 2, 3, 4 e 5 (tabela). Em qual linha ela errou?",
+    "linhas": [
+      "1º dígito: 5 opções",
+      "2º dígito: 4 opções",
+      "3º dígito: 4 opções",
+      "Total: 5 × 4 × 4 = 80"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto: 5 disponíveis.",
+      "2": "Correto: restam 4.",
+      "4": "Segue o erro da linha 3; o certo é 5 × 4 × 3 = 60."
+    },
+    "explicacao_acerto": "Correto! Sem repetição, restam 3 opções no 3º dígito (5 × 4 × 3 = 60).",
+    "explicacao_erro": "Como os dígitos são distintos, as escolhas caem de 5 para 4 e depois para 3.",
+    "imagem": {
+      "descricao": "Tabela de dígitos disponíveis: 1, 2, 3, 4 e 5.",
+      "arquivo": "9N2.2_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q095",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque em ordem crescente o número de resultados possíveis.",
+    "correta": [
+      "1 moeda",
+      "2 moedas",
+      "1 dado",
+      "1 moeda e 1 dado"
+    ],
+    "explicacao_acerto": "Correto! 2 < 4 < 6 < 12.",
+    "explicacao_erro": "1 moeda = 2; 2 moedas = 2×2 = 4; 1 dado = 6; moeda e dado = 2×6 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q096",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Com os 3 algarismos da figura (2, 5 e 7), é possível formar ___ números pares de 2 dígitos com repetição.",
+    "alternativas": [
+      "9",
+      "6",
+      "3",
+      "2"
+    ],
+    "correta": "C",
+    "conta": "3 × 1",
+    "explicacao_alternativas": {
+      "A": "9 é o total de números (pares e ímpares).",
+      "B": "Apenas o 2 é par entre 2, 5 e 7.",
+      "D": "Na dezena valem todos os 3 algarismos."
+    },
+    "explicacao_acerto": "Correto! 3 opções na dezena e 1 opção (o 2) na unidade: 3 × 1 = 3.",
+    "explicacao_erro": "Para ser par, a unidade deve ser 2 (1 opção); a dezena pode ser 2, 5 ou 7 (3 opções).",
+    "imagem": {
+      "descricao": "Três cartões com os algarismos 2, 5 e 7.",
+      "arquivo": "9N2.2_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q097",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Pedro contou placas de 2 letras (dentre A, B, C) seguidas de 2 dígitos (dentre 1 e 2), sem restrição de repetição. Em qual linha está o erro?",
+    "linhas": [
+      "1ª letra: 3 opções",
+      "2ª letra: 3 opções",
+      "1º e 2º dígitos: 2 × 2 = 4",
+      "Total: 3 + 3 + 4 = 10"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto.",
+      "3": "Correto."
+    },
+    "explicacao_acerto": "Correto! Deve-se multiplicar: 3 × 3 × 4 = 36 placas.",
+    "explicacao_erro": "Multiplique todas as etapas: 3 × 3 × 2 × 2 = 36.",
+    "imagem": {
+      "descricao": "Fluxograma de placa: 2 letras (3 opções cada) e 2 dígitos (2 opções cada).",
+      "arquivo": "9N2.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q098",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma sorveteria há 4 sabores e 2 tipos de casquinha. Ana contou assim. Em qual linha ela errou?",
+    "linhas": [
+      "Sabores: 4 opções",
+      "Casquinhas: 2 opções",
+      "Total = 4 + 2 = 6"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! O total é 4 × 2 = 8 combinações.",
+    "explicacao_erro": "Multiplique sabores por casquinhas: 4 × 2 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q099",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra um código de 2 posições com 5 símbolos cada (25 códigos). Se passarmos para 3 posições com os mesmos 5 símbolos, o total ficará:",
+    "alternativas": [
+      "30",
+      "75",
+      "50",
+      "125"
+    ],
+    "correta": "D",
+    "conta": "5 × 5 × 5",
+    "explicacao_alternativas": {
+      "A": "Não se soma 5 ao total.",
+      "B": "Não se multiplica por 3.",
+      "C": "Não dobra apenas o total."
+    },
+    "explicacao_acerto": "Correto! 5 × 5 × 5 = 125 códigos.",
+    "explicacao_erro": "A cada nova posição multiplica-se por 5: 25 × 5 = 125.",
+    "imagem": {
+      "descricao": "Tabela com posições e 5 símbolos por posição.",
+      "arquivo": "9N2.2_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q100",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Num pódio com 3 finalistas (1º e 2º lugares), Carla contou assim. Onde está o erro?",
+    "linhas": [
+      "Para o 1º lugar há 3 opções.",
+      "Para o 2º lugar ainda há 3 opções.",
+      "Total = 3 × 3 = 9"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é 3 × 2 = 6."
+    },
+    "explicacao_acerto": "Correto! A mesma pessoa não pode ficar em 1º e 2º lugar; restam 2 opções.",
+    "explicacao_erro": "Sem repetição, há 3 × 2 = 6 pódios possíveis.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q101",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se jogarmos uma moeda uma vez a mais (de 2 para 3 lançamentos), o total de resultados possíveis vai:",
+    "alternativas": [
+      "aumentar em 1",
+      "dobrar (de 4 para 8)",
+      "aumentar em 2",
+      "triplicar"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Cada novo lançamento multiplica as opções por 2.",
+      "C": "Passa de 4 para 8 (+4), não +2.",
+      "D": "O fator é 2, não 3."
+    },
+    "explicacao_acerto": "Correto! 2 × 2 = 4 e 2 × 2 × 2 = 8 (dobra).",
+    "explicacao_erro": "Cada lançamento tem 2 faces, logo multiplica o total por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q102",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No menu do restaurante da figura, escolhendo 1 entrada, 1 prato e 1 bebida, há ___ refeições completas.",
+    "alternativas": [
+      "9",
+      "12",
+      "24",
+      "18"
+    ],
+    "correta": "C",
+    "conta": "2 × 3 × 4",
+    "explicacao_alternativas": {
+      "A": "9 é a soma 2 + 3 + 4.",
+      "B": "12 é 3 × 4 sem multiplicar pelas entradas.",
+      "D": "18 é erro de multiplicação."
+    },
+    "explicacao_acerto": "Correto! 2 × 3 × 4 = 24 refeições.",
+    "explicacao_erro": "Multiplique as opções das três etapas: 2 × 3 × 4 = 24.",
+    "imagem": {
+      "descricao": "Tabela com 2 entradas, 3 pratos e 4 bebidas.",
+      "arquivo": "9N2.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q103",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os cartões e coloque as quantidades de senhas em ordem crescente.",
+    "correta": [
+      "2²",
+      "3²",
+      "2⁴",
+      "3³"
+    ],
+    "explicacao_acerto": "Correto! 4 < 9 < 16 < 27.",
+    "explicacao_erro": "Calcule: 2² = 4, 3² = 9, 2⁴ = 16 e 3³ = 27.",
+    "imagem": {
+      "descricao": "Quatro cartões com 2⁴, 3², 2² e 3³.",
+      "arquivo": "9N2.2_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q104",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um estojo tem 3 canetas azuis e 4 lápis. Depois entram 2 borrachas. Quantos kits (1 caneta, 1 lápis e 1 borracha) existem?",
+    "passos": [
+      "Quantos pares de 1 caneta e 1 lápis existem?",
+      "Quantos kits completos (com 1 borracha) existem?"
+    ],
+    "correta": [
+      "12",
+      "24"
+    ],
+    "conta": "3 × 4 × 2",
+    "explicacao_acerto": "Correto! 3 × 4 = 12 e 12 × 2 = 24 kits.",
+    "explicacao_erro": "Multiplique em etapas: 3 × 4 = 12; depois 12 × 2 = 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q105",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Rafael contou anagramas de 3 letras usando A, B e C sem repetir (quadro). Em qual linha está o erro?",
+    "linhas": [
+      "1ª letra: 3 opções",
+      "2ª letra: 2 opções",
+      "3ª letra: 1 opção",
+      "Total: 3 + 2 + 1 = 6"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto.",
+      "3": "Correto."
+    },
+    "explicacao_acerto": "Correto! A operação correta é multiplicação (3 × 2 × 1 = 6), não soma.",
+    "explicacao_erro": "Apesar de coincidir numericamente neste caso, o princípio exige multiplicação (3 × 2 × 1).",
+    "imagem": {
+      "descricao": "Quadro mostrando a contagem de anagramas de ABC.",
+      "arquivo": "9N2.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q106",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Com base no quadro (algarismos 0, 1, 2 e 3), ligue cada regra ao total de números de 2 dígitos (não começando por 0).",
+    "correta": [
+      [
+        "Com repetição",
+        "12"
+      ],
+      [
+        "Distintos",
+        "9"
+      ],
+      [
+        "Pares com repetição",
+        "6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3×4 = 12; 3×3 = 9; 3×2 = 6 (terminando em 0 ou 2).",
+    "explicacao_erro": "A dezena tem 3 opções (1, 2 ou 3); ajuste a unidade conforme a restrição.",
+    "imagem": {
+      "descricao": "Quatro cartões com os algarismos 0, 1, 2 e 3.",
+      "arquivo": "9N2.2_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q107",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque em ordem crescente o total de combinações.",
+    "correta": [
+      "2×2",
+      "2×3",
+      "3×3",
+      "2×5"
+    ],
+    "explicacao_acerto": "Correto! 4 < 6 < 9 < 10.",
+    "explicacao_erro": "Calcule cada produto: 4, 6, 9 e 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q108",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene do menor para o maior.",
+    "correta": [
+      "1×5",
+      "2×4",
+      "3×3",
+      "3×5"
+    ],
+    "explicacao_acerto": "Correto! 5 < 8 < 9 < 15.",
+    "explicacao_erro": "Calcule os produtos: 5, 8, 9 e 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q109",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Clara tem 2 saias e 5 blusas. Ela calculou os looks assim. Em qual linha errou?",
+    "linhas": [
+      "Saias: 2 opções",
+      "Blusas: 5 opções",
+      "Looks = 2 + 5 = 7"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! Deve-se multiplicar: 2 × 5 = 10 looks.",
+    "explicacao_erro": "Multiplique as opções de saia e blusa: 2 × 5 = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q110",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um cadeado tem 2 rodas com 5 dígitos cada (tabela). Se trocarmos por 2 rodas com 10 dígitos cada, o total de combinações:",
+    "alternativas": [
+      "dobra (para 50)",
+      "quadruplica (para 100)",
+      "fica 10 vezes maior",
+      "aumenta em 10"
+    ],
+    "correta": "B",
+    "conta": "10 × 10",
+    "explicacao_alternativas": {
+      "A": "Dobra em cada roda, então no total multiplica por 2 × 2 = 4.",
+      "C": "10² = 100, que é 4 vezes 25.",
+      "D": "Passa de 25 para 100 (+75)."
+    },
+    "explicacao_acerto": "Correto! 5×5 = 25 e 10×10 = 100 (quadruplica).",
+    "explicacao_erro": "Dobrar as opções nas 2 rodas multiplica o total por 2² = 4.",
+    "imagem": {
+      "descricao": "Tabela comparando cadeado de 5 dígitos por roda e 10 dígitos por roda.",
+      "arquivo": "9N2.2_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q111",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada escolha a seu total de possibilidades.",
+    "correta": [
+      [
+        "3 shorts e 2 camisetas",
+        "6"
+      ],
+      [
+        "4 shorts e 2 camisetas",
+        "8"
+      ],
+      [
+        "5 shorts e 2 camisetas",
+        "10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3×2 = 6, 4×2 = 8 e 5×2 = 10.",
+    "explicacao_erro": "Multiplique o número de shorts por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q112",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lançando uma moeda e um dado comum de 6 faces, existem ___ resultados possíveis.",
+    "alternativas": [
+      "12",
+      "8",
+      "6",
+      "14"
+    ],
+    "correta": "A",
+    "conta": "2 × 6",
+    "explicacao_alternativas": {
+      "B": "8 é a soma 2 + 6.",
+      "C": "6 é só o número de faces do dado.",
+      "D": "Erro de multiplicação."
+    },
+    "explicacao_acerto": "Correto! 2 × 6 = 12 resultados.",
+    "explicacao_erro": "Multiplique as 2 faces da moeda pelas 6 do dado: 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q113",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se uma lanchonete tem 3 lanches e dobra para 6, mantendo 2 bebidas, o total de combos vai:",
+    "alternativas": [
+      "permanecer igual",
+      "dobrar",
+      "triplicar",
+      "quadruplicar"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Mais lanches geram mais combos.",
+      "C": "Só dobrou uma categoria.",
+      "D": "Quadruplicar ocorreria se as duas dobrassem."
+    },
+    "explicacao_acerto": "Correto! De 3 × 2 = 6 passa para 6 × 2 = 12.",
+    "explicacao_erro": "Dobrar uma das etapas dobra o produto final.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q114",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe o gráfico de opções de uma prova e ligue cada item ao total de maneiras de responder.",
+    "correta": [
+      [
+        "2 questões V/F",
+        "4"
+      ],
+      [
+        "3 questões V/F",
+        "8"
+      ],
+      [
+        "4 questões V/F",
+        "16"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2² = 4, 2³ = 8 e 2⁴ = 16.",
+    "explicacao_erro": "Cada questão V/F tem 2 opções; multiplique 2 por si mesmo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q115",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para ir de A a C passando por B, há 4 ônibus de A a B e 2 de B a C. O total de viagens possíveis é ___.",
+    "alternativas": [
+      "8",
+      "6",
+      "10",
+      "16"
+    ],
+    "correta": "A",
+    "conta": "4 × 2",
+    "explicacao_alternativas": {
+      "B": "6 é a soma 4 + 2.",
+      "C": "Erro de multiplicação.",
+      "D": "16 seria 4 × 4."
+    },
+    "explicacao_acerto": "Correto! 4 × 2 = 8 viagens.",
+    "explicacao_erro": "Multiplique as etapas: 4 × 2 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q116",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela lista os tipos de pizza. Quantos pedidos diferentes de 1 massa, 1 queijo, um 1º sabor e um 2º sabor diferente (a ordem dos sabores importa) existem?",
+    "passos": [
+      "Quantas combinações de 1 massa e 1 queijo existem?",
+      "Multiplicando pelos pares ordenados de sabores (4 × 3), qual é o total?"
+    ],
+    "correta": [
+      "6",
+      "72"
+    ],
+    "conta": "2 × 3 × 4 × 3",
+    "explicacao_acerto": "Correto! 2 × 3 = 6 e 6 × 12 = 72 pedidos ordenados.",
+    "explicacao_erro": "Multiplique 2 massas × 3 queijos = 6; depois × (4 × 3) = 72.",
+    "imagem": {
+      "descricao": "Tabela com 2 massas, 3 queijos e 4 sabores.",
+      "arquivo": "9N2.2_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q117",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No fluxograma há 3 tipos de capa e 4 cores. Se incluirmos mais 2 opções de tamanho, o total de cadernos será multiplicado por:",
+    "alternativas": [
+      "2",
+      "12",
+      "14",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "12 é o total anterior (3 × 4).",
+      "C": "14 seria soma (12 + 2).",
+      "D": "Não se multiplica 2 × 3."
+    },
+    "explicacao_acerto": "Correto! Uma nova etapa com 2 opções multiplica o total por 2 (12 → 24).",
+    "explicacao_erro": "Pelo princípio multiplicativo, o novo fator é 2.",
+    "imagem": {
+      "descricao": "Fluxograma com 3 capas, 4 cores e mais 2 tamanhos.",
+      "arquivo": "9N2.2_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q118",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Usando os 4 algarismos do quadro (1, 2, 3 e 4) sem repetir, podemos formar ___ números ímpares de 2 dígitos.",
+    "alternativas": [
+      "12",
+      "6",
+      "8",
+      "4"
+    ],
+    "correta": "B",
+    "conta": "2 × 3",
+    "explicacao_alternativas": {
+      "A": "12 é o total de números distintos de 2 dígitos.",
+      "C": "8 permite repetição (4 × 2).",
+      "D": "Esqueceu que há 3 opções para a dezena."
+    },
+    "explicacao_acerto": "Correto! 2 opções ímpares na unidade (1 ou 3) × 3 restantes na dezena = 6.",
+    "explicacao_erro": "Escolha a unidade primeiro (2 opções: 1 ou 3) e depois a dezena (3 restantes): 2 × 3 = 6.",
+    "imagem": {
+      "descricao": "Quatro cartões com os algarismos 1, 2, 3 e 4.",
+      "arquivo": "9N2.2_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q119",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Com 3 cores de mochila e 3 estojos diferentes, formam-se ___ conjuntos.",
+    "alternativas": [
+      "6",
+      "3",
+      "12",
+      "9"
+    ],
+    "correta": "D",
+    "conta": "3 × 3",
+    "explicacao_alternativas": {
+      "A": "6 é a soma 3 + 3.",
+      "B": "Cada cor combina com os 3 estojos.",
+      "C": "Erro de multiplicação."
+    },
+    "explicacao_acerto": "Correto! 3 × 3 = 9 conjuntos.",
+    "explicacao_erro": "Multiplique as mochilas pelos estojos: 3 × 3 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q120",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela de 2 pares de tênis e 3 meias, se uma meia for descartada, restarão:",
+    "alternativas": [
+      "5 combinações",
+      "4 combinações",
+      "3 combinações",
+      "2 combinações"
+    ],
+    "correta": "B",
+    "conta": "2 × 2",
+    "explicacao_alternativas": {
+      "A": "6 − 1 não é o método correto; perde-se 1 par por tênis.",
+      "C": "Restam 2 pares de tênis e 2 meias.",
+      "D": "2 é o número de meias, não de combinações."
+    },
+    "explicacao_acerto": "Correto! 2 × 2 = 4 combinações.",
+    "explicacao_erro": "Com 2 tênis e 2 meias restantes: 2 × 2 = 4.",
+    "imagem": {
+      "descricao": "Tabela com 2 tênis e 3 meias.",
+      "arquivo": "9N2.2_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q121",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as etapas para escolher um filme no cinema. Calcule o total em dois passos.",
+    "passos": [
+      "Quantos pares de sala e horário existem?",
+      "Multiplicando pelos 2 filmes disponíveis, qual é o total?"
+    ],
+    "correta": [
+      "6",
+      "12"
+    ],
+    "conta": "2 × 3 × 2",
+    "explicacao_acerto": "Correto! 2 × 3 = 6 e 6 × 2 = 12 escolhas.",
+    "explicacao_erro": "Multiplique 2 × 3 = 6 e depois 6 × 2 = 12.",
+    "imagem": {
+      "descricao": "Tabela com 2 salas, 3 horários e 2 filmes.",
+      "arquivo": "9N2.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q122",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Quantos códigos de 2 letras distintas podem ser feitos com as letras do quadro?",
+    "passos": [
+      "Quantas opções há para a 1ª letra?",
+      "Qual é o total de códigos distintos?"
+    ],
+    "correta": [
+      "5",
+      "20"
+    ],
+    "conta": "5 × 4",
+    "explicacao_acerto": "Correto! 5 opções × 4 restantes = 20 códigos.",
+    "explicacao_erro": "Sem repetição: 5 × 4 = 20.",
+    "imagem": {
+      "descricao": "Cinco cartões com as letras A, B, C, D e E.",
+      "arquivo": "9N2.2_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q123",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as quantidades de possibilidades em ordem decrescente.",
+    "correta": [
+      "4 × 5",
+      "3 × 5",
+      "2 × 6",
+      "3 × 3"
+    ],
+    "explicacao_acerto": "Correto! 20 > 15 > 12 > 9.",
+    "explicacao_erro": "Calcule: 20, 15, 12 e 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q124",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Calcule quantos resultados existem ao lançar 1 dado (6 faces) e 2 moedas (fluxograma).",
+    "passos": [
+      "Quantos resultados têm as 2 moedas juntas?",
+      "Qual é o total junto com o dado?"
+    ],
+    "correta": [
+      "4",
+      "24"
+    ],
+    "conta": "4 × 6",
+    "explicacao_acerto": "Correto! 2 × 2 = 4 e 4 × 6 = 24.",
+    "explicacao_erro": "As 2 moedas dão 2 × 2 = 4; multiplicando por 6 faces do dado dá 24.",
+    "imagem": {
+      "descricao": "Fluxograma com moeda, moeda e dado.",
+      "arquivo": "9N2.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q125",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Usando os dados da tabela, ligue cada situação ao número de resultados.",
+    "correta": [
+      [
+        "1 dado",
+        "6"
+      ],
+      [
+        "2 dados",
+        "36"
+      ],
+      [
+        "1 dado e 1 moeda",
+        "12"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 6, 6×6 = 36 e 6×2 = 12.",
+    "explicacao_erro": "Multiplique as possibilidades de cada objeto lançado.",
+    "imagem": {
+      "descricao": "Tabela com resultados de dado e moeda.",
+      "arquivo": "9N2.2_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q126",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Numa senha de 2 letras usando 4 letras disponíveis, comparar com e sem repetição dá uma diferença de:",
+    "alternativas": [
+      "2",
+      "8",
+      "12",
+      "4"
+    ],
+    "correta": "D",
+    "conta": "16 - 12",
+    "explicacao_alternativas": {
+      "A": "16 − 12 = 4, não 2.",
+      "B": "8 é metade de 16.",
+      "C": "12 é o total sem repetição."
+    },
+    "explicacao_acerto": "Correto! Com repetição: 16; sem repetição: 12; diferença = 4.",
+    "explicacao_erro": "Calcule 4×4 = 16 e 4×3 = 12; subtraindo, temos 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q127",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se um sorvete pode ser servido em 2 potes e 5 sabores, existem ___ opções.",
+    "alternativas": [
+      "7",
+      "12",
+      "10",
+      "8"
+    ],
+    "correta": "C",
+    "conta": "2 × 5",
+    "explicacao_alternativas": {
+      "A": "7 é a soma 2 + 5.",
+      "B": "Erro de tabuada.",
+      "D": "Erro de tabuada."
+    },
+    "explicacao_acerto": "Correto! 2 × 5 = 10 opções.",
+    "explicacao_erro": "Multiplique 2 × 5 = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q128",
+    "habilidade": "9N2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Bruno contou quantas senhas de 2 dígitos com 1, 2, 3 e 4 não têm dígito repetido. Onde está o erro?",
+    "linhas": [
+      "1º dígito: 4 opções",
+      "2º dígito: 4 opções",
+      "Total = 16"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é 12."
+    },
+    "explicacao_acerto": "Correto! Sem repetição, o 2º dígito tem apenas 3 opções (4 × 3 = 12).",
+    "explicacao_erro": "Subtraia 1 opção já usada na primeira posição.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q129",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada compra ao número de pares possíveis.",
+    "correta": [
+      [
+        "2 copos e 4 canudos",
+        "8"
+      ],
+      [
+        "3 copos e 4 canudos",
+        "12"
+      ],
+      [
+        "5 copos e 4 canudos",
+        "20"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2×4 = 8, 3×4 = 12 e 5×4 = 20.",
+    "explicacao_erro": "Multiplique a quantidade de copos por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q130",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma banda tem 4 cantores e precisa escolher 1 solista e 1 vocal de apoio (distintos), além de 3 músicas de abertura (1 por vez). Quantas duplas de cantores vezes músicas existem?",
+    "passos": [
+      "Quantas duplas (solista e apoio) existem?",
+      "Multiplicando pelas 3 músicas, qual é o total?"
+    ],
+    "correta": [
+      "12",
+      "36"
+    ],
+    "conta": "4 × 3 × 3",
+    "explicacao_acerto": "Correto! 4 × 3 = 12 duplas e 12 × 3 = 36 aberturas.",
+    "explicacao_erro": "Duplas ordenadas: 4 × 3 = 12; multiplicando por 3 músicas dá 36.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q131",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Com 5 tipos de pão e 3 recheios, existem ___ sanduíches simples.",
+    "alternativas": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correta": "D",
+    "conta": "5 × 3",
+    "explicacao_alternativas": {
+      "A": "8 é a soma 5 + 3.",
+      "B": "Erro de tabuada.",
+      "C": "Erro de tabuada."
+    },
+    "explicacao_acerto": "Correto! 5 × 3 = 15 sanduíches.",
+    "explicacao_erro": "Multiplique 5 × 3 = 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q132",
+    "habilidade": "9N2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada contagem ao resultado correto.",
+    "correta": [
+      [
+        "2 × 2 × 2",
+        "8"
+      ],
+      [
+        "2 × 3 × 3",
+        "18"
+      ],
+      [
+        "2 × 2 × 3",
+        "12"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 8, 18 e 12.",
+    "explicacao_erro": "Multiplique os três fatores de cada expressão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q133",
+    "habilidade": "9N2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lançando 2 moedas diferentes, o total de resultados possíveis é ___.",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correta": "C",
+    "conta": "2 × 2",
+    "explicacao_alternativas": {
+      "A": "2 é só para uma moeda.",
+      "B": "A ordem importa aqui: CC, CK, KC e KK.",
+      "D": "6 é para um dado."
+    },
+    "explicacao_acerto": "Correto! 2 × 2 = 4 resultados.",
+    "explicacao_erro": "Multiplique 2 opções da primeira moeda por 2 da segunda: 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q134",
+    "habilidade": "9N2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Coloque em ordem crescente o total de códigos de 2 dígitos com repetição.",
+    "correta": [
+      "2 dígitos",
+      "3 dígitos",
+      "4 dígitos",
+      "5 dígitos"
+    ],
+    "explicacao_acerto": "Correto! 2² < 3² < 4² < 5².",
+    "explicacao_erro": "Multiplique o número de opções por ele mesmo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q135",
+    "habilidade": "9N2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se uma prova tem 3 questões de V/F e ganha mais 1 questão V/F, o total de gabaritos possíveis:",
+    "alternativas": [
+      "dobra (de 8 para 16)",
+      "aumenta em 1",
+      "aumenta em 2",
+      "triplica"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Cada questão V/F multiplica por 2.",
+      "C": "8 → 16 aumenta em 8.",
+      "D": "O fator é 2, não 3."
+    },
+    "explicacao_acerto": "Correto! 2³ = 8 e 2⁴ = 16 (dobra).",
+    "explicacao_erro": "Uma questão V/F a mais dobra o total de combinações.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.2_q136",
+    "habilidade": "9N2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um artista escolhe 1 cor de tinta (dentre 3) e 1 pincel (dentre 4). Depois escolhe 1 tela (dentre 2). Calcule em dois passos.",
+    "passos": [
+      "Quantos pares de tinta e pincel existem?",
+      "Qual é o total com as 2 telas?"
+    ],
+    "correta": [
+      "12",
+      "24"
+    ],
+    "conta": "3 × 4 × 2",
+    "explicacao_acerto": "Correto! 3 × 4 = 12 e 12 × 2 = 24 escolhas.",
+    "explicacao_erro": "Multiplique 3 × 4 = 12 e depois 12 × 2 = 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

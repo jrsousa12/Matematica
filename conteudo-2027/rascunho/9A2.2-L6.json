@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "9A2.2_q086",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para calcular o valor numérico de 3x + 5 quando x = 4.",
+    "correta": [
+      "Substituir x por 4: 3·4 + 5",
+      "Multiplicar: 12 + 5",
+      "Somar: 17"
+    ],
+    "explicacao_acerto": "Correto! Primeiro substituímos, depois multiplicamos e por fim somamos.",
+    "explicacao_erro": "Siga a ordem das operações: multiplicação antes da adição.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q087",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno calculou x² − 2x para x = −3. Em qual linha está o erro?",
+    "linhas": [
+      "(−3)² − 2·(−3)",
+      "= −9 + 6",
+      "= −3"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, (−3)² = +9 (não −9), logo o resultado é 9 + 6 = 15.",
+    "explicacao_erro": "Número negativo elevado ao quadrado é positivo: (−3)² = 9.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro (−3)² = −9.",
+      "arquivo": "9A2.2_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q088",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para x = 2, ligue cada expressão ao seu valor numérico.",
+    "correta": [
+      [
+        "x + 5",
+        "7"
+      ],
+      [
+        "3x",
+        "6"
+      ],
+      [
+        "x²",
+        "4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2+5=7, 3·2=6 e 2²=4.",
+    "explicacao_erro": "Substitua x = 2 em cada expressão.",
+    "imagem": {
+      "descricao": "Cartões com x + 5, 3x e x².",
+      "arquivo": "9A2.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q089",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Calcule 2 + 3x para x = 4. Em qual linha está o erro do aluno?",
+    "linhas": [
+      "2 + 3 · 4",
+      "5 · 4",
+      "20"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deve-se multiplicar antes de somar: 2 + 12 = 14.",
+    "explicacao_erro": "A multiplicação (3 · 4 = 12) tem prioridade sobre a soma.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro de prioridade operacional.",
+      "arquivo": "9A2.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q090",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, o custo C = 10 + 4x para x = 5 vale R$ ___.",
+    "alternativas": [
+      "20",
+      "24",
+      "26",
+      "30"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4·5=20, falta +10.",
+      "B": "4·5+4=24.",
+      "C": "10+16=26."
+    },
+    "explicacao_acerto": "Correto! 10 + 4·5 = 10 + 20 = R$ 30.",
+    "explicacao_erro": "Multiplique 4 por 5 (20) e some 10 (30).",
+    "imagem": {
+      "descricao": "Tabela com fórmula C = 10 + 4x e x = 5.",
+      "arquivo": "9A2.2_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q091",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A área de um retângulo é A = b · h (tabela). Calcule para b = 8 e h = 5.",
+    "passos": [
+      "Qual é o valor de b na tabela?",
+      "Qual é o valor da área?"
+    ],
+    "correta": [
+      "8",
+      "40"
+    ],
+    "conta": "8 * 5",
+    "explicacao_acerto": "Correto! 8 · 5 = 40.",
+    "explicacao_erro": "Multiplique base (8) por altura (5): 40.",
+    "imagem": {
+      "descricao": "Tabela com b = 8, h = 5 e fórmula A = b · h.",
+      "arquivo": "9A2.2_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q092",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de x pelo resultado de 2x + 1, do menor resultado para o maior.",
+    "correta": [
+      "x = −1",
+      "x = 0",
+      "x = 3"
+    ],
+    "explicacao_acerto": "Correto! −1 < 1 < 7.",
+    "explicacao_erro": "Substitua cada valor de x em 2x + 1.",
+    "imagem": {
+      "descricao": "Cartões com x = 3, x = −1 e x = 0.",
+      "arquivo": "9A2.2_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q093",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se a = 2 e b = −3 (tabela), o valor numérico de a − b é:",
+    "alternativas": [
+      "5",
+      "−1",
+      "1",
+      "−5"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2 + (−3) = −1.",
+      "C": "Inverteu o sinal.",
+      "D": "−2 − 3 = −5."
+    },
+    "explicacao_acerto": "Correto! 2 − (−3) = 2 + 3 = 5.",
+    "explicacao_erro": "Subtrair um número negativo equivale a somar: 2 + 3 = 5.",
+    "imagem": {
+      "descricao": "Tabela com a = 2, b = −3 e expressão a − b.",
+      "arquivo": "9A2.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q094",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para x = −2, ligue cada expressão ao seu valor numérico.",
+    "correta": [
+      [
+        "x²",
+        "4"
+      ],
+      [
+        "−x²",
+        "−4"
+      ],
+      [
+        "x³",
+        "−8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! (−2)²=4, −(−2)²=−4 e (−2)³=−8.",
+    "explicacao_erro": "Cuidado com a posição do sinal negativo em relação à potência.",
+    "imagem": {
+      "descricao": "Cartões com x², −x² e x³.",
+      "arquivo": "9A2.2_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q095",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na fórmula do perímetro P = 2(b + h), para b = 6,5 e h = 3,5 (tabela), P vale ___.",
+    "alternativas": [
+      "20",
+      "10",
+      "13",
+      "23"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10 é apenas b + h.",
+      "C": "2·6,5 = 13.",
+      "D": "Erro na soma decimal."
+    },
+    "explicacao_acerto": "Correto! 6,5 + 3,5 = 10 → 2 · 10 = 20.",
+    "explicacao_erro": "Some b + h (10) e multiplique por 2 (20).",
+    "imagem": {
+      "descricao": "Tabela com b = 6,5, h = 3,5 e P = 2(b + h).",
+      "arquivo": "9A2.2_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q096",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Calcule o valor de Δ = b² − 4ac para a = 1, b = 5 e c = 6 (tabela).",
+    "passos": [
+      "Quanto vale b²?",
+      "Qual é o valor final de Δ?"
+    ],
+    "correta": [
+      "25",
+      "1"
+    ],
+    "conta": "5 * 5 - 4 * 1 * 6",
+    "explicacao_acerto": "Correto! 25 − 24 = 1.",
+    "explicacao_erro": "b² = 25 e 4ac = 24 → 25 − 24 = 1.",
+    "imagem": {
+      "descricao": "Tabela com a = 1, b = 5, c = 6 e fórmula Δ = b² − 4ac.",
+      "arquivo": "9A2.2_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q097",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para a = 3 e b = 2, ligue cada expressão ao valor correto.",
+    "correta": [
+      [
+        "a² + b²",
+        "13"
+      ],
+      [
+        "(a + b)²",
+        "25"
+      ],
+      [
+        "a² − b²",
+        "5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 9+4=13, 5²=25 e 9−4=5.",
+    "explicacao_erro": "Respeite os parênteses em (a + b)².",
+    "imagem": {
+      "descricao": "Cartões com a²+b², (a+b)² e a²−b².",
+      "arquivo": "9A2.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q098",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, para F = 1,8C + 32, quando C = 10°C, a temperatura em Fahrenheit é ___°F.",
+    "alternativas": [
+      "42",
+      "48",
+      "50",
+      "52"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "10+32=42.",
+      "B": "Erro em 1,8·10.",
+      "D": "18+34=52."
+    },
+    "explicacao_acerto": "Correto! 1,8 · 10 + 32 = 18 + 32 = 50°F.",
+    "explicacao_erro": "Multiplique 1,8 por 10 (18) e some 32 (50).",
+    "imagem": {
+      "descricao": "Tabela com fórmula F = 1,8C + 32 e C = 10.",
+      "arquivo": "9A2.2_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q099",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O valor numérico de (x + 2)/3 para x = 7 (fluxo) é ___.",
+    "alternativas": [
+      "2",
+      "9",
+      "3",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "6 ÷ 3 = 2.",
+      "B": "9 é só o numerador.",
+      "D": "12 ÷ 3 = 4."
+    },
+    "explicacao_acerto": "Correto! (7 + 2) ÷ 3 = 9 ÷ 3 = 3.",
+    "explicacao_erro": "Some 7 + 2 (9) e divida por 3 (3).",
+    "imagem": {
+      "descricao": "Fluxo x = 7 → +2 → ÷3.",
+      "arquivo": "9A2.2_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q100",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um estudante calculou 4x − y para x = 2 e y = −3. Onde está o erro?",
+    "linhas": [
+      "4(2) − (−3)",
+      "8 − 3",
+      "5"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, −(−3) = +3, então o correto é 8 + 3 = 11.",
+    "explicacao_erro": "Menos vezes menos dá mais: 8 + 3 = 11.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro em 8 − 3.",
+      "arquivo": "9A2.2_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q101",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de x pelo resultado de 10 − x, do menor resultado para o maior.",
+    "correta": [
+      "x = 8",
+      "x = 5",
+      "x = 2"
+    ],
+    "explicacao_acerto": "Correto! 2 < 5 < 8.",
+    "explicacao_erro": "Quanto maior o valor de x, menor o resultado de 10 − x.",
+    "imagem": {
+      "descricao": "Cartões com x = 2, 5 e 8.",
+      "arquivo": "9A2.2_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q102",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para a = 4 e b = 1 (tabela), o valor de 2a + 3b é ___.",
+    "alternativas": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "2·4+1=9.",
+      "B": "4+6=10.",
+      "D": "4·3=12."
+    },
+    "explicacao_acerto": "Correto! 2(4) + 3(1) = 8 + 3 = 11.",
+    "explicacao_erro": "Multiplique 2·4 = 8 e 3·1 = 3; depois some.",
+    "imagem": {
+      "descricao": "Tabela com a = 4, b = 1 e 2a + 3b.",
+      "arquivo": "9A2.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q103",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule 3x² para x = 2. Identifique a linha errada.",
+    "linhas": [
+      "3 · 2²",
+      "(3 · 2)² = 6²",
+      "36"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, a potência é só no x: 3 · 4 = 12 (não 36).",
+    "explicacao_erro": "Primeiro resolva 2² = 4, depois multiplique por 3.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro (3·2)².",
+      "arquivo": "9A2.2_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q104",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para x = 0, ligue cada expressão ao seu valor.",
+    "correta": [
+      [
+        "5x + 3",
+        "3"
+      ],
+      [
+        "2x",
+        "0"
+      ],
+      [
+        "x − 4",
+        "−4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Em x = 0, sobra apenas o termo constante.",
+    "explicacao_erro": "Todo termo multiplicado por 0 zera.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q105",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se x = 1, o valor de x⁵ + x³ + x é:",
+    "alternativas": [
+      "9",
+      "1",
+      "5",
+      "3"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Somou os expoentes.",
+      "B": "Faltou somar as três parcelas.",
+      "C": "1⁵ = 1, não 3."
+    },
+    "explicacao_acerto": "Correto! 1 + 1 + 1 = 3.",
+    "explicacao_erro": "Qualquer potência de 1 é igual a 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q106",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na fórmula da área do triângulo A = (b·h)/2 (tabela), com b = 10 e h = 6, A vale:",
+    "alternativas": [
+      "60",
+      "30",
+      "16",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir por 2.",
+      "C": "10+6=16.",
+      "D": "16÷2=8."
+    },
+    "explicacao_acerto": "Correto! (10 · 6) ÷ 2 = 60 ÷ 2 = 30.",
+    "explicacao_erro": "Multiplique base por altura e divida por 2.",
+    "imagem": {
+      "descricao": "Tabela com b = 10, h = 6 e A = (b·h)/2.",
+      "arquivo": "9A2.2_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q107",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para x = 1/2 (tabela), o valor de 4x + 2 é ___.",
+    "alternativas": [
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2 é só 4·(1/2).",
+      "C": "Seria para x=1.",
+      "D": "Erro na fração."
+    },
+    "explicacao_acerto": "Correto! 4 · (1/2) + 2 = 2 + 2 = 4.",
+    "explicacao_erro": "Metade de 4 é 2; somando 2 dá 4.",
+    "imagem": {
+      "descricao": "Tabela com x = 1/2 e expressão 4x + 2.",
+      "arquivo": "9A2.2_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q108",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno substituiu x = 3 em 2(x + 1). Onde está o erro?",
+    "linhas": [
+      "2(3 + 1)",
+      "2 · 3 + 1",
+      "7"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deve resolver os parênteses primeiro: 2 · 4 = 8.",
+    "explicacao_erro": "Resolva 3 + 1 = 4 antes de multiplicar por 2.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro ao substituir x = 3 em 2(x + 1).",
+      "arquivo": "9A2.2_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q109",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se a = 6 e b = 2 (tabela), o valor de a/b + a·b é ___.",
+    "alternativas": [
+      "12",
+      "15",
+      "18",
+      "9"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "12 é só a·b.",
+      "C": "6+12=18.",
+      "D": "6+3=9."
+    },
+    "explicacao_acerto": "Correto! 6/2 = 3 e 6·2 = 12 → 3 + 12 = 15.",
+    "explicacao_erro": "Calcule 6÷2 (3) e 6·2 (12), depois some.",
+    "imagem": {
+      "descricao": "Tabela com a = 6, b = 2 e a/b + a·b.",
+      "arquivo": "9A2.2_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q110",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor numérico de 7x para x = 3?",
+    "alternativas": [
+      "10",
+      "14",
+      "24",
+      "21"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "7+3=10.",
+      "B": "7·2=14.",
+      "C": "7·3 ≠ 24."
+    },
+    "explicacao_acerto": "Correto! 7 · 3 = 21.",
+    "explicacao_erro": "Multiplique 7 por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q111",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para x = 5, ligue cada expressão ao seu valor.",
+    "correta": [
+      [
+        "x² − 5",
+        "20"
+      ],
+      [
+        "2x + 3",
+        "13"
+      ],
+      [
+        "10 − x",
+        "5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 25−5=20, 10+3=13 e 10−5=5.",
+    "explicacao_erro": "Substitua x = 5 em cada uma.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q112",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se m = 10 e n = 4, quanto vale m − 2n?",
+    "alternativas": [
+      "12",
+      "2",
+      "6",
+      "−2"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "10+2=12.",
+      "C": "10−4=6.",
+      "D": "Inverteu a subtração."
+    },
+    "explicacao_acerto": "Correto! 10 − 2·4 = 10 − 8 = 2.",
+    "explicacao_erro": "Multiplique 2·4 = 8 e subtraia de 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q113",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para y = 0, o valor de 9y − 5 é:",
+    "alternativas": [
+      "−5",
+      "5",
+      "0",
+      "4"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Perdeu o sinal negativo.",
+      "C": "9·0 = 0, falta −5.",
+      "D": "9−5=4."
+    },
+    "explicacao_acerto": "Correto! 9·0 − 5 = 0 − 5 = −5.",
+    "explicacao_erro": "Mantenha o sinal negativo do −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q114",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 5x − 3 para x = 4.",
+    "passos": [
+      "Quanto vale 5 · 4?",
+      "Qual é o valor de 5x − 3?"
+    ],
+    "correta": [
+      "20",
+      "17"
+    ],
+    "conta": "5 * 4 - 3",
+    "explicacao_acerto": "Correto! 20 − 3 = 17.",
+    "explicacao_erro": "Multiplique 5·4 (20) e subtraia 3 (17).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q115",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para x = 2, ordene as expressões do menor para o maior valor numérico.",
+    "correta": [
+      "x − 3",
+      "2x",
+      "x² + 5"
+    ],
+    "explicacao_acerto": "Correto! −1 < 4 < 9.",
+    "explicacao_erro": "Calcule cada expressão para x = 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q116",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se x = −1, o valor de x³ + 1 é:",
+    "alternativas": [
+      "2",
+      "0",
+      "−2",
+      "1"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "(−1)³ = −1, não +1.",
+      "C": "−1 − 1 = −2.",
+      "D": "Falta o −1."
+    },
+    "explicacao_acerto": "Correto! (−1)³ + 1 = −1 + 1 = 0.",
+    "explicacao_erro": "Expoente ímpar mantém o sinal negativo: (−1)³ = −1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q117",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os resultados de 3x para x = 1, 2, 3 e 4.",
+    "correta": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "explicacao_acerto": "Correto! 3, 6, 9, 12.",
+    "explicacao_erro": "Multiplique cada valor de x por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q118",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para a = 6, ligue cada expressão ao valor correspondente.",
+    "correta": [
+      [
+        "a/2",
+        "3"
+      ],
+      [
+        "a/3",
+        "2"
+      ],
+      [
+        "a/6",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 6÷2=3, 6÷3=2 e 6÷6=1.",
+    "explicacao_erro": "Divida 6 por 2, 3 e 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q119",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão com x = 1 ao resultado.",
+    "correta": [
+      [
+        "x + 1",
+        "2"
+      ],
+      [
+        "x + 4",
+        "5"
+      ],
+      [
+        "x + 9",
+        "10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1+1=2, 1+4=5 e 1+9=10.",
+    "explicacao_erro": "Some 1 a cada constante.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q120",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se p = 15 representa o preço de um lanche, o valor de 2p + 5 é:",
+    "alternativas": [
+      "R$ 22",
+      "R$ 30",
+      "R$ 35",
+      "R$ 40"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "15+7=22.",
+      "B": "30 é só 2p.",
+      "D": "2·20=40."
+    },
+    "explicacao_acerto": "Correto! 2·15 + 5 = 30 + 5 = R$ 35.",
+    "explicacao_erro": "Multiplique 2 por 15 (30) e some 5 (35).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q121",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule x² + 1 para x = 5.",
+    "passos": [
+      "Quanto vale 5²?",
+      "Qual é o valor de x² + 1?"
+    ],
+    "correta": [
+      "25",
+      "26"
+    ],
+    "conta": "5 * 5 + 1",
+    "explicacao_acerto": "Correto! 25 + 1 = 26.",
+    "explicacao_erro": "5² = 25; somando 1 dá 26.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q122",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 12 − 2x para x = 3.",
+    "passos": [
+      "Quanto vale 2 · 3?",
+      "Qual é o resultado final?"
+    ],
+    "correta": [
+      "6",
+      "6"
+    ],
+    "conta": "12 - 2 * 3",
+    "explicacao_acerto": "Correto! 12 − 6 = 6.",
+    "explicacao_erro": "Subtraia 6 de 12: 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q123",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Identifique o erro ao calcular 6x para x = 0.",
+    "linhas": [
+      "Expressão: 6x",
+      "Substituindo: 6 · 0",
+      "Resultado: 6"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 6 · 0 = 0 (não 6).",
+    "explicacao_erro": "Todo número vezes zero é zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q124",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para x = −2, ordene os valores numéricos do menor para o maior.",
+    "correta": [
+      "x³",
+      "x",
+      "x²"
+    ],
+    "explicacao_acerto": "Correto! −8 < −2 < 4.",
+    "explicacao_erro": "Calcule (−2)³ = −8, x = −2 e (−2)² = 4.",
+    "imagem": {
+      "descricao": "Cartões com x², x e x³ para x = −2.",
+      "arquivo": "9A2.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q125",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Avalie o cálculo de 4 + x² para x = 2.",
+    "linhas": [
+      "4 + 2²",
+      "4 + 2 = 6",
+      "6² = 36"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deve elevar 2² = 4 primeiro: 4 + 4 = 8.",
+    "explicacao_erro": "Potência vem antes da soma: 4 + 4 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q126",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A fórmula do volume do paralelepípedo é V = a · b · c (tabela). Calcule para a = 2, b = 3 e c = 4.",
+    "passos": [
+      "Quanto vale a · b?",
+      "Qual é o volume final?"
+    ],
+    "correta": [
+      "6",
+      "24"
+    ],
+    "conta": "2 * 3 * 4",
+    "explicacao_acerto": "Correto! 6 · 4 = 24.",
+    "explicacao_erro": "Multiplique as três dimensões: 2 · 3 · 4 = 24.",
+    "imagem": {
+      "descricao": "Tabela com a = 2, b = 3, c = 4 e V = a·b·c.",
+      "arquivo": "9A2.2_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q127",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor de (x² − y²) / 2 para x = 6 e y = 2 (tabela).",
+    "passos": [
+      "Quanto vale x² − y²?",
+      "Qual é o resultado dividido por 2?"
+    ],
+    "correta": [
+      "32",
+      "16"
+    ],
+    "conta": "(6 * 6 - 2 * 2) / 2",
+    "explicacao_acerto": "Correto! (36 − 4) ÷ 2 = 32 ÷ 2 = 16.",
+    "explicacao_erro": "36 − 4 = 32; dividindo por 2 dá 16.",
+    "imagem": {
+      "descricao": "Tabela com x = 6, y = 2 e fórmula (x² − y²)/2.",
+      "arquivo": "9A2.2_q127.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q128",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os resultados de x + 10 para x = 1, 3 e 5.",
+    "correta": [
+      "11",
+      "13",
+      "15"
+    ],
+    "explicacao_acerto": "Correto! 11, 13 e 15.",
+    "explicacao_erro": "Some 10 a cada valor de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q129",
+    "habilidade": "9A2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão ao seu valor para x = 10.",
+    "correta": [
+      [
+        "x − 3",
+        "7"
+      ],
+      [
+        "2x",
+        "20"
+      ],
+      [
+        "x + 5",
+        "15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 10−3=7, 2·10=20 e 10+5=15.",
+    "explicacao_erro": "Substitua x = 10 em cada expressão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q130",
+    "habilidade": "9A2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na fórmula v = d / t, calcule a velocidade para d = 120 km e t = 3 h.",
+    "passos": [
+      "Quantos quilômetros (d) foram percorridos?",
+      "Qual é a velocidade em km/h?"
+    ],
+    "correta": [
+      "120",
+      "40"
+    ],
+    "conta": "120 / 3",
+    "explicacao_acerto": "Correto! 120 ÷ 3 = 40 km/h.",
+    "explicacao_erro": "Divida a distância (120) pelo tempo (3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q131",
+    "habilidade": "9A2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para x = 2 e y = 3, quanto vale xy?",
+    "alternativas": [
+      "5",
+      "6",
+      "8",
+      "23"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "2+3=5.",
+      "C": "2³=8.",
+      "D": "xy é produto, não junção de algarismos."
+    },
+    "explicacao_acerto": "Correto! 2 · 3 = 6.",
+    "explicacao_erro": "Duas letras juntas indicam multiplicação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q132",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Se a = 2 e b = −1, o valor de 3a² + 2b − 1 é ___.",
+    "alternativas": [
+      "5",
+      "7",
+      "11",
+      "9"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Erro em 3·2².",
+      "B": "Esqueceu de subtrair 1 corretamente.",
+      "C": "Usou b = +1."
+    },
+    "explicacao_acerto": "Correto! 3(4) + 2(−1) − 1 = 12 − 2 − 1 = 9.",
+    "explicacao_erro": "Resolva: 12 − 2 − 1 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q133",
+    "habilidade": "9A2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para x = 4, o valor de x/2 + 1 é ___.",
+    "alternativas": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2 é só 4/2.",
+      "C": "Seria para x=6.",
+      "D": "4+1=5."
+    },
+    "explicacao_acerto": "Correto! 4/2 + 1 = 2 + 1 = 3.",
+    "explicacao_erro": "Metade de 4 é 2; somando 1 dá 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q134",
+    "habilidade": "9A2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os resultados de x² para x = 1, 2 e 3.",
+    "correta": [
+      "1",
+      "4",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! 1²=1, 2²=4 e 3²=9.",
+    "explicacao_erro": "Multiplique cada número por ele mesmo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.2_q135",
+    "habilidade": "9A2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Onde está o erro ao calcular 2a para a = 5?",
+    "linhas": [
+      "Expressão: 2a",
+      "Substituindo: 2 + 5",
+      "Resultado: 7"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 2a significa 2 · a = 2 · 5 = 10.",
+    "explicacao_erro": "O número junto da letra indica multiplicação, não soma.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]
