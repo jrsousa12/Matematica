@@ -1,5 +1,6 @@
 // Velocidade da Início (P3c) num celular simples: processador 6 vezes mais lento (CDP) e tela de 360 px.
 // Confere: a Início aparece em até 4 s, a Início rola sem quadro travado (> 120 ms) e a página não estoura.
+// RODA SOZINHO na bateria (ferramentas/cobertura/medicao.mjs): com 3 testes juntos, o tempo medido é o do computador.
 // Uso: servidor na porta 8080 e  node tests/e2e-inicio-velocidade.mjs
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 

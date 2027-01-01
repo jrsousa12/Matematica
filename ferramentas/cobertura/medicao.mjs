@@ -56,14 +56,17 @@ export function portasDoTeste(texto) {
   const portas = new Set((texto.match(/\b8[01]\d\d\b/g) ?? []).filter((p) => p !== '8080' && p !== '8000'));
   if (/auxiliar-(painel-)?nuvem|emulador/.test(texto) && ![...portas].some((p) => p.startsWith('818'))) portas.add('8185'); // porta de sempre do emulador
   if (texto.includes("'snapshots-2.0'")) portas.add('alunos fictícios'); // os que criam a mesma pasta de alunos de mentira também não rodam juntos
+  if (texto.includes('RODA SOZINHO')) portas.add(SOZINHO); // mede tempo de tela: com outros disputando o computador, o número não vale
   return portas;
 }
+const SOZINHO = 'sozinho';
 
 // Roda os itens em até "pistas" ao mesmo tempo, sem juntar dois que usem a mesma porta. fazer() devolve false para não começar mais nenhum.
 export async function emPistas(itens, pistas, fazer) {
   const fila = [...itens], usando = new Set(), rodando = new Set();
   while (fila.length || rodando.size) {
-    const i = rodando.size < pistas ? fila.findIndex((t) => ![...t.portas].some((p) => usando.has(p))) : -1;
+    const i = rodando.size < pistas && !usando.has(SOZINHO)
+      ? fila.findIndex((t) => ![...t.portas].some((p) => usando.has(p) || (p === SOZINHO && rodando.size))) : -1;
     if (i < 0) { await Promise.race(rodando); continue; }
     const [item] = fila.splice(i, 1);
     item.portas.forEach((p) => usando.add(p));
