@@ -1,63 +1,50 @@
-# O que você pode fazer agora (28/12/2026)
+# O que você pode fazer agora (01/01/2027)
 
-App dos alunos e app de teste: 3.2.0, com os textos revisados, o passo a passo e as atividades abertas. Nada daqui é urgente: a turma começa em 2027.
+App principal: 3.14.0. App de teste: 3.16.0. Nada daqui é urgente: a turma começa em fevereiro ou março.
 Marque o que fizer e conte o resultado ao Claude.
 
-## 1. Revisões com o Gemini
+## 1. Questões com o Gemini (quando o limite liberar)
 
-Faça uma ficha por vez e traga a resposta para o Claude aplicar.
+Um pedido por conversa: anexe o arquivo e escreva "Siga este pedido e me entregue o zip". São os últimos de questões comuns. Ficam em `materiais/pedidos-gemini/`.
 
-As 7 fichas de passo a passo, atividades abertas, laboratórios e jogos já foram revisadas e aplicadas (28/12). Falta só:
+- [ ] `9G2.8.md`
+- [ ] `9G1.1.md`
+- [ ] `9G2.1.md`
+- [ ] `9A1.5.md`
+- [ ] `9A1.8.md`
+- [ ] `9A2.5.md`
+- [ ] `9A1.6.md`
+- [ ] `9A1.7.md`
+- [ ] `9A2.4.md`
+- [ ] `9G2.2.md`
+- [ ] `9E1.1.md`
+- [ ] `9E1.3.md`
+- [ ] `9E2.3.md`
+- [ ] `9E2.2.md`
 
-- [ ] Questões do pacote de 20/12, bimestres 2 a 4: `materiais/lotes/*-pacote-2026-12-20.md` (até 3 semanas antes de cada bimestre)
+## 2. Revisões com o Gemini
 
-## 1b. Questões de tipos novos com o Gemini (30/12/2026)
+- [ ] Tipos novos do 3º bimestre: `materiais/lotes/<habilidade>-L6.md` (olhar a `9G1.6_q129`)
+- [ ] OLITEF, lotes 1 a 5: `materiais/lotes/olitef-lote-1.md` a `-5.md`
+- [ ] Textos do "Avisar erro", do painel novo e da Revisão com código (arquivos em `materiais/planejamento-2027.md`, "Fila de revisão")
 
-Um pedido por conversa: anexe o arquivo e escreva "Siga este pedido e me entregue o zip". Traga cada zip ao Claude.
+## 3. Testes no celular
 
-- [ ] `materiais/pedidos-gemini/9N1.7.md`
-- [ ] `materiais/pedidos-gemini/9N1.1.md`
-- [ ] `materiais/pedidos-gemini/9N1.2.md`
-- [ ] `materiais/pedidos-gemini/9N1.4.md`
-- [ ] `materiais/pedidos-gemini/9N1.5.md`
-- [ ] `materiais/pedidos-gemini/9N1.8.md`
-- [ ] `materiais/pedidos-gemini/9N1.9.md`
-- [ ] `materiais/pedidos-gemini/9N1.11.md`
-- [ ] `materiais/pedidos-gemini/9N2.1.md`
-- [ ] `materiais/pedidos-gemini/9N2.3.md`
-- [ ] `materiais/pedidos-gemini/9N2.4.md`
-
-## 2. Testes no celular (app principal)
-
-- [ ] Medalhas novas das conquistas (Perfil > Conquistas)
+- [ ] Revisão com código, do painel ao celular
+- [ ] "Avisar erro nesta questão" e o cartão no painel
+- [ ] Contas do dia e Olimpíadas
+- [ ] Tipos novos de questão: ordenar, ligar pares e cálculo guiado
+- [ ] Medalhas, selos, troféu e cartas: ver se o movimento está fluido
+- [ ] Jogos ("Treinar os que errei") e laboratórios (arrastar com o dedo)
 - [ ] "Ver passo a passo" numa questão da 9N1.5 e uma atividade em "Explicar"
-- [ ] Contorno fino nos botões e nos desenhos dos ícones, claro e escuro
-- [ ] Cartas, Álbum, Configurações e ícones pequenos
-- [ ] Extras, Glossário, Tabelas, Simulado e uma habilidade (símbolos em `materiais/glossario-simbolos.md`)
-- [ ] Ícones e símbolos: barra, Praticar, Estudar, stories, trilha, Lições, Colinhas e Treino relâmpago
-- [ ] Jogos: errar de propósito no "Mito ou verdade", ver os erros e tocar em "Treinar os que errei"
-- [ ] Laboratórios: arrastar com o dedo e fazer os desafios
-- [ ] Conquistas, selos e troféu: ver se o movimento está fluido
-- [ ] Flashcard girando, "Ir" das missões, brasão e volta ao lugar no Perfil
 
-## 3. Teste no computador
+## 4. No computador
 
-- [ ] Aba Turma do painel: https://jrsousa12.github.io/Matematica/teste/painel-professor-9ano/#/turma
-      Colar uma lista com nomes inventados, marcar alguns termos, usar "Mudar a lista" e dizer se ficou bom.
+- [ ] Aba Turma do painel de teste: colar uma lista com nomes inventados e dizer se ficou bom
 
-## 4. Decisões que esperam você
+## 5. Decisões e material que só você pode fazer
 
-- [x] Prévia das atividades abertas: tudo A (28/12/2026)
-- [ ] Termo da LGPD: ler a frase nova sobre as respostas escritas
-- [x] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno: sim, em todos os botões e com linhas mais finas (28/12/2026)
-- [x] Prévia do contorno fino: tudo A (28/12/2026)
-- [x] Prévia das linhas finas nos ícones: finas e escuras, jogos e laboratórios também (28/12/2026)
-
-## 5. Material que só você pode preparar
-
+- [ ] Termo da LGPD: ler a frase sobre as respostas escritas
+- [ ] Preços e nomes dos temas e símbolos da Loja
 - [ ] Questões e textos da primeira avaliação
 - [ ] Atividades no papel para quem não autorizar o app (antes da primeira nota de participação)
-
-## Só em 2027
-
-Fevereiro: termo na escola, projetos do Firebase, diagnóstica e calendário.
