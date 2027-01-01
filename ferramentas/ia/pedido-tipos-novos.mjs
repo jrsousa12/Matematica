@@ -79,6 +79,11 @@ ${so ? '' : MODELOS_JUNTO}
 - **ligar_pares:** "correta" tem de 3 a 5 pares ["esquerda", "direita"], em texto simples; cada item da direita só combina com um da esquerda.
 - **calculo_guiado:** "passos" tem de 2 a 4 perguntas; "correta" tem uma resposta numérica (em texto: "6", "-3/4", "0,5") por passo, na mesma ordem.
   Opcional: "formas" (uma por passo: "fracao_irredutivel", "decimal" ou null). "conta" confere o **último** passo.
+- **Nunca mostre a resposta:** em "ordenar" e "ligar_pares", o item não traz o resultado ao lado (errado: "2x (6)"; certo: "2x"). A figura não traz o
+  resultado, os passos já em ordem nem o valor pedido num passo.
+- **Cálculo guiado só pede número:** nenhum passo pede para escrever palavra (errado: "Qual operação? (escreva dividir)").
+- **Escreva como aparece na tela:** potências como 3², 10⁻³ (nunca "^" nem "<sup>") e sem emojis nem setas como "↔".
+- **Conte antes de marcar o gabarito:** em contagem de possibilidades, diga no enunciado se a ordem importa.
 - Para lacuna, predição e análise do erro, o campo "conta" só se aplica a lacuna e predição que tenham cálculo. Ordenar, ligar pares e análise do erro não levam "conta".
 - Nos tipos de lista, o enunciado diz o que o aluno deve fazer ("Coloque em ordem crescente", "Ligue cada...", "Toque na linha em que...").
 `;

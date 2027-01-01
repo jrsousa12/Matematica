@@ -302,6 +302,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **01/01/2027 (`teste`, só materiais):** 17 pedidos ao Gemini de tipos novos do 3º bimestre; o texto do pedido ganhou 4 regras (não mostrar a resposta, cálculo guiado só com número, escrita como na tela, dizer se a ordem importa).
 - **01/01/2027 (`teste`, app 3.15.0 e painel 2.3.0):** as 845 questões de tipos novos do 2º bimestre entraram no app, já revisadas com o Gemini (banco: 4.842 questões); 7 contas redundantes retiradas e 1 símbolo trocado em `9A1.1_q125`.
 - **01/01/2027 (`teste`, só materiais):** recebidos os 17 lotes do 2º bimestre (845 de 850 aceitas, em rascunho): corrigidas 21 recusas de formato, 1 erro de conta (`9N2.2_q116`), respostas à mostra em itens de ordenar e em 8 figuras (retiradas) e potências escritas com `^`.
 - **01/01/2027 (`teste`, só materiais):** 17 pedidos ao Gemini de tipos novos do 2º bimestre (50 por habilidade, lote 6), em `materiais/pedidos-gemini/`.
