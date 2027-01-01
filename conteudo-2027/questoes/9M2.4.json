@@ -1809,5 +1809,1392 @@
       "D": "30 L representa apenas metade da capacidade do aquário."
     },
     "conta": "50 × 30 × 40 ÷ 1000 × 3/4"
+  },
+  {
+    "id": "9M2.4_q087",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma caixa em forma de paralelepípedo reto (tabela) mede 4 cm × 5 cm na base e tem altura 6 cm.",
+    "passos": [
+      "Qual é a área da base em cm²?",
+      "Qual é o volume da caixa em cm³?"
+    ],
+    "correta": [
+      "20",
+      "120"
+    ],
+    "conta": "4 * 5 * 6",
+    "explicacao_acerto": "Correto! Ab = 4 · 5 = 20 cm²; V = 20 · 6 = 120 cm³.",
+    "explicacao_erro": "Calcule a área da base e multiplique pela altura.",
+    "imagem": {
+      "descricao": "Tabela com base 4 cm por 5 cm e altura 6 cm da caixa.",
+      "arquivo": "9M2.4_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q088",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um cubo (tabela) tem aresta de 3 cm. Qual é o seu volume?",
+    "alternativas": [
+      "27 cm³",
+      "9 cm³",
+      "18 cm³",
+      "54 cm³"
+    ],
+    "correta": "A",
+    "conta": "3 * 3 * 3",
+    "explicacao_alternativas": {
+      "B": "Fez 3² (área da face).",
+      "C": "Fez 3 · 6.",
+      "D": "Área total."
+    },
+    "explicacao_acerto": "Correto! V = 3³ = 27 cm³.",
+    "explicacao_erro": "No cubo, V = a³.",
+    "imagem": {
+      "descricao": "Tabela com aresta 3 cm de um cubo.",
+      "arquivo": "9M2.4_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q089",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um reservatório (tabela) tem formato de prisma reto com área da base 12 m² e altura 4 m. Qual é o seu volume?",
+    "alternativas": [
+      "16 m³",
+      "24 m³",
+      "48 m³",
+      "36 m³"
+    ],
+    "correta": "C",
+    "conta": "12 * 4",
+    "explicacao_alternativas": {
+      "A": "Somou base e altura.",
+      "B": "Multiplicou por 2.",
+      "D": "Multiplicou por 3."
+    },
+    "explicacao_acerto": "Correto! V = Ab · h = 12 · 4 = 48 m³.",
+    "explicacao_erro": "Multiplique a área da base pela altura.",
+    "imagem": {
+      "descricao": "Tabela com área da base 12 m² e altura 4 m.",
+      "arquivo": "9M2.4_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q090",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os cubos (cartões) do menor para o maior volume.",
+    "correta": [
+      "Aresta 2 cm",
+      "Aresta 3 cm",
+      "Aresta 4 cm",
+      "Aresta 5 cm"
+    ],
+    "explicacao_acerto": "Correto! 8 cm³ < 27 cm³ < 64 cm³ < 125 cm³.",
+    "explicacao_erro": "Compare as arestas.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com arestas de quatro cubos.",
+      "arquivo": "9M2.4_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q091",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um cilindro reto (tabela) tem área da base 20 cm² e altura 9 cm. Seu volume é ___ cm³.",
+    "alternativas": [
+      "29",
+      "60",
+      "90",
+      "180"
+    ],
+    "correta": "D",
+    "conta": "20 * 9",
+    "explicacao_alternativas": {
+      "A": "Somou os valores.",
+      "B": "Dividiu por 3 (cone).",
+      "C": "Dividiu por 2."
+    },
+    "explicacao_acerto": "Correto! V = Ab · h = 20 · 9 = 180 cm³.",
+    "explicacao_erro": "No cilindro, V = área da base × altura.",
+    "imagem": {
+      "descricao": "Tabela com área da base 20 cm² e altura 9 cm de um cilindro.",
+      "arquivo": "9M2.4_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q092",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para calcular o volume de um cilindro reto.",
+    "correta": [
+      "Identificar o raio da base",
+      "Calcular a área circular da base",
+      "Multiplicar a área da base pela altura"
+    ],
+    "explicacao_acerto": "Correto! V = πr² · h.",
+    "explicacao_erro": "Comece encontrando o raio para achar a área da base.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com passos para volume do cilindro.",
+      "arquivo": "9M2.4_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q093",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma lata cilíndrica (tabela) tem raio 2 cm e altura 10 cm. Usando π = 3,14, qual é seu volume?",
+    "alternativas": [
+      "125,6 cm³",
+      "62,8 cm³",
+      "31,4 cm³",
+      "251,2 cm³"
+    ],
+    "correta": "A",
+    "conta": "3,14 * 4 * 10",
+    "explicacao_alternativas": {
+      "B": "Fez π · r · h.",
+      "C": "Fez π · h.",
+      "D": "Dobrou o resultado."
+    },
+    "explicacao_acerto": "Correto! V = 3,14 · 2² · 10 = 125,6 cm³.",
+    "explicacao_erro": "Aplique V = π · r² · h.",
+    "imagem": {
+      "descricao": "Tabela com raio 2 cm, altura 10 cm e π = 3,14.",
+      "arquivo": "9M2.4_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q094",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os volumes do menor para o maior.",
+    "correta": [
+      "50 cm³",
+      "120 cm³",
+      "1 L",
+      "2 m³"
+    ],
+    "explicacao_acerto": "Correto! 50 cm³ < 120 cm³ < 1 000 cm³ < 2 000 000 cm³.",
+    "explicacao_erro": "Converta para a mesma unidade (1 L = 1 000 cm³).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q095",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as unidades de volume da menor para a maior.",
+    "correta": [
+      "mm³",
+      "cm³",
+      "dm³",
+      "m³"
+    ],
+    "explicacao_acerto": "Correto! mm³ < cm³ < dm³ < m³.",
+    "explicacao_erro": "Compare o tamanho das unidades lineares.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q096",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o volume de um cilindro de raio 3 cm e altura 5 cm usando π = 3 (passos). Onde está o erro?",
+    "linhas": [
+      "Fórmula: V = π · r² · h",
+      "Substituir: V = 3 · 3 · 5",
+      "Resultado: 45 cm³"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2 esqueceu de elevar o raio ao quadrado (3 · 9 · 5 = 135 cm³).",
+    "explicacao_erro": "Eleve r ao quadrado antes de multiplicar.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de cálculo do volume do cilindro.",
+      "arquivo": "9M2.4_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q097",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma piscina retangular mede 5 m de largura, 8 m de comprimento e 2 m de profundidade.",
+    "passos": [
+      "Qual é o volume da piscina em m³?",
+      "Sabendo que 1 m³ = 1 000 L, qual é a capacidade em litros?"
+    ],
+    "correta": [
+      "80",
+      "80000"
+    ],
+    "conta": "5 * 8 * 2 * 1000",
+    "explicacao_acerto": "Correto! 5 · 8 · 2 = 80 m³ = 80 000 L.",
+    "explicacao_erro": "Multiplique as três dimensões e depois por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q098",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos litros cabem em 1 m³?",
+    "alternativas": [
+      "1 000 L",
+      "100 L",
+      "10 L",
+      "10 000 L"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "100 L = 0,1 m³.",
+      "C": "10 L = 0,01 m³.",
+      "D": "10 000 L = 10 m³."
+    },
+    "explicacao_acerto": "Correto! 1 m³ = 1 000 dm³ = 1 000 L.",
+    "explicacao_erro": "Lembre que 1 dm³ = 1 L e 1 m³ = 1 000 dm³.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q099",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um prisma triangular reto (tabela) tem base de 6 cm, altura do triângulo 4 cm e comprimento do prisma 10 cm.",
+    "passos": [
+      "Qual é a área da base triangular em cm²?",
+      "Qual é o volume do prisma em cm³?"
+    ],
+    "correta": [
+      "12",
+      "120"
+    ],
+    "conta": "(6 * 4 / 2) * 10",
+    "explicacao_acerto": "Correto! Ab = (6 · 4) / 2 = 12 cm²; V = 12 · 10 = 120 cm³.",
+    "explicacao_erro": "A área do triângulo é (b · h) / 2.",
+    "imagem": {
+      "descricao": "Tabela com medidas de um prisma triangular reto.",
+      "arquivo": "9M2.4_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q100",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma caixa d'água cilíndrica (tabela) tem diâmetro 2 m e altura 3 m. Usando π = 3,14, seu volume é ___ m³.",
+    "alternativas": [
+      "37,68",
+      "9,42",
+      "18,84",
+      "6,28"
+    ],
+    "correta": "B",
+    "conta": "3,14 * 1 * 1 * 3",
+    "explicacao_alternativas": {
+      "A": "Usou diâmetro como raio.",
+      "C": "Fez π · d · h.",
+      "D": "Esqueceu a altura."
+    },
+    "explicacao_acerto": "Correto! r = 1 m; V = 3,14 · 1² · 3 = 9,42 m³.",
+    "explicacao_erro": "Divida o diâmetro por 2 para obter o raio.",
+    "imagem": {
+      "descricao": "Tabela com diâmetro 2 m, altura 3 m e π = 3,14.",
+      "arquivo": "9M2.4_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q101",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para calcular o volume de um bloco retangular.",
+    "correta": [
+      "Identificar comprimento, largura e altura",
+      "Multiplicar comprimento pela largura",
+      "Multiplicar o resultado pela altura"
+    ],
+    "explicacao_acerto": "Correto! V = c · l · h.",
+    "explicacao_erro": "Comece identificando as três dimensões.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q102",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um copo cilíndrico (tabela) tem raio 3 cm e altura 10 cm (use π = 3). Ele está cheio até a metade.",
+    "passos": [
+      "Qual é o volume total do copo em cm³?",
+      "Qual é o volume de água dentro dele em cm³?"
+    ],
+    "correta": [
+      "270",
+      "135"
+    ],
+    "conta": "3 * 9 * 10 / 2",
+    "explicacao_acerto": "Correto! V total = 3 · 9 · 10 = 270 cm³; metade = 135 cm³.",
+    "explicacao_erro": "Calcule o volume total e divida por 2.",
+    "imagem": {
+      "descricao": "Tabela com copo cilíndrico de raio 3 cm e altura 10 cm.",
+      "arquivo": "9M2.4_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q103",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um paralelepípedo reto tem volume 240 cm³ (tabela), base 6 cm × 5 cm. Sua altura mede ___ cm.",
+    "alternativas": [
+      "6",
+      "10",
+      "12",
+      "8"
+    ],
+    "correta": "D",
+    "conta": "240 / (6 * 5)",
+    "explicacao_alternativas": {
+      "A": "6 · 30 = 180.",
+      "B": "10 · 30 = 300.",
+      "C": "12 · 30 = 360."
+    },
+    "explicacao_acerto": "Correto! Ab = 30 cm²; h = 240 ÷ 30 = 8 cm.",
+    "explicacao_erro": "Divida o volume pela área da base.",
+    "imagem": {
+      "descricao": "Tabela com volume 240 cm³ e base 6 cm por 5 cm.",
+      "arquivo": "9M2.4_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q104",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um dado cúbico tem aresta de 4 cm.",
+    "passos": [
+      "Qual é a área de uma face em cm²?",
+      "Qual é o volume do dado em cm³?"
+    ],
+    "correta": [
+      "16",
+      "64"
+    ],
+    "conta": "4 * 4 * 4",
+    "explicacao_acerto": "Correto! 4² = 16 cm²; 16 · 4 = 64 cm³.",
+    "explicacao_erro": "Multiplique a área da face pela aresta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q105",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada cubo ao seu volume.",
+    "correta": [
+      [
+        "Aresta 1 cm",
+        "1 cm³"
+      ],
+      [
+        "Aresta 2 cm",
+        "8 cm³"
+      ],
+      [
+        "Aresta 3 cm",
+        "27 cm³"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1³ = 1, 2³ = 8 e 3³ = 27.",
+    "explicacao_erro": "Eleve a aresta ao cubo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q106",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um tijolo reto (tabela) mede 20 cm × 10 cm × 5 cm. Seu volume é ___ cm³.",
+    "alternativas": [
+      "1 000",
+      "200",
+      "500",
+      "2 000"
+    ],
+    "correta": "A",
+    "conta": "20 * 10 * 5",
+    "explicacao_alternativas": {
+      "B": "Esqueceu o 5.",
+      "C": "Fez 10 · 5 · 10.",
+      "D": "Dobrou o resultado."
+    },
+    "explicacao_acerto": "Correto! 20 · 10 · 5 = 1 000 cm³.",
+    "explicacao_erro": "Multiplique as três medidas.",
+    "imagem": {
+      "descricao": "Tabela com dimensões do tijolo: 20 cm, 10 cm e 5 cm.",
+      "arquivo": "9M2.4_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q107",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um estudante calculou o volume de um prisma de base triangular (b = 8, h_tri = 3, h_prisma = 5) (passos). Onde está o erro?",
+    "linhas": [
+      "Área da base: Ab = 8 · 3 = 24 cm²",
+      "Volume: V = Ab · h_prisma",
+      "Resultado: 24 · 5 = 120 cm³"
+    ],
+    "correta": 1,
+    "explicacao_acerto": "Correto! Na linha 1 faltou dividir por 2 na área do triângulo (Ab = 12 cm², V = 60 cm³).",
+    "explicacao_erro": "A base é um triângulo: Ab = (b · h) / 2.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de cálculo do prisma triangular.",
+      "arquivo": "9M2.4_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q108",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O volume de um prisma reto de área da base 15 cm² e altura 4 cm é ___ cm³.",
+    "alternativas": [
+      "19",
+      "60",
+      "30",
+      "20"
+    ],
+    "correta": "B",
+    "conta": "15 * 4",
+    "explicacao_alternativas": {
+      "A": "Somou.",
+      "C": "Dividiu por 2.",
+      "D": "Dividiu por 3."
+    },
+    "explicacao_acerto": "Correto! 15 · 4 = 60 cm³.",
+    "explicacao_erro": "V = Ab · h.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q109",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sólido (cartões) à sua fórmula de volume.",
+    "correta": [
+      [
+        "Cubo de aresta a",
+        "a³"
+      ],
+      [
+        "Paralelepípedo reto",
+        "c · l · h"
+      ],
+      [
+        "Cilindro reto",
+        "π · r² · h"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada sólido tem sua fórmula característica.",
+    "explicacao_erro": "Revise as fórmulas de volume.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três sólidos geométricos.",
+      "arquivo": "9M2.4_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q110",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos mililitros (mL) correspondem a 1 cm³?",
+    "alternativas": [
+      "10 mL",
+      "1 mL",
+      "100 mL",
+      "1 000 mL"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "10 mL = 10 cm³.",
+      "C": "100 mL = 100 cm³.",
+      "D": "1 000 mL = 1 L."
+    },
+    "explicacao_acerto": "Correto! 1 cm³ = 1 mL.",
+    "explicacao_erro": "Cada centímetro cúbico equivale a exatamente 1 mL.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q111",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada volume à sua capacidade equivalente.",
+    "correta": [
+      [
+        "1 dm³",
+        "1 L"
+      ],
+      [
+        "1 cm³",
+        "1 mL"
+      ],
+      [
+        "1 m³",
+        "1 000 L"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Relações fundamentais entre volume e capacidade.",
+    "explicacao_erro": "Revise: 1 dm³ = 1 L, 1 cm³ = 1 mL, 1 m³ = 1 000 L.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q112",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Se dobrarmos o raio de um cilindro e mantivermos a altura (tabela), o volume fica multiplicado por ___.",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "correta": "C",
+    "conta": "2 * 2",
+    "explicacao_alternativas": {
+      "A": "O raio está ao quadrado.",
+      "B": "Fator é 2².",
+      "D": "Ocorreu se a altura também dobrasse."
+    },
+    "explicacao_acerto": "Correto! (2r)² · h = 4 · r² · h.",
+    "explicacao_erro": "O raio entra ao quadrado na fórmula.",
+    "imagem": {
+      "descricao": "Tabela comparando cilindro original e cilindro com raio 2r.",
+      "arquivo": "9M2.4_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q113",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada bloco retangular (cartões) ao seu volume.",
+    "correta": [
+      [
+        "2 × 3 × 4",
+        "24 cm³"
+      ],
+      [
+        "2 × 5 × 6",
+        "60 cm³"
+      ],
+      [
+        "3 × 4 × 6",
+        "72 cm³"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2·3·4 = 24, 2·5·6 = 60 e 3·4·6 = 72.",
+    "explicacao_erro": "Multiplique as três dimensões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com dimensões de três blocos.",
+      "arquivo": "9M2.4_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q114",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um tanque em forma de prisma reto (tabela) tem área da base 2,5 m² e altura 4 m.",
+    "passos": [
+      "Qual é o volume do tanque em m³?",
+      "Quantos litros cabem nesse tanque cheio?"
+    ],
+    "correta": [
+      "10",
+      "10000"
+    ],
+    "conta": "2,5 * 4 * 1000",
+    "explicacao_acerto": "Correto! 2,5 · 4 = 10 m³ = 10 000 L.",
+    "explicacao_erro": "Multiplique área da base por altura e depois por 1 000.",
+    "imagem": {
+      "descricao": "Tabela com área da base 2,5 m² e altura 4 m do tanque.",
+      "arquivo": "9M2.4_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q115",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno calculou o volume de um cubo de aresta 5 cm. Em qual linha está o erro?",
+    "linhas": [
+      "Fórmula: V = a³",
+      "Substituir: V = 5 · 3",
+      "Resultado: 15 cm³"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2 multiplicou por 3 em vez de fazer 5 · 5 · 5 = 125 cm³.",
+    "explicacao_erro": "a³ significa a · a · a.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q116",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a conversão de 2 m³ para litros feita por um estudante. Em qual linha está o erro?",
+    "linhas": [
+      "1 m³ = 100 L",
+      "Logo, 2 m³ = 2 · 100",
+      "Resultado: 200 L"
+    ],
+    "correta": 1,
+    "explicacao_acerto": "Correto! Na linha 1 o fator correto é 1 m³ = 1 000 L (2 m³ = 2 000 L).",
+    "explicacao_erro": "1 m³ equivale a 1 000 litros.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q117",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o volume de um bloco 3 cm × 4 cm × 5 cm (passos). Em qual linha está o erro?",
+    "linhas": [
+      "Área da base: 3 · 4 = 12 cm²",
+      "Multiplicar pela altura: 12 · 5 = 60",
+      "Unidade final: 60 cm²"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Volume é medido em unidades cúbicas (60 cm³), não cm².",
+    "explicacao_erro": "Confira a unidade de medida de volume.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de cálculo do volume do bloco.",
+      "arquivo": "9M2.4_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q118",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aquário (tabela) mede 40 cm × 20 cm × 30 cm. Sua capacidade é de ___ litros.",
+    "alternativas": [
+      "2,4",
+      "240",
+      "24",
+      "2 400"
+    ],
+    "correta": "C",
+    "conta": "40 * 20 * 30 / 1000",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 10 000.",
+      "B": "Dividiu por 100.",
+      "D": "Dividiu por 10."
+    },
+    "explicacao_acerto": "Correto! 24 000 cm³ ÷ 1 000 = 24 L.",
+    "explicacao_erro": "Calcule em cm³ e divida por 1 000 para obter litros.",
+    "imagem": {
+      "descricao": "Tabela com medidas do aquário: 40 cm, 20 cm e 30 cm.",
+      "arquivo": "9M2.4_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q119",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada cilindro (π = 3) (cartões) ao seu volume.",
+    "correta": [
+      [
+        "r = 2, h = 5",
+        "60 cm³"
+      ],
+      [
+        "r = 3, h = 2",
+        "54 cm³"
+      ],
+      [
+        "r = 1, h = 10",
+        "30 cm³"
+      ]
+    ],
+    "explicacao_acerto": "Correto! V = 3 · r² · h.",
+    "explicacao_erro": "Use π = 3 na fórmula do cilindro.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com raio e altura de três cilindros.",
+      "arquivo": "9M2.4_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q120",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o volume de um paralelepípedo de dimensões 2 m, 3 m e 7 m?",
+    "alternativas": [
+      "12 m³",
+      "21 m³",
+      "42 m³",
+      "84 m³"
+    ],
+    "correta": "C",
+    "conta": "2 * 3 * 7",
+    "explicacao_alternativas": {
+      "A": "Somou as dimensões.",
+      "B": "Esqueceu o 2.",
+      "D": "Dobrou o volume."
+    },
+    "explicacao_acerto": "Correto! 2 · 3 · 7 = 42 m³.",
+    "explicacao_erro": "Multiplique as três medidas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q121",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as capacidades da menor para a maior.",
+    "correta": [
+      "250 mL",
+      "1 L",
+      "1 500 mL",
+      "2 L"
+    ],
+    "explicacao_acerto": "Correto! 250 mL < 1 000 mL < 1 500 mL < 2 000 mL.",
+    "explicacao_erro": "Converta litros para mL (1 L = 1 000 mL).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q122",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada volume em m³ (cartões) ao seu equivalente em litros.",
+    "correta": [
+      [
+        "0,5 m³",
+        "500 L"
+      ],
+      [
+        "1,5 m³",
+        "1 500 L"
+      ],
+      [
+        "3 m³",
+        "3 000 L"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique m³ por 1 000.",
+    "explicacao_erro": "1 m³ = 1 000 L.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com volumes em metros cúbicos.",
+      "arquivo": "9M2.4_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q123",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma embalagem de leite em forma de prisma reto tem base 7 cm × 7 cm e altura 20 cm.",
+    "passos": [
+      "Qual é a área da base em cm²?",
+      "Qual é o volume da embalagem em cm³?"
+    ],
+    "correta": [
+      "49",
+      "980"
+    ],
+    "conta": "7 * 7 * 20",
+    "explicacao_acerto": "Correto! 49 · 20 = 980 cm³.",
+    "explicacao_erro": "Multiplique a área da base pela altura.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q124",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um reservatório cilíndrico tem área da base 6 m² e está com água até 1,5 m de altura. Quantos litros de água há nele?",
+    "alternativas": [
+      "90 L",
+      "900 L",
+      "4 500 L",
+      "9 000 L"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Multiplicou por 10.",
+      "B": "Multiplicou por 100.",
+      "C": "Dividiu por 2."
+    },
+    "explicacao_acerto": "Correto! 6 · 1,5 = 9 m³ = 9 000 L.",
+    "explicacao_erro": "Calcule em m³ e multiplique por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q125",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um prisma hexagonal regular tem área da base 25 cm² e altura 8 cm. Seu volume é ___ cm³.",
+    "alternativas": [
+      "33",
+      "200",
+      "100",
+      "400"
+    ],
+    "correta": "B",
+    "conta": "25 * 8",
+    "explicacao_alternativas": {
+      "A": "Somou.",
+      "C": "Dividiu por 2.",
+      "D": "Dobrou."
+    },
+    "explicacao_acerto": "Correto! V = Ab · h = 25 · 8 = 200 cm³.",
+    "explicacao_erro": "Para todo prisma reto, V = Ab · h.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q126",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada volume em cm³ à sua capacidade em litros.",
+    "correta": [
+      [
+        "500 cm³",
+        "0,5 L"
+      ],
+      [
+        "2 000 cm³",
+        "2 L"
+      ],
+      [
+        "3 500 cm³",
+        "3,5 L"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Divida cm³ por 1 000.",
+    "explicacao_erro": "1 000 cm³ = 1 L.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q127",
+    "habilidade": "9M2.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada prisma reto (área da base e altura) ao seu volume.",
+    "correta": [
+      [
+        "Ab = 10, h = 4",
+        "40 cm³"
+      ],
+      [
+        "Ab = 12, h = 5",
+        "60 cm³"
+      ],
+      [
+        "Ab = 15, h = 6",
+        "90 cm³"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique Ab por h.",
+    "explicacao_erro": "Use V = Ab · h.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q128",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ao calcular o volume de um cilindro com diâmetro 6 cm e altura 10 cm (π = 3) (passos), um aluno escreveu:",
+    "linhas": [
+      "Raio: r = 6 cm",
+      "Volume: V = 3 · 6² · 10",
+      "Resultado: 1 080 cm³"
+    ],
+    "correta": 1,
+    "explicacao_acerto": "Correto! Na linha 1 usou o diâmetro como raio; o raio é 3 cm (V = 270 cm³).",
+    "explicacao_erro": "Raio é metade do diâmetro.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de cálculo do volume do cilindro.",
+      "arquivo": "9M2.4_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q129",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para achar o volume de um cubo cuja aresta dobrou (de 2 cm para 4 cm) (passos), um aluno fez:",
+    "linhas": [
+      "Volume inicial: 2³ = 8 cm³",
+      "Dobrar a aresta dobra o volume",
+      "Novo volume: 16 cm³"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Dobrar a aresta multiplica o volume por 2³ = 8 (4³ = 64 cm³).",
+    "explicacao_erro": "O volume varia com o cubo do fator de escala.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de cálculo sobre escala no cubo.",
+      "arquivo": "9M2.4_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q130",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os blocos retangulares do menor para o maior volume.",
+    "correta": [
+      "1 × 2 × 3",
+      "2 × 2 × 3",
+      "2 × 3 × 4",
+      "3 × 3 × 4"
+    ],
+    "explicacao_acerto": "Correto! 6 < 12 < 24 < 36.",
+    "explicacao_erro": "Multiplique as três dimensões de cada bloco.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q131",
+    "habilidade": "9M2.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um cilindro reto tem volume 300 cm³ e área da base 25 cm² (tabela). Sua altura mede ___ cm.",
+    "alternativas": [
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "correta": "B",
+    "conta": "300 / 25",
+    "explicacao_alternativas": {
+      "A": "250 ÷ 25.",
+      "C": "375 ÷ 25.",
+      "D": "500 ÷ 25."
+    },
+    "explicacao_acerto": "Correto! h = 300 ÷ 25 = 12 cm.",
+    "explicacao_erro": "Divida o volume pela área da base.",
+    "imagem": {
+      "descricao": "Tabela com volume 300 cm³ e área da base 25 cm².",
+      "arquivo": "9M2.4_q131.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q132",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o volume de um cubo de aresta 5 m?",
+    "alternativas": [
+      "125 m³",
+      "25 m³",
+      "150 m³",
+      "15 m³"
+    ],
+    "correta": "A",
+    "conta": "5 * 5 * 5",
+    "explicacao_alternativas": {
+      "B": "Área de uma face.",
+      "C": "Área total.",
+      "D": "5 · 3."
+    },
+    "explicacao_acerto": "Correto! 5³ = 125 m³.",
+    "explicacao_erro": "Eleve 5 ao cubo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q133",
+    "habilidade": "9M2.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno calculou o volume de um bloco 4 m × 2 m × 3 m. Em qual linha está o erro?",
+    "linhas": [
+      "Fórmula: V = c · l · h",
+      "Substituir: V = 4 + 2 + 3",
+      "Resultado: 9 m³"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2 somou em vez de multiplicar (4 · 2 · 3 = 24 m³).",
+    "explicacao_erro": "Multiplique as três dimensões.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q134",
+    "habilidade": "9M2.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma caixa cúbica de aresta 10 cm comporta quantos litros de água?",
+    "alternativas": [
+      "10 L",
+      "100 L",
+      "0,1 L",
+      "1 L"
+    ],
+    "correta": "D",
+    "conta": "10 * 10 * 10 / 1000",
+    "explicacao_alternativas": {
+      "A": "10 000 cm³.",
+      "B": "100 000 cm³.",
+      "C": "100 cm³."
+    },
+    "explicacao_acerto": "Correto! 10³ = 1 000 cm³ = 1 L.",
+    "explicacao_erro": "Calcule em cm³ e divida por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q135",
+    "habilidade": "9M2.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um cubo de aresta 6 cm é preenchido por pequenos cubinhos de aresta 2 cm.",
+    "passos": [
+      "Qual é o volume do cubo grande em cm³?",
+      "Qual é o volume de cada cubinho em cm³?",
+      "Quantos cubinhos cabem no cubo grande?"
+    ],
+    "correta": [
+      "216",
+      "8",
+      "27"
+    ],
+    "conta": "(6 * 6 * 6) / (2 * 2 * 2)",
+    "explicacao_acerto": "Correto! 216 ÷ 8 = 27 cubinhos.",
+    "explicacao_erro": "Divida o volume maior pelo volume menor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.4_q136",
+    "habilidade": "9M2.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os cilindros (todos com altura 5 cm) do menor para o maior volume.",
+    "correta": [
+      "Raio 1 cm",
+      "Raio 2 cm",
+      "Raio 3 cm",
+      "Raio 4 cm"
+    ],
+    "explicacao_acerto": "Correto! Com mesma altura, maior raio dá maior volume.",
+    "explicacao_erro": "Compare os raios.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

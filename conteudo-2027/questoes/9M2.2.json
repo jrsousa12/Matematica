@@ -1863,5 +1863,1392 @@
         ]
       }
     }
+  },
+  {
+    "id": "9M2.2_q086",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um terreno retangular (tabela) mede 12 m de frente por 20 m de fundo.",
+    "passos": [
+      "Qual é a soma de uma frente com um fundo em metros?",
+      "Qual é o perímetro total do terreno em metros?"
+    ],
+    "correta": [
+      "32",
+      "64"
+    ],
+    "conta": "2 * (12 + 20)",
+    "explicacao_acerto": "Correto! 12 + 20 = 32 m; perímetro = 2 · 32 = 64 m.",
+    "explicacao_erro": "Some os 4 lados: 12 + 20 + 12 + 20.",
+    "imagem": {
+      "descricao": "Tabela com terreno retangular de 12 m por 20 m.",
+      "arquivo": "9M2.2_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q087",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os terrenos (cartões) do menor para o maior perímetro.",
+    "correta": [
+      "Quadrado de lado 5 m",
+      "Retângulo 4 m × 8 m",
+      "Triângulo equilátero de lado 10 m",
+      "Hexágono regular de lado 6 m"
+    ],
+    "explicacao_acerto": "Correto! 20 m < 24 m < 30 m < 36 m.",
+    "explicacao_erro": "Calcule o perímetro de cada um e compare.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro terrenos.",
+      "arquivo": "9M2.2_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q088",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um losango tem lado medindo 15 cm (tabela). Seu perímetro é ___ cm.",
+    "alternativas": [
+      "60",
+      "30",
+      "45",
+      "225"
+    ],
+    "correta": "A",
+    "conta": "4 * 15",
+    "explicacao_alternativas": {
+      "B": "2 lados.",
+      "C": "3 lados.",
+      "D": "15² (erro de área)."
+    },
+    "explicacao_acerto": "Correto! 4 · 15 = 60 cm.",
+    "explicacao_erro": "O losango tem 4 lados iguais.",
+    "imagem": {
+      "descricao": "Tabela com losango de lado 15 cm.",
+      "arquivo": "9M2.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q089",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma quadra retangular tem perímetro de 84 m e largura de 16 m (tabela). Qual é o seu comprimento?",
+    "alternativas": [
+      "68 m",
+      "26 m",
+      "34 m",
+      "52 m"
+    ],
+    "correta": "B",
+    "conta": "(84 - 32) / 2",
+    "explicacao_alternativas": {
+      "A": "84 − 16.",
+      "C": "68 ÷ 2 (esqueceu a outra largura).",
+      "D": "84 − 32 (são 2 comprimentos)."
+    },
+    "explicacao_acerto": "Correto! Semi-perímetro = 42 m; comprimento = 42 − 16 = 26 m.",
+    "explicacao_erro": "Divida 84 por 2 (42) e subtraia 16.",
+    "imagem": {
+      "descricao": "Tabela com perímetro 84 m e largura 16 m.",
+      "arquivo": "9M2.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q090",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um canteiro circular tem raio de 5 m (tabela). Usando π = 3,14, o comprimento da cerca em volta é ___ m.",
+    "alternativas": [
+      "31,4",
+      "15,7",
+      "78,5",
+      "62,8"
+    ],
+    "correta": "A",
+    "conta": "2 * 3,14 * 5",
+    "explicacao_alternativas": {
+      "B": "Esqueceu o fator 2.",
+      "C": "78,5 é a área.",
+      "D": "Usou raio 10."
+    },
+    "explicacao_acerto": "Correto! C = 2 · 3,14 · 5 = 31,4 m.",
+    "explicacao_erro": "Use C = 2 · π · r.",
+    "imagem": {
+      "descricao": "Tabela com canteiro circular de raio 5 m e π = 3,14.",
+      "arquivo": "9M2.2_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q091",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um quadrado tem lado de 9 cm (tabela). Qual é o seu perímetro?",
+    "alternativas": [
+      "18 cm",
+      "36 cm",
+      "81 cm",
+      "27 cm"
+    ],
+    "correta": "B",
+    "conta": "4 * 9",
+    "explicacao_alternativas": {
+      "A": "2 lados.",
+      "C": "81 é a área.",
+      "D": "3 lados."
+    },
+    "explicacao_acerto": "Correto! 4 · 9 = 36 cm.",
+    "explicacao_erro": "Multiplique o lado por 4.",
+    "imagem": {
+      "descricao": "Tabela com quadrado de lado 9 cm.",
+      "arquivo": "9M2.2_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q092",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo com lados de 6 cm, 8 cm e 10 cm (tabela) tem perímetro igual a ___ cm.",
+    "alternativas": [
+      "14",
+      "48",
+      "20",
+      "24"
+    ],
+    "correta": "D",
+    "conta": "6 + 8 + 10",
+    "explicacao_alternativas": {
+      "A": "Só dois lados.",
+      "B": "6 · 8 (erro).",
+      "C": "Erro."
+    },
+    "explicacao_acerto": "Correto! 6 + 8 + 10 = 24 cm.",
+    "explicacao_erro": "Some os três lados.",
+    "imagem": {
+      "descricao": "Tabela com lados 6, 8 e 10 cm.",
+      "arquivo": "9M2.2_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q093",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um pentágono regular tem lado de 7 m (tabela). Quanto mede seu perímetro?",
+    "alternativas": [
+      "28 m",
+      "42 m",
+      "35 m",
+      "49 m"
+    ],
+    "correta": "C",
+    "conta": "5 * 7",
+    "explicacao_alternativas": {
+      "A": "4 lados.",
+      "B": "6 lados.",
+      "D": "7 lados."
+    },
+    "explicacao_acerto": "Correto! 5 · 7 = 35 m.",
+    "explicacao_erro": "Pentágono tem 5 lados iguais.",
+    "imagem": {
+      "descricao": "Tabela com pentágono regular de lado 7 m.",
+      "arquivo": "9M2.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q094",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os polígonos regulares de lado 4 cm (cartões) do menor para o maior perímetro.",
+    "correta": [
+      "Triângulo",
+      "Quadrado",
+      "Pentágono",
+      "Hexágono"
+    ],
+    "explicacao_acerto": "Correto! 12, 16, 20 e 24 cm.",
+    "explicacao_erro": "Mais lados = maior perímetro.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com polígonos regulares de lado 4 cm.",
+      "arquivo": "9M2.2_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q095",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o perímetro de um retângulo de 5 m × 8 m. Em qual linha está o erro?",
+    "linhas": [
+      "Um retângulo tem dois lados de 5 m e dois de 8 m.",
+      "Perímetro é a soma de todos os lados.",
+      "Logo, P = 5 + 8 = 13 m."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, ele somou apenas dois lados.",
+    "explicacao_erro": "Não esqueça de dobrar: 2 · (5 + 8) = 26 m.",
+    "imagem": {
+      "descricao": "Passos calculando perímetro de retângulo 5×8.",
+      "arquivo": "9M2.2_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q096",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um hexágono regular tem perímetro de 54 cm. Quanto mede cada lado?",
+    "alternativas": [
+      "9 cm",
+      "6 cm",
+      "8 cm",
+      "10 cm"
+    ],
+    "correta": "A",
+    "conta": "54 / 6",
+    "explicacao_alternativas": {
+      "B": "6 · 6 = 36.",
+      "C": "8 · 6 = 48.",
+      "D": "10 · 6 = 60."
+    },
+    "explicacao_acerto": "Correto! 54 ÷ 6 = 9 cm.",
+    "explicacao_erro": "Divida 54 por 6 lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q097",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada polígono regular de lado 6 cm ao seu perímetro.",
+    "correta": [
+      [
+        "Triângulo equilátero",
+        "18 cm"
+      ],
+      [
+        "Quadrado",
+        "24 cm"
+      ],
+      [
+        "Hexágono regular",
+        "36 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3·6 = 18, 4·6 = 24 e 6·6 = 36 cm.",
+    "explicacao_erro": "Multiplique o número de lados por 6.",
+    "imagem": {
+      "descricao": "Cartões com triângulo, quadrado e hexágono de lado 6 cm.",
+      "arquivo": "9M2.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q098",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os perímetros em ordem crescente.",
+    "correta": [
+      "12 m",
+      "24 m",
+      "36 m",
+      "48 m"
+    ],
+    "explicacao_acerto": "Correto! 12 < 24 < 36 < 48.",
+    "explicacao_erro": "Compare os valores.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q099",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um fazendeiro quer cercar um curral quadrado de lado 15 m com 3 voltas de arame.",
+    "passos": [
+      "Qual é o perímetro (1 volta) em metros?",
+      "Quantos metros de arame são necessários para as 3 voltas?"
+    ],
+    "correta": [
+      "60",
+      "180"
+    ],
+    "conta": "4 * 15 * 3",
+    "explicacao_acerto": "Correto! 1 volta = 60 m; 3 voltas = 180 m.",
+    "explicacao_erro": "Calcule 4 · 15 = 60 e multiplique por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q100",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um triângulo isósceles tem base 10 cm e dois lados iguais de 13 cm (tabela). Qual é o seu perímetro?",
+    "alternativas": [
+      "23 cm",
+      "36 cm",
+      "33 cm",
+      "39 cm"
+    ],
+    "correta": "B",
+    "conta": "10 + 13 + 13",
+    "explicacao_alternativas": {
+      "A": "Só dois lados.",
+      "C": "10 + 10 + 13.",
+      "D": "13 · 3."
+    },
+    "explicacao_acerto": "Correto! 10 + 13 + 13 = 36 cm.",
+    "explicacao_erro": "Some a base e os dois lados iguais.",
+    "imagem": {
+      "descricao": "Tabela com triângulo isósceles de base 10 cm e lados 13 cm.",
+      "arquivo": "9M2.2_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q101",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A medida do contorno de uma figura plana é chamada de ___.",
+    "alternativas": [
+      "área",
+      "volume",
+      "perímetro",
+      "diagonal"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Área mede superfície.",
+      "B": "Volume mede espaço 3D.",
+      "D": "Diagonal liga vértices internos."
+    },
+    "explicacao_acerto": "Correto! Contorno = perímetro.",
+    "explicacao_erro": "A soma de todos os lados externos é o perímetro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q102",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um quadrado tem área de 64 m² (tabela). Seu perímetro é ___ m.",
+    "alternativas": [
+      "16",
+      "64",
+      "32",
+      "24"
+    ],
+    "correta": "C",
+    "conta": "4 * 8",
+    "explicacao_alternativas": {
+      "A": "2 lados.",
+      "B": "Confundiu com a área.",
+      "D": "3 lados."
+    },
+    "explicacao_acerto": "Correto! Lado = √64 = 8 m; perímetro = 4 · 8 = 32 m.",
+    "explicacao_erro": "Tire a raiz de 64 (8) e multiplique por 4.",
+    "imagem": {
+      "descricao": "Tabela com quadrado de área 64 m².",
+      "arquivo": "9M2.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q103",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada quadrado ao seu perímetro.",
+    "correta": [
+      [
+        "Lado 3 cm",
+        "12 cm"
+      ],
+      [
+        "Lado 7 cm",
+        "28 cm"
+      ],
+      [
+        "Lado 10 cm",
+        "40 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! P = 4 · lado.",
+    "explicacao_erro": "Multiplique o lado por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q104",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que o perímetro de um quadrado de lado 6 cm é 36 cm². Em qual linha está o erro?",
+    "linhas": [
+      "O quadrado tem 4 lados iguais de 6 cm.",
+      "Perímetro é 4 · 6.",
+      "Logo, o perímetro vale 36 cm²."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, ele calculou a área (6² = 36 cm²) em vez do perímetro (24 cm).",
+    "explicacao_erro": "Perímetro é 4 · 6 = 24 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q105",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um trapézio isósceles tem bases 8 m e 14 m e lados não paralelos iguais a 5 m (tabela). Qual é o perímetro?",
+    "alternativas": [
+      "27 m",
+      "32 m",
+      "22 m",
+      "37 m"
+    ],
+    "correta": "B",
+    "conta": "8 + 14 + 5 + 5",
+    "explicacao_alternativas": {
+      "A": "Faltou um lado de 5 m.",
+      "C": "Só as bases.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! 8 + 14 + 5 + 5 = 32 m.",
+    "explicacao_erro": "Some os 4 lados do trapézio.",
+    "imagem": {
+      "descricao": "Tabela com bases 8 e 14 m e lados inclinados de 5 m.",
+      "arquivo": "9M2.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q106",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo retângulo de catetos 6 cm e 8 cm (tabela) tem perímetro de ___ cm.",
+    "alternativas": [
+      "14",
+      "24",
+      "48",
+      "20"
+    ],
+    "correta": "B",
+    "conta": "6 + 8 + 10",
+    "explicacao_alternativas": {
+      "A": "Faltou a hipotenusa.",
+      "C": "6 · 8.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! Hipotenusa = 10 cm; perímetro = 6 + 8 + 10 = 24 cm.",
+    "explicacao_erro": "Ache a hipotenusa por Pitágoras (10) e some.",
+    "imagem": {
+      "descricao": "Tabela com catetos 6 cm e 8 cm.",
+      "arquivo": "9M2.2_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q107",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo tem perímetro de 40 cm e o comprimento é o triplo da largura (tabela). Qual é a largura?",
+    "alternativas": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "8 cm"
+    ],
+    "correta": "A",
+    "conta": "20 / 4",
+    "explicacao_alternativas": {
+      "B": "10 seria se fosse quadrado.",
+      "C": "15 é o comprimento.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! Semi-perímetro = 20 cm; x + 3x = 20 → 4x = 20 → x = 5 cm.",
+    "explicacao_erro": "Resolva 2(x + 3x) = 40 → 8x = 40 → x = 5.",
+    "imagem": {
+      "descricao": "Tabela com perímetro 40 cm, largura x e comprimento 3x.",
+      "arquivo": "9M2.2_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q108",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O perímetro de um retângulo de lados 2,5 m e 4,5 m (tabela) é ___ m.",
+    "alternativas": [
+      "14",
+      "7",
+      "11,25",
+      "12"
+    ],
+    "correta": "A",
+    "conta": "2 * (2,5 + 4,5)",
+    "explicacao_alternativas": {
+      "B": "Só dois lados.",
+      "C": "Área.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! 2,5 + 4,5 = 7 m; 2 · 7 = 14 m.",
+    "explicacao_erro": "Some os dois lados e multiplique por 2.",
+    "imagem": {
+      "descricao": "Tabela com lados 2,5 m e 4,5 m.",
+      "arquivo": "9M2.2_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q109",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada unidade de medida ao que ela representa.",
+    "correta": [
+      [
+        "Metro (m)",
+        "Comprimento ou perímetro"
+      ],
+      [
+        "Metro quadrado (m²)",
+        "Área"
+      ],
+      [
+        "Metro cúbico (m³)",
+        "Volume"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Diferenciação fundamental entre 1D, 2D e 3D.",
+    "explicacao_erro": "Perímetro = m, área = m², volume = m³.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q110",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno converteu 1,5 km para metros. Em qual linha está o erro?",
+    "linhas": [
+      "1 km equivale a 1000 m.",
+      "Logo, 1,5 km = 1,5 · 1000.",
+      "Resultado: 150 m."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 1,5 · 1000 = 1500 m.",
+    "explicacao_erro": "Desloque a vírgula 3 casas para a direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q111",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma praça tem formato de octógono regular com lado de 5 m.",
+    "passos": [
+      "Quantos lados tem um octógono?",
+      "Qual é o perímetro da praça em metros?"
+    ],
+    "correta": [
+      "8",
+      "40"
+    ],
+    "conta": "8 * 5",
+    "explicacao_acerto": "Correto! 8 · 5 = 40 m.",
+    "explicacao_erro": "Octógono tem 8 lados iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q112",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada retângulo ao seu perímetro.",
+    "correta": [
+      [
+        "2 cm × 3 cm",
+        "10 cm"
+      ],
+      [
+        "4 cm × 5 cm",
+        "18 cm"
+      ],
+      [
+        "6 cm × 8 cm",
+        "28 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! P = 2 · (b + h).",
+    "explicacao_erro": "Some os dois lados e dobre.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q113",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada área de quadrado ao seu perímetro.",
+    "correta": [
+      [
+        "9 cm²",
+        "12 cm"
+      ],
+      [
+        "25 cm²",
+        "20 cm"
+      ],
+      [
+        "49 cm²",
+        "28 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Lados são 3, 5 e 7 cm; perímetros = 12, 20 e 28 cm.",
+    "explicacao_erro": "Extraia a raiz quadrada e multiplique por 4.",
+    "imagem": {
+      "descricao": "Cartões com áreas de quadrados 9, 25 e 49 cm².",
+      "arquivo": "9M2.2_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q114",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada circunferência (π = 3) ao seu comprimento.",
+    "correta": [
+      [
+        "r = 4 cm",
+        "24 cm"
+      ],
+      [
+        "d = 10 cm",
+        "30 cm"
+      ],
+      [
+        "r = 6 cm",
+        "36 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 6·4=24, 3·10=30 e 6·6=36.",
+    "explicacao_erro": "Use C = 2πr = πd com π = 3.",
+    "imagem": {
+      "descricao": "Cartões com raios e diâmetro.",
+      "arquivo": "9M2.2_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q115",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as unidades de comprimento da menor para a maior.",
+    "correta": [
+      "Milímetro (mm)",
+      "Centímetro (cm)",
+      "Metro (m)",
+      "Quilômetro (km)"
+    ],
+    "explicacao_acerto": "Correto! Ordem crescente padrão do SI.",
+    "explicacao_erro": "mm < cm < m < km.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q116",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o perímetro de uma figura com 2 m e 50 cm somando direto. Em qual linha está o erro?",
+    "linhas": [
+      "Um retângulo mede 2 m de comprimento e 50 cm de largura.",
+      "Ele somou 2 + 50 = 52.",
+      "Dobrou e concluiu perímetro = 104 m."
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, nunca se soma metros com centímetros sem converter.",
+    "explicacao_erro": "Converta todas as medidas para a mesma unidade antes de somar.",
+    "imagem": {
+      "descricao": "Passos com erro de mistura entre m e cm.",
+      "arquivo": "9M2.2_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q117",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou 2 voltas de fita em um quadrado de lado 3 m. Em qual linha está o erro?",
+    "linhas": [
+      "O perímetro do quadrado é 4 · 3 = 12 m.",
+      "Como são 2 voltas, multiplica-se 12 por 2.",
+      "Logo, são necessários 14 m de fita."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 12 · 2 = 24 m (ele somou 12 + 2 = 14).",
+    "explicacao_erro": "Multiplique 12 por 2.",
+    "imagem": {
+      "descricao": "Passos calculando duas voltas em quadrado de lado 3 m.",
+      "arquivo": "9M2.2_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q118",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um campo retangular (tabela) tem comprimento 100 m e largura 60 m. Um atleta dá 5 voltas.",
+    "passos": [
+      "Qual é o perímetro (1 volta) em metros?",
+      "Qual é a distância total nas 5 voltas em metros?"
+    ],
+    "correta": [
+      "320",
+      "1600"
+    ],
+    "conta": "5 * 2 * (100 + 60)",
+    "explicacao_acerto": "Correto! 1 volta = 320 m; 5 voltas = 1600 m.",
+    "explicacao_erro": "Calcule 2·(100+60) = 320 e multiplique por 5.",
+    "imagem": {
+      "descricao": "Tabela com campo de 100 m por 60 m e 5 voltas.",
+      "arquivo": "9M2.2_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q119",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A metade do perímetro de uma figura chama-se semiperímetro. Para um retângulo 7 m × 11 m (tabela), o semiperímetro vale ___ m.",
+    "alternativas": [
+      "36",
+      "77",
+      "9",
+      "18"
+    ],
+    "correta": "D",
+    "conta": "7 + 11",
+    "explicacao_alternativas": {
+      "A": "36 é o perímetro inteiro.",
+      "B": "77 é a área.",
+      "C": "9 é metade de 18."
+    },
+    "explicacao_acerto": "Correto! 7 + 11 = 18 m.",
+    "explicacao_erro": "Semiperímetro do retângulo = b + h.",
+    "imagem": {
+      "descricao": "Tabela com retângulo 7 m × 11 m.",
+      "arquivo": "9M2.2_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q120",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo equilátero de perímetro 36 cm tem lado igual a:",
+    "alternativas": [
+      "9 cm",
+      "18 cm",
+      "12 cm",
+      "6 cm"
+    ],
+    "correta": "C",
+    "conta": "36 / 3",
+    "explicacao_alternativas": {
+      "A": "Seria quadrado.",
+      "B": "Dividiu por 2.",
+      "D": "Seria hexágono."
+    },
+    "explicacao_acerto": "Correto! 36 ÷ 3 = 12 cm.",
+    "explicacao_erro": "Divida 36 por 3 lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q121",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os valores em metros (cartões) do menor para o maior.",
+    "correta": [
+      "50 cm",
+      "1,5 m",
+      "200 cm",
+      "3 m"
+    ],
+    "explicacao_acerto": "Correto! 0,5 m < 1,5 m < 2 m < 3 m.",
+    "explicacao_erro": "Converta todos para metros antes de comparar.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem misturando cm e m.",
+      "arquivo": "9M2.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q122",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o perímetro de um hexágono de lado 4 cm multiplicando por 5. Em qual linha está o erro?",
+    "linhas": [
+      "O hexágono regular tem lados de 4 cm.",
+      "Logo, P = 5 · 4 = 20 cm.",
+      "Então P = 6 · 4 = 24 cm."
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, usou 5 lados (pentágono) em vez de 6.",
+    "explicacao_erro": "Hexágono possui 6 lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q123",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma cerca de 2 voltas em um terreno quadrado consumiu 80 m de arame.",
+    "passos": [
+      "Qual é o perímetro (1 volta) em metros?",
+      "Quanto mede cada lado do quadrado em metros?"
+    ],
+    "correta": [
+      "40",
+      "10"
+    ],
+    "conta": "80 / 2 / 4",
+    "explicacao_acerto": "Correto! 80 ÷ 2 = 40 m; 40 ÷ 4 = 10 m.",
+    "explicacao_erro": "Divida por 2 e depois por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q124",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um losango (tabela) tem diagonais de 6 cm e 8 cm.",
+    "passos": [
+      "Quanto mede cada lado do losango em cm?",
+      "Qual é o perímetro do losango em cm?"
+    ],
+    "correta": [
+      "5",
+      "20"
+    ],
+    "conta": "4 * 5",
+    "explicacao_acerto": "Correto! Metades = 3 e 4 cm → lado = 5 cm → perímetro = 20 cm.",
+    "explicacao_erro": "Use Pitágoras com as metades (3 e 4) e multiplique por 4.",
+    "imagem": {
+      "descricao": "Tabela com diagonais 6 cm e 8 cm do losango.",
+      "arquivo": "9M2.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q125",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os perímetros em ordem decrescente.",
+    "correta": [
+      "50 m",
+      "35 m",
+      "20 m",
+      "10 m"
+    ],
+    "explicacao_acerto": "Correto! 50 > 35 > 20 > 10.",
+    "explicacao_erro": "Do maior para o menor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q126",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que o perímetro de um retângulo 4×10 é 40 m. Em qual linha está o erro?",
+    "linhas": [
+      "Base = 10 m e altura = 4 m.",
+      "Ele multiplicou 10 · 4 = 40 m.",
+      "Isso é a área (40 m²), não o perímetro.",
+      "O perímetro correto é 28 m."
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, ele usou fórmula de área em vez de perímetro.",
+    "explicacao_erro": "Perímetro soma os lados: 2·(10+4) = 28 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q127",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada perímetro de quadrado à medida do seu lado.",
+    "correta": [
+      [
+        "16 cm",
+        "4 cm"
+      ],
+      [
+        "32 cm",
+        "8 cm"
+      ],
+      [
+        "48 cm",
+        "12 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Basta dividir por 4.",
+    "explicacao_erro": "Lado = P ÷ 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q128",
+    "habilidade": "9M2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um polígono regular de 10 lados (decágono) com lado 3 cm tem perímetro de ___ cm.",
+    "alternativas": [
+      "13",
+      "20",
+      "10",
+      "30"
+    ],
+    "correta": "D",
+    "conta": "10 * 3",
+    "explicacao_alternativas": {
+      "A": "10 + 3.",
+      "B": "Erro.",
+      "C": "Número de lados."
+    },
+    "explicacao_acerto": "Correto! 10 · 3 = 30 cm.",
+    "explicacao_erro": "Multiplique 10 por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q129",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um porta-retratos retangular mede 15 cm por 20 cm.",
+    "passos": [
+      "Qual é o semiperímetro em cm?",
+      "Qual é o perímetro total em cm?"
+    ],
+    "correta": [
+      "35",
+      "70"
+    ],
+    "conta": "2 * (15 + 20)",
+    "explicacao_acerto": "Correto! 15 + 20 = 35 cm; 2 · 35 = 70 cm.",
+    "explicacao_erro": "Some 15 + 20 e dobre.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q130",
+    "habilidade": "9M2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quantos metros de rodapé são necessários para uma sala quadrada de lado 4,5 m (desconsidere a porta)?",
+    "alternativas": [
+      "9 m",
+      "13,5 m",
+      "20,25 m",
+      "18 m"
+    ],
+    "correta": "D",
+    "conta": "4 * 4,5",
+    "explicacao_alternativas": {
+      "A": "2 lados.",
+      "B": "3 lados.",
+      "C": "Área."
+    },
+    "explicacao_acerto": "Correto! 4 · 4,5 = 18 m.",
+    "explicacao_erro": "Multiplique 4,5 por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q131",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene as figuras do menor para o maior perímetro (use π = 3).",
+    "correta": [
+      "Quadrado de lado 3 m",
+      "Retângulo 2 m × 5 m",
+      "Círculo de raio 3 m"
+    ],
+    "explicacao_acerto": "Correto! 12 m < 14 m < 18 m.",
+    "explicacao_erro": "Calcule 4·3 = 12, 2·(2+5) = 14 e 2·3·3 = 18.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q132",
+    "habilidade": "9M2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O custo de uma cerca é R$ 20 por metro linear. O terreno é um retângulo de 5 m × 10 m.",
+    "passos": [
+      "Qual é o perímetro do terreno em metros?",
+      "Qual será o custo total da cerca em reais?"
+    ],
+    "correta": [
+      "30",
+      "600"
+    ],
+    "conta": "30 * 20",
+    "explicacao_acerto": "Correto! Perímetro = 30 m; custo = 30 · 20 = R$ 600.",
+    "explicacao_erro": "Calcule P = 2·(5+10) = 30 m e multiplique por 20.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q133",
+    "habilidade": "9M2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o perímetro de um triângulo de lados 3, 4 e 5 como 15 cm. Em qual linha está o erro?",
+    "linhas": [
+      "Os lados são 3, 4 e 5 cm.",
+      "Perímetro é a soma: 3 + 4 + 5.",
+      "3 + 4 + 5 = 15 cm."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 3 + 4 + 5 = 12 cm.",
+    "explicacao_erro": "Confira a soma: 3 + 4 = 7; 7 + 5 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q134",
+    "habilidade": "9M2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de lados de quadrados que resultam em perímetros de 40, 20 e 60 cm, do menor para o maior.",
+    "correta": [
+      "Perímetro 20 cm",
+      "Perímetro 40 cm",
+      "Perímetro 60 cm"
+    ],
+    "explicacao_acerto": "Correto! Lados de 5, 10 e 15 cm.",
+    "explicacao_erro": "Compare 20 < 40 < 60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.2_q135",
+    "habilidade": "9M2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada polígono à sua fórmula de perímetro.",
+    "correta": [
+      [
+        "Quadrado de lado L",
+        "4 · L"
+      ],
+      [
+        "Retângulo b × h",
+        "2 · (b + h)"
+      ],
+      [
+        "Hexágono regular de lado L",
+        "6 · L"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Fórmulas clássicas de perímetro.",
+    "explicacao_erro": "Conte os lados de cada figura.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

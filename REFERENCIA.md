@@ -302,6 +302,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **01/01/2027 (app 3.16.0, painel 2.4.0, `teste`):** 849 questões de tipos novos do 3º bimestre no app de teste (banco com 5.691); retiradas 101 contas de conferência sem uso.
 - **01/01/2027 (`teste`, só materiais):** recebidos os 17 lotes do 3º bimestre (849 de 850, em rascunho): consertada a conta de 24 questões, retirada a linha que entregava a resposta em 38 de análise do erro, refeitos 55 desenhos de cartões e 10 tabelas com texto vazando, e trocada a pergunta da `9G1.3_q110` (tinha empate); 2 regras novas no texto do pedido.
 - **01/01/2027 (`teste`, só materiais):** 14 pedidos ao Gemini de tipos novos do 4º bimestre.
 - **01/01/2027 (`teste`, só materiais):** 17 pedidos ao Gemini de tipos novos do 3º bimestre; o texto do pedido ganhou 4 regras (não mostrar a resposta, cálculo guiado só com número, escrita como na tela, dizer se a ordem importa).

@@ -1798,5 +1798,1385 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.7_q097",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Numa circunferência de raio 10 cm, uma corda está a 6 cm do centro (tabela). O comprimento total dessa corda é ___ cm.",
+    "alternativas": [
+      "8",
+      "12",
+      "16",
+      "20"
+    ],
+    "correta": "C",
+    "conta": "2 * 8",
+    "explicacao_alternativas": {
+      "A": "8 é apenas metade da corda.",
+      "B": "12 é o dobro da distância.",
+      "D": "20 é o diâmetro."
+    },
+    "explicacao_acerto": "Correto! Metade da corda = √(10² − 6²) = √64 = 8 cm; total = 2 · 8 = 16 cm.",
+    "explicacao_erro": "Use Pitágoras (10, 6, 8) para metade da corda e dobre.",
+    "imagem": {
+      "descricao": "Tabela com raio 10 cm e distância ao centro 6 cm.",
+      "arquivo": "9G2.7_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q098",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Numa circunferência (tabela), um ângulo inscrito mede 3x − 10° e o ângulo central do mesmo arco mede 100°.",
+    "passos": [
+      "Quanto mede o ângulo inscrito em graus?",
+      "Qual é o valor de x em graus?"
+    ],
+    "correta": [
+      "50",
+      "20"
+    ],
+    "conta": "(50 + 10) / 3",
+    "explicacao_acerto": "Correto! Inscrito = 100° ÷ 2 = 50°; 3x − 10 = 50 → 3x = 60 → x = 20°.",
+    "explicacao_erro": "Divida 100 por 2 (50) e resolva 3x − 10 = 50.",
+    "imagem": {
+      "descricao": "Tabela com ângulo central 100° e inscrito 3x−10°.",
+      "arquivo": "9G2.7_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q099",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada comprimento de arco (em graus) ao ângulo inscrito correspondente.",
+    "correta": [
+      [
+        "Arco de 80°",
+        "40°"
+      ],
+      [
+        "Arco de 120°",
+        "60°"
+      ],
+      [
+        "Arco de 160°",
+        "80°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O ângulo inscrito é metade da medida do arco.",
+    "explicacao_erro": "Divida cada arco por 2.",
+    "imagem": {
+      "descricao": "Cartões com arcos de 80°, 120° e 160°.",
+      "arquivo": "9G2.7_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q100",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma roda de bicicleta (tabela) tem raio 30 cm. Use π = 3,14.",
+    "passos": [
+      "Qual é o diâmetro da roda em cm?",
+      "Qual é o comprimento aproximado da circunferência em cm?"
+    ],
+    "correta": [
+      "60",
+      "188,4"
+    ],
+    "conta": "2 * 3,14 * 30",
+    "explicacao_acerto": "Correto! d = 60 cm; C = 60 · 3,14 = 188,4 cm.",
+    "explicacao_erro": "Use C = 2 · π · r = 60 · 3,14.",
+    "imagem": {
+      "descricao": "Tabela com raio 30 cm e π = 3,14.",
+      "arquivo": "9G2.7_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q101",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o comprimento de uma circunferência de raio 5 cm (π = 3,14). Em qual linha está o erro?",
+    "linhas": [
+      "A fórmula é C = 2 · π · r.",
+      "Substituindo: C = 2 · 3,14 · 5.",
+      "Logo, C = 15,7 cm."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, ele esqueceu de multiplicar por 2 (2 · 5 · 3,14 = 31,4 cm).",
+    "explicacao_erro": "Multiplique o diâmetro (10 cm) por 3,14.",
+    "imagem": {
+      "descricao": "Passos calculando C = 2πr para r = 5 cm.",
+      "arquivo": "9G2.7_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q102",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada raio ao comprimento aproximado da circunferência (use π = 3).",
+    "correta": [
+      [
+        "r = 2 m",
+        "12 m"
+      ],
+      [
+        "r = 5 m",
+        "30 m"
+      ],
+      [
+        "r = 10 m",
+        "60 m"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Com π = 3, temos C = 6r.",
+    "explicacao_erro": "Use C = 2 · 3 · r = 6r.",
+    "imagem": {
+      "descricao": "Cartões com raios 2, 5 e 10 m.",
+      "arquivo": "9G2.7_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q103",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada ângulo oposto em um quadrilátero inscrito ABCD (A + C = 180°).",
+    "correta": [
+      [
+        "A = 70°",
+        "C = 110°"
+      ],
+      [
+        "A = 85°",
+        "C = 95°"
+      ],
+      [
+        "A = 120°",
+        "C = 60°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Ângulos opostos de quadrilátero inscrito são suplementares.",
+    "explicacao_erro": "Subtraia A de 180°.",
+    "imagem": {
+      "descricao": "Cartões com ângulos A = 70°, 85° e 120°.",
+      "arquivo": "9G2.7_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q104",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma piscina circular (tabela) tem diâmetro 8 m. Use π = 3.",
+    "passos": [
+      "Qual é o raio da piscina em metros?",
+      "Qual é a área aproximada do espelho d'água em m²?"
+    ],
+    "correta": [
+      "4",
+      "48"
+    ],
+    "conta": "3 * 4 * 4",
+    "explicacao_acerto": "Correto! r = 4 m; A = 3 · 4² = 48 m².",
+    "explicacao_erro": "Divida 8 por 2 e calcule 3 · r².",
+    "imagem": {
+      "descricao": "Tabela com piscina circular de diâmetro 8 m e π = 3.",
+      "arquivo": "9G2.7_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q105",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou a área de um círculo de diâmetro 10 cm (π = 3,14). Em qual linha está o erro?",
+    "linhas": [
+      "A fórmula da área é A = π · r².",
+      "Ele usou r = 10 cm.",
+      "A = 3,14 · 10² = 314 cm²."
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 10 cm é o diâmetro; o raio é 5 cm.",
+    "explicacao_erro": "Sempre divida o diâmetro por 2 antes de elevar ao quadrado.",
+    "imagem": {
+      "descricao": "Passos calculando área com erro de raio/diâmetro.",
+      "arquivo": "9G2.7_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q106",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma praça circular tem raio de 10 m (tabela). Usando π = 3,14, qual é o comprimento aproximado da pista em volta dela?",
+    "alternativas": [
+      "31,4 m",
+      "314 m",
+      "15,7 m",
+      "62,8 m"
+    ],
+    "correta": "D",
+    "conta": "2 * 3,14 * 10",
+    "explicacao_alternativas": {
+      "A": "Faltou multiplicar por 2.",
+      "B": "314 é a área.",
+      "C": "Dividiu por 2."
+    },
+    "explicacao_acerto": "Correto! C = 2 · 3,14 · 10 = 62,8 m.",
+    "explicacao_erro": "Use C = 2πr.",
+    "imagem": {
+      "descricao": "Tabela com raio 10 m e π = 3,14.",
+      "arquivo": "9G2.7_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q107",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se uma circunferência tem comprimento C = 12π cm (tabela), seu raio mede ___ cm.",
+    "alternativas": [
+      "12",
+      "24",
+      "3",
+      "6"
+    ],
+    "correta": "D",
+    "conta": "12 / 2",
+    "explicacao_alternativas": {
+      "A": "12 é o diâmetro.",
+      "B": "Dobrou 12.",
+      "C": "Dividiu por 4."
+    },
+    "explicacao_acerto": "Correto! 2πr = 12π → r = 6 cm.",
+    "explicacao_erro": "Divida 12 por 2.",
+    "imagem": {
+      "descricao": "Tabela com comprimento 12π cm e raio desconhecido.",
+      "arquivo": "9G2.7_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q108",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ângulo central de 90° em uma circunferência determina um arco que corresponde a ___ da volta completa.",
+    "alternativas": [
+      "metade",
+      "um quarto",
+      "um terço",
+      "três quartos"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Metade é 180°.",
+      "C": "Um terço é 120°.",
+      "D": "Três quartos é 270°."
+    },
+    "explicacao_acerto": "Correto! 90° ÷ 360° = 1/4.",
+    "explicacao_erro": "Simplifique 90/360.",
+    "imagem": {
+      "descricao": "Tabela com ângulo central 90° e volta completa 360°.",
+      "arquivo": "9G2.7_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q109",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A razão entre o comprimento de uma circunferência e seu diâmetro é sempre igual ao número ___.",
+    "alternativas": [
+      "π",
+      "2",
+      "10",
+      "1"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "d/r = 2.",
+      "C": "Não.",
+      "D": "Não."
+    },
+    "explicacao_acerto": "Correto! C ÷ d = π ≈ 3,14.",
+    "explicacao_erro": "C = π · d.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q110",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O arco correspondente a 1/6 de uma circunferência de comprimento 36 cm (tabela) mede ___ cm.",
+    "alternativas": [
+      "12",
+      "9",
+      "6",
+      "18"
+    ],
+    "correta": "C",
+    "conta": "36 / 6",
+    "explicacao_alternativas": {
+      "A": "1/3.",
+      "B": "1/4.",
+      "D": "1/2."
+    },
+    "explicacao_acerto": "Correto! 36 ÷ 6 = 6 cm.",
+    "explicacao_erro": "Divida 36 por 6.",
+    "imagem": {
+      "descricao": "Tabela com comprimento total 36 cm e fração 1/6.",
+      "arquivo": "9G2.7_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q111",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno respondeu que o ângulo central vale metade do inscrito. Em qual linha está o erro?",
+    "linhas": [
+      "O ângulo inscrito fica na borda da circunferência.",
+      "O ângulo central fica no centro.",
+      "Logo, o central é metade do inscrito."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, inverteu a relação: central = 2 · inscrito.",
+    "explicacao_erro": "O ângulo central é maior (o dobro).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q112",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno achou o comprimento de um arco de 90° em uma circunferência de 40 cm. Em qual linha está o erro?",
+    "linhas": [
+      "90° corresponde a 1/4 da circunferência.",
+      "O comprimento total é 40 cm.",
+      "1/4 de 40 cm é 20 cm."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 40 ÷ 4 = 10 cm (e não 20 cm).",
+    "explicacao_erro": "Divida 40 por 4.",
+    "imagem": {
+      "descricao": "Passos calculando 1/4 de 40 cm.",
+      "arquivo": "9G2.7_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q113",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Numa pista circular de raio 50 m (tabela), um corredor dá 2 voltas completas. Use π = 3. Qual distância ele percorreu?",
+    "alternativas": [
+      "300 m",
+      "600 m",
+      "150 m",
+      "900 m"
+    ],
+    "correta": "B",
+    "conta": "2 * 2 * 3 * 50",
+    "explicacao_alternativas": {
+      "A": "1 volta.",
+      "C": "Meia volta.",
+      "D": "3 voltas."
+    },
+    "explicacao_acerto": "Correto! 1 volta = 2 · 3 · 50 = 300 m; 2 voltas = 600 m.",
+    "explicacao_erro": "Calcule 2 · π · r e multiplique por 2 voltas.",
+    "imagem": {
+      "descricao": "Tabela com pista de raio 50 m, π = 3 e 2 voltas.",
+      "arquivo": "9G2.7_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q114",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A área de uma coroa circular formada por círculos concêntricos de raios 5 cm e 3 cm (tabela) é ___ π cm².",
+    "alternativas": [
+      "2",
+      "4",
+      "16",
+      "34"
+    ],
+    "correta": "C",
+    "conta": "25 - 9",
+    "explicacao_alternativas": {
+      "A": "5 − 3 = 2.",
+      "B": "2² = 4.",
+      "D": "25 + 9 = 34."
+    },
+    "explicacao_acerto": "Correto! π · (5² − 3²) = π · (25 − 9) = 16π cm².",
+    "explicacao_erro": "Calcule R² − r² = 25 − 9 = 16.",
+    "imagem": {
+      "descricao": "Tabela com raio maior 5 cm e raio menor 3 cm.",
+      "arquivo": "9G2.7_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q115",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se dobrarmos o raio de um círculo, o comprimento da circunferência:",
+    "alternativas": [
+      "quadruplica",
+      "fica igual",
+      "dobra",
+      "reduz pela metade"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Quem quadruplica é a área.",
+      "B": "Não.",
+      "D": "Não."
+    },
+    "explicacao_acerto": "Correto! C = 2πr é linear no raio: se r dobra, C dobra.",
+    "explicacao_erro": "Comprimento dobra; área quadruplica.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q116",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um setor circular de 90° em um círculo de raio 4 cm (tabela) tem área (use π = 3) igual a:",
+    "alternativas": [
+      "12 cm²",
+      "48 cm²",
+      "24 cm²",
+      "6 cm²"
+    ],
+    "correta": "A",
+    "conta": "3 * 16 / 4",
+    "explicacao_alternativas": {
+      "B": "Área do círculo inteiro.",
+      "C": "Metade do círculo.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! Área total = 3 · 16 = 48 cm²; setor 90° = 1/4 = 12 cm².",
+    "explicacao_erro": "Calcule 3 · 4² e divida por 4.",
+    "imagem": {
+      "descricao": "Tabela com setor de 90° e raio 4 cm (π = 3).",
+      "arquivo": "9G2.7_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q117",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o ângulo inscrito em um arco de 200° e depois seu suplemento. Em qual linha está o erro?",
+    "linhas": [
+      "O arco mede 200°.",
+      "Logo, o ângulo inscrito mede 100°.",
+      "O suplemento de 100° é 180° − 100° = 80°.",
+      "Portanto, o ângulo inscrito é agudo."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, 100° > 90°, então o ângulo inscrito é obtuso (80° é apenas seu suplemento).",
+    "explicacao_erro": "100° é um ângulo obtuso.",
+    "imagem": {
+      "descricao": "Passos com arco de 200° e ângulo inscrito de 100°.",
+      "arquivo": "9G2.7_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q118",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um estudante calculou a área de um semicírculo de raio 6 cm (π = 3). Em qual linha está o erro?",
+    "linhas": [
+      "A área do círculo inteiro é A = 3 · 6² = 108 cm².",
+      "O semicírculo é metade do círculo.",
+      "Dividindo: 108 ÷ 2 = 44 cm²."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 108 ÷ 2 = 54 cm².",
+    "explicacao_erro": "Confira a divisão 108 ÷ 2.",
+    "imagem": {
+      "descricao": "Passos calculando área do semicírculo de raio 6.",
+      "arquivo": "9G2.7_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q119",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um círculo tem área 27 cm² considerando π = 3 (tabela).",
+    "passos": [
+      "Quanto vale r² (área ÷ 3)?",
+      "Qual é a medida do raio r em cm?"
+    ],
+    "correta": [
+      "9",
+      "3"
+    ],
+    "conta": "9 / 3",
+    "explicacao_acerto": "Correto! 27 ÷ 3 = 9; r = √9 = 3 cm.",
+    "explicacao_erro": "Divida 27 por 3 e tire a raiz quadrada.",
+    "imagem": {
+      "descricao": "Tabela com área 27 cm² e π = 3.",
+      "arquivo": "9G2.7_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q120",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A área de um círculo de raio r é dada pela fórmula ___.",
+    "alternativas": [
+      "π · r²",
+      "2 · π · r",
+      "π · d",
+      "r²"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "É o comprimento.",
+      "C": "É o comprimento.",
+      "D": "Falta o π."
+    },
+    "explicacao_acerto": "Correto! Área = π · r².",
+    "explicacao_erro": "Comprimento = 2πr; Área = πr².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q121",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um círculo tem raio 2 cm. Use π = 3.",
+    "passos": [
+      "Qual é o comprimento da circunferência em cm?",
+      "Qual é a área do círculo em cm²?"
+    ],
+    "correta": [
+      "12",
+      "12"
+    ],
+    "conta": "3 * 2 * 2",
+    "explicacao_acerto": "Correto! C = 2 · 3 · 2 = 12 cm e A = 3 · 2² = 12 cm².",
+    "explicacao_erro": "Para r = 2, C e A coincidem numericamente (12).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q122",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os ângulos centrais do menor para o maior setor circular.",
+    "correta": [
+      "30°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "explicacao_acerto": "Correto! Maior ângulo central gera maior setor.",
+    "explicacao_erro": "Compare os ângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q123",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se o diâmetro de uma moeda é 2,4 cm, qual é o seu raio?",
+    "alternativas": [
+      "4,8 cm",
+      "2,4 cm",
+      "1,4 cm",
+      "1,2 cm"
+    ],
+    "correta": "D",
+    "conta": "2,4 / 2",
+    "explicacao_alternativas": {
+      "A": "Dobrou.",
+      "B": "É o diâmetro.",
+      "C": "Erro."
+    },
+    "explicacao_acerto": "Correto! 2,4 ÷ 2 = 1,2 cm.",
+    "explicacao_erro": "Divida o diâmetro por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q124",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fórmula ao que ela calcula no círculo.",
+    "correta": [
+      [
+        "2 · r",
+        "Diâmetro"
+      ],
+      [
+        "2 · π · r",
+        "Comprimento"
+      ],
+      [
+        "π · r²",
+        "Área"
+      ]
+    ],
+    "explicacao_acerto": "Correto! As três fórmulas essenciais do círculo.",
+    "explicacao_erro": "Associe cada expressão corretamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q125",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os círculos pelo comprimento, do menor para o maior.",
+    "correta": [
+      "Raio 1 cm",
+      "Raio 3 cm",
+      "Raio 5 cm"
+    ],
+    "explicacao_acerto": "Correto! Quanto maior o raio, maior o comprimento.",
+    "explicacao_erro": "Compare os raios.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q126",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos graus tem um arco correspondente a uma semicircunferência?",
+    "alternativas": [
+      "90°",
+      "270°",
+      "360°",
+      "180°"
+    ],
+    "correta": "D",
+    "conta": "360 / 2",
+    "explicacao_alternativas": {
+      "A": "Um quarto.",
+      "B": "Três quartos.",
+      "C": "Volta inteira."
+    },
+    "explicacao_acerto": "Correto! 360° ÷ 2 = 180°.",
+    "explicacao_erro": "Metade de 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q127",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O valor aproximado de π mais utilizado na escola é ___.",
+    "alternativas": [
+      "3,14",
+      "1,41",
+      "2,71",
+      "1,73"
+    ],
+    "correta": "A",
+    "conta": "3,14",
+    "explicacao_alternativas": {
+      "B": "√2.",
+      "C": "Número de Euler.",
+      "D": "√3."
+    },
+    "explicacao_acerto": "Correto! π ≈ 3,14.",
+    "explicacao_erro": "Pi vale aproximadamente 3,14.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q128",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para encontrar a área de um círculo sabendo apenas seu comprimento C.",
+    "correta": [
+      "Usar a fórmula do comprimento para achar o raio r",
+      "Elevar o raio r ao quadrado",
+      "Multiplicar r² por π"
+    ],
+    "explicacao_acerto": "Correto! Primeiro obtemos r e depois aplicamos A = πr².",
+    "explicacao_erro": "Comece isolando o raio.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com passos para achar área a partir de C.",
+      "arquivo": "9G2.7_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q129",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os setores (cartões) pela área em um mesmo círculo, do menor para o maior.",
+    "correta": [
+      "1/6 do círculo",
+      "1/4 do círculo",
+      "1/3 do círculo",
+      "1/2 do círculo"
+    ],
+    "explicacao_acerto": "Correto! 60° < 90° < 120° < 180°.",
+    "explicacao_erro": "Compare as frações.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com frações de círculo.",
+      "arquivo": "9G2.7_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q130",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que o diâmetro é metade do raio. Em qual linha está o erro?",
+    "linhas": [
+      "O raio vai do centro à borda.",
+      "O diâmetro atravessa o centro de uma borda à outra.",
+      "Logo, o diâmetro é metade do raio."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, inverteu dobro e metade.",
+    "explicacao_erro": "Diâmetro = 2 · raio.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q131",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se dobrarmos o raio de um círculo (tabela), o que acontece com sua área?",
+    "alternativas": [
+      "Dobra",
+      "Quadruplica",
+      "Triplica",
+      "Fica igual"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Quem dobra é o comprimento.",
+      "C": "Erro.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! A = π·(2r)² = 4πr² (quadruplica).",
+    "explicacao_erro": "Eleve 2 ao quadrado.",
+    "imagem": {
+      "descricao": "Tabela comparando raio r e raio 2r na área.",
+      "arquivo": "9G2.7_q131.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q132",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada raio à área do círculo em termos de π.",
+    "correta": [
+      [
+        "r = 3 cm",
+        "9π cm²"
+      ],
+      [
+        "r = 5 cm",
+        "25π cm²"
+      ],
+      [
+        "r = 7 cm",
+        "49π cm²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3² = 9, 5² = 25 e 7² = 49.",
+    "explicacao_erro": "Eleve cada raio ao quadrado.",
+    "imagem": {
+      "descricao": "Cartões com raios 3, 5 e 7 cm.",
+      "arquivo": "9G2.7_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q133",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada área de círculo (em π cm²) ao seu diâmetro.",
+    "correta": [
+      [
+        "16π cm²",
+        "d = 8 cm"
+      ],
+      [
+        "36π cm²",
+        "d = 12 cm"
+      ],
+      [
+        "100π cm²",
+        "d = 20 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Raios são 4, 6 e 10 cm; diâmetros são o dobro (8, 12 e 20 cm).",
+    "explicacao_erro": "Extraia a raiz quadrada para achar o raio e multiplique por 2.",
+    "imagem": {
+      "descricao": "Cartões com áreas 16π, 36π e 100π cm².",
+      "arquivo": "9G2.7_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q134",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tampa circular tem área de 75 cm² (considere π = 3).",
+    "passos": [
+      "Quanto vale r² (75 ÷ 3)?",
+      "Qual é a medida do raio r em cm?"
+    ],
+    "correta": [
+      "25",
+      "5"
+    ],
+    "conta": "25 / 5",
+    "explicacao_acerto": "Correto! 75 ÷ 3 = 25; r = 5 cm.",
+    "explicacao_erro": "Divida 75 por 3 e tire a raiz.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q135",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ângulo central à fração da circunferência.",
+    "correta": [
+      [
+        "180°",
+        "1/2"
+      ],
+      [
+        "90°",
+        "1/4"
+      ],
+      [
+        "60°",
+        "1/6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Divida cada ângulo por 360°.",
+    "explicacao_erro": "Simplifique ângulo/360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q136",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um círculo tem raio 6 cm. Use π = 3.",
+    "passos": [
+      "Qual é o diâmetro em cm?",
+      "Qual é o comprimento da circunferência em cm?"
+    ],
+    "correta": [
+      "12",
+      "36"
+    ],
+    "conta": "3 * 12",
+    "explicacao_acerto": "Correto! d = 12 cm; C = 3 · 12 = 36 cm.",
+    "explicacao_erro": "Dobre o raio e multiplique por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q137",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os arcos do menor para o maior.",
+    "correta": [
+      "45°",
+      "90°",
+      "135°",
+      "180°"
+    ],
+    "explicacao_acerto": "Correto! Progressão de 45° em 45°.",
+    "explicacao_erro": "Compare os valores.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q138",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os comprimentos em ordem crescente.",
+    "correta": [
+      "2π",
+      "4π",
+      "8π"
+    ],
+    "explicacao_acerto": "Correto! 2π < 4π < 8π.",
+    "explicacao_erro": "Compare os coeficientes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q139",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as áreas de círculos da menor para a maior.",
+    "correta": [
+      "π",
+      "4π",
+      "9π"
+    ],
+    "explicacao_acerto": "Correto! Correspondem a raios 1, 2 e 3.",
+    "explicacao_erro": "Compare os coeficientes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q140",
+    "habilidade": "9G2.7",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os diâmetros do menor para o maior.",
+    "correta": [
+      "4 cm",
+      "10 cm",
+      "16 cm"
+    ],
+    "explicacao_acerto": "Correto! 4 < 10 < 16.",
+    "explicacao_erro": "Compare os valores.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q141",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma roda tem diâmetro 0,5 m. Em 10 voltas completas (use π = 3), que distância ela percorre?",
+    "alternativas": [
+      "30 m",
+      "15 m",
+      "10 m",
+      "7,5 m"
+    ],
+    "correta": "B",
+    "conta": "10 * 3 * 0,5",
+    "explicacao_alternativas": {
+      "A": "Usou 1 m de diâmetro.",
+      "C": "Erro.",
+      "D": "5 voltas."
+    },
+    "explicacao_acerto": "Correto! 1 volta = 3 · 0,5 = 1,5 m; 10 voltas = 15 m.",
+    "explicacao_erro": "Calcule C = π · d e multiplique por 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q142",
+    "habilidade": "9G2.7",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada área de círculo (π = 3) ao raio correspondente.",
+    "correta": [
+      [
+        "3 cm²",
+        "r = 1 cm"
+      ],
+      [
+        "12 cm²",
+        "r = 2 cm"
+      ],
+      [
+        "48 cm²",
+        "r = 4 cm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Divida por 3 e tire a raiz quadrada.",
+    "explicacao_erro": "r = √(A ÷ 3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q143",
+    "habilidade": "9G2.7",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ângulo central mede 150°.",
+    "passos": [
+      "Quanto mede o arco correspondente em graus?",
+      "Quanto mede um ângulo inscrito no mesmo arco em graus?"
+    ],
+    "correta": [
+      "150",
+      "75"
+    ],
+    "conta": "150 / 2",
+    "explicacao_acerto": "Correto! Arco = 150°; inscrito = 75°.",
+    "explicacao_erro": "O inscrito é metade do central.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q144",
+    "habilidade": "9G2.7",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Quantas vezes a área de um círculo de raio 6 cm é maior que a área de um círculo de raio 2 cm?",
+    "alternativas": [
+      "3",
+      "9",
+      "6",
+      "12"
+    ],
+    "correta": "B",
+    "conta": "36 / 4",
+    "explicacao_alternativas": {
+      "A": "3 é a razão dos raios.",
+      "C": "Erro.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! (6/2)² = 3² = 9.",
+    "explicacao_erro": "A razão das áreas é o quadrado da razão dos raios.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q145",
+    "habilidade": "9G2.7",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno respondeu que triplicar o raio multiplica a área por 3. Em qual linha está o erro?",
+    "linhas": [
+      "O novo raio é 3r.",
+      "A área original é πr².",
+      "A nova área é π(3r)² = 3πr²."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, (3r)² = 9r² (não 3r²).",
+    "explicacao_erro": "Eleve o 3 ao quadrado também.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q146",
+    "habilidade": "9G2.7",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em um círculo de área 100π cm², o raio mede ___ cm.",
+    "alternativas": [
+      "10",
+      "50",
+      "20",
+      "100"
+    ],
+    "correta": "A",
+    "conta": "10",
+    "explicacao_alternativas": {
+      "B": "Dividiu por 2.",
+      "C": "20 é o diâmetro.",
+      "D": "100 é r²."
+    },
+    "explicacao_acerto": "Correto! r² = 100 → r = 10 cm.",
+    "explicacao_erro": "Extraia a raiz quadrada de 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]
