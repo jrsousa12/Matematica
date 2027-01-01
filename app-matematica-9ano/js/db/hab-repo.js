@@ -9,7 +9,19 @@ import { habilidadesLiberadas, lerCodigo } from '../motor/liberacao.js';
 
 export const listarHabilidades = () => db.habilidades.orderBy('ordem').toArray()
   .then((l) => l.sort((a, b) => a.bimestre - b.bimestre || a.ordem - b.ordem));
-export const listarQuestoesHab = () => db.questoes_hab.toArray();
+// O banco de questões inteiro (mais de 5 mil) é lido uma vez por abertura e fica na memória: quem chama não pode mudar as
+// questões. Lê de novo se a quantidade mudar ou depois de chegar conteúdo novo (esquecerQuestoes, chamado por seed-2027.js).
+let guardadas = null; // { quantas, lista }
+export const esquecerQuestoes = () => { guardadas = null; };
+export async function listarQuestoesHab() {
+  const quantas = await db.questoes_hab.count();
+  if (guardadas?.quantas !== quantas) {
+    const lista = db.questoes_hab.toArray().then(Object.freeze);
+    guardadas = { quantas, lista };
+    lista.catch(esquecerQuestoes); // leitura que falhou não fica guardada
+  }
+  return guardadas.lista;
+}
 export const obterQuestaoHab = (id) => db.questoes_hab.get(id);
 export const idsDasDificeis = () => db.questoes_hab.where('dificuldade').equals('dificil').primaryKeys(); // só os ids: leve
 export const listarLicoesHab = () => db.licoes_hab.toArray();

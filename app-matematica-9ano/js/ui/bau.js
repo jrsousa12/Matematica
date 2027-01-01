@@ -10,7 +10,6 @@ import { confete } from './festa.js';
 import { carregarAcessorio, carregarPose, htmlMascote, vestirDeNovo } from './mascote.js';
 import { acessorio, arquivoAcessorio } from '../motor/acessorios.js';
 import { gravarAparencia, lerAparencia } from '../db/aparencia.js';
-import { desenhoCarta } from './cartas-svg.js';
 import { abrirProximoBau, bausPendentes } from '../db/bau-repo.js';
 import { carregarCartas } from '../util/extras.js';
 import { avisarConquistas } from './conquista-aviso.js';
@@ -29,6 +28,8 @@ const TEXTO = {
   pequeno: { titulo: 'Baú pequeno!', sub: 'Missão da trilha feita. Toque para abrir.', ganhou: 'Você ganhou' },
   grande: { titulo: 'Baú grande!', sub: 'As missões de hoje estão feitas. Toque para abrir.', ganhou: 'Que dia!' }
 };
+
+let desenhoCarta; // lido só quando há baú esperando (mostrarBausPendentes)
 
 function htmlItens(p) {
   const moedas = `<div class="bau-item">${ICONES.moeda}<b>+${formatarNumero(p.moedas)}</b><small>moedas</small></div>`;
@@ -107,6 +108,7 @@ export async function mostrarBausPendentes() {
   let abertos = 0;
   try {
     if (!(await bausPendentes()).length) return 0;
+    ({ desenhoCarta } = await import('./cartas-svg.js')); // antes de abrir: sem o desenho, o prêmio continua esperando
     const cartas = await carregarCartas();
     for (let p = await abrirProximoBau(cartas); p; p = await abrirProximoBau(cartas)) {
       abertos += 1;

@@ -7,7 +7,6 @@ import { obterProgresso } from '../db/progress-repo.js';
 import { MARCAS, MAX_TEXTO, habilidadeDa, podeEnviar, textoDaSituacao } from '../motor/abertas.js';
 import { enviarDepois } from '../nuvem/envio.js';
 import { nuvemExiste } from '../nuvem/config.js';
-import { CORRIGIU } from '../nuvem/correcoes.js';
 import { azulejo } from './desenhos-estudo.js';
 import { iconeIlustrado } from './icones-ilustrados.js';
 import { esc, formatarNumero, toast } from './comum.js';
@@ -88,12 +87,4 @@ export async function render(container, params, { navegar }) {
   };
   await desenhar();
   if (a.situacao.fase === 'enviada') enviarDepois(); // pergunta se a correção já chegou
-}
-
-// Chegou correção com o app aberto: avisa e mostra, sem tirar o aluno de um texto pela metade.
-export function avisarCorrecoes(renderizar) {
-  window.addEventListener(CORRIGIU, () => {
-    toast('O professor corrigiu a sua atividade.');
-    if (/^#\/(explicar|habilidade)\//.test(location.hash) && !document.getElementById('ab-texto')) renderizar();
-  });
 }

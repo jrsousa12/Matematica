@@ -4,7 +4,6 @@
 import { anotarFeito, conferirConquistas } from '../db/conquistas-repo.js';
 import { infoBadge } from '../motor/gamification.js';
 import { abrirModal } from './comum.js';
-import { blocoConquistasNovas } from './conquistas.js';
 import { tocarSe } from './som.js';
 
 // campo e id: o que o aluno acabou de fazer (ver anotarFeito); sem eles, só confere. Um extra: se falhar, o app segue.
@@ -13,6 +12,7 @@ export async function avisarConquistas(campo, id) {
     if (campo && !await anotarFeito(campo, id)) return 0;
     const novas = await conferirConquistas();
     if (!novas.length) return 0;
+    const { blocoConquistasNovas } = await import('./conquistas.js'); // desenhos pesados: só quando há conquista
     const { el, fechar } = abrirModal(`${blocoConquistasNovas(novas.map(infoBadge))}
       <button type="button" class="botao" data-f>Continuar</button>`);
     el.querySelector('[data-f]').onclick = fechar;

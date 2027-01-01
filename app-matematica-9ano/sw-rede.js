@@ -1,10 +1,12 @@
 // Parte do service worker (carregada no fim do sw.js): instalar, ativar, avisar versão nova e responder pelo cache.
 // Usa VERSAO, PREFIXO, CACHE, ARQUIVOS e imagemPrimeiro, declarados antes do importScripts.
 
+// 'no-cache' confere cada arquivo com o servidor e só baixa o que mudou: na primeira visita, o que a página acabou de
+// baixar não é baixado outra vez.
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE)
-      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
+      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'no-cache' }))))
       .then(() => self.skipWaiting())
   );
 });

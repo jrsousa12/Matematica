@@ -20,6 +20,10 @@ export function perguntarVersao() {
   });
 }
 
+// A versão nova assumiu com esta página ainda na antiga (ver js/router.js).
+let trocou = false;
+export const versaoTrocou = () => trocou;
+
 function mostrarFaixa(versao) {
   document.getElementById('faixa-versao')?.remove(); // se chegou outra versão, troca o número
   const el = document.createElement('div');
@@ -52,6 +56,7 @@ export function registrarComAvisoDeVersao() {
   navigator.serviceWorker.addEventListener('controllerchange', async () => {
     const eraVersaoNova = tinhaControle;
     tinhaControle = true;
+    trocou = trocou || eraVersaoNova;
     if (eraVersaoNova) mostrarFaixa(await perguntarVersao());
     else conferirSeAtualizou();
   });

@@ -1,41 +1,6 @@
 // Navegacao por hash: Onboarding, Home, Mapa, Habilidade, Licao, Ficha, Pratica, Resultado, Perfil.
 
-import * as onboarding from './ui/onboarding.js';
 import * as home from './ui/home.js';
-import * as mapa from './ui/mapa.js';
-import * as habilidade from './ui/habilidade.js';
-import * as ficha from './ui/ficha.js';
-import * as licao from './ui/licao.js';
-import * as pratica from './ui/pratica.js';
-import * as resultado from './ui/resultado.js';
-import * as perfil from './ui/perfil.js';
-import * as configuracoes from './ui/configuracoes.js';
-import * as caderno from './ui/caderno.js';
-import * as loja from './ui/loja.js';
-import * as glossario from './ui/glossario.js';
-import * as colinhas from './ui/colinhas.js';
-import * as sobre from './ui/sobre.js';
-import * as vespera from './ui/vespera.js';
-import * as tabelas from './ui/tabelas.js';
-import * as tour from './ui/tour.js';
-import * as escolherVisual from './ui/escolher-visual.js';
-import * as album from './ui/album.js';
-import * as labs from './ui/labs.js';
-import * as jogos from './ui/jogos.js';
-import * as cartas from './ui/cartas.js';
-import * as flashcards from './ui/flashcards.js';
-import * as extras from './ui/extras.js';
-import * as praticar from './ui/praticar.js';
-import * as estudar from './ui/estudar.js';
-import * as desafio from './ui/desafio.js';
-import * as adicionarAluno from './ui/alunos-adicionar.js';
-import * as sairDoCelular from './ui/alunos-sair.js';
-import * as ligar from './ui/ligar.js';
-import * as explicar from './ui/explicar.js';
-import * as contas from './ui/contas.js';
-import * as fazerContas from './ui/contas-fazer.js';
-import * as olimpiadas from './ui/olimpiadas.js';
-import * as fazerOlimpiada from './ui/olimpiada-treino.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { liberarTudo } from './db/tudo-liberado.js';
@@ -44,49 +9,61 @@ import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
 import { CHEGOU } from './nuvem/envio.js';
 import { marcarAbaDoSimulado } from './ui/aviso-simulado.js';
+import { avisarCorrecoes } from './ui/aviso-correcao.js';
+import { versaoTrocou } from './ui/aviso-versao.js';
 import { prepararRolagem, trocouDeTela, manterLugar, reporRolagem, voltando } from './ui/rolagem.js';
 
+// A Início vem com a abertura; cada outra tela (com seus desenhos) só é lida quando o aluno a abre.
 const ROTAS = {
-  onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
-  tour: { modulo: tour, titulo: 'Bem-vindo', barra: false },
-  home: { modulo: home, titulo: 'Início', barra: true, aba: 'home' },
-  mapa: { modulo: mapa, titulo: 'Mapa do ano', barra: true, aba: 'mapa' },
-  habilidade: { modulo: habilidade, titulo: 'Habilidade', barra: true, aba: 'mapa' },
-  ficha: { modulo: ficha, titulo: 'Ficha-resumo', barra: false },
-  licao: { modulo: licao, titulo: 'Lição', barra: false },
-  explicar: { modulo: explicar, titulo: 'Explicar', barra: false, moedas: true },
-  pratica: { modulo: pratica, titulo: 'Prática', barra: false },
-  desafio: { modulo: desafio, titulo: 'Desafio', barra: false },
-  resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
-  praticar: { modulo: praticar, titulo: 'Praticar', barra: true, aba: 'praticar' },
-  estudar: { modulo: estudar, titulo: 'Estudar', barra: true, aba: 'estudar' },
-  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'perfil' },
-  perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
-  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
-  contas: { modulo: contas, titulo: 'Contas do dia', barra: true, aba: 'praticar' },
-  'fazer-contas': { modulo: fazerContas, titulo: 'Contas do dia', barra: false },
-  olimpiadas: { modulo: olimpiadas, titulo: 'Olimpíadas', barra: true, aba: 'praticar' },
-  'fazer-olimpiada': { modulo: fazerOlimpiada, titulo: 'Olimpíadas', barra: false },
-  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'estudar' },
-  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'estudar' },
-  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'estudar' },
-  vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
-  album: { modulo: album, titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
-  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'praticar' },
-  labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'praticar' },
-  cartas: { modulo: { render: cartas.renderCartas }, titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
-  ranking: { modulo: { render: cartas.renderRanking }, titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },
-  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'praticar' },
-  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'estudar' },
-  sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
-  configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
-  ligar: { modulo: ligar, titulo: 'Ligar ao professor', barra: true, aba: 'perfil' },
-  'adicionar-aluno': { modulo: adicionarAluno, titulo: 'Outro aluno', barra: false },
-  'sair-do-celular': { modulo: sairDoCelular, titulo: 'Sair deste celular', barra: false },
-  visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
+  onboarding: { abrir: () => import('./ui/onboarding.js'), titulo: 'Bem-vindo', barra: false },
+  tour: { abrir: () => import('./ui/tour.js'), titulo: 'Bem-vindo', barra: false },
+  home: { abrir: () => home, titulo: 'Início', barra: true, aba: 'home' },
+  mapa: { abrir: () => import('./ui/mapa.js'), titulo: 'Mapa do ano', barra: true, aba: 'mapa' },
+  habilidade: { abrir: () => import('./ui/habilidade.js'), titulo: 'Habilidade', barra: true, aba: 'mapa' },
+  ficha: { abrir: () => import('./ui/ficha.js'), titulo: 'Ficha-resumo', barra: false },
+  licao: { abrir: () => import('./ui/licao.js'), titulo: 'Lição', barra: false },
+  explicar: { abrir: () => import('./ui/explicar.js'), titulo: 'Explicar', barra: false, moedas: true },
+  pratica: { abrir: () => import('./ui/pratica.js'), titulo: 'Prática', barra: false },
+  desafio: { abrir: () => import('./ui/desafio.js'), titulo: 'Desafio', barra: false },
+  resultado: { abrir: () => import('./ui/resultado.js'), titulo: 'Resultado', barra: false },
+  praticar: { abrir: () => import('./ui/praticar.js'), titulo: 'Praticar', barra: true, aba: 'praticar' },
+  estudar: { abrir: () => import('./ui/estudar.js'), titulo: 'Estudar', barra: true, aba: 'estudar' },
+  loja: { abrir: () => import('./ui/loja.js'), titulo: 'Loja', barra: true, aba: 'perfil' },
+  perfil: { abrir: () => import('./ui/perfil.js'), titulo: 'Perfil', barra: true, aba: 'perfil' },
+  caderno: { abrir: () => import('./ui/caderno.js'), titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
+  contas: { abrir: () => import('./ui/contas.js'), titulo: 'Contas do dia', barra: true, aba: 'praticar' },
+  'fazer-contas': { abrir: () => import('./ui/contas-fazer.js'), titulo: 'Contas do dia', barra: false },
+  olimpiadas: { abrir: () => import('./ui/olimpiadas.js'), titulo: 'Olimpíadas', barra: true, aba: 'praticar' },
+  'fazer-olimpiada': { abrir: () => import('./ui/olimpiada-treino.js'), titulo: 'Olimpíadas', barra: false },
+  glossario: { abrir: () => import('./ui/glossario.js'), titulo: 'Glossário', barra: true, aba: 'estudar' },
+  colinhas: { abrir: () => import('./ui/colinhas.js'), titulo: 'Minhas colinhas', barra: true, aba: 'estudar' },
+  tabelas: { abrir: () => import('./ui/tabelas.js'), titulo: 'Tabelas', barra: true, aba: 'estudar' },
+  vespera: { abrir: () => import('./ui/vespera.js'), titulo: 'Plano da véspera', barra: true, aba: 'home' },
+  album: { abrir: () => import('./ui/album.js'), titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
+  jogos: { abrir: () => import('./ui/jogos.js'), titulo: 'Jogos e laboratórios', barra: true, aba: 'praticar' },
+  labs: { abrir: () => import('./ui/labs.js'), titulo: 'Laboratórios interativos', barra: true, aba: 'praticar' },
+  cartas: { abrir: async () => ({ render: (await import('./ui/cartas.js')).renderCartas }), titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
+  ranking: { abrir: async () => ({ render: (await import('./ui/cartas.js')).renderRanking }), titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },
+  flashcards: { abrir: () => import('./ui/flashcards.js'), titulo: 'Flashcards', barra: true, aba: 'praticar' },
+  extras: { abrir: () => import('./ui/extras.js'), titulo: 'Materiais extras', barra: true, aba: 'estudar' },
+  sobre: { abrir: () => import('./ui/sobre.js'), titulo: 'Sobre o app', barra: true, aba: 'perfil' },
+  configuracoes: { abrir: () => import('./ui/configuracoes.js'), titulo: 'Configurações', barra: true, aba: 'perfil' },
+  ligar: { abrir: () => import('./ui/ligar.js'), titulo: 'Ligar ao professor', barra: true, aba: 'perfil' },
+  'adicionar-aluno': { abrir: () => import('./ui/alunos-adicionar.js'), titulo: 'Outro aluno', barra: false },
+  'sair-do-celular': { abrir: () => import('./ui/alunos-sair.js'), titulo: 'Sair deste celular', barra: false },
+  visual: { abrir: () => import('./ui/escolher-visual.js'), titulo: 'Visual do app', barra: true, aba: 'perfil' }
 };
 
 let renderizando = 0;
+const lidas = new Set(['home']); // telas que esta página já leu
+
+// Com versão nova no controle, uma tela ainda não lida viria da versão nova e se misturaria com esta página: recarrega.
+async function lerTela(nome) {
+  if (!lidas.has(nome) && versaoTrocou()) { location.reload(); return null; }
+  const tela = await ROTAS[nome].abrir();
+  lidas.add(nome);
+  return tela;
+}
 
 function lerHash() {
   const partes = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
@@ -125,7 +102,8 @@ export async function renderizar() {
   if (execucao !== renderizando) return; // o aluno já pediu outra tela
   if (!temPerfil && nome !== 'onboarding') nome = 'onboarding';
   if (temPerfil && nome === 'onboarding') nome = 'home';
-  const rota = ROTAS[nome] || ROTAS.home;
+  if (!Object.hasOwn(ROTAS, nome)) nome = 'home';
+  const rota = ROTAS[nome];
 
   // Cada abertura ganha uma área nova: a tela que atrasar escreve numa área que já saiu da página, sem cobrir a atual.
   const anterior = document.getElementById('conteudo');
@@ -140,7 +118,9 @@ export async function renderizar() {
   mostrarMoedas((rota.barra && nome !== 'loja') || rota.moedas, execucao);
   container.innerHTML = htmlCarregando();
   try {
-    await rota.modulo.render(container, params, { navegar: irPara, voltando: voltando() });
+    const tela = await lerTela(nome);
+    if (!tela || execucao !== renderizando) return; // vai recarregar, ou o aluno já pediu outra tela
+    await tela.render(container, params, { navegar: irPara, voltando: voltando() });
     pronta = true;
     if (execucao !== renderizando) return;
     reporRolagem(container); // no topo, ou onde o aluno estava se ele voltou
@@ -161,6 +141,6 @@ export function iniciarRouter() {
   window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
     if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
   });
-  explicar.avisarCorrecoes(() => { manterLugar(); renderizar(); });
+  avisarCorrecoes(() => { manterLugar(); renderizar(); });
   return renderizar();
 }

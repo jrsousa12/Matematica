@@ -43,16 +43,20 @@ async function baixar(aoAvancar) {
     await db.meta.put({ key: CHAVE_VERSAO, value: indice.content_version });
     if (completo) await db.meta.put({ key: CHAVE_MARCA, value: indice.marca });
   });
+  hab.esquecerQuestoes();
   return true;
 }
 
 // Marca a habilidade nas respostas e sessões que ainda não têm (as de 2026 e as feitas nas telas antigas).
 export async function marcarHabilidades() {
-  const questoes = await db.questoes_hab.toArray();
+  const semMarca = (await db.respostas.toArray()).filter((r) => !r.habilidade);
+  const sessoesSemMarca = (await db.sessoes.toArray()).filter((s) => !Array.isArray(s.habilidades));
+  if (!semMarca.length && !sessoesSemMarca.length) return 0; // o dia a dia: nada a marcar
+  const questoes = await hab.listarQuestoesHab();
   if (!questoes.length) return 0;
   const mapa = mapaHabilidades(questoes);
-  const respostas = marcarRespostas(await db.respostas.toArray(), mapa);
-  const sessoes = marcarSessoes(await db.sessoes.toArray(), mapa);
+  const respostas = marcarRespostas(semMarca, mapa);
+  const sessoes = marcarSessoes(sessoesSemMarca, mapa);
   await db.transaction('rw', [db.respostas, db.sessoes], async () => {
     await db.respostas.bulkPut(respostas);
     await db.sessoes.bulkPut(sessoes);
