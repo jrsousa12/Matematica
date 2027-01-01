@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "9G1.3_q086",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada sólido geométrico às figuras planas que aparecem em sua planificação.",
+    "correta": [
+      [
+        "Cilindro",
+        "2 círculos e 1 retângulo"
+      ],
+      [
+        "Cone",
+        "1 círculo e 1 setor circular"
+      ],
+      [
+        "Cubo",
+        "6 quadrados iguais"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cilindro (2 círculos + retângulo), cone (círculo + setor) e cubo (6 quadrados).",
+    "explicacao_erro": "Imagine desmontar cada sólido em uma folha plana.",
+    "imagem": {
+      "descricao": "Cartões com cilindro, cone e cubo.",
+      "arquivo": "9G1.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q087",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno descreveu a planificação de um prisma triangular. Em qual linha está o erro?",
+    "linhas": [
+      "Tem 2 triângulos (bases)",
+      "Tem 3 quadrados ou retângulos laterais",
+      "Total de peças planas: 4"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 2 + 3 = 5 peças planas (não 4).",
+    "explicacao_erro": "Some as 2 bases com as 3 faces laterais: 5.",
+    "imagem": {
+      "descricao": "Caixa de passos sobre planificação do prisma triangular.",
+      "arquivo": "9G1.3_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q088",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A vista superior de um cilindro em pé apoiado na mesa (tabela) tem o formato de um ___.",
+    "alternativas": [
+      "retângulo",
+      "círculo",
+      "triângulo",
+      "quadrado"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Retângulo é a vista frontal/lateral.",
+      "C": "Triângulo é a vista frontal do cone.",
+      "D": "Quadrado é a vista do cubo."
+    },
+    "explicacao_acerto": "Correto! Olhando exatamente de cima, vemos a base circular.",
+    "explicacao_erro": "De cima, um cilindro em pé mostra um círculo.",
+    "imagem": {
+      "descricao": "Tabela com sólido cilindro em pé e vista superior desconhecida.",
+      "arquivo": "9G1.3_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q089",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Olhando um cone apoiado pela base circular exatamente de cima (vista superior), vê-se:",
+    "alternativas": [
+      "um triângulo",
+      "um círculo com um ponto no centro",
+      "um retângulo",
+      "um quadrado"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Triângulo é a vista frontal ou lateral.",
+      "C": "Retângulo é do cilindro.",
+      "D": "Quadrado é da pirâmide quadrangular."
+    },
+    "explicacao_acerto": "Correto! O contorno é a base circular e o ponto central é o vértice do cone.",
+    "explicacao_erro": "De cima, o vértice fica projetado bem no centro do círculo.",
+    "imagem": {
+      "descricao": "Tabela com sólido cone em pé e vista superior.",
+      "arquivo": "9G1.3_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q090",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na planificação de um prisma pentagonal (cartões), conte quantas peças planas formam o sólido.",
+    "passos": [
+      "Quantos pentágonos (bases) há?",
+      "Qual é o total de polígonos na planificação?"
+    ],
+    "correta": [
+      "2",
+      "7"
+    ],
+    "conta": "5 + 2",
+    "explicacao_acerto": "Correto! 2 pentágonos + 5 retângulos = 7 polígonos.",
+    "explicacao_erro": "São 2 bases e 5 faces laterais: 7 peças no total.",
+    "imagem": {
+      "descricao": "Cartões com dados: prisma, base de 5 lados.",
+      "arquivo": "9G1.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q091",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A planificação formada por 1 quadrado e 4 triângulos isósceles (tabela) monta uma ___.",
+    "alternativas": [
+      "pirâmide quadrangular",
+      "pirâmide triangular",
+      "prisma quadrangular",
+      "cone"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A triangular tem 4 triângulos e nenhum quadrado.",
+      "C": "O prisma tem 2 bases e retângulos.",
+      "D": "O cone tem círculo e setor."
+    },
+    "explicacao_acerto": "Correto! O quadrado é a base e os 4 triângulos são as faces laterais.",
+    "explicacao_erro": "1 base quadrada + 4 triângulos = pirâmide quadrangular.",
+    "imagem": {
+      "descricao": "Tabela com as peças da planificação: 1 quadrado e 4 triângulos.",
+      "arquivo": "9G1.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q092",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os sólidos em ordem crescente pela quantidade de peças planas em sua planificação.",
+    "correta": [
+      "Cone",
+      "Cilindro",
+      "Pirâmide triangular",
+      "Cubo"
+    ],
+    "explicacao_acerto": "Correto! Peças planas: cone (2) < cilindro (3) < pirâmide tri. (4) < cubo (6).",
+    "explicacao_erro": "Conte bases + superfícies laterais de cada sólido.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com cone, cilindro, cubo e pirâmide triangular.",
+      "arquivo": "9G1.3_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q093",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada sólido em pé à sua vista frontal ortogonal.",
+    "correta": [
+      [
+        "Esfera",
+        "Círculo"
+      ],
+      [
+        "Cone",
+        "Triângulo"
+      ],
+      [
+        "Cilindro",
+        "Retângulo"
+      ]
+    ],
+    "explicacao_acerto": "Correto! De frente: esfera = círculo, cone = triângulo, cilindro = retângulo.",
+    "explicacao_erro": "Imagine iluminar cada sólido de frente e ver sua sombra plana.",
+    "imagem": {
+      "descricao": "Cartões com esfera, cone e cilindro.",
+      "arquivo": "9G1.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q094",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na planificação de um cubo com aresta 3 cm (tabela), calcule os dados de montagem.",
+    "passos": [
+      "Quantos quadrados formam o cubo?",
+      "Qual é a área total da planificação em cm²?"
+    ],
+    "correta": [
+      "6",
+      "54"
+    ],
+    "conta": "6 * 3 * 3",
+    "explicacao_acerto": "Correto! Cada quadrado tem 3 · 3 = 9 cm², logo 6 · 9 = 54 cm².",
+    "explicacao_erro": "São 6 quadrados de 9 cm²: total 54 cm².",
+    "imagem": {
+      "descricao": "Tabela com cubo e aresta 3 cm.",
+      "arquivo": "9G1.3_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q095",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de vista ortogonal à posição de observação.",
+    "correta": [
+      [
+        "Vista frontal",
+        "Olhando de frente"
+      ],
+      [
+        "Vista superior",
+        "Olhando de cima"
+      ],
+      [
+        "Vista lateral",
+        "Olhando de lado"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Frontal = frente, superior = cima, lateral = lado.",
+    "explicacao_erro": "Relacione o nome de cada vista à direção do olhar.",
+    "imagem": {
+      "descricao": "Cartões com frontal, superior e lateral.",
+      "arquivo": "9G1.3_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q096",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas para montar um sólido a partir de uma planificação de papel.",
+    "correta": [
+      "Recortar o contorno externo",
+      "Dobrar nas linhas tracejadas",
+      "Colar as abas unindo as arestas"
+    ],
+    "explicacao_acerto": "Correto! Recortar, dobrar e colar.",
+    "explicacao_erro": "Comece recortando antes de dobrar e colar.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com as etapas de montagem.",
+      "arquivo": "9G1.3_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q097",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os objetos abaixo pelo número de faces planas, do menor para o maior.",
+    "correta": [
+      "Esfera",
+      "Cilindro",
+      "Pirâmide triangular",
+      "Paralelepípedo"
+    ],
+    "explicacao_acerto": "Correto! 0 (esfera) < 2 (cilindro) < 4 (pirâmide tri.) < 6 (paralelepípedo).",
+    "explicacao_erro": "Conte apenas as faces planas de cada objeto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q098",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um dado comum (cubo) tem 6 faces. Em uma planificação completa, quantos pares de faces opostas existem?",
+    "passos": [
+      "Quantas faces há no total?",
+      "Quantos pares de faces opostas se formam?"
+    ],
+    "correta": [
+      "6",
+      "3"
+    ],
+    "conta": "6 / 2",
+    "explicacao_acerto": "Correto! 6 faces ÷ 2 = 3 pares de faces opostas.",
+    "explicacao_erro": "Cada par usa 2 faces: 6 ÷ 2 = 3 pares.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q099",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma planificação de cilindro com raio r (tabela), a largura da folha retangular lateral deve ser igual ao ___ da base.",
+    "alternativas": [
+      "raio",
+      "diâmetro",
+      "comprimento da circunferência",
+      "quadrado do raio"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O raio é muito menor.",
+      "B": "O diâmetro atravessa, não contorna.",
+      "D": "Não envolve área aqui."
+    },
+    "explicacao_acerto": "Correto! Ao enrolar o retângulo, ele precisa dar a volta exata na circunferência da base (2πr).",
+    "explicacao_erro": "A largura do retângulo deve contornar todo o círculo da base.",
+    "imagem": {
+      "descricao": "Tabela com base circular e retângulo lateral do cilindro.",
+      "arquivo": "9G1.3_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q100",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Avalie a afirmação sobre as vistas de uma esfera. Em qual linha está o erro?",
+    "linhas": [
+      "Vista frontal: círculo",
+      "Vista superior: círculo",
+      "Vista lateral: quadrado"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, todas as vistas ortogonais de uma esfera são círculos.",
+    "explicacao_erro": "Por ser totalmente simétrica, a esfera é vista como círculo de qualquer ângulo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q101",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os prismas em ordem crescente pelo número de retângulos laterais em sua planificação.",
+    "correta": [
+      "Prisma triangular",
+      "Prisma quadrangular",
+      "Prisma hexagonal"
+    ],
+    "explicacao_acerto": "Correto! São 3, 4 e 6 retângulos laterais.",
+    "explicacao_erro": "Cada lado da base gera um retângulo lateral.",
+    "imagem": {
+      "descricao": "Cartões com três prismas fora de ordem.",
+      "arquivo": "9G1.3_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q102",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as pirâmides pela quantidade de triângulos laterais, do menor para o maior.",
+    "correta": [
+      "Pirâmide triangular",
+      "Pirâmide quadrangular",
+      "Pirâmide pentagonal"
+    ],
+    "explicacao_acerto": "Correto! 3, 4 e 5 triângulos laterais.",
+    "explicacao_erro": "O número de triângulos laterais acompanha os lados da base.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q103",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pirâmide quadrangular em pé é vista exatamente de cima (vista superior). Qual desenho aparece?",
+    "alternativas": [
+      "Um triângulo",
+      "Um quadrado vazio",
+      "Dois triângulos",
+      "Um quadrado com suas duas diagonais"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Triângulo é a vista frontal.",
+      "B": "Faltam as arestas laterais.",
+      "C": "São 4 arestas laterais visíveis de cima."
+    },
+    "explicacao_acerto": "Correto! As 4 arestas laterais se encontram no centro formando as duas diagonais do quadrado.",
+    "explicacao_erro": "Olhando de cima, vemos a base quadrada e as 4 arestas convergindo ao centro.",
+    "imagem": {
+      "descricao": "Tabela com pirâmide quadrangular em pé e vista superior.",
+      "arquivo": "9G1.3_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q104",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma caixa de sapatos (paralelepípedo reto) tem planificação formada por ___ retângulos (aos pares iguais).",
+    "alternativas": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "4 são apenas as laterais.",
+      "C": "8 são os vértices.",
+      "D": "12 são as arestas."
+    },
+    "explicacao_acerto": "Correto! São 6 faces retangulares (3 pares de faces opostas iguais).",
+    "explicacao_erro": "Todo paralelepípedo possui 6 faces.",
+    "imagem": {
+      "descricao": "Fluxo caixa → planificação com ? retângulos.",
+      "arquivo": "9G1.3_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q105",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um paralelepípedo tem dimensões 2 cm × 3 cm × 4 cm (tabela). Calcule a área total da planificação.",
+    "passos": [
+      "Quanto vale a soma das áreas de 3 faces diferentes (2·3 + 2·4 + 3·4)?",
+      "Qual é a área total das 6 faces (em cm²)?"
+    ],
+    "correta": [
+      "26",
+      "52"
+    ],
+    "conta": "2 * (2*3 + 2*4 + 3*4)",
+    "explicacao_acerto": "Correto! 6 + 8 + 12 = 26; dobrando para as 6 faces dá 52 cm².",
+    "explicacao_erro": "Some 2·3, 2·4 e 3·4 (26) e multiplique por 2 (52).",
+    "imagem": {
+      "descricao": "Tabela com as três dimensões: 2 cm, 3 cm e 4 cm.",
+      "arquivo": "9G1.3_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q106",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ao observar um cubo de frente, de cima ou de lado, as três vistas ortogonais são sempre ___.",
+    "alternativas": [
+      "triângulos",
+      "retângulos diferentes",
+      "quadrados iguais",
+      "círculos"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Cubo não tem faces triangulares.",
+      "B": "Todas as arestas têm o mesmo comprimento.",
+      "D": "Círculos são de corpos redondos."
+    },
+    "explicacao_acerto": "Correto! Como todas as 6 faces do cubo são quadrados congruentes, as três vistas são quadrados iguais.",
+    "explicacao_erro": "Todas as faces do cubo são quadrados idênticos.",
+    "imagem": {
+      "descricao": "Tabela com as 3 vistas: frontal, superior e lateral.",
+      "arquivo": "9G1.3_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q107",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em um dado comum, faces opostas somam 7. Um aluno montou uma planificação e concluiu abaixo. Onde está o erro?",
+    "linhas": [
+      "Face 1 oposta à face 6",
+      "Face 2 oposta à face 5",
+      "Face 3 oposta à face 3"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, a face 3 é oposta à face 4 (3 + 4 = 7).",
+    "explicacao_erro": "As faces de um dado não se repetem; 3 + 4 = 7.",
+    "imagem": {
+      "descricao": "Caixa de passos sobre pares opostos de um dado.",
+      "arquivo": "9G1.3_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q108",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A planificação de um cone é composta por um círculo e um ___ circular.",
+    "alternativas": [
+      "retângulo",
+      "triângulo",
+      "setor",
+      "quadrado"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Retângulo é do cilindro.",
+      "B": "A lateral curvada do cone não é triângulo plano.",
+      "D": "Quadrado é de prismas/pirâmides."
+    },
+    "explicacao_acerto": "Correto! A superfície lateral planificada do cone é um setor circular.",
+    "explicacao_erro": "Quando aberta, a casquinha do cone vira um setor circular.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q109",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um prisma hexagonal tem ___ faces retangulares laterais na planificação.",
+    "alternativas": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "5 é pentagonal.",
+      "C": "7 é heptagonal.",
+      "D": "8 é o total incluindo as duas bases."
+    },
+    "explicacao_acerto": "Correto! Base hexagonal = 6 lados = 6 retângulos laterais.",
+    "explicacao_erro": "Cada lado da base forma um retângulo lateral.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q110",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os sólidos pela quantidade de faces planas (da menor para a maior).",
+    "correta": [
+      "Esfera",
+      "Cilindro",
+      "Cubo"
+    ],
+    "explicacao_acerto": "Correto! A esfera não tem face plana, o cilindro tem 2 e o cubo tem 6.",
+    "explicacao_erro": "Conte as faces planas: esfera 0, cilindro 2, cubo 6.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem: esfera, cubo e cilindro.",
+      "arquivo": "9G1.3_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q111",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que uma lata de refrigerante (cilindro) aberta vira 1 círculo e 1 retângulo. Qual linha corrige isso?",
+    "linhas": [
+      "Superfície lateral vira retângulo",
+      "Cilindro tem apenas 1 base circular",
+      "Base superior e inferior são círculos"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2 está o erro: o cilindro tem 2 bases circulares (não 1).",
+    "explicacao_erro": "O cilindro precisa da tampa e do fundo: 2 círculos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q112",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Avalie a afirmação sobre a planificação de um tetraedro regular (pirâmide triangular).",
+    "linhas": [
+      "Possui 4 triângulos equiláteros",
+      "Todos os ângulos internos são 60°",
+      "Sua base é um quadrado"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, todas as 4 faces do tetraedro são triângulos, sem quadrado.",
+    "explicacao_erro": "O tetraedro regular é formado exclusivamente por 4 triângulos.",
+    "imagem": {
+      "descricao": "Caixa com três afirmações sobre o tetraedro.",
+      "arquivo": "9G1.3_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q113",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os sólidos da base com menos lados para a base com mais lados.",
+    "correta": [
+      "Pirâmide triangular",
+      "Pirâmide quadrangular",
+      "Pirâmide hexagonal"
+    ],
+    "explicacao_acerto": "Correto! 3, 4 e 6 lados na base.",
+    "explicacao_erro": "Compare os nomes das bases: triângulo, quadrilátero e hexágono.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q114",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pirâmide com 6 triângulos e 1 hexágono na planificação é chamada de pirâmide ___.",
+    "alternativas": [
+      "pentagonal",
+      "hexagonal",
+      "heptagonal",
+      "triangular"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Pentagonal tem 5 lados.",
+      "C": "Heptagonal tem 7 lados.",
+      "D": "Triangular tem 3 lados."
+    },
+    "explicacao_acerto": "Correto! A base define o nome: hexágono → pirâmide hexagonal.",
+    "explicacao_erro": "Conte os lados da base (6 = hexágono).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q115",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Identifique a linha errada ao descrever a esfera.",
+    "linhas": [
+      "É um corpo redondo",
+      "Não possui vértices",
+      "Pode ser planificada exatamente em quadrados"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, a esfera não pode ser planificada sem distorção.",
+    "explicacao_erro": "Esferas não admitem planificação exata com polígonos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q116",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada objeto do cotidiano ao sólido geométrico que ele lembra.",
+    "correta": [
+      [
+        "Lata de óleo",
+        "Cilindro"
+      ],
+      [
+        "Casquinha de sorvete",
+        "Cone"
+      ],
+      [
+        "Dado de jogo",
+        "Cubo"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Lata = cilindro, casquinha = cone, dado = cubo.",
+    "explicacao_erro": "Observe o formato de cada objeto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q117",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tentou planificar um cubo com 7 quadrados. Onde está o erro?",
+    "linhas": [
+      "O cubo tem faces quadradas",
+      "Desenhou 7 quadrados unidos",
+      "Dobrou as arestas"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, o cubo tem apenas 6 quadrados (1 sobraria).",
+    "explicacao_erro": "A planificação correta de um cubo sempre tem exatamente 6 quadrados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q118",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada base de prisma ao nome do polígono correspondente.",
+    "correta": [
+      [
+        "3 retângulos laterais",
+        "Triângulo"
+      ],
+      [
+        "4 retângulos laterais",
+        "Quadrilátero"
+      ],
+      [
+        "5 retângulos laterais",
+        "Pentágono"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O número de retângulos laterais é igual ao número de lados da base.",
+    "explicacao_erro": "Cada lado da base conecta-se a um retângulo lateral.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q119",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual dos seguintes sólidos tem exatamente 2 círculos em sua planificação?",
+    "alternativas": [
+      "Esfera",
+      "Cone",
+      "Cubo",
+      "Cilindro"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Esfera não tem base circular.",
+      "B": "Cone tem apenas 1 círculo.",
+      "C": "Cubo só tem quadrados."
+    },
+    "explicacao_acerto": "Correto! O cilindro possui 2 bases circulares.",
+    "explicacao_erro": "As duas tampas do cilindro são círculos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q120",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A vista lateral de um paralelepípedo reto apoiado no chão é um:",
+    "alternativas": [
+      "triângulo",
+      "círculo",
+      "hexágono",
+      "retângulo"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Sem faces triangulares.",
+      "B": "Sem faces curvas.",
+      "C": "Sem faces hexagonais."
+    },
+    "explicacao_acerto": "Correto! Todas as faces do paralelepípedo são retângulos.",
+    "explicacao_erro": "Vendo de lado, enxergamos uma face retangular.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q121",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma pirâmide hexagonal (tabela) tem base de 6 lados. Calcule as peças de sua planificação.",
+    "passos": [
+      "Quantos triângulos laterais há?",
+      "Quantos polígonos existem no total na planificação?"
+    ],
+    "correta": [
+      "6",
+      "7"
+    ],
+    "conta": "6 + 1",
+    "explicacao_acerto": "Correto! 6 triângulos + 1 hexágono = 7 polígonos.",
+    "explicacao_erro": "Some os 6 triângulos laterais com a base hexagonal.",
+    "imagem": {
+      "descricao": "Tabela com pirâmide de base hexagonal.",
+      "arquivo": "9G1.3_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q122",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conjunto de vistas (superior, frontal, lateral) ao sólido correspondente.",
+    "correta": [
+      [
+        "Círculo, retângulo, retângulo",
+        "Cilindro em pé"
+      ],
+      [
+        "Círculo com ponto, triângulo, triângulo",
+        "Cone em pé"
+      ],
+      [
+        "Círculo, círculo, círculo",
+        "Esfera"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada trio de vistas identifica unicamente o corpo redondo.",
+    "explicacao_erro": "Compare a vista superior (de cima) com as vistas de lado e frente.",
+    "imagem": {
+      "descricao": "Cartões com as três vistas ortogonais.",
+      "arquivo": "9G1.3_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q123",
+    "habilidade": "9G1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou as vistas de um cilindro DEITADO sobre a mesa. Onde está o erro?",
+    "linhas": [
+      "Vista frontal (de frente para a base): círculo",
+      "Vista superior (de cima): retângulo",
+      "Vista lateral: triângulo"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, de lado o cilindro deitado forma um retângulo, não um triângulo.",
+    "explicacao_erro": "Cilindro nunca tem vista retangular ou circular trocada por triângulo.",
+    "imagem": {
+      "descricao": "Caixa com três afirmações sobre cilindro deitado.",
+      "arquivo": "9G1.3_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q124",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um prisma triangular tem base de área 6 cm² e cada uma das 3 faces laterais com área 10 cm² (tabela).",
+    "passos": [
+      "Qual é a soma das áreas das 3 faces laterais?",
+      "Qual é a área total da planificação (2 bases + laterais)?"
+    ],
+    "correta": [
+      "30",
+      "42"
+    ],
+    "conta": "2 * 6 + 3 * 10",
+    "explicacao_acerto": "Correto! 3 · 10 = 30 cm²; somando 2 · 6 = 12 cm², total = 42 cm².",
+    "explicacao_erro": "Laterais = 30 cm², bases = 12 cm², total = 42 cm².",
+    "imagem": {
+      "descricao": "Tabela com base = 6 cm² e face lateral = 10 cm².",
+      "arquivo": "9G1.3_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q125",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma planificação de cubo no formato de cruz (1 tira de 4 quadrados e 1 quadrado de cada lado), quantas dobras de 90° são feitas nas arestas internas?",
+    "alternativas": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "3 dobras fecham só um tubo aberto.",
+      "B": "4 deixam uma tampa aberta.",
+      "D": "6 arestas ficam coladas, mas são 5 dobras."
+    },
+    "explicacao_acerto": "Correto! Uma árvore conectando 6 faces sempre tem 6 − 1 = 5 dobras internas.",
+    "explicacao_erro": "Para ligar 6 quadrados sem ciclo, são necessárias 5 linhas de dobra.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q126",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe a planificação de uma pirâmide quadrangular com base 4 cm × 4 cm e 4 triângulos laterais de área 10 cm² cada.",
+    "passos": [
+      "Qual é a área da base quadrada em cm²?",
+      "Qual é a área total da planificação em cm²?"
+    ],
+    "correta": [
+      "16",
+      "56"
+    ],
+    "conta": "4 * 4 + 4 * 10",
+    "explicacao_acerto": "Correto! Base = 16 cm², laterais = 40 cm², total = 56 cm².",
+    "explicacao_erro": "16 + 4 · 10 = 16 + 40 = 56 cm².",
+    "imagem": {
+      "descricao": "Planificação de pirâmide quadrangular com base 4 cm por 4 cm e quatro triângulos laterais de 10 cm².",
+      "arquivo": "9G1.3_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q127",
+    "habilidade": "9G1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um prisma cuja planificação tem 2 octógonos e 8 retângulos possui ___ faces no total.",
+    "alternativas": [
+      "10",
+      "8",
+      "12",
+      "16"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "8 são apenas as laterais.",
+      "C": "12 seria base decagonal.",
+      "D": "16 é o número de vértices."
+    },
+    "explicacao_acerto": "Correto! 2 + 8 = 10 faces.",
+    "explicacao_erro": "Some as 2 bases aos 8 retângulos laterais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q128",
+    "habilidade": "9G1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os sólidos pela quantidade de vértices em ordem crescente.",
+    "correta": [
+      "Esfera",
+      "Cone",
+      "Pirâmide triangular",
+      "Cubo"
+    ],
+    "explicacao_acerto": "Correto! Esfera (0) < cone (1) < pirâmide tri. (4) < cubo (8).",
+    "explicacao_erro": "Compare o número de pontas (vértices) de cada sólido.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q129",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada planificação ao número total de figuras planas que a compõem.",
+    "correta": [
+      [
+        "Cone",
+        "2 figuras"
+      ],
+      [
+        "Cilindro",
+        "3 figuras"
+      ],
+      [
+        "Prisma quadrangular",
+        "6 figuras"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cone (2), cilindro (3) e prisma quadrangular (6).",
+    "explicacao_erro": "Conte cada base e cada face lateral.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q130",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno vê um sólido que de frente parece um quadrado, mas de cima parece um círculo. Esse sólido pode ser um:",
+    "alternativas": [
+      "cubo",
+      "cone",
+      "esfera",
+      "cilindro"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Cubo parece quadrado de cima.",
+      "B": "Cone parece triângulo de frente.",
+      "C": "Esfera parece círculo de frente."
+    },
+    "explicacao_acerto": "Correto! Um cilindro com altura igual ao diâmetro parece um quadrado de frente e um círculo de cima.",
+    "explicacao_erro": "Procure o sólido que tem círculo de cima e retângulo/quadrado de frente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q131",
+    "habilidade": "9G1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada termo à sua definição.",
+    "correta": [
+      [
+        "Planificação",
+        "Sólido aberto em uma superfície plana"
+      ],
+      [
+        "Vista superior",
+        "Projeção vista exatamente de cima"
+      ],
+      [
+        "Vista frontal",
+        "Projeção vista exatamente de frente"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Definições básicas de representação espacial.",
+    "explicacao_erro": "Associe cada palavra ao modo de representar o sólido.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q132",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual forma plana NÃO aparece na planificação de uma pirâmide quadrangular?",
+    "alternativas": [
+      "Círculo",
+      "Quadrado",
+      "Triângulo",
+      "Polígono"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A base é um quadrado.",
+      "C": "As 4 laterais são triângulos.",
+      "D": "Quadrado e triângulo são polígonos."
+    },
+    "explicacao_acerto": "Correto! Pirâmide é um poliedro e não possui círculos.",
+    "explicacao_erro": "Círculos aparecem em cilindros e cones.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q133",
+    "habilidade": "9G1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pilha de cubos unitários tem 2 camadas de 3×2 cubos na base e 1 cubo no topo.",
+    "passos": [
+      "Quantos cubos há na base de 2 camadas (2 · 3 · 2)?",
+      "Quantos cubos há no total contando o cubo do topo?"
+    ],
+    "correta": [
+      "12",
+      "13"
+    ],
+    "conta": "2 * 3 * 2 + 1",
+    "explicacao_acerto": "Correto! 12 na base + 1 no topo = 13 cubos.",
+    "explicacao_erro": "Multiplique 2 · 3 · 2 = 12 e some 1 = 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q134",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ao desmontar uma caixa de leite em formato de paralelepípedo, todas as faces são:",
+    "alternativas": [
+      "retângulos",
+      "círculos",
+      "triângulos",
+      "trapézios"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Não há partes curvas.",
+      "C": "Não há triângulos.",
+      "D": "Os ângulos são retos."
+    },
+    "explicacao_acerto": "Correto! O paralelepípedo tem 6 faces retangulares.",
+    "explicacao_erro": "Todas as faces de uma caixa comum são retângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.3_q135",
+    "habilidade": "9G1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pirâmide triangular tem quantas peças em sua planificação?",
+    "alternativas": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Falta a base.",
+      "C": "5 é o prisma triangular.",
+      "D": "6 é o cubo."
+    },
+    "explicacao_acerto": "Correto! 1 base triangular + 3 faces laterais triangulares = 4 peças.",
+    "explicacao_erro": "Total = 4 triângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

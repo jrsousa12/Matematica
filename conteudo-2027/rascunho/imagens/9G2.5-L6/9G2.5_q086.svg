@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" role="img" aria-label="Passos pela sombra.">
+  <rect width="400" height="236" fill="#ffffff"/>
+  <rect x="12" y="14" width="376" height="44" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="41" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">Resolver a regra de três para a altura</text>
+  <rect x="12" y="68" width="376" height="44" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="95" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">Medir a altura e a sombra da estaca</text>
+  <rect x="12" y="122" width="376" height="44" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="149" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1a1f36" text-anchor="middle">Montar a proporção entre as alturas e sombras</text>
+  <rect x="12" y="176" width="376" height="44" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="203" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">Medir a sombra do prédio no mesmo horário</text>
+</svg>

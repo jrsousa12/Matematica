@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "9G2.5_q086",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para calcular a altura de um prédio usando a sombra de uma estaca.",
+    "correta": [
+      "Medir a altura e a sombra da estaca",
+      "Medir a sombra do prédio no mesmo horário",
+      "Montar a proporção entre as alturas e sombras",
+      "Resolver a regra de três para a altura"
+    ],
+    "explicacao_acerto": "Correto! Os raios solares paralelos garantem triângulos semelhantes.",
+    "explicacao_erro": "Primeiro colete as medidas, depois monte a proporção e resolva.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem sobre o método da sombra.",
+      "arquivo": "9G2.5_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q087",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo de 4 m × 6 m (tabela) foi ampliado com razão de semelhança k = 2.",
+    "passos": [
+      "Qual será a nova largura em metros?",
+      "Qual será o novo perímetro em metros?"
+    ],
+    "correta": [
+      "8",
+      "40"
+    ],
+    "conta": "2 * (8 + 12)",
+    "explicacao_acerto": "Correto! Largura = 8 m, comprimento = 12 m; perímetro = 2·(8+12) = 40 m.",
+    "explicacao_erro": "Multiplique os lados por 2 e some os 4 lados.",
+    "imagem": {
+      "descricao": "Tabela com retângulo 4×6 m e fator k = 2.",
+      "arquivo": "9G2.5_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q088",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma árvore projeta sombra de 6 m enquanto uma vareta de 2 m projeta sombra de 1,5 m (tabela). Qual é a altura da árvore?",
+    "alternativas": [
+      "4,5 m",
+      "6 m",
+      "8 m",
+      "9 m"
+    ],
+    "correta": "C",
+    "conta": "2 * 6 / 1,5",
+    "explicacao_alternativas": {
+      "A": "Erro na fração.",
+      "B": "6 é a sombra.",
+      "D": "9 é erro de cálculo."
+    },
+    "explicacao_acerto": "Correto! h/2 = 6/1,5 = 4 → h = 8 m.",
+    "explicacao_erro": "Divida 6 por 1,5 (4) e multiplique por 2.",
+    "imagem": {
+      "descricao": "Tabela com altura e sombra da vareta e da árvore.",
+      "arquivo": "9G2.5_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q089",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno dobrou todos os lados de uma piscina retangular e concluiu sobre a área. Em qual linha está o erro?",
+    "linhas": [
+      "A área inicial é A = c · l.",
+      "Os novos lados são 2c e 2l.",
+      "A nova área é 2c · 2l = 2 · (c · l)."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 2 · 2 = 4 (e não 2).",
+    "explicacao_erro": "Multiplique os coeficientes: 2 · 2 = 4.",
+    "imagem": {
+      "descricao": "Passos calculando área após dobrar lados.",
+      "arquivo": "9G2.5_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q090",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Dois polígonos semelhantes têm perímetros de 20 cm e 30 cm (tabela). Se a área do menor é 16 cm², qual é a área do maior?",
+    "alternativas": [
+      "24 cm²",
+      "32 cm²",
+      "48 cm²",
+      "36 cm²"
+    ],
+    "correta": "D",
+    "conta": "16 * 9 / 4",
+    "explicacao_alternativas": {
+      "A": "24 usou razão linear 1,5.",
+      "B": "32 dobrou.",
+      "C": "48 multiplicou por 3."
+    },
+    "explicacao_acerto": "Correto! k = 30/20 = 3/2 → k² = 9/4 → 16 · 9 ÷ 4 = 36 cm².",
+    "explicacao_erro": "Eleve 3/2 ao quadrado (9/4) e multiplique por 16.",
+    "imagem": {
+      "descricao": "Tabela com perímetros 20 e 30 cm e área menor 16 cm².",
+      "arquivo": "9G2.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q091",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou uma foto 4×6 ampliada para 8×12. Em qual linha está o erro?",
+    "linhas": [
+      "8 ÷ 4 = 2.",
+      "12 ÷ 6 = 2.",
+      "Logo, a razão de semelhança é k = 2.",
+      "O perímetro da nova foto permanece igual ao da original."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, o perímetro também dobra (de 20 para 40 cm).",
+    "explicacao_erro": "Na ampliação por k = 2, o perímetro multiplica por 2.",
+    "imagem": {
+      "descricao": "Passos sobre ampliação de foto 4×6 para 8×12.",
+      "arquivo": "9G2.5_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q092",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um cartaz de 20 cm × 30 cm foi reduzido pela metade (tabela). A nova área é ___ cm².",
+    "alternativas": [
+      "300",
+      "600",
+      "150",
+      "100"
+    ],
+    "correta": "C",
+    "conta": "10 * 15",
+    "explicacao_alternativas": {
+      "A": "300 dividiu por 2 em vez de 4.",
+      "B": "600 é a área original.",
+      "D": "100 é erro de multiplicação."
+    },
+    "explicacao_acerto": "Correto! Novos lados: 10 cm e 15 cm; área = 10 · 15 = 150 cm².",
+    "explicacao_erro": "Reduzir lados à metade divide a área por 4 (600 ÷ 4 = 150).",
+    "imagem": {
+      "descricao": "Tabela com cartaz 20×30 cm reduzido à metade.",
+      "arquivo": "9G2.5_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q093",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em dois triângulos semelhantes, o lado menor do 1º mede 5 cm e o correspondente no 2º mede 15 cm (tabela). A razão k (maior ÷ menor) é ___.",
+    "alternativas": [
+      "10",
+      "5",
+      "2",
+      "3"
+    ],
+    "correta": "D",
+    "conta": "15 / 5",
+    "explicacao_alternativas": {
+      "A": "15 − 5 = 10.",
+      "B": "5 é o lado menor.",
+      "C": "5 · 2 = 10."
+    },
+    "explicacao_acerto": "Correto! 15 ÷ 5 = 3.",
+    "explicacao_erro": "Divida 15 por 5.",
+    "imagem": {
+      "descricao": "Tabela com lados correspondentes 5 cm e 15 cm.",
+      "arquivo": "9G2.5_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q094",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um edifício de 15 m projeta sombra de 5 m (tabela). No mesmo instante, um poste de 3 m projeta sombra de:",
+    "alternativas": [
+      "2 m",
+      "1 m",
+      "3 m",
+      "1,5 m"
+    ],
+    "correta": "B",
+    "conta": "3 * 5 / 15",
+    "explicacao_alternativas": {
+      "A": "Dobro da resposta.",
+      "C": "Altura = sombra.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! Razão altura/sombra = 15/5 = 3; logo 3 ÷ s = 3 → s = 1 m.",
+    "explicacao_erro": "A altura é sempre 3 vezes a sombra.",
+    "imagem": {
+      "descricao": "Tabela com prédio 15 m (sombra 5 m) e poste 3 m.",
+      "arquivo": "9G2.5_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q095",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois quadrados semelhantes têm lados de 2 cm e 8 cm.",
+    "passos": [
+      "Qual é a razão linear k (maior ÷ menor)?",
+      "Qual é a razão entre as áreas (k²)?"
+    ],
+    "correta": [
+      "4",
+      "16"
+    ],
+    "conta": "(8 / 2) * (8 / 2)",
+    "explicacao_acerto": "Correto! k = 8 ÷ 2 = 4; razão das áreas = 4² = 16.",
+    "explicacao_erro": "Divida 8 por 2 e eleve ao quadrado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q096",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou a escala 1:200 de uma planta para uma sala de 4 cm. Em qual linha está o erro?",
+    "linhas": [
+      "Escala 1:200 significa 1 cm = 200 cm reais.",
+      "Então 4 cm = 4 · 200 = 800 cm.",
+      "Convertendo para metros: 800 cm = 80 m."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 800 ÷ 100 = 8 m (e não 80 m).",
+    "explicacao_erro": "Divida 800 cm por 100 para converter a metros.",
+    "imagem": {
+      "descricao": "Passos convertendo 4 cm na escala 1:200.",
+      "arquivo": "9G2.5_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q097",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fator linear k à razão entre os perímetros.",
+    "correta": [
+      [
+        "k = 2",
+        "Perímetro × 2"
+      ],
+      [
+        "k = 3",
+        "Perímetro × 3"
+      ],
+      [
+        "k = 5",
+        "Perímetro × 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O perímetro varia na mesma razão linear k.",
+    "explicacao_erro": "Perímetro multiplica pelo próprio valor de k.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q098",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A área de uma planta retangular de 2 cm × 3 cm na escala 1:100 (tabela) corresponde a qual área real em m²?",
+    "alternativas": [
+      "6 m²",
+      "60 m²",
+      "600 m²",
+      "0,6 m²"
+    ],
+    "correta": "A",
+    "conta": "2 * 3",
+    "explicacao_alternativas": {
+      "B": "Erro de potência de 10.",
+      "C": "Confundiu metros e centímetros.",
+      "D": "Erro de vírgula."
+    },
+    "explicacao_acerto": "Correto! 2 cm = 2 m e 3 cm = 3 m → área = 2 · 3 = 6 m².",
+    "explicacao_erro": "Converta primeiro cada lado (1 cm = 1 m) e multiplique.",
+    "imagem": {
+      "descricao": "Tabela com planta 2×3 cm na escala 1:100.",
+      "arquivo": "9G2.5_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q099",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Dois triângulos semelhantes têm sempre os ângulos correspondentes ___.",
+    "alternativas": [
+      "dobrados",
+      "triplicados",
+      "iguais",
+      "complementares"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Ângulos não mudam.",
+      "B": "Ângulos não mudam.",
+      "D": "Não precisam somar 90°."
+    },
+    "explicacao_acerto": "Correto! A forma é preservada porque os ângulos são congruentes.",
+    "explicacao_erro": "Ângulos correspondentes permanecem iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q100",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada lado de um triângulo base (3, 4, 5) ao correspondente após ampliar por k = 3.",
+    "correta": [
+      [
+        "Lado 3",
+        "9"
+      ],
+      [
+        "Lado 4",
+        "12"
+      ],
+      [
+        "Lado 5",
+        "15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 3·3 = 9, 4·3 = 12 e 5·3 = 15.",
+    "explicacao_erro": "Multiplique cada lado por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q101",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma bandeira de 1 m × 2 m é ampliada com fator k = 3.",
+    "passos": [
+      "Qual é o novo comprimento (do lado de 2 m) em metros?",
+      "Qual é a nova área em m²?"
+    ],
+    "correta": [
+      "6",
+      "18"
+    ],
+    "conta": "3 * 6",
+    "explicacao_acerto": "Correto! Lados: 3 m e 6 m; área = 3 · 6 = 18 m².",
+    "explicacao_erro": "Multiplique os lados por 3 e depois multiplique-os.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q102",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quando multiplicamos os lados de um quadrado por 4, sua área fica multiplicada por ___.",
+    "alternativas": [
+      "16",
+      "4",
+      "8",
+      "12"
+    ],
+    "correta": "A",
+    "conta": "4 * 4",
+    "explicacao_alternativas": {
+      "B": "4 é o fator do perímetro.",
+      "C": "8 é 2 · 4.",
+      "D": "12 é 3 · 4."
+    },
+    "explicacao_acerto": "Correto! 4² = 16.",
+    "explicacao_erro": "Área varia com o quadrado do fator: 4² = 16.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q103",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um retângulo de 3 × 5 cm é semelhante a qual destes?",
+    "alternativas": [
+      "6 × 10 cm",
+      "4 × 6 cm",
+      "5 × 7 cm",
+      "3 × 10 cm"
+    ],
+    "correta": "A",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "B": "Razões diferentes.",
+      "C": "Razões diferentes.",
+      "D": "Apenas um lado dobrou."
+    },
+    "explicacao_acerto": "Correto! 6/3 = 2 e 10/5 = 2 (mesma razão).",
+    "explicacao_erro": "Procure o retângulo onde ambos os lados multiplicaram pelo mesmo número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q104",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada área inicial ampliada por k = 2 à nova área.",
+    "correta": [
+      [
+        "5 cm²",
+        "20 cm²"
+      ],
+      [
+        "10 cm²",
+        "40 cm²"
+      ],
+      [
+        "25 cm²",
+        "100 cm²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Com k = 2, a área multiplica por 2² = 4.",
+    "explicacao_erro": "Multiplique cada área inicial por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q105",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Dois pentágonos semelhantes têm áreas de 9 cm² e 36 cm² (tabela).",
+    "passos": [
+      "Qual é a razão entre as áreas (maior ÷ menor)?",
+      "Qual é a razão linear k entre os lados?"
+    ],
+    "correta": [
+      "4",
+      "2"
+    ],
+    "conta": "4 / 2",
+    "explicacao_acerto": "Correto! 36 ÷ 9 = 4; k = √4 = 2.",
+    "explicacao_erro": "Divida as áreas e extraia a raiz quadrada.",
+    "imagem": {
+      "descricao": "Tabela com áreas 9 cm² e 36 cm².",
+      "arquivo": "9G2.5_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q106",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou a razão entre duas sombras: estaca 1,5 m (sombra 0,5 m) e torre x (sombra 10 m). Em qual linha está o erro?",
+    "linhas": [
+      "Montando a proporção: x ÷ 10 = 1,5 ÷ 0,5.",
+      "1,5 ÷ 0,5 = 3.",
+      "Logo, x = 10 ÷ 3 ≈ 3,3 m."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, o 10 passa multiplicando (10 · 3 = 30 m), não dividindo.",
+    "explicacao_erro": "Resolva x/10 = 3 multiplicando 10 por 3.",
+    "imagem": {
+      "descricao": "Passos calculando a altura da torre pela sombra.",
+      "arquivo": "9G2.5_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q107",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na maquete em escala 1:50 (tabela), um corredor de 4 m de comprimento mede ___ cm.",
+    "alternativas": [
+      "4",
+      "20",
+      "10",
+      "8"
+    ],
+    "correta": "D",
+    "conta": "400 / 50",
+    "explicacao_alternativas": {
+      "A": "Seria 1:100.",
+      "B": "Seria 1:20.",
+      "C": "Seria 1:40."
+    },
+    "explicacao_acerto": "Correto! 4 m = 400 cm; 400 ÷ 50 = 8 cm.",
+    "explicacao_erro": "Converta 4 m para 400 cm e divida por 50.",
+    "imagem": {
+      "descricao": "Tabela com escala 1:50 e comprimento real de 4 m.",
+      "arquivo": "9G2.5_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q108",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as escalas da menor representação para a maior.",
+    "correta": [
+      "1 : 500",
+      "1 : 100",
+      "1 : 10"
+    ],
+    "explicacao_acerto": "Correto! Menor denominador significa desenho maior.",
+    "explicacao_erro": "Compare 1/500 < 1/100 < 1/10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q109",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois retângulos semelhantes têm larguras 5 cm e 10 cm. O comprimento do menor é 8 cm.",
+    "passos": [
+      "Qual é a razão k (maior ÷ menor)?",
+      "Qual é o comprimento do maior em cm?"
+    ],
+    "correta": [
+      "2",
+      "16"
+    ],
+    "conta": "8 * 2",
+    "explicacao_acerto": "Correto! k = 2; comprimento = 8 · 2 = 16 cm.",
+    "explicacao_erro": "Divida 10 por 5 e multiplique por 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q110",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada área de um polígono menor (razão k = 3) à área do maior.",
+    "correta": [
+      [
+        "2 cm²",
+        "18 cm²"
+      ],
+      [
+        "4 cm²",
+        "36 cm²"
+      ],
+      [
+        "5 cm²",
+        "45 cm²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Com k = 3, a área multiplica por 3² = 9.",
+    "explicacao_erro": "Multiplique cada área por 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q111",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma rampa menor tem base 2 m e altura 1 m; uma rampa semelhante maior tem base 8 m (tabela).",
+    "passos": [
+      "Qual é o fator k (base maior ÷ base menor)?",
+      "Qual é a altura da rampa maior em metros?"
+    ],
+    "correta": [
+      "4",
+      "4"
+    ],
+    "conta": "8 / 2",
+    "explicacao_acerto": "Correto! k = 8 ÷ 2 = 4; altura = 1 · 4 = 4 m.",
+    "explicacao_erro": "Divida 8 por 2 e multiplique a altura por 4.",
+    "imagem": {
+      "descricao": "Tabela comparando duas rampas semelhantes.",
+      "arquivo": "9G2.5_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q112",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os fatores de redução do mais próximo do original ao menor.",
+    "correta": [
+      "0,8",
+      "0,5",
+      "0,2"
+    ],
+    "explicacao_acerto": "Correto! 0,8 > 0,5 > 0,2.",
+    "explicacao_erro": "Compare em ordem decrescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q113",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os triângulos equiláteros (cartões) pela área, do menor para o maior.",
+    "correta": [
+      "Lado 2 cm",
+      "Lado 4 cm",
+      "Lado 6 cm"
+    ],
+    "explicacao_acerto": "Correto! Maiores lados dão maiores áreas.",
+    "explicacao_erro": "Compare 2 < 4 < 6.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três triângulos equiláteros.",
+      "arquivo": "9G2.5_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q114",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada razão linear à razão entre áreas.",
+    "correta": [
+      [
+        "k = 2",
+        "4"
+      ],
+      [
+        "k = 3",
+        "9"
+      ],
+      [
+        "k = 5",
+        "25"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Eleve cada k ao quadrado.",
+    "explicacao_erro": "2²=4, 3²=9, 5²=25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q115",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada comprimento no papel (escala 1:100) à medida real.",
+    "correta": [
+      [
+        "3 cm",
+        "3 m"
+      ],
+      [
+        "7 cm",
+        "7 m"
+      ],
+      [
+        "12 cm",
+        "12 m"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Na escala 1:100, cada 1 cm equivale a 1 m real.",
+    "explicacao_erro": "1 cm · 100 = 100 cm = 1 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q116",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A razão de semelhança entre um triângulo maior e um menor é 2,5 (tabela). Se o lado do menor mede 8 cm, o correspondente no maior mede:",
+    "alternativas": [
+      "10,5 cm",
+      "16 cm",
+      "18 cm",
+      "20 cm"
+    ],
+    "correta": "D",
+    "conta": "8 * 2,5",
+    "explicacao_alternativas": {
+      "A": "Somou em vez de multiplicar.",
+      "B": "Usou k = 2.",
+      "C": "Erro."
+    },
+    "explicacao_acerto": "Correto! 8 · 2,5 = 20 cm.",
+    "explicacao_erro": "Multiplique 8 por 2,5.",
+    "imagem": {
+      "descricao": "Tabela com razão k = 2,5 e lado menor 8 cm.",
+      "arquivo": "9G2.5_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q117",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as razões entre áreas do menor aumento ao maior aumento.",
+    "correta": [
+      "4 vezes",
+      "9 vezes",
+      "16 vezes",
+      "25 vezes"
+    ],
+    "explicacao_acerto": "Correto! Correspondem a k = 2, 3, 4 e 5.",
+    "explicacao_erro": "Compare os valores.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q118",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou se os ângulos de um triângulo ampliam junto com os lados. Em qual linha está o erro?",
+    "linhas": [
+      "Um triângulo 30°-60°-90° foi ampliado por k = 3.",
+      "A soma dos ângulos continua 180°.",
+      "Os ângulos viraram 90°, 180° e 270°."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, ângulos nunca mudam numa ampliação semelhante.",
+    "explicacao_erro": "Semelhança preserva todos os ângulos.",
+    "imagem": {
+      "descricao": "Passos sobre ampliação de triângulo 30°-60°-90°.",
+      "arquivo": "9G2.5_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q119",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno comparou dois retângulos 2×3 e 4×5. Em qual linha está o erro?",
+    "linhas": [
+      "A razão das larguras é 4 ÷ 2 = 2.",
+      "A razão dos comprimentos é 5 ÷ 3 ≈ 1,67.",
+      "Como as duas razões são iguais, eles são semelhantes."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, as razões são diferentes, logo não são semelhantes.",
+    "explicacao_erro": "Para ser semelhante, todas as razões correspondentes precisam ser iguais.",
+    "imagem": {
+      "descricao": "Passos comparando razões de retângulos 2×3 e 4×5.",
+      "arquivo": "9G2.5_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q120",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os perímetros de quadrados de lados 1, 3 e 5 cm, do menor para o maior.",
+    "correta": [
+      "Quadrado de lado 1 cm",
+      "Quadrado de lado 3 cm",
+      "Quadrado de lado 5 cm"
+    ],
+    "explicacao_acerto": "Correto! Perímetros 4, 12 e 20 cm.",
+    "explicacao_erro": "Compare os lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q121",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tipo de grandeza ao fator de escala quando os lados multiplicam por k.",
+    "correta": [
+      [
+        "Ângulos",
+        "Fator 1 (não muda)"
+      ],
+      [
+        "Perímetro",
+        "Fator k"
+      ],
+      [
+        "Área",
+        "Fator k²"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Resumo essencial da semelhança.",
+    "explicacao_erro": "Separe ângulos, comprimentos e áreas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q122",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tirou a razão entre áreas de dois polígonos semelhantes e concluiu k. Em qual linha está o erro?",
+    "linhas": [
+      "A área do menor é 10 cm² e a do maior é 90 cm².",
+      "A razão entre áreas é 90 ÷ 10 = 9.",
+      "Portanto, a razão linear k também é 9."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 9 é k², logo k = √9 = 3.",
+    "explicacao_erro": "Extraia a raiz quadrada da razão de áreas.",
+    "imagem": {
+      "descricao": "Passos calculando k a partir das áreas 10 e 90 cm².",
+      "arquivo": "9G2.5_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q123",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois hexágonos regulares têm lados 4 cm e 12 cm.",
+    "passos": [
+      "Qual é a razão linear k (maior ÷ menor)?",
+      "Qual é o perímetro do hexágono maior em cm?"
+    ],
+    "correta": [
+      "3",
+      "72"
+    ],
+    "conta": "6 * 12",
+    "explicacao_acerto": "Correto! k = 12 ÷ 4 = 3; perímetro = 6 · 12 = 72 cm.",
+    "explicacao_erro": "Divida 12 por 4 e multiplique 12 por 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q124",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Numa ampliação de 3 vezes (k = 3) de um triângulo (tabela), o novo perímetro será ___ vezes maior.",
+    "alternativas": [
+      "9",
+      "3",
+      "6",
+      "1"
+    ],
+    "correta": "B",
+    "conta": "3",
+    "explicacao_alternativas": {
+      "A": "9 é para a área.",
+      "C": "Erro.",
+      "D": "1 é para os ângulos."
+    },
+    "explicacao_acerto": "Correto! Perímetro segue a razão linear k = 3.",
+    "explicacao_erro": "Perímetro multiplica por k.",
+    "imagem": {
+      "descricao": "Tabela com fator k = 3 e efeito no perímetro.",
+      "arquivo": "9G2.5_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q125",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo de 3 cm × 5 cm foi ampliado e passou a ter área 60 cm² (tabela). A razão linear k utilizada foi ___.",
+    "alternativas": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "correta": "B",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "4 é k² (60 ÷ 15 = 4).",
+      "C": "3² = 9.",
+      "D": "5² = 25."
+    },
+    "explicacao_acerto": "Correto! Área inicial = 15 cm²; razão das áreas = 60 ÷ 15 = 4; k = √4 = 2.",
+    "explicacao_erro": "Calcule 60 ÷ 15 = 4 e extraia a raiz quadrada.",
+    "imagem": {
+      "descricao": "Tabela com retângulo 3×5 cm ampliado para área 60 cm².",
+      "arquivo": "9G2.5_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q126",
+    "habilidade": "9G2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada área ampliada (original = 4 cm²) à razão linear k usada.",
+    "correta": [
+      [
+        "Área = 16 cm²",
+        "k = 2"
+      ],
+      [
+        "Área = 36 cm²",
+        "k = 3"
+      ],
+      [
+        "Área = 100 cm²",
+        "k = 5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Razões de área são 4, 9 e 25; raízes = 2, 3 e 5.",
+    "explicacao_erro": "Divida cada nova área por 4 e tire a raiz.",
+    "imagem": {
+      "descricao": "Cartões com novas áreas 16, 36 e 100 cm².",
+      "arquivo": "9G2.5_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q127",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A razão entre os perímetros de dois triângulos semelhantes é 4. A área do maior é 80 cm². Qual é a área do menor?",
+    "alternativas": [
+      "20 cm²",
+      "5 cm²",
+      "10 cm²",
+      "40 cm²"
+    ],
+    "correta": "B",
+    "conta": "80 / 16",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 4 em vez de 16.",
+      "C": "Erro.",
+      "D": "Dividiu por 2."
+    },
+    "explicacao_acerto": "Correto! k² = 4² = 16; área menor = 80 ÷ 16 = 5 cm².",
+    "explicacao_erro": "Divida a área maior por 4² = 16.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q128",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Num mapa na escala 1:250 (tabela), um segmento de 2 cm representa quantos metros reais?",
+    "alternativas": [
+      "2,5 m",
+      "5 m",
+      "25 m",
+      "50 m"
+    ],
+    "correta": "B",
+    "conta": "2 * 250 / 100",
+    "explicacao_alternativas": {
+      "A": "1 cm = 2,5 m.",
+      "C": "Erro de zero.",
+      "D": "Erro de zero."
+    },
+    "explicacao_acerto": "Correto! 2 · 250 = 500 cm = 5 m.",
+    "explicacao_erro": "Multiplique 2 por 250 e divida por 100.",
+    "imagem": {
+      "descricao": "Tabela com escala 1:250 e medida de 2 cm no mapa.",
+      "arquivo": "9G2.5_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q129",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A razão entre os lados de duas figuras congruentes é sempre igual a ___.",
+    "alternativas": [
+      "1",
+      "2",
+      "0",
+      "4"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "2 amplia.",
+      "C": "Anularia a figura.",
+      "D": "4 amplia."
+    },
+    "explicacao_acerto": "Correto! Figuras congruentes têm mesma forma e mesmo tamanho (k = 1).",
+    "explicacao_erro": "Lados iguais divididos entre si resultam em 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q130",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as fotografias (cartões) pela área ocupada, da menor para a maior.",
+    "correta": [
+      "Foto 3×4",
+      "Foto 6×8",
+      "Foto 12×16"
+    ],
+    "explicacao_acerto": "Correto! 12 < 48 < 192 cm².",
+    "explicacao_erro": "Compare as dimensões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três tamanhos de foto.",
+      "arquivo": "9G2.5_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q131",
+    "habilidade": "9G2.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os efeitos de uma ampliação linear k = 3 do menor para o maior fator.",
+    "correta": [
+      "Sobre os ângulos",
+      "Sobre o perímetro",
+      "Sobre a área"
+    ],
+    "explicacao_acerto": "Correto! Fatores 1, 3 e 9.",
+    "explicacao_erro": "Compare 1 < 3 < 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q132",
+    "habilidade": "9G2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um jardim quadrado de lado 5 m será ampliado com razão k = 2.",
+    "passos": [
+      "Qual será o novo lado em metros?",
+      "Qual será a nova área em m²?"
+    ],
+    "correta": [
+      "10",
+      "100"
+    ],
+    "conta": "10 * 10",
+    "explicacao_acerto": "Correto! Novo lado = 10 m; nova área = 100 m².",
+    "explicacao_erro": "Dobre o lado (10) e eleve ao quadrado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q133",
+    "habilidade": "9G2.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se a área de um polígono multiplica por 25, seus lados foram multiplicados por ___.",
+    "alternativas": [
+      "5",
+      "25",
+      "12,5",
+      "10"
+    ],
+    "correta": "A",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "B": "25 é k².",
+      "C": "Dividiu por 2.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! √25 = 5.",
+    "explicacao_erro": "Tire a raiz quadrada de 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q134",
+    "habilidade": "9G2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em um triângulo semelhante a outro de lados 4, 5 e 6 cm, o perímetro vale 30 cm. Quanto mede o menor lado?",
+    "alternativas": [
+      "4 cm",
+      "6 cm",
+      "8 cm",
+      "10 cm"
+    ],
+    "correta": "C",
+    "conta": "4 * 2",
+    "explicacao_alternativas": {
+      "A": "4 é do menor triângulo.",
+      "B": "6 é o maior lado do menor.",
+      "D": "10 é o lado médio do maior."
+    },
+    "explicacao_acerto": "Correto! Perímetro inicial = 15 cm; k = 30 ÷ 15 = 2; menor lado = 4 · 2 = 8 cm.",
+    "explicacao_erro": "Divida 30 por 15 (k = 2) e multiplique 4 por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.5_q135",
+    "habilidade": "9G2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno respondeu que ampliar um mapa dobra sua área quando k = 2. Em qual linha está o erro?",
+    "linhas": [
+      "k = 2 significa dobrar cada comprimento.",
+      "O perímetro multiplica por 2.",
+      "A área também multiplica por 2."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, a área multiplica por k² = 4.",
+    "explicacao_erro": "Área sempre varia com o quadrado da razão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

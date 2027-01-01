@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "9G1.4_q086",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um canteiro tem formato de pentágono regular com perímetro de 30 m (tabela).",
+    "passos": [
+      "Quantos lados iguais tem um pentágono regular?",
+      "Qual é a medida de cada lado em metros?"
+    ],
+    "correta": [
+      "5",
+      "6"
+    ],
+    "conta": "30 / 5",
+    "explicacao_acerto": "Correto! O pentágono tem 5 lados iguais; 30 ÷ 5 = 6 m.",
+    "explicacao_erro": "Divida o perímetro (30 m) pelos 5 lados iguais do pentágono.",
+    "imagem": {
+      "descricao": "Tabela com polígono pentágono regular e perímetro 30 m.",
+      "arquivo": "9G1.4_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q087",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada polígono à sua classificação quanto à regularidade.",
+    "correta": [
+      [
+        "Quadrado",
+        "Regular de 4 lados"
+      ],
+      [
+        "Retângulo não quadrado",
+        "Não regular de 4 lados"
+      ],
+      [
+        "Triângulo equilátero",
+        "Regular de 3 lados"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Para ser regular, o polígono precisa ter lados e ângulos todos iguais.",
+    "explicacao_erro": "O retângulo não quadrado tem ângulos iguais, mas lados diferentes, então não é regular.",
+    "imagem": {
+      "descricao": "Cartões com quadrado, retângulo e triângulo equilátero.",
+      "arquivo": "9G1.4_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q088",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um azulejo é um hexágono regular de lado 8 cm (tabela).",
+    "passos": [
+      "Quantos lados tem um hexágono?",
+      "Qual é o perímetro do azulejo em cm?"
+    ],
+    "correta": [
+      "6",
+      "48"
+    ],
+    "conta": "6 * 8",
+    "explicacao_acerto": "Correto! Um hexágono regular tem 6 lados iguais; 6 · 8 = 48 cm.",
+    "explicacao_erro": "Multiplique os 6 lados iguais pela medida de 8 cm.",
+    "imagem": {
+      "descricao": "Tabela com hexágono regular de lado 8 cm.",
+      "arquivo": "9G1.4_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q089",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou se um losango com ângulos de 60° e 120° é regular. Em qual linha está o erro?",
+    "linhas": [
+      "Um losango tem os 4 lados de mesma medida.",
+      "Seus ângulos internos medem 60°, 120°, 60° e 120°.",
+      "Como todos os lados são iguais, o losango é regular.",
+      "Portanto, todo losango pode ser chamado de quadrado."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3 o aluno ignorou que os ângulos também precisam ser congruentes.",
+    "explicacao_erro": "Lados iguais não bastam: um polígono regular exige lados e ângulos iguais.",
+    "imagem": {
+      "descricao": "Quadro de passos sobre a regularidade de um losango.",
+      "arquivo": "9G1.4_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q090",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma placa de trânsito tem forma de octógono regular de lado 15 cm.",
+    "passos": [
+      "Quantos lados iguais tem um octógono regular?",
+      "Qual é o perímetro da placa em cm?"
+    ],
+    "correta": [
+      "8",
+      "120"
+    ],
+    "conta": "8 * 15",
+    "explicacao_acerto": "Correto! 8 lados · 15 cm = 120 cm.",
+    "explicacao_erro": "Um octógono possui 8 lados iguais; 8 · 15 = 120 cm.",
+    "imagem": {
+      "descricao": "Tabela com octógono regular de lado 15 cm.",
+      "arquivo": "9G1.4_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q091",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe os lados e ângulos da figura descrita na tabela. Se mantivermos os lados iguais mas alterarmos um ângulo, o polígono continua regular?",
+    "alternativas": [
+      "Sim, porque o perímetro não muda.",
+      "Sim, porque os lados continuam iguais.",
+      "Sim, desde que tenha mais de 4 lados.",
+      "Não, pois deixa de ter todos os ângulos iguais."
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Perímetro não garante regularidade.",
+      "B": "Apenas lados iguais caracteriza equilátero, não regular.",
+      "C": "Vale para qualquer número de lados."
+    },
+    "explicacao_acerto": "Correto! Polígono regular exige simultaneamente lados iguais e ângulos iguais.",
+    "explicacao_erro": "Alterar um ângulo quebra a congruência angular necessária para a regularidade.",
+    "imagem": {
+      "descricao": "Tabela comparando lados iguais e ângulos diferentes.",
+      "arquivo": "9G1.4_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q092",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo de lados 4 cm e 9 cm (tabela) tem todos os ângulos de 90°. Como ele é classificado?",
+    "alternativas": [
+      "Regular, pois todos os ângulos são retos.",
+      "Regular, pois é um quadrilátero convexo.",
+      "Regular, pois lados opostos são iguais.",
+      "Não regular, pois os lados não são todos iguais."
+    ],
+    "correta": "D",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "A": "Ângulos iguais sozinhos não bastam.",
+      "B": "Ser convexo não garante regularidade.",
+      "C": "Todos os 4 lados devem ser iguais."
+    },
+    "explicacao_acerto": "Correto! O retângulo não quadrado é equiângulo, mas não equilátero, logo não regular.",
+    "explicacao_erro": "Como 4 cm ≠ 9 cm, o retângulo não é um polígono regular.",
+    "imagem": {
+      "descricao": "Tabela com retângulo de lados 4 cm e 9 cm e ângulos de 90°.",
+      "arquivo": "9G1.4_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q093",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Cada ângulo interno de um dodecágono regular (tabela) mede ___ graus.",
+    "alternativas": [
+      "144",
+      "150",
+      "160",
+      "135"
+    ],
+    "correta": "B",
+    "conta": "(12 - 2) * 180 / 12",
+    "explicacao_alternativas": {
+      "A": "144° é do decágono regular.",
+      "C": "160° é do 18-gono regular.",
+      "D": "135° é do octógono regular."
+    },
+    "explicacao_acerto": "Correto! (12 − 2) · 180° ÷ 12 = 1800° ÷ 12 = 150°.",
+    "explicacao_erro": "Use a fórmula aᵢ = (n − 2) · 180° ÷ n com n = 12.",
+    "imagem": {
+      "descricao": "Tabela com dodecágono regular de 12 lados.",
+      "arquivo": "9G1.4_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q094",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se dobrarmos a medida de todos os lados de um hexágono regular (fluxograma), o que acontece com seus ângulos internos?",
+    "alternativas": [
+      "Continuam medindo 120° cada e o polígono continua regular.",
+      "Dobrariam para 240° cada.",
+      "Reduziriam pela metade para 60°.",
+      "O polígono deixaria de ser regular."
+    ],
+    "correta": "A",
+    "conta": "(6 - 2) * 180 / 6",
+    "explicacao_alternativas": {
+      "B": "Ângulos não dobram em ampliação semelhante.",
+      "C": "Ângulos se preservam na semelhança.",
+      "D": "Continua com lados e ângulos iguais."
+    },
+    "explicacao_acerto": "Correto! Uma ampliação proporcional mantém a regularidade e os ângulos de 120°.",
+    "explicacao_erro": "Os ângulos internos de polígonos regulares dependem só do número de lados.",
+    "imagem": {
+      "descricao": "Fluxograma de ampliação de um hexágono regular.",
+      "arquivo": "9G1.4_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q095",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma estudante analisou um pentágono com todos os lados de 5 cm. Em qual linha está o erro?",
+    "linhas": [
+      "O polígono tem 5 lados medindo 5 cm cada.",
+      "Então ele é um pentágono equilátero.",
+      "Como tem lados iguais, automaticamente todos os ângulos são de 108°.",
+      "Logo, ele é obrigatoriamente um pentágono regular."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, para n ≥ 4, lados iguais não obrigam ângulos iguais.",
+    "explicacao_erro": "A partir de 4 lados, é possível ter lados iguais com ângulos diferentes (ex.: losango).",
+    "imagem": {
+      "descricao": "Passos sobre um pentágono de lados iguais.",
+      "arquivo": "9G1.4_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q096",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os polígonos regulares (cartões) do menor para o maior ângulo interno.",
+    "correta": [
+      "Triângulo equilátero",
+      "Quadrado",
+      "Pentágono regular",
+      "Hexágono regular"
+    ],
+    "explicacao_acerto": "Correto! Quanto mais lados tem um polígono regular, maior é seu ângulo interno.",
+    "explicacao_erro": "Compare os ângulos internos: quanto maior n, maior o ângulo interno.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro polígonos regulares.",
+      "arquivo": "9G1.4_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q097",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A soma dos ângulos internos de um polígono regular é 1080° (tabela). Qual será a medida de cada ângulo externo?",
+    "alternativas": [
+      "45°",
+      "60°",
+      "36°",
+      "72°"
+    ],
+    "correta": "A",
+    "conta": "360 / 8",
+    "explicacao_alternativas": {
+      "B": "60° seria de um hexágono.",
+      "C": "36° seria de um decágono.",
+      "D": "72° seria de um pentágono."
+    },
+    "explicacao_acerto": "Correto! 1080° ÷ 180° + 2 = 8 lados; ângulo externo = 360° ÷ 8 = 45°.",
+    "explicacao_erro": "Descubra n em (n − 2) · 180° = 1080° (n = 8) e divida 360° por n.",
+    "imagem": {
+      "descricao": "Tabela com soma dos ângulos internos igual a 1080°.",
+      "arquivo": "9G1.4_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q098",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um polígono regular possui ângulo externo de 30° (tabela). Quantos lados ele tem?",
+    "alternativas": [
+      "10",
+      "12",
+      "15",
+      "9"
+    ],
+    "correta": "B",
+    "conta": "360 / 30",
+    "explicacao_alternativas": {
+      "A": "360 ÷ 10 = 36°.",
+      "C": "360 ÷ 15 = 24°.",
+      "D": "360 ÷ 9 = 40°."
+    },
+    "explicacao_acerto": "Correto! Em qualquer polígono regular, n = 360° ÷ ângulo externo = 360 ÷ 30 = 12.",
+    "explicacao_erro": "Divida 360° pela medida do ângulo externo (30°).",
+    "imagem": {
+      "descricao": "Tabela com ângulo externo de 30° e número de lados desconhecido.",
+      "arquivo": "9G1.4_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q099",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos regulares do menor para o maior número de lados.",
+    "correta": [
+      "Triângulo equilátero",
+      "Quadrado",
+      "Hexágono regular",
+      "Octógono regular"
+    ],
+    "explicacao_acerto": "Correto! São 3, 4, 6 e 8 lados respectivamente.",
+    "explicacao_erro": "Relembre os prefixos: tri (3), quad (4), hexa (6), octo (8).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q100",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada nome de polígono regular ao seu número de lados.",
+    "correta": [
+      [
+        "Pentágono regular",
+        "5 lados"
+      ],
+      [
+        "Heptágono regular",
+        "7 lados"
+      ],
+      [
+        "Eneágono regular",
+        "9 lados"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Penta = 5, hepta = 7, enea = 9.",
+    "explicacao_erro": "Associe corretamente cada prefixo grego ao número de lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q101",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual quadrilátero é sempre um polígono regular?",
+    "alternativas": [
+      "Quadrado",
+      "Retângulo",
+      "Losango",
+      "Trapézio"
+    ],
+    "correta": "A",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "B": "O retângulo pode ter lados diferentes.",
+      "C": "O losango pode ter ângulos diferentes.",
+      "D": "O trapézio não tem todos os lados iguais."
+    },
+    "explicacao_acerto": "Correto! Somente o quadrado tem os 4 lados e os 4 ângulos sempre congruentes.",
+    "explicacao_erro": "Entre os quadriláteros, apenas o quadrado é sempre equilátero e equiângulo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q102",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um jardim tem forma de quadrado (polígono regular de 4 lados) com lado de 7 m.",
+    "passos": [
+      "Qual é o perímetro do jardim em metros?",
+      "Quantos metros de cerca são necessários para dar 2 voltas?"
+    ],
+    "correta": [
+      "28",
+      "56"
+    ],
+    "conta": "4 * 7 * 2",
+    "explicacao_acerto": "Correto! Perímetro = 4 · 7 = 28 m; duas voltas = 56 m.",
+    "explicacao_erro": "Calcule 4 · 7 = 28 m e depois dobre o resultado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q103",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe o decágono regular descrito na tabela.",
+    "passos": [
+      "Qual é a soma dos ângulos internos em graus?",
+      "Qual é a medida de cada ângulo interno em graus?"
+    ],
+    "correta": [
+      "1440",
+      "144"
+    ],
+    "conta": "(10 - 2) * 180 / 10",
+    "explicacao_acerto": "Correto! Soma = 8 · 180° = 1440°; cada ângulo = 1440° ÷ 10 = 144°.",
+    "explicacao_erro": "Use S = (10 − 2) · 180° = 1440° e divida por 10.",
+    "imagem": {
+      "descricao": "Tabela com decágono regular de 10 lados.",
+      "arquivo": "9G1.4_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q104",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada característica ao tipo de polígono correspondente.",
+    "correta": [
+      [
+        "Lados iguais e ângulos iguais",
+        "Polígono regular"
+      ],
+      [
+        "Lados iguais e ângulos diferentes",
+        "Equilátero não regular"
+      ],
+      [
+        "Lados diferentes e ângulos iguais",
+        "Equiângulo não regular"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Apenas a junção das duas igualdades define um polígono regular.",
+    "explicacao_erro": "Compare o que está igual (lados, ângulos ou ambos).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q105",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um polígono é chamado de regular quando tem todos os lados e todos os ___ congruentes.",
+    "alternativas": [
+      "diagonais",
+      "ângulos",
+      "perímetros",
+      "vértices distintos"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Diagonais variam de tamanho em alguns regulares.",
+      "C": "O polígono tem um único perímetro.",
+      "D": "Vértices são pontos, não se diz congruentes."
+    },
+    "explicacao_acerto": "Correto! A definição de polígono regular exige lados e ângulos congruentes.",
+    "explicacao_erro": "Polígono regular = equilátero (lados iguais) + equiângulo (ângulos iguais).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q106",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja a classificação de um triângulo com lados 3 cm, 4 cm e 5 cm. Em qual linha está o erro?",
+    "linhas": [
+      "O triângulo tem lados 3 cm, 4 cm e 5 cm.",
+      "Ele é um triângulo retângulo, pois 3² + 4² = 5².",
+      "Por ser um triângulo retângulo, ele é um polígono regular.",
+      "Seu perímetro é 12 cm."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, um triângulo retângulo tem lados diferentes e não é regular.",
+    "explicacao_erro": "O único triângulo regular é o equilátero (lados e ângulos iguais).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q107",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um polígono com ângulos de 108°, 108°, 108°, 108° e 108° e lados todos iguais a 4 cm (tabela) é ___.",
+    "alternativas": [
+      "um pentágono não regular",
+      "um pentágono regular",
+      "um hexágono regular",
+      "um quadrado"
+    ],
+    "correta": "B",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "A": "Todos os lados e ângulos são iguais.",
+      "C": "Tem 5 ângulos, não 6.",
+      "D": "Tem 5 lados, não 4."
+    },
+    "explicacao_acerto": "Correto! Cinco lados iguais e cinco ângulos de 108° formam um pentágono regular.",
+    "explicacao_erro": "Conte os ângulos (5) e verifique se lados e ângulos são todos congruentes.",
+    "imagem": {
+      "descricao": "Tabela com 5 ângulos de 108° e lados de 4 cm.",
+      "arquivo": "9G1.4_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q108",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos regulares do maior para o menor ângulo externo.",
+    "correta": [
+      "Triângulo equilátero",
+      "Quadrado",
+      "Pentágono regular",
+      "Decágono regular"
+    ],
+    "explicacao_acerto": "Correto! Quanto menor o número de lados, maior é o ângulo externo (360° ÷ n).",
+    "explicacao_erro": "O ângulo externo diminui à medida que aumentamos o número de lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q109",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tentou calcular o ângulo interno de um octógono regular. Em qual linha está o erro?",
+    "linhas": [
+      "O octógono regular tem n = 8 lados.",
+      "A soma dos ângulos internos é (8 − 2) · 180° = 1080°.",
+      "Cada ângulo interno é 1080° ÷ 6 = 180°.",
+      "Concluiu que o ângulo interno vale 180°."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3 ele dividiu por 6 em vez de dividir por n = 8 (1080 ÷ 8 = 135°).",
+    "explicacao_erro": "Para achar cada ângulo interno, divida a soma por n (número de lados), que é 8.",
+    "imagem": {
+      "descricao": "Fluxo de passos para o ângulo interno do octógono.",
+      "arquivo": "9G1.4_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q110",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um hexágono usado em uma colmeia tem todos os lados iguais e todos os ângulos de 120°. Como ele se classifica?",
+    "alternativas": [
+      "Polígono regular",
+      "Polígono não regular",
+      "Triângulo",
+      "Quadrilátero"
+    ],
+    "correta": "A",
+    "conta": "6",
+    "explicacao_alternativas": {
+      "B": "Lados e ângulos são iguais, então é regular.",
+      "C": "Tem 6 lados.",
+      "D": "Tem 6 lados."
+    },
+    "explicacao_acerto": "Correto! O hexágono da colmeia é o exemplo clássico de polígono regular na natureza.",
+    "explicacao_erro": "Com 6 lados iguais e 6 ângulos iguais, ele é regular.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q111",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No polígono regular da tabela, a medida de cada ângulo interno é 5 vezes a do externo; esse polígono tem ___ lados.",
+    "alternativas": [
+      "12",
+      "10",
+      "8",
+      "15"
+    ],
+    "correta": "A",
+    "conta": "360 / 30",
+    "explicacao_alternativas": {
+      "B": "No decágono, 144° ÷ 36° = 4.",
+      "C": "No octógono, 135° ÷ 45° = 3.",
+      "D": "No 15-gono, 156° ÷ 24° = 6,5."
+    },
+    "explicacao_acerto": "Correto! aᵢ + aₑ = 180° e aᵢ = 5aₑ → 6aₑ = 180° → aₑ = 30° → n = 360° ÷ 30° = 12.",
+    "explicacao_erro": "Resolva 5aₑ + aₑ = 180° para achar aₑ = 30°, depois faça 360° ÷ 30°.",
+    "imagem": {
+      "descricao": "Tabela relacionando ângulo interno igual a 5 vezes o externo.",
+      "arquivo": "9G1.4_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q112",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os seguintes polígonos regulares de lado 5 cm do menor para o maior perímetro.",
+    "correta": [
+      "Triângulo equilátero",
+      "Quadrado",
+      "Pentágono regular",
+      "Hexágono regular"
+    ],
+    "explicacao_acerto": "Correto! Como todos têm lado 5 cm, o perímetro cresce com o número de lados.",
+    "explicacao_erro": "Mais lados de mesmo tamanho significa maior perímetro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q113",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual destas figuras é um polígono não regular?",
+    "alternativas": [
+      "Quadrado",
+      "Triângulo equilátero",
+      "Trapézio isósceles",
+      "Hexágono regular"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Quadrado é regular.",
+      "B": "Equilátero é regular.",
+      "D": "Hexágono regular tem lados e ângulos iguais."
+    },
+    "explicacao_acerto": "Correto! O trapézio isósceles tem bases diferentes, portanto não é regular.",
+    "explicacao_erro": "Um trapézio nunca tem os quatro lados e ângulos todos iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q114",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Todo triângulo que possui os três lados de mesma medida é sempre um polígono ___.",
+    "alternativas": [
+      "não regular",
+      "retângulo",
+      "regular",
+      "obtusângulo"
+    ],
+    "correta": "C",
+    "conta": "3",
+    "explicacao_alternativas": {
+      "A": "Ele é regular.",
+      "B": "Tem ângulos de 60°, não 90°.",
+      "D": "Todos os ângulos são agudos (60°)."
+    },
+    "explicacao_acerto": "Correto! Nos triângulos, lados iguais garantem ângulos de 60° e regularidade.",
+    "explicacao_erro": "O triângulo equilátero tem todos os ângulos de 60° e é regular.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q115",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um ladrilho em forma de hexágono regular (tabela) tem ângulos de ___ graus, por isso encaixa 3 peças ao redor de um ponto sem sobrar espaço.",
+    "alternativas": [
+      "108",
+      "120",
+      "135",
+      "90"
+    ],
+    "correta": "B",
+    "conta": "360 / 3",
+    "explicacao_alternativas": {
+      "A": "3 · 108° = 324° (sobra espaço).",
+      "C": "3 · 135° = 405° (sobrepõe).",
+      "D": "4 · 90° = 360° (é o quadrado)."
+    },
+    "explicacao_acerto": "Correto! 360° ÷ 3 = 120°, que é o ângulo interno do hexágono regular.",
+    "explicacao_erro": "Divida uma volta completa (360°) pelas 3 peças iguais.",
+    "imagem": {
+      "descricao": "Tabela com mosaico de 3 hexágonos regulares em um vértice.",
+      "arquivo": "9G1.4_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q116",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os polígonos regulares dos cartões pelo número de diagonais, do menor para o maior.",
+    "correta": [
+      "Quadrado",
+      "Pentágono regular",
+      "Hexágono regular",
+      "Octógono regular"
+    ],
+    "explicacao_acerto": "Correto! O número de diagonais d = n(n − 3)/2 cresce com o número de lados n.",
+    "explicacao_erro": "Compare n = 4, 5, 6 e 8: mais lados geram mais diagonais.",
+    "imagem": {
+      "descricao": "Cartões com quatro polígonos regulares para ordenar por diagonais.",
+      "arquivo": "9G1.4_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q117",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada polígono regular ao seu ângulo externo.",
+    "correta": [
+      [
+        "Quadrado",
+        "90°"
+      ],
+      [
+        "Hexágono regular",
+        "60°"
+      ],
+      [
+        "Pentágono regular",
+        "72°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 360÷4 = 90°, 360÷6 = 60° e 360÷5 = 72°.",
+    "explicacao_erro": "Divida 360° pelo número de lados de cada polígono.",
+    "imagem": {
+      "descricao": "Cartões com quadrado, hexágono e pentágono regulares.",
+      "arquivo": "9G1.4_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q118",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe o raciocínio sobre mosaicos regulares. Em qual linha está o erro?",
+    "linhas": [
+      "Para cobrir um plano com um único polígono regular, o ângulo interno deve dividir 360°.",
+      "O quadrado tem ângulo interno de 90°, e 360 ÷ 90 = 4.",
+      "O pentágono regular tem ângulo interno de 108°, e 360 ÷ 108 = 3 exatamente.",
+      "Logo, o quadrado cobre o plano sem falhas."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 3 · 108° = 324° (não 360°), por isso o pentágono regular não pavimenta o plano sozinho.",
+    "explicacao_erro": "360 ÷ 108 não é exato (dá 3,33...).",
+    "imagem": {
+      "descricao": "Passos verificando divisores de 360°.",
+      "arquivo": "9G1.4_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q119",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um paralelogramo de lados 6 cm e 10 cm (tabela) é um polígono ___.",
+    "alternativas": [
+      "regular",
+      "equilátero",
+      "não regular",
+      "triângulo"
+    ],
+    "correta": "C",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "A": "Tem lados e ângulos diferentes.",
+      "B": "6 cm ≠ 10 cm.",
+      "D": "Tem 4 lados."
+    },
+    "explicacao_acerto": "Correto! Lados de 6 cm e 10 cm já bastam para classificá-lo como não regular.",
+    "explicacao_erro": "Como os lados não são todos iguais, não pode ser regular.",
+    "imagem": {
+      "descricao": "Tabela com paralelogramo de lados 6 cm e 10 cm.",
+      "arquivo": "9G1.4_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q120",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um hexágono regular (tabela) tem ângulo externo de 60°.",
+    "passos": [
+      "Quanto mede cada ângulo interno em graus?",
+      "Qual é a soma dos 6 ângulos internos em graus?"
+    ],
+    "correta": [
+      "120",
+      "720"
+    ],
+    "conta": "(180 - 60) * 6",
+    "explicacao_acerto": "Correto! Interno = 180° − 60° = 120°; soma = 6 · 120° = 720°.",
+    "explicacao_erro": "Faça 180 − 60 = 120 e multiplique por 6 lados.",
+    "imagem": {
+      "descricao": "Tabela com hexágono regular e ângulo externo de 60°.",
+      "arquivo": "9G1.4_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q121",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada polígono regular ao seu ângulo interno.",
+    "correta": [
+      [
+        "Triângulo equilátero",
+        "60°"
+      ],
+      [
+        "Quadrado",
+        "90°"
+      ],
+      [
+        "Pentágono regular",
+        "108°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 60°, 90° e 108° são os ângulos internos dos três primeiros polígonos regulares.",
+    "explicacao_erro": "Use (n − 2) · 180° ÷ n para n = 3, 4 e 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q122",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno classificou uma figura com 4 lados de 8 cm e ângulos de 80° e 100°. Em qual linha está o erro?",
+    "linhas": [
+      "Todos os 4 lados medem 8 cm.",
+      "Os ângulos internos são 80°, 100°, 80° e 100°.",
+      "A soma dos ângulos internos é 360°.",
+      "Como tem lados iguais, é um polígono regular."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4 o aluno esqueceu que ângulos de 80° e 100° são diferentes.",
+    "explicacao_erro": "Para ser regular, não basta ter lados iguais: os ângulos precisam ser todos iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q123",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A soma dos ângulos externos de qualquer polígono regular convexo é sempre igual a ___ graus.",
+    "alternativas": [
+      "180",
+      "540",
+      "720",
+      "360"
+    ],
+    "correta": "D",
+    "conta": "360",
+    "explicacao_alternativas": {
+      "A": "180° é a soma dos internos do triângulo.",
+      "B": "540° é a soma dos internos do pentágono.",
+      "C": "720° é a soma dos internos do hexágono."
+    },
+    "explicacao_acerto": "Correto! Independentemente de n, a soma dos ângulos externos é 360°.",
+    "explicacao_erro": "Todo polígono convexo tem soma dos ângulos externos igual a 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q124",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um eneágono regular tem 9 lados iguais de 4 cm cada.",
+    "passos": [
+      "Qual é o perímetro em cm?",
+      "Qual é a medida de cada ângulo externo em graus?"
+    ],
+    "correta": [
+      "36",
+      "40"
+    ],
+    "conta": "360 / 9",
+    "explicacao_acerto": "Correto! Perímetro = 9 · 4 = 36 cm; ângulo externo = 360° ÷ 9 = 40°.",
+    "explicacao_erro": "Multiplique 9 · 4 para o perímetro e divida 360° por 9 para o ângulo externo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q125",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos do mais simples (menor número de lados) ao mais complexo.",
+    "correta": [
+      "Triângulo equilátero",
+      "Pentágono regular",
+      "Heptágono regular",
+      "Eneágono regular"
+    ],
+    "explicacao_acerto": "Correto! 3, 5, 7 e 9 lados.",
+    "explicacao_erro": "Verifique os prefixos: tri (3), penta (5), hepta (7), enea (9).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q126",
+    "habilidade": "9G1.4",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um polígono regular tem perímetro de 84 cm e ângulo externo de 30° (tabela). Cada lado mede ___ cm.",
+    "alternativas": [
+      "6",
+      "8",
+      "7",
+      "12"
+    ],
+    "correta": "C",
+    "conta": "84 / (360 / 30)",
+    "explicacao_alternativas": {
+      "A": "12 · 6 = 72 cm.",
+      "B": "12 · 8 = 96 cm.",
+      "D": "12 é o número de lados, não o lado."
+    },
+    "explicacao_acerto": "Correto! n = 360° ÷ 30° = 12 lados; lado = 84 ÷ 12 = 7 cm.",
+    "explicacao_erro": "Primeiro ache n = 360 ÷ 30 = 12, depois divida 84 por 12.",
+    "imagem": {
+      "descricao": "Tabela com perímetro 84 cm e ângulo externo 30°.",
+      "arquivo": "9G1.4_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q127",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada objeto do cotidiano ao polígono que melhor o representa.",
+    "correta": [
+      [
+        "Placa de PARE",
+        "Octógono regular"
+      ],
+      [
+        "Alvéolo da colmeia",
+        "Hexágono regular"
+      ],
+      [
+        "Folha de caderno A4",
+        "Retângulo não regular"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A placa de PARE tem 8 lados iguais, a colmeia 6 e a folha A4 é retangular.",
+    "explicacao_erro": "Conte os lados e verifique se são iguais em cada objeto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q128",
+    "habilidade": "9G1.4",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um heptágono regular tem perímetro igual a 42 m.",
+    "passos": [
+      "Quantos lados tem um heptágono?",
+      "Qual é a medida de cada lado em metros?"
+    ],
+    "correta": [
+      "7",
+      "6"
+    ],
+    "conta": "42 / 7",
+    "explicacao_acerto": "Correto! 7 lados iguais; 42 ÷ 7 = 6 m.",
+    "explicacao_erro": "Heptágono tem 7 lados; divida 42 por 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q129",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada polígono regular à soma de seus ângulos internos.",
+    "correta": [
+      [
+        "Pentágono regular",
+        "540°"
+      ],
+      [
+        "Hexágono regular",
+        "720°"
+      ],
+      [
+        "Octógono regular",
+        "1080°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Use S = (n − 2) · 180° para n = 5, 6 e 8.",
+    "explicacao_erro": "Multiplique (n − 2) por 180° para cada polígono.",
+    "imagem": {
+      "descricao": "Cartões com pentágono, hexágono e octógono regulares.",
+      "arquivo": "9G1.4_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q130",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos regulares pela soma dos ângulos internos, da maior para a menor.",
+    "correta": [
+      "Dodecágono regular",
+      "Decágono regular",
+      "Octógono regular",
+      "Hexágono regular"
+    ],
+    "explicacao_acerto": "Correto! 12, 10, 8 e 6 lados em ordem decrescente.",
+    "explicacao_erro": "Mais lados significam maior soma de ângulos internos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q131",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou se um triângulo de ângulos 50°, 60° e 70° é regular. Em qual linha está o erro?",
+    "linhas": [
+      "Os ângulos internos são 50°, 60° e 70°.",
+      "A soma é 50° + 60° + 70° = 180°.",
+      "Como a soma deu 180°, o triângulo é regular.",
+      "Nenhum dos lados é igual ao outro."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, somar 180° vale para todo triângulo, não apenas os regulares.",
+    "explicacao_erro": "Para ser regular, o triângulo precisa ter três ângulos de 60°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q132",
+    "habilidade": "9G1.4",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada definição ao termo geométrico correto.",
+    "correta": [
+      [
+        "Todos os lados iguais",
+        "Equilátero"
+      ],
+      [
+        "Todos os ângulos iguais",
+        "Equiângulo"
+      ],
+      [
+        "Lados e ângulos todos iguais",
+        "Regular"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Regular reúne as propriedades equilátera e equiângula.",
+    "explicacao_erro": "Associe 'látero' a lados e 'ângulo' a ângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q133",
+    "habilidade": "9G1.4",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um polígono regular tem lado 3 cm e seu ângulo interno é 135°. Qual é o perímetro?",
+    "alternativas": [
+      "18 cm",
+      "21 cm",
+      "30 cm",
+      "24 cm"
+    ],
+    "correta": "D",
+    "conta": "8 * 3",
+    "explicacao_alternativas": {
+      "A": "Seria hexágono (120°).",
+      "B": "Seria heptágono.",
+      "C": "Seria decágono (144°)."
+    },
+    "explicacao_acerto": "Correto! Ângulo externo = 45° → n = 360 ÷ 45 = 8 → perímetro = 8 · 3 = 24 cm.",
+    "explicacao_erro": "Descubra n = 360° ÷ (180° − 135°) = 8 e multiplique por 3 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q134",
+    "habilidade": "9G1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os polígonos do mais distante ao mais próximo de ser um círculo (pelo número de lados crescentes).",
+    "correta": [
+      "Triângulo equilátero",
+      "Pentágono regular",
+      "Octógono regular",
+      "Dodecágono regular"
+    ],
+    "explicacao_acerto": "Correto! À medida que n cresce, o polígono regular se aproxima de uma circunferência.",
+    "explicacao_erro": "Quanto maior o número de lados, mais 'arredondado' fica o polígono regular.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.4_q135",
+    "habilidade": "9G1.4",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno respondeu que um polígono côncavo (com uma reentrância para dentro) é regular. Em qual linha está o erro?",
+    "linhas": [
+      "O polígono estrela tem 10 lados de mesmo comprimento.",
+      "Alguns ângulos internos são agudos e outros são maiores que 180°.",
+      "Ele é classificado como um polígono não convexo.",
+      "Como todos os lados são iguais, é um polígono regular."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, polígonos côncavos não têm todos os ângulos internos congruentes, logo não são regulares.",
+    "explicacao_erro": "Um polígono regular simples é sempre convexo e tem todos os ângulos iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

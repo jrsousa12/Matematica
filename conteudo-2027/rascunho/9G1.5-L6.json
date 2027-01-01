@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "9G1.5_q096",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um estudante testou se três varetas de 3 cm, 5 cm e 9 cm formam um triângulo. Em qual linha está o erro?",
+    "linhas": [
+      "Os segmentos medem 3 cm, 5 cm e 9 cm.",
+      "O maior lado mede 9 cm.",
+      "Como 3 + 5 = 8 e 8 < 9, os lados formam um triângulo.",
+      "Portanto, é possível montar o triângulo."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, para formar um triângulo a soma dos dois menores deve ser estritamente MAIOR que o maior (8 > 9 é falso).",
+    "explicacao_erro": "Desigualdade triangular: a soma dos dois menores lados precisa superar o maior.",
+    "imagem": {
+      "descricao": "Passos testando a condição de existência para 3, 5 e 9 cm.",
+      "arquivo": "9G1.5_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q097",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem dois ângulos internos de 55° e 65° (tabela). Qual é a medida do terceiro ângulo interno?",
+    "alternativas": [
+      "60°",
+      "70°",
+      "50°",
+      "120°"
+    ],
+    "correta": "A",
+    "conta": "180 - 55 - 65",
+    "explicacao_alternativas": {
+      "B": "55 + 65 + 70 = 190°.",
+      "C": "55 + 65 + 50 = 170°.",
+      "D": "120° é a soma dos dois ângulos dados."
+    },
+    "explicacao_acerto": "Correto! 55° + 65° = 120°; 180° − 120° = 60°.",
+    "explicacao_erro": "A soma dos ângulos internos de todo triângulo é 180°.",
+    "imagem": {
+      "descricao": "Tabela com ângulos internos de 55°, 65° e um desconhecido.",
+      "arquivo": "9G1.5_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q098",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Num triângulo ABC (tabela), os ângulos internos são A = 40°, B = 80° e C = 60°. Ordene os lados do menor para o maior.",
+    "correta": [
+      "BC",
+      "AB",
+      "AC"
+    ],
+    "explicacao_acerto": "Correto! Ao menor ângulo (A = 40°) opõe-se o menor lado (BC); ao maior (B = 80°) opõe-se AC.",
+    "explicacao_erro": "Cada lado é oposto ao ângulo de letra faltante: menor ângulo opõe-se ao menor lado.",
+    "imagem": {
+      "descricao": "Tabela com os ângulos A = 40°, B = 80° e C = 60°.",
+      "arquivo": "9G1.5_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q099",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada par de ângulos internos ao terceiro ângulo que completa o triângulo.",
+    "correta": [
+      [
+        "60° e 60°",
+        "60°"
+      ],
+      [
+        "90° e 45°",
+        "45°"
+      ],
+      [
+        "100° e 50°",
+        "30°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Em todos os casos, a soma dos três ângulos é 180°.",
+    "explicacao_erro": "Subtraia a soma dos dois ângulos de 180°.",
+    "imagem": {
+      "descricao": "Cartões com pares de ângulos internos de triângulos.",
+      "arquivo": "9G1.5_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q100",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Observe os dois ângulos internos não adjacentes ao ângulo externo x no triângulo (tabela).",
+    "passos": [
+      "Qual é a soma dos dois ângulos internos dados em graus?",
+      "Qual é a medida do ângulo externo x em graus?"
+    ],
+    "correta": [
+      "110",
+      "110"
+    ],
+    "conta": "40 + 70",
+    "explicacao_acerto": "Correto! Pelo teorema do ângulo externo, x = 40° + 70° = 110°.",
+    "explicacao_erro": "O ângulo externo é igual à soma dos dois internos não adjacentes.",
+    "imagem": {
+      "descricao": "Tabela com ângulos internos 40° e 70° e ângulo externo x.",
+      "arquivo": "9G1.5_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q101",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem lados AB = 12 cm, BC = 7 cm e AC = 10 cm (tabela). Ordene os ângulos internos do maior para o menor.",
+    "correta": [
+      "C",
+      "B",
+      "A"
+    ],
+    "explicacao_acerto": "Correto! O maior lado (AB = 12) opõe-se a C; AC = 10 opõe-se a B; BC = 7 opõe-se a A.",
+    "explicacao_erro": "Relacione cada lado ao vértice oposto: maior lado implica maior ângulo.",
+    "imagem": {
+      "descricao": "Tabela com lados AB = 12 cm, BC = 7 cm e AC = 10 cm.",
+      "arquivo": "9G1.5_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q102",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Os dois ângulos internos não adjacentes a um ângulo externo medem 35° e 85° (tabela). Qual é a medida do ângulo externo?",
+    "alternativas": [
+      "60°",
+      "50°",
+      "110°",
+      "120°"
+    ],
+    "correta": "D",
+    "conta": "35 + 85",
+    "explicacao_alternativas": {
+      "A": "60° seria o terceiro ângulo interno.",
+      "B": "85 − 35 = 50° (subtraiu em vez de somar).",
+      "C": "Erro de soma."
+    },
+    "explicacao_acerto": "Correto! O ângulo externo vale 35° + 85° = 120°.",
+    "explicacao_erro": "Some os dois ângulos internos não adjacentes: 35° + 85°.",
+    "imagem": {
+      "descricao": "Tabela com dois ângulos internos de 35° e 85°.",
+      "arquivo": "9G1.5_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q103",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem lados medindo 6 cm e 10 cm (tabela). O maior valor inteiro possível para o terceiro lado é ___ cm.",
+    "alternativas": [
+      "16",
+      "15",
+      "14",
+      "17"
+    ],
+    "correta": "B",
+    "conta": "6 + 10 - 1",
+    "explicacao_alternativas": {
+      "A": "6 + 10 = 16 degenera o triângulo em segmento.",
+      "C": "14 é possível, mas não é o maior inteiro.",
+      "D": "17 > 16 não fecha o triângulo."
+    },
+    "explicacao_acerto": "Correto! O terceiro lado deve ser menor que 6 + 10 = 16 cm; o maior inteiro é 15 cm.",
+    "explicacao_erro": "Pela desigualdade triangular, c < 6 + 10 = 16.",
+    "imagem": {
+      "descricao": "Tabela com dois lados de 6 cm e 10 cm.",
+      "arquivo": "9G1.5_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q104",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tentou achar o ângulo x de um triângulo com ângulos 70°, 80° e x. Em qual linha está o erro?",
+    "linhas": [
+      "Os ângulos internos de um triângulo somam 180°.",
+      "Então 70° + 80° + x = 180°.",
+      "Somando, temos 150° + x = 180°.",
+      "Logo, x = 180° + 150° = 330°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, deve-se subtrair 150° de 180° (x = 30°), não somar.",
+    "explicacao_erro": "Ao isolar x em 150° + x = 180°, passe 150° subtraindo.",
+    "imagem": {
+      "descricao": "Passos resolvendo 70° + 80° + x = 180°.",
+      "arquivo": "9G1.5_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q105",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os seguintes ternos de medidas pela soma dos dois menores lados, da menor para a maior.",
+    "correta": [
+      "2, 3 e 6",
+      "3, 4 e 5",
+      "4, 5 e 6",
+      "5, 6 e 7"
+    ],
+    "explicacao_acerto": "Correto! As somas dos dois menores são 5, 7, 9 e 11 cm.",
+    "explicacao_erro": "Some os dois primeiros números de cada terno e compare.",
+    "imagem": {
+      "descricao": "Cartões com quatro ternos de segmentos.",
+      "arquivo": "9G1.5_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q106",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Num triângulo (tabela), os ângulos internos medem x, 2x e 3x.",
+    "passos": [
+      "Qual é o valor de x em graus?",
+      "Qual é a medida do maior ângulo interno em graus?"
+    ],
+    "correta": [
+      "30",
+      "90"
+    ],
+    "conta": "180 / 6 * 3",
+    "explicacao_acerto": "Correto! x + 2x + 3x = 6x = 180° → x = 30°; maior ângulo = 3 · 30° = 90°.",
+    "explicacao_erro": "Resolva 6x = 180° para achar x = 30° e calcule 3x.",
+    "imagem": {
+      "descricao": "Tabela com ângulos internos x, 2x e 3x.",
+      "arquivo": "9G1.5_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q107",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo isósceles tem um ângulo do vértice de 40° e dois ângulos da base iguais.",
+    "passos": [
+      "Quanto somam os dois ângulos da base em graus?",
+      "Quanto mede cada ângulo da base em graus?"
+    ],
+    "correta": [
+      "140",
+      "70"
+    ],
+    "conta": "(180 - 40) / 2",
+    "explicacao_acerto": "Correto! 180° − 40° = 140°; dividindo por 2, cada ângulo da base mede 70°.",
+    "explicacao_erro": "Subtraia 40° de 180° e divida o resultado por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q108",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem lados de 7 cm e 12 cm (tabela). O menor valor inteiro possível para o terceiro lado é ___ cm.",
+    "alternativas": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correta": "D",
+    "conta": "12 - 7 + 1",
+    "explicacao_alternativas": {
+      "A": "4 + 7 = 11 < 12 (não forma).",
+      "B": "5 + 7 = 12 (segmento degenerado).",
+      "C": "7 é possível, mas 6 é o menor."
+    },
+    "explicacao_acerto": "Correto! c > 12 − 7 = 5 cm; o menor inteiro é 6 cm.",
+    "explicacao_erro": "O terceiro lado deve ser estritamente maior que a diferença 12 − 7 = 5.",
+    "imagem": {
+      "descricao": "Tabela com lados de 7 cm e 12 cm buscando o mínimo inteiro.",
+      "arquivo": "9G1.5_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q109",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Os ângulos externos de um triângulo medem 120°, 130° e x (tabela). O valor de x é ___ graus.",
+    "alternativas": [
+      "110",
+      "100",
+      "120",
+      "70"
+    ],
+    "correta": "A",
+    "conta": "360 - 120 - 130",
+    "explicacao_alternativas": {
+      "B": "120 + 130 + 100 = 350°.",
+      "C": "120 + 130 + 120 = 370°.",
+      "D": "70° é o maior ângulo interno."
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos externos é 360°; 360° − 250° = 110°.",
+    "explicacao_erro": "Use a soma dos externos: 120° + 130° + x = 360°.",
+    "imagem": {
+      "descricao": "Tabela com ângulos externos 120°, 130° e x.",
+      "arquivo": "9G1.5_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q110",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para verificar se três segmentos a ≤ b ≤ c formam um triângulo.",
+    "correta": [
+      "Identificar o maior segmento c",
+      "Somar os dois menores segmentos (a + b)",
+      "Comparar (a + b) com c",
+      "Concluir que existe se a + b > c"
+    ],
+    "explicacao_acerto": "Correto! Essa é a verificação direta da condição de existência.",
+    "explicacao_erro": "Primeiro ache o maior lado, some os outros dois e compare.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q111",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A soma das medidas dos ângulos internos de qualquer triângulo é sempre igual a ___ graus.",
+    "alternativas": [
+      "90",
+      "180",
+      "270",
+      "360"
+    ],
+    "correta": "B",
+    "conta": "180",
+    "explicacao_alternativas": {
+      "A": "90° é um ângulo reto.",
+      "C": "270° é três quartos de volta.",
+      "D": "360° é a soma dos quadriláteros."
+    },
+    "explicacao_acerto": "Correto! Em qualquer triângulo euclidiano, a soma dos internos é 180°.",
+    "explicacao_erro": "Relembre a propriedade fundamental dos triângulos: 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q112",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada terno de medidas à conclusão sobre a existência do triângulo.",
+    "correta": [
+      [
+        "5 cm, 6 cm e 10 cm",
+        "Forma triângulo"
+      ],
+      [
+        "3 cm, 4 cm e 8 cm",
+        "Não forma (soma menor)"
+      ],
+      [
+        "2 cm, 5 cm e 7 cm",
+        "Não forma (soma igual)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5+6>10 forma; 3+4<8 não forma; 2+5=7 degenera em segmento.",
+    "explicacao_erro": "Compare a soma dos dois menores com o maior lado.",
+    "imagem": {
+      "descricao": "Cartões com três ternos de medidas de segmentos.",
+      "arquivo": "9G1.5_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q113",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo, ao maior lado sempre se opõe o ___ ângulo interno.",
+    "alternativas": [
+      "menor",
+      "reto",
+      "maior",
+      "externo"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "O menor ângulo opõe-se ao menor lado.",
+      "B": "Só é reto em triângulos retângulos.",
+      "D": "A relação é entre lado e ângulo interno oposto."
+    },
+    "explicacao_acerto": "Correto! Maior lado opõe-se ao maior ângulo, e vice-versa.",
+    "explicacao_erro": "Pense na abertura de um compasso: quanto maior o ângulo, maior o lado oposto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q114",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ângulo interno de um triângulo mede 65°. Quanto mede o ângulo externo adjacente a ele?",
+    "alternativas": [
+      "115°",
+      "125°",
+      "25°",
+      "65°"
+    ],
+    "correta": "A",
+    "conta": "180 - 65",
+    "explicacao_alternativas": {
+      "B": "65 + 125 = 190°.",
+      "C": "25° seria o complementar (90° − 65°).",
+      "D": "Não são congruentes."
+    },
+    "explicacao_acerto": "Correto! Ângulo interno e externo adjacente são suplementares: 180° − 65° = 115°.",
+    "explicacao_erro": "Subtraia 65° de 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q115",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os ângulos de um triângulo retângulo de 30° e 60° do menor para o maior.",
+    "correta": [
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "explicacao_acerto": "Correto! 30° < 60° < 90° e somam 180°.",
+    "explicacao_erro": "Organize em ordem crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q116",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Num triângulo com lados a = 5 cm, b = 9 cm e c = 11 cm (tabela), ordene os ângulos opostos α, β e γ do menor para o maior.",
+    "correta": [
+      "α",
+      "β",
+      "γ"
+    ],
+    "explicacao_acerto": "Correto! Como 5 < 9 < 11, temos α < β < γ.",
+    "explicacao_erro": "A ordem dos ângulos opostos acompanha a ordem dos lados.",
+    "imagem": {
+      "descricao": "Tabela relacionando lados 5, 9 e 11 cm aos ângulos α, β e γ.",
+      "arquivo": "9G1.5_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q117",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem dois ângulos internos iguais a 48° e 72°.",
+    "passos": [
+      "Qual é a soma desses dois ângulos em graus?",
+      "Qual é a medida do terceiro ângulo em graus?"
+    ],
+    "correta": [
+      "120",
+      "60"
+    ],
+    "conta": "180 - (48 + 72)",
+    "explicacao_acerto": "Correto! 48° + 72° = 120°; terceiro ângulo = 180° − 120° = 60°.",
+    "explicacao_erro": "Some 48 + 72 = 120 e subtraia de 180.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q118",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um estudante calculou o ângulo externo e de um triângulo com internos não adjacentes 45° e 55°. Em qual linha está o erro?",
+    "linhas": [
+      "Os ângulos internos não adjacentes são 45° e 55°.",
+      "O terceiro ângulo interno vale 180° − 100° = 80°.",
+      "O ângulo externo e vale 180° − 80° = 100°.",
+      "Então o ângulo externo e mede 80°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4 ele copiou o ângulo interno (80°) em vez do externo (100°).",
+    "explicacao_erro": "O ângulo externo é igual a 45° + 55° = 100°.",
+    "imagem": {
+      "descricao": "Passos para o cálculo do ângulo externo.",
+      "arquivo": "9G1.5_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q119",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em todo triângulo, cada ângulo externo é igual à soma dos dois ângulos internos não ___ a ele.",
+    "alternativas": [
+      "adjacentes",
+      "externos",
+      "congruentes",
+      "retos"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Ângulos internos, não externos.",
+      "C": "Não precisam ser congruentes.",
+      "D": "Podem ser agudos, retos ou obtusos."
+    },
+    "explicacao_acerto": "Correto! Esse é o teorema do ângulo externo.",
+    "explicacao_erro": "Relembre: externo = soma dos dois internos não adjacentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q120",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem um ângulo externo de 125° e um dos internos não adjacentes mede 50° (tabela).",
+    "passos": [
+      "Quanto mede o outro interno não adjacente em graus?",
+      "Quanto mede o interno adjacente ao ângulo de 125° em graus?"
+    ],
+    "correta": [
+      "75",
+      "55"
+    ],
+    "conta": "180 - 125",
+    "explicacao_acerto": "Correto! 125° − 50° = 75°; adjacente = 180° − 125° = 55°.",
+    "explicacao_erro": "Use 125° = 50° + y (y = 75°) e 180° − 125° = 55°.",
+    "imagem": {
+      "descricao": "Tabela com ângulo externo 125° e um interno não adjacente de 50°.",
+      "arquivo": "9G1.5_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q121",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada intervalo ao par de lados dados para o terceiro lado c existir.",
+    "correta": [
+      [
+        "Lados 4 cm e 9 cm",
+        "5 < c < 13"
+      ],
+      [
+        "Lados 6 cm e 8 cm",
+        "2 < c < 14"
+      ],
+      [
+        "Lados 5 cm e 5 cm",
+        "0 < c < 10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Pela desigualdade triangular, |a − b| < c < a + b.",
+    "explicacao_erro": "O terceiro lado fica entre a diferença e a soma dos dois lados dados.",
+    "imagem": {
+      "descricao": "Cartões com pares de lados de triângulos.",
+      "arquivo": "9G1.5_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q122",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as somas angulares da menor para a maior.",
+    "correta": [
+      "Ângulo reto",
+      "Soma interna do triângulo",
+      "Soma interna do quadrilátero",
+      "Soma interna do pentágono"
+    ],
+    "explicacao_acerto": "Correto! 90°, 180°, 360° e 540°.",
+    "explicacao_erro": "Compare 90° < 180° < 360° < 540°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q123",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou qual lado é maior no triângulo PQR com P = 30°, Q = 110° e R = 40°. Em qual linha está o erro?",
+    "linhas": [
+      "O maior ângulo interno é Q = 110°.",
+      "O menor ângulo interno é P = 30°.",
+      "Portanto, o maior lado é o lado PQ.",
+      "O menor lado é QR, oposto ao ângulo P."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, o lado oposto ao ângulo Q é PR, não PQ.",
+    "explicacao_erro": "O lado oposto a um vértice é formado pelos outros dois vértices.",
+    "imagem": {
+      "descricao": "Passos analisando o maior lado do triângulo PQR.",
+      "arquivo": "9G1.5_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q124",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem lados 4 cm, 5 cm e 6 cm. Ele existe?",
+    "alternativas": [
+      "Não, porque 6 é maior que 5.",
+      "Sim, pois 4 + 5 > 6.",
+      "Não, pois falta um ângulo reto.",
+      "Só se for equilátero."
+    ],
+    "correta": "B",
+    "conta": "4 + 5",
+    "explicacao_alternativas": {
+      "A": "Sempre há um maior lado em escalenos.",
+      "C": "Triângulos podem ter qualquer ângulo.",
+      "D": "Escalenos também existem."
+    },
+    "explicacao_acerto": "Correto! 4 + 5 = 9 > 6, logo o triângulo existe.",
+    "explicacao_erro": "Verifique se a soma dos dois menores supera o maior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q125",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em um triângulo isósceles com ângulo da base igual a 55° (tabela), o ângulo do vértice mede ___ graus.",
+    "alternativas": [
+      "55",
+      "110",
+      "70",
+      "65"
+    ],
+    "correta": "C",
+    "conta": "180 - 2 * 55",
+    "explicacao_alternativas": {
+      "A": "Seria equilátero se fosse 60°.",
+      "B": "110° é a soma dos dois ângulos da base.",
+      "D": "110 + 65 = 175°."
+    },
+    "explicacao_acerto": "Correto! Os dois ângulos da base somam 110°; o vértice mede 180° − 110° = 70°.",
+    "explicacao_erro": "Calcule 180° − (55° + 55°).",
+    "imagem": {
+      "descricao": "Tabela com triângulo isósceles de base 55°.",
+      "arquivo": "9G1.5_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q126",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Pode existir um triângulo com dois ângulos retos (90° e 90°)?",
+    "alternativas": [
+      "Não, pois só os dois já somam 180°.",
+      "Sim, se o terceiro for 1°.",
+      "Sim, se for isósceles.",
+      "Sim, se tiver lados grandes."
+    ],
+    "correta": "A",
+    "conta": "90 + 90",
+    "explicacao_alternativas": {
+      "B": "90 + 90 + 1 = 181° > 180°.",
+      "C": "Mesmo isósceles, não fecha.",
+      "D": "Tamanho não muda a soma angular."
+    },
+    "explicacao_acerto": "Correto! O terceiro ângulo seria 0°, o que impossibilita um triângulo.",
+    "explicacao_erro": "A soma de todos os três ângulos precisa dar exatamente 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q127",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Qual conjunto de medidas da tabela NÃO forma um triângulo?",
+    "alternativas": [
+      "3, 4 e 5",
+      "5, 5 e 8",
+      "2, 3 e 6",
+      "6, 8 e 10"
+    ],
+    "correta": "C",
+    "conta": "2 + 3",
+    "explicacao_alternativas": {
+      "A": "3+4=7>5.",
+      "B": "5+5=10>8.",
+      "D": "6+8=14>10."
+    },
+    "explicacao_acerto": "Correto! 2 + 3 = 5 < 6, então não fecha o triângulo.",
+    "explicacao_erro": "Procure o caso em que a soma dos dois menores não passa o maior.",
+    "imagem": {
+      "descricao": "Tabela comparando quatro ternos de segmentos.",
+      "arquivo": "9G1.5_q127.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q128",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tentou formar um triângulo com 4 cm, 4 cm e 8 cm. Em qual linha está o erro?",
+    "linhas": [
+      "Os lados escolhidos são 4 cm, 4 cm e 8 cm.",
+      "O maior lado mede 8 cm.",
+      "A soma dos outros dois é 4 + 4 = 8 cm.",
+      "Como 8 = 8, os lados formam um triângulo isósceles."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, a soma deve ser estritamente MAIOR que 8; se for igual, vira uma linha reta.",
+    "explicacao_erro": "Desigualdade triangular exige a + b > c (não vale igualdade).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q129",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem um ângulo reto (90°) e um ângulo agudo de 35°.",
+    "passos": [
+      "Quanto somam esses dois ângulos em graus?",
+      "Quanto mede o terceiro ângulo em graus?"
+    ],
+    "correta": [
+      "125",
+      "55"
+    ],
+    "conta": "180 - 90 - 35",
+    "explicacao_acerto": "Correto! 90° + 35° = 125°; terceiro ângulo = 180° − 125° = 55°.",
+    "explicacao_erro": "No triângulo retângulo, os dois agudos somam 90°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q130",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada triângulo com ângulos dados ao seu maior lado.",
+    "correta": [
+      [
+        "ABC com A = 100°",
+        "Lado BC"
+      ],
+      [
+        "ABC com B = 95°",
+        "Lado AC"
+      ],
+      [
+        "ABC com C = 110°",
+        "Lado AB"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada ângulo obtuso é necessariamente o maior ângulo e opõe-se ao maior lado.",
+    "explicacao_erro": "O maior lado fica oposto ao ângulo obtuso.",
+    "imagem": {
+      "descricao": "Cartões com triângulos obtusângulos.",
+      "arquivo": "9G1.5_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q131",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada propriedade ao seu significado correto.",
+    "correta": [
+      [
+        "Soma dos internos",
+        "180°"
+      ],
+      [
+        "Soma dos externos",
+        "360°"
+      ],
+      [
+        "Condição de existência",
+        "a + b > c"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Essas três propriedades resumem a base do estudo dos triângulos.",
+    "explicacao_erro": "Associe cada propriedade à sua fórmula.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q132",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno resolveu o ângulo externo e = 2x + 10° sendo iguais a x + 30° e 40° (não adjacentes). Em qual linha está o erro?",
+    "linhas": [
+      "Montando a equação: 2x + 10 = (x + 30) + 40.",
+      "Simplificando o lado direito: 2x + 10 = x + 70.",
+      "Isolando x: 2x − x = 70 + 10.",
+      "Concluiu que x = 80°."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, o +10 passa para o outro lado subtraindo: 70 − 10 = 60°.",
+    "explicacao_erro": "Ao transpor +10 para o segundo membro, troca-se o sinal para −10.",
+    "imagem": {
+      "descricao": "Fluxo de resolução da equação do ângulo externo.",
+      "arquivo": "9G1.5_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q133",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada par de ângulos internos não adjacentes ao ângulo externo correspondente.",
+    "correta": [
+      [
+        "30° e 50°",
+        "80°"
+      ],
+      [
+        "60° e 45°",
+        "105°"
+      ],
+      [
+        "70° e 60°",
+        "130°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O ângulo externo é a soma dos dois internos não adjacentes.",
+    "explicacao_erro": "Some os dois ângulos de cada linha.",
+    "imagem": {
+      "descricao": "Cartões com pares de ângulos internos.",
+      "arquivo": "9G1.5_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q134",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada ângulo interno ao seu ângulo externo adjacente.",
+    "correta": [
+      [
+        "Interno 40°",
+        "140°"
+      ],
+      [
+        "Interno 90°",
+        "90°"
+      ],
+      [
+        "Interno 125°",
+        "55°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada par soma 180° (são suplementares).",
+    "explicacao_erro": "Subtraia o ângulo interno de 180°.",
+    "imagem": {
+      "descricao": "Cartões com ângulos internos de 40°, 90° e 125°.",
+      "arquivo": "9G1.5_q134.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q135",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo, um ângulo interno e o ângulo externo adjacente a ele são sempre ___.",
+    "alternativas": [
+      "iguais",
+      "complementares",
+      "obtusos",
+      "suplementares"
+    ],
+    "correta": "D",
+    "conta": "180",
+    "explicacao_alternativas": {
+      "A": "Só são iguais quando ambos são 90°.",
+      "B": "Complementares somam 90°.",
+      "C": "Se um é obtuso, o outro é agudo."
+    },
+    "explicacao_acerto": "Correto! Juntos formam um ângulo raso (180°), logo são suplementares.",
+    "explicacao_erro": "Ângulos que somam 180° chamam-se suplementares.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q136",
+    "habilidade": "9G1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os ângulos externos de um triângulo equilátero e outros dois triângulos: externo de interno 130°, externo de interno 90° e externo de interno 60° (do menor para o maior).",
+    "correta": [
+      "Externo de interno 130°",
+      "Externo de interno 90°",
+      "Externo de interno 60°"
+    ],
+    "explicacao_acerto": "Correto! Quanto maior o ângulo interno, menor o externo (50° < 90° < 120°).",
+    "explicacao_erro": "Calcule 180° − interno para cada caso.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q137",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo pode ter três ângulos internos iguais a 50°?",
+    "alternativas": [
+      "Sim, qualquer ângulo agudo serve.",
+      "Sim, se os lados forem iguais.",
+      "Não, pois 50° + 50° + 50° = 150°.",
+      "Sim, se for escaleno."
+    ],
+    "correta": "C",
+    "conta": "3 * 50",
+    "explicacao_alternativas": {
+      "A": "A soma deve dar 180°.",
+      "B": "Lados iguais obrigam 60°, não 50°.",
+      "D": "Escalenos também somam 180°."
+    },
+    "explicacao_acerto": "Correto! 150° ≠ 180°; num triângulo equilátero os três ângulos medem 60°.",
+    "explicacao_erro": "Verifique a soma: 50 + 50 + 50 = 150°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q138",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Dois lados de uma cerca triangular medem 8 m e 15 m. Qual medida é IMPOSSÍVEL para o terceiro lado?",
+    "alternativas": [
+      "10 m",
+      "24 m",
+      "15 m",
+      "20 m"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "8 + 10 = 18 > 15.",
+      "C": "8 + 15 = 23 > 15.",
+      "D": "8 + 15 = 23 > 20."
+    },
+    "explicacao_acerto": "Correto! 8 + 15 = 23 < 24, então 24 m é impossível.",
+    "explicacao_erro": "O terceiro lado deve ser menor que 8 + 15 = 23 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q139",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que um triângulo com lados 5, 5 e 12 existe. Em qual linha está o erro?",
+    "linhas": [
+      "Os dois lados menores medem 5 e 5.",
+      "O maior lado mede 12.",
+      "Como 5 + 5 = 10 e 10 < 12, o triângulo é isósceles.",
+      "Então basta ter dois lados iguais para existir."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 10 < 12 viola a condição de existência; mesmo com dois lados iguais, não fecha.",
+    "explicacao_erro": "A soma dos dois menores precisa ser maior que 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q140",
+    "habilidade": "9G1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja o cálculo da soma dos ângulos externos de um triângulo. Em qual linha está o erro?",
+    "linhas": [
+      "Cada par (interno + externo) soma 180°.",
+      "Nos 3 vértices, temos 3 · 180° = 540°.",
+      "Os ângulos internos somam 180°.",
+      "Logo, os externos somam 540° − 180° = 260°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Na linha 4, 540° − 180° = 360° (e não 260°).",
+    "explicacao_erro": "Confira a subtração 540 − 180.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q141",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Os ângulos internos de um triângulo são proporcionais a 2, 3 e 4 (ou seja, 2x, 3x e 4x).",
+    "passos": [
+      "Qual é o valor de x em graus?",
+      "Qual é a medida do menor ângulo em graus?"
+    ],
+    "correta": [
+      "20",
+      "40"
+    ],
+    "conta": "180 / 9 * 2",
+    "explicacao_acerto": "Correto! 2x + 3x + 4x = 9x = 180° → x = 20°; menor ângulo = 2 · 20° = 40°.",
+    "explicacao_erro": "Divida 180° por (2 + 3 + 4) = 9 e multiplique por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q142",
+    "habilidade": "9G1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo isósceles de ângulos 70°, 70° e 40°, qual é o menor lado?",
+    "alternativas": [
+      "Qualquer um dos dois lados iguais",
+      "O lado oposto ao ângulo de 40°",
+      "Todos os lados são iguais",
+      "Não é possível saber"
+    ],
+    "correta": "B",
+    "conta": "40",
+    "explicacao_alternativas": {
+      "A": "Os lados iguais opõem-se a 70° (maiores).",
+      "C": "Seria equilátero.",
+      "D": "A ordem dos lados segue a dos ângulos."
+    },
+    "explicacao_acerto": "Correto! O menor ângulo é 40°, logo o lado oposto a ele é o menor.",
+    "explicacao_erro": "Relacione o menor ângulo ao menor lado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q143",
+    "habilidade": "9G1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada valor de x ao ângulo interno restante de um triângulo com ângulos 2x, 3x e 5x.",
+    "correta": [
+      [
+        "2x (menor)",
+        "36°"
+      ],
+      [
+        "3x (médio)",
+        "54°"
+      ],
+      [
+        "5x (maior)",
+        "90°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 10x = 180° → x = 18°; logo 2x = 36°, 3x = 54° e 5x = 90°.",
+    "explicacao_erro": "Calcule x = 180° ÷ 10 = 18° e substitua em 2x, 3x e 5x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q144",
+    "habilidade": "9G1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um triângulo tem lados inteiros medindo 5 cm, 9 cm e c cm.",
+    "passos": [
+      "Qual é o menor valor inteiro possível para c?",
+      "Qual é o maior valor inteiro possível para c?"
+    ],
+    "correta": [
+      "5",
+      "13"
+    ],
+    "conta": "9 + 5 - 1",
+    "explicacao_acerto": "Correto! 9 − 5 < c < 9 + 5 → 4 < c < 14; inteiros de 5 a 13.",
+    "explicacao_erro": "Calcule 9 − 5 + 1 = 5 e 9 + 5 − 1 = 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q145",
+    "habilidade": "9G1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A soma dos ângulos externos de um triângulo qualquer vale ___ graus.",
+    "alternativas": [
+      "180",
+      "270",
+      "540",
+      "360"
+    ],
+    "correta": "D",
+    "conta": "360",
+    "explicacao_alternativas": {
+      "A": "180° é a soma dos ângulos internos.",
+      "B": "270° não corresponde à propriedade.",
+      "C": "540° é a soma dos internos e externos juntos."
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos externos de todo polígono convexo é 360°.",
+    "explicacao_erro": "Os três externos sempre somam 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]
