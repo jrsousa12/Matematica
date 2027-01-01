@@ -41,24 +41,24 @@ export function provaDoCodigo(conteudo, codigo) {
   return { ...prova, questoes: prova.itens.map((it, i) => ({ n: i + 1, ...it, questao: porId.get(it.questao_id) })) };
 }
 
-const normalizar = (codigo) => {
-  const lido = lerCodigoSimulado(codigo);
-  return lido.valido ? lido.codigo : String(codigo ?? '');
-};
-
 // Resultados por simulado: junta as sessões "simulado_codigo" dos alunos pelo código.
 // salvos: registros da tabela "simulados". Código que o painel não gerou vira "Simulado sem nome".
-export function resultadosSimulados(itens, salvos) {
+export function resultadosSimulados(itens, salvos, { tipo = 'simulado_codigo', ler = lerCodigoSimulado, semNome = 'Simulado sem nome', primeira = false } = {}) {
+  const normalizar = (codigo) => {
+    const lido = ler(codigo);
+    return lido.valido ? lido.codigo : String(codigo ?? '');
+  };
   const porCodigo = new Map(salvos.map((s) => [s.codigo, { ...s, conhecido: true, alunos: [] }]));
   for (const item of itens) {
     const ultimas = new Map();
     for (const s of item.sessoes) {
-      if (s.tipo !== 'simulado_codigo' || !s.codigo) continue;
+      if (s.tipo !== tipo || !s.codigo) continue;
       const c = normalizar(s.codigo);
-      if (!ultimas.has(c) || String(s.data) > String(ultimas.get(c).data)) ultimas.set(c, s);
+      const antes = ultimas.get(c);
+      if (!antes || (primeira ? String(s.data) < String(antes.data) : String(s.data) > String(antes.data))) ultimas.set(c, s);
     }
     for (const [c, s] of ultimas) {
-      if (!porCodigo.has(c)) porCodigo.set(c, { codigo: c, nome: 'Simulado sem nome', criado_em: null, conhecido: false, alunos: [] });
+      if (!porCodigo.has(c)) porCodigo.set(c, { codigo: c, nome: semNome, criado_em: null, conhecido: false, alunos: [] });
       const porHabilidade = {};
       for (const r of item.respostas.filter((x) => x.sessao_id === s.id)) {
         const h = (porHabilidade[r.habilidade] ??= { acertos: 0, total: 0 });

@@ -56,14 +56,17 @@ export function portasDoTeste(texto) {
   const portas = new Set((texto.match(/\b8[01]\d\d\b/g) ?? []).filter((p) => p !== '8080' && p !== '8000'));
   if (/auxiliar-(painel-)?nuvem|emulador/.test(texto) && ![...portas].some((p) => p.startsWith('818'))) portas.add('8185'); // porta de sempre do emulador
   if (texto.includes("'snapshots-2.0'")) portas.add('alunos fictícios'); // os que criam a mesma pasta de alunos de mentira também não rodam juntos
+  if (texto.includes('RODA SOZINHO')) portas.add(SOZINHO); // mede tempo de tela: com outros disputando o computador, o número não vale
   return portas;
 }
+const SOZINHO = 'sozinho';
 
 // Roda os itens em até "pistas" ao mesmo tempo, sem juntar dois que usem a mesma porta. fazer() devolve false para não começar mais nenhum.
 export async function emPistas(itens, pistas, fazer) {
   const fila = [...itens], usando = new Set(), rodando = new Set();
   while (fila.length || rodando.size) {
-    const i = rodando.size < pistas ? fila.findIndex((t) => ![...t.portas].some((p) => usando.has(p))) : -1;
+    const i = rodando.size < pistas && !usando.has(SOZINHO)
+      ? fila.findIndex((t) => ![...t.portas].some((p) => usando.has(p) || (p === SOZINHO && rodando.size))) : -1;
     if (i < 0) { await Promise.race(rodando); continue; }
     const [item] = fila.splice(i, 1);
     item.portas.forEach((p) => usando.add(p));
@@ -121,7 +124,7 @@ export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararN
 
 // Portas em que os testes do painel sobem o servidor (e2e-painel, e2e-planejar, e2e-instalavel); as outras são do app.
 // App e painel têm arquivos com o mesmo nome (ui/comum.js...): a porta decide de quem é.
-const PORTAS_PAINEL = ['8081', '8082', '8083', '8084', '8085', '8086', '8087', '8089', '8092', '8122', '8124', '8127', '8129']; // 8086: e2e-painel-cantos; 8087: e2e-painel-avisos; 8089: e2e-painel-hoje; 8129: e2e-painel-contas; 8122, 8124 e 8127: painel com nuvem; 8092: cópia no e2e-versao
+const PORTAS_PAINEL = ['8081', '8082', '8083', '8084', '8085', '8086', '8087', '8089', '8090', '8092', '8122', '8124', '8127', '8129']; // 8086: e2e-painel-cantos; 8087: e2e-painel-avisos; 8089: e2e-painel-hoje; 8090: e2e-painel-revisao; 8129: e2e-painel-contas; 8122, 8124 e 8127: painel com nuvem; 8092: cópia no e2e-versao
 
 function arquivoDaUrl(url) {
   const u = new URL(url);

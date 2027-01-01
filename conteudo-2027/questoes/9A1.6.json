@@ -1731,5 +1731,156 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A1.6_q090",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O trapézio da figura tem bases x e (x + 6) e altura x. Sabendo que sua área é 40 cm², qual equação do 2º grau na forma reduzida modela o problema?",
+    "alternativas": [
+      "x² + 6x − 40 = 0",
+      "x² + 3x − 80 = 0",
+      "2x² + 6x − 40 = 0",
+      "x² + 3x − 40 = 0"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir o termo 6x por 2.",
+      "B": "Multiplicou 40 por 2, mas também dividiu (2x + 6) por 2 antes.",
+      "C": "Esqueceu de dividir a soma das bases por 2 na fórmula do trapézio."
+    },
+    "imagem": {
+      "descricao": "Trapézio com base menor x, base maior x + 6 e altura tracejada x.",
+      "arquivo": "9A1.6_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A área é [(x + x + 6) × x] ÷ 2 = 40, que simplifica para (x + 3)x = 40, ou seja, x² + 3x − 40 = 0.",
+    "explicacao_erro": "Use a área do trapézio: [(B + b) × h] ÷ 2 = 40. Assim, (2x + 6)x ÷ 2 = 40 → x² + 3x − 40 = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q091",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O losango da figura tem diagonais medindo x e (x + 4). Se sua área é igual a 48 cm², qual equação reduzida representa essa situação?",
+    "alternativas": [
+      "x² + 4x − 48 = 0",
+      "x² + 4x − 96 = 0",
+      "x² + 2x − 96 = 0",
+      "x² − 4x − 96 = 0"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de multiplicar 48 por 2 ao eliminar o denominador da fórmula.",
+      "C": "Dividiu apenas o 4 por 2, deixando x² inteiro.",
+      "D": "Trocou o sinal do termo 4x para negativo."
+    },
+    "imagem": {
+      "descricao": "Losango com duas diagonais perpendiculares tracejadas marcadas como x e x + 4.",
+      "arquivo": "9A1.6_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Pela fórmula do losango, x(x + 4) ÷ 2 = 48. Multiplicando por 2: x² + 4x = 96, logo x² + 4x − 96 = 0.",
+    "explicacao_erro": "A área do losango é (D × d) ÷ 2 = 48. Logo, x(x + 4) = 96, que resulta em x² + 4x − 96 = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q092",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "De uma chapa quadrada de lado x, recortou-se um quadrado de 3 cm × 3 cm no canto, como mostra a figura. Se a área restante é de 55 cm², qual equação modela o problema?",
+    "alternativas": [
+      "x² + 9 = 55",
+      "x² − 3 = 55",
+      "x² − 9 = 55",
+      "4x − 9 = 55"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Somou a área recortada em vez de subtrair.",
+      "B": "Subtraiu o lado 3 em vez da área 3 × 3 = 9.",
+      "D": "Usou o perímetro (4x) no lugar da área (x²)."
+    },
+    "imagem": {
+      "descricao": "Chapa quadrada de lado x com um recorte quadrado de 3 × 3 no canto superior direito.",
+      "arquivo": "9A1.6_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A área inicial é x² e a área retirada é 3² = 9, portanto x² − 9 = 55.",
+    "explicacao_erro": "Subtraia a área do recorte (9) da área do quadrado maior (x²): x² − 9 = 55.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q093",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escrevendo a equação 2x(x − 3) = 10 na forma geral ax² + bx + c = 0 (com a = 2), qual é o valor do coeficiente b? Escreva apenas o número.",
+    "resposta": "-6",
+    "forma": "decimal",
+    "conta": "2 × -3",
+    "erros_previstos": [
+      {
+        "resposta": "-3",
+        "motivo": "Esqueceu de multiplicar −3 por 2 na distributiva."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Esqueceu o sinal negativo do termo −6x."
+      }
+    ],
+    "explicacao_acerto": "Correto! Aplicando a distributiva: 2x² − 6x = 10, ou 2x² − 6x − 10 = 0. Logo, b = −6.",
+    "explicacao_erro": "Multiplique 2x por (x − 3): 2x² − 6x − 10 = 0. O coeficiente de x é b = −6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q094",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O dobro do quadrado da idade de Carla, somado a 5 anos, é igual a 55 anos. Chamando a idade de Carla de x, qual equação representa essa frase?",
+    "alternativas": [
+      "2x² + 5 = 55",
+      "(2x)² + 5 = 55",
+      "x² + 10 = 55",
+      "2x + 5 = 55"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "(2x)² representa o quadrado do dobro, não o dobro do quadrado.",
+      "C": "Somou 2 × 5 em vez de dobrar x².",
+      "D": "Esqueceu de elevar x ao quadrado."
+    },
+    "explicacao_acerto": "Correto! O quadrado de x é x², o dobro é 2x², e somando 5 obtemos 2x² + 5 = 55.",
+    "explicacao_erro": "Traduza parte por parte: dobro (2×) do quadrado (x²) mais 5 igual a 55 → 2x² + 5 = 55.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

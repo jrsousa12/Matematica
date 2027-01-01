@@ -1531,5 +1531,183 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.10_q089",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as retas r e s são paralelas e cortadas pela transversal t. Os ângulos de 125° e x são correspondentes. Qual é a medida de x?",
+    "alternativas": [
+      "55°",
+      "65°",
+      "115°",
+      "125°"
+    ],
+    "correta": "D",
+    "conta": "125",
+    "explicacao_alternativas": {
+      "A": "55° é o suplemento de 125°.",
+      "B": "65° não corresponde à relação de congruência.",
+      "C": "Errou o valor da igualdade entre ângulos correspondentes."
+    },
+    "imagem": {
+      "descricao": "Retas paralelas r e s cortadas por transversal t com ângulos correspondentes 125° e x.",
+      "arquivo": "9G1.10_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Ângulos correspondentes em retas paralelas têm a mesma medida: x = 125°.",
+    "explicacao_erro": "Ângulos correspondentes são congruentes (iguais): x = 125°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q090",
+    "habilidade": "9G1.10",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Duas retas paralelas são cortadas por uma transversal. Um par de ângulos colaterais internos tem um ângulo medindo 68°. Qual é a medida do outro (em graus)? Escreva apenas o número.",
+    "resposta": "112",
+    "forma": "decimal",
+    "conta": "180 - 68",
+    "erros_previstos": [
+      {
+        "resposta": "68",
+        "motivo": "Achou que colaterais internos fossem iguais (são suplementares)."
+      },
+      {
+        "resposta": "22",
+        "motivo": "Subtraiu 68° de 90° em vez de 180°."
+      }
+    ],
+    "explicacao_acerto": "Correto! Ângulos colaterais internos são suplementares: 180° − 68° = 112°.",
+    "explicacao_erro": "Colaterais internos somam 180°: 180° − 68° = 112°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q091",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s e os ângulos marcados (72° e y) são alternos internos. Qual é a medida do ângulo y?",
+    "alternativas": [
+      "72°",
+      "108°",
+      "18°",
+      "144°"
+    ],
+    "correta": "A",
+    "conta": "72",
+    "explicacao_alternativas": {
+      "B": "108° é o suplemento de 72° (colateral).",
+      "C": "18° é o complemento de 72°.",
+      "D": "144° é o dobro de 72°."
+    },
+    "imagem": {
+      "descricao": "Retas paralelas r e s cortadas por transversal t com ângulos alternos internos 72° e y.",
+      "arquivo": "9G1.10_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Ângulos alternos internos formados por paralelas são congruentes: y = 72°.",
+    "explicacao_erro": "Ângulos alternos internos têm a mesma medida: y = 72°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q092",
+    "habilidade": "9G1.10",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Dois ângulos alternos externos formados por retas paralelas cortadas por uma transversal medem 135° e x. Qual é o valor de x (em graus)? Escreva apenas o número.",
+    "resposta": "135",
+    "forma": "decimal",
+    "conta": "135",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "Calculou o suplemento 180° − 135° em vez de igualar."
+      }
+    ],
+    "explicacao_acerto": "Correto! Ângulos alternos externos são congruentes: x = 135°.",
+    "explicacao_erro": "Ângulos alternos externos têm a mesma medida: x = 135°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q093",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s e os ângulos colaterais internos medem 2x e (x + 30°). Qual é o valor de x?",
+    "alternativas": [
+      "30°",
+      "50°",
+      "70°",
+      "60°"
+    ],
+    "correta": "B",
+    "conta": "(180 - 30) ÷ 3",
+    "explicacao_alternativas": {
+      "A": "30° resultaria de igualar 2x = x + 30° (isso vale para alternos, não colaterais).",
+      "C": "70° daria soma maior que 180°.",
+      "D": "Dividiu 180° por 3 sem descontar 30°."
+    },
+    "imagem": {
+      "descricao": "Retas paralelas r e s cortadas por transversal t com ângulos colaterais internos 2x e x + 30°.",
+      "arquivo": "9G1.10_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Colaterais internos somam 180°: 2x + x + 30° = 180° → 3x = 150° → x = 50°.",
+    "explicacao_erro": "Some os dois ângulos e iguale a 180°: 3x + 30° = 180° → 3x = 150° → x = 50°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q094",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quando duas retas paralelas são cortadas por uma transversal, os ângulos colaterais externos são sempre:",
+    "alternativas": [
+      "Iguais",
+      "Complementares (somam 90°)",
+      "Suplementares (somam 180°)",
+      "Opostos pelo vértice"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Apenas quando a transversal é perpendicular (90°).",
+      "B": "A soma não é 90°, e sim 180°.",
+      "D": "Eles ficam em vértices diferentes."
+    },
+    "explicacao_acerto": "Correto! Ângulos colaterais externos somam sempre 180° (são suplementares).",
+    "explicacao_erro": "Colaterais (internos ou externos) em retas paralelas somam 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

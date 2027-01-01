@@ -18,7 +18,7 @@ import { contarMissao } from '../db/missoes-repo.js';
 import { anotarFeito } from '../db/conquistas-repo.js';
 
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
-  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao', desafio_bimestre: 'desafio_bimestre', ferias: 'ferias' };
+  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao', desafio_bimestre: 'desafio_bimestre', ferias: 'ferias', revisao: 'revisao' };
 
 // Sem correção na hora (como numa prova): a diagnóstica, os simulados, o chefão, o desafio do bimestre e o relâmpago.
 export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao', 'desafio_bimestre'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
@@ -132,7 +132,7 @@ export async function responder(sessao, bruto) {
   if (sessao.tipo === 'desafio' && av.correta) xp += gami.XP.desafio;
   let moedas = diag ? 0 : gami.moedasPorResposta(av.correta);
   if (dominou) { xp += gami.XP.habilidade; moedas += gami.MOEDAS.habilidade; }
-  if (sessao.refazer || sessao.relampago) { xp = 0; moedas = 0; }
+  if (sessao.refazer || sessao.relampago || sessao.repetida) { xp = 0; moedas = 0; }
   progresso = gami.atualizarSequencia(gami.aplicarGanhos(progresso, xp, moedas), av.correta);
 
   const resposta = {

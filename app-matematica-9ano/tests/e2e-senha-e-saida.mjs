@@ -53,6 +53,12 @@ const ana = await registro('app_matematica_9ano', 'perfil');
 const bia = await registro('app_matematica_9ano_a2', 'perfil');
 await page.click('#trocar-aluno'); await titulo('Quem vai estudar?');
 
+// Ao abrir, o app baixa as imagens em segundo plano. Cortar a internet no meio disso aparece como erro no console,
+// sem ser defeito (o download continua na próxima abertura). Só essas falhas são perdoadas, pelo endereço.
+let imagensCortadas = 0;
+let outrasCortadas = 0;
+page.on('requestfailed', (r) => { if (/\/imagens\/2027\/.+\.svg/.test(r.url())) imagensCortadas += 1; else outrasCortadas += 1; });
+
 // Esqueci a senha, em modo avião.
 await page.evaluate(() => navigator.serviceWorker.ready);
 await P.ctx.setOffline(true);
@@ -140,7 +146,8 @@ ok(/Davi Novo/.test(await texto('#conteudo h1')) && await page.locator('#trocar-
 await adicionar('Eva Outra', '6666');
 ok((await lista()).join() === '1,2', 'e dá para adicionar de novo, no primeiro lugar vago');
 
-const erros = P.erros.filter((e) => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e));
+const soImagem = imagensCortadas > 0 && outrasCortadas === 0;
+const erros = P.erros.filter((e) => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e) && !(soImagem && /ERR_FAILED/.test(e)));
 ok(erros.length === 0, 'sem erros no console: ' + erros.join(' | '));
 await P.ctx.close(); await browser.close();
 console.log(estado.falhas ? `${estado.falhas} FALHA(S)` : 'Tudo certo.');

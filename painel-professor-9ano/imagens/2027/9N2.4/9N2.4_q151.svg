@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico de barras com valores A = 12, B = 18, C = 20 e D = 25.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="65" y1="45" x2="65" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="65" y1="240" x2="365" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="98.8" y="168.0" width="45.0" height="72.0" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="121.2" y="160.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">12</text>
+  <text x="121.2" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">A</text>
+  <rect x="171.3" y="132.0" width="45.0" height="108.0" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/>
+  <text x="193.8" y="124.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">18</text>
+  <text x="193.8" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">B</text>
+  <rect x="243.8" y="120.0" width="45.0" height="120.0" fill="#1e7a46" stroke="#1a1f36" stroke-width="2"/>
+  <text x="266.2" y="112.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">20</text>
+  <text x="266.2" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">C</text>
+  <rect x="316.3" y="90.0" width="45.0" height="150.0" fill="#6b3fc4" stroke="#1a1f36" stroke-width="2"/>
+  <text x="338.8" y="82.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">25</text>
+  <text x="338.8" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">D</text>
+</svg>

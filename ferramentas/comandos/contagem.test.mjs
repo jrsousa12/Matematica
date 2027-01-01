@@ -22,7 +22,7 @@ test('--json devolve uma linha por habilidade e --faltam lista só as abaixo da 
   assert.ok(j.every((l) => l.n === l.f + l.m + l.d));
   const alvo = j.find((l) => l.n === 50);
   const baixa = cx.rodar(['ferramentas/contar-questoes.mjs', '--faltam', '--meta=51']).saida;
-  assert.ok(!/faltam 0/.test(baixa));
+  assert.ok(!/^ .*\(faltam 0\)/m.test(baixa));   // o total do bimestre pode dizer "faltam 0"; a linha de habilidade, não
   assert.match(baixa, new RegExp(`${alvo.codigo.replace('.', '\\.')}\\s+${alvo.n} \\(faltam ${51 - alvo.n}\\)`));
 });
 

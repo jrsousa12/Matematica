@@ -1603,5 +1603,219 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.8_q089",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na circunferência de centro O da figura, o segmento AB liga dois pontos da circunferência sem passar pelo centro. Como ele é chamado?",
+    "alternativas": [
+      "Raio",
+      "Diâmetro",
+      "Arco",
+      "Corda"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O raio liga o centro a um ponto da circunferência.",
+      "B": "O diâmetro é a corda que passa obrigatoriamente pelo centro O.",
+      "C": "O arco é uma parte curva da circunferência, não um segmento reto."
+    },
+    "imagem": {
+      "descricao": "Circunferência de centro O com um segmento reto AB unindo dois pontos sem passar por O.",
+      "arquivo": "9G1.8_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Todo segmento que une dois pontos da circunferência é chamado de corda.",
+    "explicacao_erro": "Como AB liga dois pontos da circunferência sem passar por O, é uma corda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q090",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O diâmetro da circunferência da figura mede 14 cm. Quanto mede o raio?",
+    "alternativas": [
+      "28 cm",
+      "7 cm",
+      "14 cm",
+      "3,5 cm"
+    ],
+    "correta": "B",
+    "conta": "14 ÷ 2",
+    "explicacao_alternativas": {
+      "A": "Dobrou o diâmetro em vez de dividir por 2.",
+      "C": "14 cm é a medida do diâmetro inteiro.",
+      "D": "Dividiu o diâmetro por 4."
+    },
+    "imagem": {
+      "descricao": "Circunferência de centro O com diâmetro marcado como d = 14 cm.",
+      "arquivo": "9G1.8_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O raio é a metade do diâmetro: 14 ÷ 2 = 7 cm.",
+    "explicacao_erro": "Divida o diâmetro por 2 para obter o raio: 14 ÷ 2 = 7 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q091",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma mesa circular tem raio de 65 cm. Qual é a medida do seu diâmetro (em cm)? Escreva apenas o número.",
+    "resposta": "130",
+    "forma": "decimal",
+    "conta": "2 × 65",
+    "erros_previstos": [
+      {
+        "resposta": "32,5",
+        "motivo": "Dividiu o raio por 2 em vez de multiplicar por 2."
+      },
+      {
+        "resposta": "65",
+        "motivo": "Informou o próprio raio."
+      }
+    ],
+    "explicacao_acerto": "Correto! O diâmetro é o dobro do raio: 2 × 65 = 130 cm.",
+    "explicacao_erro": "Multiplique o raio por 2: 2 × 65 = 130 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q092",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo central mede 110° e determina o mesmo arco que o ângulo inscrito x. Qual é a medida de x?",
+    "alternativas": [
+      "55°",
+      "110°",
+      "220°",
+      "70°"
+    ],
+    "correta": "A",
+    "conta": "110 ÷ 2",
+    "explicacao_alternativas": {
+      "B": "O ângulo inscrito não é igual ao ângulo central.",
+      "C": "Dobrou o ângulo central em vez de dividir por 2.",
+      "D": "Calculou o suplemento 180° − 110°."
+    },
+    "imagem": {
+      "descricao": "Circunferência com ângulo central de 110° e ângulo inscrito x enxergando o mesmo arco.",
+      "arquivo": "9G1.8_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O ângulo inscrito mede metade do ângulo central correspondente: 110° ÷ 2 = 55°.",
+    "explicacao_erro": "Divida o ângulo central por 2: 110° ÷ 2 = 55°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q093",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo inscrito mede 38° e enxerga o mesmo arco que o ângulo central α. Qual é o valor de α?",
+    "alternativas": [
+      "76°",
+      "19°",
+      "38°",
+      "142°"
+    ],
+    "correta": "A",
+    "conta": "2 × 38",
+    "explicacao_alternativas": {
+      "B": "Dividiu por 2 em vez de multiplicar por 2.",
+      "C": "Manteve o mesmo valor do ângulo inscrito.",
+      "D": "Calculou o suplemento 180° − 38°."
+    },
+    "imagem": {
+      "descricao": "Circunferência com ângulo inscrito de 38° e ângulo central α enxergando o mesmo arco.",
+      "arquivo": "9G1.8_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O ângulo central é o dobro do ângulo inscrito correspondente: 2 × 38° = 76°.",
+    "explicacao_erro": "Multiplique o ângulo inscrito por 2: 2 × 38° = 76°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q094",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em uma circunferência, um ângulo inscrito está sobre um diâmetro (determina uma semicircunferência de 180°). Qual é a medida desse ângulo inscrito (em graus)? Escreva apenas o número.",
+    "resposta": "90",
+    "forma": "decimal",
+    "conta": "180 ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "Informou a medida do arco em vez da metade."
+      },
+      {
+        "resposta": "45",
+        "motivo": "Dividiu 180° por 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! Todo ângulo inscrito numa semicircunferência é reto: 180° ÷ 2 = 90°.",
+    "explicacao_erro": "O ângulo inscrito vale metade do arco de 180°: 180° ÷ 2 = 90°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q095",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a maior corda que pode ser desenhada dentro de uma circunferência?",
+    "alternativas": [
+      "Qualquer raio",
+      "Um arco completo",
+      "O diâmetro",
+      "A metade do raio"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O raio não une dois pontos da circunferência.",
+      "B": "O arco é curvo, não é uma corda.",
+      "D": "A metade do raio é menor que o diâmetro."
+    },
+    "explicacao_acerto": "Correto! A maior corda possível é a que passa pelo centro, ou seja, o diâmetro.",
+    "explicacao_erro": "A corda de maior comprimento em uma circunferência é o diâmetro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

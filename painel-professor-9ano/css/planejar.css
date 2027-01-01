@@ -25,6 +25,7 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
 
 @media print {
   .questao-prova .questao-imagem img { max-width: 9cm; max-height: 6cm; border: 0; }
+  .questao-prova .figura { width: min(100%, 9cm); border: 0; break-inside: avoid; }
   .topo, .nao-imprimir { display: none !important; }
   main { padding: 0; }
   .area-prova { border: 0; box-shadow: none; }
@@ -45,3 +46,21 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
   #modal-aluno .tabela-rolagem { overflow: visible; }
 }
 .so-impressao { display: none; }
+
+/* Aba Revisão: bimestres que abrem e fecham, e a projeção na sala (letra grande, lê-se do fundo). */
+.revisao-bim summary { cursor: pointer; padding: var(--esp-2) 0; font-weight: 600; min-height: 44px; }
+.habilidades-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: var(--esp-2); padding-bottom: var(--esp-2); }
+.projecao { display: grid; gap: var(--esp-4); font-size: clamp(1.15rem, 2.2vw, 1.9rem); color: var(--proj-texto); }
+#projecao { background: var(--proj-fundo); color: var(--proj-texto); }
+#projecao:fullscreen { padding: var(--esp-6); overflow: auto; }
+.projecao .suave { color: var(--proj-suave); }
+.projecao .questao-imagem img { max-height: 40vh; background: var(--imagem-fundo); border-radius: var(--raio-sm); }
+.projecao .questao-imagem figcaption { display: none; }
+.proj-opcoes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--esp-3); }
+.proj-opcoes li { border: 1px solid var(--proj-linha); background: var(--proj-caixa); border-radius: var(--raio-sm); padding: var(--esp-4); }
+.proj-opcoes li.certa { background: var(--proj-certa); border-color: var(--proj-certa); color: var(--proj-sobre-certa); font-weight: 700; }
+.proj-pares { display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-4); align-items: start; }
+.proj-pares .proj-opcoes { grid-template-columns: 1fr; }
+.proj-resposta { border: 2px solid var(--proj-certa); border-radius: var(--raio-sm); padding: var(--esp-4); }
+.projecao .botao { background: transparent; color: var(--proj-texto); border-color: var(--proj-linha); }
+.proj-botoes { display: flex; flex-wrap: wrap; gap: var(--esp-2); }

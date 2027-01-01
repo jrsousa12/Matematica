@@ -1893,5 +1893,269 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A2.5_q089",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela na figura mostra a distância total percorrida por um ciclista que já havia pedalado 2 km antes de iniciar a contagem do tempo. Qual é a distância após 5 horas?",
+    "alternativas": [
+      "22 km",
+      "20 km",
+      "18 km",
+      "24 km"
+    ],
+    "correta": "A",
+    "conta": "4 × 5 + 2",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de somar os 2 km iniciais.",
+      "C": "Somou apenas 4 km a partir de 3 horas (14 + 4 = 18).",
+      "D": "Usou taxa de 5 km/h ou somou 2 km duas vezes."
+    },
+    "imagem": {
+      "descricao": "Tabela de horas e distância: (0, 2), (1, 6), (2, 10) e (3, 14).",
+      "arquivo": "9A2.5_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A lei é d(t) = 4t + 2. Para t = 5 h: 4 × 5 + 2 = 22 km.",
+    "explicacao_erro": "A distância aumenta 4 km por hora, começando em 2 km: d(5) = 4 × 5 + 2 = 22 km.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q090",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico na figura mostra o aquecimento linear da água em uma chaleira. Quantos graus Celsius a temperatura sobe por minuto?",
+    "alternativas": [
+      "10 °C",
+      "20 °C",
+      "15 °C",
+      "5 °C"
+    ],
+    "correta": "A",
+    "conta": "(60 - 20) ÷ 4",
+    "explicacao_alternativas": {
+      "B": "20 °C é a temperatura inicial em t = 0 min, ou o aumento em 2 minutos.",
+      "C": "15 °C/min daria 80 °C após 4 minutos.",
+      "D": "5 °C/min daria apenas 40 °C após 4 minutos."
+    },
+    "imagem": {
+      "descricao": "Gráfico linear de temperatura (°C) versus tempo (min) passando por (0, 20), (2, 40) e (4, 60).",
+      "arquivo": "9A2.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Em 4 minutos, a temperatura subiu de 20 °C para 60 °C: (60 − 20) ÷ 4 = 10 °C/min.",
+    "explicacao_erro": "Divida a variação de temperatura pelo tempo: (60 − 20) ÷ 4 = 10 °C/min.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q091",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma costureira cobra R$ 15,00 fixos para ajustar um vestido mais R$ 8,00 por cada botão trocado. Qual é o valor cobrado para ajustar um vestido e trocar 3 botões?",
+    "alternativas": [
+      "R$ 26,00",
+      "R$ 39,00",
+      "R$ 53,00",
+      "R$ 24,00"
+    ],
+    "correta": "B",
+    "conta": "15 + 8 × 3",
+    "explicacao_alternativas": {
+      "A": "Somou 15 + 8 + 3 = 26 em vez de multiplicar 8 por 3.",
+      "C": "Calculou 15 × 3 + 8 = 53, trocando a taxa fixa pela variável.",
+      "D": "Esqueceu de somar o valor fixo de R$ 15,00."
+    },
+    "explicacao_acerto": "Correto! O total é P(3) = 15 + 8 × 3 = 15 + 24 = R$ 39,00.",
+    "explicacao_erro": "Multiplique os 3 botões por R$ 8,00 e some os R$ 15,00 fixos: 24 + 15 = R$ 39,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q092",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função afim f(x) = 4x − 7, qual é o valor de f(5)? Escreva apenas o número.",
+    "resposta": "13",
+    "forma": "decimal",
+    "conta": "4 × 5 - 7",
+    "erros_previstos": [
+      {
+        "resposta": "27",
+        "motivo": "Somou 20 + 7 em vez de subtrair."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou 4 + 5 − 7 = 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Substituindo x = 5: f(5) = 4 × 5 − 7 = 20 − 7 = 13.",
+    "explicacao_erro": "Troque x por 5: 4 × 5 = 20, e 20 − 7 = 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q093",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico na figura mostra o esvaziamento linear de um reservatório de 100 L até 40 L em 3 horas. Mantendo o mesmo ritmo, em quantas horas desde o início ele ficará vazio?",
+    "alternativas": [
+      "4 horas",
+      "4,5 horas",
+      "5 horas",
+      "6 horas"
+    ],
+    "correta": "C",
+    "conta": "100 ÷ ((100 - 40) ÷ 3)",
+    "explicacao_alternativas": {
+      "A": "Após 4 horas ainda restariam 20 L no reservatório.",
+      "B": "Após 4,5 horas ainda restariam 10 L no reservatório.",
+      "D": "6 horas seria o tempo para uma perda menor que 20 L/h."
+    },
+    "imagem": {
+      "descricao": "Gráfico linear de volume (L) versus tempo (h) passando por (0, 100) e (3, 40).",
+      "arquivo": "9A2.5_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Ele perde (100 − 40) ÷ 3 = 20 L/h. Para perder os 100 L, leva 100 ÷ 20 = 5 horas.",
+    "explicacao_erro": "Calcule a taxa de perda: 60 L em 3 h = 20 L/h. Logo, 100 ÷ 20 = 5 horas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q094",
+    "habilidade": "9A2.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Considerando os planos da tabela na figura, para exatamente 60 cópias os dois planos cobram o mesmo valor total (R$ 40,00).",
+    "correta": true,
+    "imagem": {
+      "descricao": "Tabela comparando Plano X (R$ 10,00 fixos + R$ 0,50/cópia) e Plano Y (R$ 25,00 fixos + R$ 0,25/cópia).",
+      "arquivo": "9A2.5_q094.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! No Plano X: 10 + 0,50 × 60 = 40. No Plano Y: 25 + 0,25 × 60 = 40.",
+    "explicacao_erro": "É verdadeiro: ambos resultam em R$ 40,00 para 60 cópias.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q095",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em qual valor de x a função afim g(x) = −3x + 12 cruza o eixo x (isto é, g(x) = 0)?",
+    "alternativas": [
+      "−4",
+      "12",
+      "−12",
+      "4"
+    ],
+    "correta": "D",
+    "conta": "12 ÷ 3",
+    "explicacao_alternativas": {
+      "A": "Errou o sinal ao passar −3x para o outro lado.",
+      "B": "12 é o ponto onde a reta cruza o eixo y, não o eixo x.",
+      "C": "−12 não zera a função: g(−12) = 48."
+    },
+    "explicacao_acerto": "Correto! Fazendo −3x + 12 = 0, temos 3x = 12, logo x = 4.",
+    "explicacao_erro": "Iguale a função a zero: −3x + 12 = 0 → 3x = 12 → x = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q096",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um técnico cobra R$ 30,00 de taxa fixa mais R$ 20,00 por hora de trabalho. Se a conta final foi de R$ 110,00, quantas horas ele trabalhou? Escreva apenas o número.",
+    "resposta": "4",
+    "forma": "decimal",
+    "conta": "(110 - 30) ÷ 20",
+    "erros_previstos": [
+      {
+        "resposta": "5,5",
+        "motivo": "Dividiu 110 por 20 sem descontar os R$ 30,00 fixos."
+      },
+      {
+        "resposta": "7",
+        "motivo": "Somou 110 + 30 antes de dividir por 20."
+      }
+    ],
+    "explicacao_acerto": "Correto! Descontando a taxa fixa: 110 − 30 = 80. Dividindo por 20: 80 ÷ 20 = 4 horas.",
+    "explicacao_erro": "Resolva 20h + 30 = 110 → 20h = 80 → h = 4 horas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q097",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O gráfico na figura compara duas transportadoras: A (linha cheia) cobra R$ 40,00 fixos + R$ 20,00 por caixa; B (linha tracejada) cobra R$ 30,00 por caixa, sem taxa fixa. Para qual número de caixas x a transportadora B sai MAIS barata que a A?",
+    "alternativas": [
+      "x > 4 caixas",
+      "x < 4 caixas",
+      "x = 4 caixas",
+      "Para qualquer número de caixas"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Acima de 4 caixas, a reta B fica acima da reta A (mais cara).",
+      "C": "Em x = 4 caixas, os dois custos são exatamente iguais (R$ 120,00).",
+      "D": "A vantagem muda depois do ponto de encontro em x = 4."
+    },
+    "imagem": {
+      "descricao": "Gráfico com duas retas A (cheia, saindo de 40) e B (tracejada, saindo de 0) se cruzando no ponto (4, 120).",
+      "arquivo": "9A2.5_q097.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Antes do ponto de encontro (x < 4), a linha tracejada B está abaixo da linha cheia A, sendo mais barata.",
+    "explicacao_erro": "Resolva 30x < 40 + 20x → 10x < 40 → x < 4 caixas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

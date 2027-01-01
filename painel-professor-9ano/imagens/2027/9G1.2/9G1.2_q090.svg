@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pirâmide de base pentagonal desenhada com arestas visíveis e ocultas.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <polygon points="200,45 110,195 160,245 240,245 290,195" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="200" y1="45" x2="160" y2="245" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="200" y1="45" x2="240" y2="245" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="110" y1="195" x2="200" y2="165" stroke="#2a52be" stroke-width="1.8" stroke-dasharray="6,4"/><line x1="290" y1="195" x2="200" y2="165" stroke="#2a52be" stroke-width="1.8" stroke-dasharray="6,4"/><line x1="200" y1="45" x2="200" y2="165" stroke="#2a52be" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="200" y="275" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">Base: 5 lados</text>
+</svg>

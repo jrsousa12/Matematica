@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico linear do volume de um tanque indo de 100 L em t = 0 h até 40 L em t = 3 h.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="70" y1="235" x2="375" y2="235" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,230 385,235 375,240" fill="#1a1f36"/>
+  <line x1="70" y1="235" x2="70" y2="45" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="65,45 70,35 75,45" fill="#1a1f36"/>
+  <text x="388" y="277" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">t (h)</text>
+  <text x="56" y="44" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">V (L)</text>
+  <line x1="70.0" y1="235" x2="70.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="70.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="128.0" y1="235" x2="128.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="128.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="186.0" y1="235" x2="186.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="186.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="244.0" y1="235" x2="244.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="244.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="302.0" y1="235" x2="302.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="302.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="360.0" y1="235" x2="360.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="360.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">5</text>
+  <line x1="70" y1="235.0" x2="360" y2="235.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="240.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="70" y1="200.0" x2="360" y2="200.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="205.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">20</text>
+  <line x1="70" y1="165.0" x2="360" y2="165.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="170.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">40</text>
+  <line x1="70" y1="130.0" x2="360" y2="130.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="135.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">60</text>
+  <line x1="70" y1="95.0" x2="360" y2="95.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="100.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">80</text>
+  <line x1="70" y1="60.0" x2="360" y2="60.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="65.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">100</text>
+  <polyline fill="none" stroke="#2a52be" stroke-width="3" points="70.0,60.0 244.0,165.0"/>
+  <circle cx="70.0" cy="60.0" r="5.5" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <circle cx="244.0" cy="165.0" r="5.5" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+</svg>

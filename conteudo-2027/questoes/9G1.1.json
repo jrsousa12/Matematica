@@ -1937,5 +1937,264 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.1_q090",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No plano cartesiano da figura, o triângulo F' foi obtido a partir do triângulo F por qual transformação geométrica?",
+    "alternativas": [
+      "Reflexão em relação ao eixo x",
+      "Reflexão em relação ao eixo y",
+      "Translação vertical para baixo",
+      "Rotação de 90° em torno da origem"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Uma reflexão no eixo y levaria F para o 2º quadrante.",
+      "C": "A translação não inverte o lado horizontal do triângulo.",
+      "D": "Uma rotação de 90° mudaria a orientação dos catetos em relação aos eixos."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com triângulo F no 1º quadrante e F' espelhado em relação ao eixo x, no 4º quadrante.",
+      "arquivo": "9G1.1_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Cada ponto (x, y) de F foi levado em (x, −y) em F', caracterizando uma reflexão no eixo x.",
+    "explicacao_erro": "Como F' é o espelho de F abaixo do eixo x (mesmo x, y oposto), trata-se de reflexão em relação ao eixo x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q091",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os triângulos F e F' no plano cartesiano da figura. Qual transformação levou F até F'?",
+    "alternativas": [
+      "Reflexão em relação ao eixo y",
+      "Translação para a esquerda",
+      "Rotação de 90° no sentido anti-horário em torno da origem",
+      "Rotação de 180° em torno da origem"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A reflexão no eixo y manteria a base horizontal na reta y = 1.",
+      "B": "A translação não giraria o lado vertical para a horizontal.",
+      "D": "Uma rotação de 180° levaria F para o 3º quadrante."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano com triângulo F no 1º quadrante e F' no 2º quadrante girado 90° no sentido anti-horário.",
+      "arquivo": "9G1.1_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Cada vértice (x, y) de F foi levado em (−y, x): (1, 1)→(−1, 1), (4, 1)→(−1, 4) e (1, 3)→(−3, 1).",
+    "explicacao_erro": "Compare os vértices: (4, 1) virou (−1, 4). Essa regra (x, y) → (−y, x) é rotação de 90° anti-horária em torno da origem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q092",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No croqui do parque representado no plano cartesiano da figura, um banco foi deslocado em linha reta do ponto P(−2, 1) até o ponto P'(3, 1). Qual foi o deslocamento feito?",
+    "alternativas": [
+      "3 unidades para a direita",
+      "5 unidades para a esquerda",
+      "5 unidades para cima",
+      "5 unidades para a direita"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "3 é a coordenada final x', não o deslocamento total.",
+      "B": "Inverteu o sentido do movimento no eixo x.",
+      "C": "A coordenada y permaneceu igual a 1; não houve deslocamento vertical."
+    },
+    "imagem": {
+      "descricao": "Plano cartesiano mostrando o ponto P em (−2, 1) e o ponto P' em (3, 1).",
+      "arquivo": "9G1.1_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Em x, foi de −2 até 3: 3 − (−2) = +5 unidades (5 unidades para a direita).",
+    "explicacao_erro": "Calcule a diferença em x: 3 − (−2) = 5 unidades para a direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q093",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ponto A(1, 4) sofre uma reflexão em relação à reta horizontal y = 2. Qual é a nova coordenada y do ponto imagem A'? Escreva apenas o número.",
+    "resposta": "0",
+    "forma": "decimal",
+    "conta": "2 - (4 - 2)",
+    "erros_previstos": [
+      {
+        "resposta": "-4",
+        "motivo": "Refletiu em relação ao eixo x (y = 0) em vez de y = 2."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Deixou o ponto sobre a própria reta de reflexão."
+      }
+    ],
+    "imagem": {
+      "descricao": "Plano cartesiano com a reta horizontal tracejada y = 2 e o ponto A marcado em (1, 4).",
+      "arquivo": "9G1.1_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A distância de A(1, 4) até a reta y = 2 é 2 unidades. Espelhando para baixo: y' = 2 − 2 = 0.",
+    "explicacao_erro": "Como A está 2 unidades acima da reta y = 2, sua imagem fica 2 unidades abaixo dela: y' = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q094",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto B(−4, −3) é refletido em relação ao eixo x. Quais são as coordenadas do ponto imagem B'?",
+    "alternativas": [
+      "(4, −3)",
+      "(−4, 3)",
+      "(4, 3)",
+      "(−3, −4)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Trocou o sinal de x (isso é reflexão no eixo y).",
+      "C": "Trocou os sinais de x e y (isso é rotação de 180°).",
+      "D": "Trocou x e y de lugar em vez de inverter o sinal de y."
+    },
+    "explicacao_acerto": "Correto! Na reflexão em relação ao eixo x, mantemos x e trocamos o sinal de y: (−4, −3) → (−4, 3).",
+    "explicacao_erro": "Mantenha x = −4 e inverta o sinal de y: (−4, 3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q095",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ponto A(−3, 2) é refletido em relação à reta vertical x = 1, gerando o ponto A'. Qual é a distância (em unidades) entre A e A'? Escreva apenas o número.",
+    "resposta": "8",
+    "forma": "decimal",
+    "conta": "2 × (1 - (-3))",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Calculou apenas a distância de A até a reta x = 1."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Informou a coordenada x' de A' em vez da distância até A."
+      }
+    ],
+    "imagem": {
+      "descricao": "Plano cartesiano com a reta vertical tracejada x = 1 e o ponto A em (−3, 2).",
+      "arquivo": "9G1.1_q095.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A distância de A(−3, 2) até x = 1 é 4 unidades. A' fica em (5, 2), logo a distância AA' é 5 − (−3) = 8 unidades.",
+    "explicacao_erro": "A distância até o espelho x = 1 é 4 unidades. Dobrando: 2 × 4 = 8 unidades.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q096",
+    "habilidade": "9G1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ao aplicar uma rotação de 180° em torno da origem ao ponto P(a, b), obtemos sempre o ponto P'(−a, −b).",
+    "correta": true,
+    "explicacao_acerto": "Correto! Meia volta (180°) em torno da origem inverte os sinais tanto de x quanto de y.",
+    "explicacao_erro": "É verdadeiro: a rotação de 180° leva (a, b) em (−a, −b).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q097",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma planta baixa no plano cartesiano, uma cadeira está no ponto (2, −1) e é empurrada 3 unidades para o norte (direção positiva de y) e 1 unidade para o oeste (direção negativa de x). Qual é sua nova posição?",
+    "alternativas": [
+      "(1, 2)",
+      "(3, 2)",
+      "(5, −2)",
+      "(1, −4)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou +1 em x em vez de subtrair 1.",
+      "C": "Trocou os deslocamentos de x e y.",
+      "D": "Subtraiu 3 em y em vez de somar 3."
+    },
+    "explicacao_acerto": "Correto! Fazendo (2 − 1, −1 + 3), a nova posição é (1, 2).",
+    "explicacao_erro": "Para o oeste subtraia 1 de x (2 − 1 = 1) e para o norte some 3 em y (−1 + 3 = 2): (1, 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q098",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um ponto C(−2, 5) sofre uma rotação de 90° no sentido horário em torno da origem (0, 0). Quais são as coordenadas da sua imagem?",
+    "alternativas": [
+      "(−5, −2)",
+      "(5, 2)",
+      "(2, −5)",
+      "(5, −2)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Aplicou rotação anti-horária (−y, x) em vez de horária (y, −x).",
+      "C": "Aplicou rotação de 180° (−x, −y).",
+      "D": "Esqueceu de trocar o sinal de x ao mover para a coordenada y."
+    },
+    "explicacao_acerto": "Correto! Na rotação de 90° horária em torno da origem, (x, y) → (y, −x). Assim, (−2, 5) → (5, 2).",
+    "explicacao_erro": "Use a regra da rotação horária de 90°: (x, y) → (y, −x), obtendo (5, 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

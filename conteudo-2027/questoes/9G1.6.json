@@ -1578,5 +1578,233 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.6_q090",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quanto aos lados, como se classifica o triângulo mostrado na figura?",
+    "alternativas": [
+      "Escaleno",
+      "Retângulo",
+      "Isósceles com apenas dois lados iguais",
+      "Equilátero"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O escaleno tem os três lados com medidas diferentes.",
+      "B": "Retângulo é uma classificação quanto aos ângulos, não aos lados.",
+      "C": "Todos os três lados medem 5 cm, não apenas dois."
+    },
+    "imagem": {
+      "descricao": "Triângulo com os três lados medindo 5 cm.",
+      "arquivo": "9G1.6_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como os três lados têm a mesma medida (5 cm), ele é um triângulo equilátero.",
+    "explicacao_erro": "Um triângulo com os três lados iguais é classificado como equilátero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q091",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O quadrilátero da figura possui apenas um par de lados paralelos (indicados pelas setas). Como ele é chamado?",
+    "alternativas": [
+      "Retângulo",
+      "Losango",
+      "Trapézio",
+      "Quadrado"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O retângulo tem dois pares de lados paralelos.",
+      "B": "O losango tem dois pares de lados paralelos.",
+      "D": "O quadrado tem dois pares de lados paralelos."
+    },
+    "imagem": {
+      "descricao": "Quadrilátero com apenas um par de lados opostos marcados como paralelos.",
+      "arquivo": "9G1.6_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Um quadrilátero com apenas um par de lados paralelos é um trapézio.",
+    "explicacao_erro": "Quadriláteros com apenas um par de lados paralelos são trapézios.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q092",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Analisando os lados e o ângulo destacado na figura, como se classifica esse triângulo?",
+    "alternativas": [
+      "Obtusângulo e escaleno",
+      "Acutângulo e escaleno",
+      "Obtusângulo e isósceles",
+      "Retângulo e isósceles"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Um ângulo de 117° é obtuso (maior que 90°), não agudo.",
+      "C": "Os três lados têm medidas distintas (6 cm, 8 cm e 12 cm).",
+      "D": "Não há ângulo reto nem lados iguais."
+    },
+    "imagem": {
+      "descricao": "Triângulo de lados 6 cm, 8 cm e 12 cm, com um ângulo interno de 117°.",
+      "arquivo": "9G1.6_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como 117° > 90°, ele é obtusângulo; como os três lados são diferentes, é escaleno.",
+    "explicacao_erro": "Ângulo maior que 90° indica obtusângulo, e lados todos diferentes indicam escaleno.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q093",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No paralelogramo da figura, dois ângulos consecutivos medem 65° e x. Qual é o valor de x (em graus)? Escreva apenas o número.",
+    "resposta": "115",
+    "forma": "decimal",
+    "conta": "180 - 65",
+    "erros_previstos": [
+      {
+        "resposta": "65",
+        "motivo": "Achou que ângulos vizinhos do paralelogramo fossem iguais (são suplementares)."
+      },
+      {
+        "resposta": "25",
+        "motivo": "Subtraiu de 90° em vez de 180°."
+      }
+    ],
+    "imagem": {
+      "descricao": "Paralelogramo com dois ângulos consecutivos na base marcados como 65° e x.",
+      "arquivo": "9G1.6_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Em um paralelogramo, ângulos consecutivos somam 180°: x = 180° − 65° = 115°.",
+    "explicacao_erro": "Ângulos consecutivos de um paralelogramo são suplementares: 180° − 65° = 115°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q094",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um losango tem um ângulo agudo medindo 72°. Qual é a medida do seu ângulo obtuso (em graus)? Escreva apenas o número.",
+    "resposta": "108",
+    "forma": "decimal",
+    "conta": "180 - 72",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "Informou a medida do ângulo agudo oposto."
+      },
+      {
+        "resposta": "18",
+        "motivo": "Subtraiu 72° de 90°."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os ângulos vizinhos de um losango somam 180°: 180° − 72° = 108°.",
+    "explicacao_erro": "No losango, ângulos consecutivos somam 180°: 180° − 72° = 108°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q095",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Todo quadrado é também um retângulo e um losango ao mesmo tempo.",
+    "correta": true,
+    "explicacao_acerto": "Correto! O quadrado tem quatro ângulos retos (retângulo) e quatro lados iguais (losango).",
+    "explicacao_erro": "É verdadeiro: o quadrado reúne as propriedades do retângulo e do losango.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q096",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo que possui os três ângulos internos menores que 90° é chamado de:",
+    "alternativas": [
+      "Retângulo",
+      "Acutângulo",
+      "Obtusângulo",
+      "Escaleno"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O retângulo tem um ângulo exatamente igual a 90°.",
+      "C": "O obtusângulo tem um ângulo maior que 90°.",
+      "D": "Escaleno refere-se aos lados, não aos ângulos."
+    },
+    "explicacao_acerto": "Correto! Quando todos os ângulos são agudos (< 90°), o triângulo é acutângulo.",
+    "explicacao_erro": "Triângulos com os três ângulos menores que 90° são acutângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q097",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma dos ângulos internos de qualquer quadrilátero convexo?",
+    "alternativas": [
+      "360°",
+      "180°",
+      "270°",
+      "540°"
+    ],
+    "correta": "A",
+    "conta": "2 × 180",
+    "explicacao_alternativas": {
+      "B": "180° é a soma dos ângulos internos de um triângulo.",
+      "C": "270° equivale a apenas três ângulos retos.",
+      "D": "540° é a soma dos ângulos internos de um pentágono."
+    },
+    "explicacao_acerto": "Correto! Um quadrilátero pode ser dividido em 2 triângulos: 2 × 180° = 360°.",
+    "explicacao_erro": "A soma dos ângulos internos de todo quadrilátero convexo é 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

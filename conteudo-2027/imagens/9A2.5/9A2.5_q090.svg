@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico linear da temperatura em função do tempo passando por (0, 20), (2, 40) e (4, 60).">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <line x1="70" y1="235" x2="375" y2="235" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,230 385,235 375,240" fill="#1a1f36"/>
+  <line x1="70" y1="235" x2="70" y2="45" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="65,45 70,35 75,45" fill="#1a1f36"/>
+  <text x="388" y="277" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">t (min)</text>
+  <text x="56" y="44" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">T (°C)</text>
+  <line x1="70.0" y1="235" x2="70.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="70.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="142.5" y1="235" x2="142.5" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="142.5" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="215.0" y1="235" x2="215.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="215.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="287.5" y1="235" x2="287.5" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="287.5" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="360.0" y1="235" x2="360.0" y2="60" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="360.0" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="70" y1="235.0" x2="360" y2="235.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="240.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+  <line x1="70" y1="176.7" x2="360" y2="176.7" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="181.7" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">20</text>
+  <line x1="70" y1="118.3" x2="360" y2="118.3" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="123.3" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">40</text>
+  <line x1="70" y1="60.0" x2="360" y2="60.0" stroke="#c9d1e3" stroke-width="1"/>
+  <text x="60" y="65.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">60</text>
+  <polyline fill="none" stroke="#2a52be" stroke-width="3" points="70.0,176.7 215.0,118.3 360.0,60.0"/>
+  <circle cx="70.0" cy="176.7" r="5.5" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <circle cx="215.0" cy="118.3" r="5.5" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+  <circle cx="360.0" cy="60.0" r="5.5" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+</svg>

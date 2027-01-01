@@ -1971,5 +1971,125 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A1.5_q090",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a reta da equação y = x + 1 no plano cartesiano e o ponto P destacado sobre ela. Qual é o valor de y do ponto P quando x = 3? Escreva apenas o número.",
+    "resposta": "4",
+    "forma": "decimal",
+    "conta": "3 + 1",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Informou a coordenada x em vez da coordenada y."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Subtraiu 1 em vez de somar 1."
+      }
+    ],
+    "imagem": {
+      "descricao": "Plano cartesiano com a reta y = x + 1 passando pelos pontos (0, 1) e (4, 5), e o ponto P destacado em x = 3.",
+      "arquivo": "9A1.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Substituindo x = 3 em y = x + 1, temos y = 3 + 1 = 4.",
+    "explicacao_erro": "Na reta y = x + 1, troque x por 3: y = 3 + 1 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q091",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aplicativo de entregas cobra R$ 4,00 fixos mais R$ 3,00 por quilômetro rodado, representado pela equação y = 3x + 4. Se uma entrega percorrer x = 2 km, qual será o valor total y?",
+    "alternativas": [
+      "R$ 9,00",
+      "R$ 14,00",
+      "R$ 10,00",
+      "R$ 11,00"
+    ],
+    "correta": "C",
+    "conta": "3 × 2 + 4",
+    "explicacao_alternativas": {
+      "A": "Somou 3 + 2 + 4 = 9 em vez de multiplicar 3 por 2.",
+      "B": "Calculou (3 + 4) × 2 = 14, multiplicando também o valor fixo.",
+      "D": "Somou 1 unidade a mais ao resultado correto."
+    },
+    "explicacao_acerto": "Correto! Substituindo x = 2: y = 3 × 2 + 4 = 6 + 4 = 10, ou seja, R$ 10,00.",
+    "explicacao_erro": "A resposta certa é R$ 10,00, pois y = 3 × 2 + 4 = 6 + 4 = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q092",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual equação do 1º grau corresponde à reta que passa pelos três pontos registrados na tabela da figura?",
+    "alternativas": [
+      "y = 2x + 5",
+      "y = −2x + 5",
+      "y = x + 5",
+      "y = −x + 5"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Para x = 1, 2(1) + 5 = 7 ≠ 3.",
+      "C": "Para x = 1, 1 + 5 = 6 ≠ 3.",
+      "D": "Para x = 1, −1 + 5 = 4 ≠ 3."
+    },
+    "imagem": {
+      "descricao": "Tabela com os valores de x e y: (0, 5), (1, 3) e (2, 1).",
+      "arquivo": "9A1.5_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A cada 1 unidade que x aumenta, y diminui 2, e para x = 0 temos y = 5: y = −2x + 5.",
+    "explicacao_erro": "Teste os pontos na equação y = −2x + 5: x = 0 dá 5, x = 1 dá 3 e x = 2 dá 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q093",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No plano cartesiano, qual é o ponto em que a reta x + 2y = 8 corta o eixo y (onde x = 0)?",
+    "alternativas": [
+      "(0, 4)",
+      "(4, 0)",
+      "(0, 8)",
+      "(8, 0)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "(4, 0) está sobre o eixo x, não sobre o eixo y.",
+      "C": "Esqueceu de dividir 8 por 2.",
+      "D": "(8, 0) é o ponto em que a reta corta o eixo x."
+    },
+    "explicacao_acerto": "Correto! Com x = 0, temos 2y = 8, logo y = 4. O ponto é (0, 4).",
+    "explicacao_erro": "No eixo y vale x = 0. Substituindo em x + 2y = 8: 2y = 8, então y = 4, ponto (0, 4).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

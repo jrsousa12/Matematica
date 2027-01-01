@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Circunferência de centro O com ângulo inscrito de 38° e ângulo central α sobre o mesmo arco.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <circle cx="200" cy="150" r="95" fill="#e3e9fb" fill-opacity="0.25" stroke="#1a1f36" stroke-width="2.5"/>
+  <circle cx="200" cy="150" r="4" fill="#1a1f36"/>
+  <line x1="200" y1="150" x2="140" y2="224" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="200" y1="150" x2="260" y2="224" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="200" y1="55" x2="140" y2="224" stroke="#2a52be" stroke-width="2.5"/>
+  <line x1="200" y1="55" x2="260" y2="224" stroke="#2a52be" stroke-width="2.5"/>
+  <text x="201" y="118" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2a52be">38°</text>
+  <text x="200" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">α</text>
+</svg>

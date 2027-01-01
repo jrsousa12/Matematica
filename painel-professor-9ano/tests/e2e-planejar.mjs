@@ -101,6 +101,8 @@ try {
     && /1\) /.test(await page.$eval('#prova .gabarito-impresso', (e) => e.textContent)));
   const idsPainel = await page.$$eval('#lista-prova .questao-prova', (e) => e.map((x) => x.dataset.questao));
   confere('a prova do painel é a mesma do app, na mesma ordem', JSON.stringify(idsPainel) === JSON.stringify(prova.itens.map((i) => i.questao_id)), idsPainel.join(','));
+  const desenhadas = prova.itens.map((i) => conteudo.questoes.find((q) => q.id === i.questao_id)).filter((q) => q.figura && !q.imagem).length;
+  confere(`prova impressa: as ${desenhadas} figuras desenhadas aparecem`, desenhadas > 0 && (await page.$$('#lista-prova .figura svg')).length === desenhadas);
   confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);
 
   // Um aluno faz o simulado e exporta: o resultado aparece no painel.
@@ -124,8 +126,9 @@ try {
   confere('folga das 3 tentativas aparece', /tentativas/.test(await page.textContent('#folga-desafio')));
   await page.selectOption('#form-desafio [name=quantidade]', '40');
   confere('com todas as habilidades do bimestre dá para as 3 tentativas', /sem repetir/.test(await page.textContent('#folga-desafio')));
+  // 9N1.1 tem 100 questões: menos do que as 120 de 3 tentativas de 40 (a 9N1.5 já passa disso)
   const marcadas = await page.$$('#form-desafio input[name=hab-desafio]:checked');
-  for (const c of marcadas.slice(1)) await c.uncheck();
+  for (const c of marcadas) if (await c.getAttribute('value') !== '9N1.1') await c.uncheck();
   confere('com uma habilidade só e 40 questões o painel avisa que vai repetir', /Atenção/.test(await page.textContent('#folga-desafio')));
   for (const c of marcadas.slice(1)) await c.check();
   await page.selectOption('#form-desafio [name=quantidade]', '10');

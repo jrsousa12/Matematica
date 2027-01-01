@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Prévia: Revisão com código</title>
+<meta name="claude:search" content="Prévia das telas de uma revisão de matemática com código: o professor escolhe habilidades, projeta as questões na sala e o aluno responde no celular. Dá para tocar nas alternativas e nos botões.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&family=Baloo+2:wght@800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.45 Lexend,system-ui,sans-serif;background:#f5f6f9;color:#151a27;padding:20px 12px 60px}
+main{max-width:860px;margin:auto;display:grid;gap:34px}
+h1{font-size:1.4rem}h2{font-size:1.05rem;margin-bottom:4px}.s{color:#586074;font-size:.85rem}
+.caixa{background:#fff;border:1px solid #e2e5ec;border-radius:16px;padding:18px;box-shadow:0 8px 24px -12px rgba(17,22,45,.15)}
+button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,label:focus-within{outline:3px solid #5ab;outline-offset:2px}
+.bp{background:#3b3fd6;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:600;min-height:44px}
+.bs{background:#fff;border:1px solid #cbd0dc;border-radius:10px;padding:11px 16px;min-height:44px}
+.habs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px;margin:12px 0}
+.habs label{display:flex;gap:10px;align-items:center;border:1px solid #e2e5ec;border-radius:10px;padding:10px;cursor:pointer}
+.habs input{width:18px;height:18px;margin:0;flex:none}
+.habs label:has(:checked){background:#ecedfd;border-color:#3b3fd6}.habs label:has(:disabled){opacity:.45}
+.codigo{margin-top:14px;background:#151a27;color:#fff;border-radius:12px;padding:16px;text-align:center}
+.codigo b{display:block;font:800 1.9rem 'Baloo 2',sans-serif;letter-spacing:.06em}
+.proj{background:#0b1240;color:#fff;border-radius:16px;padding:22px}
+.proj .q{font-size:1.45rem;margin:14px 0 18px}
+.proj .alts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.proj .alt{background:rgba(255,255,255,.08);border:1px solid rgba(160,185,255,.4);border-radius:12px;padding:16px;font-size:1.25rem}
+.proj .certa{background:#2fbf71;color:#0a0e33;border-color:#2fbf71;font-weight:600}
+.proj .linha{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.proj .bs{background:transparent;color:#fff;border-color:rgba(160,185,255,.6)}
+.tels{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-items:flex-start}
+.tel{width:300px;min-height:560px;border:8px solid #151a27;border-radius:34px;overflow:hidden;background:#f7f9ff;color:#1a1f36;display:flex;flex-direction:column;gap:12px;padding:16px}
+.tel.ceu{background:linear-gradient(180deg,#0b1240,#341470);color:#fff}
+.tit{font:800 1.3rem 'Baloo 2',sans-serif}
+.cartao{background:#fff;color:#1a1f36;border-radius:20px;padding:14px;box-shadow:0 10px 24px rgba(10,14,51,.14)}
+.am{background:linear-gradient(180deg,#ffe45c,#ffb800);color:#2a1a00;border:1.5px solid #0a0e33;box-shadow:0 3px 0 #0a0e33;border-radius:16px;min-height:46px;font:800 1.05rem 'Baloo 2',sans-serif;width:100%}
+input{font:600 1.1rem Lexend,sans-serif;width:100%;padding:11px;border:1.5px solid #7d86b0;border-radius:12px;text-align:center;margin:10px 0 14px}
+.op{display:flex;justify-content:space-between;width:100%;text-align:left;background:#fff;border:1.5px solid #6a74ad;box-shadow:0 3px 0 #8c95c6;border-radius:16px;padding:12px;margin-top:10px}
+.op.ok{background:#e6f9ee;border-color:#1a7f42}.op.no{background:#fdecea;border-color:#c0392b}
+.fb{border-radius:14px;padding:10px 12px;font-size:.86rem}
+.barra{height:10px;border-radius:9px;background:#e3e8fa;overflow:hidden;margin-top:6px}.barra i{display:block;height:100%;background:#2fbf71}
+.tag{font-size:.75rem;color:#5a6390}[hidden]{display:none!important}
+</style></head><body><main>
+<header><h1>Revisão com código</h1><p class="s">Prévia para aprovar. Toque nos botões. As questões são exemplos, e nada foi mudado no app.</p></header>
+
+<section><h2>1. Você monta, no painel</h2><p class="s">Aba Aula. Até 6 habilidades, de qualquer bimestre.</p>
+<div class="caixa" style="margin-top:10px">
+<div style="display:flex;gap:10px;flex-wrap:wrap"><label class="s">Nome <input style="margin:4px 0 0;font-size:.95rem;text-align:left" value="Revisão de quinta"></label><label class="s">Questões<br><select style="font:inherit;padding:11px;border-radius:12px;margin-top:4px"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></label></div>
+<div class="habs" id="habs"></div><p class="s" id="cont"></p>
+<button class="bp" id="gerar">Gerar código</button>
+<div class="codigo" id="cod" hidden>Código da revisão<b>R-7QK2-M9PA-4TD</b><span style="opacity:.75">Os alunos digitam no app, na sala ou em casa.</span></div></div></section>
+
+<section><h2>2. Você projeta, na sala</h2><p class="s">Mesmas questões, na mesma ordem dos celulares. A resposta só aparece quando você mandar.</p>
+<div class="proj" style="margin-top:10px"><span class="s" style="color:#c9d2ff" id="pn"></span><p class="q" id="pq"></p><div class="alts" id="pa"></div>
+<p id="px" style="margin-top:12px" hidden></p>
+<div class="linha"><button class="bp" id="ver">Mostrar resposta</button><button class="bs" id="ant">Anterior</button><button class="bs" id="prox">Próxima</button></div></div></section>
+
+<section><h2>3. O aluno faz, no celular</h2><p class="s">Sem nota e sem relógio. Corrige na hora e pode refazer. Vale XP como um treino.</p>
+<div class="tels" style="margin-top:14px">
+<div class="tel ceu"><p class="tit">Praticar</p><div class="cartao"><p class="tit" style="font-size:1.1rem">Revisão com código</p><p class="tag">Digite o código do professor.</p><input value="R-7QK2-M9PA-4TD" aria-label="Código"><button class="am">Abrir revisão</button></div></div>
+<div class="tel"><span class="tag" id="cn"></span><div class="cartao"><p id="cq"></p><div id="ca"></div></div><div class="fb" id="cf" hidden></div><button class="am" id="cp" hidden>Próxima</button></div>
+<div class="tel ceu"><p class="tit">Revisão feita</p><div class="cartao"><p class="tit">7 de 10</p><p class="tag">O que vale estudar mais:</p>
+<div style="margin-top:12px">Porcentagem <span class="tag">2 de 4</span><div class="barra"><i style="width:50%;background:#ff7a6b"></i></div></div>
+<div style="margin-top:12px">Frações e figuras <span class="tag">2 de 3</span><div class="barra"><i style="width:67%"></i></div></div>
+<div style="margin-top:12px">Pitágoras <span class="tag">3 de 3</span><div class="barra"><i style="width:100%"></i></div></div></div>
+<button class="am">Refazer as que errei</button><button class="am" style="background:#fff">Voltar</button></div>
+</div></section>
+<p class="s">Você vê os acertos por aluno e por habilidade no painel, quando receber os dados dele.</p>
+</main><script>
+const $=i=>document.getElementById(i);
+const H=[['9N1.5','Calcular as quatro operações com números reais',1,1],['9N1.7','Frações e figuras',1,1],['9N2.3','Porcentagem',1,1],['9G2.4','Pitágoras e relações métricas',3,1],['9A1.5','Equação com duas variáveis e reta',4,0]];
+$('habs').innerHTML=H.map(h=>`<label><input type="checkbox" ${h[3]?'checked':''}><span><b>${h[1]}</b><br><span class="s">${h[0]} · ${h[2]}º bimestre</span></span></label>`).join('');
+const cont=()=>{const c=[...document.querySelectorAll('#habs input')],n=c.filter(x=>x.checked).length;c.forEach(x=>x.disabled=!x.checked&&n>=6);$('cont').textContent=`${n} de 6 habilidades escolhidas.`;$('gerar').disabled=!n;$('cod').hidden=true};
+$('habs').onchange=cont;cont();$('gerar').onclick=()=>$('cod').hidden=false;
+const Q=[['Porcentagem','Uma mochila de R$ 80,00 está com 25% de desconto. Quanto ela custa agora?',['R$ 55,00','R$ 60,00','R$ 65,00','R$ 20,00'],1,'25% de 80 é 20. Então 80 − 20 = 60.'],['Frações e figuras','Uma barra tem 8 partes iguais e 6 estão pintadas. Que fração está pintada?',['1/4','2/3','3/4','6/10'],2,'6/8, dividido por 2 em cima e embaixo, dá 3/4.'],['Pitágoras','Um triângulo retângulo tem catetos 6 e 8. Quanto mede a hipotenusa?',['10','14','12','48'],0,'6² + 8² = 100, e a raiz de 100 é 10.']];
+let p=0,v=false;
+function proj(){const q=Q[p];$('pn').textContent=`${q[0]} · questão ${p+1} de 3`;$('pq').textContent=q[1];$('pa').innerHTML=q[2].map((a,i)=>`<div class="alt ${v&&i===q[3]?'certa':''}">${'ABCD'[i]}) ${a}</div>`).join('');$('px').textContent=q[4];$('px').hidden=!v;$('ver').textContent=v?'Esconder resposta':'Mostrar resposta'}
+$('ver').onclick=()=>{v=!v;proj()};$('prox').onclick=()=>{p=(p+1)%3;v=false;proj()};$('ant').onclick=()=>{p=(p+2)%3;v=false;proj()};proj();
+let c=0;
+function cel(){const q=Q[c];$('cn').textContent=`${q[0]} · ${c+1} de 3`;$('cq').textContent=q[1];$('cf').hidden=$('cp').hidden=true;$('ca').innerHTML=q[2].map((a,i)=>`<button class="op" data-i="${i}"><span>${a}</span><b></b></button>`).join('')}
+$('ca').onclick=e=>{const b=e.target.closest('.op');if(!b||!$('cf').hidden)return;const q=Q[c],i=+b.dataset.i,ok=i===q[3],t=[...$('ca').children];t[q[3]].className='op ok';t[q[3]].lastChild.textContent='✓';if(!ok){b.className='op no';b.lastChild.textContent='✗'}$('cf').hidden=$('cp').hidden=false;$('cf').style.background=ok?'#e6f9ee':'#fdecea';$('cf').textContent=(ok?'Certo! ':'Quase. ')+q[4]};
+$('cp').onclick=()=>{c=(c+1)%3;cel()};cel();
+</script></body></html>

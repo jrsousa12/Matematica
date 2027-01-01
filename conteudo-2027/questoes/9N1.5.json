@@ -3649,5 +3649,1451 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.5_q083",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela na figura mostra os valores de p e q. Lucas calculou p − q × (−2). Toque na linha em que ele errou.",
+    "linhas": [
+      "−3,5 − 1,5 × (−2)",
+      "= −5 × (−2)",
+      "= 10"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Os valores p = −3,5 e q = 1,5 foram substituídos corretamente.",
+      "3": "A multiplicação −5 × (−2) = 10 está certa. O erro ocorreu na linha anterior."
+    },
+    "explicacao_acerto": "Correto! A multiplicação vem antes da subtração: 1,5 × (−2) = −3, então −3,5 − (−3) = −0,5.",
+    "explicacao_erro": "Primeiro faça 1,5 × (−2) = −3. Depois calcule −3,5 − (−3) = −3,5 + 3 = −0,5.",
+    "imagem": {
+      "descricao": "Tabela com duas linhas indicando p = −3,5 e q = 1,5.",
+      "arquivo": "9N1.5_q083.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q084",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra quatro cartões com expressões numéricas. Coloque os resultados em ordem crescente.",
+    "correta": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! A = −5, C = −1, D = 2 e B = 6, então a ordem crescente é A, C, D, B.",
+    "explicacao_erro": "Calcule cada cartão: A = −5, B = 6, C = −1 e D = 2. Do menor para o maior: A, C, D, B.",
+    "imagem": {
+      "descricao": "Quatro cartões rotulados A, B, C e D com as contas −8 + 3, 2 × 3, 4 − 5 e (−6) ÷ (−3).",
+      "arquivo": "9N1.5_q084.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q085",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, cada barra inteira vale 1. Coloque em ordem crescente o resultado de somar cada parte pintada com 1/2.",
+    "correta": [
+      "C",
+      "A",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! C = 1/4, A = 2/4 e B = 3/4. Somando 1/2 a cada uma: C = 3/4, A = 1 e B = 5/4.",
+    "explicacao_erro": "Como todas recebem o mesmo valor (1/2), a ordem é a mesma das barras: C (1/4), A (2/4) e B (3/4).",
+    "imagem": {
+      "descricao": "Três barras de frações divididas em 4 partes iguais: A com 2 pintadas, B com 3 e C com 1.",
+      "arquivo": "9N1.5_q085.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q086",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos A, B e C na reta numérica da figura. Ligue cada operação ao seu resultado.",
+    "correta": [
+      [
+        "A + C",
+        "1"
+      ],
+      [
+        "C − A",
+        "5"
+      ],
+      [
+        "A × B",
+        "2"
+      ],
+      [
+        "B × C",
+        "−3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Como A = −2, B = −1 e C = 3, temos A + C = 1, C − A = 5, A × B = 2 e B × C = −3.",
+    "explicacao_erro": "Leia os pontos na reta: A = −2, B = −1 e C = 3. Depois faça cada operação: 1, 5, 2 e −3.",
+    "imagem": {
+      "descricao": "Reta numérica de −4 a 4 com os pontos A em −2, B em −1 e C em 3.",
+      "arquivo": "9N1.5_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q087",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A figura mostra a temperatura em duas cidades. A diferença entre a temperatura da cidade B e a da cidade A é ___.",
+    "alternativas": [
+      "−12 °C",
+      "−2 °C",
+      "2 °C",
+      "12 °C"
+    ],
+    "correta": "D",
+    "conta": "7 - (-5)",
+    "explicacao_alternativas": {
+      "A": "Esse valor corresponde a A − B, invertendo a ordem pedida no enunciado.",
+      "B": "−2 °C é o resultado de 5 − 7, ignorando o sinal negativo de A.",
+      "C": "2 °C é a soma 7 + (−5), e não a diferença 7 − (−5)."
+    },
+    "explicacao_acerto": "Correto! A = −5 °C e B = 7 °C. Calculando B − A: 7 − (−5) = 7 + 5 = 12 °C.",
+    "explicacao_erro": "Faça a temperatura de B menos a de A: 7 − (−5) = 7 + 5 = 12 °C.",
+    "imagem": {
+      "descricao": "Dois termômetros lado a lado: cidade A marcando −5 °C e cidade B marcando 7 °C.",
+      "arquivo": "9N1.5_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q088",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os preços unitários de três itens de papelaria. Ligue cada compra ao valor total.",
+    "correta": [
+      [
+        "2 lápis",
+        "R$ 3,00"
+      ],
+      [
+        "1 caderno",
+        "R$ 12,50"
+      ],
+      [
+        "2 borrachas",
+        "R$ 4,00"
+      ],
+      [
+        "1 lápis + 1 borracha",
+        "R$ 3,50"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2 × 1,50 = 3,00; 1 caderno = 12,50; 2 × 2,00 = 4,00; e 1,50 + 2,00 = 3,50.",
+    "explicacao_erro": "Use os preços da tabela: lápis R$ 1,50, borracha R$ 2,00 e caderno R$ 12,50.",
+    "imagem": {
+      "descricao": "Tabela de preços: Lápis R$ 1,50, Borracha R$ 2,00 e Caderno R$ 12,50.",
+      "arquivo": "9N1.5_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q089",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, os pontos A e B são negativos. Se multiplicarmos A por B e depois dividirmos o resultado por um número negativo menor que −1, o resultado final será ___.",
+    "alternativas": [
+      "negativo.",
+      "positivo.",
+      "igual a zero.",
+      "maior que A × B."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A × B é positivo, mas dividir um positivo por um negativo gera um número negativo.",
+      "C": "O produto e o divisor são diferentes de zero, então o resultado não pode ser zero.",
+      "D": "Como A × B é positivo e o resultado final é negativo, ele é menor que A × B."
+    },
+    "explicacao_acerto": "Correto! Negativo × negativo = positivo; dividindo por um negativo, o resultado volta a ser negativo.",
+    "explicacao_erro": "Primeiro A × B > 0 (dois negativos). Dividindo esse positivo por um negativo, o resultado é negativo.",
+    "imagem": {
+      "descricao": "Reta numérica de −4 a 2 com os pontos A em −3 e B em −1,5.",
+      "arquivo": "9N1.5_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q090",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra a placa retangular de um mural. Se a medida da base for dividida por 0,5 e a altura não mudar, o que acontecerá com a área?",
+    "alternativas": [
+      "Vai cair pela metade.",
+      "Vai aumentar em 0,5 m².",
+      "Vai dobrar.",
+      "Vai ficar igual."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Dividir por 0,5 não é o mesmo que dividir por 2; dividir por 0,5 dobra o valor.",
+      "B": "A mudança é por divisão, não por soma de 0,5.",
+      "D": "O fator 0,5 altera a base e, portanto, altera a área."
+    },
+    "explicacao_acerto": "Correto! Dividir um número por 0,5 equivale a multiplicá-lo por 2, então a base e a área dobram.",
+    "explicacao_erro": "Dividir por 0,5 é multiplicar por 2. Se a base dobra e a altura fica igual, a área dobra.",
+    "imagem": {
+      "descricao": "Retângulo com base 2,4 m e altura 1,5 m.",
+      "arquivo": "9N1.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q091",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos A e B na reta numérica da figura. Calcule 2 × A + B em dois passos.",
+    "passos": [
+      "Quanto vale 2 × A?",
+      "Quanto vale 2 × A + B?"
+    ],
+    "correta": [
+      "-6",
+      "-4"
+    ],
+    "conta": "2 × (-3) + 2",
+    "explicacao_acerto": "Correto! A = −3 e B = 2. Então 2 × (−3) = −6 e −6 + 2 = −4.",
+    "explicacao_erro": "Leia A = −3 e B = 2 na reta. Primeiro faça 2 × (−3) = −6, depois −6 + 2 = −4.",
+    "imagem": {
+      "descricao": "Reta numérica de −4 a 4 com A em −3 e B em 2.",
+      "arquivo": "9N1.5_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q092",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A figura mostra a planta de um tapete retangular. Uma loja vai fazer dois tapetes iguais a esse. Calcule a área em dois passos.",
+    "passos": [
+      "Qual é a área (em m²)?",
+      "Qual é a área dos dois tapetes juntos (em m²)?"
+    ],
+    "correta": [
+      "6",
+      "12"
+    ],
+    "conta": "2 × 2,5 × 2,4",
+    "explicacao_acerto": "Correto! A área é 2,5 × 2,4 = 6 m², e os dois tapetes juntos têm 12 m².",
+    "explicacao_erro": "Multiplique as medidas: 2,5 × 2,4 = 6 m². Depois dobre: 2 × 6 = 12 m².",
+    "imagem": {
+      "descricao": "Retângulo representando um tapete com base 2,5 m e altura 2,4 m.",
+      "arquivo": "9N1.5_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q093",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra duas barras divididas em partes iguais. Ligue cada expressão ao seu resultado em fração.",
+    "correta": [
+      [
+        "A + B",
+        "7/8"
+      ],
+      [
+        "A − B",
+        "3/8"
+      ],
+      [
+        "1 − B",
+        "3/4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = 5/8 e B = 2/8. Assim, A + B = 7/8, A − B = 3/8 e 1 − B = 6/8 = 3/4.",
+    "explicacao_erro": "Conte os oitavos: A = 5/8 e B = 2/8. Somando dá 7/8, subtraindo dá 3/8 e 1 − 2/8 = 6/8 = 3/4.",
+    "imagem": {
+      "descricao": "Duas barras divididas em 8 partes iguais: A com 5 pintadas e B com 2 pintadas.",
+      "arquivo": "9N1.5_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q094",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada operação com decimais ao seu resultado.",
+    "correta": [
+      [
+        "1,2 + 0,8",
+        "2"
+      ],
+      [
+        "3,5 − 1,2",
+        "2,3"
+      ],
+      [
+        "0,5 × 6",
+        "3"
+      ],
+      [
+        "4,8 ÷ 2",
+        "2,4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1,2 + 0,8 = 2; 3,5 − 1,2 = 2,3; 0,5 × 6 = 3; e 4,8 ÷ 2 = 2,4.",
+    "explicacao_erro": "Alinhe as vírgulas na soma e na subtração, e lembre que multiplicar por 0,5 é tirar a metade.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q095",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 15 − 3 × (−2) em dois passos.",
+    "passos": [
+      "Quanto vale 3 × (−2)?",
+      "Quanto vale 15 − (−6)?"
+    ],
+    "correta": [
+      "-6",
+      "21"
+    ],
+    "conta": "15 - 3 × (-2)",
+    "explicacao_acerto": "Correto! 3 × (−2) = −6, e 15 − (−6) = 15 + 6 = 21.",
+    "explicacao_erro": "Multiplique primeiro: 3 × (−2) = −6. Depois faça 15 − (−6) = 21.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q096",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Beatriz calculou (−12) ÷ 4 + 5. Toque na linha em que ela errou.",
+    "linhas": [
+      "(−12) ÷ 4 + 5",
+      "= 3 + 5",
+      "= 8"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A expressão do enunciado foi copiada corretamente.",
+      "3": "A soma 3 + 5 = 8 está certa; o erro ocorreu no sinal da linha anterior."
+    },
+    "explicacao_acerto": "Correto! Negativo dividido por positivo dá negativo: (−12) ÷ 4 = −3. O certo é −3 + 5 = 2.",
+    "explicacao_erro": "Na divisão, sinais diferentes dão resultado negativo: (−12) ÷ 4 = −3. Depois, −3 + 5 = 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q097",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A balança da figura está em equilíbrio. O valor de x é ___.",
+    "alternativas": [
+      "−3,5",
+      "−2,5",
+      "2,5",
+      "3,5"
+    ],
+    "correta": "B",
+    "conta": "(1 - 6) / 2",
+    "explicacao_alternativas": {
+      "A": "Esse valor viria de (−1 − 6) ÷ 2 = −3,5, trocando o sinal do 1.",
+      "C": "2,5 ignora o sinal negativo ao resolver 2x = −5.",
+      "D": "3,5 soma 1 + 6 em vez de subtrair 6 de 1."
+    },
+    "explicacao_acerto": "Correto! De 2x + 6 = 1, tiramos 2x = −5 e x = −5 ÷ 2 = −2,5.",
+    "explicacao_erro": "Como a balança está equilibrada, 2x + 6 = 1. Logo 2x = 1 − 6 = −5 e x = −2,5.",
+    "imagem": {
+      "descricao": "Balança em equilíbrio com 2x + 6 no prato esquerdo e 1 no prato direito.",
+      "arquivo": "9N1.5_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q098",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O resultado de −7,5 + 2,5 é ___.",
+    "alternativas": [
+      "−10",
+      "−5,5",
+      "−5",
+      "5"
+    ],
+    "correta": "C",
+    "conta": "-7,5 + 2,5",
+    "explicacao_alternativas": {
+      "A": "−10 acontece quando se soma 7,5 + 2,5 e mantém o sinal negativo.",
+      "B": "−5,5 erra a subtração dos décimos (0,5 − 0,5 = 0).",
+      "D": "O número negativo tem maior módulo, então o resultado continua negativo."
+    },
+    "explicacao_acerto": "Correto! Como os sinais são diferentes, subtraímos 7,5 − 2,5 = 5 e mantemos o sinal de −7,5: −5.",
+    "explicacao_erro": "Subtraia os valores absolutos (7,5 − 2,5 = 5) e mantenha o sinal do maior módulo: −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q099",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os quatro pontos no plano cartesiano da figura. Coloque em ordem crescente o valor de x + y de cada ponto.",
+    "correta": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! B(−3, −1) dá −4; D(2, −3) dá −1; A(−1, 2) dá 1; e C(3, 2) dá 5.",
+    "explicacao_erro": "Some as coordenadas de cada ponto: B = −4, D = −1, A = 1 e C = 5. Ordem: B, D, A, C.",
+    "imagem": {
+      "descricao": "Plano cartesiano com os pontos A(−1, 2), B(−3, −1), C(3, 2) e D(2, −3).",
+      "arquivo": "9N1.5_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q100",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base nas barras da figura, Pedro somou A + B. Toque na linha em que ele errou.",
+    "linhas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>",
+      "= <span class=\"frac\"><span>2</span><span>6</span></span>",
+      "= <span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "As frações representadas pelas barras são mesmo 1/2 e 1/4.",
+      "3": "A simplificação de 2/6 para 1/3 está certa; o erro aconteceu antes."
+    },
+    "explicacao_acerto": "Correto! Não se somam denominadores. O certo é <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> para igualar os denominadores: <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "imagem": {
+      "descricao": "Duas barras de mesmo tamanho: A dividida em 2 partes com 1 pintada e B dividida em 4 partes com 1 pintada.",
+      "arquivo": "9N1.5_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q101",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o consumo diário de água (em litros) de um jardim em três dias. Coloque em ordem crescente o valor de metade do consumo de cada dia.",
+    "correta": [
+      "Ter",
+      "Seg",
+      "Qua"
+    ],
+    "explicacao_acerto": "Correto! Terça: 20 ÷ 2 = 10 L; Segunda: 30 ÷ 2 = 15 L; Quarta: 40 ÷ 2 = 20 L.",
+    "explicacao_erro": "Divida cada barra por 2: Ter = 10 L, Seg = 15 L e Qua = 20 L.",
+    "imagem": {
+      "descricao": "Gráfico de barras com consumo de água: Seg 30, Ter 20 e Qua 40.",
+      "arquivo": "9N1.5_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q102",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão com números inteiros ao seu resultado.",
+    "correta": [
+      [
+        "(−4) + (−5)",
+        "−9"
+      ],
+      [
+        "(−4) × (−5)",
+        "20"
+      ],
+      [
+        "(−4) − (−5)",
+        "1"
+      ],
+      [
+        "(−20) ÷ 4",
+        "−5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! −4 − 5 = −9; (−4) × (−5) = 20; −4 + 5 = 1; e (−20) ÷ 4 = −5.",
+    "explicacao_erro": "Revise a regra de sinais: sinais iguais dão positivo na multiplicação e divisão; sinais diferentes dão negativo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q103",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada multiplicação ou divisão por 10, 100 ou 0,1 ao resultado.",
+    "correta": [
+      [
+        "3,4 × 10",
+        "34"
+      ],
+      [
+        "3,4 ÷ 10",
+        "0,34"
+      ],
+      [
+        "0,034 × 100",
+        "3,4"
+      ],
+      [
+        "3,4 × 100",
+        "340"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplicar por 10 ou 100 anda a vírgula para a direita; dividir por 10 anda para a esquerda.",
+    "explicacao_erro": "Conte as casas decimais: ×10 move 1 casa à direita, ×100 move 2 casas à direita e ÷10 move 1 casa à esquerda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q104",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra três movimentações bancárias de Marta. Depois das três movimentações, se o saldo inicial era R$ 100,00, o saldo final é ___.",
+    "alternativas": [
+      "R$ 56,50",
+      "R$ 75,50",
+      "R$ 85,50",
+      "R$ 114,50"
+    ],
+    "correta": "C",
+    "conta": "100 - 45,5 + 60 - 29",
+    "explicacao_alternativas": {
+      "A": "Desconta duas vezes a compra de R$ 29,00.",
+      "B": "R$ 75,50 erra em R$ 10,00 na soma das duas retiradas.",
+      "D": "R$ 114,50 soma o saldo líquido (+14,50) em vez de subtrair (−14,50)."
+    },
+    "explicacao_acerto": "Correto! 100 − 45,50 + 60 − 29 = 85,50.",
+    "explicacao_erro": "Faça em partes: 100 − 45,50 = 54,50; 54,50 + 60 = 114,50; 114,50 − 29 = R$ 85,50.",
+    "imagem": {
+      "descricao": "Tabela de movimentações: Conta −R$ 45,50, Depósito +R$ 60,00 e Compra −R$ 29,00.",
+      "arquivo": "9N1.5_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q105",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ao multiplicar um número positivo qualquer por −1, o que acontece com ele?",
+    "alternativas": [
+      "Ele vira zero.",
+      "Ele troca de sinal e fica negativo.",
+      "Ele fica duas vezes maior.",
+      "Ele continua exatamente igual."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só dá zero quando se multiplica por 0.",
+      "C": "Multiplicar por 1 não muda o valor absoluto.",
+      "D": "O sinal negativo altera um número positivo para negativo."
+    },
+    "explicacao_acerto": "Correto! Multiplicar por −1 mantém o valor absoluto e troca o sinal: por exemplo, 7 × (−1) = −7.",
+    "explicacao_erro": "Multiplicar por −1 gera o oposto do número, ou seja, troca o sinal para negativo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q106",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, cada unidade está dividida ao meio. O produto A × B é igual a ___.",
+    "alternativas": [
+      "−3,5",
+      "−2,5",
+      "−1,5",
+      "−3"
+    ],
+    "correta": "D",
+    "conta": "(-1,5) × 2",
+    "explicacao_alternativas": {
+      "A": "−3,5 vem de −1,5 − 2, subtraindo em vez de multiplicar.",
+      "B": "−2,5 vem de somar −1,5 − 1 em vez de multiplicar.",
+      "C": "−1,5 é apenas o valor de A, esquecendo de multiplicar por B = 2."
+    },
+    "explicacao_acerto": "Correto! A = −1,5 e B = 2, então A × B = (−1,5) × 2 = −3.",
+    "explicacao_erro": "Na reta, A está em −1,5 e B está em 2. Multiplicando: (−1,5) × 2 = −3.",
+    "imagem": {
+      "descricao": "Reta numérica de −2 a 3 com marcas de 0,5 em 0,5, ponto A em −1,5 e ponto B em 2.",
+      "arquivo": "9N1.5_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q107",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a fração A em uma barra. Se dividirmos A por uma fração própria (entre 0 e 1), o resultado será ___.",
+    "alternativas": [
+      "maior que A.",
+      "menor que A.",
+      "sempre menor que 1.",
+      "igual a 0."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Dividir por um número entre 0 e 1 aumenta o resultado, não diminui.",
+      "C": "Por exemplo, (3/5) ÷ (1/2) = 6/5, que é maior que 1.",
+      "D": "Dividir uma fração positiva por outra positiva nunca dá zero."
+    },
+    "explicacao_acerto": "Correto! Dividir por um número entre 0 e 1 equivale a multiplicar por um número maior que 1, então o resultado fica maior que A.",
+    "explicacao_erro": "Sempre que dividimos um número positivo por um valor entre 0 e 1, o quociente é maior que o dividendo.",
+    "imagem": {
+      "descricao": "Barra dividida em 5 partes iguais com 3 partes pintadas, rotulada A.",
+      "arquivo": "9N1.5_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q108",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 2,4 + 3,6 ÷ 2 em dois passos.",
+    "passos": [
+      "Quanto vale 3,6 ÷ 2?",
+      "Quanto vale 2,4 + 1,8?"
+    ],
+    "correta": [
+      "1,8",
+      "4,2"
+    ],
+    "conta": "2,4 + 3,6 / 2",
+    "explicacao_acerto": "Correto! Primeiro 3,6 ÷ 2 = 1,8, e depois 2,4 + 1,8 = 4,2.",
+    "explicacao_erro": "Resolva a divisão antes da soma: 3,6 ÷ 2 = 1,8. Somando com 2,4 dá 4,2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q109",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Os valores de a, b e c estão na tabela da figura. O resultado de a ÷ b + c é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>7</span><span>4</span></span>"
+    ],
+    "correta": "A",
+    "conta": "(3/4) / (1/2) + (-1/4)",
+    "explicacao_alternativas": {
+      "B": "1/8 resulta de multiplicar 3/4 × 1/2 e depois subtrair 1/4, invertendo a operação.",
+      "C": "3/2 é apenas a ÷ b, esquecendo de somar c = −1/4.",
+      "D": "7/4 soma +1/4 em vez de −1/4."
+    },
+    "explicacao_acerto": "Correto! Primeiro (3/4) ÷ (1/2) = 3/2 = 6/4. Depois 6/4 + (−1/4) = <span class=\"frac\"><span>5</span><span>4</span></span>.",
+    "explicacao_erro": "Multiplique 3/4 pelo inverso de 1/2 (que é 2), obtendo 3/2 = 6/4. Depois subtraia 1/4 para chegar a <span class=\"frac\"><span>5</span><span>4</span></span>.",
+    "imagem": {
+      "descricao": "Tabela com os valores a = 3/4, b = 1/2 e c = −1/4.",
+      "arquivo": "9N1.5_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q110",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Tiago calculou 1,5 + 2,35. Toque na linha em que ele errou.",
+    "linhas": [
+      "1,5 + 2,35",
+      "= 1,50 + 2,35",
+      "= 3,40"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A conta inicial está copiada certa.",
+      "2": "Acrescentar zero à direita em 1,5 para virar 1,50 está correto."
+    },
+    "explicacao_acerto": "Correto! 1,50 + 2,35 = 3,85, não 3,40 (0,50 + 0,35 = 0,85, e não 0,40).",
+    "explicacao_erro": "Alinhe as casas decimais: 1,50 + 2,35 = 3,85.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q111",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as expressões abaixo em ordem crescente de resultado.",
+    "correta": [
+      "−3 − 4",
+      "−2 × 3",
+      "1 − 5",
+      "0 + 2"
+    ],
+    "explicacao_acerto": "Correto! Os resultados são −7, −6, −4 e 2, em ordem crescente.",
+    "explicacao_erro": "Calcule cada uma: −3 − 4 = −7, −2 × 3 = −6, 1 − 5 = −4 e 0 + 2 = 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q112",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos A e B no plano cartesiano da figura. Se x_A e y_B são respectivamente a abscissa de A e a ordenada de B, calcule (x_A × y_B) ÷ (−0,5) em dois passos.",
+    "passos": [
+      "Quanto vale x_A × y_B?",
+      "Quanto vale (x_A × y_B) ÷ (−0,5)?"
+    ],
+    "correta": [
+      "-6",
+      "12"
+    ],
+    "conta": "(2 × (-3)) / (-0,5)",
+    "explicacao_acerto": "Correto! A(2, 1) tem x_A = 2 e B(−1, −3) tem y_B = −3. Assim, 2 × (−3) = −6 e (−6) ÷ (−0,5) = 12.",
+    "explicacao_erro": "Leia x_A = 2 e y_B = −3 no gráfico. Multiplique (2 × −3 = −6) e divida por −0,5, obtendo 12.",
+    "imagem": {
+      "descricao": "Plano cartesiano com o ponto A em (2, 1) e o ponto B em (−1, −3).",
+      "arquivo": "9N1.5_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q113",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra quatro cartões com multiplicações e divisões. Coloque em ordem crescente os seus resultados.",
+    "correta": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! D = −6, A = −2, C = 1 e B = 4.",
+    "explicacao_erro": "Calcule cada cartão: A = −2, B = 4, C = 1 e D = −6. Ordem crescente: D, A, C, B.",
+    "imagem": {
+      "descricao": "Quatro cartões: A com −4 × 0,5, B com −2 ÷ (−0,5), C com 0,25 × 4 e D com 3 × (−2).",
+      "arquivo": "9N1.5_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q114",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra os valores de m e n. Ana calculou (m − n) ÷ 2. Toque na linha em que ela errou.",
+    "linhas": [
+      "(−6 − (−4)) ÷ 2",
+      "= (−6 − 4) ÷ 2",
+      "= (−10) ÷ 2",
+      "= −5"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Os valores m = −6 e n = −4 foram substituídos corretamente.",
+      "3": "A partir de −6 − 4, obter −10 está coerente com o erro da linha 2.",
+      "4": "A divisão (−10) ÷ 2 = −5 está certa em relação à linha 3."
+    },
+    "explicacao_acerto": "Correto! Subtrair um negativo vira soma: −6 − (−4) = −6 + 4 = −2, e (−2) ÷ 2 = −1.",
+    "explicacao_erro": "Na linha 2, −(−4) vira +4. Então (−6 + 4) ÷ 2 = (−2) ÷ 2 = −1.",
+    "imagem": {
+      "descricao": "Tabela com m = −6 e n = −4.",
+      "arquivo": "9N1.5_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q115",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as notas de uma prova de matemática e seus pesos. Se o resultado final é a soma dos produtos (nota × peso) dividida por 10, o valor obtido é ___.",
+    "alternativas": [
+      "6,4",
+      "7,4",
+      "8,0",
+      "8,4"
+    ],
+    "correta": "B",
+    "conta": "(8 × 4 + 7 × 6) / 10",
+    "explicacao_alternativas": {
+      "A": "6,4 erra a multiplicação de 8 × 4 ou 7 × 6.",
+      "C": "8,0 é só a nota da Parte 1.",
+      "D": "8,4 soma uma dezena a mais antes de dividir por 10."
+    },
+    "explicacao_acerto": "Correto! (8 × 4 + 7 × 6) ÷ 10 = (32 + 42) ÷ 10 = 74 ÷ 10 = 7,4.",
+    "explicacao_erro": "Multiplique cada nota pelo peso: 8 × 4 = 32 e 7 × 6 = 42. Some (74) e divida por 10: 7,4.",
+    "imagem": {
+      "descricao": "Tabela de avaliação: Parte 1 com nota 8 e peso 4; Parte 2 com nota 7 e peso 6.",
+      "arquivo": "9N1.5_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q116",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe os valores de A e B na reta numérica da figura. Ligue cada expressão ao seu resultado.",
+    "correta": [
+      [
+        "A + B",
+        "−1"
+      ],
+      [
+        "B − A",
+        "4"
+      ],
+      [
+        "A × B",
+        "−3,75"
+      ],
+      [
+        "B ÷ (−0,5)",
+        "−3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = −2,5 e B = 1,5. Logo A + B = −1, B − A = 4, A × B = −3,75 e B ÷ (−0,5) = −3.",
+    "explicacao_erro": "Na reta, A = −2,5 e B = 1,5. Faça cada conta com cuidado nos sinais e na vírgula.",
+    "imagem": {
+      "descricao": "Reta numérica de −3 a 2 com marcas de 0,5 em 0,5, ponto A em −2,5 e ponto B em 1,5.",
+      "arquivo": "9N1.5_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q117",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a temperatura medida em três horários. Se a temperatura das 18h for multiplicada por −2, o novo valor será ___.",
+    "alternativas": [
+      "positivo e maior que 6 °C.",
+      "igual a zero.",
+      "negativo e menor que −6 °C.",
+      "positivo e igual a 6 °C."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O valor exato é 6 °C, não maior que 6 °C.",
+      "B": "Nenhum dos fatores é zero.",
+      "C": "Como a temperatura às 18h é negativa, multiplicar por −2 gera um resultado positivo."
+    },
+    "explicacao_acerto": "Correto! Às 18h está −3 °C; multiplicando por −2: (−3) × (−2) = +6 °C.",
+    "explicacao_erro": "A temperatura das 18h é −3 °C. Multiplicar dois números negativos dá positivo: (−3) × (−2) = 6 °C.",
+    "imagem": {
+      "descricao": "Três termômetros: 6h em 2 °C, 12h em 8 °C e 18h em −3 °C.",
+      "arquivo": "9N1.5_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q118",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Sofia calculou 2 × 5 − 3 × 2. Toque na linha em que ela errou.",
+    "linhas": [
+      "2 × 5 − 3 × 2",
+      "= 10 − 3 × 2",
+      "= 7 × 2",
+      "= 14"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A expressão foi copiada corretamente.",
+      "2": "A multiplicação 2 × 5 = 10 está correta.",
+      "4": "A conta 7 × 2 = 14 está certa a partir da linha anterior."
+    },
+    "explicacao_acerto": "Correto! A multiplicação 3 × 2 vem antes da subtração. O certo é 10 − 6 = 4.",
+    "explicacao_erro": "Na linha 3, não faça 10 − 3 antes de multiplicar 3 × 2. O certo é 10 − 6 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q119",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno vai somar dois números negativos. Sem fazer a conta, o resultado sempre será ___.",
+    "alternativas": [
+      "positivo.",
+      "negativo.",
+      "zero.",
+      "maior que os dois números."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Dois negativos só dão positivo na multiplicação ou divisão, nunca na soma.",
+      "C": "A soma de dois negativos é sempre menor que zero.",
+      "D": "O resultado é sempre menor que cada um dos dois números somados."
+    },
+    "explicacao_acerto": "Correto! Somar dois números negativos é juntar duas perdas: o resultado continua negativo.",
+    "explicacao_erro": "Na adição de dois números negativos, somamos os valores e mantemos o sinal negativo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q120",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "André calculou (−2) × (3 − 5). Toque na linha em que ele errou.",
+    "linhas": [
+      "(−2) × (3 − 5)",
+      "= (−2) × 2",
+      "= −4"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A expressão foi copiada certa.",
+      "3": "A multiplicação (−2) × 2 = −4 está correta em relação à linha 2."
+    },
+    "explicacao_acerto": "Correto! Dentro dos parênteses, 3 − 5 = −2 (e não +2). O certo é (−2) × (−2) = 4.",
+    "explicacao_erro": "Calcule 3 − 5 = −2. Depois faça (−2) × (−2) = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q121",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule (1/2 + 1/4) × 8 em dois passos.",
+    "passos": [
+      "Quanto vale 1/2 + 1/4 (em fração irredutível)?",
+      "Quanto vale esse resultado multiplicado por 8?"
+    ],
+    "correta": [
+      "3/4",
+      "6"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      null
+    ],
+    "conta": "(1/2 + 1/4) × 8",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>, e <span class=\"frac\"><span>3</span><span>4</span></span> × 8 = 6.",
+    "explicacao_erro": "Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> e some com <span class=\"frac\"><span>1</span><span>4</span></span> para obter <span class=\"frac\"><span>3</span><span>4</span></span>. Depois multiplique por 8: 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q122",
+    "habilidade": "9N1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada operação com frações ao seu resultado.",
+    "correta": [
+      [
+        "1/3 + 1/3",
+        "2/3"
+      ],
+      [
+        "1/2 − 1/4",
+        "1/4"
+      ],
+      [
+        "2/5 × 5",
+        "2"
+      ],
+      [
+        "3/4 ÷ 3/4",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 1/3 + 1/3 = 2/3; 1/2 − 1/4 = 1/4; 2/5 × 5 = 2; e 3/4 ÷ 3/4 = 1.",
+    "explicacao_erro": "Lembre que todo número diferente de zero dividido por ele mesmo é 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q123",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os resultados destas contas em ordem crescente.",
+    "correta": [
+      "1,2 − 2",
+      "0 × 5,5",
+      "1,5 ÷ 3",
+      "0,4 + 0,5"
+    ],
+    "explicacao_acerto": "Correto! Os valores são −0,8; 0; 0,5 e 0,9.",
+    "explicacao_erro": "Calcule: 1,2 − 2 = −0,8; 0 × 5,5 = 0; 1,5 ÷ 3 = 0,5; e 0,4 + 0,5 = 0,9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q124",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um mergulhador estava a −8 metros e desceu mais 5 metros. A nova profundidade dele é ___.",
+    "alternativas": [
+      "−3 m",
+      "−13 m",
+      "3 m",
+      "13 m"
+    ],
+    "correta": "B",
+    "conta": "-8 - 5",
+    "explicacao_alternativas": {
+      "A": "−3 m seria se ele tivesse subido 5 metros.",
+      "C": "Abaixo do nível do mar é negativo, então não pode ser 3 m.",
+      "D": "13 m ignora o sinal negativo da profundidade."
+    },
+    "explicacao_acerto": "Correto! Descer 5 metros a partir de −8 é calcular −8 − 5 = −13 m.",
+    "explicacao_erro": "Como ele desceu mais, subtraia 5: −8 − 5 = −13 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q125",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque as operações com frações em ordem crescente de resultado.",
+    "correta": [
+      "−1/2 + 1/4",
+      "1/2 × 1/3",
+      "1/2 + 1/4",
+      "1/2 ÷ 1/4"
+    ],
+    "explicacao_acerto": "Correto! Os resultados são −1/4, 1/6, 3/4 e 2.",
+    "explicacao_erro": "Calcule: −1/2 + 1/4 = −1/4; 1/2 × 1/3 = 1/6; 1/2 + 1/4 = 3/4; e 1/2 ÷ 1/4 = 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q126",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma camiseta custa R$ 45,00 e teve desconto de R$ 9,00. Ana comprou 2 dessas camisetas. Calcule o total em dois passos.",
+    "passos": [
+      "Qual é o preço de 1 camiseta com desconto (em reais)?",
+      "Quanto Ana pagou pelas 2 camisetas (em reais)?"
+    ],
+    "correta": [
+      "36",
+      "72"
+    ],
+    "conta": "(45 - 9) × 2",
+    "explicacao_acerto": "Correto! 45 − 9 = R$ 36,00 por camiseta, e 36 × 2 = R$ 72,00 no total.",
+    "explicacao_erro": "Primeiro tire o desconto: 45 − 9 = 36. Depois multiplique por 2: 72.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q127",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Bruno calculou 36 ÷ 6 × 3. Toque na linha em que ele errou.",
+    "linhas": [
+      "36 ÷ 6 × 3",
+      "= 36 ÷ 18",
+      "= 2"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A expressão foi copiada corretamente.",
+      "3": "A divisão 36 ÷ 18 = 2 está certa a partir da linha anterior."
+    },
+    "explicacao_acerto": "Correto! Divisão e multiplicação têm a mesma prioridade e são feitas da esquerda para a direita: (36 ÷ 6) × 3 = 6 × 3 = 18.",
+    "explicacao_erro": "Faça da esquerda para a direita: primeiro 36 ÷ 6 = 6, depois 6 × 3 = 18.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q128",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele iria ___.",
+    "alternativas": [
+      "diminuir R$ 8,00.",
+      "diminuir R$ 2,00.",
+      "aumentar R$ 2,00.",
+      "aumentar R$ 8,00."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Pagar menos por caderno faz sobrar mais dinheiro, não menos.",
+      "B": "São 4 cadernos, não apenas 1, e o troco aumenta.",
+      "C": "Falta multiplicar a economia de R$ 2,00 pelos 4 cadernos."
+    },
+    "explicacao_acerto": "Correto! Cada um dos 4 cadernos ficaria R$ 2,00 mais barato: 4 × 2 = R$ 8,00 a mais de troco.",
+    "explicacao_erro": "Como são 4 cadernos, a economia total é 4 × R$ 2,00 = R$ 8,00, aumentando o troco nesse valor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q129",
+    "habilidade": "9N1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O resultado de (−6) × (−7) é ___.",
+    "alternativas": [
+      "42",
+      "−42",
+      "−13",
+      "13"
+    ],
+    "correta": "A",
+    "conta": "(-6) × (-7)",
+    "explicacao_alternativas": {
+      "B": "Sinais iguais na multiplicação dão positivo, não negativo.",
+      "C": "−13 é o resultado de somar −6 + (−7).",
+      "D": "13 soma os números em vez de multiplicar."
+    },
+    "explicacao_acerto": "Correto! Na multiplicação, sinais iguais resultam em positivo: (−6) × (−7) = 42.",
+    "explicacao_erro": "Multiplique 6 × 7 = 42 e use a regra de sinais: menos vezes menos dá mais (+42).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q130",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ao multiplicar 5 números reais negativos e 2 números reais positivos (nenhum igual a zero), o produto será ___.",
+    "alternativas": [
+      "positivo.",
+      "zero.",
+      "negativo.",
+      "maior que 1."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Só seria positivo se a quantidade de fatores negativos fosse par.",
+      "B": "Nenhum dos fatores é zero, então o produto não é zero.",
+      "D": "Não sabemos o módulo dos fatores; pode ficar entre −1 e 0."
+    },
+    "explicacao_acerto": "Correto! Como há uma quantidade ímpar de fatores negativos (5), o sinal final do produto é negativo.",
+    "explicacao_erro": "Conte os fatores negativos: 5 é ímpar, então o produto final é negativo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q131",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule (−12) ÷ (−3) − 5 × 2 em dois passos.",
+    "passos": [
+      "Quanto vale (−12) ÷ (−3)?",
+      "Quanto vale (−12) ÷ (−3) − 5 × 2?"
+    ],
+    "correta": [
+      "4",
+      "-6"
+    ],
+    "conta": "(-12) / (-3) - 5 × 2",
+    "explicacao_acerto": "Correto! (−12) ÷ (−3) = 4 e 5 × 2 = 10. Assim, 4 − 10 = −6.",
+    "explicacao_erro": "Primeiro faça (−12) ÷ (−3) = 4 e 5 × 2 = 10. Depois subtraia: 4 − 10 = −6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q132",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma receita pede 200 g de farinha, mas Júlia vai multiplicar todas as medidas por 1,5. Sem calcular o valor exato, a nova quantidade de farinha será ___.",
+    "alternativas": [
+      "maior que 200 g.",
+      "menor que 200 g.",
+      "igual a 200 g.",
+      "metade de 200 g."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Multiplicar por um número maior que 1 aumenta a quantidade.",
+      "C": "Só ficaria igual multiplicando por 1.",
+      "D": "Metade corresponderia a multiplicar por 0,5."
+    },
+    "explicacao_acerto": "Correto! Como 1,5 é maior que 1, a nova quantidade é maior que 200 g (200 × 1,5 = 300 g).",
+    "explicacao_erro": "Sempre que multiplicamos um valor positivo por um fator maior que 1, o resultado aumenta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

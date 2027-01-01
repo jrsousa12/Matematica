@@ -7,7 +7,7 @@ Marque `[x]` quando revisar e anote correções na linha "Obs.". Só aparecem as
 
 ### 9N1.5: Calcular as quatro operações com números reais
 
-90 questões (37 fáceis, 33 médias, 20 difíceis), 9 lição(ões).
+140 questões (62 fáceis, 48 médias, 30 difíceis), 9 lição(ões).
 
 ### Lição b01: Adição e subtração com números naturais (provisória)
 
@@ -1200,9 +1200,412 @@ Obs.: ____________________
     - Erro: Com o mesmo denominador, some só os numeradores: 4 + 3 = 7, sobre 10.
     - Obs.: ____________________
 
+- [ ] **9N1.5_q083** (análise do erro, difícil, fonte: ia) A tabela na figura mostra os valores de p e q. Lucas calculou p − q × (−2). Toque na linha em que ele errou.
+    - Linha 1: −3,5 − 1,5 × (−2) (por que está certa: Os valores p = −3,5 e q = 1,5 foram substituídos corretamente.)
+    - Linha 2: = −5 × (−2)  **(o erro está aqui)**
+    - Linha 3: = 10 (por que está certa: A multiplicação −5 × (−2) = 10 está certa. O erro ocorreu na linha anterior.)
+    - Acerto: Correto! A multiplicação vem antes da subtração: 1,5 × (−2) = −3, então −3,5 − (−3) = −0,5.
+    - Erro: Primeiro faça 1,5 × (−2) = −3. Depois calcule −3,5 − (−3) = −3,5 + 3 = −0,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q084** (ordenar, fácil, fonte: ia) A figura mostra quatro cartões com expressões numéricas. Coloque os resultados em ordem crescente.
+    - Ordem certa: A → C → D → B
+    - Acerto: Correto! A = −5, C = −1, D = 2 e B = 6, então a ordem crescente é A, C, D, B.
+    - Erro: Calcule cada cartão: A = −5, B = 6, C = −1 e D = 2. Do menor para o maior: A, C, D, B.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q085** (ordenar, fácil, fonte: ia) Na figura, cada barra inteira vale 1. Coloque em ordem crescente o resultado de somar cada parte pintada com 1/2.
+    - Ordem certa: C → A → B
+    - Acerto: Correto! C = 1/4, A = 2/4 e B = 3/4. Somando 1/2 a cada uma: C = 3/4, A = 1 e B = 5/4.
+    - Erro: Como todas recebem o mesmo valor (1/2), a ordem é a mesma das barras: C (1/4), A (2/4) e B (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q086** (ligar pares, média, fonte: ia) Observe os pontos A, B e C na reta numérica da figura. Ligue cada operação ao seu resultado.
+    - Par: A + C ↔ 1
+    - Par: C − A ↔ 5
+    - Par: A × B ↔ 2
+    - Par: B × C ↔ −3
+    - Acerto: Correto! Como A = −2, B = −1 e C = 3, temos A + C = 1, C − A = 5, A × B = 2 e B × C = −3.
+    - Erro: Leia os pontos na reta: A = −2, B = −1 e C = 3. Depois faça cada operação: 1, 5, 2 e −3.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q087** (lacuna, média, contextualizada, fonte: ia) A figura mostra a temperatura em duas cidades. A diferença entre a temperatura da cidade B e a da cidade A é ___.
+    - A) −12 °C (por que está errada: Esse valor corresponde a A − B, invertendo a ordem pedida no enunciado.)
+    - B) −2 °C (por que está errada: −2 °C é o resultado de 5 − 7, ignorando o sinal negativo de A.)
+    - C) 2 °C (por que está errada: 2 °C é a soma 7 + (−5), e não a diferença 7 − (−5).)
+    - D) 12 °C  **(correta)**
+    - Acerto: Correto! A = −5 °C e B = 7 °C. Calculando B − A: 7 − (−5) = 7 + 5 = 12 °C.
+    - Erro: Faça a temperatura de B menos a de A: 7 − (−5) = 7 + 5 = 12 °C.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q088** (ligar pares, fácil, contextualizada, fonte: ia) A tabela mostra os preços unitários de três itens de papelaria. Ligue cada compra ao valor total.
+    - Par: 2 lápis ↔ R$ 3,00
+    - Par: 1 caderno ↔ R$ 12,50
+    - Par: 2 borrachas ↔ R$ 4,00
+    - Par: 1 lápis + 1 borracha ↔ R$ 3,50
+    - Acerto: Correto! 2 × 1,50 = 3,00; 1 caderno = 12,50; 2 × 2,00 = 4,00; e 1,50 + 2,00 = 3,50.
+    - Erro: Use os preços da tabela: lápis R$ 1,50, borracha R$ 2,00 e caderno R$ 12,50.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q089** (predição, difícil, fonte: ia) Na figura, os pontos A e B são negativos. Se multiplicarmos A por B e depois dividirmos o resultado por um número negativo menor que −1, o resultado final será ___.
+    - A) negativo.  **(correta)**
+    - B) positivo. (por que está errada: A × B é positivo, mas dividir um positivo por um negativo gera um número negativo.)
+    - C) igual a zero. (por que está errada: O produto e o divisor são diferentes de zero, então o resultado não pode ser zero.)
+    - D) maior que A × B. (por que está errada: Como A × B é positivo e o resultado final é negativo, ele é menor que A × B.)
+    - Acerto: Correto! Negativo × negativo = positivo; dividindo por um negativo, o resultado volta a ser negativo.
+    - Erro: Primeiro A × B > 0 (dois negativos). Dividindo esse positivo por um negativo, o resultado é negativo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q090** (predição, difícil, contextualizada, fonte: ia) A figura mostra a placa retangular de um mural. Se a medida da base for dividida por 0,5 e a altura não mudar, o que acontecerá com a área?
+    - A) Vai cair pela metade. (por que está errada: Dividir por 0,5 não é o mesmo que dividir por 2; dividir por 0,5 dobra o valor.)
+    - B) Vai aumentar em 0,5 m². (por que está errada: A mudança é por divisão, não por soma de 0,5.)
+    - C) Vai dobrar.  **(correta)**
+    - D) Vai ficar igual. (por que está errada: O fator 0,5 altera a base e, portanto, altera a área.)
+    - Acerto: Correto! Dividir um número por 0,5 equivale a multiplicá-lo por 2, então a base e a área dobram.
+    - Erro: Dividir por 0,5 é multiplicar por 2. Se a base dobra e a altura fica igual, a área dobra.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q091** (cálculo guiado, fácil, fonte: ia) Observe os pontos A e B na reta numérica da figura. Calcule 2 × A + B em dois passos.
+    - Passo 1: Quanto vale 2 × A? → **-6**
+    - Passo 2: Quanto vale 2 × A + B? → **-4**
+    - Acerto: Correto! A = −3 e B = 2. Então 2 × (−3) = −6 e −6 + 2 = −4.
+    - Erro: Leia A = −3 e B = 2 na reta. Primeiro faça 2 × (−3) = −6, depois −6 + 2 = −4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q092** (cálculo guiado, média, contextualizada, fonte: ia) A figura mostra a planta de um tapete retangular. Uma loja vai fazer dois tapetes iguais a esse. Calcule a área em dois passos.
+    - Passo 1: Qual é a área (em m²)? → **6**
+    - Passo 2: Qual é a área dos dois tapetes juntos (em m²)? → **12**
+    - Acerto: Correto! A área é 2,5 × 2,4 = 6 m², e os dois tapetes juntos têm 12 m².
+    - Erro: Multiplique as medidas: 2,5 × 2,4 = 6 m². Depois dobre: 2 × 6 = 12 m².
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q093** (ligar pares, fácil, fonte: ia) A figura mostra duas barras divididas em partes iguais. Ligue cada expressão ao seu resultado em fração.
+    - Par: A + B ↔ 7/8
+    - Par: A − B ↔ 3/8
+    - Par: 1 − B ↔ 3/4
+    - Acerto: Correto! A = 5/8 e B = 2/8. Assim, A + B = 7/8, A − B = 3/8 e 1 − B = 6/8 = 3/4.
+    - Erro: Conte os oitavos: A = 5/8 e B = 2/8. Somando dá 7/8, subtraindo dá 3/8 e 1 − 2/8 = 6/8 = 3/4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q094** (ligar pares, fácil, fonte: ia) Ligue cada operação com decimais ao seu resultado.
+    - Par: 1,2 + 0,8 ↔ 2
+    - Par: 3,5 − 1,2 ↔ 2,3
+    - Par: 0,5 × 6 ↔ 3
+    - Par: 4,8 ÷ 2 ↔ 2,4
+    - Acerto: Correto! 1,2 + 0,8 = 2; 3,5 − 1,2 = 2,3; 0,5 × 6 = 3; e 4,8 ÷ 2 = 2,4.
+    - Erro: Alinhe as vírgulas na soma e na subtração, e lembre que multiplicar por 0,5 é tirar a metade.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q095** (cálculo guiado, fácil, fonte: ia) Calcule 15 − 3 × (−2) em dois passos.
+    - Passo 1: Quanto vale 3 × (−2)? → **-6**
+    - Passo 2: Quanto vale 15 − (−6)? → **21**
+    - Acerto: Correto! 3 × (−2) = −6, e 15 − (−6) = 15 + 6 = 21.
+    - Erro: Multiplique primeiro: 3 × (−2) = −6. Depois faça 15 − (−6) = 21.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q096** (análise do erro, fácil, fonte: ia) Beatriz calculou (−12) ÷ 4 + 5. Toque na linha em que ela errou.
+    - Linha 1: (−12) ÷ 4 + 5 (por que está certa: A expressão do enunciado foi copiada corretamente.)
+    - Linha 2: = 3 + 5  **(o erro está aqui)**
+    - Linha 3: = 8 (por que está certa: A soma 3 + 5 = 8 está certa; o erro ocorreu no sinal da linha anterior.)
+    - Acerto: Correto! Negativo dividido por positivo dá negativo: (−12) ÷ 4 = −3. O certo é −3 + 5 = 2.
+    - Erro: Na divisão, sinais diferentes dão resultado negativo: (−12) ÷ 4 = −3. Depois, −3 + 5 = 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q097** (lacuna, difícil, fonte: ia) A balança da figura está em equilíbrio. O valor de x é ___.
+    - A) −3,5 (por que está errada: Esse valor viria de (−1 − 6) ÷ 2 = −3,5, trocando o sinal do 1.)
+    - B) −2,5  **(correta)**
+    - C) 2,5 (por que está errada: 2,5 ignora o sinal negativo ao resolver 2x = −5.)
+    - D) 3,5 (por que está errada: 3,5 soma 1 + 6 em vez de subtrair 6 de 1.)
+    - Acerto: Correto! De 2x + 6 = 1, tiramos 2x = −5 e x = −5 ÷ 2 = −2,5.
+    - Erro: Como a balança está equilibrada, 2x + 6 = 1. Logo 2x = 1 − 6 = −5 e x = −2,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q098** (lacuna, fácil, fonte: ia) O resultado de −7,5 + 2,5 é ___.
+    - A) −10 (por que está errada: −10 acontece quando se soma 7,5 + 2,5 e mantém o sinal negativo.)
+    - B) −5,5 (por que está errada: −5,5 erra a subtração dos décimos (0,5 − 0,5 = 0).)
+    - C) −5  **(correta)**
+    - D) 5 (por que está errada: O número negativo tem maior módulo, então o resultado continua negativo.)
+    - Acerto: Correto! Como os sinais são diferentes, subtraímos 7,5 − 2,5 = 5 e mantemos o sinal de −7,5: −5.
+    - Erro: Subtraia os valores absolutos (7,5 − 2,5 = 5) e mantenha o sinal do maior módulo: −5.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q099** (ordenar, média, fonte: ia) Observe os quatro pontos no plano cartesiano da figura. Coloque em ordem crescente o valor de x + y de cada ponto.
+    - Ordem certa: B → D → A → C
+    - Acerto: Correto! B(−3, −1) dá −4; D(2, −3) dá −1; A(−1, 2) dá 1; e C(3, 2) dá 5.
+    - Erro: Some as coordenadas de cada ponto: B = −4, D = −1, A = 1 e C = 5. Ordem: B, D, A, C.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q100** (análise do erro, média, fonte: ia) Com base nas barras da figura, Pedro somou A + B. Toque na linha em que ele errou.
+    - Linha 1: (1/2) + (1/4) (por que está certa: As frações representadas pelas barras são mesmo 1/2 e 1/4.)
+    - Linha 2: = (2/6)  **(o erro está aqui)**
+    - Linha 3: = (1/3) (por que está certa: A simplificação de 2/6 para 1/3 está certa; o erro aconteceu antes.)
+    - Acerto: Correto! Não se somam denominadores. O certo é (2/4) + (1/4) = (3/4).
+    - Erro: Troque (1/2) por (2/4) para igualar os denominadores: (2/4) + (1/4) = (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q101** (ordenar, média, contextualizada, fonte: ia) O gráfico mostra o consumo diário de água (em litros) de um jardim em três dias. Coloque em ordem crescente o valor de metade do consumo de cada dia.
+    - Ordem certa: Ter → Seg → Qua
+    - Acerto: Correto! Terça: 20 ÷ 2 = 10 L; Segunda: 30 ÷ 2 = 15 L; Quarta: 40 ÷ 2 = 20 L.
+    - Erro: Divida cada barra por 2: Ter = 10 L, Seg = 15 L e Qua = 20 L.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q102** (ligar pares, fácil, fonte: ia) Ligue cada expressão com números inteiros ao seu resultado.
+    - Par: (−4) + (−5) ↔ −9
+    - Par: (−4) × (−5) ↔ 20
+    - Par: (−4) − (−5) ↔ 1
+    - Par: (−20) ÷ 4 ↔ −5
+    - Acerto: Correto! −4 − 5 = −9; (−4) × (−5) = 20; −4 + 5 = 1; e (−20) ÷ 4 = −5.
+    - Erro: Revise a regra de sinais: sinais iguais dão positivo na multiplicação e divisão; sinais diferentes dão negativo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q103** (ligar pares, fácil, fonte: ia) Ligue cada multiplicação ou divisão por 10, 100 ou 0,1 ao resultado.
+    - Par: 3,4 × 10 ↔ 34
+    - Par: 3,4 ÷ 10 ↔ 0,34
+    - Par: 0,034 × 100 ↔ 3,4
+    - Par: 3,4 × 100 ↔ 340
+    - Acerto: Correto! Multiplicar por 10 ou 100 anda a vírgula para a direita; dividir por 10 anda para a esquerda.
+    - Erro: Conte as casas decimais: ×10 move 1 casa à direita, ×100 move 2 casas à direita e ÷10 move 1 casa à esquerda.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q104** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra três movimentações bancárias de Marta. Depois das três movimentações, se o saldo inicial era R$ 100,00, o saldo final é ___.
+    - A) R$ 56,50 (por que está errada: Desconta duas vezes a compra de R$ 29,00.)
+    - B) R$ 75,50 (por que está errada: R$ 75,50 erra em R$ 10,00 na soma das duas retiradas.)
+    - C) R$ 85,50  **(correta)**
+    - D) R$ 114,50 (por que está errada: R$ 114,50 soma o saldo líquido (+14,50) em vez de subtrair (−14,50).)
+    - Acerto: Correto! 100 − 45,50 + 60 − 29 = 85,50.
+    - Erro: Faça em partes: 100 − 45,50 = 54,50; 54,50 + 60 = 114,50; 114,50 − 29 = R$ 85,50.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q105** (predição, fácil, fonte: ia) Ao multiplicar um número positivo qualquer por −1, o que acontece com ele?
+    - A) Ele vira zero. (por que está errada: Só dá zero quando se multiplica por 0.)
+    - B) Ele troca de sinal e fica negativo.  **(correta)**
+    - C) Ele fica duas vezes maior. (por que está errada: Multiplicar por 1 não muda o valor absoluto.)
+    - D) Ele continua exatamente igual. (por que está errada: O sinal negativo altera um número positivo para negativo.)
+    - Acerto: Correto! Multiplicar por −1 mantém o valor absoluto e troca o sinal: por exemplo, 7 × (−1) = −7.
+    - Erro: Multiplicar por −1 gera o oposto do número, ou seja, troca o sinal para negativo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q106** (lacuna, média, fonte: ia) Na reta numérica da figura, cada unidade está dividida ao meio. O produto A × B é igual a ___.
+    - A) −3,5 (por que está errada: −3,5 vem de −1,5 − 2, subtraindo em vez de multiplicar.)
+    - B) −2,5 (por que está errada: −2,5 vem de somar −1,5 − 1 em vez de multiplicar.)
+    - C) −1,5 (por que está errada: −1,5 é apenas o valor de A, esquecendo de multiplicar por B = 2.)
+    - D) −3  **(correta)**
+    - Acerto: Correto! A = −1,5 e B = 2, então A × B = (−1,5) × 2 = −3.
+    - Erro: Na reta, A está em −1,5 e B está em 2. Multiplicando: (−1,5) × 2 = −3.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q107** (predição, difícil, fonte: ia) A figura mostra a fração A em uma barra. Se dividirmos A por uma fração própria (entre 0 e 1), o resultado será ___.
+    - A) maior que A.  **(correta)**
+    - B) menor que A. (por que está errada: Dividir por um número entre 0 e 1 aumenta o resultado, não diminui.)
+    - C) sempre menor que 1. (por que está errada: Por exemplo, (3/5) ÷ (1/2) = 6/5, que é maior que 1.)
+    - D) igual a 0. (por que está errada: Dividir uma fração positiva por outra positiva nunca dá zero.)
+    - Acerto: Correto! Dividir por um número entre 0 e 1 equivale a multiplicar por um número maior que 1, então o resultado fica maior que A.
+    - Erro: Sempre que dividimos um número positivo por um valor entre 0 e 1, o quociente é maior que o dividendo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q108** (cálculo guiado, fácil, fonte: ia) Calcule 2,4 + 3,6 ÷ 2 em dois passos.
+    - Passo 1: Quanto vale 3,6 ÷ 2? → **1,8**
+    - Passo 2: Quanto vale 2,4 + 1,8? → **4,2**
+    - Acerto: Correto! Primeiro 3,6 ÷ 2 = 1,8, e depois 2,4 + 1,8 = 4,2.
+    - Erro: Resolva a divisão antes da soma: 3,6 ÷ 2 = 1,8. Somando com 2,4 dá 4,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q109** (lacuna, difícil, fonte: ia) Os valores de a, b e c estão na tabela da figura. O resultado de a ÷ b + c é ___.
+    - A) (5/4)  **(correta)**
+    - B) (1/8) (por que está errada: 1/8 resulta de multiplicar 3/4 × 1/2 e depois subtrair 1/4, invertendo a operação.)
+    - C) (3/2) (por que está errada: 3/2 é apenas a ÷ b, esquecendo de somar c = −1/4.)
+    - D) (7/4) (por que está errada: 7/4 soma +1/4 em vez de −1/4.)
+    - Acerto: Correto! Primeiro (3/4) ÷ (1/2) = 3/2 = 6/4. Depois 6/4 + (−1/4) = (5/4).
+    - Erro: Multiplique 3/4 pelo inverso de 1/2 (que é 2), obtendo 3/2 = 6/4. Depois subtraia 1/4 para chegar a (5/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q110** (análise do erro, fácil, fonte: ia) Tiago calculou 1,5 + 2,35. Toque na linha em que ele errou.
+    - Linha 1: 1,5 + 2,35 (por que está certa: A conta inicial está copiada certa.)
+    - Linha 2: = 1,50 + 2,35 (por que está certa: Acrescentar zero à direita em 1,5 para virar 1,50 está correto.)
+    - Linha 3: = 3,40  **(o erro está aqui)**
+    - Acerto: Correto! 1,50 + 2,35 = 3,85, não 3,40 (0,50 + 0,35 = 0,85, e não 0,40).
+    - Erro: Alinhe as casas decimais: 1,50 + 2,35 = 3,85.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q111** (ordenar, fácil, fonte: ia) Coloque as expressões abaixo em ordem crescente de resultado.
+    - Ordem certa: −3 − 4 → −2 × 3 → 1 − 5 → 0 + 2
+    - Acerto: Correto! Os resultados são −7, −6, −4 e 2, em ordem crescente.
+    - Erro: Calcule cada uma: −3 − 4 = −7, −2 × 3 = −6, 1 − 5 = −4 e 0 + 2 = 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q112** (cálculo guiado, difícil, fonte: ia) Observe os pontos A e B no plano cartesiano da figura. Se x_A e y_B são respectivamente a abscissa de A e a ordenada de B, calcule (x_A × y_B) ÷ (−0,5) em dois passos.
+    - Passo 1: Quanto vale x_A × y_B? → **-6**
+    - Passo 2: Quanto vale (x_A × y_B) ÷ (−0,5)? → **12**
+    - Acerto: Correto! A(2, 1) tem x_A = 2 e B(−1, −3) tem y_B = −3. Assim, 2 × (−3) = −6 e (−6) ÷ (−0,5) = 12.
+    - Erro: Leia x_A = 2 e y_B = −3 no gráfico. Multiplique (2 × −3 = −6) e divida por −0,5, obtendo 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q113** (ordenar, média, fonte: ia) A figura mostra quatro cartões com multiplicações e divisões. Coloque em ordem crescente os seus resultados.
+    - Ordem certa: D → A → C → B
+    - Acerto: Correto! D = −6, A = −2, C = 1 e B = 4.
+    - Erro: Calcule cada cartão: A = −2, B = 4, C = 1 e D = −6. Ordem crescente: D, A, C, B.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q114** (análise do erro, média, fonte: ia) A figura mostra os valores de m e n. Ana calculou (m − n) ÷ 2. Toque na linha em que ela errou.
+    - Linha 1: (−6 − (−4)) ÷ 2 (por que está certa: Os valores m = −6 e n = −4 foram substituídos corretamente.)
+    - Linha 2: = (−6 − 4) ÷ 2  **(o erro está aqui)**
+    - Linha 3: = (−10) ÷ 2 (por que está certa: A partir de −6 − 4, obter −10 está coerente com o erro da linha 2.)
+    - Linha 4: = −5 (por que está certa: A divisão (−10) ÷ 2 = −5 está certa em relação à linha 3.)
+    - Acerto: Correto! Subtrair um negativo vira soma: −6 − (−4) = −6 + 4 = −2, e (−2) ÷ 2 = −1.
+    - Erro: Na linha 2, −(−4) vira +4. Então (−6 + 4) ÷ 2 = (−2) ÷ 2 = −1.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q115** (lacuna, média, contextualizada, fonte: ia) A tabela mostra as notas de uma prova de matemática e seus pesos. Se o resultado final é a soma dos produtos (nota × peso) dividida por 10, o valor obtido é ___.
+    - A) 6,4 (por que está errada: 6,4 erra a multiplicação de 8 × 4 ou 7 × 6.)
+    - B) 7,4  **(correta)**
+    - C) 8,0 (por que está errada: 8,0 é só a nota da Parte 1.)
+    - D) 8,4 (por que está errada: 8,4 soma uma dezena a mais antes de dividir por 10.)
+    - Acerto: Correto! (8 × 4 + 7 × 6) ÷ 10 = (32 + 42) ÷ 10 = 74 ÷ 10 = 7,4.
+    - Erro: Multiplique cada nota pelo peso: 8 × 4 = 32 e 7 × 6 = 42. Some (74) e divida por 10: 7,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q116** (ligar pares, difícil, fonte: ia) Observe os valores de A e B na reta numérica da figura. Ligue cada expressão ao seu resultado.
+    - Par: A + B ↔ −1
+    - Par: B − A ↔ 4
+    - Par: A × B ↔ −3,75
+    - Par: B ÷ (−0,5) ↔ −3
+    - Acerto: Correto! A = −2,5 e B = 1,5. Logo A + B = −1, B − A = 4, A × B = −3,75 e B ÷ (−0,5) = −3.
+    - Erro: Na reta, A = −2,5 e B = 1,5. Faça cada conta com cuidado nos sinais e na vírgula.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q117** (predição, média, contextualizada, fonte: ia) O gráfico mostra a temperatura medida em três horários. Se a temperatura das 18h for multiplicada por −2, o novo valor será ___.
+    - A) positivo e maior que 6 °C. (por que está errada: O valor exato é 6 °C, não maior que 6 °C.)
+    - B) igual a zero. (por que está errada: Nenhum dos fatores é zero.)
+    - C) negativo e menor que −6 °C. (por que está errada: Como a temperatura às 18h é negativa, multiplicar por −2 gera um resultado positivo.)
+    - D) positivo e igual a 6 °C.  **(correta)**
+    - Acerto: Correto! Às 18h está −3 °C; multiplicando por −2: (−3) × (−2) = +6 °C.
+    - Erro: A temperatura das 18h é −3 °C. Multiplicar dois números negativos dá positivo: (−3) × (−2) = 6 °C.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q118** (análise do erro, fácil, fonte: ia) Sofia calculou 2 × 5 − 3 × 2. Toque na linha em que ela errou.
+    - Linha 1: 2 × 5 − 3 × 2 (por que está certa: A expressão foi copiada corretamente.)
+    - Linha 2: = 10 − 3 × 2 (por que está certa: A multiplicação 2 × 5 = 10 está correta.)
+    - Linha 3: = 7 × 2  **(o erro está aqui)**
+    - Linha 4: = 14 (por que está certa: A conta 7 × 2 = 14 está certa a partir da linha anterior.)
+    - Acerto: Correto! A multiplicação 3 × 2 vem antes da subtração. O certo é 10 − 6 = 4.
+    - Erro: Na linha 3, não faça 10 − 3 antes de multiplicar 3 × 2. O certo é 10 − 6 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q119** (predição, fácil, fonte: ia) Um aluno vai somar dois números negativos. Sem fazer a conta, o resultado sempre será ___.
+    - A) positivo. (por que está errada: Dois negativos só dão positivo na multiplicação ou divisão, nunca na soma.)
+    - B) negativo.  **(correta)**
+    - C) zero. (por que está errada: A soma de dois negativos é sempre menor que zero.)
+    - D) maior que os dois números. (por que está errada: O resultado é sempre menor que cada um dos dois números somados.)
+    - Acerto: Correto! Somar dois números negativos é juntar duas perdas: o resultado continua negativo.
+    - Erro: Na adição de dois números negativos, somamos os valores e mantemos o sinal negativo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q120** (análise do erro, média, fonte: ia) André calculou (−2) × (3 − 5). Toque na linha em que ele errou.
+    - Linha 1: (−2) × (3 − 5) (por que está certa: A expressão foi copiada certa.)
+    - Linha 2: = (−2) × 2  **(o erro está aqui)**
+    - Linha 3: = −4 (por que está certa: A multiplicação (−2) × 2 = −4 está correta em relação à linha 2.)
+    - Acerto: Correto! Dentro dos parênteses, 3 − 5 = −2 (e não +2). O certo é (−2) × (−2) = 4.
+    - Erro: Calcule 3 − 5 = −2. Depois faça (−2) × (−2) = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q121** (cálculo guiado, média, fonte: ia) Calcule (1/2 + 1/4) × 8 em dois passos.
+    - Passo 1: Quanto vale 1/2 + 1/4 (em fração irredutível)? → **3/4** (forma pedida: fracao_irredutivel)
+    - Passo 2: Quanto vale esse resultado multiplicado por 8? → **6**
+    - Acerto: Correto! (1/2) + (1/4) = (3/4), e (3/4) × 8 = 6.
+    - Erro: Troque (1/2) por (2/4) e some com (1/4) para obter (3/4). Depois multiplique por 8: 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q122** (ligar pares, fácil, fonte: ia) Ligue cada operação com frações ao seu resultado.
+    - Par: 1/3 + 1/3 ↔ 2/3
+    - Par: 1/2 − 1/4 ↔ 1/4
+    - Par: 2/5 × 5 ↔ 2
+    - Par: 3/4 ÷ 3/4 ↔ 1
+    - Acerto: Correto! 1/3 + 1/3 = 2/3; 1/2 − 1/4 = 1/4; 2/5 × 5 = 2; e 3/4 ÷ 3/4 = 1.
+    - Erro: Lembre que todo número diferente de zero dividido por ele mesmo é 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q123** (ordenar, fácil, fonte: ia) Coloque os resultados destas contas em ordem crescente.
+    - Ordem certa: 1,2 − 2 → 0 × 5,5 → 1,5 ÷ 3 → 0,4 + 0,5
+    - Acerto: Correto! Os valores são −0,8; 0; 0,5 e 0,9.
+    - Erro: Calcule: 1,2 − 2 = −0,8; 0 × 5,5 = 0; 1,5 ÷ 3 = 0,5; e 0,4 + 0,5 = 0,9.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q124** (lacuna, fácil, contextualizada, fonte: ia) Um mergulhador estava a −8 metros e desceu mais 5 metros. A nova profundidade dele é ___.
+    - A) −3 m (por que está errada: −3 m seria se ele tivesse subido 5 metros.)
+    - B) −13 m  **(correta)**
+    - C) 3 m (por que está errada: Abaixo do nível do mar é negativo, então não pode ser 3 m.)
+    - D) 13 m (por que está errada: 13 m ignora o sinal negativo da profundidade.)
+    - Acerto: Correto! Descer 5 metros a partir de −8 é calcular −8 − 5 = −13 m.
+    - Erro: Como ele desceu mais, subtraia 5: −8 − 5 = −13 m.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q125** (ordenar, média, fonte: ia) Coloque as operações com frações em ordem crescente de resultado.
+    - Ordem certa: −1/2 + 1/4 → 1/2 × 1/3 → 1/2 + 1/4 → 1/2 ÷ 1/4
+    - Acerto: Correto! Os resultados são −1/4, 1/6, 3/4 e 2.
+    - Erro: Calcule: −1/2 + 1/4 = −1/4; 1/2 × 1/3 = 1/6; 1/2 + 1/4 = 3/4; e 1/2 ÷ 1/4 = 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q126** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma camiseta custa R$ 45,00 e teve desconto de R$ 9,00. Ana comprou 2 dessas camisetas. Calcule o total em dois passos.
+    - Passo 1: Qual é o preço de 1 camiseta com desconto (em reais)? → **36**
+    - Passo 2: Quanto Ana pagou pelas 2 camisetas (em reais)? → **72**
+    - Acerto: Correto! 45 − 9 = R$ 36,00 por camiseta, e 36 × 2 = R$ 72,00 no total.
+    - Erro: Primeiro tire o desconto: 45 − 9 = 36. Depois multiplique por 2: 72.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q127** (análise do erro, fácil, fonte: ia) Bruno calculou 36 ÷ 6 × 3. Toque na linha em que ele errou.
+    - Linha 1: 36 ÷ 6 × 3 (por que está certa: A expressão foi copiada corretamente.)
+    - Linha 2: = 36 ÷ 18  **(o erro está aqui)**
+    - Linha 3: = 2 (por que está certa: A divisão 36 ÷ 18 = 2 está certa a partir da linha anterior.)
+    - Acerto: Correto! Divisão e multiplicação têm a mesma prioridade e são feitas da esquerda para a direita: (36 ÷ 6) × 3 = 6 × 3 = 18.
+    - Erro: Faça da esquerda para a direita: primeiro 36 ÷ 6 = 6, depois 6 × 3 = 18.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q128** (predição, fácil, contextualizada, fonte: ia) Carlos tem R$ 50,00 e vai comprar 4 cadernos iguais. Se cada caderno custasse R$ 2,00 a menos, o troco dele iria ___.
+    - A) diminuir R$ 8,00. (por que está errada: Pagar menos por caderno faz sobrar mais dinheiro, não menos.)
+    - B) diminuir R$ 2,00. (por que está errada: São 4 cadernos, não apenas 1, e o troco aumenta.)
+    - C) aumentar R$ 2,00. (por que está errada: Falta multiplicar a economia de R$ 2,00 pelos 4 cadernos.)
+    - D) aumentar R$ 8,00.  **(correta)**
+    - Acerto: Correto! Cada um dos 4 cadernos ficaria R$ 2,00 mais barato: 4 × 2 = R$ 8,00 a mais de troco.
+    - Erro: Como são 4 cadernos, a economia total é 4 × R$ 2,00 = R$ 8,00, aumentando o troco nesse valor.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q129** (lacuna, fácil, fonte: ia) O resultado de (−6) × (−7) é ___.
+    - A) 42  **(correta)**
+    - B) −42 (por que está errada: Sinais iguais na multiplicação dão positivo, não negativo.)
+    - C) −13 (por que está errada: −13 é o resultado de somar −6 + (−7).)
+    - D) 13 (por que está errada: 13 soma os números em vez de multiplicar.)
+    - Acerto: Correto! Na multiplicação, sinais iguais resultam em positivo: (−6) × (−7) = 42.
+    - Erro: Multiplique 6 × 7 = 42 e use a regra de sinais: menos vezes menos dá mais (+42).
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q130** (predição, difícil, fonte: ia) Ao multiplicar 5 números reais negativos e 2 números reais positivos (nenhum igual a zero), o produto será ___.
+    - A) positivo. (por que está errada: Só seria positivo se a quantidade de fatores negativos fosse par.)
+    - B) zero. (por que está errada: Nenhum dos fatores é zero, então o produto não é zero.)
+    - C) negativo.  **(correta)**
+    - D) maior que 1. (por que está errada: Não sabemos o módulo dos fatores; pode ficar entre −1 e 0.)
+    - Acerto: Correto! Como há uma quantidade ímpar de fatores negativos (5), o sinal final do produto é negativo.
+    - Erro: Conte os fatores negativos: 5 é ímpar, então o produto final é negativo.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q131** (cálculo guiado, média, fonte: ia) Calcule (−12) ÷ (−3) − 5 × 2 em dois passos.
+    - Passo 1: Quanto vale (−12) ÷ (−3)? → **4**
+    - Passo 2: Quanto vale (−12) ÷ (−3) − 5 × 2? → **-6**
+    - Acerto: Correto! (−12) ÷ (−3) = 4 e 5 × 2 = 10. Assim, 4 − 10 = −6.
+    - Erro: Primeiro faça (−12) ÷ (−3) = 4 e 5 × 2 = 10. Depois subtraia: 4 − 10 = −6.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q132** (predição, fácil, contextualizada, fonte: ia) Uma receita pede 200 g de farinha, mas Júlia vai multiplicar todas as medidas por 1,5. Sem calcular o valor exato, a nova quantidade de farinha será ___.
+    - A) maior que 200 g.  **(correta)**
+    - B) menor que 200 g. (por que está errada: Multiplicar por um número maior que 1 aumenta a quantidade.)
+    - C) igual a 200 g. (por que está errada: Só ficaria igual multiplicando por 1.)
+    - D) metade de 200 g. (por que está errada: Metade corresponderia a multiplicar por 0,5.)
+    - Acerto: Correto! Como 1,5 é maior que 1, a nova quantidade é maior que 200 g (200 × 1,5 = 300 g).
+    - Erro: Sempre que multiplicamos um valor positivo por um fator maior que 1, o resultado aumenta.
+    - Obs.: ____________________
+
 ### 9N2.1: Problemas com as operações
 
-101 questões (40 fáceis, 37 médias, 24 difíceis), 2 lição(ões).
+151 questões (65 fáceis, 52 médias, 34 difíceis), 2 lição(ões).
 
 ### Lição 9N2.1_l01: Problemas com as quatro operações
 
@@ -2201,9 +2604,412 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 300,00. Some o valor inicial (300) ao economizado em 10 meses (900) e subtraia da meta (1.500).
     - Obs.: ____________________
 
+- [ ] **9N2.1_q089** (análise do erro, difícil, fonte: ia) A tabela mostra dois números em notação científica. Lucas tentou somar A + B. Toque na linha em que ele errou.
+    - Linha 1: A + B = 3 × 10⁴ + 2 × 10³ (por que está certa: Os valores de A e B foram copiados corretamente da tabela.)
+    - Linha 2: = (3 + 2) × 10⁴  **(o erro está aqui)**
+    - Linha 3: = 5 × 10⁴ (por que está certa: A simplificação (3 + 2) × 10⁴ = 5 × 10⁴ segue a linha 2.)
+    - Acerto: Correto! Não podemos somar os coeficientes com expoentes diferentes: 2 × 10³ = 0,2 × 10⁴, então a soma é 3,2 × 10⁴.
+    - Erro: Iguale as potências de 10 antes de somar: 3 × 10⁴ + 0,2 × 10⁴ = 3,2 × 10⁴.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q090** (ordenar, fácil, fonte: ia) Os cartões da figura mostram potências. Coloque os cartões em ordem crescente de valor.
+    - Ordem certa: B → D → A → C
+    - Acerto: Correto! B = 1, D = 4, A = 8 e C = 9.
+    - Erro: Calcule cada potência: A = 2³ = 8, B = 5⁰ = 1, C = 3² = 9 e D = 2² = 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q091** (cálculo guiado, fácil, contextualizada, fonte: ia) O quadrado da figura representa um pequeno pátio de área 25 m². Descubra o lado e o perímetro em dois passos.
+    - Passo 1: Quanto mede cada lado do quadrado (em m)? → **5**
+    - Passo 2: Qual é o perímetro total do pátio (em m)? → **20**
+    - Acerto: Correto! Como 5 × 5 = 25, o lado mede 5 m e o perímetro é 4 × 5 = 20 m.
+    - Erro: Tire a raiz quadrada de 25 para achar o lado (5 m). Depois multiplique por 4 para achar o perímetro: 20 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q092** (análise do erro, fácil, fonte: ia) A figura mostra um quadrado de lado 6 cm. Pedro calculou a área. Toque na linha em que ele errou.
+    - Linha 1: Área = lado² (por que está certa: A fórmula da área do quadrado está certa.)
+    - Linha 2: = 6² (por que está certa: Substituir o lado por 6 está certo.)
+    - Linha 3: = 6 × 2  **(o erro está aqui)**
+    - Linha 4: = 12 cm² (por que está certa: 6 × 2 = 12 segue a conta errada da linha 3.)
+    - Acerto: Correto! 6² significa 6 × 6 = 36 cm², e não 6 × 2.
+    - Erro: Elevado ao quadrado é multiplicar o número por ele mesmo: 6 × 6 = 36 cm².
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q093** (análise do erro, difícil, fonte: ia) A tabela mostra um número em notação científica. Clara elevou N ao quadrado. Toque na linha em que ela errou.
+    - Linha 1: N² = (3 × 10⁴)² (por que está certa: A expressão inicial está copiada corretamente.)
+    - Linha 2: = 3² × (10⁴)² (por que está certa: Distribuir o expoente 2 para o 3 e para o 10⁴ está correto.)
+    - Linha 3: = 9 × 10⁶  **(o erro está aqui)**
+    - Acerto: Correto! Em potência de potência, multiplicam-se os expoentes: (10⁴)² = 10⁸. O certo é 9 × 10⁸.
+    - Erro: Multiplique os expoentes: 4 × 2 = 8 (não 4 + 2 = 6). Resultado: 9 × 10⁸.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q094** (ordenar, média, fonte: ia) A tabela mostra quatro medidas em notação científica. Coloque as letras em ordem crescente.
+    - Ordem certa: C → A → D → B
+    - Acerto: Correto! C = 0,004; A = 0,05; D = 200; e B = 3.000.
+    - Erro: Compare primeiro as potências de 10: 10⁻³ (C) < 10⁻² (A) < 10² (D) < 10³ (B).
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q095** (ordenar, fácil, fonte: ia) Os cartões da figura mostram raízes quadradas. Coloque-os em ordem crescente.
+    - Ordem certa: C → A → D → B
+    - Acerto: Correto! √16 = 4, √36 = 6, √49 = 7 e √100 = 10.
+    - Erro: Calcule cada raiz: A = 6, B = 10, C = 4 e D = 7.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q096** (ligar pares, média, fonte: ia) A tabela mostra quatro números decimais grandes ou pequenos. Ligue cada letra à sua notação científica.
+    - Par: A ↔ 4 × 10³
+    - Par: B ↔ 4 × 10⁻³
+    - Par: C ↔ 2,5 × 10⁴
+    - Par: D ↔ 2,5 × 10⁻²
+    - Acerto: Correto! Conte quantas casas a vírgula andou: 3 à esquerda (+3), 3 à direita (−3), 4 à esquerda (+4) e 2 à direita (−2).
+    - Erro: Andar a vírgula à esquerda gera expoente positivo; andar à direita gera expoente negativo.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q097** (lacuna, média, contextualizada, fonte: ia) A tabela mostra as áreas de dois terrenos quadrados. A soma dos lados dos dois terrenos mede ___.
+    - A) 17 m  **(correta)**
+    - B) 13 m (por que está errada: 13 m corresponde a √64 + √25, não √81.)
+    - C) 15 m (por que está errada: 15 m erra uma das raízes quadradas.)
+    - D) 19 m (por que está errada: 19 m erra o lado do terreno de 81 m² ou de 64 m².)
+    - Acerto: Correto! √64 = 8 m e √81 = 9 m. A soma dos lados é 8 + 9 = 17 m.
+    - Erro: Tire a raiz de cada área: √64 = 8 m e √81 = 9 m. Somando: 17 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q098** (predição, fácil, fonte: ia) A figura mostra um quadrado de lado 4 cm. Se o lado dobrar para 8 cm, o que acontecerá com a área?
+    - A) Vai dobrar. (por que está errada: Quem dobra é o perímetro, não a área.)
+    - B) Vai triplicar. (por que está errada: A área cresce com o quadrado do fator (2² = 4).)
+    - C) Vai ficar quatro vezes maior.  **(correta)**
+    - D) Vai continuar igual. (por que está errada: Mudar o lado sempre muda a área.)
+    - Acerto: Correto! 4² = 16 cm² e 8² = 64 cm²: a área fica 4 vezes maior.
+    - Erro: Como a área depende do lado ao quadrado, dobrar o lado multiplica a área por 2² = 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q099** (predição, média, fonte: ia) A tabela mostra um número em notação científica. Se multiplicarmos esse número por 10², o expoente da potência de 10 vai ___.
+    - A) diminuir 2 unidades. (por que está errada: Diminuir acontece na divisão por 10², não na multiplicação.)
+    - B) aumentar 2 unidades (virar 10⁵).  **(correta)**
+    - C) multiplicar por 2 (virar 10⁶). (por que está errada: Na multiplicação de potências de mesma base, somam-se os expoentes, não se multiplicam.)
+    - D) ficar igual. (por que está errada: Multiplicar por 10² = 100 sempre altera o expoente.)
+    - Acerto: Correto! 10³ × 10² = 10³⁺² = 10⁵, mantendo o coeficiente 4,5.
+    - Erro: Na multiplicação de potências de base 10, some os expoentes: 3 + 2 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q100** (análise do erro, média, fonte: ia) A reta numérica mostra os pontos A = −3 e B = 2. Rafael calculou A² + B³. Toque na linha em que ele errou.
+    - Linha 1: (−3)² + 2³ (por que está certa: Os valores A = −3 e B = 2 foram substituídos corretamente.)
+    - Linha 2: = −9 + 8  **(o erro está aqui)**
+    - Linha 3: = −1 (por que está certa: A conta −9 + 8 = −1 está certa a partir da linha 2.)
+    - Acerto: Correto! (−3)² = (−3) × (−3) = +9 (não −9). O certo é 9 + 8 = 17.
+    - Erro: Número negativo com parênteses elevado a expoente par dá positivo: (−3)² = 9. Logo 9 + 8 = 17.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q101** (ordenar, difícil, fonte: ia) A figura mostra quatro cartões com expressões envolvendo potências e raízes. Coloque-os em ordem crescente de valor.
+    - Ordem certa: D → A → C → B
+    - Acerto: Correto! D = −8, A = −4, C = 4 e B = 9.
+    - Erro: Calcule com atenção aos sinais: A = −2² = −4, B = (−3)² = 9, C = √16 = 4 e D = (−2)³ = −8.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q102** (ordenar, fácil, fonte: ia) Coloque as potências de 10 abaixo em ordem crescente.
+    - Ordem certa: 10⁻² → 10⁰ → 10¹ → 10³
+    - Acerto: Correto! 0,01 < 1 < 10 < 1.000.
+    - Erro: Em potências de 10, quanto maior o expoente, maior o número: −2 < 0 < 1 < 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q103** (ligar pares, média, contextualizada, fonte: ia) A figura mostra as medidas de uma sala retangular. Ligue cada pergunta ao seu resultado.
+    - Par: Base × Altura (área em m²) ↔ 24
+    - Par: 2 × (Base + Altura) (perímetro em m) ↔ 20
+    - Par: Base − Altura (em m) ↔ 2
+    - Par: Base ÷ Altura ↔ 1,5
+    - Acerto: Correto! 6 × 4 = 24, 2 × (6 + 4) = 20, 6 − 4 = 2 e 6 ÷ 4 = 1,5.
+    - Erro: Use Base = 6 m e Altura = 4 m em cada fórmula.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q104** (cálculo guiado, fácil, fonte: ia) Calcule √36 + 2³ em dois passos.
+    - Passo 1: Quanto vale √36? → **6**
+    - Passo 2: Quanto vale √36 + 2³? → **14**
+    - Acerto: Correto! √36 = 6 e 2³ = 8. Somando: 6 + 8 = 14.
+    - Erro: Primeiro calcule √36 = 6 e 2³ = 8. Depois some: 6 + 8 = 14.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q105** (predição, fácil, fonte: ia) Se elevarmos o número −2 a um expoente natural ÍMPAR, o resultado será sempre ___.
+    - A) positivo. (por que está errada: Só fica positivo com expoente par.)
+    - B) negativo.  **(correta)**
+    - C) igual a zero. (por que está errada: A base −2 não é zero.)
+    - D) igual a 1. (por que está errada: Expoente ímpar positivo nunca resulta em 1 para base −2.)
+    - Acerto: Correto! Base negativa elevada a expoente ímpar sempre dá resultado negativo (ex.: (−2)³ = −8).
+    - Erro: Expoente ímpar preserva o sinal negativo da base.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q106** (ligar pares, fácil, fonte: ia) Ligue cada potência ao seu valor.
+    - Par: 2⁵ ↔ 32
+    - Par: 3³ ↔ 27
+    - Par: 4² ↔ 16
+    - Par: 5² ↔ 25
+    - Acerto: Correto! 2⁵ = 32, 3³ = 27, 4² = 16 e 5² = 25.
+    - Erro: Multiplique a base por ela mesma conforme o expoente: 32, 27, 16 e 25.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q107** (predição, fácil, fonte: ia) A raiz quadrada de 50 não é exata. Sem calculadora, sabemos que √50 está entre quais dois números inteiros consecutivos?
+    - A) 5 e 6. (por que está errada: 5² = 25 e 6² = 36, ambos menores que 50.)
+    - B) 6 e 7. (por que está errada: 6² = 36 e 7² = 49, ambos menores que 50.)
+    - C) 7 e 8.  **(correta)**
+    - D) 8 e 9. (por que está errada: 8² = 64 e 9² = 81, ambos maiores que 50.)
+    - Acerto: Correto! Como 7² = 49 < 50 < 64 = 8², temos 7 < √50 < 8.
+    - Erro: Compare 50 com os quadrados perfeitos vizinhos: 49 (7²) e 64 (8²).
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q108** (ligar pares, fácil, fonte: ia) Ligue cada raiz quadrada ao seu resultado.
+    - Par: √9 ↔ 3
+    - Par: √25 ↔ 5
+    - Par: √64 ↔ 8
+    - Par: √121 ↔ 11
+    - Acerto: Correto! 3² = 9, 5² = 25, 8² = 64 e 11² = 121.
+    - Erro: Procure o número positivo que multiplicado por si mesmo dá o radicando.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q109** (análise do erro, fácil, fonte: ia) Mariana calculou 10⁰ + 10². Toque na linha em que ela errou.
+    - Linha 1: 10⁰ + 10² (por que está certa: A expressão foi copiada corretamente.)
+    - Linha 2: = 0 + 100  **(o erro está aqui)**
+    - Linha 3: = 100 (por que está certa: A soma 0 + 100 = 100 segue a linha 2.)
+    - Acerto: Correto! Todo número diferente de zero elevado a 0 é 1 (não 0). O certo é 1 + 100 = 101.
+    - Erro: Lembre que 10⁰ = 1. Portanto, 1 + 100 = 101.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q110** (ligar pares, fácil, fonte: ia) Ligue cada expressão com potências de 10 ao seu resultado em notação decimal.
+    - Par: 2 × 10² ↔ 200
+    - Par: 2 × 10¹ ↔ 20
+    - Par: 2 × 10⁻¹ ↔ 0,2
+    - Par: 2 × 10⁻² ↔ 0,02
+    - Acerto: Correto! Os expoentes positivos multiplicam por 10 ou 100; os negativos dividem por 10 ou 100.
+    - Erro: Desloque a vírgula conforme o sinal e o valor do expoente.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q111** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra as dimensões em notação científica de um microchip retangular. A área desse microchip é ___ mm².
+    - A) 6 × 10⁻³ (por que está errada: O expoente correto vem da soma (−2) + (−3) = −5, não −3.)
+    - B) 6 × 10⁻⁵  **(correta)**
+    - C) 6 × 10⁻⁶ (por que está errada: Multiplicou os expoentes (−2 × −3 = 6) em vez de somar.)
+    - D) 5 × 10⁻⁵ (por que está errada: Somou os coeficientes (2 + 3 = 5) em vez de multiplicar.)
+    - Acerto: Correto! (2 × 10⁻²) × (3 × 10⁻³) = (2 × 3) × 10⁻²⁻³ = 6 × 10⁻⁵ mm².
+    - Erro: Multiplique os coeficientes (2 × 3 = 6) e some os expoentes (−2 + (−3) = −5): 6 × 10⁻⁵ mm².
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q112** (lacuna, difícil, fonte: ia) A tabela mostra os valores de x e y. O resultado de x ÷ y em notação científica é ___.
+    - A) 4 × 10⁸ (por que está errada: Somou os expoentes (6 + 2 = 8) em vez de subtrair.)
+    - B) 4 × 10⁴  **(correta)**
+    - C) 4 × 10³ (por que está errada: Errou a subtração dos expoentes (6 − 2 = 4).)
+    - D) 6 × 10⁴ (por que está errada: Subtraiu os coeficientes (8 − 2 = 6) em vez de dividir.)
+    - Acerto: Correto! (8 × 10⁶) ÷ (2 × 10²) = (8 ÷ 2) × 10⁶⁻² = 4 × 10⁴.
+    - Erro: Divida os coeficientes (8 ÷ 2 = 4) e subtraia os expoentes (6 − 2 = 4): 4 × 10⁴.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q113** (lacuna, média, contextualizada, fonte: ia) O gráfico mostra a produção de energia de três painéis solares em um dia (em kWh). Se o painel B dobrasse sua produção, o novo total dos três painéis juntos seria ___.
+    - A) 45 kWh (por que está errada: 45 kWh é a produção atual sem dobrar o painel B.)
+    - B) 50 kWh (por que está errada: 50 kWh aumenta apenas 5 kWh no painel B.)
+    - C) 60 kWh  **(correta)**
+    - D) 75 kWh (por que está errada: 75 kWh dobra os três painéis em vez de apenas o B.)
+    - Acerto: Correto! Painel B dobrado = 30 kWh. Total: 10 + 30 + 20 = 60 kWh.
+    - Erro: Some A (10), o dobro de B (30) e C (20): 60 kWh.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q114** (predição, fácil, fonte: ia) Um número natural maior que 10 está escrito em notação científica como a × 10ⁿ. O expoente n será sempre ___.
+    - A) negativo. (por que está errada: Expoente negativo representa números entre 0 e 1.)
+    - B) zero. (por que está errada: Expoente zero representa números entre 1 e 10.)
+    - C) igual a −1. (por que está errada: 10⁻¹ = 0,1, menor que 10.)
+    - D) inteiro e maior ou igual a 1.  **(correta)**
+    - Acerto: Correto! Como 10 = 1 × 10¹, qualquer número maior que 10 tem expoente n ≥ 1.
+    - Erro: Para valores a partir de 10, o expoente da base 10 é sempre positivo (n ≥ 1).
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q115** (lacuna, média, fonte: ia) Os valores de p e q estão nos cartões da figura. O valor de p² − q² é ___.
+    - A) 2 (por que está errada: 2 é apenas p − q, sem elevar ao quadrado.)
+    - B) 16  **(correta)**
+    - C) 20 (por que está errada: 20 erra o valor de 5² ou 3².)
+    - D) 34 (por que está errada: 34 soma p² + q² em vez de subtrair.)
+    - Acerto: Correto! 5² − 3² = 25 − 9 = 16.
+    - Erro: Eleve cada um ao quadrado primeiro: 25 − 9 = 16.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q116** (cálculo guiado, fácil, fonte: ia) Calcule 3² + √16 em dois passos.
+    - Passo 1: Quanto vale 3²? → **9**
+    - Passo 2: Quanto vale 3² + √16? → **13**
+    - Acerto: Correto! 3² = 9 e √16 = 4. Somando: 9 + 4 = 13.
+    - Erro: Calcule 3² = 9 e √16 = 4, depois some: 13.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q117** (cálculo guiado, difícil, contextualizada, fonte: ia) A tabela mostra a entrada e as parcelas de uma compra. Calcule o valor total (parcelas + entrada) em dois passos.
+    - Passo 1: Quanto somam as 4 parcelas iguais? → **180**
+    - Passo 2: Qual é o valor total pago (entrada + 4 parcelas)? → **250**
+    - Acerto: Correto! 4 × 45 = 180 e 70 + 180 = R$ 250,00.
+    - Erro: Multiplique 4 × 45 = 180 e depois some a entrada de 70: R$ 250,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q118** (ligar pares, fácil, fonte: ia) Ligue cada número à sua potência de 2 equivalente.
+    - Par: 2 ↔ 2¹
+    - Par: 4 ↔ 2²
+    - Par: 8 ↔ 2³
+    - Par: 16 ↔ 2⁴
+    - Acerto: Correto! 2¹=2, 2²=4, 2³=8 e 2⁴=16.
+    - Erro: Vá dobrando a partir de 2: 2, 4, 8, 16.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q119** (predição, média, fonte: ia) O quadrado da figura tem lado 9 m. Se a área desse quadrado fosse 4 vezes menor, o novo lado mediria ___.
+    - A) metade (4,5 m).  **(correta)**
+    - B) um quarto (2,25 m). (por que está errada: Um quarto é o fator da área, não do lado.)
+    - C) o mesmo valor (9 m). (por que está errada: Se a área muda, o lado também muda.)
+    - D) o dobro (18 m). (por que está errada: Área menor exige lado menor.)
+    - Acerto: Correto! Como √(1/4) = 1/2, dividir a área por 4 divide o lado por 2: 9 ÷ 2 = 4,5 m.
+    - Erro: O lado varia com a raiz quadrada da área. Raiz de 1/4 é 1/2, então o lado cai pela metade.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q120** (ordenar, fácil, fonte: ia) Coloque as expressões abaixo em ordem crescente de valor.
+    - Ordem certa: 1⁰ → √4 → 2² → √25
+    - Acerto: Correto! Os valores são 1, 2, 4 e 5.
+    - Erro: Calcule: 1⁰ = 1, √4 = 2, 2² = 4 e √25 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q121** (cálculo guiado, difícil, fonte: ia) A tabela mostra duas potências. Calcule (a + b) ÷ c em dois passos, usando c = 2.
+    - Passo 1: Quanto vale a + b? → **34**
+    - Passo 2: Quanto vale (a + b) ÷ 2? → **17**
+    - Acerto: Correto! a = 5² = 25 e b = 3² = 9. Assim a + b = 34 e 34 ÷ 2 = 17.
+    - Erro: Calcule 5² = 25 e 3² = 9. Some (34) e divida por 2: 17.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q122** (lacuna, fácil, fonte: ia) O valor da raiz quadrada de 169 é ___.
+    - A) 13  **(correta)**
+    - B) 12 (por que está errada: 12² = 144, não 169.)
+    - C) 14 (por que está errada: 14² = 196, não 169.)
+    - D) 15 (por que está errada: 15² = 225, não 169.)
+    - Acerto: Correto! 13 × 13 = 169, logo √169 = 13.
+    - Erro: Teste os quadrados perto de 169: 13 × 13 = 169.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q123** (ordenar, média, fonte: ia) A tabela da figura mostra as áreas de três quadrados. Coloque os quadrados (X, Y e Z) em ordem crescente de medida do lado.
+    - Ordem certa: Y → Z → X
+    - Acerto: Correto! Lados: Y = √36 = 6, Z = √49 = 7 e X = √81 = 9.
+    - Erro: Tire a raiz quadrada de cada área: X = 9, Y = 6 e Z = 7.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q124** (análise do erro, difícil, fonte: ia) A tabela mostra dois números em notação científica. Caio calculou (6 × 10⁴) × (5 × 10³). Toque na linha em que ele errou.
+    - Linha 1: (6 × 10⁴) × (5 × 10³) (por que está certa: Os dois fatores foram copiados corretamente.)
+    - Linha 2: = 30 × 10⁷ (por que está certa: 6 × 5 = 30 e 10⁴ × 10³ = 10⁷ estão certos.)
+    - Linha 3: = 3 × 10⁶  **(o erro está aqui)**
+    - Acerto: Correto! 30 = 3 × 10¹, então 30 × 10⁷ = 3 × 10⁸ (e não 3 × 10⁶).
+    - Erro: Ao reduzir 30 para 3, o expoente da base 10 aumenta em 1: 3 × 10⁸.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q125** (lacuna, média, fonte: ia) Na reta numérica da figura, o número marcado com A é √10. Esse número fica entre ___.
+    - A) 1 e 2 (por que está errada: 1² = 1 e 2² = 4, menores que 10.)
+    - B) 2 e 3 (por que está errada: 2² = 4 e 3² = 9, ambos menores que 10.)
+    - C) 4 e 5 (por que está errada: 4² = 16 e 5² = 25, ambos maiores que 10.)
+    - D) 3 e 4  **(correta)**
+    - Acerto: Correto! Como 3² = 9 < 10 < 16 = 4², temos 3 < √10 < 4.
+    - Erro: Compare 10 com os quadrados perfeitos 9 (3²) e 16 (4²).
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q126** (predição, fácil, fonte: ia) Se multiplicarmos 5 por 10⁻³, o resultado será um número ___.
+    - A) positivo e menor que 1 (0,005).  **(correta)**
+    - B) negativo. (por que está errada: Expoente negativo em potência de 10 não torna o número negativo; ele deixa o número pequeno.)
+    - C) maior que 5.000. (por que está errada: 5.000 seria 5 × 10³, com expoente positivo.)
+    - D) igual a −15. (por que está errada: Não se multiplica 5 por −3.)
+    - Acerto: Correto! 10⁻³ = 0,001, então 5 × 10⁻³ = 0,005, positivo e menor que 1.
+    - Erro: Expoente negativo na base 10 indica divisão por potência de 10: 5 ÷ 1.000 = 0,005.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q127** (cálculo guiado, fácil, fonte: ia) Calcule (2 + 3)² − 10 em dois passos.
+    - Passo 1: Quanto vale (2 + 3)²? → **25**
+    - Passo 2: Quanto vale (2 + 3)² − 10? → **15**
+    - Acerto: Correto! 2 + 3 = 5, 5² = 25 e 25 − 10 = 15.
+    - Erro: Resolva os parênteses (5), eleve ao quadrado (25) e subtraia 10: 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q128** (cálculo guiado, fácil, fonte: ia) Calcule √100 ÷ 2 + 4 em dois passos.
+    - Passo 1: Quanto vale √100 ÷ 2? → **5**
+    - Passo 2: Quanto vale √100 ÷ 2 + 4? → **9**
+    - Acerto: Correto! √100 = 10, 10 ÷ 2 = 5 e 5 + 4 = 9.
+    - Erro: Tire a raiz (10), divida por 2 (5) e some 4: 9.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q129** (lacuna, média, fonte: ia) O valor da expressão 2³ × 3 − √49 é ___.
+    - A) 12 (por que está errada: 12 vem de fazer 2 × 3 × 3 − 6.)
+    - B) 15 (por que está errada: 15 erra o valor de 2³ ou √49.)
+    - C) 18 (por que está errada: 18 é o valor de 2 × 3 × 3.)
+    - D) 17  **(correta)**
+    - Acerto: Correto! 2³ = 8, 8 × 3 = 24 e √49 = 7. Logo 24 − 7 = 17.
+    - Erro: Calcule 8 × 3 = 24 e subtraia √49 = 7: 17.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q130** (lacuna, fácil, fonte: ia) Em notação científica, o número 70.000 é escrito como ___.
+    - A) 7 × 10³ (por que está errada: 7 × 10³ = 7.000 (falta um zero).)
+    - B) 70 × 10³ (por que está errada: 70 × 10³ não está em notação científica (o coeficiente deve ficar entre 1 e 10).)
+    - C) 7 × 10⁴  **(correta)**
+    - D) 7 × 10⁵ (por que está errada: 7 × 10⁵ = 700.000 (um zero a mais).)
+    - Acerto: Correto! Contando os 4 zeros após o 7, obtemos 7 × 10⁴.
+    - Erro: Em notação científica, o coeficiente fica entre 1 e 10: 70.000 = 7 × 10⁴.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q131** (predição, média, fonte: ia) Um aluno vai calcular (−1)¹⁰⁰. Sem multiplicar cem vezes, o resultado será ___.
+    - A) −100. (por que está errada: Multiplicou base pelo expoente.)
+    - B) 100. (por que está errada: O valor absoluto de (−1)ⁿ é sempre 1.)
+    - C) −1. (por que está errada: −1 seria se o expoente fosse ímpar.)
+    - D) 1.  **(correta)**
+    - Acerto: Correto! Como 100 é par, (−1)¹⁰⁰ = +1.
+    - Erro: Base −1 com expoente par sempre resulta em 1.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q132** (análise do erro, fácil, fonte: ia) Vitor calculou √(16 + 9). Toque na linha em que ele errou.
+    - Linha 1: √(16 + 9) (por que está certa: A expressão foi copiada corretamente.)
+    - Linha 2: = √16 + √9  **(o erro está aqui)**
+    - Linha 3: = 4 + 3 = 7 (por que está certa: A soma 4 + 3 = 7 segue a separação incorreta da linha 2.)
+    - Acerto: Correto! Não se separa a raiz quadrada na soma. O certo é √(16 + 9) = √25 = 5.
+    - Erro: Primeiro some dentro da raiz: 16 + 9 = 25. Depois tire a raiz: √25 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q133** (ligar pares, difícil, fonte: ia) A tabela mostra quatro operações com potências de mesma base. Ligue cada item ao seu resultado.
+    - Par: I (2³ × 2²) ↔ 2⁵
+    - Par: II (2⁶ ÷ 2²) ↔ 2⁴
+    - Par: III ((2²)³) ↔ 2⁶
+    - Par: IV (2⁴ ÷ 2⁴) ↔ 1
+    - Acerto: Correto! Na multiplicação somam-se expoentes (3+2=5); na divisão subtraem-se (6−2=4); em potência de potência multiplicam-se (2×3=6); e 2⁰ = 1.
+    - Erro: Revise as propriedades das potências de base 2.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q134** (ordenar, fácil, fonte: ia) Coloque os números reais abaixo em ordem crescente.
+    - Ordem certa: −3² → −1 → √9 → 3²
+    - Acerto: Correto! Os valores são −9, −1, 3 e 9.
+    - Erro: Lembre que −3² = −9 (sem parênteses), enquanto 3² = 9 e √9 = 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q135** (ligar pares, difícil, fonte: ia) Ligue cada expressão ao seu valor exato.
+    - Par: 2⁻² ↔ 1/4
+    - Par: 3⁻¹ ↔ 1/3
+    - Par: 5⁻¹ ↔ 1/5
+    - Par: 2⁻³ ↔ 1/8
+    - Acerto: Correto! Expoente negativo inverte a base: 1/2² = 1/4, 1/3¹ = 1/3, 1/5¹ = 1/5 e 1/2³ = 1/8.
+    - Erro: Inverta a base e torne o expoente positivo.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q136** (análise do erro, fácil, fonte: ia) Luiza escreveu 0,006 em notação científica. Toque na linha em que ela errou.
+    - Linha 1: 0,006 (por que está certa: O número original foi copiado corretamente.)
+    - Linha 2: A vírgula anda 3 casas para a direita (por que está certa: De 0,006 para 6 a vírgula realmente anda 3 casas à direita.)
+    - Linha 3: Logo: 6 × 10³  **(o erro está aqui)**
+    - Acerto: Correto! Como o número é menor que 1, o expoente é negativo: 6 × 10⁻³.
+    - Erro: Andar a vírgula para a direita exige expoente negativo: 6 × 10⁻³.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q137** (predição, média, fonte: ia) Na divisão (6 × 10⁵) ÷ (2 × 10⁸), o expoente final da potência de 10 será ___.
+    - A) negativo (−3).  **(correta)**
+    - B) positivo (+3). (por que está errada: Inverteu a ordem da subtração (8 − 5 em vez de 5 − 8).)
+    - C) igual a 13. (por que está errada: Somou os expoentes em vez de subtrair.)
+    - D) igual a zero. (por que está errada: Só seria zero se os expoentes fossem iguais.)
+    - Acerto: Correto! Na divisão, subtraímos os expoentes: 5 − 8 = −3, dando 3 × 10⁻³.
+    - Erro: Subtraia o expoente do divisor do expoente do dividendo: 5 − 8 = −3.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q138** (cálculo guiado, média, fonte: ia) Calcule (√81 + √9) × 3 em dois passos.
+    - Passo 1: Quanto vale √81 + √9? → **12**
+    - Passo 2: Quanto vale (√81 + √9) × 3? → **36**
+    - Acerto: Correto! √81 = 9 e √9 = 3. Então 9 + 3 = 12 e 12 × 3 = 36.
+    - Erro: Calcule as raízes (9 e 3), some (12) e multiplique por 3: 36.
+    - Obs.: ____________________
+
 ### 9N1.1: Escrever racionais em algarismos ou por extenso
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+100 questões (50 fáceis, 30 médias, 20 difíceis), 1 lição(ões).
 
 ### Lição 9N1.1_l01: Ler e escrever decimais e frações
 
@@ -2679,9 +3485,411 @@ Obs.: ____________________
     - Erro: Escreva em algarismos alinhando as vírgulas: 1,012 + 2,080 = 3,092 g.
     - Obs.: ____________________
 
+- [ ] **9N1.1_q100** (ligar pares, fácil, fonte: ia) Ligue cada barra da figura à escrita em língua materna da parte hachurada.
+    - Par: Barra A ↔ três décimos
+    - Par: Barra B ↔ sete décimos
+    - Par: Barra C ↔ nove décimos
+    - Acerto: Correto! Como cada barra tem 10 partes iguais, A é três décimos, B é sete décimos e C é nove décimos.
+    - Erro: Conte as partes hachuradas de cada barra e use o nome décimos, pois cada barra está dividida em 10.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q101** (ligar pares, média, fonte: ia) Observe o quadro de ordens decimais na figura. Ligue cada linha à sua leitura correta.
+    - Par: Linha A ↔ quatro décimos
+    - Par: Linha B ↔ dois inteiros e cinco centésimos
+    - Par: Linha C ↔ oito milésimos
+    - Acerto: Correto! A = 0,4 (quatro décimos), B = 2,05 (dois inteiros e cinco centésimos) e C = 0,008 (oito milésimos).
+    - Erro: Leia até a última ordem com algarismo diferente de zero: décimos (1ª casa), centésimos (2ª) ou milésimos (3ª).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q102** (lacuna, média, fonte: ia) Na reta numérica da figura, o ponto P lê-se ___.
+    - A) um inteiro e três décimos  **(correta)**
+    - B) um inteiro e três centésimos (por que está errada: Cada intervalo entre 1 e 2 vale um décimo, não um centésimo.)
+    - C) treze centésimos (por que está errada: Treze centésimos é 0,13, muito menor que 1.)
+    - D) três décimos (por que está errada: Ignorou a unidade inteira antes do ponto.)
+    - Acerto: Correto! P está em 1,3, que se lê um inteiro e três décimos.
+    - Erro: O ponto está três décimos à direita do 1: 1,3 (um inteiro e três décimos).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q103** (análise do erro, fácil, fonte: ia) Caio leu o número representado no quadro da figura. Toque na linha em que ele errou.
+    - Linha 1: Há 3 unidades inteiras antes da vírgula. (por que está certa: O quadro realmente mostra 3 unidades.)
+    - Linha 2: Na casa dos décimos aparece o algarismo 0. (por que está certa: A ordem dos décimos é 0.)
+    - Linha 3: Na casa dos centésimos aparece o algarismo 5. (por que está certa: A ordem dos centésimos é 5.)
+    - Linha 4: Portanto, o número lê-se três inteiros e cinco décimos.  **(o erro está aqui)**
+    - Acerto: Correto! Como o 5 está nos centésimos, lê-se três inteiros e cinco centésimos (3,05).
+    - Erro: Observe a última casa ocupada por 5: é a casa dos centésimos, não dos décimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q104** (lacuna, média, contextualizada, fonte: ia) Segundo a tabela da figura, o fio cuja espessura se lê 'duzentos e cinco milésimos de milímetro' é o fio ___.
+    - A) A (por que está errada: Lê-se vinte e cinco centésimos.)
+    - B) B (por que está errada: Lê-se vinte e cinco milésimos.)
+    - C) C (por que está errada: Lê-se dois inteiros e cinco décimos.)
+    - D) D  **(correta)**
+    - Acerto: Correto! 0,205 mm lê-se duzentos e cinco milésimos de milímetro.
+    - Erro: Duzentos e cinco milésimos tem 3 casas decimais: 0,205 (fio D).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q105** (análise do erro, difícil, fonte: ia) Mariana escreveu o número do quadro da figura na forma fracionária decimal. Toque na linha em que ela errou.
+    - Linha 1: O número decimal representado no quadro é 12,048. (por que está certa: As ordens realmente formam 12,048.)
+    - Linha 2: Como há 3 casas decimais, o denominador é 1.000. (por que está certa: Três casas decimais correspondem a milésimos (1.000).)
+    - Linha 3: A fração decimal correspondente é (1248/1000).  **(o erro está aqui)**
+    - Linha 4: Em língua materna, lê-se um inteiro e duzentos e quarenta e oito milésimos. (por que está certa: Segue o erro cometido na linha 3.)
+    - Acerto: Correto! Retirar a vírgula preserva o zero interno: o numerador é 12.048, formando (12048/1000).
+    - Erro: O zero dos décimos não pode sumir: 12,048 = (12048/1000).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q106** (predição, fácil, fonte: ia) A barra da figura mostra seis décimos (0,6). Se mais 4 partes forem hachuradas, como se escreverá o novo valor?
+    - A) dez centésimos (0,10) (por que está errada: 10 partes de 10 formam 1 inteiro, não 0,10.)
+    - B) um inteiro (1)  **(correta)**
+    - C) seis vírgula quatro (6,4) (por que está errada: Juntou algarismos como se fossem inteiros.)
+    - D) dez inteiros (10) (por que está errada: Esqueceu que cada parte vale um décimo.)
+    - Acerto: Correto! 0,6 + 0,4 = 1,0, ou seja, um inteiro.
+    - Erro: Seis décimos mais quatro décimos completam dez décimos, que equivalem a 1 inteiro.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q107** (lacuna, fácil, contextualizada, fonte: ia) A medida exibida no visor digital da figura lê-se ___ metros.
+    - A) quatro inteiros e nove centésimos  **(correta)**
+    - B) quatro inteiros e nove décimos (por que está errada: Seria 4,9 m.)
+    - C) quarenta e nove décimos (por que está errada: Seria 4,9 m.)
+    - D) quatro inteiros e nove milésimos (por que está errada: Seria 4,009 m.)
+    - Acerto: Correto! O 9 ocupa a segunda casa decimal (centésimos): quatro inteiros e nove centésimos.
+    - Erro: Duas casas decimais indicam centésimos: 4,09 lê-se quatro inteiros e nove centésimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q108** (ordenar, difícil, fonte: ia) Observe os pontos na reta da figura. Coloque as letras em ordem decrescente (do maior número decimal para o menor).
+    - Ordem certa: N → L → M → K
+    - Acerto: Correto! N (0,9) > L (0,8) > M (0,5) > K (0,2).
+    - Erro: Da direita para a esquerda na reta: N, L, M e K.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q109** (lacuna, difícil, contextualizada, fonte: ia) Na tabela da figura, o tempo que se lê 'onze inteiros e quatrocentos e cinco milésimos' pertence a ___.
+    - A) Ana (por que está errada: 11,045 lê-se onze inteiros e quarenta e cinco milésimos.)
+    - B) Bia (por que está errada: 11,450 lê-se onze inteiros e quatrocentos e cinquenta milésimos.)
+    - C) Cida  **(correta)**
+    - D) Duda (por que está errada: 11,054 lê-se onze inteiros e cinquenta e quatro milésimos.)
+    - Acerto: Correto! Cida fez 11,405 s (onze inteiros e quatrocentos e cinco milésimos).
+    - Erro: Quatrocentos e cinco milésimos corresponde a ,405: Cida.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q110** (ordenar, fácil, fonte: ia) Coloque os cartões da figura em ordem crescente de valor.
+    - Ordem certa: C → A → B → D
+    - Acerto: Correto! C (0,1) < A (0,3) < B (0,7) < D (0,9).
+    - Erro: Compare os décimos: 1 < 3 < 7 < 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q111** (ligar pares, média, fonte: ia) Ligue cada barra da figura à escrita decimal correspondente à parte hachurada.
+    - Par: Barra A ↔ 0,4
+    - Par: Barra B ↔ 0,75
+    - Par: Barra C ↔ 0,125
+    - Acerto: Correto! (2/5) = 0,4; (3/4) = 0,75; (1/8) = 0,125.
+    - Erro: Divida o numerador pelo denominador de cada barra: 2÷5, 3÷4 e 1÷8.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q112** (ligar pares, fácil, fonte: ia) Ligue cada expressão em língua materna à sua forma decimal.
+    - Par: sete centésimos ↔ 0,07
+    - Par: sete décimos ↔ 0,7
+    - Par: sete milésimos ↔ 0,007
+    - Acerto: Correto! Décimos têm 1 casa, centésimos têm 2 e milésimos têm 3.
+    - Erro: Conte quantas casas decimais vêm após a vírgula: 1 para décimos, 2 para centésimos e 3 para milésimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q113** (predição, fácil, fonte: ia) Se acrescentarmos um zero à direita do número 0,8 (escrevendo 0,80), o que acontece com o seu valor?
+    - A) Fica dez vezes maior (por que está errada: Zeros finais após a vírgula não multiplicam por 10.)
+    - B) Fica dez vezes menor (por que está errada: Zeros à direita não diminuem o valor decimal.)
+    - C) Vira oito inteiros (por que está errada: Oito inteiros é 8, não 0,80.)
+    - D) Permanece o mesmo valor  **(correta)**
+    - Acerto: Correto! Oito décimos (0,8) e oitenta centésimos (0,80) representam exatamente a mesma quantidade.
+    - Erro: Acrescentar zeros à direita na parte decimal não altera o valor do número.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q114** (ligar pares, fácil, contextualizada, fonte: ia) Ligue cada valor monetário à sua escrita por extenso.
+    - Par: R$ 0,50 ↔ cinquenta centavos
+    - Par: R$ 0,05 ↔ cinco centavos
+    - Par: R$ 5,00 ↔ cinco reais
+    - Acerto: Correto! 0,50 é cinquenta centavos, 0,05 é cinco centavos e 5,00 é cinco reais.
+    - Erro: Os centavos ocupam as duas casas após a vírgula: 05 é cinco centavos e 50 é cinquenta.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q115** (cálculo guiado, média, fonte: ia) Cada barra da figura vale 1 inteiro dividido em 10 partes. Escreva o total hachurado em dois passos.
+    - Passo 1: Quantos décimos estão hachurados no total? → **14**
+    - Passo 2: Escreva esse valor na forma decimal. → **1,4** (forma pedida: decimal)
+    - Acerto: Correto! 10 + 4 = 14 décimos, que equivalem a 1,4.
+    - Erro: Divida 14 por 10 para obter 1,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q116** (análise do erro, fácil, fonte: ia) Henrique escreveu 'três inteiros e quinze milésimos' em algarismos. Toque na linha em que ele errou.
+    - Linha 1: A parte inteira antes da vírgula é 3. (por que está certa: A parte inteira é mesmo 3.)
+    - Linha 2: Milésimos exigem 3 casas depois da vírgula. (por que está certa: Milésimos ocupam 3 casas decimais.)
+    - Linha 3: Logo, devo escrever 3,15.  **(o erro está aqui)**
+    - Linha 4: Esse número fica entre 3 e 4. (por que está certa: Tanto 3,15 quanto 3,015 estão entre 3 e 4.)
+    - Acerto: Correto! Faltou o zero dos décimos: o correto é 3,015.
+    - Erro: Para ter 3 casas decimais, preencha os décimos com zero: 3,015.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q117** (ligar pares, fácil, fonte: ia) Ligue cada fração decimal à escrita por extenso correspondente.
+    - Par: 9/10 ↔ nove décimos
+    - Par: 23/100 ↔ vinte e três centésimos
+    - Par: 41/1000 ↔ quarenta e um milésimos
+    - Acerto: Correto! Os denominadores 10, 100 e 1.000 dão os nomes décimos, centésimos e milésimos.
+    - Erro: Leia o numerador e acrescente o nome do denominador decimal.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q118** (lacuna, fácil, fonte: ia) O número 'cento e dois milésimos' escrito em algarismos na forma decimal é ___.
+    - A) 1,02 (por que está errada: Lê-se um inteiro e dois centésimos.)
+    - B) 0,102  **(correta)**
+    - C) 0,012 (por que está errada: Lê-se doze milésimos.)
+    - D) 10,2 (por que está errada: Lê-se dez inteiros e dois décimos.)
+    - Acerto: Correto! 102 dividido por 1.000 é 0,102.
+    - Erro: Posicione 102 nas três primeiras casas após a vírgula: 0,102.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q119** (cálculo guiado, difícil, contextualizada, fonte: ia) Observe as massas dos três pacotes na tabela da figura. Resolva em dois passos.
+    - Passo 1: Qual é a massa total dos três pacotes juntos, em quilogramas? → **2,5** (forma pedida: decimal)
+    - Passo 2: Qual é o dobro dessa massa total, em quilogramas? → **5**
+    - Acerto: Correto! 0,5 + 1,25 + 0,75 = 2,5 kg; o dobro é 5 kg.
+    - Erro: Some 0,5 + 1,25 + 0,75 = 2,5 e multiplique por 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q120** (cálculo guiado, média, fonte: ia) Observe o ponto A na reta numérica da figura. Determine seu valor em dois passos.
+    - Passo 1: Qual é o valor decimal de cada pequena divisão? → **0,2** (forma pedida: decimal)
+    - Passo 2: Qual número decimal corresponde ao ponto A? → **0,6** (forma pedida: decimal)
+    - Acerto: Correto! Cada divisão vale 1 ÷ 5 = 0,2; no 3º traço temos 3 × 0,2 = 0,6.
+    - Erro: Divida 1 por 5 (= 0,2) e multiplique por 3 (= 0,6).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q121** (lacuna, média, fonte: ia) A parte hachurada da malha da figura corresponde ao número decimal ___.
+    - A) 0,35  **(correta)**
+    - B) 0,7 (por que está errada: Seria se a malha tivesse 10 quadradinhos.)
+    - C) 0,27 (por que está errada: Juntou 7 e 20 incorretamente.)
+    - D) 0,72 (por que está errada: Inverteu os algarismos.)
+    - Acerto: Correto! (7/20) = (35/100) = 0,35.
+    - Erro: Multiplique numerador e denominador de 7/20 por 5 para achar 35/100 = 0,35.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q122** (ligar pares, fácil, fonte: ia) Ligue cada fração à escrita decimal equivalente.
+    - Par: 1/2 ↔ 0,5
+    - Par: 1/4 ↔ 0,25
+    - Par: 1/5 ↔ 0,2
+    - Acerto: Correto! 1÷2 = 0,5; 1÷4 = 0,25; 1÷5 = 0,2.
+    - Erro: Faça a divisão do numerador pelo denominador.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q123** (ligar pares, fácil, fonte: ia) Ligue cada leitura em língua materna à fração correspondente.
+    - Par: um oitavo ↔ 1/8
+    - Par: cinco nonos ↔ 5/9
+    - Par: sete sextos ↔ 7/6
+    - Acerto: Correto! Primeiro escrevemos o numerador e embaixo o denominador.
+    - Erro: O primeiro termo é o numerador; o segundo indica o denominador.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q124** (ordenar, fácil, fonte: ia) Coloque os números decimais em ordem crescente.
+    - Ordem certa: 0,08 → 0,15 → 0,4 → 0,62
+    - Acerto: Correto! Comparando com 2 casas: 0,08 < 0,15 < 0,40 < 0,62.
+    - Erro: Iguale as casas decimais: 0,4 = 0,40.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q125** (predição, média, fonte: ia) No quadro da figura está o número 0,4. Se movermos o algarismo 4 uma casa para a direita (para os centésimos), o que acontece com o número?
+    - A) Fica dez vezes maior (4) (por que está errada: Mover para a esquerda multiplica por 10.)
+    - B) Não muda de valor (0,40) (por que está errada: Passa de quatro décimos para quatro centésimos.)
+    - C) Fica dez vezes menor (0,04)  **(correta)**
+    - D) Aumenta quatro centésimos (por que está errada: Na verdade diminui de 0,4 para 0,04.)
+    - Acerto: Correto! Deslocar uma ordem para a direita divide o valor por 10: 0,4 vira 0,04.
+    - Erro: Cada casa para a direita vale um décimo da casa anterior.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q126** (cálculo guiado, difícil, contextualizada, fonte: ia) Com os comprimentos da tabela da figura, descubra a soma e a diferença em dois passos.
+    - Passo 1: Quanto medem as duas barras juntas, em metros? → **1,32** (forma pedida: decimal)
+    - Passo 2: Qual é a diferença entre o comprimento de X e o de Y, em metros? → **0,84** (forma pedida: decimal)
+    - Acerto: Correto! 1,08 + 0,24 = 1,32 m e 1,08 − 0,24 = 0,84 m.
+    - Erro: Alinhe vírgula sob vírgula: 1,08 − 0,24 = 0,84.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q127** (cálculo guiado, média, fonte: ia) Determine a representação decimal da parte hachurada da barra da figura em dois passos.
+    - Passo 1: Escreva a fração irredutível correspondente à parte hachurada. → **3/4** (forma pedida: fracao_irredutivel)
+    - Passo 2: Escreva esse mesmo valor na forma decimal. → **0,75** (forma pedida: decimal)
+    - Acerto: Correto! (6/8) simplificado dá (3/4), que vale 0,75.
+    - Erro: Divida 6 por 8: 6 ÷ 8 = 0,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q128** (predição, fácil, fonte: ia) Entre dois números decimais como 0,2 e 0,3, quantos outros números decimais finitos podem existir?
+    - A) Infinitos números (como 0,21; 0,25; 0,205)  **(correta)**
+    - B) Nenhum número (por que está errada: Podemos sempre usar mais casas decimais.)
+    - C) Apenas um número (0,25) (por que está errada: Entre 0,2 e 0,3 há também 0,21, 0,22 e muitos outros.)
+    - D) Exatamente nove números (por que está errada: Há nove com 2 casas decimais, mas infinitos usando 3, 4 ou mais casas.)
+    - Acerto: Correto! Sempre podemos criar centésimos, milésimos e assim por diante entre 0,2 e 0,3.
+    - Erro: Os números racionais são densos: entre quaisquer dois existem infinitos outros.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q129** (análise do erro, fácil, fonte: ia) Bruno converteu (3/100) para decimal. Toque na linha em que ele errou.
+    - Linha 1: O denominador é 100 (centésimos). (por que está certa: O denominador 100 realmente indica centésimos.)
+    - Linha 2: Preciso colocar duas casas após a vírgula. (por que está certa: São mesmo duas casas após a vírgula.)
+    - Linha 3: Logo, escrevo 0,30.  **(o erro está aqui)**
+    - Linha 4: Isso se lê trinta centésimos. (por que está certa: Segue o valor errado da linha 3.)
+    - Acerto: Correto! O 3 deve ficar na casa dos centésimos: 0,03, e não 0,30.
+    - Erro: (3/100) é 0,03 (três centésimos), não 0,30.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q130** (análise do erro, fácil, fonte: ia) Sofia leu o número 5,02 em voz alta. Toque na linha em que ela cometeu um erro.
+    - Linha 1: Antes da vírgula há 5 inteiros. (por que está certa: A parte inteira é 5.)
+    - Linha 2: Depois da vírgula há o zero e o dois. (por que está certa: Após a vírgula aparecem os algarismos 0 e 2.)
+    - Linha 3: A leitura correta é cinco inteiros e dois décimos.  **(o erro está aqui)**
+    - Linha 4: Esse valor é maior que 5 e menor que 6. (por que está certa: O número realmente está entre 5 e 6.)
+    - Acerto: Correto! O algarismo 2 está nos centésimos: cinco inteiros e dois centésimos.
+    - Erro: Como há duas casas decimais, lê-se cinco inteiros e dois centésimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q131** (cálculo guiado, fácil, fonte: ia) Escreva a fração (9/20) na forma decimal em dois passos.
+    - Passo 1: Multiplicando o denominador por 5 para virar 100, qual é o novo numerador? → **45**
+    - Passo 2: Qual é o número decimal final? → **0,45** (forma pedida: decimal)
+    - Acerto: Correto! 9 × 5 = 45, formando (45/100) = 0,45.
+    - Erro: 9/20 = 45/100 = 0,45.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q132** (análise do erro, média, contextualizada, fonte: ia) Um técnico registrou a massa da balança da figura em gramas. Toque na linha em que ele errou.
+    - Linha 1: O visor mostra 2,035 kg. (por que está certa: O visor exibe realmente 2,035 kg.)
+    - Linha 2: Cada quilograma equivale a 1.000 gramas. (por que está certa: 1 kg = 1.000 g.)
+    - Linha 3: Em língua materna, lê-se dois inteiros e trinta e cinco milésimos de quilograma. (por que está certa: A leitura por extenso está correta.)
+    - Linha 4: Convertendo para gramas, isso dá exatamente 235 g.  **(o erro está aqui)**
+    - Acerto: Correto! Multiplicando 2,035 por 1.000 obtemos 2.035 g, não 235 g.
+    - Erro: O zero dos décimos deve ser mantido: 2,035 × 1.000 = 2.035 g.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q133** (análise do erro, fácil, fonte: ia) Igor quis comparar 0,12 e 0,9. Toque na linha em que ele errou.
+    - Linha 1: O número 0,12 tem dois algarismos depois da vírgula. (por que está certa: 0,12 realmente tem 2 casas decimais.)
+    - Linha 2: O número 0,9 tem um algarismo depois da vírgula. (por que está certa: 0,9 realmente tem 1 casa decimal.)
+    - Linha 3: Como 12 é maior que 9, concluo que 0,12 é maior que 0,9.  **(o erro está aqui)**
+    - Linha 4: Portanto, 0,12 ficaria à direita de 0,9 na reta. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! É preciso igualar as casas: 0,9 = 0,90, que é maior que 0,12.
+    - Erro: Compare 0,12 com 0,90: 0,9 é maior que 0,12.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q134** (predição, média, fonte: ia) Observe o ponto T na reta numérica da figura. Como se escreve o oposto de T em língua materna?
+    - A) menos vinte e cinco centésimos (por que está errada: Esse é o próprio T, não o oposto dele.)
+    - B) menos um quarto (por que está errada: Esse também é o próprio T.)
+    - C) vinte e cinco milésimos (por que está errada: Faltou um zero: 0,25 é centésimos, não milésimos.)
+    - D) vinte e cinco centésimos positivos (um quarto)  **(correta)**
+    - Acerto: Correto! T = −0,25 (−1/4); seu oposto é +0,25 (vinte e cinco centésimos ou um quarto).
+    - Erro: O oposto troca o sinal: o oposto de −0,25 é +0,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q135** (cálculo guiado, difícil, fonte: ia) Cada barra da figura vale 1 inteiro dividido em 4 partes. Escreva o total hachurado em dois passos.
+    - Passo 1: Quantos quartos estão hachurados ao todo? → **11**
+    - Passo 2: Escreva esse total na forma decimal. → **2,75** (forma pedida: decimal)
+    - Acerto: Correto! São 4 + 4 + 3 = 11 quartos; 11 ÷ 4 = 2,75.
+    - Erro: Dois inteiros são 2,00 e três quartos são 0,75: total 2,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q136** (lacuna, fácil, fonte: ia) A fração (3/4) pode ser lida em centésimos como ___.
+    - A) trinta e quatro centésimos (por que está errada: Apenas juntou 3 e 4.)
+    - B) setenta e cinco centésimos  **(correta)**
+    - C) sete décimos e cinco milésimos (por que está errada: Sete décimos e cinco milésimos é 0,705, e não 0,75.)
+    - D) quatro terços (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! (3/4) = (75/100) = 0,75 (setenta e cinco centésimos).
+    - Erro: Multiplique 3 e 4 por 25 para obter 75/100.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q137** (ordenar, média, fonte: ia) Compare 1,05; 0,5; 0,05 e 0,55 e coloque-os em ordem crescente (do menor para o maior).
+    - Ordem certa: 0,05 → 0,5 → 0,55 → 1,05
+    - Acerto: Correto! 0,05 < 0,50 < 0,55 < 1,05.
+    - Erro: Escreva todos com duas casas decimais antes de ordenar.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q138** (predição, média, fonte: ia) Se escrevermos o número 'quarenta centésimos' em forma de fração irredutível, qual será o denominador?
+    - A) 100 (por que está errada: 100 é o denominador antes de simplificar.)
+    - B) 40 (por que está errada: 40 é o numerador inicial.)
+    - C) 10 (por que está errada: 4/10 ainda pode ser simplificada por 2.)
+    - D) 5  **(correta)**
+    - Acerto: Correto! (40/100) = (4/10) = (2/5), logo o denominador irredutível é 5.
+    - Erro: Simplifique 40/100 dividindo por 20: dá 2/5.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q139** (predição, difícil, fonte: ia) Observe os três cartões da tabela da figura. Cada cartão é multiplicado por 10 em relação ao anterior. Qual valor teria um hipotético Cartão 4 seguindo o mesmo padrão?
+    - A) 5,5 (por que está errada: Somou 0,5 em vez de multiplicar por 10.)
+    - B) 50  **(correta)**
+    - C) 500 (por que está errada: Multiplicou por 100.)
+    - D) 0,005 (por que está errada: Dividiu o primeiro por 10.)
+    - Acerto: Correto! 5,0 × 10 = 50 (cinquenta inteiros).
+    - Erro: Desloque a vírgula uma casa para a direita: 5,0 vira 50.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q140** (predição, difícil, fonte: ia) O quadro da figura representa 0,125. Se multiplicarmos esse número por 8, o que obteremos?
+    - A) Um décimo (0,1) (por que está errada: 0,125 × 8 é maior que 0,1.)
+    - B) Oito décimos (0,8) (por que está errada: Esqueceu o produto de 0,025 × 8 (= 0,2).)
+    - C) Um inteiro exato (1)  **(correta)**
+    - D) Cem inteiros (100) (por que está errada: Deslocou a vírgula duas casas a mais.)
+    - Acerto: Correto! 0,125 equivale a (1/8); multiplicando por 8 obtemos exatamente 1 inteiro.
+    - Erro: 125 × 8 = 1.000; como são milésimos, dá 1,000 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q141** (lacuna, fácil, fonte: ia) A leitura 'seis inteiros e quatorze centésimos' corresponde ao número ___.
+    - A) 6,14  **(correta)**
+    - B) 6,014 (por que está errada: Seria seis inteiros e quatorze milésimos.)
+    - C) 61,4 (por que está errada: Seria sessenta e um inteiros e quatro décimos.)
+    - D) 0,614 (por que está errada: Não tem parte inteira.)
+    - Acerto: Correto! 6 + 0,14 = 6,14.
+    - Erro: Centésimos ocupam duas casas decimais: 6,14.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q142** (predição, fácil, contextualizada, fonte: ia) Um parafuso mede 0,5 cm de diâmetro e outro mede 0,50 cm. O que acontecerá se compararmos as duas espessuras?
+    - A) O segundo é dez vezes mais grosso (por que está errada: O zero à direita não altera o valor.)
+    - B) Os dois parafusos têm exatamente a mesma espessura  **(correta)**
+    - C) O primeiro é mais grosso (por que está errada: Cinco décimos e cinquenta centésimos são iguais.)
+    - D) O segundo é mais fino (por que está errada: As duas medidas são equivalentes.)
+    - Acerto: Correto! 0,5 cm = 0,50 cm (ambos equivalem a meio centímetro).
+    - Erro: Acrescentar zero ao final da parte decimal não muda a medida.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q143** (lacuna, difícil, fonte: ia) Na reta numérica da figura, o ponto R corresponde ao decimal exato ___.
+    - A) 0,58 (por que está errada: Apenas juntou 5 e 8 após a vírgula.)
+    - B) 0,5 (por que está errada: Seria no quarto traço (4/8).)
+    - C) 0,625  **(correta)**
+    - D) 0,75 (por que está errada: Seria no sexto traço (6/8).)
+    - Acerto: Correto! 5 ÷ 8 = 0,625 (seiscentos e vinte e cinco milésimos).
+    - Erro: Cada oitavo vale 0,125; cinco oitavos são 5 × 0,125 = 0,625.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q144** (ordenar, difícil, fonte: ia) Coloque os números racionais em ordem decrescente (do maior para o menor).
+    - Ordem certa: 1,2 → 3/4 → 0,625 → 1/2
+    - Acerto: Correto! Em decimais: 1,2 > 0,75 > 0,625 > 0,5.
+    - Erro: Converta as frações: 3/4 = 0,75 e 1/2 = 0,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q145** (análise do erro, fácil, fonte: ia) Lívia leu a fração imprópria sete meios em forma decimal. Toque na linha em que ela errou.
+    - Linha 1: A fração dada é (7/2). (por que está certa: A fração correta é (7/2).)
+    - Linha 2: Metade de 7 é 3 inteiros e sobra 1. (por que está certa: 7 ÷ 2 dá quociente 3 e resto 1.)
+    - Linha 3: Dividindo o resto 1 por 2, obtemos 5 centésimos (0,05).  **(o erro está aqui)**
+    - Linha 4: Portanto, o resultado final é 3,05. (por que está certa: Segue o erro cometido na linha 3.)
+    - Acerto: Correto! 1 ÷ 2 = 0,5 (cinco décimos), então 7/2 = 3,5.
+    - Erro: Meio é 0,5, não 0,05.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q146** (cálculo guiado, fácil, fonte: ia) Decomponha e some o número 'quatro inteiros, dois décimos e sete centésimos' em dois passos.
+    - Passo 1: Escreva esse número na forma decimal. → **4,27** (forma pedida: decimal)
+    - Passo 2: Quanto falta para ele completar exatamente 5 inteiros? → **0,73** (forma pedida: decimal)
+    - Acerto: Correto! O número é 4,27 e 5,00 − 4,27 = 0,73.
+    - Erro: Subtraia 4,27 de 5,00 para encontrar 0,73.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q147** (ordenar, fácil, fonte: ia) Coloque os números em ordem decrescente.
+    - Ordem certa: 2,5 → 2,2 → 1,9 → 1,4
+    - Acerto: Correto! 2,5 > 2,2 > 1,9 > 1,4.
+    - Erro: Compare primeiro a parte inteira e depois os décimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q148** (ordenar, média, fonte: ia) Coloque os números negativos em ordem crescente (do menor para o maior).
+    - Ordem certa: -1,5 → -0,8 → -0,3 → -0,1
+    - Acerto: Correto! Nos negativos, quanto mais longe do zero, menor é o número.
+    - Erro: Na reta numérica, −1,5 fica mais à esquerda e −0,1 mais perto do 0.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q149** (ordenar, média, fonte: ia) Os números 0,9; 0,09; 0,19 e 0,009 são parecidos na escrita, mas têm valores diferentes. Coloque-os em ordem crescente.
+    - Ordem certa: 0,009 → 0,09 → 0,19 → 0,9
+    - Acerto: Correto! Em milésimos: 0,009 < 0,090 < 0,190 < 0,900.
+    - Erro: Complete com zeros até 3 casas decimais para comparar.
+    - Obs.: ____________________
+
 ### 9N1.2: Compor e decompor decimais
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+100 questões (50 fáceis, 30 médias, 20 difíceis), 1 lição(ões).
 
 ### Lição 9N1.2_l01: Compor e decompor números
 
@@ -3158,9 +4366,411 @@ Obs.: ____________________
     - Erro: Multiplique cada linha e alinhe as vírgulas: 18,000 + 2,300 + 0,170 + 0,008 = 20,478.
     - Obs.: ____________________
 
+- [ ] **9N1.2_q101** (cálculo guiado, fácil, fonte: ia) Some as fichas da figura em dois passos.
+    - Passo 1: Qual é a soma das duas fichas menores (0,5 e 0,25)? → **0,75** (forma pedida: decimal)
+    - Passo 2: Qual é o total das quatro fichas juntas? → **2,75** (forma pedida: decimal)
+    - Acerto: Correto! 0,5 + 0,25 = 0,75; somando com 1 + 1 = 2, temos 2,75.
+    - Erro: Some 0,5 + 0,25 = 0,75 e depois acrescente 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q102** (ligar pares, difícil, fonte: ia) No quadro da figura há ordens com mais de 9. Ligue cada linha ao número decimal composto corretamente.
+    - Par: Linha A ↔ 2,25
+    - Par: Linha B ↔ 1,8
+    - Par: Linha C ↔ 2,58
+    - Acerto: Correto! A: 1 + 1,2 + 0,05 = 2,25; B: 1,5 + 0,30 = 1,8; C: 2 + 0,4 + 0,18 = 2,58.
+    - Erro: Converta cada ordem em decimal (décimos × 0,1; centésimos × 0,01) e some.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q103** (predição, fácil, fonte: ia) O quadro da figura mostra 2,35. Se somarmos 10 centésimos a esse número, qual algarismo mudará?
+    - A) Apenas os centésimos (por que está errada: 10 centésimos equivalem a 1 décimo, então o 5 não muda.)
+    - B) Apenas os décimos (de 3 para 4)  **(correta)**
+    - C) Apenas as unidades (por que está errada: Não completa uma unidade inteira.)
+    - D) Todas as três ordens (por que está errada: Apenas os décimos aumentam em 1.)
+    - Acerto: Correto! 10 centésimos = 1 décimo (0,10). Assim, 2,35 + 0,10 = 2,45.
+    - Erro: Troque 10 centésimos por 1 décimo: só a coluna dos décimos muda.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q104** (análise do erro, difícil, fonte: ia) Lucas compôs o número a partir da tabela de fichas da figura. Toque na linha em que ele errou.
+    - Linha 1: 3 × 10 = 30. (por que está certa: 3 × 10 = 30 está correto.)
+    - Linha 2: 14 × 0,1 = 1,4. (por que está certa: 14 × 0,1 = 1,4 está correto.)
+    - Linha 3: 5 × 0,01 = 0,5.  **(o erro está aqui)**
+    - Linha 4: Somando tudo: 30 + 1,4 + 0,5 = 31,9. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! 5 × 0,01 = 0,05, e não 0,5. O total correto é 31,45.
+    - Erro: Cinco centésimos escreve-se 0,05, dando 31,45.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q105** (ligar pares, fácil, fonte: ia) Cada barra da figura vale 1 inteiro dividido em 10 décimos. Ligue cada linha à composição aditiva correta.
+    - Par: Linha A ↔ 1 + 0,2
+    - Par: Linha B ↔ 1 + 0,6
+    - Par: Linha C ↔ 1 + 0,9
+    - Acerto: Correto! Cada linha tem 1 barra inteira mais 2, 6 e 9 décimos respectivamente.
+    - Erro: Conte os inteiros e adicione os décimos hachurados da segunda barra.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q106** (ordenar, fácil, fonte: ia) Coloque os cartões da figura em ordem crescente de valor total.
+    - Ordem certa: B → A → D → C
+    - Acerto: Correto! B = 1,9 < A = 2,4 < D = 2,8 < C = 3,1.
+    - Erro: Calcule cada soma antes de ordenar.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q107** (ordenar, fácil, contextualizada, fonte: ia) Coloque os valores dos cartões da figura em ordem decrescente (do maior valor em reais para o menor).
+    - Ordem certa: C → D → A → B
+    - Acerto: Correto! C (2,05) > D (1,50) > A (1,20) > B (0,75).
+    - Erro: Some os valores de cada cartão: 2,05; 1,50; 1,20 e 0,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q108** (análise do erro, média, fonte: ia) Bianca decompôs o número do quadro da figura em multiplicações. Toque na linha em que ela errou.
+    - Linha 1: 4 unidades = 4 × 1. (por que está certa: 4 × 1 representa 4 unidades.)
+    - Linha 2: 0 décimos = 0 × 0,1. (por que está certa: 0 × 0,1 representa 0 décimos.)
+    - Linha 3: 7 centésimos = 7 × 0,001.  **(o erro está aqui)**
+    - Linha 4: 2 milésimos = 2 × 0,001. (por que está certa: 2 × 0,001 representa 2 milésimos.)
+    - Acerto: Correto! Centésimos multiplicam por 0,01, não por 0,001.
+    - Erro: A ordem dos centésimos vale 0,01: 7 × 0,01.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q109** (ligar pares, fácil, fonte: ia) Ligue cada decomposição aditiva ao número correspondente.
+    - Par: 5 + 0,4 ↔ 5,4
+    - Par: 5 + 0,04 ↔ 5,04
+    - Par: 5 + 0,004 ↔ 5,004
+    - Acerto: Correto! 0,4 ocupa décimos, 0,04 centésimos e 0,004 milésimos.
+    - Erro: Observe a posição do 4 em cada parcela.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q110** (análise do erro, média, contextualizada, fonte: ia) Rafael somou as moedas da tabela da figura. Toque na linha em que ele errou.
+    - Linha 1: 3 × 1,00 = 3,00. (por que está certa: Três moedas de R$ 1,00 somam R$ 3,00.)
+    - Linha 2: 4 × 0,50 = 2,00. (por que está certa: Quatro moedas de R$ 0,50 somam R$ 2,00.)
+    - Linha 3: 2 × 0,05 = 1,00.  **(o erro está aqui)**
+    - Linha 4: Total no cofrinho: R$ 6,00. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! 2 × 0,05 = 0,10 (dez centavos), não R$ 1,00. O total é R$ 5,10.
+    - Erro: Duas moedas de 5 centavos valem R$ 0,10.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q111** (cálculo guiado, fácil, fonte: ia) Componha 6 × 10 + 3 × 0,1 + 9 × 0,01 em dois passos.
+    - Passo 1: Qual é o valor de 6 × 10? → **60**
+    - Passo 2: Qual é o número decimal final somando tudo? → **60,39** (forma pedida: decimal)
+    - Acerto: Correto! 60 + 0,3 + 0,09 = 60,39.
+    - Erro: Multiplique cada termo e some: 60 + 0,3 + 0,09 = 60,39.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q112** (análise do erro, difícil, fonte: ia) Natália compôs as fichas da tabela da figura. Toque na linha em que ela errou.
+    - Linha 1: 15 × 0,1 = 1,5. (por que está certa: 15 décimos = 1,5.)
+    - Linha 2: 8 × 0,01 = 0,08. (por que está certa: 8 centésimos = 0,08.)
+    - Linha 3: 25 × 0,001 = 0,025. (por que está certa: 25 milésimos = 0,025.)
+    - Linha 4: Somando tudo: 1,5 + 0,08 + 0,025 = 1,505.  **(o erro está aqui)**
+    - Acerto: Correto! 0,08 + 0,025 = 0,105, então 1,5 + 0,105 = 1,605.
+    - Erro: Alinhe as casas decimais: 1,500 + 0,080 + 0,025 = 1,605.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q113** (ligar pares, fácil, fonte: ia) Ligue cada número à sua decomposição correta.
+    - Par: 1,25 ↔ 1 + 0,2 + 0,05
+    - Par: 2,15 ↔ 2 + 0,1 + 0,05
+    - Par: 5,12 ↔ 5 + 0,1 + 0,02
+    - Acerto: Correto! Cada algarismo é multiplicado pelo valor de sua ordem.
+    - Erro: Separe unidades, décimos e centésimos em cada número.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q114** (lacuna, fácil, fonte: ia) O número decimal formado por 9 + 0,5 + 0,02 é ___.
+    - A) 9,502 (por que está errada: Colocou o 2 na casa dos milésimos.)
+    - B) 9,052 (por que está errada: Deslocou décimos e centésimos uma casa para a direita.)
+    - C) 9,52  **(correta)**
+    - D) 9,7 (por que está errada: Somou 5 e 2 na mesma casa decimal.)
+    - Acerto: Correto! 9 + 0,5 + 0,02 = 9,52.
+    - Erro: 0,5 vai nos décimos e 0,02 vai nos centésimos: 9,52.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q115** (ligar pares, média, fonte: ia) Ligue cada ponto da reta numérica da figura à sua decomposição aditiva.
+    - Par: Ponto A ↔ 2 × 0,2
+    - Par: Ponto B ↔ 1 + 3 × 0,2
+    - Par: Ponto C ↔ 2 + 0,2
+    - Acerto: Correto! Cada pequeno intervalo vale 0,2: A = 0,4; B = 1,6; C = 2,2.
+    - Erro: Multiplique o número de divisões após o inteiro por 0,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q116** (ligar pares, difícil, contextualizada, fonte: ia) A tabela da figura mostra quantas moedas há em três caixas. Ligue cada caixa ao valor total em reais.
+    - Par: Caixa A ↔ R$ 3,70
+    - Par: Caixa B ↔ R$ 3,55
+    - Par: Caixa C ↔ R$ 3,80
+    - Acerto: Correto! A = R$ 3,70; B = R$ 3,55; C = R$ 3,80.
+    - Erro: Multiplique cada quantidade pelo valor da coluna e some na horizontal.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q117** (análise do erro, fácil, fonte: ia) Clara decompôs 14,08 em adições e multiplicações. Toque na linha em que ela errou.
+    - Linha 1: 1 × 10 = 10. (por que está certa: 1 dezena = 10.)
+    - Linha 2: 4 × 1 = 4. (por que está certa: 4 unidades = 4.)
+    - Linha 3: 8 × 0,1 = 0,8.  **(o erro está aqui)**
+    - Linha 4: Total: 10 + 4 + 0,8 = 14,8. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! O algarismo 8 está nos centésimos: 8 × 0,01 = 0,08.
+    - Erro: Multiplique 8 por 0,01 para obter 0,08.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q118** (cálculo guiado, fácil, fonte: ia) Componha 4 × 1 + 7 × 0,1 + 5 × 0,001 em dois passos.
+    - Passo 1: Qual é o valor de 7 × 0,1 + 5 × 0,001? → **0,705** (forma pedida: decimal)
+    - Passo 2: Qual é o número decimal completo? → **4,705** (forma pedida: decimal)
+    - Acerto: Correto! 0,7 + 0,005 = 0,705; somando 4, temos 4,705.
+    - Erro: Mantenha o zero dos centésimos: 4,705.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q119** (predição, média, fonte: ia) No quadro da figura está 1,45. Se trocarmos 1 unidade inteira por 10 décimos, quantos décimos ficarão ao todo nessa coluna?
+    - A) 10 (por que está errada: Esqueceu os 4 décimos que já estavam lá.)
+    - B) 14  **(correta)**
+    - C) 40 (por que está errada: Multiplicou 4 por 10 em vez de somar 10.)
+    - D) 145 (por que está errada: Esse seria o total em centésimos.)
+    - Acerto: Correto! 10 + 4 = 14 décimos.
+    - Erro: Some os 10 décimos vindos da unidade aos 4 décimos existentes.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q120** (análise do erro, fácil, fonte: ia) Vitor quis compor 8 décimos + 3 centésimos. Toque na linha em que ele errou.
+    - Linha 1: 8 décimos equivalem a 0,8. (por que está certa: 8 décimos = 0,8.)
+    - Linha 2: 3 centésimos equivalem a 0,03. (por que está certa: 3 centésimos = 0,03.)
+    - Linha 3: Somando os algarismos, obtemos 0,11.  **(o erro está aqui)**
+    - Linha 4: Portanto, o número é onze centésimos. (por que está certa: Segue o resultado da linha 3.)
+    - Acerto: Correto! É preciso alinhar a vírgula: 0,80 + 0,03 = 0,83.
+    - Erro: Escreva 0,8 como 0,80 antes de somar 0,03: dá 0,83.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q121** (lacuna, média, fonte: ia) Cada barra da figura vale 1 unidade dividida em 10 décimos. O número composto pelas duas barras hachuradas é ___.
+    - A) 0,17 (por que está errada: Colocou 1 inteiro como 1 décimo.)
+    - B) 1,07 (por que está errada: Colocou 7 décimos como 7 centésimos.)
+    - C) 17 (por que está errada: Não dividiu por 10.)
+    - D) 1,7  **(correta)**
+    - Acerto: Correto! 1 + 0,7 = 1,7.
+    - Erro: Uma barra inteira (1) mais sete décimos (0,7) formam 1,7.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q122** (predição, média, fonte: ia) A tabela da figura mostra 2 fichas de 0,1 e 10 fichas de 0,01. Se juntarmos todas elas em um único número, qual será o resultado?
+    - A) 0,21 (por que está errada: Escreveu 2 e 10 juntos sem reagrupar.)
+    - B) 0,12 (por que está errada: Inverteu as quantidades das fichas.)
+    - C) 0,3  **(correta)**
+    - D) 1,2 (por que está errada: Multiplicou 10 × 0,01 como se fosse 1 inteiro.)
+    - Acerto: Correto! 10 × 0,01 = 0,1; assim, 0,2 + 0,1 = 0,3.
+    - Erro: 10 centésimos valem 1 décimo: 0,2 + 0,1 = 0,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q123** (cálculo guiado, média, contextualizada, fonte: ia) Calcule o valor total do dinheiro da tabela da figura em dois passos.
+    - Passo 1: Quanto somam apenas as moedas? → **1,9** (forma pedida: decimal)
+    - Passo 2: Qual é o total em reais somando cédulas e moedas? → **11,9** (forma pedida: decimal)
+    - Acerto: Correto! Moedas: 1,50 + 0,40 = 1,90; cédulas: 10,00; total R$ 11,90.
+    - Erro: Some 1,5 + 0,4 = 1,9 e depois acrescente 10.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q124** (lacuna, fácil, fonte: ia) A soma 20 + 0,8 + 0,01 forma o número ___.
+    - A) 20,81  **(correta)**
+    - B) 20,081 (por que está errada: Deslocou a parte decimal uma casa à direita.)
+    - C) 2,81 (por que está errada: Perdeu o zero das unidades.)
+    - D) 20,9 (por que está errada: Somou 8 décimos e 1 centésimo como se fossem da mesma ordem.)
+    - Acerto: Correto! 20 + 0,8 + 0,01 = 20,81.
+    - Erro: Posicione 8 nos décimos e 1 nos centésimos: 20,81.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q125** (ordenar, difícil, fonte: ia) Coloque os cartões da figura em ordem crescente do valor resultante.
+    - Ordem certa: D → A → B → C
+    - Acerto: Correto! D = 0,94 < A = 1,10 < B = 1,15 < C = 1,20.
+    - Erro: Calcule: A = 1,1; B = 1,15; C = 1,2 e D = 0,94.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q126** (lacuna, fácil, fonte: ia) Na decomposição 7,34 = 7 + 0,3 + ___, o valor que falta é:
+    - A) 0,04  **(correta)**
+    - B) 0,4 (por que está errada: Seria 7,7.)
+    - C) 4 (por que está errada: Seria 11,3.)
+    - D) 0,004 (por que está errada: Seria 7,304.)
+    - Acerto: Correto! O algarismo 4 está na casa dos centésimos: 0,04.
+    - Erro: Subtraia 7,3 de 7,34 para achar 0,04.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q127** (ordenar, fácil, fonte: ia) Coloque as quantidades em ordem crescente.
+    - Ordem certa: 0,2 + 0,01 → 0,3 + 0,05 → 0,5 + 0,1 → 0,8 + 0,09
+    - Acerto: Correto! Os valores são 0,21 < 0,35 < 0,60 < 0,89.
+    - Erro: Some cada expressão antes de comparar.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q128** (ordenar, fácil, fonte: ia) Coloque as ordens decimais em ordem decrescente (da maior para a menor).
+    - Ordem certa: 10 → 1 → 0,1 → 0,01
+    - Acerto: Correto! Dezena > unidade > décimo > centésimo.
+    - Erro: Cada ordem à direita vale dez vezes menos que a anterior.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q129** (ligar pares, difícil, fonte: ia) Ligue cada linha da tabela de frações decimais da figura ao número correspondente.
+    - Par: Linha A ↔ 0,405
+    - Par: Linha B ↔ 0,072
+    - Par: Linha C ↔ 0,63
+    - Acerto: Correto! A = 0,405; B = 0,072; C = 0,63.
+    - Erro: Respeite os zeros nas ordens vazias.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q130** (cálculo guiado, fácil, fonte: ia) Calcule 2 × 1 + 6 × 0,01 em dois passos.
+    - Passo 1: Quanto vale 6 × 0,01? → **0,06** (forma pedida: decimal)
+    - Passo 2: Qual é o resultado final da composição? → **2,06** (forma pedida: decimal)
+    - Acerto: Correto! 6 × 0,01 = 0,06; somando 2 dá 2,06.
+    - Erro: Seis centésimos = 0,06; logo 2 + 0,06 = 2,06.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q131** (lacuna, média, fonte: ia) Na reta numérica da figura, o ponto M pode ser escrito como a composição ___.
+    - A) 1 + 0,07 (por que está errada: Representa 1,07.)
+    - B) 1 + 7 (por que está errada: Representa 8.)
+    - C) 1,07 (por que está errada: Representa um inteiro e sete centésimos.)
+    - D) 1 + 7 × 0,1  **(correta)**
+    - Acerto: Correto! M está em 1,7 = 1 + 7 × 0,1.
+    - Erro: Cada divisão vale 0,1: 1 + 7 × 0,1 = 1,7.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q132** (predição, média, fonte: ia) As fichas da figura somam 2,21. Se substituirmos uma ficha de 0,1 por 10 fichas de 0,01, o valor total:
+    - A) Permanece igual (2,21)  **(correta)**
+    - B) Aumenta para 2,31 (por que está errada: 10 fichas de 0,01 valem exatamente 0,1.)
+    - C) Diminui para 2,11 (por que está errada: Não houve perda de valor na troca.)
+    - D) Dobra de valor (por que está errada: Foi apenas uma troca equivalente.)
+    - Acerto: Correto! 10 × 0,01 = 0,1, então a troca conserva o valor total de 2,21.
+    - Erro: Trocar 1 décimo por 10 centésimos não muda o número.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q133** (cálculo guiado, média, fonte: ia) Componha o número do quadro da figura em dois passos.
+    - Passo 1: Quanto valem 12 décimos na forma decimal? → **1,2** (forma pedida: decimal)
+    - Passo 2: Qual é o número decimal final? → **24,2** (forma pedida: decimal)
+    - Acerto: Correto! 12 décimos = 1,2; somando 20 + 3 = 23, obtemos 24,2.
+    - Erro: 20 + 3 + 1,2 = 24,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q134** (predição, fácil, fonte: ia) Se multiplicarmos cada parcela da decomposição 3 + 0,5 por 10, que número obtemos?
+    - A) 3,5 (por que está errada: Não multiplicou por 10.)
+    - B) 30,5 (por que está errada: Multiplicou apenas o 3 por 10.)
+    - C) 3,50 (por que está errada: Apenas acrescentou um zero à direita.)
+    - D) 35  **(correta)**
+    - Acerto: Correto! 3 × 10 = 30 e 0,5 × 10 = 5; total 35.
+    - Erro: Multiplique as duas parcelas por 10: 30 + 5 = 35.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q135** (lacuna, média, contextualizada, fonte: ia) Somando os três ingredientes da tabela da figura, obtemos exatamente ___ litro de mistura.
+    - A) 0,75 (por que está errada: Esqueceu o mel (0,05 L).)
+    - B) 0,8  **(correta)**
+    - C) 1,25 (por que está errada: Somou 0,05 como se fosse 0,5.)
+    - D) 0,35 (por que está errada: Errou o alinhamento das vírgulas.)
+    - Acerto: Correto! 0,50 + 0,25 + 0,05 = 0,80 = 0,8 L.
+    - Erro: Alinhe as duas casas decimais: 0,50 + 0,25 + 0,05 = 0,80.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q136** (lacuna, média, fonte: ia) Na decomposição 18,45 = 1 × 10 + 8 × 1 + ___ × 0,01, o número inteiro que falta é:
+    - A) 450 (por que está errada: 450 centésimos seriam 4,5 inteiros.)
+    - B) 4,5 (por que está errada: 4,5 × 0,01 = 0,045.)
+    - C) 45  **(correta)**
+    - D) 5 (por que está errada: Ignorou os 4 décimos (= 40 centésimos).)
+    - Acerto: Correto! 0,45 equivale a 45 centésimos (45 × 0,01).
+    - Erro: Converta 0,45 em centésimos: 45.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q137** (análise do erro, difícil, fonte: ia) Eduarda compôs as fichas da tabela da figura. Toque na linha em que ela errou.
+    - Linha 1: 4 × 10 = 40. (por que está certa: 4 × 10 = 40.)
+    - Linha 2: 0 × 1 = 0. (por que está certa: 0 × 1 = 0.)
+    - Linha 3: 25 × 0,01 = 2,5.  **(o erro está aqui)**
+    - Linha 4: Total: 40 + 0 + 2,5 = 42,5. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! 25 × 0,01 = 0,25 (e não 2,5). O total é 40,25.
+    - Erro: 25 centésimos escreve-se 0,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q138** (cálculo guiado, fácil, fonte: ia) Decomponha 3,75 em dois passos.
+    - Passo 1: Retirando a parte inteira (3), quanto sobra na parte decimal? → **0,75** (forma pedida: decimal)
+    - Passo 2: Quantos centésimos existem em 0,75? → **75**
+    - Acerto: Correto! 3,75 − 3 = 0,75, que equivale a 75 centésimos.
+    - Erro: Divida 0,75 por 0,01 para achar 75.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q139** (cálculo guiado, difícil, contextualizada, fonte: ia) Calcule o total da compra da tabela da figura em dois passos.
+    - Passo 1: Quanto custam os 3 lápis juntos? → **3,6** (forma pedida: decimal)
+    - Passo 2: Qual é o valor total da compra (lápis + borrachas)? → **4,3** (forma pedida: decimal)
+    - Acerto: Correto! 3 × 1,20 = 3,60 e 2 × 0,35 = 0,70; total R$ 4,30.
+    - Erro: Some 3,60 + 0,70 = 4,30.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q140** (análise do erro, média, fonte: ia) Gabriel decompôs 0,906 em frações decimais. Toque na linha em que ele errou.
+    - Linha 1: O 9 está nos décimos: (9/10). (por que está certa: O 9 ocupa realmente os décimos.)
+    - Linha 2: O 0 está nos centésimos: (0/100). (por que está certa: O 0 ocupa realmente os centésimos.)
+    - Linha 3: O 6 está nos centésimos: (6/100).  **(o erro está aqui)**
+    - Linha 4: Logo, 0,906 = (9/10) + (6/100). (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! O algarismo 6 está na 3ª casa (milésimos): (6/1000).
+    - Erro: A terceira casa decimal vale milésimos: (6/1000).
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q141** (predição, média, fonte: ia) Se somarmos 5 centésimos ao número 3,95, qual será o resultado?
+    - A) 3,100 (por que está errada: Não fez o transporte dos 100 centésimos para 1 unidade.)
+    - B) 4  **(correta)**
+    - C) 3,955 (por que está errada: Somou 5 milésimos em vez de 5 centésimos.)
+    - D) 4,05 (por que está errada: Somou 10 centésimos.)
+    - Acerto: Correto! 0,95 + 0,05 = 1,00; somando com 3 dá exatamente 4.
+    - Erro: 95 centésimos + 5 centésimos = 1 inteiro; 3 + 1 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q142** (predição, fácil, fonte: ia) Se tirarmos 2 décimos de 5,6, qual será o novo número?
+    - A) 3,6 (por que está errada: Subtraiu 2 unidades inteiras.)
+    - B) 5,4  **(correta)**
+    - C) 5,58 (por que está errada: Subtraiu 2 centésimos.)
+    - D) 5,8 (por que está errada: Somou em vez de subtrair.)
+    - Acerto: Correto! 5,6 − 0,2 = 5,4.
+    - Erro: Subtraia 2 na casa dos décimos: 6 − 2 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q143** (ordenar, fácil, fonte: ia) Coloque os números em ordem crescente.
+    - Ordem certa: 1,02 → 1,2 → 1,22 → 1,3
+    - Acerto: Correto! 1,02 < 1,20 < 1,22 < 1,30.
+    - Erro: Compare com duas casas decimais.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q144** (ordenar, fácil, fonte: ia) Compare 3,9; 4,05; 3,09 e 4,5 e coloque-os em ordem decrescente (do maior para o menor).
+    - Ordem certa: 4,5 → 4,05 → 3,9 → 3,09
+    - Acerto: Correto! 4,50 > 4,05 > 3,90 > 3,09.
+    - Erro: Compare primeiro as unidades e depois os décimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q145** (lacuna, difícil, fonte: ia) O número composto pelos valores da tabela da figura é ___.
+    - A) 1,545  **(correta)**
+    - B) 1,95 (por que está errada: Somou 45 centésimos em vez de milésimos.)
+    - C) 15,45 (por que está errada: Multiplicou tudo por 10.)
+    - D) 0,195 (por que está errada: Dividiu 150 por 1.000 em vez de 100.)
+    - Acerto: Correto! 150 × 0,01 = 1,50 e 45 × 0,001 = 0,045; soma = 1,545.
+    - Erro: 1,50 + 0,045 = 1,545.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q146** (ordenar, fácil, fonte: ia) Coloque as expressões em ordem crescente.
+    - Ordem certa: 10 × 0,01 → 2 × 0,1 → 5 × 0,1 → 10 × 0,1
+    - Acerto: Correto! Os valores são 0,1 < 0,2 < 0,5 < 1.
+    - Erro: Multiplique cada expressão antes de ordenar.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q147** (lacuna, difícil, fonte: ia) O número decimal formado por 3 × 100 + 2 × 1 + 4 × 0,01 + 9 × 0,001 é ___.
+    - A) 32,049 (por que está errada: Esqueceu o zero das dezenas.)
+    - B) 302,49 (por que está errada: Esqueceu o zero dos décimos.)
+    - C) 320,049 (por que está errada: Trocou unidades com dezenas.)
+    - D) 302,049  **(correta)**
+    - Acerto: Correto! 300 + 2 + 0,04 + 0,009 = 302,049.
+    - Erro: Preencha dezenas e décimos com zero: 302,049.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q148** (ligar pares, média, fonte: ia) Ligue cada decomposição multiplicativa ao número correspondente.
+    - Par: 12 × 0,1 ↔ 1,2
+    - Par: 12 × 0,01 ↔ 0,12
+    - Par: 12 × 0,001 ↔ 0,012
+    - Acerto: Correto! Dividir por 10, 100 e 1.000 desloca a vírgula para a esquerda.
+    - Erro: Conte quantas casas decimais há em 0,1 (1), 0,01 (2) e 0,001 (3).
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q149** (predição, fácil, contextualizada, fonte: ia) Você tem R$ 10,50 e troca R$ 1,00 por moedas de R$ 0,25. Quantas moedas de R$ 0,25 receberá?
+    - A) 4  **(correta)**
+    - B) 2 (por que está errada: 2 moedas de R$ 0,25 somam apenas R$ 0,50.)
+    - C) 5 (por que está errada: 5 moedas somariam R$ 1,25.)
+    - D) 10 (por que está errada: 10 moedas somariam R$ 2,50.)
+    - Acerto: Correto! 4 × 0,25 = 1,00.
+    - Erro: Divida 1 por 0,25: 4 moedas.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q150** (predição, fácil, fonte: ia) Qual número é formado ao juntar 12 unidades e 10 décimos?
+    - A) 12,1 (por que está errada: 10 décimos valem 1 inteiro, não 0,1.)
+    - B) 12,01 (por que está errada: Confundiu décimos com centésimos.)
+    - C) 13  **(correta)**
+    - D) 22 (por que está errada: Somou 10 unidades em vez de 10 décimos.)
+    - Acerto: Correto! 10 décimos = 1 unidade, então 12 + 1 = 13.
+    - Erro: Troque 10 décimos por 1 inteiro: 12 + 1 = 13.
+    - Obs.: ____________________
+
 ### 9N1.7: Frações e figuras
 
-54 questões (28 fáceis, 16 médias, 10 difíceis), 1 lição(ões).
+104 questões (53 fáceis, 31 médias, 20 difíceis), 1 lição(ões).
 
 ### Lição 9N1.7_l01: Frações em figuras
 
@@ -3667,9 +5277,411 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/7).
     - Obs.: ____________________
 
+- [ ] **9N1.7_q102** (ligar pares, fácil, fonte: ia) Ligue cada barra da figura à fração que representa a parte hachurada.
+    - Par: Barra A ↔ 3/4
+    - Par: Barra B ↔ 2/5
+    - Par: Barra C ↔ 5/6
+    - Acerto: Correto! A tem 3 de 4 ((3/4)), B tem 2 de 5 ((2/5)) e C tem 5 de 6 ((5/6)).
+    - Erro: Conte o total de divisões iguais de cada barra (denominador) e quantas partes estão hachuradas (numerador).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q103** (ligar pares, fácil, contextualizada, fonte: ia) Três pizzas de mesmo tamanho foram divididas em fatias iguais, como mostra a figura. Ligue cada pizza à fração consumida (hachurada).
+    - Par: Pizza A ↔ 1/3
+    - Par: Pizza B ↔ 5/8
+    - Par: Pizza C ↔ 3/5
+    - Acerto: Correto! A representa (1/3), B representa (5/8) e C representa (3/5).
+    - Erro: Em cada círculo, o denominador é o total de setores e o numerador é a quantidade hachurada.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q104** (análise do erro, difícil, fonte: ia) Na figura, cada barra vale 1 inteiro. Tiago tentou escrever a fração imprópria da parte hachurada. Toque na linha em que ele errou.
+    - Linha 1: Cada barra inteira está dividida em 5 partes iguais. (por que está certa: Cada barra realmente tem 5 divisões iguais.)
+    - Linha 2: No total há 7 partes hachuradas em 10 partes desenhadas. (por que está certa: De fato há 7 partes hachuradas e 10 divisões somando as duas barras.)
+    - Linha 3: Então a fração imprópria representada é (7/10).  **(o erro está aqui)**
+    - Linha 4: Em forma mista, isso corresponde a 0 inteiros e 7 décimos. (por que está certa: Segue de forma coerente o erro da linha 3.)
+    - Acerto: Correto! O denominador é o número de partes de UMA barra (5), não das duas juntas. A fração certa é (7/5).
+    - Erro: O inteiro tem 5 partes, então 7 partes hachuradas formam (7/5), e não (7/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q105** (lacuna, fácil, fonte: ia) Na barra da figura, a fração que FALTA hachurar para completar o inteiro é ___.
+    - A) (5/8) (por que está errada: Essa é a fração já hachurada, não a que falta.)
+    - B) (3/5) (por que está errada: Dividiu as partes em branco pelas hachuradas, não pelo total.)
+    - C) (3/8)  **(correta)**
+    - D) (1/2) (por que está errada: Metade de 8 partes seriam 4 partes em branco, não 3.)
+    - Acerto: Correto! Há 3 partes em branco de 8 no total, ou seja, (3/8).
+    - Erro: Subtraia 5 de 8: faltam 3 partes de 8, dando (3/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q106** (cálculo guiado, fácil, contextualizada, fonte: ia) Um painel de azulejos está representado na figura. Determine, em dois passos, a fração irredutível da área hachurada.
+    - Passo 1: Quantos quadradinhos há ao todo no painel? → **12**
+    - Passo 2: Qual é a fração irredutível hachurada? → **3/4** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! O painel tem 4 × 3 = 12 quadradinhos, e (9/12) simplificado por 3 dá (3/4).
+    - Erro: Multiplique 4 × 3 = 12. Depois simplifique (9/12) dividindo por 3 para obter (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q107** (ligar pares, difícil, fonte: ia) Na figura, cada barra vale 1 inteiro. Ligue cada linha (A, B e C) à fração imprópria correspondente à parte hachurada.
+    - Par: Linha A ↔ 7/4
+    - Par: Linha B ↔ 5/3
+    - Par: Linha C ↔ 11/6
+    - Acerto: Correto! A = (7/4), B = (5/3) e C = (11/6).
+    - Erro: Mantenha o número de divisões de uma única barra no denominador e some todas as partes hachuradas da linha no numerador.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q108** (lacuna, difícil, fonte: ia) Na reta numérica da figura, o ponto P corresponde à fração imprópria ___.
+    - A) (9/4)  **(correta)**
+    - B) (9/12) (por que está errada: Dividiu pelo total de traços até o 3 em vez do número de divisões de uma unidade.)
+    - C) (7/4) (por que está errada: É o ponto um traço antes do 2.)
+    - D) (5/2) (por que está errada: Corresponde a 2,5, que fica no segundo traço após o 2.)
+    - Acerto: Correto! 2 inteiros são (8/4); mais (1/4) resulta em (9/4).
+    - Erro: Cada unidade tem 4 quartos, então 2 + (1/4) = (9/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q109** (análise do erro, média, fonte: ia) Bia simplificou a fração hachurada do hexágono da figura. Toque na linha em que ela cometeu um erro.
+    - Linha 1: O hexágono está dividido em 6 triângulos iguais. (por que está certa: O hexágono tem 6 triângulos congruentes.)
+    - Linha 2: Há 4 triângulos hachurados na figura. (por que está certa: Quatro desses triângulos estão hachurados.)
+    - Linha 3: A fração inicial é (4/6). (por que está certa: A fração inicial está correta: (4/6).)
+    - Linha 4: Dividindo o numerador por 2 e o denominador por 3, obtemos (2/2).  **(o erro está aqui)**
+    - Acerto: Correto! Para simplificar é preciso dividir numerador e denominador pelo mesmo número (2), obtendo (2/3).
+    - Erro: Divida os dois termos por 2: (4/6) = (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q110** (cálculo guiado, fácil, contextualizada, fonte: ia) Cada disco na figura representa uma torta dividida em 6 fatias iguais. Escreva a quantidade total hachurada em dois passos.
+    - Passo 1: Quantas fatias hachuradas há no total? → **9**
+    - Passo 2: Qual é a fração irredutível imprópria de tortas hachuradas? → **3/2** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! São 6 + 3 = 9 fatias, que formam (9/6) = (3/2).
+    - Erro: Some 6 + 3 = 9 fatias de 6 por torta; simplificando (9/6) por 3 obtemos (3/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q111** (predição, média, fonte: ia) Se cada uma das 6 partes da barra da figura for cortada ao meio, o que acontece com a fração que representa a parte hachurada?
+    - A) Dobra e vira (4/6) (por que está errada: O total de partes também dobra, não só as hachuradas.)
+    - B) Cai pela metade e vira (2/12) (por que está errada: As partes hachuradas também dobram (de 2 para 4).)
+    - C) Continua equivalente a (1/3) (escrita como (4/12))  **(correta)**
+    - D) Passa a ser (1/12) (por que está errada: A quantidade hachurada não diminui ao subdividir.)
+    - Acerto: Correto! A parte hachurada vira (4/12), que é equivalente a (2/6) e a (1/3).
+    - Erro: Dobrar o número de cortes multiplica numerador e denominador por 2: (2/6) = (4/12) = (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q112** (ligar pares, média, fonte: ia) Ligue cada ponto da reta numérica da figura à fração correspondente.
+    - Par: Ponto A ↔ 2/5
+    - Par: Ponto B ↔ 6/5
+    - Par: Ponto C ↔ 9/5
+    - Acerto: Correto! Cada traço vale (1/5), logo A = (2/5), B = (6/5) e C = (9/5).
+    - Erro: Conte quantos traços cada ponto está à direita do zero; cada intervalo vale um quinto.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q113** (cálculo guiado, fácil, contextualizada, fonte: ia) Para representar a fração (5/3) em barras divididas em 3 partes iguais, siga os dois passos.
+    - Passo 1: Quantas partes de um terço precisam ser pintadas? → **5**
+    - Passo 2: Quantas barras inteiras são necessárias no mínimo para conter todas essas partes? → **2**
+    - Acerto: Correto! São 5 partes; como cada barra tem 3 partes, 1 barra não basta e precisamos de 2 barras.
+    - Erro: Uma barra tem 3 partes, então 5 partes exigem 2 barras inteiras.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q114** (ligar pares, fácil, fonte: ia) Ligue cada fração imprópria à quantidade de inteiros e parte fracionária equivalente.
+    - Par: 5/4 ↔ 1 inteiro e 1/4
+    - Par: 7/3 ↔ 2 inteiros e 1/3
+    - Par: 9/2 ↔ 4 inteiros e 1/2
+    - Acerto: Correto! Dividindo o numerador pelo denominador: (5/4) = 1 e (1/4), (7/3) = 2 e (1/3), (9/2) = 4 e (1/2).
+    - Erro: Divida o numerador pelo denominador: o quociente é o número de inteiros e o resto é o novo numerador.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q115** (ordenar, média, fonte: ia) Coloque as barras da figura em ordem crescente da parte hachurada (da menor para a maior).
+    - Ordem certa: D → A → C → B
+    - Acerto: Correto! Da menor para a maior: D (0,25), A (0,50), C (0,67) e B (0,83).
+    - Erro: Compare o comprimento pintado em cada barra da esquerda para a direita: D, A, C e B.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q116** (lacuna, fácil, fonte: ia) Um retângulo tem 10 quadradinhos iguais. Para pintar (3/5) desse retângulo, devemos colorir ___ quadradinhos.
+    - A) 3 (por que está errada: Usou apenas o numerador sem ajustar para 10 partes.)
+    - B) 5 (por que está errada: Pintaria metade do retângulo.)
+    - C) 8 (por que está errada: Somou 3 e 5 em vez de calcular a fração.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! (3/5) de 10 é (10 ÷ 5) × 3 = 6 quadradinhos.
+    - Erro: Divida 10 por 5 (dá 2) e multiplique por 3 (dá 6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q117** (lacuna, difícil, contextualizada, fonte: ia) Cada recipiente da figura comporta 1 litro de suco e está dividido em 5 faixas iguais. O total de litros hachurado é ___.
+    - A) (12/15) (por que está errada: Somou as 15 faixas dos 3 recipientes no denominador.)
+    - B) (7/5) (por que está errada: Contou apenas 1 recipiente inteiro mais 2 faixas.)
+    - C) (12/5)  **(correta)**
+    - D) (10/5) (por que está errada: Ignorou as 2 faixas do terceiro recipiente.)
+    - Acerto: Correto! 2 inteiros são (10/5); mais (2/5) dá (12/5) litros.
+    - Erro: Cada litro tem 5 faixas: 5 + 5 + 2 = 12 faixas de quinto, isto é, (12/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q118** (ordenar, fácil, fonte: ia) Coloque as frações em ordem crescente (da menor para a maior).
+    - Ordem certa: 1/6 → 1/3 → 2/3 → 5/6
+    - Acerto: Correto! Em sextos, ficam (1/6), (2/6), (4/6) e (5/6).
+    - Erro: Reescreva com denominador 6: (1/3) = (2/6) e (2/3) = (4/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q119** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma cartela tem 15 adesivos iguais e 9 já foram colados no caderno. Determine a fração restante em dois passos.
+    - Passo 1: Quantos adesivos ainda faltam colar? → **6**
+    - Passo 2: Qual é a fração irredutível dos adesivos que faltam? → **2/5** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! Faltam 15 − 9 = 6 adesivos, e (6/15) simplificado por 3 é (2/5).
+    - Erro: Subtraia 15 − 9 = 6 e simplifique (6/15) dividindo por 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q120** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma receita pede (7/4) de copo de leite. Descubra o número de copos inteiros e a parte que sobra em dois passos.
+    - Passo 1: Quantos copos inteiros cabem em 7 quartos? → **1**
+    - Passo 2: Qual fração de copo sobra além do copo inteiro? → **3/4** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 7 dividido por 4 dá 1 inteiro e resto 3, ou seja, 1 copo e (3/4).
+    - Erro: Tire (4/4) (1 inteiro) de (7/4): sobram (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q121** (cálculo guiado, fácil, fonte: ia) Uma barra de 24 quadradinhos vai representar a fração (5/8). Responda em dois passos.
+    - Passo 1: Quantos quadradinhos há em um oitavo da barra? → **3**
+    - Passo 2: Quantos quadradinhos devem ser pintados ao todo? → **15**
+    - Acerto: Correto! 24 ÷ 8 = 3 quadradinhos por oitavo; em 5 oitavos são 3 × 5 = 15.
+    - Erro: Primeiro divida 24 por 8 (= 3); depois multiplique por 5 (= 15).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q122** (predição, difícil, fonte: ia) Na malha da figura (20 quadradinhos), 8 estão hachurados. Se pintarmos mais 2 quadradinhos em branco, o que acontece com a fração hachurada?
+    - A) Passa a ser (1/3) (por que está errada: 10 de 20 não equivale a um terço.)
+    - B) Aumenta exatamente em um quarto do total (por que está errada: Dois quadradinhos de 20 correspondem a um décimo, não um quarto.)
+    - C) Diminui para (3/10) (por que está errada: Pintar mais quadradinhos aumenta a fração.)
+    - D) Passa a representar exatamente metade ((1/2)) da malha  **(correta)**
+    - Acerto: Correto! Com 8 + 2 = 10 de 20 quadradinhos, a parte hachurada passa a ser (10/20) = (1/2).
+    - Erro: Some 8 + 2 = 10 quadradinhos hachurados sobre 20 no total: (10/20) = (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q123** (lacuna, difícil, fonte: ia) Cada bloco da figura representa 1 inteiro com 6 quadradinhos. A fração irredutível que falta hachurar para completar exatamente 2 inteiros é ___.
+    - A) (2/12) (por que está errada: Dividiu pelo total de quadradinhos dos dois blocos juntos.)
+    - B) (4/6) (por que está errada: Essa é a parte já pintada no bloco 2.)
+    - C) (2/3) (por que está errada: É a forma simplificada da parte já pintada no bloco 2.)
+    - D) (1/3)  **(correta)**
+    - Acerto: Correto! Faltam 2 quadradinhos de 6 por inteiro: (2/6) = (1/3).
+    - Erro: No bloco 2 há 2 quadradinhos em branco em um inteiro de 6: (2/6) simplifica para (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q124** (ordenar, fácil, fonte: ia) Coloque as frações abaixo em ordem decrescente (da maior para a menor).
+    - Ordem certa: 7/4 → 5/4 → 3/4 → 1/4
+    - Acerto: Correto! Com denominadores iguais, basta ordenar os numeradores do maior para o menor: 7, 5, 3 e 1.
+    - Erro: Como todas têm denominador 4, comece pelo maior numerador (7) e termine no menor (1).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q125** (ordenar, difícil, fonte: ia) Na figura, cada disco representa 1 inteiro. Coloque os grupos A, B, C e D em ordem crescente da quantidade hachurada.
+    - Ordem certa: C → A → B → D
+    - Acerto: Correto! C = 1,25; A = 1,40; B = 1,50; D = 1,83.
+    - Erro: Compare só as partes fracionárias: (1/4) < (2/5) < (3/6) < (5/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q126** (predição, fácil, contextualizada, fonte: ia) Uma torta foi dividida em 8 fatias iguais e restam 2 fatias. Se cortarmos cada fatia restante em 2 pedaços menores, o que acontece com a quantidade total de torta que sobrou?
+    - A) Dobra de tamanho (por que está errada: Cortar não cria mais torta.)
+    - B) Permanece a mesma fração da torta  **(correta)**
+    - C) Cai pela metade (por que está errada: A área total das fatias continua igual.)
+    - D) Aumenta em 2 fatias inteiras (por que está errada: O número de pedaços muda, não o tamanho total.)
+    - Acerto: Correto! Cortar apenas subdivide a mesma quantidade: (2/8) = (4/16).
+    - Erro: Subdividir em pedaços menores não altera a quantidade total de torta.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q127** (lacuna, difícil, fonte: ia) No quadrado da figura, três quadrantes estão inteiramente hachurados e o quarto quadrante foi dividido em 4 partes iguais, com 2 hachuradas. A fração total hachurada do quadrado grande é ___.
+    - A) (5/8) (por que está errada: Considerou apenas metade do quadrado mais um oitavo.)
+    - B) (3/4) (por que está errada: Esqueceu os dois quadradinhos hachurados no quarto quadrante.)
+    - C) (7/8)  **(correta)**
+    - D) (5/7) (por que está errada: Contou 5 regiões pintadas sobre 7 regiões desenhadas de tamanhos diferentes.)
+    - Acerto: Correto! Cada quadradinho menor vale (1/16). Somando: (3/4) + (2/16) = (12/16) + (2/16) = (14/16) = (7/8).
+    - Erro: Divida todo o quadrado em 16 quadradinhos iguais: há 12 + 2 = 14 hachurados, dando (14/16) = (7/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q128** (predição, fácil, fonte: ia) Duas barras de mesmo tamanho foram divididas em 4 e em 8 partes iguais. Se pintarmos 3 partes na primeira e 6 na segunda, o que acontece?
+    - A) As duas barras ficam com a mesma parte pintada  **(correta)**
+    - B) A segunda barra fica com o dobro da parte pintada (por que está errada: Embora tenha o dobro de pedaços, cada pedaço é metade do tamanho.)
+    - C) A primeira barra fica com mais parte pintada (por que está errada: (3/4) e (6/8) representam a mesma parte.)
+    - D) As duas somam menos de um inteiro (por que está errada: A soma é 1 inteiro e meio.)
+    - Acerto: Correto! (3/4) e (6/8) são frações equivalentes e cobrem exatamente a mesma região.
+    - Erro: Multiplique numerador e denominador de (3/4) por 2 para ver que é igual a (6/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q129** (análise do erro, média, contextualizada, fonte: ia) Cada barra da figura representa 1 chocolate inteiro. Lucas tentou escrever o total em fração imprópria. Toque na linha em que ele errou.
+    - Linha 1: As barras 1 e 2 formam 2 chocolates inteiros. (por que está certa: As duas primeiras barras estão realmente completas.)
+    - Linha 2: A barra 3 mostra 3 partes de 4, isto é, (3/4). (por que está certa: Três de 4 partes representam três quartos.)
+    - Linha 3: Como 2 inteiros equivalem a (6/4), temos (6/4) + (3/4).  **(o erro está aqui)**
+    - Linha 4: O total em fração imprópria é (9/4). (por que está certa: A soma está coerente com o erro cometido na linha 3.)
+    - Acerto: Correto! Dois inteiros divididos em quartos são (8/4), não (6/4). O total é (11/4).
+    - Erro: Multiplique 2 × 4 = 8 quartos, some 3 quartos e obtenha (11/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q130** (ligar pares, média, fonte: ia) Ligue cada malha da figura à fração irredutível que representa a parte hachurada.
+    - Par: Malha A ↔ 1/3
+    - Par: Malha B ↔ 3/5
+    - Par: Malha C ↔ 3/4
+    - Acerto: Correto! A: (4/12) = (1/3); B: (6/10) = (3/5); C: (9/12) = (3/4).
+    - Erro: Conte os quadradinhos hachurados sobre o total de cada malha e simplifique cada fração.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q131** (análise do erro, fácil, fonte: ia) Rafaela quis transformar o número misto 3 (1/2) em fração imprópria. Toque na linha em que ela errou.
+    - Linha 1: Cada inteiro vale 2 meios. (por que está certa: Um inteiro equivale realmente a 2 meios.)
+    - Linha 2: Em 3 inteiros há 3 + 2 = 5 meios.  **(o erro está aqui)**
+    - Linha 3: Somando mais (1/2), obtemos (6/2). (por que está certa: Somou corretamente a partir do valor errado da linha 2.)
+    - Linha 4: Esse valor corresponde a 3 inteiros. (por que está certa: Segue o resultado da linha 3.)
+    - Acerto: Correto! Em 3 inteiros há 3 × 2 = 6 meios, não 3 + 2 = 5. A fração certa é (7/2).
+    - Erro: Multiplique 3 × 2 = 6 e depois some 1 para obter (7/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q132** (predição, fácil, fonte: ia) Uma fração própria tem numerador positivo e menor que o denominador. Se representarmos (5/6) em uma barra, o que é certo prever?
+    - A) Precisaremos de duas barras inteiras (por que está errada: Só se precisa de mais de uma barra quando o numerador é maior que o denominador.)
+    - B) Uma única barra basta e sobra espaço em branco  **(correta)**
+    - C) A barra ficará completamente pintada (por que está errada: Para pintar a barra toda seria (6/6).)
+    - D) Não dá para representar em barra (por que está errada: Toda fração positiva pode ser representada em barra.)
+    - Acerto: Correto! Como 5 < 6, uma barra dividida em 6 partes basta e 1 parte fica em branco.
+    - Erro: Frações menores que 1 ocupam menos de uma barra inteira.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q133** (cálculo guiado, média, fonte: ia) A barra da figura tem 12 partes iguais: 4 com hachura azul e 3 com hachura laranja. Descubra a fração que sobrou em branco em dois passos.
+    - Passo 1: Quantas partes estão hachuradas ao todo? → **7**
+    - Passo 2: Qual é a fração da barra que permanece em branco? → **5/12** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 4 + 3 = 7 hachuradas; restam 12 − 7 = 5 em branco, ou (5/12).
+    - Erro: Subtraia 7 de 12 para achar as 5 partes em branco: (5/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q134** (ligar pares, fácil, contextualizada, fonte: ia) Ligue cada situação do dia a dia à fração correspondente.
+    - Par: 3 dias de uma semana ↔ 3/7
+    - Par: 5 meses de um ano ↔ 5/12
+    - Par: 15 minutos de uma hora ↔ 1/4
+    - Acerto: Correto! Semana tem 7 dias ((3/7)), ano tem 12 meses ((5/12)) e 15 de 60 minutos é (1/4).
+    - Erro: Coloque o total da unidade de tempo no denominador (7, 12 e 60) e simplifique 15/60.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q135** (lacuna, média, fonte: ia) Cada disco na figura representa 1 inteiro. O total hachurado nos três discos corresponde à fração imprópria ___.
+    - A) (9/4)  **(correta)**
+    - B) (9/12) (por que está errada: Somou os 12 setores de todos os discos no denominador.)
+    - C) (5/4) (por que está errada: Contou apenas um disco inteiro mais um setor.)
+    - D) (3/4) (por que está errada: Ignorou os dois discos inteiros.)
+    - Acerto: Correto! São 4 + 4 + 1 = 9 setores de quarto, isto é, (9/4).
+    - Erro: O denominador é 4 (partes de 1 disco). Somando 9 setores hachurados: (9/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q136** (análise do erro, fácil, fonte: ia) Davi quis representar a fração (2/5) em um retângulo e anotou seu raciocínio. Toque na linha em que ele errou.
+    - Linha 1: Divido um retângulo em 5 partes iguais. (por que está certa: O denominador 5 indica 5 partes iguais.)
+    - Linha 2: Pinto 2 dessas partes. (por que está certa: O numerador 2 indica 2 partes pintadas.)
+    - Linha 3: A parte em branco corresponde a 3 partes iguais. (por que está certa: 5 − 2 = 3 partes ficam em branco.)
+    - Linha 4: Portanto, a parte em branco vale (3/2) do retângulo.  **(o erro está aqui)**
+    - Acerto: Correto! O denominador continua sendo o total de partes (5), então a parte em branco é (3/5).
+    - Erro: A parte em branco sobre o total de 5 partes é (3/5), e não (3/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q137** (predição, média, fonte: ia) Cada barra da figura representa 1 inteiro dividido em terços. Se dividirmos cada terço em 2 partes iguais, que fração representará o mesmo total hachurado?
+    - A) (10/6)  **(correta)**
+    - B) (5/6) (por que está errada: Dobrou o denominador mas esqueceu de dobrar o numerador.)
+    - C) (10/3) (por que está errada: Dobrou o numerador mas manteve o denominador.)
+    - D) (5/12) (por que está errada: Dividiu pelas 12 subdivisões das duas barras juntas.)
+    - Acerto: Correto! De (5/3), dobramos o número de divisões e de partes pintadas: (10/6).
+    - Erro: Multiplique numerador e denominador por 2: (5/3) = (10/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q138** (lacuna, fácil, contextualizada, fonte: ia) Um álbum tem páginas de 10 figurinhas. Se Beatriz já preencheu 2 páginas completas e mais 7 figurinhas da terceira, a fração de páginas preenchidas é ___.
+    - A) (27/30) (por que está errada: Dividiu pelo total de figurinhas de 3 páginas.)
+    - B) (27/10)  **(correta)**
+    - C) (17/10) (por que está errada: Contou apenas 1 página completa mais 7 figurinhas.)
+    - D) (9/10) (por que está errada: Somou 2 e 7 sem converter as páginas em décimos.)
+    - Acerto: Correto! 2 páginas dão 20 figurinhas; mais 7 dá 27 décimos, isto é, (27/10).
+    - Erro: Converta 2 inteiros em (20/10) e some (7/10): resultado (27/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q139** (ordenar, média, fonte: ia) Observe os pontos na reta numérica da figura. Coloque as letras em ordem decrescente (da maior fração para a menor).
+    - Ordem certa: B → D → A → C
+    - Acerto: Correto! Da direita para a esquerda: B ((7/8)), D ((5/8)), A ((3/8)) e C ((1/8)).
+    - Erro: Na reta numérica, os números maiores ficam mais à direita.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q140** (predição, fácil, contextualizada, fonte: ia) Dois amigos têm barras de chocolate idênticas. O primeiro comeu 2 quartos da sua; o segundo comeu 4 oitavos da sua. O que é correto afirmar?
+    - A) O segundo comeu o dobro do primeiro (por que está errada: Comeu o dobro de pedaços, mas cada pedaço vale metade.)
+    - B) O primeiro comeu mais porque os pedaços são maiores (por que está errada: Pedaços maiores em menor número resultam no mesmo total.)
+    - C) Juntos comeram mais de uma barra inteira (por que está errada: Meia barra mais meia barra dá exatamente 1 barra inteira.)
+    - D) Ambos comeram exatamente a mesma quantidade (meia barra)  **(correta)**
+    - Acerto: Correto! Tanto (2/4) quanto (4/8) equivalem a (1/2) da barra.
+    - Erro: Simplifique as duas frações: (2/4) = (1/2) e (4/8) = (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q141** (cálculo guiado, média, fonte: ia) Na malha retangular da figura, determine a fração irredutível da parte hachurada em dois passos.
+    - Passo 1: Quantos quadradinhos há ao todo na malha? → **18**
+    - Passo 2: Qual é a fração irredutível da região hachurada? → **2/3** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! A malha tem 6 × 3 = 18 quadradinhos, e (12/18) simplificado por 6 é (2/3).
+    - Erro: Multiplique 6 × 3 = 18. Depois simplifique (12/18) dividindo por 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q142** (ordenar, média, fonte: ia) Coloque as frações impróprias em ordem crescente (da menor para a maior).
+    - Ordem certa: 5/4 → 4/3 → 3/2 → 7/4
+    - Acerto: Correto! Em decimais: 1,25 < 1,33 < 1,50 < 1,75.
+    - Erro: Converta para denominador 12: (15/12) < (16/12) < (18/12) < (21/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q143** (predição, difícil, fonte: ia) No triângulo da figura, 3 dos 4 triângulos iguais estão hachurados. Se cada um dos 4 triângulos for dividido em 4 triângulos menores iguais, quantos triângulos menores ficarão hachurados?
+    - A) 9 (por que está errada: Multiplicou 3 por 3 em vez de 4.)
+    - B) 12  **(correta)**
+    - C) 15 (por que está errada: Contou quase todo o triângulo (15 de 16).)
+    - D) 6 (por que está errada: Dividiu cada triângulo por 2 em vez de 4.)
+    - Acerto: Correto! Cada um dos 3 triângulos hachurados vira 4 menores: 3 × 4 = 12 (de 16, mantendo (3/4)).
+    - Erro: Multiplique os 3 triângulos hachurados por 4 subdivisões cada: 3 × 4 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q144** (análise do erro, fácil, fonte: ia) No caderno, Pedro comparou as frações (3/8) e (3/4) usando barras de mesmo tamanho. Toque na linha em que ele errou.
+    - Linha 1: Desenho duas barras horizontais de mesmo comprimento. (por que está certa: Para comparar frações, as barras precisam ter o mesmo tamanho.)
+    - Linha 2: Divido a primeira em 8 partes e a segunda em 4 partes. (por que está certa: As divisões correspondem aos denominadores.)
+    - Linha 3: Cada oitavo é maior que cada quarto porque 8 é maior que 4.  **(o erro está aqui)**
+    - Linha 4: Por isso, concluo que (3/8) é maior que (3/4). (por que está certa: Segue logicamente o erro cometido na linha 3.)
+    - Acerto: Correto! Quanto mais partes dividimos o mesmo inteiro, menor é cada parte. Logo (1/8) < (1/4).
+    - Erro: Dividir em 8 partes gera pedaços menores do que dividir em 4 partes.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q145** (ligar pares, média, fonte: ia) Ligue cada fração à sua forma equivalente simplificada.
+    - Par: 6/9 ↔ 2/3
+    - Par: 12/15 ↔ 4/5
+    - Par: 9/12 ↔ 3/4
+    - Acerto: Correto! Dividindo por 3: (6/9) = (2/3), (12/15) = (4/5) e (9/12) = (3/4).
+    - Erro: Divida o numerador e o denominador de cada fração por 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q146** (predição, média, contextualizada, fonte: ia) Uma garrafa cheia tem 1 litro. Marina já bebeu (2/3) do litro. Se ela beber mais (1/6) do litro, o que acontecerá?
+    - A) Ainda restará (1/6) de litro na garrafa  **(correta)**
+    - B) A garrafa ficará exatamente vazia (por que está errada: Somando (2/3) + (1/6) dá (5/6), não 1 inteiro.)
+    - C) Passará de 1 litro (por que está errada: A soma é menor que 1 litro.)
+    - D) Restará exatamente (1/3) de litro (por que está errada: Restaria (1/3) se ela não tivesse bebido o último (1/6).)
+    - Acerto: Correto! (2/3) = (4/6); somando (1/6) temos (5/6) bebidos e resta (1/6).
+    - Erro: Converta (2/3) para (4/6). Ela bebeu (4/6) + (1/6) = (5/6); sobra (1/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q147** (análise do erro, fácil, contextualizada, fonte: ia) Uma bandeja tem 12 bombons e 9 foram comidos. Ana escreveu a fração dos bombons que sobraram. Toque na linha em que ela errou.
+    - Linha 1: A bandeja começou com 12 bombons. (por que está certa: O total inicial é 12.)
+    - Linha 2: Sobraram 12 − 9 = 3 bombons. (por que está certa: Realmente restaram 3 bombons.)
+    - Linha 3: A fração que sobrou é (3/12). (por que está certa: A fração inicial (3/12) está correta.)
+    - Linha 4: Simplificando por 3, obtenho (1/3).  **(o erro está aqui)**
+    - Acerto: Correto! 12 ÷ 3 = 4, não 3. A fração irredutível correta é (1/4).
+    - Erro: Divida numerador e denominador por 3: (3/12) = (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q148** (ordenar, média, fonte: ia) Compare (1/2) com as frações de denominador 5 dadas abaixo e coloque as quatro em ordem crescente (da menor para a maior).
+    - Ordem certa: 2/5 → 1/2 → 3/5 → 4/5
+    - Acerto: Correto! Em decimais: 0,4 < 0,5 < 0,6 < 0,8.
+    - Erro: Compare com metade ((1/2)): (2/5) = 0,4 fica abaixo; (3/5) e (4/5) ficam acima.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q149** (lacuna, difícil, fonte: ia) Para representar a fração imprópria (19/6) em hexágonos divididos em 6 triângulos iguais, são necessários 3 hexágonos inteiros e mais ___ triângulos do quarto hexágono.
+    - A) 2 (por que está errada: 3 × 6 + 2 daria 20 sextos.)
+    - B) 1  **(correta)**
+    - C) 3 (por que está errada: 3 × 6 + 3 daria 21 sextos.)
+    - D) 4 (por que está errada: 3 × 6 + 4 daria 22 sextos.)
+    - Acerto: Correto! Três hexágonos têm 3 × 6 = 18 triângulos; falta apenas 1 triângulo para chegar a 19.
+    - Erro: Subtraia 18 (três hexágonos completos) de 19: sobra 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q150** (análise do erro, fácil, fonte: ia) Júlia tentou dividir um círculo em quartos traçando três retas paralelas verticais. Toque na linha em que ela errou.
+    - Linha 1: Três retas verticais dividem o círculo em 4 faixas. (por que está certa: Três cortes paralelos realmente criam 4 faixas.)
+    - Linha 2: Como existem 4 faixas, todas têm exatamente a mesma área.  **(o erro está aqui)**
+    - Linha 3: Portanto, pintar 1 faixa da ponta representa (1/4) do círculo. (por que está certa: Segue o erro cometido na linha 2.)
+    - Linha 4: As duas faixas da ponta juntas valem metade do círculo. (por que está certa: Segue o erro cometido na linha 2.)
+    - Acerto: Correto! Em um círculo, as faixas das pontas são menores que as faixas centrais; não têm a mesma área.
+    - Erro: Para formar quartos iguais em um círculo, as divisões precisam passar pelo centro em ângulos iguais (90°).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q151** (ordenar, fácil, fonte: ia) Coloque as quantidades abaixo em ordem decrescente (da maior para a menor).
+    - Ordem certa: 11/5 → 8/5 → 5/5 → 2/5
+    - Acerto: Correto! Com o mesmo denominador 5, basta ordenar os numeradores: 11 > 8 > 5 > 2.
+    - Erro: Como todas são quintos, a maior é a de maior numerador (11/5).
+    - Obs.: ____________________
+
 ### 9N1.8: Frações equivalentes
 
-64 questões (35 fáceis, 18 médias, 11 difíceis), 1 lição(ões).
+114 questões (60 fáceis, 33 médias, 21 difíceis), 1 lição(ões).
 
 ### Lição b06: Frações: representação, equivalência e comparação (provisória)
 
@@ -4262,9 +6274,410 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/3). Divida numerador e denominador de (2/6) por 2.
     - Obs.: ____________________
 
+- [ ] **9N1.8_q106** (lacuna, fácil, fonte: ia) A parte pintada da barra da figura representa uma fração. Uma fração equivalente a ela com denominador 12 é ___.
+    - A) (4/12) (por que está errada: (4/12) equivale a (1/3), não à metade da barra.)
+    - B) (5/12) (por que está errada: (5/12) é menor que a metade.)
+    - C) (6/12)  **(correta)**
+    - D) (8/12) (por que está errada: (8/12) equivale a (2/3), maior que a parte pintada.)
+    - Acerto: Correto! A barra mostra (3/6) = (1/2), e multiplicando numerador e denominador por 2 obtemos (6/12).
+    - Erro: A figura tem 3 partes pintadas de 6 ((3/6)). Multiplique por 2 em cima e embaixo: (6/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q107** (predição, fácil, fonte: ia) O círculo da figura mostra a fração 2/5. Se dividirmos apenas as fatias pintadas ao meio (sem dividir as brancas), a fração de área pintada ___.
+    - A) dobra de valor. (por que está errada: Dividir uma fatia não aumenta a área pintada.)
+    - B) cai pela metade. (por que está errada: A área pintada não muda de tamanho quando é riscada ao meio.)
+    - C) vira uma fração imprópria. (por que está errada: A parte pintada continua menor que o círculo inteiro.)
+    - D) continua representando a mesma fração 2/5.  **(correta)**
+    - Acerto: Correto! A área pintada não mudou; ela só ficou com mais linhas divisórias, então continua sendo 2/5 do todo.
+    - Erro: Traçar divisões dentro da parte pintada não altera a quantidade de área ocupada em relação ao todo: continua sendo 2/5.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q108** (cálculo guiado, difícil, contextualizada, fonte: ia) A tabela mostra frações equivalentes para a concentração de suco em jarras diferentes. Descubra o valor de k em dois passos.
+    - Passo 1: Qual é a fração irredutível equivalente à primeira linha (6/15)? → **2/5** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual número deve ficar no lugar de k na terceira linha (k/35)? → **14**
+    - Acerto: Correto! Simplificando (6/15) por 3 obtemos (2/5). Como 5 × 7 = 35, temos k = 2 × 7 = 14.
+    - Erro: Divida 6 e 15 por 3 para achar (2/5). Depois multiplique o 2 por 7 (já que 5 × 7 = 35): k = 14.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q109** (lacuna, fácil, fonte: ia) Na malha da figura, a fração irredutível equivalente à parte pintada é ___.
+    - A) (1/3)  **(correta)**
+    - B) (1/2) (por que está errada: (1/2) seriam 6 quadradinhos pintados de 12.)
+    - C) (2/3) (por que está errada: (2/3) seriam 8 quadradinhos pintados de 12.)
+    - D) (3/6) (por que está errada: (3/6) equivale a (1/2), e não está na forma irredutível.)
+    - Acerto: Correto! São 4 quadradinhos pintados de 12: (4/12) = (1/3) (dividindo por 4).
+    - Erro: Conte os quadradinhos: 4 pintados de 12. Simplifique dividindo numerador e denominador por 4: (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q110** (ligar pares, fácil, fonte: ia) Observe as barras A, B e C na figura. Ligue cada barra à sua fração irredutível equivalente.
+    - Par: Barra A ↔ 1/2
+    - Par: Barra B ↔ 1/4
+    - Par: Barra C ↔ 3/4
+    - Acerto: Correto! A = 2/4 = 1/2, B = 2/8 = 1/4 e C = 6/8 = 3/4.
+    - Erro: Conte as partes pintadas de cada barra e simplifique: A = 2/4 = 1/2, B = 2/8 = 1/4 e C = 6/8 = 3/4.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q111** (ordenar, fácil, fonte: ia) A figura mostra três círculos divididos em partes iguais. Coloque as frações equivalentes às partes pintadas em ordem crescente.
+    - Ordem certa: B → C → A
+    - Acerto: Correto! B = 2/8 = 1/4, C = 2/4 = 1/2 e A = 6/8 = 3/4.
+    - Erro: Simplifique cada círculo: B = 2/8 = 1/4, C = 2/4 = 1/2 e A = 6/8 = 3/4. Ordem: B, C, A.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q112** (ligar pares, média, fonte: ia) Na reta numérica da figura, o intervalo entre 0 e 1 está dividido em 12 partes iguais. Ligue cada ponto à sua fração irredutível.
+    - Par: Ponto P ↔ 1/4
+    - Par: Ponto Q ↔ 1/2
+    - Par: Ponto R ↔ 2/3
+    - Par: Ponto S ↔ 5/6
+    - Acerto: Correto! P = 3/12 = 1/4, Q = 6/12 = 1/2, R = 8/12 = 2/3 e S = 10/12 = 5/6.
+    - Erro: Conte os espaços até cada ponto (de 12) e simplifique: 3/12 = 1/4, 6/12 = 1/2, 8/12 = 2/3 e 10/12 = 5/6.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q113** (cálculo guiado, difícil, contextualizada, fonte: ia) Na malha da figura, há um retângulo pintado. Queremos construir outra fração equivalente cuja soma do numerador com o denominador seja 32. Resolva em dois passos.
+    - Passo 1: Qual é a fração irredutível da parte pintada na malha? → **3/5** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual é o numerador da fração equivalente cuja soma (numerador + denominador) é 32? → **12**
+    - Acerto: Correto! A malha mostra (9/15) = (3/5). Como 3 + 5 = 8 e 32 ÷ 8 = 4, o novo numerador é 3 × 4 = 12.
+    - Erro: Simplifique (9/15) para (3/5). A soma 3 + 5 = 8 cabe 4 vezes em 32; logo o numerador é 3 × 4 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q114** (ordenar, fácil, fonte: ia) Coloque as frações abaixo em ordem crescente.
+    - Ordem certa: 2/10 → 3/6 → 6/8 → 10/10
+    - Acerto: Correto! Simplificando: 1/5, 1/2, 3/4 e 1.
+    - Erro: Simplifique cada fração: 2/10 = 1/5, 3/6 = 1/2, 6/8 = 3/4 e 10/10 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q115** (predição, fácil, fonte: ia) Se somarmos 2 ao numerador e 2 ao denominador da fração (1/3), a nova fração será ___.
+    - A) equivalente a (1/3). (por que está errada: Somar o mesmo número em cima e embaixo não mantém equivalência: (3/5) ≠ (1/3).)
+    - B) maior que (1/3).  **(correta)**
+    - C) menor que (1/3). (por que está errada: (3/5) = 0,6 é maior que (1/3) ≈ 0,33.)
+    - D) igual a 1. (por que está errada: O resultado é (3/5), menor que 1.)
+    - Acerto: Correto! Obtemos (3/5) = 0,6, que é maior que (1/3) (≈ 0,33). Para manter equivalência, multiplicamos, não somamos.
+    - Erro: Somando 2 em cima e embaixo dá (3/5), que é maior que (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q116** (predição, média, fonte: ia) A barra da figura mostra uma fração. Se multiplicarmos o total de partes e a quantidade de partes pintadas por 3, o que acontece?
+    - A) O valor da fração triplica. (por que está errada: Só triplica se multiplicarmos apenas o numerador.)
+    - B) Obtemos uma fração equivalente, com o mesmo valor.  **(correta)**
+    - C) A fração vira irredutível. (por que está errada: Multiplicar por 3 deixa a fração simplificável, não irredutível.)
+    - D) O valor da fração cai para um terço. (por que está errada: Só cai para um terço se multiplicarmos apenas o denominador.)
+    - Acerto: Correto! A barra mostra (2/5). Multiplicando numerador e denominador por 3, obtemos (6/15), que é equivalente.
+    - Erro: Multiplicar numerador e denominador pelo mesmo número (diferente de zero) gera sempre uma fração equivalente.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q117** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra as frações de votos obtidas por duas chapas. Sabendo que as duas frações são equivalentes, o valor de x é ___.
+    - A) 12 (por que está errada: 12 corresponde a multiplicar 3 por 4 em vez de por 6.)
+    - B) 15 (por que está errada: 15 vem de usar 5 em vez de 6 como fator.)
+    - C) 18  **(correta)**
+    - D) 24 (por que está errada: 24 erra o fator de 7 para 42 (que é 6, não 8).)
+    - Acerto: Correto! Como 7 × 6 = 42, multiplicamos o numerador por 6: x = 3 × 6 = 18.
+    - Erro: Divida 42 por 7 para achar o fator 6. Depois multiplique o 3 por 6: x = 18.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q118** (análise do erro, média, fonte: ia) Com base na barra da figura, Mateus quis encontrar uma fração equivalente com denominador 15. Toque na linha em que ele errou.
+    - Linha 1: Barra: (3/5) (por que está certa: A barra realmente tem 3 partes pintadas de 5.)
+    - Linha 2: 5 + 10 = 15  **(o erro está aqui)**
+    - Linha 3: 3 + 10 = 13, logo (13/15) (por que está certa: Seguir a soma da linha 2 gera 13/15, mas a regra correta usa multiplicação.)
+    - Acerto: Correto! Não se soma 10; multiplica-se por 3 (5 × 3 = 15). O certo é (3 × 3/5 × 3) = (9/15).
+    - Erro: Descubra o fator por multiplicação: 5 × 3 = 15. Então 3 × 3 = 9, dando (9/15).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q119** (cálculo guiado, média, fonte: ia) Observe o círculo na figura. Encontre uma fração equivalente com denominador 24 em dois passos.
+    - Passo 1: Qual é a fração irredutível da parte pintada do círculo? → **1/3** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual é o numerador da fração equivalente com denominador 24? → **8**
+    - Acerto: Correto! O círculo mostra (2/6) = (1/3). Como 3 × 8 = 24, o numerador é 1 × 8 = 8.
+    - Erro: Simplifique (2/6) para (1/3). Depois multiplique cima e baixo por 8: (8/24).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q120** (análise do erro, fácil, fonte: ia) Clara simplificou a fração (18/24). Toque na linha em que ela errou.
+    - Linha 1: (18/24) (por que está certa: A fração inicial foi copiada certa.)
+    - Linha 2: = (9/12) (dividiu por 2) (por que está certa: Dividir 18 e 24 por 2 dá mesmo 9/12.)
+    - Linha 3: = (3/6) (dividiu por 3)  **(o erro está aqui)**
+    - Acerto: Correto! 12 ÷ 3 = 4, não 6. A forma irredutível é (3/4).
+    - Erro: Dividindo 9 e 12 por 3 obtemos (3/4) (e não (3/6)).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q121** (ligar pares, difícil, fonte: ia) A tabela mostra quatro frações que devem ser simplificadas. Ligue cada linha à sua fração irredutível.
+    - Par: Linha 1 ↔ 2/3
+    - Par: Linha 2 ↔ 3/5
+    - Par: Linha 3 ↔ 3/4
+    - Par: Linha 4 ↔ 5/6
+    - Acerto: Correto! 14/21 = 2/3, 18/30 = 3/5, 27/36 = 3/4 e 25/30 = 5/6.
+    - Erro: Divida numerador e denominador pelo MDC: 7, 6, 9 e 5 respectivamente.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q122** (análise do erro, média, fonte: ia) Com base na malha da figura, Lucas simplificou a fração pintada. Toque na linha em que ele errou.
+    - Linha 1: Total: (6/16) (por que está certa: A malha 4 × 4 tem mesmo 6 quadradinhos pintados de 16.)
+    - Linha 2: = (3/8) (dividiu por 2) (por que está certa: Dividir 6 e 16 por 2 dá corretamente 3/8.)
+    - Linha 3: = (1/4) (dividiu por 2)  **(o erro está aqui)**
+    - Acerto: Correto! 3 não é divisível por 2; (3/8) já é a fração irredutível.
+    - Erro: Pare em (3/8), pois 3 e 8 não têm fator comum maior que 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q123** (lacuna, média, fonte: ia) Na reta numérica da figura, o ponto M está exatamente na posição de uma fração. A fração com denominador 16 equivalente a M é ___.
+    - A) (6/16) (por que está errada: (6/16) = (3/8), menor que (3/4).)
+    - B) (8/16) (por que está errada: (8/16) = (1/2), na metade da reta.)
+    - C) (10/16) (por que está errada: (10/16) = (5/8), antes do ponto M.)
+    - D) (12/16)  **(correta)**
+    - Acerto: Correto! M representa (3/4). Multiplicando por 4 em cima e embaixo, obtemos (12/16).
+    - Erro: O ponto M está em (3/4). Como 4 × 4 = 16, faça 3 × 4 = 12, dando (12/16).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q124** (predição, fácil, fonte: ia) Se dividirmos o numerador e o denominador de (10/20) por 5, o resultado será ___.
+    - A) uma fração equivalente a (1/2).  **(correta)**
+    - B) um número inteiro. (por que está errada: O resultado é (2/4), que não é inteiro.)
+    - C) uma fração maior que 1. (por que está errada: O numerador continua menor que o denominador.)
+    - D) zero. (por que está errada: Dividir 10 e 20 por 5 não dá zero.)
+    - Acerto: Correto! Dividindo 10 e 20 por 5, obtemos (2/4), que continua equivalente a (1/2).
+    - Erro: Simplificar uma fração nunca muda o valor dela: (10/20) = (2/4) = (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q125** (predição, fácil, contextualizada, fonte: ia) Duas pizzas de mesmo tamanho foram divididas: uma em 4 fatias e outra em 8 fatias. Se João comer 2 fatias da primeira e Maria comer 4 da segunda, quem comeu mais?
+    - A) João comeu mais. (por que está errada: As fatias de João são maiores, mas ele comeu metade da pizza, assim como Maria.)
+    - B) Os dois comeram a mesma quantidade.  **(correta)**
+    - C) Maria comeu mais. (por que está errada: Maria comeu mais fatias, mas cada fatia é metade do tamanho das de João.)
+    - D) Não dá para saber. (por que está errada: As pizzas têm o mesmo tamanho, então dá para comparar.)
+    - Acerto: Correto! (2/4) e (4/8) são frações equivalentes: ambas equivalem a (1/2).
+    - Erro: Compare as frações: (2/4) = (4/8) = (1/2). Os dois comeram metade da pizza.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q126** (cálculo guiado, média, fonte: ia) Observe as barras A e B na figura. Ambas representam a mesma fração, mas B está dividida em mais partes. Resolva em dois passos.
+    - Passo 1: Qual é a fração irredutível da parte pintada de A? → **2/3** (forma pedida: fracao_irredutivel)
+    - Passo 2: Se uma barra C fosse dividida em 24 partes iguais, quantas partes seriam pintadas para equivaler a A? → **16**
+    - Acerto: Correto! A mostra (4/6) = (2/3). Como 3 × 8 = 24, precisamos de 2 × 8 = 16 partes.
+    - Erro: Simplifique (4/6) para (2/3). Depois multiplique por 8 em cima e embaixo: (16/24).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q127** (cálculo guiado, média, fonte: ia) A tabela mostra pares de frações equivalentes. Descubra o valor de m em dois passos.
+    - Passo 1: Por qual número natural o denominador 8 foi multiplicado para virar 40? → **5**
+    - Passo 2: Qual é o valor de m na fração m/40 equivalente a 5/8? → **25**
+    - Acerto: Correto! 40 ÷ 8 = 5, então multiplicamos o numerador por 5: m = 5 × 5 = 25.
+    - Erro: Divida 40 por 8 para encontrar o fator 5. Depois calcule m = 5 × 5 = 25.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q128** (lacuna, difícil, contextualizada, fonte: ia) Um pintor usa a fração de lata de tinta indicada na tabela para cada parede. Para pintar no mesmo ritmo, a fração que completa a Parede 3 é ___.
+    - A) (9/12) (por que está errada: (9/12) = (3/4), diferente de (2/3).)
+    - B) (10/15)  **(correta)**
+    - C) (8/15) (por que está errada: (8/15) não é equivalente a (2/3).)
+    - D) (12/15) (por que está errada: (12/15) = (4/5), maior que (2/3).)
+    - Acerto: Correto! Todas as paredes equivalem a (2/3): (4/6) = (6/9) = (10/15).
+    - Erro: Reduza as frações da tabela: (4/6) = (2/3) e (6/9) = (2/3). Com denominador 15, temos (10/15).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q129** (lacuna, fácil, fonte: ia) A forma irredutível da fração (20/30) é ___.
+    - A) (10/15) (por que está errada: (10/15) ainda pode ser simplificada por 5.)
+    - B) (4/6) (por que está errada: (4/6) ainda pode ser simplificada por 2.)
+    - C) (2/3)  **(correta)**
+    - D) (1/2) (por que está errada: (1/2) equivale a (15/30), não a (20/30).)
+    - Acerto: Correto! Dividindo numerador e denominador por 10, obtemos (2/3).
+    - Erro: Divida 20 e 30 pelo maior divisor comum (10) para chegar a (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q130** (predição, fácil, fonte: ia) Duas frações são equivalentes a (3/5). Se uma delas tem denominador 20 e a outra tem denominador 30, a que tem denominador 30 terá ___.
+    - A) numerador maior, mas o mesmo valor da outra.  **(correta)**
+    - B) numerador menor e valor menor. (por que está errada: Denominador maior exige numerador maior para manter a equivalência.)
+    - C) o mesmo numerador da que tem denominador 20. (por que está errada: (12/20) e (12/30) não são equivalentes.)
+    - D) valor maior que a que tem denominador 20. (por que está errada: Ambas são equivalentes a 3/5, então têm o mesmo valor.)
+    - Acerto: Correto! (12/20) e (18/30) têm numeradores diferentes, mas ambas valem (3/5).
+    - Erro: Como as duas são equivalentes a 3/5, o valor é igual; a de denominador 30 só precisa de um numerador maior (18 contra 12).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q131** (ligar pares, difícil, fonte: ia) A figura mostra quatro frações em uma tabela. Ligue cada item da tabela à fração equivalente com denominador 60.
+    - Par: Item A ↔ 15/60
+    - Par: Item B ↔ 24/60
+    - Par: Item C ↔ 35/60
+    - Par: Item D ↔ 45/60
+    - Acerto: Correto! 1/4 = 15/60, 2/5 = 24/60, 7/12 = 35/60 e 3/4 = 45/60.
+    - Erro: Multiplique para chegar a denominador 60: 1/4 (×15), 2/5 (×12), 7/12 (×5) e 3/4 (×15).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q132** (ligar pares, fácil, fonte: ia) Simplifique as frações 4/8, 6/9, 5/15 e 9/12 e ligue cada uma à sua forma irredutível.
+    - Par: 4/8 ↔ 1/2
+    - Par: 6/9 ↔ 2/3
+    - Par: 5/15 ↔ 1/3
+    - Par: 9/12 ↔ 3/4
+    - Acerto: Correto! Simplificando por 4, 3, 5 e 3, obtemos 1/2, 2/3, 1/3 e 3/4.
+    - Erro: Divida numerador e denominador pelo mesmo fator até não poder mais simplificar.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q133** (análise do erro, média, fonte: ia) Olhando o círculo da figura, Rafael quis verificar se a parte pintada era equivalente a 3/5. Toque na linha em que ele errou.
+    - Linha 1: Parte pintada: (4/10) (por que está certa: O círculo tem 4 fatias pintadas de 10.)
+    - Linha 2: Simplificando por 2: (2/5) (por que está certa: Dividindo 4 e 10 por 2 dá corretamente 2/5.)
+    - Linha 3: Logo (4/10) é equivalente a (3/5)  **(o erro está aqui)**
+    - Acerto: Correto! (2/5) não é equivalente a (3/5). Ele deveria ter concluído que não são equivalentes.
+    - Erro: Como a forma irredutível de (4/10) é (2/5), ela não equivale a (3/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q134** (ordenar, fácil, fonte: ia) Simplifique primeiro e depois coloque em ordem crescente as frações 6/9, 2/8, 8/8 e 4/8.
+    - Ordem certa: 2/8 → 4/8 → 6/9 → 8/8
+    - Acerto: Correto! Simplificando: 1/4, 1/2, 2/3 e 1.
+    - Erro: Simplifique: 2/8 = 1/4, 4/8 = 1/2, 6/9 = 2/3 e 8/8 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q135** (lacuna, difícil, fonte: ia) Das frações abaixo, apenas UMA NÃO é equivalente à parte pintada da barra da figura. Essa fração é ___.
+    - A) (4/6) (por que está errada: (4/6) simplifica para (2/3).)
+    - B) (8/12) (por que está errada: (8/12) simplifica para (2/3).)
+    - C) (10/15) (por que está errada: (10/15) simplifica para (2/3).)
+    - D) (9/12)  **(correta)**
+    - Acerto: Correto! A barra representa (2/3), e (9/12) = (3/4), que é diferente de (2/3).
+    - Erro: Simplifique cada opção: apenas (9/12) dá (3/4) em vez de (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q136** (análise do erro, média, fonte: ia) A tabela mostra duas frações equivalentes. Gustavo resolveu achar o valor de n. Toque na linha em que ele errou.
+    - Linha 1: (3/8) = (12/n) (por que está certa: A proporção está copiada corretamente da tabela.)
+    - Linha 2: 12 ÷ 3 = 4 (por que está certa: De 3 para 12 o fator é mesmo 4 (12 ÷ 3 = 4).)
+    - Linha 3: n = 8 + 4 = 12  **(o erro está aqui)**
+    - Acerto: Correto! Deve-se multiplicar pelo fator 4, não somar: n = 8 × 4 = 32.
+    - Erro: Na linha 3, multiplique o denominador por 4: n = 8 × 4 = 32.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q137** (cálculo guiado, difícil, fonte: ia) Na reta numérica da figura, o ponto P está em 5/8. Queremos uma fração equivalente a P com denominador 40. Resolva em dois passos.
+    - Passo 1: Por qual número multiplicamos 8 para chegar a 40? → **5**
+    - Passo 2: Qual é o numerador dessa fração equivalente com denominador 40? → **25**
+    - Acerto: Correto! 40 ÷ 8 = 5, então o numerador é 5 × 5 = 25, formando (25/40).
+    - Erro: Ache o fator: 40 ÷ 8 = 5. Depois multiplique o 5 por 5 para obter 25.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q138** (análise do erro, média, fonte: ia) Com base na malha da figura, Helena tentou encontrar a fração irredutível da parte pintada. Toque na linha em que ela errou.
+    - Linha 1: Total pintado: (6/12) (por que está certa: A malha 4 × 3 tem mesmo 6 quadrados pintados de 12.)
+    - Linha 2: = (3/6) (dividiu por 2) (por que está certa: Dividir 6 e 12 por 2 resulta corretamente em 3/6.)
+    - Linha 3: = (1/3) (dividiu por 2)  **(o erro está aqui)**
+    - Acerto: Correto! 3 não divide por 2; deve-se dividir por 3, obtendo (1/2) (e não (1/3)).
+    - Erro: Divida 3 e 6 por 3 para encontrar a forma irredutível: (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q139** (cálculo guiado, fácil, fonte: ia) Escreva uma fração equivalente a (3/4) com denominador 20 em dois passos.
+    - Passo 1: Por quanto multiplicamos 4 para obter 20? → **5**
+    - Passo 2: Qual é o novo numerador? → **15**
+    - Acerto: Correto! 20 ÷ 4 = 5, então o novo numerador é 3 × 5 = 15, dando (15/20).
+    - Erro: Divida 20 por 4 (dá 5) e multiplique o 3 por 5: 15.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q140** (ordenar, fácil, fonte: ia) Coloque 3/6, 9/10, 1/4 e 6/8 em ordem decrescente (da maior para a menor).
+    - Ordem certa: 9/10 → 6/8 → 3/6 → 1/4
+    - Acerto: Correto! Em decimal: 0,9 > 0,75 > 0,5 > 0,25.
+    - Erro: Compare convertendo ou simplificando: 9/10 (0,9), 6/8 = 3/4 (0,75), 3/6 = 1/2 (0,5) e 1/4 (0,25).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q141** (lacuna, média, contextualizada, fonte: ia) Em uma receita, a medida é 3/4 de xícara de óleo. Uma fração equivalente com denominador 16 é ___.
+    - A) (6/16) (por que está errada: (6/16) equivale a (3/8).)
+    - B) (8/16) (por que está errada: (8/16) equivale a (1/2).)
+    - C) (10/16) (por que está errada: (10/16) equivale a (5/8).)
+    - D) (12/16)  **(correta)**
+    - Acerto: Correto! Como 4 × 4 = 16, fazemos 3 × 4 = 12, obtendo (12/16).
+    - Erro: Multiplique numerador e denominador por 4: (3 × 4/4 × 4) = (12/16).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q142** (predição, fácil, fonte: ia) Se multiplicarmos o numerador e o denominador de uma fração por 10, o valor decimal dela ___.
+    - A) permanece exatamente igual.  **(correta)**
+    - B) fica 10 vezes maior. (por que está errada: Só multiplicaria por 10 se alterássemos apenas o numerador.)
+    - C) fica 10 vezes menor. (por que está errada: Só dividiria por 10 se alterássemos apenas o denominador.)
+    - D) fica 100 vezes maior. (por que está errada: Não houve aumento de valor, apenas uma fração equivalente.)
+    - Acerto: Correto! Por exemplo, (1/2) = (10/20) = 0,5. A fração é equivalente, então o decimal não muda.
+    - Erro: Multiplicar em cima e embaixo pelo mesmo número não altera o resultado da divisão.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q143** (análise do erro, fácil, fonte: ia) Daniel tentou simplificar (10/25). Toque na linha em que ele errou.
+    - Linha 1: (10/25) (por que está certa: A fração inicial foi copiada corretamente.)
+    - Linha 2: Dividir em cima e embaixo por 5 (por que está certa: O fator 5 divide tanto 10 quanto 25.)
+    - Linha 3: = (2/4)  **(o erro está aqui)**
+    - Acerto: Correto! 25 ÷ 5 = 5, não 4. O certo é (2/5).
+    - Erro: Calcule com atenção: 10 ÷ 5 = 2 e 25 ÷ 5 = 5, dando (2/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q144** (ligar pares, média, fonte: ia) Ligue cada fração à sua equivalente com denominador 100.
+    - Par: 1/4 ↔ 25/100
+    - Par: 2/5 ↔ 40/100
+    - Par: 3/10 ↔ 30/100
+    - Par: 3/4 ↔ 75/100
+    - Acerto: Correto! 1/4 = 25/100, 2/5 = 40/100, 3/10 = 30/100 e 3/4 = 75/100.
+    - Erro: Multiplique até o denominador virar 100: ×25, ×20, ×10 e ×25 respectivamente.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q145** (lacuna, fácil, fonte: ia) Para que (2/7) e ___/21 sejam equivalentes, o número que falta na lacuna é:
+    - A) 6  **(correta)**
+    - B) 7 (por que está errada: 7 é o denominador da primeira fração, não o novo numerador.)
+    - C) 14 (por que está errada: 14 viria de multiplicar 2 por 7 em vez de por 3.)
+    - D) 16 (por que está errada: 16 vem de somar 14 ao numerador (2 + 14).)
+    - Acerto: Correto! Como 7 × 3 = 21, multiplicamos o 2 por 3 e obtemos 6.
+    - Erro: Ache o fator: 21 ÷ 7 = 3. Depois multiplique o 2 por 3: 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q146** (predição, média, fonte: ia) A fração (7/11) já está irredutível. Se alguém quiser encontrar uma fração equivalente a ela, o denominador precisará ser ___.
+    - A) um número par qualquer. (por que está errada: Por exemplo, 10 é par mas não é múltiplo de 11.)
+    - B) um múltiplo de 11.  **(correta)**
+    - C) um número menor que 11. (por que está errada: Como 7 e 11 não têm fator comum, não há equivalente com denominador menor.)
+    - D) um múltiplo de 7. (por que está errada: O numerador precisa ser múltiplo de 7, e o denominador múltiplo de 11.)
+    - Acerto: Correto! Todas as equivalentes de uma fração irredutível têm denominador múltiplo do denominador original (11, 22, 33...).
+    - Erro: Como 7/11 é irredutível, qualquer fração equivalente vem de multiplicar 7 e 11 pelo mesmo inteiro, gerando múltiplos de 11 no denominador.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q147** (ligar pares, fácil, fonte: ia) Ligue cada fração irredutível a uma fração equivalente a ela.
+    - Par: 1/5 ↔ 3/15
+    - Par: 2/7 ↔ 6/21
+    - Par: 3/8 ↔ 6/16
+    - Par: 4/9 ↔ 8/18
+    - Acerto: Correto! As equivalências vêm de multiplicar por 3, 3, 2 e 2 respectivamente.
+    - Erro: Verifique por qual número numerador e denominador foram multiplicados em cada par.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q148** (predição, fácil, contextualizada, fonte: ia) Em uma escola, 12 de 18 alunos de uma turma votaram em vôlei. Se outra turma com o dobro de alunos (36) tivesse a mesma fração de votos em vôlei, ela teria ___.
+    - A) 12 votos em vôlei. (por que está errada: 12 votos de 36 seria metade da fração original.)
+    - B) 18 votos em vôlei. (por que está errada: 18 votos de 36 equivale a 1/2, não a 2/3.)
+    - C) 24 votos em vôlei.  **(correta)**
+    - D) 30 votos em vôlei. (por que está errada: 30 votos somam 18 em vez de dobrar o 12.)
+    - Acerto: Correto! Para manter a fração equivalente (12/18) = (24/36), dobramos o numerador também: 24 votos.
+    - Erro: Como o total dobrou (de 18 para 36), o número de votos também dobra: 12 × 2 = 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q149** (ordenar, fácil, fonte: ia) As frações 4/6, 1/6, 5/6 e 2/6 têm o mesmo denominador. Coloque-as em ordem crescente.
+    - Ordem certa: 1/6 → 2/6 → 4/6 → 5/6
+    - Acerto: Correto! Como os denominadores são iguais, basta ordenar os numeradores: 1 < 2 < 4 < 5.
+    - Erro: Com o mesmo denominador (6), quanto maior o numerador, maior a fração.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q150** (ordenar, fácil, fonte: ia) Coloque as frações equivalentes a 1/2, 1/3, 1/4 e 3/4 em ordem crescente de valor.
+    - Ordem certa: 3/12 → 4/12 → 6/12 → 9/12
+    - Acerto: Correto! 3/12 (1/4) < 4/12 (1/3) < 6/12 (1/2) < 9/12 (3/4).
+    - Erro: Como todas têm denominador 12, ordene pelos numeradores: 3 < 4 < 6 < 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q151** (análise do erro, difícil, fonte: ia) Com base na tabela da figura, Júlia quis saber se 12/18 e 15/21 são equivalentes. Toque na linha em que ela errou.
+    - Linha 1: Simplifica (12/18) por 6 = (2/3) (por que está certa: Dividir 12 e 18 por 6 dá corretamente 2/3.)
+    - Linha 2: Simplifica (15/21) por 3 = (5/7) (por que está certa: Dividir 15 e 21 por 3 dá corretamente 5/7.)
+    - Linha 3: Como 2 + 3 = 5 e 3 + 4 = 7, são equivalentes  **(o erro está aqui)**
+    - Acerto: Correto! Somar números diferentes não prova equivalência. Como (2/3) ≠ (5/7), elas NÃO são equivalentes.
+    - Erro: Depois de simplificar, compare as frações irredutíveis: (2/3) é diferente de (5/7), então não são equivalentes.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q152** (ligar pares, fácil, fonte: ia) Ligue cada fração à sua equivalente com o menor denominador possível.
+    - Par: 10/12 ↔ 5/6
+    - Par: 14/16 ↔ 7/8
+    - Par: 6/10 ↔ 3/5
+    - Par: 8/12 ↔ 2/3
+    - Acerto: Correto! Simplificando por 2, 2, 2 e 4, obtemos 5/6, 7/8, 3/5 e 2/3.
+    - Erro: Divida numerador e denominador pelo MDC até obter a forma irredutível.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q153** (cálculo guiado, difícil, fonte: ia) Uma fração equivalente a (4/7) tem soma do numerador com o denominador igual a 55. Descubra o denominador dela em dois passos.
+    - Passo 1: Quantas vezes a soma (4 + 7 = 11) cabe em 55? → **5**
+    - Passo 2: Qual é o denominador dessa fração equivalente? → **35**
+    - Acerto: Correto! 55 ÷ 11 = 5, então o denominador é 7 × 5 = 35 (a fração é (20/35)).
+    - Erro: Divida 55 pela soma 4 + 7 = 11 (dá 5). Depois multiplique 7 por 5: 35.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q154** (ordenar, fácil, fonte: ia) Quatro garrafas iguais estão com 7/10, 2/10, 9/10 e 3/10 da capacidade. Coloque as frações em ordem crescente.
+    - Ordem certa: 2/10 → 3/10 → 7/10 → 9/10
+    - Acerto: Correto! Como todas têm denominador 10, basta ordenar os numeradores: 2 < 3 < 7 < 9.
+    - Erro: Com denominadores iguais, a fração menor é a que tem menor numerador.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q155** (ordenar, média, fonte: ia) As frações 3/5, 1/3, 7/8 e 1/2 têm denominadores diferentes. Coloque-as em ordem crescente.
+    - Ordem certa: 1/3 → 1/2 → 3/5 → 7/8
+    - Acerto: Correto! Em decimal: 0,33... < 0,5 < 0,6 < 0,875.
+    - Erro: Transforme em decimal aproximado ou use denominador comum: 1/3 ≈ 0,33; 1/2 = 0,5; 3/5 = 0,6; 7/8 = 0,875.
+    - Obs.: ____________________
+
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-56 questões (30 fáceis, 17 médias, 9 difíceis), 1 lição(ões).
+106 questões (55 fáceis, 32 médias, 19 difíceis), 1 lição(ões).
 
 ### Lição 9N1.9_l01: Fração, decimal e porcentagem
 
@@ -4794,9 +7207,411 @@ Obs.: ____________________
     - Erro: A resposta certa é (2/5). Simplifique (40/100) dividindo por 20.
     - Obs.: ____________________
 
+- [ ] **9N1.9_q105** (lacuna, fácil, fonte: ia) A barra da figura representa um número racional na forma de fração. Escrito na forma decimal, esse número é ___.
+    - A) 0,2 (por que está errada: 0,2 equivale a 1/5, não a 3/5.)
+    - B) 0,3 (por que está errada: 0,3 confunde 3/5 com 3/10.)
+    - C) 0,6  **(correta)**
+    - D) 0,8 (por que está errada: 0,8 equivale a 4/5.)
+    - Acerto: Correto! A barra mostra (3/5) = (6/10) = 0,6.
+    - Erro: São 3 partes pintadas de 5 ((3/5)). Dividindo 3 por 5 (ou escrevendo (6/10)), obtemos 0,6.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q106** (cálculo guiado, fácil, contextualizada, fonte: ia) A jarra graduada da figura tem capacidade de 1 litro. Converta a quantidade de líquido para forma decimal em dois passos.
+    - Passo 1: Qual fração irredutível representa a parte cheia da jarra? → **3/4** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual número decimal corresponde a essa fração? → **0,75** (forma pedida: decimal)
+    - Acerto: Correto! A jarra está cheia até (3/4) de litro, que equivale a 0,75.
+    - Erro: Conte as marcas: 3 de 4 partes ((3/4)). Dividindo 3 por 4 obtemos 0,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q107** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra as conversões entre fração, decimal e porcentagem para uma liquidação. O valor decimal que falta na última linha é ___.
+    - A) 0,375  **(correta)**
+    - B) 0,38 (por que está errada: 0,38 é apenas um arredondamento, não o valor exato de 3/8.)
+    - C) 3,75 (por que está errada: 3,75 equivale a 375%, deslocando a vírgula errada.)
+    - D) 0,0375 (por que está errada: 0,0375 equivale a 3,75%, não a 37,5%.)
+    - Acerto: Correto! (3/8) = 3 ÷ 8 = 0,375 (que é 37,5%).
+    - Erro: Divida 3 por 8 (ou divida 37,5 por 100): 0,375.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q108** (predição, fácil, fonte: ia) Na reta numérica da figura, o ponto A está entre 0 e 1. Se convertermos o valor de A para porcentagem, o resultado será ___.
+    - A) menor que 10%. (por que está errada: A está bem acima da metade, não abaixo de 10%.)
+    - B) maior que 100%. (por que está errada: Apenas números maiores que 1 passam de 100%.)
+    - C) igual a 50%. (por que está errada: 50% fica exatamente no meio entre 0 e 1.)
+    - D) entre 50% e 100%.  **(correta)**
+    - Acerto: Correto! Como A = 4/5 = 0,8, em porcentagem vale 80%, que está entre 50% e 100%.
+    - Erro: O ponto A está depois da metade (0,5) e antes de 1, logo sua porcentagem está entre 50% e 100%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q109** (ordenar, difícil, fonte: ia) A tabela mostra quatro números em representações diferentes. Coloque os códigos (I, II, III e IV) em ordem crescente de valor.
+    - Ordem certa: II → IV → I → III
+    - Acerto: Correto! II = 0,125; IV = 0,3; I = 0,375; e III = 0,4.
+    - Erro: Converta todos para decimal: I = 0,375; II = 0,125; III = 0,4; e IV = 0,3. Ordem: II, IV, I, III.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q110** (ligar pares, média, fonte: ia) Observe os pontos P, Q, R e S na reta numérica da figura. Ligue cada ponto à sua porcentagem equivalente.
+    - Par: Ponto P ↔ 20%
+    - Par: Ponto Q ↔ 40%
+    - Par: Ponto R ↔ 60%
+    - Par: Ponto S ↔ 80%
+    - Acerto: Correto! Cada parte vale 1/5 = 0,2 = 20%, então P = 20%, Q = 40%, R = 60% e S = 80%.
+    - Erro: O intervalo de 0 a 1 tem 5 partes de 20% cada: P = 20%, Q = 40%, R = 60% e S = 80%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q111** (lacuna, fácil, fonte: ia) A parte pintada da malha da figura, escrita em porcentagem, corresponde a ___.
+    - A) 20% (por que está errada: 20% seriam 4 quadradinhos de 20.)
+    - B) 25% (por que está errada: 25% seriam 5 quadradinhos de 20.)
+    - C) 30% (por que está errada: 30% seriam 6 quadradinhos de 20.)
+    - D) 35%  **(correta)**
+    - Acerto: Correto! São 7 quadradinhos em 20: (7/20) = (35/100) = 35%.
+    - Erro: Conte 7 quadradinhos pintados de 20. Multiplique numerador e denominador por 5: (35/100) = 35%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q112** (ligar pares, fácil, fonte: ia) Observe os três círculos da figura. Ligue cada círculo ao número decimal correspondente à parte pintada.
+    - Par: Círculo A ↔ 0,5
+    - Par: Círculo B ↔ 0,25
+    - Par: Círculo C ↔ 0,75
+    - Acerto: Correto! A = 1/2 = 0,5; B = 1/4 = 0,25; e C = 3/4 = 0,75.
+    - Erro: A é metade (0,5), B é um quarto (0,25) e C são três quartos (0,75).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q113** (análise do erro, média, fonte: ia) Olhando a barra da figura, Marcos converteu a fração pintada para porcentagem. Toque na linha em que ele errou.
+    - Linha 1: Barra: (3/4) (por que está certa: A barra tem 3 partes pintadas de 4.)
+    - Linha 2: 3 ÷ 4 = 0,75 (por que está certa: A divisão 3 ÷ 4 = 0,75 está certa.)
+    - Linha 3: 0,75 = 7,5%  **(o erro está aqui)**
+    - Acerto: Correto! Para passar de decimal para porcentagem, multiplicamos por 100: 0,75 × 100 = 75% (e não 7,5%).
+    - Erro: Multiplique 0,75 por 100 andando duas casas para a direita: 75%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q114** (predição, média, fonte: ia) A barra da figura mostra 0,25. Se pintarmos mais 1/4 da mesma barra, a porcentagem total pintada será ___.
+    - A) 25% (por que está errada: 25% é apenas o que já estava pintado.)
+    - B) 30% (por que está errada: 1/4 vale 25%, não 5%.)
+    - C) 40% (por que está errada: 25% + 25% = 50%, não 40%.)
+    - D) 50%  **(correta)**
+    - Acerto: Correto! 25% + 25% = 50% (metade da barra).
+    - Erro: A barra tem 25% pintados. Mais 1/4 (25%) soma 50%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q115** (ordenar, média, fonte: ia) A figura mostra três barras divididas em partes diferentes. Coloque-as em ordem crescente de porcentagem pintada.
+    - Ordem certa: B → C → A
+    - Acerto: Correto! B = 1/5 = 20%, C = 2/4 = 50% e A = 3/4 = 75%.
+    - Erro: Converta cada barra para porcentagem: B = 20%, C = 50% e A = 75%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q116** (análise do erro, fácil, fonte: ia) Larissa converteu 0,05 para porcentagem. Toque na linha em que ela errou.
+    - Linha 1: Número: 0,05 (por que está certa: O número do enunciado foi copiado certo.)
+    - Linha 2: 0,05 × 100 = 50  **(o erro está aqui)**
+    - Linha 3: Resposta: 50% (por que está certa: Seguir o valor 50 da linha 2 levaria a 50%, mas o erro está na multiplicação anterior.)
+    - Acerto: Correto! 0,05 × 100 = 5 (e não 50). O certo é 5%.
+    - Erro: Multiplicar por 100 anda a vírgula duas casas para a direita: 0,05 × 100 = 5%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q117** (cálculo guiado, fácil, fonte: ia) Converta 45% para fração irredutível em dois passos.
+    - Passo 1: Qual é o número decimal correspondente a 45%? → **0,45** (forma pedida: decimal)
+    - Passo 2: Qual é a fração irredutível equivalente a 45%? → **9/20** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 45% = 0,45 = (45/100) = (9/20) (dividindo por 5).
+    - Erro: Escreva 45 ÷ 100 = 0,45. Simplificando (45/100) por 5 obtemos (9/20).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q118** (análise do erro, difícil, fonte: ia) Com base na tabela da figura, Diego quis transformar 0,18 em fração irredutível. Toque na linha em que ele errou.
+    - Linha 1: 0,18 = (18/100) (por que está certa: 0,18 tem duas casas decimais, então é mesmo 18/100.)
+    - Linha 2: = (9/50) (dividiu por 2) (por que está certa: Dividir 18 e 100 por 2 dá corretamente 9/50.)
+    - Linha 3: = (3/25) (dividiu por 3)  **(o erro está aqui)**
+    - Acerto: Correto! 50 não é divisível por 3; a forma irredutível já é (9/50).
+    - Erro: Pare em (9/50), pois 9 e 50 não têm divisor comum maior que 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q119** (cálculo guiado, média, contextualizada, fonte: ia) A malha da figura mostra a parte pavimentada de um pátio. Converta essa área para fração irredutível e decimal em dois passos.
+    - Passo 1: Qual é a fração irredutível da área pavimentada? → **2/5** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual é o número decimal correspondente? → **0,4** (forma pedida: decimal)
+    - Acerto: Correto! São 8 de 20 quadrados: (8/20) = (2/5) = 0,4.
+    - Erro: Conte 8 pintados em 20. Simplifique por 4 ((2/5)) e divida 2 por 5: 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q120** (predição, média, fonte: ia) A figura mostra a fração 1/3 em uma barra. Ao converter 1/3 para decimal, o resultado será ___.
+    - A) um decimal exato igual a 0,3. (por que está errada: 0,3 equivale a 3/10, que é menor que 1/3.)
+    - B) um decimal exato igual a 0,33. (por que está errada: 0,33 equivale a 33/100, apenas uma aproximação.)
+    - C) uma dízima periódica (0,333...).  **(correta)**
+    - D) maior que 0,5. (por que está errada: 1/3 é menor que a metade (0,5).)
+    - Acerto: Correto! Ao dividir 1 por 3, o resto 1 se repete sempre, gerando a dízima periódica 0,333....
+    - Erro: Dividindo 1 por 3, o algarismo 3 se repete infinitamente: 0,333....
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q121** (predição, fácil, fonte: ia) Um número decimal está entre 0 e 1 e tem a forma 0,75. Se multiplicarmos por 100 para escrever em porcentagem, o símbolo % acompanha um número ___.
+    - A) menor que 10. (por que está errada: Só ficaria menor que 10 se fosse menor que 0,10.)
+    - B) entre 10 e 100.  **(correta)**
+    - C) maior que 100. (por que está errada: Só passaria de 100% se fosse maior que 1.)
+    - D) igual a 0,75. (por que está errada: 0,75% equivale a 0,0075, não a 0,75.)
+    - Acerto: Correto! 0,75 × 100 = 75%, um número entre 10 e 100.
+    - Erro: Multiplicando 0,75 por 100 obtemos 75%, que fica entre 10% e 100%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q122** (análise do erro, média, fonte: ia) A jarra da figura está cheia até certa marca. Sofia converteu a fração cheia para decimal. Toque na linha em que ela errou.
+    - Linha 1: Parte cheia: (2/5) (por que está certa: A jarra tem 2 partes cheias de 5.)
+    - Linha 2: Equivalente: (4/10) (por que está certa: Multiplicar por 2 dá corretamente 4/10.)
+    - Linha 3: Decimal: 0,04  **(o erro está aqui)**
+    - Acerto: Correto! 4 décimos se escreve 0,4 (e não 0,04, que é 4 centésimos).
+    - Erro: (4/10) tem apenas uma casa decimal: 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q123** (predição, média, fonte: ia) Na figura, cada barra inteira vale 100%. Uma barra está toda pintada e a outra tem só uma parte pintada. Em porcentagem, o total pintado será ___.
+    - A) menor que 100%. (por que está errada: Há mais de uma barra inteira pintada.)
+    - B) maior que 100%.  **(correta)**
+    - C) exatamente 100%. (por que está errada: 100% seria apenas uma barra completa.)
+    - D) igual a 50%. (por que está errada: 50% seria metade de uma barra.)
+    - Acerto: Correto! Uma barra inteira vale 100%. Como há uma barra cheia e mais 1/4 da segunda, o total é 125% (maior que 100%).
+    - Erro: Cada barra cheia vale 100%. Como temos mais de 1 barra pintada, a porcentagem passa de 100%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q124** (análise do erro, difícil, fonte: ia) A tabela mostra um número decimal. Cauã tentou achar a fração geratriz de 0,777.... Toque na linha em que ele errou.
+    - Linha 1: x = 0,777... (por que está certa: Chamar a dízima de x está correto.)
+    - Linha 2: 10x = 7,777... (por que está certa: Multiplicar por 10 anda a vírgula uma casa à direita: 7,777....)
+    - Linha 3: 10x − x = 7 (por que está certa: Subtraindo as equações, a parte decimal cancela e sobra 9x = 7.)
+    - Linha 4: 9x = 7, logo x = (9/7)  **(o erro está aqui)**
+    - Acerto: Correto! O 9 passa dividindo o 7: x = (7/9) (e não (9/7)).
+    - Erro: Para isolar x em 9x = 7, divida ambos os lados por 9: x = (7/9).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q125** (cálculo guiado, difícil, fonte: ia) Na reta numérica da figura, o trecho entre 1 e 2 está dividido em 4 partes iguais. Converta o ponto K em dois passos.
+    - Passo 1: Qual é o número decimal correspondente ao ponto K? → **1,75** (forma pedida: decimal)
+    - Passo 2: Qual é a fração imprópria irredutível correspondente ao ponto K? → **7/4** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! K está 3 marcas após o 1: 1 + 0,75 = 1,75 = (7/4).
+    - Erro: Cada parte vale 0,25 (1/4). Três marcas após o 1 dão 1,75 = (7/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q126** (predição, fácil, fonte: ia) Se você converter a fração 5/10 para porcentagem, o resultado será ___.
+    - A) 5% (por que está errada: 5% seria 5/100, não 5/10.)
+    - B) 10% (por que está errada: 10% é o denominador, não a fração.)
+    - C) 50%  **(correta)**
+    - D) 500% (por que está errada: 500% seria o número 5 inteiro.)
+    - Acerto: Correto! (5/10) = (50/100) = 50%.
+    - Erro: Multiplique em cima e embaixo por 10: (50/100) = 50%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q127** (ordenar, fácil, fonte: ia) Coloque os números racionais abaixo em ordem crescente.
+    - Ordem certa: 10% → 0,25 → 1/2 → 80%
+    - Acerto: Correto! Em decimal: 0,10 < 0,25 < 0,50 < 0,80.
+    - Erro: Passe todos para decimal: 10% = 0,10; 0,25; 1/2 = 0,50; e 80% = 0,80.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q128** (ligar pares, fácil, fonte: ia) Ligue cada fração ao seu número decimal equivalente.
+    - Par: 1/10 ↔ 0,1
+    - Par: 1/4 ↔ 0,25
+    - Par: 1/2 ↔ 0,5
+    - Par: 3/4 ↔ 0,75
+    - Acerto: Correto! Dividindo numerador por denominador: 0,1; 0,25; 0,5 e 0,75.
+    - Erro: Lembre das equivalências principais: 1/10 = 0,1; 1/4 = 0,25; 1/2 = 0,5; 3/4 = 0,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q129** (predição, difícil, fonte: ia) A tabela mostra frações irredutíveis. Qual das afirmações sobre a conversão de uma fração com denominador 15 para decimal é verdadeira?
+    - A) Sempre gera um decimal exato. (por que está errada: Por exemplo, 1/15 = 0,0666... é dízima periódica.)
+    - B) Se o numerador não for múltiplo de 3, gera dízima periódica.  **(correta)**
+    - C) Sempre dá menor que 0,1. (por que está errada: Por exemplo, 7/15 ≈ 0,466... é maior que 0,1.)
+    - D) Sempre vira um número inteiro. (por que está errada: Se o numerador não for múltiplo de 15, não é inteiro.)
+    - Acerto: Correto! Como 15 = 3 × 5, o fator 3 no denominador só desaparece quando o numerador é múltiplo de 3.
+    - Erro: Uma fração irredutível só tem decimal exato se o denominador tiver apenas fatores 2 e/ou 5. O fator 3 em 15 gera dízima periódica.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q130** (ordenar, média, fonte: ia) A figura mostra três círculos com partes pintadas. Coloque-os em ordem crescente de valor decimal.
+    - Ordem certa: C → A → B
+    - Acerto: Correto! C = 1/5 = 0,2; A = 3/8 = 0,375; e B = 2/3 ≈ 0,667.
+    - Erro: Converta: C = 1/5 (0,2), A = 3/8 (0,375) e B = 2/3 (0,666...). Ordem: C, A, B.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q131** (ordenar, fácil, fonte: ia) Coloque os números abaixo em ordem decrescente (da maior para a menor).
+    - Ordem certa: 1 → 75% → 0,5 → 1/5
+    - Acerto: Correto! Em decimal: 1 > 0,75 > 0,5 > 0,2.
+    - Erro: Converta para decimal: 1; 75% = 0,75; 0,5; e 1/5 = 0,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q132** (lacuna, difícil, contextualizada, fonte: ia) Na tabela, um número decimal corresponde a uma fração irredutível. A fração irredutível equivalente a 0,625 é ___.
+    - A) (3/8) (por que está errada: (3/8) = 0,375.)
+    - B) (4/8) (por que está errada: (4/8) = 0,5.)
+    - C) (3/5) (por que está errada: (3/5) = 0,6.)
+    - D) (5/8)  **(correta)**
+    - Acerto: Correto! 0,625 = (625/1000). Simplificando por 125, obtemos (5/8).
+    - Erro: Escreva (625/1000) e divida em cima e embaixo por 125: (5/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q133** (lacuna, fácil, fonte: ia) Escrito na forma de fração irredutível, o decimal 0,2 equivale a ___.
+    - A) (2/100) (por que está errada: (2/100) equivale a 0,02.)
+    - B) (1/5)  **(correta)**
+    - C) (1/4) (por que está errada: (1/4) equivale a 0,25.)
+    - D) (1/2) (por que está errada: (1/2) equivale a 0,5.)
+    - Acerto: Correto! 0,2 = (2/10) = (1/5).
+    - Erro: Escreva 0,2 como (2/10) e simplifique por 2: (1/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q134** (ordenar, fácil, fonte: ia) Coloque os números decimais e porcentagens abaixo em ordem crescente.
+    - Ordem certa: 0,05 → 15% → 0,4 → 60%
+    - Acerto: Correto! 0,05 < 0,15 < 0,40 < 0,60.
+    - Erro: Transforme as porcentagens em decimais: 15% = 0,15 e 60% = 0,60.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q135** (predição, fácil, fonte: ia) Se você dividir o numerador pelo denominador de uma fração própria (menor que 1), o decimal encontrado sempre começará com ___.
+    - A) 0 vírgula alguma coisa (0,...).  **(correta)**
+    - B) 1 vírgula alguma coisa (1,...). (por que está errada: Só começa com 1,... quando está entre 1 e 2.)
+    - C) um número negativo. (por que está errada: Fração própria positiva dá decimal positivo.)
+    - D) o mesmo valor do denominador. (por que está errada: O resultado é sempre menor que 1.)
+    - Acerto: Correto! Como o numerador é menor que o denominador, o quociente fica entre 0 e 1 (0,...).
+    - Erro: Toda fração própria positiva é menor que 1, então sua forma decimal tem parte inteira igual a 0.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q136** (ligar pares, difícil, fonte: ia) A tabela mostra quatro dízimas periódicas. Ligue cada item à sua fração geratriz irredutível.
+    - Par: Item A ↔ 1/3
+    - Par: Item B ↔ 2/9
+    - Par: Item C ↔ 5/9
+    - Par: Item D ↔ 1/9
+    - Acerto: Correto! 0,333... = 3/9 = 1/3; 0,222... = 2/9; 0,555... = 5/9; e 0,111... = 1/9.
+    - Erro: Dízima simples de 1 algarismo periódico 0,ddd... = d/9 (depois simplifique se der).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q137** (cálculo guiado, média, contextualizada, fonte: ia) O círculo da figura mostra a parte de uma horta plantada com verduras. Converta para fração irredutível e porcentagem em dois passos.
+    - Passo 1: Qual é a fração irredutível pintada? → **3/8** (forma pedida: fracao_irredutivel)
+    - Passo 2: Qual é a porcentagem correspondente (digite só o número)? → **37,5** (forma pedida: decimal)
+    - Acerto: Correto! São 3 de 8 fatias ((3/8) = 0,375 = 37,5%).
+    - Erro: Conte 3 de 8 fatias. Divida 3 por 8 (0,375) e multiplique por 100: 37,5%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q138** (lacuna, fácil, fonte: ia) O número 1,5 escrito na forma de porcentagem é ___.
+    - A) 150%  **(correta)**
+    - B) 15% (por que está errada: 15% equivale a 0,15.)
+    - C) 1,5% (por que está errada: 1,5% equivale a 0,015.)
+    - D) 105% (por que está errada: 105% equivale a 1,05.)
+    - Acerto: Correto! Multiplicando 1,5 por 100, obtemos 150%.
+    - Erro: Mova a vírgula duas casas para a direita: 1,5 × 100 = 150%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q139** (cálculo guiado, média, fonte: ia) Observe a malha da figura (10 colunas por 2 linhas). Converta a parte pintada em decimal e fração irredutível.
+    - Passo 1: Qual número decimal representa a parte pintada? → **0,3** (forma pedida: decimal)
+    - Passo 2: Qual é a fração irredutível correspondente? → **3/10** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! São 6 quadrados de 20: (6/20) = (3/10) = 0,3.
+    - Erro: Conte 6 pintados de 20. Simplifique por 2 para obter (3/10) e escreva 0,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q140** (lacuna, difícil, fonte: ia) Na barra da figura, cada unidade inteira vale 1. A fração imprópria irredutível que corresponde ao total pintado é ___.
+    - A) (5/4) (por que está errada: (5/4) seriam 5 quartos, não 6.)
+    - B) (3/2)  **(correta)**
+    - C) (7/4) (por que está errada: (7/4) seriam 7 quartos.)
+    - D) (2/3) (por que está errada: (2/3) é o inverso da fração correta.)
+    - Acerto: Correto! Temos 6 partes de 1/4: (6/4) = (3/2).
+    - Erro: Conte as partes pintadas: 4 da primeira barra mais 2 da segunda = 6 quartos. Simplificando: (3/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q141** (análise do erro, média, fonte: ia) Gabriel converteu a fração (7/25) para porcentagem. Toque na linha em que ele errou.
+    - Linha 1: (7/25) (por que está certa: A fração inicial foi copiada corretamente.)
+    - Linha 2: Multiplicar por 4: (28/100) (por que está certa: Como 25 × 4 = 100 e 7 × 4 = 28, a fração 28/100 está certa.)
+    - Linha 3: Porcentagem: 2,8%  **(o erro está aqui)**
+    - Acerto: Correto! (28/100) é exatamente 28%, e não 2,8%.
+    - Erro: Uma fração sobre 100 já dá o valor da porcentagem: (28/100) = 28%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q142** (cálculo guiado, média, fonte: ia) Converta a fração (9/20) em dois passos.
+    - Passo 1: Qual número decimal corresponde a 9/20? → **0,45** (forma pedida: decimal)
+    - Passo 2: Qual porcentagem corresponde a 9/20 (digite só o número)? → **45**
+    - Acerto: Correto! (9/20) = (45/100) = 0,45 = 45%.
+    - Erro: Multiplique em cima e embaixo por 5: (45/100) = 0,45 = 45%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q143** (ligar pares, média, fonte: ia) Ligue cada número decimal à sua fração irredutível.
+    - Par: 0,4 ↔ 2/5
+    - Par: 0,6 ↔ 3/5
+    - Par: 0,8 ↔ 4/5
+    - Par: 0,35 ↔ 7/20
+    - Acerto: Correto! 4/10 = 2/5, 6/10 = 3/5, 8/10 = 4/5 e 35/100 = 7/20.
+    - Erro: Escreva sobre 10 ou 100 e simplifique até a forma irredutível.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q144** (lacuna, média, contextualizada, fonte: ia) Em uma loja, um produto teve desconto de 0,12 do valor original. Em fração irredutível, esse desconto equivale a ___.
+    - A) (12/10) (por que está errada: (12/10) equivale a 1,2 (maior que 1).)
+    - B) (6/50) (por que está errada: (6/50) equivale a 0,12, mas não é irredutível.)
+    - C) (3/25)  **(correta)**
+    - D) (1/12) (por que está errada: (1/12) não equivale a 0,12.)
+    - Acerto: Correto! 0,12 = (12/100) = (3/25) (dividindo por 4).
+    - Erro: Escreva (12/100) e divida numerador e denominador por 4: (3/25).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q145** (análise do erro, fácil, fonte: ia) Fernanda converteu 2,5% para decimal. Toque na linha em que ela errou.
+    - Linha 1: 2,5% (por que está certa: O enunciado foi copiado corretamente.)
+    - Linha 2: = 2,5 ÷ 100 (por que está certa: Dividir por 100 é a operação correta para tirar o símbolo %.)
+    - Linha 3: = 0,25  **(o erro está aqui)**
+    - Acerto: Correto! 2,5 ÷ 100 = 0,025 (duas casas para a esquerda), e não 0,25.
+    - Erro: Dividir por 100 move a vírgula duas casas à esquerda: 2,5 ÷ 100 = 0,025.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q146** (ligar pares, fácil, fonte: ia) Ligue cada porcentagem ao número decimal equivalente.
+    - Par: 5% ↔ 0,05
+    - Par: 15% ↔ 0,15
+    - Par: 40% ↔ 0,4
+    - Par: 90% ↔ 0,9
+    - Acerto: Correto! Divida cada porcentagem por 100: 0,05; 0,15; 0,4 e 0,9.
+    - Erro: Ande a vírgula duas casas para a esquerda em cada porcentagem.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q147** (lacuna, fácil, fonte: ia) A porcentagem equivalente à fração (4/5) é ___.
+    - A) 80%  **(correta)**
+    - B) 45% (por que está errada: 45% junta os algarismos 4 e 5 sem converter.)
+    - C) 40% (por que está errada: 40% equivale a 2/5.)
+    - D) 8% (por que está errada: 8% equivale a 0,08, não a 0,8.)
+    - Acerto: Correto! (4/5) = (80/100) = 80%.
+    - Erro: Multiplique em cima e embaixo por 20: (80/100) = 80%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q148** (predição, fácil, fonte: ia) Uma fração tem numerador maior que o denominador (por exemplo, 5/4). Quando convertida para porcentagem, ela será ___.
+    - A) maior que 100%.  **(correta)**
+    - B) menor que 100%. (por que está errada: Fração imprópria é maior que 1, então passa de 100%.)
+    - C) igual a 100%. (por que está errada: 100% equivale a 1 (numerador igual ao denominador).)
+    - D) menor que 50%. (por que está errada: É maior que 100%, logo também é maior que 50%.)
+    - Acerto: Correto! (5/4) = 1,25 = 125%, que é maior que 100%.
+    - Erro: Como o numerador é maior que o denominador, a fração é maior que 1, logo passa de 100%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q149** (ligar pares, fácil, fonte: ia) Ligue cada fração decimal ao seu número decimal.
+    - Par: 7/10 ↔ 0,7
+    - Par: 7/100 ↔ 0,07
+    - Par: 23/10 ↔ 2,3
+    - Par: 23/100 ↔ 0,23
+    - Acerto: Correto! Dividir por 10 desloca 1 casa; dividir por 100 desloca 2 casas.
+    - Erro: Conte os zeros do denominador para saber quantas casas decimais terá o número.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q150** (ordenar, fácil, fonte: ia) Coloque os números abaixo em ordem crescente.
+    - Ordem certa: 1/10 → 30% → 0,6 → 9/10
+    - Acerto: Correto! Em decimal: 0,1 < 0,3 < 0,6 < 0,9.
+    - Erro: Escreva todos como decimais: 1/10 = 0,1; 30% = 0,3; 0,6; e 9/10 = 0,9.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q151** (cálculo guiado, difícil, fonte: ia) Converta o número decimal 1,125 em dois passos.
+    - Passo 1: Qual porcentagem corresponde a 1,125 (digite só o número)? → **112,5** (forma pedida: decimal)
+    - Passo 2: Qual fração imprópria irredutível corresponde a 1,125? → **9/8** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 1,125 × 100 = 112,5%, e (1125/1000) simplificado por 125 é (9/8).
+    - Erro: Para porcentagem, multiplique por 100 (112,5%). Para fração, simplifique (1125/1000) por 125: (9/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q152** (ligar pares, fácil, fonte: ia) Ligue cada porcentagem à sua fração com denominador 100 simplificada.
+    - Par: 10% ↔ 1/10
+    - Par: 20% ↔ 1/5
+    - Par: 30% ↔ 3/10
+    - Par: 40% ↔ 2/5
+    - Acerto: Correto! 10/100 = 1/10, 20/100 = 1/5, 30/100 = 3/10 e 40/100 = 2/5.
+    - Erro: Escreva a porcentagem sobre 100 e simplifique.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q153** (ordenar, fácil, fonte: ia) Coloque os números racionais positivos abaixo em ordem crescente.
+    - Ordem certa: 25% → 0,5 → 3/4 → 1,2
+    - Acerto: Correto! Em decimal: 0,25 < 0,5 < 0,75 < 1,2.
+    - Erro: Converta para decimal: 25% = 0,25; 0,5; 3/4 = 0,75; e 1,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q154** (análise do erro, fácil, fonte: ia) Paulo converteu 0,6 para porcentagem. Toque na linha em que ele errou.
+    - Linha 1: 0,6 (por que está certa: O decimal 0,6 foi copiado certo.)
+    - Linha 2: = (6/10) (por que está certa: 0,6 equivale corretamente a 6/10.)
+    - Linha 3: = 6%  **(o erro está aqui)**
+    - Acerto: Correto! (6/10) = (60/100) = 60%, e não 6%.
+    - Erro: Multiplique 0,6 por 100 para encontrar a porcentagem: 60%.
+    - Obs.: ____________________
+
 ### 9N1.4: Comparar e ordenar, reta numérica
 
-51 questões (25 fáceis, 16 médias, 10 difíceis), 2 lição(ões).
+101 questões (50 fáceis, 31 médias, 20 difíceis), 2 lição(ões).
 
 ### Lição 9N1.4_l01: Comparar e ordenar números
 
@@ -5318,9 +8133,411 @@ Obs.: ____________________
     - Erro: A afirmação é falsa. Compare na forma decimal: (1/3) é 0,333... e (1/2) é 0,5. Entre eles está 0,4, que é (2/5).
     - Obs.: ____________________
 
+- [ ] **9N1.4_q099** (análise do erro, fácil, fonte: ia) Enzo comparou os pontos P e Q na reta numérica da figura. Toque na linha em que ele errou.
+    - Linha 1: O ponto P está em −2. (por que está certa: P realmente está em −2.)
+    - Linha 2: O ponto Q está em 1. (por que está certa: Q realmente está em 1.)
+    - Linha 3: Como 2 é maior que 1, concluo que P é maior que Q.  **(o erro está aqui)**
+    - Linha 4: Portanto, −2 > 1. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! Não se deve ignorar o sinal negativo: na reta, Q (1) está à direita de P (−2), logo −2 < 1.
+    - Erro: Todo número positivo é maior que qualquer número negativo: −2 < 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q100** (cálculo guiado, fácil, contextualizada, fonte: ia) A tabela da figura mostra temperaturas mínimas de quatro cidades. Calcule em dois passos.
+    - Passo 1: Qual foi a menor temperatura registrada (em °C)? → **-7**
+    - Passo 2: Qual é a diferença entre a maior e a menor temperatura (em °C)? → **12**
+    - Acerto: Correto! A menor é −7 °C e a maior é 5 °C; a diferença é 5 − (−7) = 12 °C.
+    - Erro: A menor é −7 °C; de −7 até 5 são 12 graus.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q101** (lacuna, fácil, fonte: ia) Entre as potências de 10, a mais próxima do ponto A da reta numérica da figura é ___.
+    - A) 10 (por que está errada: A está em 70, a 60 unidades de 10 e a só 30 unidades de 100.)
+    - B) 50 (por que está errada: 50 não é potência de 10.)
+    - C) 100  **(correta)**
+    - D) 1.000 (por que está errada: 1.000 fica a 930 unidades de 70, muito longe de A.)
+    - Acerto: Correto! A está em 70: fica a 60 unidades de 10 e a 30 unidades de 100.
+    - Erro: A está em 70. Compare as distâncias: até 10 são 60 unidades e até 100 são 30 unidades.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q102** (cálculo guiado, difícil, contextualizada, fonte: ia) A tabela da figura traz a população de três bairros. Responda em dois passos.
+    - Passo 1: Arredondando Lua (1.890) para o milhar mais próximo, qual valor obtemos? → **2000**
+    - Passo 2: Qual é a diferença entre o maior e o menor bairro (valores exatos)? → **2790**
+    - Acerto: Correto! 1.890 arredonda para 2.000; 4.680 − 1.890 = 2.790 habitantes.
+    - Erro: Subtraia 1.890 de 4.680 para obter 2.790.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q103** (cálculo guiado, fácil, contextualizada, fonte: ia) O gráfico da figura mostra livros lidos por quatro alunos. Calcule em dois passos.
+    - Passo 1: Quantos livros leu o aluno com MENOR leitura? → **9**
+    - Passo 2: Quantos livros o maior leitor leu a mais que o menor? → **15**
+    - Acerto: Correto! Caio leu 9 e Davi leu 24; 24 − 9 = 15 livros.
+    - Erro: Subtraia o menor valor (9) do maior (24): 15.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q104** (ligar pares, fácil, fonte: ia) Ligue cada ponto da reta numérica da figura à sua posição exata.
+    - Par: Ponto A ↔ 0,5
+    - Par: Ponto B ↔ 2,5
+    - Par: Ponto C ↔ 3,5
+    - Acerto: Correto! Cada traço menor é metade (0,5): A = 0,5; B = 2,5; C = 3,5.
+    - Erro: Cada intervalo médio soma 0,5 ao inteiro à esquerda.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q105** (lacuna, difícil, fonte: ia) Na reta numérica da figura, o ponto M representa um número irracional logo após o 3. Sabendo que 3^2 = 9 e 4^2 = 16, o valor que melhor representa M é ___.
+    - A) √10  **(correta)**
+    - B) √15 (por que está errada: √15 fica bem próximo de 4.)
+    - C) √8 (por que está errada: √8 é menor que 3.)
+    - D) √20 (por que está errada: √20 é maior que 4.)
+    - Acerto: Correto! 10 está logo acima de 9, então √10 ≈ 3,16 fica logo à direita do 3.
+    - Erro: Compare o radicando com 9 (3²) e 16 (4²): 10 está bem perto de 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q106** (ligar pares, média, fonte: ia) Ligue cada número da tabela da figura à centena exata mais próxima.
+    - Par: Item A ↔ 300
+    - Par: Item B ↔ 500
+    - Par: Item C ↔ 800
+    - Acerto: Correto! 284 → 300, 512 → 500 e 760 → 800.
+    - Erro: Se os dois últimos algarismos forem 50 ou mais, arredonde para a centena acima.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q107** (lacuna, difícil, fonte: ia) Na reta numérica da figura, o ponto X representa o número ___.
+    - A) −0,75 (por que está errada: −0,75 fica entre −1 e 0.)
+    - B) −1,25  **(correta)**
+    - C) −1,75 (por que está errada: −1,75 fica mais próximo de −2.)
+    - D) 1,25 (por que está errada: Ignorou o sinal negativo.)
+    - Acerto: Correto! Um quarto à esquerda de −1 é −1 − 0,25 = −1,25.
+    - Erro: À esquerda de −1 os valores ficam mais negativos: −1,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q108** (ligar pares, difícil, fonte: ia) Ligue cada número da tabela da figura à potência de 10 mais próxima.
+    - Par: Item A ↔ 100
+    - Par: Item B ↔ 1.000
+    - Par: Item C ↔ 10.000
+    - Acerto: Correto! 89 está mais perto de 100; 640 de 1.000; 8.200 de 10.000.
+    - Erro: Compare a distância de cada número até as potências de 10 vizinhas.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q109** (lacuna, fácil, fonte: ia) Entre os números −5, −2, 0 e 3, o menor deles é ___.
+    - A) −2 (por que está errada: −2 está mais à direita que −5 na reta.)
+    - B) −5  **(correta)**
+    - C) 0 (por que está errada: 0 é maior que qualquer negativo.)
+    - D) 3 (por que está errada: 3 é o maior da lista.)
+    - Acerto: Correto! −5 é o número mais à esquerda na reta numérica.
+    - Erro: Quanto mais negativo, menor é o número: −5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q110** (ordenar, difícil, fonte: ia) Observe os pontos na reta numérica da figura. Coloque as letras em ordem decrescente (do maior para o menor).
+    - Ordem certa: U → T → S → R
+    - Acerto: Correto! Da direita para a esquerda: U > T > S > R.
+    - Erro: Os valores maiores ficam mais à direita na reta numérica.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q111** (predição, difícil, contextualizada, fonte: ia) A tabela da figura mostra o saldo de quatro contas. Se a Conta C receber um depósito de R$ 100,00, ela continuará sendo a de pior saldo?
+    - A) Não, passará a ter saldo melhor que a Conta A  **(correta)**
+    - B) Sim, pois −110 é menor que −120 (por que está errada: −110 é maior que −120, não menor.)
+    - C) Sim, pois ficará em −210 (por que está errada: Receber depósito aumenta o saldo.)
+    - D) Não, ficará com saldo positivo (por que está errada: −210 + 100 = −110 ainda é negativo.)
+    - Acerto: Correto! −210 + 100 = −110, que é maior (melhor) que −120 da Conta A.
+    - Erro: Calcule −210 + 100 = −110 e compare com −120.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q112** (cálculo guiado, fácil, fonte: ia) Arredonde o número 473 em dois passos.
+    - Passo 1: Qual é a dezena exata mais próxima de 473? → **470**
+    - Passo 2: Qual é a centena exata mais próxima de 473? → **500**
+    - Acerto: Correto! 473 fica mais perto de 470 (dezena) e de 500 (centena).
+    - Erro: Como termina em 3, desce para 470; como 73 ≥ 50, sobe para 500.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q113** (ligar pares, fácil, fonte: ia) Ligue cada número à dezena exata mais próxima.
+    - Par: 32 ↔ 30
+    - Par: 68 ↔ 70
+    - Par: 84 ↔ 80
+    - Acerto: Correto! 32 → 30, 68 → 70 e 84 → 80.
+    - Erro: Terminações de 1 a 4 descem; de 5 a 9 sobem.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q114** (predição, média, fonte: ia) Se aproximarmos o ponto P da figura (4,7) para o inteiro mais próximo, obteremos:
+    - A) 4 (por que está errada: 4,7 está mais longe do 4 (0,7) do que do 5 (0,3).)
+    - B) 5  **(correta)**
+    - C) 6 (por que está errada: Está a mais de 1 unidade do 6.)
+    - D) 4,5 (por que está errada: 4,5 não é número inteiro.)
+    - Acerto: Correto! Como 0,7 ≥ 0,5, arredondamos 4,7 para 5.
+    - Erro: A distância até 5 (0,3) é menor que a distância até 4 (0,7).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q115** (análise do erro, difícil, fonte: ia) Usando a tabela da figura, Gustavo ordenou três números irracionais. Toque na linha em que ele errou.
+    - Linha 1: √2 vale aproximadamente 1,41. (por que está certa: A aproximação de √2 está correta.)
+    - Linha 2: √3 vale aproximadamente 1,73. (por que está certa: A aproximação de √3 está correta.)
+    - Linha 3: π vale aproximadamente 3,14. (por que está certa: A aproximação de π está correta.)
+    - Linha 4: Em ordem decrescente: √2 > √3 > π.  **(o erro está aqui)**
+    - Acerto: Correto! Decrescente começa no maior: π > √3 > √2.
+    - Erro: 3,14 > 1,73 > 1,41, logo π > √3 > √2.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q116** (cálculo guiado, fácil, fonte: ia) Compare as frações 2/3 e 3/4 colocando no mesmo denominador (12) em dois passos.
+    - Passo 1: Qual é o numerador equivalente a 2/3 com denominador 12? → **8**
+    - Passo 2: Qual é o numerador equivalente a 3/4 com denominador 12? → **9**
+    - Acerto: Correto! (2/3) = (8/12) e (3/4) = (9/12); logo (3/4) é maior.
+    - Erro: Multiplique 2×4 = 8 e 3×3 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q117** (predição, fácil, fonte: ia) Se dois números negativos forem comparados, qual regra sempre vale?
+    - A) O mais próximo de zero é o maior  **(correta)**
+    - B) O mais distante de zero é o maior (por que está errada: Mais à esquerda na reta significa menor.)
+    - C) Eles têm sempre o mesmo valor (por que está errada: Números diferentes ocupam pontos diferentes.)
+    - D) O de maior módulo é sempre positivo (por que está errada: O sinal continua negativo.)
+    - Acerto: Correto! Quanto mais perto de zero, mais à direita está na reta e maior é o número.
+    - Erro: Exemplo: −1 está mais perto de 0 que −5, então −1 > −5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q118** (ordenar, difícil, fonte: ia) Coloque os cartões da figura em ordem crescente de valor.
+    - Ordem certa: D → A → C → B
+    - Acerto: Correto! D (2,8) < A (3) < C (≈3,14) < B (3,5).
+    - Erro: Converta: √9 = 3; 7/2 = 3,5; π ≈ 3,14.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q119** (predição, média, fonte: ia) O ponto Q na reta da figura está em 480. Se avançarmos 50 unidades para a direita, a qual marca ele ficará mais próximo?
+    - A) 200 (por que está errada: 530 está longe de 200.)
+    - B) 400 (por que está errada: 530 passou do meio (500).)
+    - C) 800 (por que está errada: 530 ainda está longe de 800.)
+    - D) 600  **(correta)**
+    - Acerto: Correto! 480 + 50 = 530, que está mais perto de 600 do que de 400.
+    - Erro: Some 480 + 50 = 530; acima de 500 fica mais perto de 600.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q120** (análise do erro, média, contextualizada, fonte: ia) Beatriz analisou os saltos da tabela da figura. Toque na linha em que ela errou.
+    - Linha 1: Lia saltou 1,82 m e Noa saltou 1,75 m. (por que está certa: Os valores de Lia e Noa batem com a tabela.)
+    - Linha 2: Pia saltou 1,88 m. (por que está certa: O valor de Pia bate com a tabela.)
+    - Linha 3: Como 1,88 tem mais casas que 1,9, Pia deu o maior salto.  **(o erro está aqui)**
+    - Linha 4: Logo, Pia venceu a competição. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! Iguale as casas: Mia = 1,90 m, que é maior que 1,88 m de Pia.
+    - Erro: 1,9 = 1,90 > 1,88, então Mia venceu.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q121** (análise do erro, média, fonte: ia) Hugo comparou A e B na reta numérica da figura. Toque na linha em que ele errou.
+    - Linha 1: A está localizado em −3. (por que está certa: A realmente está em −3.)
+    - Linha 2: B está localizado em −1. (por que está certa: B realmente está em −1.)
+    - Linha 3: A distância de A até o zero é 3 unidades. (por que está certa: A distância até zero é mesmo 3.)
+    - Linha 4: Logo, A é maior que B por estar mais longe do zero.  **(o erro está aqui)**
+    - Acerto: Correto! Em negativos, estar mais longe do zero torna o número MENOR: −3 < −1.
+    - Erro: O maior é quem está mais à direita na reta (B = −1).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q122** (análise do erro, fácil, fonte: ia) Fernanda arredondou 6.420 para o milhar mais próximo. Toque na linha em que ela errou.
+    - Linha 1: O número 6.420 está entre 6.000 e 7.000. (por que está certa: Realmente fica entre 6.000 e 7.000.)
+    - Linha 2: O ponto médio entre 6.000 e 7.000 é 6.500. (por que está certa: A metade é mesmo 6.500.)
+    - Linha 3: Como 6.420 < 6.500, ele está mais perto de 7.000.  **(o erro está aqui)**
+    - Linha 4: Portanto, o arredondamento é 7.000. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! Se é menor que 6.500, está mais perto de 6.000.
+    - Erro: 6.420 está a 420 de 6.000 e a 580 de 7.000.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q123** (lacuna, média, contextualizada, fonte: ia) Na tabela da figura, o submarino que está MAIS PERTO da superfície (maior cota) é o ___.
+    - A) Alfa (por que está errada: −35 m é mais fundo que −9 m.)
+    - B) Beta (por que está errada: −18 m é mais fundo que −9 m.)
+    - C) Gama (por que está errada: Gama é o mais profundo (−52 m).)
+    - D) Delta  **(correta)**
+    - Acerto: Correto! −9 é o maior número da tabela, ou seja, mais próximo de zero.
+    - Erro: A maior cota é o número negativo mais próximo de zero: −9 m (Delta).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q124** (predição, fácil, fonte: ia) Se multiplicarmos 4,5 por 10, o resultado ficará entre quais dezenas exatas?
+    - A) 40 e 50  **(correta)**
+    - B) 4 e 5 (por que está errada: Não multiplicou por 10.)
+    - C) 400 e 500 (por que está errada: Multiplicou por 100.)
+    - D) 30 e 40 (por que está errada: 45 é maior que 40.)
+    - Acerto: Correto! 4,5 × 10 = 45, exatamente no meio entre 40 e 50.
+    - Erro: 4,5 × 10 = 45, que fica entre 40 e 50.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q125** (análise do erro, fácil, fonte: ia) Diego quis dizer qual inteiro vem imediatamente antes de −4,3. Toque na linha em que ele errou.
+    - Linha 1: O número −4,3 é negativo. (por que está certa: −4,3 é negativo.)
+    - Linha 2: Ele está localizado entre −4 e −5 na reta numérica. (por que está certa: Está realmente entre −5 e −4.)
+    - Linha 3: Como 4 é menor que 5, o número à esquerda de −4,3 é −4.  **(o erro está aqui)**
+    - Linha 4: Logo, −4 < −4,3. (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! À esquerda de −4,3 está −5 (pois −5 < −4,3 < −4).
+    - Erro: O número menor que −4,3 é −5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q126** (análise do erro, fácil, fonte: ia) Alice comparou (5/6) e (5/8). Toque na linha em que ela errou.
+    - Linha 1: As duas frações têm o mesmo numerador (5). (por que está certa: Ambas têm numerador 5.)
+    - Linha 2: Os denominadores são 6 e 8. (por que está certa: Os denominadores são 6 e 8.)
+    - Linha 3: Como 8 é maior que 6, cada oitavo é maior que cada sexto.  **(o erro está aqui)**
+    - Linha 4: Por isso, (5/8) > (5/6). (por que está certa: Segue o erro da linha 3.)
+    - Acerto: Correto! Quanto maior o denominador, menores são as fatias: (5/6) > (5/8).
+    - Erro: Dividir em 6 partes dá pedaços maiores que dividir em 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q127** (ligar pares, média, contextualizada, fonte: ia) Ligue cada trilha da tabela da figura à sua classificação de comprimento.
+    - Par: Trilha P ↔ intermediária
+    - Par: Trilha Q ↔ mais curta
+    - Par: Trilha R ↔ mais longa
+    - Acerto: Correto! 2,08 < 2,40 < 2,75.
+    - Erro: Compare com duas casas: 2,08; 2,40 e 2,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q128** (ordenar, difícil, fonte: ia) Coloque os pontos da tabela da figura em ordem crescente (do menor para o maior).
+    - Ordem certa: E → G → F → H
+    - Acerto: Correto! −1,20 < −1,05 < −0,75 < −0,50.
+    - Erro: Nos negativos, comece pelo mais afastado de zero: E (−1,2).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q129** (lacuna, fácil, fonte: ia) O número 2.300 está mais próximo da potência de 10 igual a ___.
+    - A) 1.000  **(correta)**
+    - B) 100 (por que está errada: Está a 2.200 de 100.)
+    - C) 10.000 (por que está errada: Está a 7.700 de 10.000.)
+    - D) 10 (por que está errada: Está muito longe de 10.)
+    - Acerto: Correto! 2.300 está a 1.300 de 1.000 e a 7.700 de 10.000.
+    - Erro: Entre 1.000 e 10.000, o mais próximo de 2.300 é 1.000.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q130** (ordenar, fácil, fonte: ia) Coloque os números inteiros em ordem crescente.
+    - Ordem certa: -8 → -3 → 0 → 4
+    - Acerto: Correto! −8 < −3 < 0 < 4.
+    - Erro: Negativos vêm antes do zero, do mais negativo para o mais próximo de zero.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q131** (cálculo guiado, média, contextualizada, fonte: ia) O gráfico da figura mostra visitantes em quatro dias. Responda em dois passos.
+    - Passo 1: Arredonde o número de visitantes de terça-feira (45) para a dezena acima. → **50**
+    - Passo 2: Qual foi o total de visitantes nos dois dias mais cheios (Ter e Qui)? → **95**
+    - Acerto: Correto! 45 arredonda para 50, e 45 + 50 = 95 visitantes.
+    - Erro: Some os dois maiores valores: 45 + 50 = 95.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q132** (ordenar, média, fonte: ia) Coloque os cartões da figura em ordem decrescente.
+    - Ordem certa: A → C → D → B
+    - Acerto: Correto! 3,42 > 3,40 > 3,19 > 3,09.
+    - Erro: Escreva 3,4 como 3,40 para comparar os centésimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q133** (lacuna, fácil, fonte: ia) O número decimal 0,048 arredondado para a casa dos centésimos é ___.
+    - A) 0,04 (por que está errada: Descartou o 8 sem arredondar para cima.)
+    - B) 0,5 (por que está errada: Mudou a ordem para décimos.)
+    - C) 0,48 (por que está errada: Deslocou a vírgula uma casa.)
+    - D) 0,05  **(correta)**
+    - Acerto: Correto! Como o milésimo é 8 (≥ 5), arredonda-se para 0,05.
+    - Erro: Olhe a 3ª casa (8): como é 5 ou mais, suba o 4 para 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q134** (predição, fácil, fonte: ia) Se dobrarmos o número −2, o novo valor ficará:
+    - A) Mais perto de zero (por que está errada: Dobrar negativo o afasta do zero.)
+    - B) Mais à esquerda na reta (menor: −4)  **(correta)**
+    - C) Igual a 4 positivo (por que está errada: 2 × (−2) continua negativo.)
+    - D) Exatamente no zero (por que está errada: −2 + 2 = 0, não 2 × (−2).)
+    - Acerto: Correto! 2 × (−2) = −4, que fica mais à esquerda que −2.
+    - Erro: Dobrar −2 dá −4, menor que −2.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q135** (lacuna, fácil, fonte: ia) O número √25 é exatamente igual a ___.
+    - A) 25 (por que está errada: Não tirou a raiz.)
+    - B) 12,5 (por que está errada: Dividiu por 2 em vez de achar a raiz quadrada.)
+    - C) 2,5 (por que está errada: 2,5² = 6,25.)
+    - D) 5  **(correta)**
+    - Acerto: Correto! 5 × 5 = 25, logo √25 = 5.
+    - Erro: Procure o número positivo que multiplicado por si mesmo dá 25.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q136** (cálculo guiado, média, contextualizada, fonte: ia) Compare os preços da tabela da figura em dois passos.
+    - Passo 1: Qual é o menor preço da tabela (em reais)? → **46,8** (forma pedida: decimal)
+    - Passo 2: Qual é a economia ao comprar na loja mais barata em vez da mais cara? → **4,4** (forma pedida: decimal)
+    - Acerto: Correto! Menor: R$ 46,80 (L3); maior: R$ 51,20 (L2); economia R$ 4,40.
+    - Erro: Subtraia 46,80 de 51,20 para encontrar R$ 4,40.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q137** (cálculo guiado, fácil, fonte: ia) Encontre o ponto médio entre 2 e 6 em dois passos.
+    - Passo 1: Qual é a soma 2 + 6? → **8**
+    - Passo 2: Qual é a metade dessa soma (ponto médio)? → **4**
+    - Acerto: Correto! (2 + 6) ÷ 2 = 4.
+    - Erro: Some 2 + 6 = 8 e divida por 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q138** (ordenar, fácil, fonte: ia) Coloque as potências de 10 em ordem crescente.
+    - Ordem certa: 10 → 100 → 1000 → 10000
+    - Acerto: Correto! 10¹ < 10² < 10³ < 10⁴.
+    - Erro: Ordene pelo número de zeros: 1, 2, 3 e 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q139** (ordenar, fácil, fonte: ia) Coloque os inteiros 0, −1, 2 e −10 em ordem crescente (do menor para o maior).
+    - Ordem certa: -10 → -1 → 0 → 2
+    - Acerto: Correto! −10 < −1 < 0 < 2.
+    - Erro: Comece pelo menor negativo (−10) e termine no positivo (2).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q140** (predição, média, fonte: ia) O ponto Z da figura está em 5,6. Se subtrairmos 0,8 de Z, o novo ponto ficará:
+    - A) Entre 5 e 6 (por que está errada: Subtrair 0,8 faz passar abaixo de 5.)
+    - B) Exatamente em 5 (por que está errada: 5,6 − 0,6 = 5, mas subtraímos 0,8.)
+    - C) Entre 4 e 5  **(correta)**
+    - D) Entre 6 e 7 (por que está errada: Subtrair move para a esquerda.)
+    - Acerto: Correto! 5,6 − 0,8 = 4,8, que fica entre 4 e 5.
+    - Erro: 5,6 − 0,8 = 4,8, à esquerda do 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q141** (análise do erro, fácil, fonte: ia) Marcos arredondou 342 para a centena exata mais próxima. Toque na linha em que ele errou.
+    - Linha 1: 342 está entre 300 e 400. (por que está certa: Realmente fica entre 300 e 400.)
+    - Linha 2: O meio entre 300 e 400 é 350. (por que está certa: O meio é 350.)
+    - Linha 3: 342 é menor que 350. (por que está certa: 342 < 350.)
+    - Linha 4: Logo, arredondo 342 para 400.  **(o erro está aqui)**
+    - Acerto: Correto! Sendo menor que 350, o arredondamento é 300.
+    - Erro: 342 está mais perto de 300 do que de 400.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q142** (predição, média, fonte: ia) Entre dois inteiros consecutivos como 3 e 4, em qual intervalo fica o número √14?
+    - A) Entre 2 e 3 (por que está errada: 2² = 4 e 3² = 9, ambos menores que 14.)
+    - B) Entre 4 e 5 (por que está errada: 4² = 16 já passou de 14.)
+    - C) Entre 3 e 4, mais perto do 4  **(correta)**
+    - D) Exatamente em 3,5 (por que está errada: 3,5² = 12,25, menor que 14.)
+    - Acerto: Correto! 9 < 14 < 16 e 14 está mais perto de 16 (diferença 2) que de 9 (diferença 5).
+    - Erro: Compare 14 com 9 (3²) e 16 (4²).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q143** (ligar pares, fácil, fonte: ia) Ligue cada raiz quadrada aos dois inteiros consecutivos que a cercam.
+    - Par: √5 ↔ entre 2 e 3
+    - Par: √12 ↔ entre 3 e 4
+    - Par: √20 ↔ entre 4 e 5
+    - Acerto: Correto! 4 < 5 < 9; 9 < 12 < 16; 16 < 20 < 25.
+    - Erro: Compare cada número com os quadrados perfeitos: 4, 9, 16 e 25.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q144** (lacuna, média, fonte: ia) O número 768 arredondado para a centena exata mais próxima é ___.
+    - A) 700 (por que está errada: 768 já passou de 750.)
+    - B) 760 (por que está errada: 760 é dezena, não centena.)
+    - C) 800  **(correta)**
+    - D) 770 (por que está errada: 770 é dezena, não centena.)
+    - Acerto: Correto! Como 68 ≥ 50, arredonda-se para cima: 800.
+    - Erro: Entre 700 e 800, 768 está mais perto de 800.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q145** (ligar pares, média, fonte: ia) Ligue cada número ao múltiplo de 1.000 mais próximo.
+    - Par: 2.340 ↔ 2.000
+    - Par: 4.610 ↔ 5.000
+    - Par: 8.920 ↔ 9.000
+    - Acerto: Correto! 2.340 → 2.000; 4.610 → 5.000; 8.920 → 9.000.
+    - Erro: Observe as centenas: abaixo de 500 desce; 500 ou mais sobe.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q146** (ligar pares, difícil, fonte: ia) Ligue cada número negativo ao número positivo de mesmo valor absoluto (oposto).
+    - Par: −3/4 ↔ 0,75
+    - Par: −1/5 ↔ 0,2
+    - Par: −3/2 ↔ 1,5
+    - Acerto: Correto! Basta trocar o sinal e converter a fração para decimal.
+    - Erro: Converta: 3/4 = 0,75; 1/5 = 0,2; 3/2 = 1,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q147** (ordenar, fácil, fonte: ia) Os decimais 0,4; 0,35; 0,45 e 0,3 têm quantidades diferentes de casas. Coloque-os em ordem crescente.
+    - Ordem certa: 0,3 → 0,35 → 0,4 → 0,45
+    - Acerto: Correto! 0,30 < 0,35 < 0,40 < 0,45.
+    - Erro: Iguale as casas decimais com zero à direita.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q148** (predição, média, fonte: ia) Se somarmos 1 a todos os números de uma lista ordenada (do menor para o maior), o que acontece com a ordem?
+    - A) A ordem se inverte (por que está errada: Somar constante não inverte ordem.)
+    - B) A ordem permanece exatamente a mesma  **(correta)**
+    - C) Todos ficam iguais (por que está errada: Todos avançam 1 unidade igual.)
+    - D) Os negativos sempre passam a ser os maiores (por que está errada: Continuam menores que os positivos.)
+    - Acerto: Correto! Somar o mesmo número desloca todos para a direita sem alterar a ordem.
+    - Erro: Se a < b, então a + 1 < b + 1 sempre.
+    - Obs.: ____________________
+
 ### 9N2.3: Porcentagem
 
-110 questões (43 fáceis, 38 médias, 29 difíceis), 2 lição(ões).
+160 questões (68 fáceis, 53 médias, 39 difíceis), 2 lição(ões).
 
 ### Lição b10: Porcentagem básica (provisória)
 
@@ -6351,9 +9568,411 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Calcule 10% de 120: basta dividir por 10.
     - Obs.: ____________________
 
+- [ ] **9N2.3_q146** (cálculo guiado, média, contextualizada, fonte: ia) A etiqueta da figura mostra o preço de uma jaqueta com desconto de 25%. Calcule o novo preço em dois passos.
+    - Passo 1: Qual é o valor do desconto (em reais)? → **40**
+    - Passo 2: Qual é o novo preço da jaqueta (em reais)? → **120**
+    - Acerto: Correto! 25% de 160 = 40, então 160 − 40 = R$ 120,00.
+    - Erro: Calcule 25% (um quarto) de 160 = 40 e subtraia: 160 − 40 = R$ 120,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q147** (predição, fácil, fonte: ia) A barra da figura mostra 40% concluído. Se o progresso dobrar, a porcentagem concluída será ___.
+    - A) 40% (por que está errada: 40% é o valor atual, sem dobrar.)
+    - B) 80%  **(correta)**
+    - C) 100% (por que está errada: 100% seria se aumentasse 60 pontos percentuais.)
+    - D) 60% (por que está errada: 60% é apenas o que falta para completar 100%.)
+    - Acerto: Correto! O dobro de 40% é 2 × 40% = 80%.
+    - Erro: Multiplique a porcentagem atual por 2: 40% × 2 = 80%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q148** (cálculo guiado, média, contextualizada, fonte: ia) A tabela mostra o preço de uma assinatura de revista que teve aumento de 10%. Calcule o novo valor em dois passos.
+    - Passo 1: De quantos reais foi o aumento? → **6**
+    - Passo 2: Qual é o novo valor mensal (em reais)? → **66**
+    - Acerto: Correto! 10% de 60 = 6, e 60 + 6 = R$ 66,00.
+    - Erro: Ache 10% de 60 (6) e some ao valor inicial: 60 + 6 = R$ 66,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q149** (cálculo guiado, fácil, contextualizada, fonte: ia) O gráfico mostra o número de alunos de três turmas. Na turma B, 50% são meninas. Calcule em dois passos.
+    - Passo 1: Quantos alunos há na turma B? → **30**
+    - Passo 2: Quantas meninas há na turma B? → **15**
+    - Acerto: Correto! A turma B tem 30 alunos, e 50% (metade) de 30 é 15.
+    - Erro: Leia no gráfico que B = 30. Depois calcule 50% de 30 = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q150** (lacuna, fácil, contextualizada, fonte: ia) A etiqueta da figura mostra um fone de ouvido com 10% de desconto. O valor do desconto é R$ ___.
+    - A) 8,00 (por que está errada: R$ 8,00 seria 10% de R$ 80,00.)
+    - B) 10,00 (por que está errada: R$ 10,00 confunde a taxa de 10% com R$ 10,00.)
+    - C) 81,00 (por que está errada: R$ 81,00 é o preço final com desconto, não o valor do desconto.)
+    - D) 9,00  **(correta)**
+    - Acerto: Correto! 10% de R$ 90,00 é 90 ÷ 10 = R$ 9,00.
+    - Erro: Para achar 10%, divida o preço por 10: 90 ÷ 10 = R$ 9,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q151** (análise do erro, difícil, contextualizada, fonte: ia) A tabela mostra dois aumentos seguidos sobre R$ 100,00. Lucas calculou o preço final. Toque na linha em que ele errou.
+    - Linha 1: Valor inicial: R$ 100,00 (por que está certa: O valor inicial da tabela é realmente R$ 100,00.)
+    - Linha 2: Aumento de 20% + 10% = 30%  **(o erro está aqui)**
+    - Linha 3: 100 × 1,30 = R$ 130,00 (por que está certa: Seguir os 30% da linha 2 daria R$ 130,00, mas o erro está na soma das taxas.)
+    - Acerto: Correto! Aumentos sucessivos não se somam. O certo é 100 × 1,20 = 120 e 120 × 1,10 = R$ 132,00 (32% no total).
+    - Erro: Aplique um aumento sobre o resultado do outro: 100 + 20% = 120; 120 + 10% = R$ 132,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q152** (predição, média, contextualizada, fonte: ia) A tabela mostra um desconto de 20% seguido de outro desconto de 20%. Comparado a um desconto único de 40%, o desconto final será ___.
+    - A) igual a 40%. (por que está errada: O segundo desconto incide sobre um valor já reduzido, não sobre os 100% iniciais.)
+    - B) menor que 40% (36%).  **(correta)**
+    - C) maior que 40% (44%). (por que está errada: Descontos sucessivos nunca dão mais que a soma deles.)
+    - D) igual a 20%. (por que está errada: O segundo desconto também reduz o preço.)
+    - Acerto: Correto! 0,80 × 0,80 = 0,64, ou seja, desconto total de 1 − 0,64 = 36% (menor que 40%).
+    - Erro: Teste com R$ 100: cai para 80 e depois para 80 − 16 = 64. O desconto real é 36%, menor que 40%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q153** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra o preço de um celular antes e depois de uma promoção. A taxa percentual de desconto foi de ___.
+    - A) 10% (por que está errada: 10% de 800 seria R$ 80,00 de desconto.)
+    - B) 12% (por que está errada: 12% de 800 seria R$ 96,00 de desconto.)
+    - C) 15%  **(correta)**
+    - D) 20% (por que está errada: 20% de 800 seria R$ 160,00 de desconto.)
+    - Acerto: Correto! O desconto foi 800 − 680 = R$ 120,00. Logo (120 ÷ 800) × 100 = 15%.
+    - Erro: Ache o desconto em reais (800 − 680 = 120) e divida pelo preço inicial: 120 ÷ 800 = 0,15 = 15%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q154** (lacuna, média, contextualizada, fonte: ia) Na tabela, um valor sofreu aumento de 20% e passou a ser R$ 180,00. O valor original antes do aumento era R$ ___.
+    - A) 144,00 (por que está errada: R$ 144,00 calcula 20% sobre 180 (180 − 36), o que está errado.)
+    - B) 160,00 (por que está errada: R$ 160,00 apenas subtrai R$ 20,00.)
+    - C) 150,00  **(correta)**
+    - D) 216,00 (por que está errada: R$ 216,00 aplica mais 20% sobre 180 em vez de achar o valor inicial.)
+    - Acerto: Correto! Se o valor final é 120% (1,2) do inicial, fazemos 180 ÷ 1,2 = R$ 150,00.
+    - Erro: Divida o valor aumentado por 1,20: 180 ÷ 1,20 = R$ 150,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q155** (lacuna, fácil, contextualizada, fonte: ia) O gráfico mostra a meta e o total arrecadado em uma campanha (em kg). A porcentagem da meta já alcançada é ___.
+    - A) 50% (por que está errada: 50% seriam 25 kg.)
+    - B) 60%  **(correta)**
+    - C) 70% (por que está errada: 70% seriam 35 kg.)
+    - D) 80% (por que está errada: 80% seriam 40 kg.)
+    - Acerto: Correto! 30 ÷ 50 = 0,6 = 60%.
+    - Erro: Divida o arrecadado pela meta: 30 ÷ 50 = 0,6 = 60%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q156** (análise do erro, média, contextualizada, fonte: ia) A tabela mostra um aumento de 25% em uma mensalidade. Pedro tentou calcular o novo valor. Toque na linha em que ele errou.
+    - Linha 1: Valor atual: R$ 200,00 (por que está certa: O valor atual está copiado corretamente da tabela.)
+    - Linha 2: 25% de 200 = 200 ÷ 4 = 50 (por que está certa: 25% de 200 é realmente 50.)
+    - Linha 3: Novo valor = 200 − 50 = R$ 150,00  **(o erro está aqui)**
+    - Acerto: Correto! Como é aumento, deve-se somar 50 (e não subtrair): 200 + 50 = R$ 250,00.
+    - Erro: Na linha 3, some o aumento ao preço inicial: 200 + 50 = R$ 250,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q157** (predição, fácil, contextualizada, fonte: ia) A etiqueta mostra um produto de R$ 120,00 com acréscimo de 5%. Sem calcular o valor exato, o novo preço será ___.
+    - A) menor que R$ 120,00. (por que está errada: Acréscimo aumenta o preço.)
+    - B) entre R$ 120,00 e R$ 132,00.  **(correta)**
+    - C) maior que R$ 180,00. (por que está errada: R$ 180,00 seria um aumento de 50%, não de 5%.)
+    - D) igual a R$ 120,00. (por que está errada: O acréscimo de 5% altera o valor.)
+    - Acerto: Correto! Como 10% de 120 é R$ 12,00, 5% é metade disso (R$ 6,00), ficando em R$ 126,00.
+    - Erro: 5% é menor que 10% (R$ 12,00), então o preço fica entre R$ 120,00 e R$ 132,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q158** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra dois descontos sucessivos sobre um casaco de R$ 200,00. O preço final do casaco será R$ ___.
+    - A) 144,00  **(correta)**
+    - B) 140,00 (por que está errada: R$ 140,00 soma 10% + 20% = 30% de desconto.)
+    - C) 150,00 (por que está errada: R$ 150,00 aplica 25% de desconto.)
+    - D) 160,00 (por que está errada: R$ 160,00 aplica apenas o desconto de 20%.)
+    - Acerto: Correto! 200 × 0,90 = 180; depois 180 × 0,80 = R$ 144,00.
+    - Erro: Aplique um desconto por vez: 200 − 10% = 180; depois 180 − 20% (36) = R$ 144,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q159** (ligar pares, difícil, fonte: ia) A tabela mostra quatro variações percentuais. Ligue cada item ao seu fator multiplicativo correspondente.
+    - Par: I (+15%) ↔ 1,15
+    - Par: II (−15%) ↔ 0,85
+    - Par: III (+5%) ↔ 1,05
+    - Par: IV (−35%) ↔ 0,65
+    - Acerto: Correto! Aumentar soma à base 1 (1,15 e 1,05); diminuir subtrai de 1 (0,85 e 0,65).
+    - Erro: Para aumento use 1 + i; para desconto use 1 − i.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q160** (análise do erro, fácil, contextualizada, fonte: ia) Carla calculou 20% de 150. Toque na linha em que ela errou.
+    - Linha 1: 20% = 0,2 (por que está certa: 20% em decimal é realmente 0,2.)
+    - Linha 2: 0,2 × 150 = 300  **(o erro está aqui)**
+    - Linha 3: Resposta: 300 (por que está certa: Repetiu o erro vindo da linha 2.)
+    - Acerto: Correto! 0,2 × 150 = 30 (e não 300, que esqueceu a vírgula).
+    - Erro: 20% é um quinto: 150 ÷ 5 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q161** (ordenar, fácil, fonte: ia) Calcule 50% de 40, 10% de 50, 100% de 30 e 25% de 40 e coloque essas expressões em ordem crescente de resultado.
+    - Ordem certa: 10% de 50 → 25% de 40 → 50% de 40 → 100% de 30
+    - Acerto: Correto! Os resultados são 5, 10, 20 e 30.
+    - Erro: Calcule: 10% de 50 = 5; 25% de 40 = 10; 50% de 40 = 20; 100% de 30 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q162** (ligar pares, fácil, fonte: ia) Ligue cada porcentagem ao jeito rápido de calculá-la mentalmente.
+    - Par: 50% ↔ dividir por 2
+    - Par: 25% ↔ dividir por 4
+    - Par: 20% ↔ dividir por 5
+    - Par: 10% ↔ dividir por 10
+    - Acerto: Correto! 50% = 1/2, 25% = 1/4, 20% = 1/5 e 10% = 1/10.
+    - Erro: Escreva cada porcentagem sobre 100 e simplifique.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q163** (análise do erro, fácil, contextualizada, fonte: ia) Um aluno acertou 18 de 20 questões. Tiago calculou o percentual. Toque na linha em que ele errou.
+    - Linha 1: Razão = 18 ÷ 20 (por que está certa: A razão de acertos sobre o total está certa.)
+    - Linha 2: = 0,9 (por que está certa: 18 ÷ 20 = 0,9 está correto.)
+    - Linha 3: Porcentagem = 9%  **(o erro está aqui)**
+    - Acerto: Correto! 0,9 × 100 = 90%, e não 9%.
+    - Erro: Multiplique o decimal por 100 para converter em porcentagem: 90%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q164** (ligar pares, fácil, contextualizada, fonte: ia) Ligue cada desconto sobre R$ 100,00 ao preço final.
+    - Par: 10% de desconto ↔ R$ 90,00
+    - Par: 15% de desconto ↔ R$ 85,00
+    - Par: 30% de desconto ↔ R$ 70,00
+    - Par: 40% de desconto ↔ R$ 60,00
+    - Acerto: Correto! Como a base é R$ 100,00, cada porcentagem equivale exatamente ao mesmo valor em reais.
+    - Erro: Subtraia o percentual de 100 em cada caso.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q165** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma mochila custa R$ 80,00 e teve desconto de 15%. Calcule em dois passos.
+    - Passo 1: Quanto vale 15% de 80 (em reais)? → **12**
+    - Passo 2: Qual é o preço final da mochila (em reais)? → **68**
+    - Acerto: Correto! 10% = 8 e 5% = 4, então 15% = 12. Logo 80 − 12 = R$ 68,00.
+    - Erro: Calcule 15% de 80 (12) e subtraia de 80: R$ 68,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q166** (ordenar, fácil, fonte: ia) Coloque os fatores multiplicativos de desconto em ordem crescente (do maior desconto para o menor desconto).
+    - Ordem certa: 0,5 → 0,75 → 0,85 → 0,95
+    - Acerto: Correto! 0,5 (50% de desconto) < 0,75 (25% de desconto) < 0,85 (15% de desconto) < 0,95 (5% de desconto).
+    - Erro: Quanto menor o fator multiplicativo, maior foi o desconto.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q167** (lacuna, média, contextualizada, fonte: ia) A tabela mostra o preço de um livro em duas lojas antes do desconto de 20%. A diferença entre o valor final da Loja A e da Loja B é R$ ___.
+    - A) 4,00 (por que está errada: R$ 4,00 é metade da diferença correta.)
+    - B) 5,00 (por que está errada: R$ 5,00 erra o desconto de 20%.)
+    - C) 6,00 (por que está errada: R$ 6,00 é o desconto de 10% sobre 60.)
+    - D) 8,00  **(correta)**
+    - Acerto: Correto! Loja A: 60 × 0,8 = 48. Loja B: 50 × 0,8 = 40. Diferença: 48 − 40 = R$ 8,00.
+    - Erro: Aplique 20% de desconto em cada loja (48 e 40) e subtraia: R$ 8,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q168** (análise do erro, fácil, contextualizada, fonte: ia) Bruno quis calcular 12% de 500. Toque na linha em que ele errou.
+    - Linha 1: 10% de 500 = 50 (por que está certa: 10% de 500 é realmente 50.)
+    - Linha 2: 1% de 500 = 5 (por que está certa: 1% de 500 é realmente 5.)
+    - Linha 3: 12% de 500 = 50 + 5 = 55  **(o erro está aqui)**
+    - Acerto: Correto! Faltou somar 2% (2 × 5 = 10), e não 1%. O certo é 50 + 10 = 60.
+    - Erro: 12% = 10% + 2%. Como 2% de 500 é 10, o resultado é 50 + 10 = 60.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q169** (ligar pares, fácil, contextualizada, fonte: ia) Ligue cada acréscimo sobre R$ 100,00 ao valor final.
+    - Par: +5% ↔ R$ 105,00
+    - Par: +12% ↔ R$ 112,00
+    - Par: +25% ↔ R$ 125,00
+    - Par: +50% ↔ R$ 150,00
+    - Acerto: Correto! Sobre R$ 100,00 basta somar o valor percentual.
+    - Erro: Some cada porcentagem a 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q170** (predição, média, contextualizada, fonte: ia) A barra da figura mostra 75% de um tanque cheio. Se for consumido 1/4 da capacidade total do tanque, o nível passará a ser ___.
+    - A) 25% (por que está errada: 25% é a quantidade retirada, não o que sobra.)
+    - B) 50%  **(correta)**
+    - C) 60% (por que está errada: 1/4 corresponde a 25%, não 15%.)
+    - D) 70% (por que está errada: 1/4 corresponde a 25%, não 5%.)
+    - Acerto: Correto! Como 1/4 = 25%, temos 75% − 25% = 50%.
+    - Erro: Converta 1/4 para 25% e subtraia de 75%: 50%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q171** (lacuna, difícil, contextualizada, fonte: ia) A tabela mostra o salário de um funcionário antes e depois de um aumento. O percentual de aumento foi de ___.
+    - A) 20%  **(correta)**
+    - B) 15% (por que está errada: 15% de 1.500 seria R$ 225,00.)
+    - C) 25% (por que está errada: 25% de 1.500 seria R$ 375,00.)
+    - D) 30% (por que está errada: 30% de 1.500 seria R$ 450,00.)
+    - Acerto: Correto! O aumento foi 1.800 − 1.500 = R$ 300,00. Logo (300 ÷ 1.500) × 100 = 20%.
+    - Erro: Divida o aumento (300) pelo salário antigo (1.500): 0,2 = 20%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q172** (predição, fácil, fonte: ia) Multiplicar um número positivo por 1,08 equivale a aplicar um ___.
+    - A) aumento de 8%.  **(correta)**
+    - B) aumento de 80%. (por que está errada: Aumento de 80% seria multiplicar por 1,80.)
+    - C) desconto de 8%. (por que está errada: Desconto de 8% seria multiplicar por 0,92.)
+    - D) desconto de 92%. (por que está errada: 1,08 é maior que 1, logo representa aumento.)
+    - Acerto: Correto! 1,08 = 1 + 0,08 = 100% + 8%, ou seja, aumento de 8%.
+    - Erro: Subtraia 1 de 1,08: 0,08 = 8% de aumento.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q173** (ordenar, fácil, fonte: ia) Coloque as porcentagens de 200 em ordem crescente.
+    - Ordem certa: 5% de 200 → 15% de 200 → 40% de 200 → 75% de 200
+    - Acerto: Correto! Os valores são 10, 30, 80 e 150.
+    - Erro: Como a base (200) é igual, ordene pelas taxas: 5% < 15% < 40% < 75%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q174** (lacuna, média, contextualizada, fonte: ia) A etiqueta mostra um caderno de R$ 40,00 com aumento de 15%. O novo preço do caderno é R$ ___.
+    - A) 46,00  **(correta)**
+    - B) 44,00 (por que está errada: R$ 44,00 seria aumento de 10%.)
+    - C) 45,00 (por que está errada: R$ 45,00 erra 15% de 40 (que é 6, não 5).)
+    - D) 55,00 (por que está errada: R$ 55,00 soma R$ 15,00 em vez de 15%.)
+    - Acerto: Correto! 15% de 40 = 6, e 40 + 6 = R$ 46,00.
+    - Erro: Ache 10% (4) + 5% (2) = 6, e some a 40: R$ 46,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q175** (ordenar, fácil, fonte: ia) Coloque os fatores multiplicativos de aumento em ordem crescente.
+    - Ordem certa: 1,02 → 1,1 → 1,25 → 1,5
+    - Acerto: Correto! +2% < +10% < +25% < +50%.
+    - Erro: Compare as casas decimais: 1,02 < 1,10 < 1,25 < 1,50.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q176** (ordenar, média, contextualizada, fonte: ia) Os cartões da figura mostram descontos em quatro produtos. Coloque os cartões em ordem crescente do valor do desconto (em reais).
+    - Ordem certa: B → D → A → C
+    - Acerto: Correto! B = R$ 10, D = R$ 15, A = R$ 20 e C = R$ 30.
+    - Erro: Calcule cada desconto: A = 20, B = 10, C = 30 e D = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q177** (predição, difícil, contextualizada, fonte: ia) A tabela mostra um desconto de 50% seguido de um aumento de 50%. Em relação ao preço inicial, o preço final é ___.
+    - A) igual ao preço inicial. (por que está errada: Os 50% de aumento incidem sobre a metade do valor, não devolvem tudo.)
+    - B) 25% maior que o inicial. (por que está errada: O valor final fica menor, não maior.)
+    - C) 50% menor que o inicial. (por que está errada: O aumento de 50% recupera parte do valor.)
+    - D) 25% menor que o inicial.  **(correta)**
+    - Acerto: Correto! 0,50 × 1,50 = 0,75, ou seja, 75% do valor inicial (25% menor).
+    - Erro: Teste com R$ 100: cai para 50, depois sobe 50% de 50 (25), indo para R$ 75 (25% menor).
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q178** (análise do erro, difícil, contextualizada, fonte: ia) A tabela mostra um desconto de 25% que reduziu um produto para R$ 90,00. Ana tentou descobrir o preço original. Toque na linha em que ela errou.
+    - Linha 1: Preço final = 75% do original (por que está certa: Tirar 25% deixa realmente 75% do preço original.)
+    - Linha 2: 0,75 × x = 90 (por que está certa: A equação 0,75x = 90 está certa.)
+    - Linha 3: x = 90 × 0,75 = R$ 67,50  **(o erro está aqui)**
+    - Acerto: Correto! Para isolar x, deve-se DIVIDIR por 0,75: 90 ÷ 0,75 = R$ 120,00.
+    - Erro: Divida 90 por 0,75 em vez de multiplicar: 90 ÷ 0,75 = R$ 120,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q179** (cálculo guiado, média, contextualizada, fonte: ia) A tabela mostra um produto de R$ 100,00 que teve aumento de 10% em maio e aumento de 20% em junho. Calcule em dois passos.
+    - Passo 1: Qual foi o preço após maio (em reais)? → **110**
+    - Passo 2: Qual foi o preço final após junho (em reais)? → **132**
+    - Acerto: Correto! 100 × 1,10 = 110; depois 110 × 1,20 = R$ 132,00.
+    - Erro: Em maio: 100 + 10 = 110. Em junho: 110 + 22 = R$ 132,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q180** (análise do erro, difícil, contextualizada, fonte: ia) O gráfico mostra o público de um cinema no sábado (200) e no domingo (250). Rafael calculou o aumento percentual. Toque na linha em que ele errou.
+    - Linha 1: Aumento = 250 − 200 = 50 (por que está certa: A diferença de público é realmente 50 pessoas.)
+    - Linha 2: Taxa = 50 ÷ 250  **(o erro está aqui)**
+    - Linha 3: = 0,2 = 20% (por que está certa: A conversão de 0,2 para 20% segue a linha 2.)
+    - Acerto: Correto! A taxa de aumento divide pela base INICIAL (200), não pela final (250): 50 ÷ 200 = 25%.
+    - Erro: Divida o aumento (50) pelo valor de sábado (200): 50 ÷ 200 = 0,25 = 25%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q181** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma turma tem 50 alunos e 30% usam óculos. Descubra quantos NÃO usam óculos em dois passos.
+    - Passo 1: Quantos alunos usam óculos? → **15**
+    - Passo 2: Quantos alunos não usam óculos? → **35**
+    - Acerto: Correto! 30% de 50 = 15. Sobram 50 − 15 = 35 alunos.
+    - Erro: Calcule 30% de 50 (15) e subtraia do total (50): 35.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q182** (ordenar, média, contextualizada, fonte: ia) A tabela mostra os preços e os descontos de três produtos. Coloque-os (X, Y e Z) em ordem crescente de preço final.
+    - Ordem certa: Y → X → Z
+    - Acerto: Correto! Y = 100 × 0,6 = 60; X = 80 × 0,9 = 72; e Z = 100 × 0,8 = 80.
+    - Erro: Calcule cada preço final: X = 72, Y = 60 e Z = 80.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q183** (ordenar, média, fonte: ia) Coloque as taxas percentuais abaixo em ordem crescente do seu valor sobre 400.
+    - Ordem certa: 10% → 25% → 50% → 150%
+    - Acerto: Correto! Os valores são 40, 100, 200 e 600.
+    - Erro: Como a base é a mesma, basta ordenar as porcentagens: 10% < 25% < 50% < 150%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q184** (predição, média, contextualizada, fonte: ia) Se o preço de um ingresso dobra (passa de R$ 20,00 para R$ 40,00), o percentual de aumento foi de ___.
+    - A) 50%. (por que está errada: 50% aumentaria apenas R$ 10,00 (iria para R$ 30,00).)
+    - B) 200%. (por que está errada: 200% é o novo valor em relação ao antigo, não o aumento.)
+    - C) 100%.  **(correta)**
+    - D) 20%. (por que está errada: 20% é o valor em reais que aumentou, não a porcentagem.)
+    - Acerto: Correto! O aumento foi igual ao valor original (R$ 20,00), o que corresponde a 100%.
+    - Erro: Aumento = 40 − 20 = 20. Dividindo pelo valor original (20): 1 = 100%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q185** (ligar pares, difícil, fonte: ia) A tabela mostra quatro pares de aumentos/descontos sucessivos. Ligue cada item à variação percentual equivalente.
+    - Par: I (+10% e +10%) ↔ +21%
+    - Par: II (−10% e −10%) ↔ −19%
+    - Par: III (+20% e −20%) ↔ −4%
+    - Par: IV (+25% e −20%) ↔ 0%
+    - Acerto: Correto! 1,1×1,1 = 1,21 (+21%); 0,9×0,9 = 0,81 (−19%); 1,2×0,8 = 0,96 (−4%); e 1,25×0,8 = 1,00 (0%).
+    - Erro: Multiplique os fatores de cada item para achar a taxa acumulada.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q186** (ligar pares, difícil, fonte: ia) Ligue cada razão ao percentual correspondente.
+    - Par: 3 em 20 ↔ 15%
+    - Par: 7 em 25 ↔ 28%
+    - Par: 9 em 30 ↔ 30%
+    - Par: 3 em 8 ↔ 37,5%
+    - Acerto: Correto! 3/20 = 15%, 7/25 = 28%, 9/30 = 30% e 3/8 = 37,5%.
+    - Erro: Divida e multiplique por 100 em cada caso.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q187** (predição, média, contextualizada, fonte: ia) Uma loja anuncia desconto de 20% em tudo. Se um cliente paga com cupom extra de 10% sobre o preço já descontado, o desconto total é ___.
+    - A) 30%. (por que está errada: Descontos sucessivos não se somam diretamente (20% + 10%).)
+    - B) 32%. (por que está errada: 32% seria o resultado de aumentos sucessivos de 20% e 10%.)
+    - C) 28%.  **(correta)**
+    - D) 25%. (por que está errada: 25% é menor que o desconto acumulado real.)
+    - Acerto: Correto! 0,80 × 0,90 = 0,72. O desconto total é 1 − 0,72 = 28%.
+    - Erro: Multiplique os fatores de desconto: 0,80 × 0,90 = 0,72 (desconto de 28%).
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q188** (lacuna, fácil, fonte: ia) O valor de 30% de 90 é ___.
+    - A) 20 (por que está errada: 20 é 20% de 100.)
+    - B) 24 (por que está errada: 24 é 30% de 80.)
+    - C) 30 (por que está errada: 30 confunde a taxa com o resultado.)
+    - D) 27  **(correta)**
+    - Acerto: Correto! 10% de 90 = 9; logo 30% = 3 × 9 = 27.
+    - Erro: Multiplique 0,3 × 90 = 27.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q189** (predição, fácil, fonte: ia) Multiplicar um preço por 0,75 equivale a dar um desconto de ___.
+    - A) 25%.  **(correta)**
+    - B) 75%. (por que está errada: 75% é o que você paga, não o desconto.)
+    - C) 0,75%. (por que está errada: 0,75 em decimal vale 75%, não 0,75%.)
+    - D) 7,5%. (por que está errada: 7,5% seria 0,075.)
+    - Acerto: Correto! 1 − 0,75 = 0,25 = 25% de desconto.
+    - Erro: Se você paga 75% do valor, o desconto foi 100% − 75% = 25%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q190** (ligar pares, fácil, fonte: ia) Ligue cada porcentagem de 200 ao resultado correto.
+    - Par: 5% de 200 ↔ 10
+    - Par: 10% de 200 ↔ 20
+    - Par: 25% de 200 ↔ 50
+    - Par: 50% de 200 ↔ 100
+    - Acerto: Correto! 10, 20, 50 e 100.
+    - Erro: Como a base é 200, cada 1% vale 2. Multiplique a porcentagem por 2.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q191** (análise do erro, média, contextualizada, fonte: ia) Em uma turma de 40 alunos, 8 faltaram. Júlia calculou a porcentagem de faltas. Toque na linha em que ela errou.
+    - Linha 1: Total = 40 alunos (por que está certa: O total de alunos está correto.)
+    - Linha 2: Faltas = 8 alunos (por que está certa: O número de faltas está correto.)
+    - Linha 3: Taxa = 40 ÷ 8 = 5%  **(o erro está aqui)**
+    - Acerto: Correto! Ela inverteu a divisão. O certo é 8 ÷ 40 = 0,2 = 20%.
+    - Erro: Divida a parte (8) pelo todo (40): 8 ÷ 40 = 0,2 = 20%.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q192** (cálculo guiado, fácil, contextualizada, fonte: ia) Um ingresso custa R$ 40,00 e teve acréscimo de 25% na bilheteria. Calcule em dois passos.
+    - Passo 1: De quantos reais foi o acréscimo? → **10**
+    - Passo 2: Qual é o valor final do ingresso (em reais)? → **50**
+    - Acerto: Correto! 25% de 40 = 10, então 40 + 10 = R$ 50,00.
+    - Erro: Divida 40 por 4 (10) e some a 40: R$ 50,00.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q193** (cálculo guiado, fácil, contextualizada, fonte: ia) De um total de 200 páginas, Lucas já leu 35%. Calcule em dois passos.
+    - Passo 1: Quantas páginas Lucas já leu? → **70**
+    - Passo 2: Quantas páginas ainda faltam para ler? → **130**
+    - Acerto: Correto! 35% de 200 = 70 páginas lidas; faltam 200 − 70 = 130 páginas.
+    - Erro: Calcule 35% de 200 (70) e subtraia de 200: 130.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q194** (ligar pares, fácil, fonte: ia) Ligue cada taxa percentual ao seu fator de aumento.
+    - Par: +10% ↔ 1,1
+    - Par: +20% ↔ 1,2
+    - Par: +30% ↔ 1,3
+    - Par: +100% ↔ 2
+    - Acerto: Correto! Some a taxa em decimal a 1: 1,1; 1,2; 1,3 e 2.
+    - Erro: Aumentar 100% dobra o valor (fator 2).
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q195** (ordenar, fácil, fonte: ia) Coloque os resultados abaixo em ordem crescente.
+    - Ordem certa: 10% de 80 → 20% de 60 → 50% de 30 → 100% de 25
+    - Acerto: Correto! Os valores são 8, 12, 15 e 25.
+    - Erro: Calcule: 10% de 80 = 8; 20% de 60 = 12; 50% de 30 = 15; 100% de 25 = 25.
+    - Obs.: ____________________
+
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-62 questões (32 fáceis, 19 médias, 11 difíceis), 2 lição(ões).
+112 questões (57 fáceis, 34 médias, 21 difíceis), 2 lição(ões).
 
 ### Lição 9N1.11_l01: Múltiplos, divisores e primos
 
@@ -6948,9 +10567,415 @@ Obs.: ____________________
     - Erro: Some os dois maiores fatores primos da coluna direita: 5 + 7 = 12.
     - Obs.: ____________________
 
+- [ ] **9N1.11_q133** (ordenar, difícil, fonte: ia) A tabela mostra quatro números na forma de decomposição em fatores primos. Coloque-os (A, B, C e D) em ordem crescente.
+    - Ordem certa: C → A → D → B
+    - Acerto: Correto! C = 28, A = 36, D = 45 e B = 60.
+    - Erro: Calcule cada um: A = 4 × 9 = 36, B = 4 × 3 × 5 = 60, C = 4 × 7 = 28 e D = 9 × 5 = 45. Ordem: C, A, D, B.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q134** (ligar pares, difícil, fonte: ia) A tabela mostra quatro números compostos. Ligue cada número à sua decomposição em fatores primos.
+    - Par: 72 ↔ 2³ × 3²
+    - Par: 90 ↔ 2 × 3² × 5
+    - Par: 108 ↔ 2² × 3³
+    - Par: 120 ↔ 2³ × 3 × 5
+    - Acerto: Correto! 8 × 9 = 72; 2 × 9 × 5 = 90; 4 × 27 = 108; e 8 × 3 × 5 = 120.
+    - Erro: Multiplique as potências de cada opção para conferir: 72 = 2³ × 3², 90 = 2 × 3² × 5, 108 = 2² × 3³ e 120 = 2³ × 3 × 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q135** (ordenar, fácil, fonte: ia) Os cartões da figura mostram números primos. Coloque os cartões em ordem crescente.
+    - Ordem certa: B → D → A → C
+    - Acerto: Correto! Os números são 7 (B), 13 (D), 17 (A) e 23 (C).
+    - Erro: Compare os valores: B = 7, D = 13, A = 17 e C = 23.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q136** (análise do erro, fácil, fonte: ia) Na escada da figura, um colega tentou fatorar o 36. Toque na linha em que ele errou.
+    - Linha 1: 36 ÷ 2 = 18 (por que está certa: 36 dividido por 2 é 18.)
+    - Linha 2: 18 ÷ 2 = 9 (por que está certa: 18 dividido por 2 é 9.)
+    - Linha 3: 9 ÷ 3 = 3 (por que está certa: 9 dividido por 3 é 3.)
+    - Linha 4: 36 = 2 × 2 × 3  **(o erro está aqui)**
+    - Acerto: Correto! Faltou dividir o último 3 por 3. O certo é 36 = 2 × 2 × 3 × 3 = 2² × 3².
+    - Erro: Confira multiplicando: 2 × 2 × 3 = 12, não 36. Falta outro fator 3: 2² × 3².
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q137** (predição, difícil, fonte: ia) A tabela mostra a decomposição prima de N = 2^2 × 3. Se multiplicarmos N por 5, o total de divisores naturais positivos de N vai ___.
+    - A) aumentar em 1. (por que está errada: Um novo fator primo (5¹) multiplica a quantidade de divisores por (1 + 1) = 2.)
+    - B) dobrar (de 6 para 12).  **(correta)**
+    - C) permanecer igual. (por que está errada: Apenas se não houvesse novo fator primo o número de divisores não mudaria.)
+    - D) aumentar em 5. (por que está errada: O efeito é multiplicativo (× 2), não de soma.)
+    - Acerto: Correto! 12 tem (2 + 1)(1 + 1) = 6 divisores. Com o fator 5¹, passa a ter (2 + 1)(1 + 1)(1 + 1) = 12 divisores.
+    - Erro: Ao introduzir um fator primo novo com expoente 1, a quantidade de divisores sempre dobra: 6 × 2 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q138** (lacuna, difícil, fonte: ia) Na árvore de fatores da figura, o número primo que substitui o '?' é ___.
+    - A) 7  **(correta)**
+    - B) 5 (por que está errada: 5 × 4 = 20, não 28.)
+    - C) 3 (por que está errada: 3 × 4 = 12, não 28.)
+    - D) 11 (por que está errada: 11 × 4 = 44, não 28.)
+    - Acerto: Correto! Como 56 = 2 × 28 e 28 = 4 × 7, o fator primo que falta é 7.
+    - Erro: Divida 28 por 4 para encontrar o fator que falta: 28 ÷ 4 = 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q139** (predição, média, fonte: ia) A malha da figura tem 5 colunas e 3 linhas (15 quadrados). Se acrescentarmos mais 1 linha com 5 quadrados, o novo total de quadrados será ___.
+    - A) um número primo. (por que está errada: O novo total é 20, que é composto.)
+    - B) um múltiplo de 4 e de 5.  **(correta)**
+    - C) um número ímpar. (por que está errada: 20 é par, não ímpar.)
+    - D) um divisor de 15. (por que está errada: 20 é maior que 15, então não pode ser divisor de 15.)
+    - Acerto: Correto! 5 × 4 = 20, que é múltiplo de 4 e de 5.
+    - Erro: Com 4 linhas de 5 quadrados, o total é 20, múltiplo tanto de 4 quanto de 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q140** (cálculo guiado, média, fonte: ia) A figura mostra a decomposição em fatores primos de um número na escada. Descubra o número e a soma dos seus fatores primos distintos em dois passos.
+    - Passo 1: Qual é o número decomposto na escada? → **45**
+    - Passo 2: Qual é a soma dos dois fatores primos distintos dessa decomposição? → **8**
+    - Acerto: Correto! A escada mostra 3 × 3 × 5 = 45, e a soma dos fatores distintos (3 e 5) é 8.
+    - Erro: Multiplique os fatores da direita: 3 × 3 × 5 = 45. Os fatores distintos são 3 e 5, cuja soma é 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q141** (ordenar, fácil, fonte: ia) Observe os quatro pontos marcados na reta numérica da figura. Coloque em ordem crescente os que são múltiplos de 3.
+    - Ordem certa: 3 → 6 → 9
+    - Acerto: Correto! Entre os pontos marcados (3, 5, 6 e 9), os múltiplos de 3 são 3, 6 e 9.
+    - Erro: O 5 não é múltiplo de 3. Apenas 3, 6 e 9 são múltiplos de 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q142** (predição, fácil, fonte: ia) A figura mostra um cartão com um número par maior que 2. Todo número natural par maior que 2 sempre é ___.
+    - A) primo. (por que está errada: O único número primo par é o 2.)
+    - B) múltiplo de 3. (por que está errada: Por exemplo, 14 é par e não é múltiplo de 3.)
+    - C) menor que 10. (por que está errada: O 14 já é maior que 10.)
+    - D) composto.  **(correta)**
+    - Acerto: Correto! Todo par maior que 2 tem pelo menos três divisores (1, 2 e ele mesmo), logo é composto.
+    - Erro: Como é divisível por 2 além de 1 e dele mesmo, todo número par maior que 2 é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q143** (predição, difícil, fonte: ia) A tabela mostra dois números fatorados. Se quisermos um número que seja múltiplo comum de A e B ao mesmo tempo, ele precisa ter pelo menos os fatores de ___.
+    - A) 2 × 3. (por que está errada: 2 × 3 = 6 não é múltiplo de A nem de B.)
+    - B) 2² × 3 × 5.  **(correta)**
+    - C) 2 × 5. (por que está errada: 2 × 5 = 10 não contém o fator 3.)
+    - D) 3 × 5. (por que está errada: 3 × 5 = 15 não contém o fator 2.)
+    - Acerto: Correto! O MMC(A, B) pega os maiores expoentes de cada fator primo: 2² × 3 × 5 = 60.
+    - Erro: Para ser múltiplo de A (2² × 3) e B (2 × 3 × 5), precisamos dos fatores 2², 3 e 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q144** (cálculo guiado, média, fonte: ia) A tabela mostra a decomposição prima de M = 2^3 × 3^2. Descubra o valor de M e a quantidade de divisores positivos de M.
+    - Passo 1: Qual é o valor de M? → **72**
+    - Passo 2: Quantos divisores naturais positivos M possui? → **12**
+    - Acerto: Correto! M = 8 × 9 = 72, e o total de divisores é (3 + 1) × (2 + 1) = 4 × 3 = 12.
+    - Erro: Calcule 2³ × 3² = 72. Depois multiplique os expoentes somados de 1: (3 + 1)(2 + 1) = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q145** (lacuna, fácil, fonte: ia) Entre os quatro números nos cartões da figura, o único que é divisor exato de 24 é ___.
+    - A) 8  **(correta)**
+    - B) 5 (por que está errada: 24 ÷ 5 não é exata (resto 4).)
+    - C) 7 (por que está errada: 24 ÷ 7 não é exata (resto 3).)
+    - D) 9 (por que está errada: 24 ÷ 9 não é exata (resto 6).)
+    - Acerto: Correto! 24 ÷ 8 = 3, divisão exata.
+    - Erro: Teste as divisões de 24: apenas 24 ÷ 8 = 3 é exata.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q146** (lacuna, média, fonte: ia) A árvore de fatores da figura mostra a decomposição do número 45. O valor que completa a base '?' é ___.
+    - A) 2 (por que está errada: 2 não divide 9 nem 45.)
+    - B) 4 (por que está errada: 4 não é primo nem divide 9.)
+    - C) 3  **(correta)**
+    - D) 6 (por que está errada: 6 não divide 9.)
+    - Acerto: Correto! Como 45 = 5 × 9 e 9 = 3 × 3, o fator primo que falta é 3.
+    - Erro: Divida 9 por 3 para achar o fator que falta: 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q147** (lacuna, fácil, fonte: ia) O menor número primo ímpar é ___.
+    - A) 1 (por que está errada: 1 não é considerado número primo (só tem 1 divisor).)
+    - B) 2 (por que está errada: 2 é primo, mas é par.)
+    - C) 3  **(correta)**
+    - D) 5 (por que está errada: 5 é primo ímpar, mas não é o menor (o 3 vem antes).)
+    - Acerto: Correto! Os primos começam em 2, 3, 5, 7... Logo o menor primo ímpar é 3.
+    - Erro: Lembre que 1 não é primo e 2 é par; então o menor primo ímpar é 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q148** (cálculo guiado, fácil, fonte: ia) Encontre o menor fator primo de 14 e a soma dos seus fatores primos, em dois passos.
+    - Passo 1: Qual é o menor fator primo de 14? → **2**
+    - Passo 2: Qual é a soma dos dois fatores primos de 14? → **9**
+    - Acerto: Correto! 14 = 2 × 7, então o menor fator primo é 2 e a soma é 2 + 7 = 9.
+    - Erro: Fatore 14 = 2 × 7. O menor fator primo é 2 e a soma 2 + 7 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q149** (ordenar, fácil, fonte: ia) Coloque os quatro primeiros múltiplos positivos de 6 em ordem crescente.
+    - Ordem certa: 6 → 12 → 18 → 24
+    - Acerto: Correto! 6 × 1 = 6, 6 × 2 = 12, 6 × 3 = 18 e 6 × 4 = 24.
+    - Erro: Multiplique 6 por 1, 2, 3 e 4: 6, 12, 18 e 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q150** (lacuna, fácil, fonte: ia) A decomposição do número 28 em fatores primos é ___.
+    - A) 2 × 14 (por que está errada: 14 não é número primo.)
+    - B) 4 × 7 (por que está errada: 4 não é número primo.)
+    - C) 2² × 7  **(correta)**
+    - D) 2 × 7² (por que está errada: 2 × 7² = 98, não 28.)
+    - Acerto: Correto! 28 = 4 × 7 = 2² × 7.
+    - Erro: Divida até só restar primos: 28 = 2 × 2 × 7 = 2² × 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q151** (análise do erro, fácil, fonte: ia) Enzo listou os divisores naturais de 12. Toque na linha em que ele errou.
+    - Linha 1: 12 ÷ 1 = 12 (divisores 1 e 12) (por que está certa: 1 e 12 são divisores de 12.)
+    - Linha 2: 12 ÷ 2 = 6 (divisores 2 e 6) (por que está certa: 2 e 6 são divisores de 12.)
+    - Linha 3: 12 ÷ 3 = 4 (divisores 3 e 4) (por que está certa: 3 e 4 são divisores de 12.)
+    - Linha 4: 12 ÷ 5 = 2 (divisor 5)  **(o erro está aqui)**
+    - Acerto: Correto! A divisão 12 ÷ 5 deixa resto 2, então 5 não é divisor de 12.
+    - Erro: 5 não divide 12 exatamente (sobra resto 2).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q152** (predição, difícil, fonte: ia) A tabela mostra um número P fatorado em primos. Se dobrarmos o expoente do fator 2 (de 2¹ para 2²), o valor de P vai ___.
+    - A) dobrar.  **(correta)**
+    - B) triplicar. (por que está errada: A base que aumentou foi o 2, não o 3.)
+    - C) ficar quatro vezes maior. (por que está errada: Só quadruplicaria se multiplicássemos por 2² = 4, mas o expoente do 2 aumentou apenas 1 unidade (de 2¹ para 2², multiplicando por 2).)
+    - D) ficar igual. (por que está errada: Aumentar o expoente altera o valor.)
+    - Acerto: Correto! Passar de 2¹ para 2² equivale a multiplicar por mais um fator 2, então o valor de P dobra (de 30 para 60).
+    - Erro: De 2¹ × 3 × 5 = 30 para 2² × 3 × 5 = 60, o valor dobra.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q153** (predição, fácil, fonte: ia) Se um número natural termina no algarismo 5 e é maior que 5, ele sempre será ___.
+    - A) um número primo. (por que está errada: Ele é divisível por 5, além de 1 e dele mesmo.)
+    - B) um número par. (por que está errada: Números terminados em 5 são ímpares.)
+    - C) múltiplo de 10. (por que está errada: Múltiplos de 10 terminam em 0.)
+    - D) um número composto (múltiplo de 5).  **(correta)**
+    - Acerto: Correto! Todo natural maior que 5 terminado em 5 é múltiplo de 5, logo tem mais de dois divisores (é composto).
+    - Erro: Critério de divisibilidade por 5: terminar em 5 garante que é divisível por 5, então (se > 5) é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q154** (ligar pares, média, fonte: ia) A tabela mostra quatro números. Ligue cada número à sua decomposição em fatores primos.
+    - Par: 16 ↔ 2⁴
+    - Par: 27 ↔ 3³
+    - Par: 25 ↔ 5²
+    - Par: 49 ↔ 7²
+    - Acerto: Correto! 2⁴ = 16, 3³ = 27, 5² = 25 e 7² = 49.
+    - Erro: Calcule cada potência: 2⁴ = 16, 3³ = 27, 5² = 25 e 7² = 49.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q155** (ligar pares, difícil, fonte: ia) A tabela mostra a decomposição prima de quatro números. Ligue cada número à sua quantidade total de divisores naturais positivos.
+    - Par: A (2² × 3) ↔ 6 divisores
+    - Par: B (2² × 3²) ↔ 9 divisores
+    - Par: C (2³ × 3) ↔ 8 divisores
+    - Par: D (3³) ↔ 4 divisores
+    - Acerto: Correto! Some 1 a cada expoente e multiplique: A tem 3×2 = 6, B tem 3×3 = 9, C tem 4×2 = 8 e D tem 3+1 = 4.
+    - Erro: Aplique (e1 + 1)(e2 + 1): 2²×3 dá 6; 2²×3² dá 9; 2³×3 dá 8; e 3³ dá 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q156** (cálculo guiado, média, fonte: ia) A figura mostra a escada de decomposição do número 90. Responda em dois passos.
+    - Passo 1: Quantos fatores primos distintos aparecem na coluna da direita? → **3**
+    - Passo 2: Qual é a soma desses fatores primos distintos? → **10**
+    - Acerto: Correto! Os fatores distintos são 2, 3 e 5 (3 fatores), e sua soma é 2 + 3 + 5 = 10.
+    - Erro: Conte sem repetir: 2, 3 e 5 (são 3). Somando: 2 + 3 + 5 = 10.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q157** (ligar pares, fácil, fonte: ia) Ligue cada número natural à sua classificação.
+    - Par: 11 ↔ primo
+    - Par: 15 ↔ composto
+    - Par: 1 ↔ nem primo nem composto
+    - Acerto: Correto! 11 só tem divisores 1 e 11 (primo); 15 divide por 3 e 5 (composto); e 1 só tem um divisor.
+    - Erro: Primo tem exatamente 2 divisores, composto tem mais de 2, e 1 tem apenas 1 divisor.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q158** (análise do erro, média, fonte: ia) A figura mostra a árvore de fatores do 48. Rafael escreveu a fatoração prima abaixo. Toque na linha em que ele errou.
+    - Linha 1: 48 = 6 × 8 (por que está certa: 6 × 8 = 48 está correto.)
+    - Linha 2: 6 = 2 × 3 (por que está certa: 2 × 3 = 6 está correto.)
+    - Linha 3: 8 = 2 × 4 (por que está certa: 2 × 4 = 8 está correto.)
+    - Linha 4: Logo 48 = 2 × 2 × 3 × 4  **(o erro está aqui)**
+    - Acerto: Correto! O 4 não é primo; ele ainda precisa ser fatorado em 2 × 2. O certo é 2⁴ × 3.
+    - Erro: Na decomposição em fatores primos, todos os fatores precisam ser primos. Troque 4 por 2 × 2: 2⁴ × 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q159** (cálculo guiado, fácil, fonte: ia) Qual número natural tem decomposição 2 × 3 × 5? Resolva em dois passos.
+    - Passo 1: Quanto vale 2 × 3? → **6**
+    - Passo 2: Quanto vale 2 × 3 × 5? → **30**
+    - Acerto: Correto! 2 × 3 = 6 e 6 × 5 = 30.
+    - Erro: Multiplique em sequência: 2 × 3 = 6, e 6 × 5 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q160** (lacuna, média, contextualizada, fonte: ia) A tabela mostra quantos bombons foram feitos por quatro turmas. A única turma com um número PRIMO de bombons é ___.
+    - A) Turma A  **(correta)**
+    - B) Turma B (por que está errada: 21 é composto (3 × 7).)
+    - C) Turma C (por que está errada: 25 é composto (5 × 5).)
+    - D) Turma D (por que está errada: 27 é composto (3 × 9).)
+    - Acerto: Correto! 19 só é divisível por 1 e 19, sendo o único primo da tabela.
+    - Erro: Teste divisores: 21 = 3×7, 25 = 5×5, 27 = 3×9. Apenas 19 (Turma A) é primo.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q161** (ligar pares, fácil, fonte: ia) Ligue cada número ao seu menor divisor primo.
+    - Par: 14 ↔ 2
+    - Par: 21 ↔ 3
+    - Par: 25 ↔ 5
+    - Par: 49 ↔ 7
+    - Acerto: Correto! 14 é par (2); 21 divide por 3; 25 divide por 5; e 49 divide por 7.
+    - Erro: Teste os primos na ordem 2, 3, 5, 7 para cada número.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q162** (lacuna, média, fonte: ia) Nos cartões da figura, o único número que NÃO é múltiplo de 4 é ___.
+    - A) 12 (por que está errada: 12 = 4 × 3.)
+    - B) 20 (por que está errada: 20 = 4 × 5.)
+    - C) 28 (por que está errada: 28 = 4 × 7.)
+    - D) 34  **(correta)**
+    - Acerto: Correto! 34 ÷ 4 = 8 com resto 2, então 34 não é múltiplo de 4.
+    - Erro: Divida cada cartão por 4: apenas 34 não dá divisão exata.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q163** (análise do erro, fácil, fonte: ia) Marina classificou quatro números em primos ou compostos. Toque na linha em que ela errou.
+    - Linha 1: 7 é primo (divisores: 1 e 7) (por que está certa: 7 realmente é primo.)
+    - Linha 2: 9 é primo (porque é ímpar)  **(o erro está aqui)**
+    - Linha 3: 10 é composto (2 × 5) (por que está certa: 10 = 2 × 5 é composto.)
+    - Linha 4: 11 é primo (divisores: 1 e 11) (por que está certa: 11 realmente é primo.)
+    - Acerto: Correto! Nem todo número ímpar é primo: 9 = 3 × 3 é composto.
+    - Erro: O 9 é divisível por 3, portanto é composto (e não primo).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q164** (predição, difícil, fonte: ia) A tabela mostra dois números fatorados: X e Y. Sem calcular o valor total, o MDC(X, Y) será ___.
+    - A) igual a X. (por que está errada: O MDC não pode ser maior que Y.)
+    - B) igual a Y. (por que está errada: Y tem o fator 7, que não aparece em X.)
+    - C) divisível por 2 e por 3.  **(correta)**
+    - D) um número primo. (por que está errada: O MDC é 2 × 3 = 6, que é composto.)
+    - Acerto: Correto! Os fatores comuns a X e Y são 2 e 3, então MDC(X, Y) = 2 × 3 = 6, divisível por 2 e por 3.
+    - Erro: Pegue apenas os fatores primos comuns com os menores expoentes: 2 × 3 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q165** (ordenar, fácil, fonte: ia) Coloque os divisores positivos do número 10 em ordem crescente.
+    - Ordem certa: 1 → 2 → 5 → 10
+    - Acerto: Correto! 10 divide exatamente por 1, 2, 5 e 10.
+    - Erro: Liste os divisores de 10 em ordem: 1, 2, 5 e 10.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q166** (lacuna, fácil, fonte: ia) O número primo que vem logo depois do 13 é ___.
+    - A) 15 (por que está errada: 15 = 3 × 5 é composto.)
+    - B) 17  **(correta)**
+    - C) 19 (por que está errada: 19 é primo, mas o 17 vem antes.)
+    - D) 21 (por que está errada: 21 = 3 × 7 é composto.)
+    - Acerto: Correto! 14, 15 e 16 são compostos; o próximo primo após 13 é 17.
+    - Erro: Verifique os números após 13: 14 (par), 15 (3×5), 16 (par), 17 (primo).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q167** (ordenar, fácil, fonte: ia) Coloque os quatro primeiros números primos em ordem crescente.
+    - Ordem certa: 2 → 3 → 5 → 7
+    - Acerto: Correto! Os quatro primeiros números primos são 2, 3, 5 e 7.
+    - Erro: Lembre que 1 não é primo, então a lista começa em 2, 3, 5, 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q168** (predição, média, fonte: ia) A figura mostra a reta numérica com o número 12 destacado. Se multiplicarmos 12 por qualquer número natural n ≥ 1, o resultado sempre será ___.
+    - A) um número primo. (por que está errada: 12 já é composto; qualquer múltiplo dele também é composto.)
+    - B) um número ímpar. (por que está errada: 12 é par, então qualquer múltiplo de 12 é par.)
+    - C) menor que 12. (por que está errada: Para n ≥ 1, 12 × n é maior ou igual a 12.)
+    - D) um múltiplo de 3 e de 4.  **(correta)**
+    - Acerto: Correto! Como 12 = 3 × 4, todo múltiplo de 12 também é múltiplo de 3 e de 4.
+    - Erro: Todo divisor de 12 (como 3 e 4) também divide qualquer múltiplo de 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q169** (análise do erro, média, fonte: ia) Com base na tabela, Alice procurou o MMC de 4 e 6. Toque na linha em que ela errou.
+    - Linha 1: 4 = 2² (por que está certa: 4 = 2² está correto.)
+    - Linha 2: 6 = 2 × 3 (por que está certa: 6 = 2 × 3 está correto.)
+    - Linha 3: MMC(4, 6) = 2 × 3 = 6  **(o erro está aqui)**
+    - Acerto: Correto! Para o MMC, pega-se o maior expoente de cada fator: 2² × 3 = 12 (e não 2 × 3 = 6).
+    - Erro: No MMC use os maiores expoentes: 2² × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q170** (cálculo guiado, média, fonte: ia) Determine a soma dos divisores positivos de 15 em dois passos.
+    - Passo 1: Quantos divisores positivos o número 15 possui? → **4**
+    - Passo 2: Qual é a soma de todos os divisores positivos de 15? → **24**
+    - Acerto: Correto! Os divisores de 15 são 1, 3, 5 e 15 (4 divisores), e 1 + 3 + 5 + 15 = 24.
+    - Erro: Liste os divisores de 15 (1, 3, 5, 15). São 4 divisores, cuja soma é 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q171** (lacuna, difícil, fonte: ia) A tabela mostra um número K fatorado. O menor número natural positivo pelo qual devemos multiplicar K para obter um quadrado perfeito é ___.
+    - A) 3  **(correta)**
+    - B) 2 (por que está errada: O expoente do 2 já é par (2²).)
+    - C) 5 (por que está errada: O 5 não aparece na fatoração de K.)
+    - D) 6 (por que está errada: Multiplicar por 6 deixaria o expoente do 2 ímpar (2³).)
+    - Acerto: Correto! Em K = 2² × 3, o expoente do 3 é 1 (ímpar). Multiplicando por 3, obtemos 2² × 3² = 36, um quadrado perfeito.
+    - Erro: Para ser quadrado perfeito, todo expoente primo deve ser par. Só falta mais um fator 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q172** (cálculo guiado, fácil, fonte: ia) Encontre o maior fator primo de 18 e a soma dos seus fatores primos (com repetição), em dois passos.
+    - Passo 1: Qual é o maior fator primo de 18? → **3**
+    - Passo 2: Qual é a soma de todos os fatores primos (com repetição) de 18 = 2 × 3 × 3? → **8**
+    - Acerto: Correto! O maior fator primo é 3, e a soma 2 + 3 + 3 = 8.
+    - Erro: Decomponha 18 = 2 × 3 × 3. O maior fator primo é 3 e a soma é 2 + 3 + 3 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q173** (ligar pares, média, fonte: ia) Ligue cada decomposição em fatores primos ao número correspondente.
+    - Par: 2² × 5 ↔ 20
+    - Par: 2 × 3 × 5 ↔ 30
+    - Par: 2² × 3 × 3 ↔ 36
+    - Par: 2 × 5 × 5 ↔ 50
+    - Acerto: Correto! 4×5 = 20, 6×5 = 30, 4×9 = 36 e 2×25 = 50.
+    - Erro: Multiplique os fatores de cada expressão para conferir o número.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q174** (ligar pares, fácil, fonte: ia) Ligue cada número ao seu par de fatores (ambos menores que 10).
+    - Par: 14 ↔ 2 × 7
+    - Par: 15 ↔ 3 × 5
+    - Par: 21 ↔ 3 × 7
+    - Par: 35 ↔ 5 × 7
+    - Acerto: Correto! 2×7=14, 3×5=15, 3×7=21 e 5×7=35.
+    - Erro: Confira cada multiplicação na tabuada.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q175** (ordenar, fácil, fonte: ia) Coloque os divisores positivos do número 9 em ordem crescente.
+    - Ordem certa: 1 → 3 → 9
+    - Acerto: Correto! Os divisores positivos de 9 são 1, 3 e 9.
+    - Erro: Teste de 1 a 9: apenas 1, 3 e 9 dividem 9 exatamente.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q176** (ligar pares, difícil, fonte: ia) Ligue cada par de números ao seu MDC (máximo divisor comum).
+    - Par: 12 e 18 ↔ 6
+    - Par: 10 e 15 ↔ 5
+    - Par: 8 e 12 ↔ 4
+    - Par: 9 e 10 ↔ 1
+    - Acerto: Correto! MDC(12,18)=6, MDC(10,15)=5, MDC(8,12)=4 e MDC(9,10)=1.
+    - Erro: Pegue os fatores primos comuns com o menor expoente de cada par.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q177** (predição, fácil, fonte: ia) Se multiplicarmos um número primo por outro número primo diferente dele, o resultado será sempre ___.
+    - A) outro número primo. (por que está errada: Ele terá os dois primos como divisores, além de 1 e dele mesmo.)
+    - B) um número composto.  **(correta)**
+    - C) um número par. (por que está errada: Por exemplo, 3 × 5 = 15 é ímpar.)
+    - D) menor que os dois fatores. (por que está errada: O produto de dois primos é sempre maior que ambos.)
+    - Acerto: Correto! O produto tem exatamente 4 divisores (1, p, q e p×q), então é sempre composto.
+    - Erro: Como os dois primos dividem o produto, ele tem mais de dois divisores: é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q178** (análise do erro, fácil, fonte: ia) Pedro listou os primeiros múltiplos positivos de 4. Toque na linha em que ele errou.
+    - Linha 1: 4 × 1 = 4 (por que está certa: 4 × 1 = 4 está correto.)
+    - Linha 2: 4 × 2 = 8 (por que está certa: 4 × 2 = 8 está correto.)
+    - Linha 3: 4 × 3 = 14  **(o erro está aqui)**
+    - Linha 4: 4 × 4 = 16 (por que está certa: 4 × 4 = 16 está correto.)
+    - Acerto: Correto! 4 × 3 = 12, não 14.
+    - Erro: Na tabuada do 4, 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q179** (cálculo guiado, média, fonte: ia) Quantos divisores positivos tem o número 28? Resolva em dois passos.
+    - Passo 1: Qual é o expoente do fator 2 na decomposição 28 = 2ⁿ × 7? → **2**
+    - Passo 2: Quantos divisores positivos o número 28 possui? → **6**
+    - Acerto: Correto! 28 = 2² × 7¹. O total de divisores é (2 + 1) × (1 + 1) = 3 × 2 = 6.
+    - Erro: Como 28 = 2² × 7¹, o expoente de 2 é 2 e o total de divisores é (2+1)(1+1) = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q180** (análise do erro, fácil, fonte: ia) Camila decompôs o número 12 em fatores primos. Toque na linha em que ela errou.
+    - Linha 1: 12 = 2 × 6 (por que está certa: 2 × 6 = 12 está correto.)
+    - Linha 2: 6 = 2 × 3 (por que está certa: 2 × 3 = 6 está correto.)
+    - Linha 3: Logo 12 = 2 × 3  **(o erro está aqui)**
+    - Acerto: Correto! Ela esqueceu um dos fatores 2. O certo é 12 = 2 × 2 × 3 = 2² × 3.
+    - Erro: 2 × 3 = 6, não 12. Falta repetir o 2: 12 = 2² × 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q181** (análise do erro, média, fonte: ia) Lucas testou se 27 é número primo. Toque na linha em que ele errou.
+    - Linha 1: 27 não é par, logo não divide por 2 (por que está certa: Realmente 27 é ímpar e não divide por 2.)
+    - Linha 2: Soma dos algarismos: 2 + 7 = 9 (por que está certa: A soma dos algarismos está certa: 2 + 7 = 9.)
+    - Linha 3: Como 9 não é par, 27 é primo  **(o erro está aqui)**
+    - Acerto: Correto! Como a soma 9 é múltipla de 3, o 27 é divisível por 3 (27 = 3 × 9), logo é composto.
+    - Erro: Pelo critério do 3, soma 9 indica divisibilidade por 3: 27 é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q182** (ordenar, fácil, fonte: ia) Coloque os números compostos abaixo em ordem crescente.
+    - Ordem certa: 4 → 6 → 8 → 9
+    - Acerto: Correto! Os quatro menores números compostos são 4, 6, 8 e 9.
+    - Erro: Ordene do menor para o maior: 4, 6, 8 e 9.
+    - Obs.: ____________________
+
 ### 9N2.4: Problemas de MMC e MDC
 
-55 questões (26 fáceis, 17 médias, 12 difíceis), 2 lição(ões).
+105 questões (51 fáceis, 32 médias, 22 difíceis), 2 lição(ões).
 
 ### Lição 9N2.4_l01: Problemas com o MMC
 
@@ -7498,6 +11523,416 @@ Obs.: ____________________
     - D) 40 (por que está errada: 40 corresponde apenas ao total de múltiplos de 3.)
     - Acerto: Correto! Há 40 múltiplos de 3, 24 múltiplos de 5 e 8 múltiplos de 15 (ambos). Excluindo os 8 dos dois grupos: (40 − 8) + (24 − 8) = 32 + 16 = 48.
     - Erro: A resposta certa é 48. Os múltiplos de 15 (que são 8) devem ser retirados tanto dos múltiplos de 3 (40) quanto dos de 5 (24).
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q126** (ordenar, fácil, fonte: ia) Os cartões na figura mostram quatro múltiplos de 7. Coloque-os em ordem crescente.
+    - Ordem certa: 14 → 21 → 28 → 42
+    - Acerto: Correto! Ordenando do menor para o maior, temos 14, 21, 28 e 42.
+    - Erro: Compare os valores: 14 < 21 < 28 < 42.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q127** (análise do erro, fácil, fonte: ia) A figura mostra a decomposição de 20 em fatores primos. Marcos tentou listar todos os divisores positivos de 20 a partir dela. Em qual linha ele errou?
+    - Linha 1: 20 = 2 × 2 × 5 (por que está certa: A fatoração 20 = 2 × 2 × 5 está correta.)
+    - Linha 2: 1 e 20 são divisores de 20 (por que está certa: 1 e o próprio 20 sempre são divisores de 20.)
+    - Linha 3: 2, 4 e 5 são divisores de 20 (por que está certa: 20 ÷ 2 = 10, 20 ÷ 4 = 5 e 20 ÷ 5 = 4, todos com resto zero.)
+    - Linha 4: 8 também é divisor de 20  **(o erro está aqui)**
+    - Acerto: Correto! 8 não divide 20 de forma exata, pois 20 ÷ 8 = 2 com resto 4.
+    - Erro: A linha errada é a 4: os divisores de 20 são 1, 2, 4, 5, 10 e 20.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q128** (ligar pares, média, fonte: ia) Observe os pares de números na tabela e ligue cada par ao seu máximo divisor comum (MDC).
+    - Par: Par A (8 e 12) ↔ 4
+    - Par: Par B (10 e 15) ↔ 5
+    - Par: Par C (12 e 18) ↔ 6
+    - Par: Par D (14 e 28) ↔ 14
+    - Acerto: Correto! MDC(8, 12) = 4, MDC(10, 15) = 5, MDC(12, 18) = 6 e MDC(14, 28) = 14.
+    - Erro: Encontre o maior número que divide os dois termos de cada par: A→4, B→5, C→6 e D→14.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q129** (lacuna, média, fonte: ia) Pela fatoração simultânea mostrada na figura, o MMC(18, 24) é igual a ___.
+    - A) 36 (por que está errada: 36 é o produto 2 × 2 × 3 × 3, faltando um fator 2.)
+    - B) 72  **(correta)**
+    - C) 144 (por que está errada: 144 é o dobro do MMC (falta dividir por 2).)
+    - D) 48 (por que está errada: 48 é múltiplo de 24, mas não de 18.)
+    - Acerto: Correto! Multiplicando todos os fatores primos à direita: 2 × 2 × 2 × 3 × 3 = 72.
+    - Erro: Multiplique todos os fatores da coluna da direita: 2 × 2 × 2 × 3 × 3 = 72.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q130** (análise do erro, difícil, contextualizada, fonte: ia) Uma gráfica recebeu lotes de 12, 18 e 30 cadernos para montar pacotes idênticos com o maior número possível de cadernos, sem sobra. Olhando a fatoração na figura, Rafael calculou o MDC. Em qual linha ele errou?
+    - Linha 1: Os fatores usados foram 2, 2, 3, 3 e 5 (por que está certa: A lista de fatores primos da figura está correta.)
+    - Linha 2: Os fatores que dividiram os três números ao mesmo tempo foram 2 e 3 (por que está certa: Apenas o primeiro 2 e o primeiro 3 dividiram os três números simultaneamente.)
+    - Linha 3: MDC(12, 18, 30) = 2 × 2 × 3 × 3 × 5  **(o erro está aqui)**
+    - Linha 4: Então cada pacote terá 180 cadernos
+    - Acerto: Correto! Na linha 3, Rafael calculou o MMC em vez do MDC. Para o MDC, multiplicamos apenas os fatores comuns: 2 × 3 = 6.
+    - Erro: O erro está na linha 3: o MDC usa só os fatores que dividiram os três números ao mesmo tempo (2 × 3 = 6), não todos eles.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q131** (ligar pares, difícil, fonte: ia) A tabela mostra quatro pares de números já fatorados. Ligue cada par ao seu máximo divisor comum (MDC).
+    - Par: Par X ↔ 6
+    - Par: Par Y ↔ 20
+    - Par: Par Z ↔ 3
+    - Par: Par W ↔ 4
+    - Acerto: Correto! Para o MDC, pegamos os fatores comuns com os menores expoentes: X→6, Y→20, Z→3 e W→4.
+    - Erro: Em cada par, multiplique apenas os fatores primos comuns com o menor expoente: X = 2×3 = 6, Y = 2²×5 = 20, Z = 3, W = 2² = 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q132** (ordenar, difícil, fonte: ia) Calcule o MMC de cada par da tabela e coloque os resultados em ordem crescente.
+    - Ordem certa: 18 → 20 → 24 → 30
+    - Acerto: Correto! MMC(6, 9) = 18, MMC(4, 10) = 20, MMC(3, 8) = 24 e MMC(5, 6) = 30.
+    - Erro: Calcule cada MMC: A→20, B→18, C→30, D→24. Em ordem crescente: 18, 20, 24 e 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q133** (lacuna, fácil, fonte: ia) Na reta numérica, estão marcados múltiplos consecutivos de 4. O número que substitui o ponto de interrogação é ___.
+    - A) 12  **(correta)**
+    - B) 10 (por que está errada: 10 não é múltiplo de 4.)
+    - C) 14 (por que está errada: 14 não é múltiplo de 4.)
+    - D) 15 (por que está errada: 15 não é múltiplo de 4.)
+    - Acerto: Correto! Os saltos são de 4 em 4, então 8 + 4 = 12.
+    - Erro: Some 4 ao múltiplo anterior: 8 + 4 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q134** (lacuna, fácil, fonte: ia) O total de quadradinhos da malha mostrada na figura é múltiplo de ___.
+    - A) 3 (por que está errada: 20 não é divisível por 3.)
+    - B) 6 (por que está errada: 20 não é divisível por 6.)
+    - C) 8 (por que está errada: 20 não é divisível por 8.)
+    - D) 5  **(correta)**
+    - Acerto: Correto! A malha tem 4 × 5 = 20 quadradinhos, e 20 é múltiplo de 5.
+    - Erro: O total é 4 × 5 = 20. Entre as opções, apenas 5 divide 20 exatamente.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q135** (análise do erro, fácil, fonte: ia) Sofia usou a árvore de fatores da figura para escrever a fatoração prima de 24. Em qual linha ela cometeu um erro?
+    - Linha 1: 24 = 4 × 6 (por que está certa: 4 × 6 = 24 está correto.)
+    - Linha 2: 4 = 2 × 2 e 6 = 2 × 3 (por que está certa: As duas decomposições em fatores primos estão corretas.)
+    - Linha 3: Logo, 24 = 2 × 2 × 3  **(o erro está aqui)**
+    - Linha 4: Todos os fatores finais são primos
+    - Acerto: Correto! Na linha 3, Sofia esqueceu um fator 2. O produto 2 × 2 × 3 dá 12, não 24.
+    - Erro: O erro está na linha 3: faltou um fator 2, pois 24 = 2 × 2 × 2 × 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q136** (cálculo guiado, fácil, contextualizada, fonte: ia) Um professor quer repartir 20 cadernos e 30 lápis em kits iguais, com a maior quantidade possível de kits, sem sobrar nada.
+    - Passo 1: Qual é o maior divisor comum (MDC) de 20 e 30? → **10**
+    - Passo 2: Quantos lápis vão em cada kit? → **3**
+    - Acerto: Correto! O MDC(20, 30) é 10 kits, e 30 ÷ 10 = 3 lápis em cada kit.
+    - Erro: Primeiro calcule MDC(20, 30) = 10. Depois divida os lápis pelo número de kits: 30 ÷ 10 = 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q137** (lacuna, média, contextualizada, fonte: ia) As duas linhas da tabela partem juntas às 9h00. Elas voltarão a partir juntas às 9h___.
+    - A) 20 (por que está errada: 20 é múltiplo de 10, mas não de 15.)
+    - B) 25 (por que está errada: 25 é a soma 10 + 15, não o MMC.)
+    - C) 30  **(correta)**
+    - D) 45 (por que está errada: 45 é múltiplo de 15, mas não de 10.)
+    - Acerto: Correto! MMC(10, 15) = 30, então elas partem juntas novamente às 9h30.
+    - Erro: Calcule o MMC de 10 e 15: múltiplos de 10 (10, 20, 30...) e de 15 (15, 30...). O primeiro comum é 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q138** (lacuna, fácil, fonte: ia) O máximo divisor comum entre 15 e 25 é ___.
+    - A) 3 (por que está errada: 3 divide 15, mas não divide 25.)
+    - B) 5  **(correta)**
+    - C) 10 (por que está errada: 10 é a diferença 25 − 15, não o MDC.)
+    - D) 75 (por que está errada: 75 é o MMC(15, 25), não o MDC.)
+    - Acerto: Correto! Os divisores de 15 são {1, 3, 5, 15} e de 25 são {1, 5, 25}. O maior comum é 5.
+    - Erro: O maior número que divide 15 e 25 ao mesmo tempo é 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q139** (ligar pares, difícil, fonte: ia) Calcule o mínimo múltiplo comum (MMC) de cada par da tabela e ligue cada par ao resultado correto.
+    - Par: Par P (12 e 16) ↔ 48
+    - Par: Par Q (10 e 12) ↔ 60
+    - Par: Par R (9 e 15) ↔ 45
+    - Par: Par S (8 e 10) ↔ 40
+    - Acerto: Correto! MMC(12, 16) = 48, MMC(10, 12) = 60, MMC(9, 15) = 45 e MMC(8, 10) = 40.
+    - Erro: Use fatoração simultânea em cada par: P→48, Q→60, R→45 e S→40.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q140** (cálculo guiado, fácil, fonte: ia) Considere os números 6 e 8 para responder em dois passos.
+    - Passo 1: Qual é o menor múltiplo positivo comum de 6 e 8? → **24**
+    - Passo 2: Qual é o dobro desse MMC? → **48**
+    - Acerto: Correto! MMC(6, 8) = 24 e o seu dobro é 24 × 2 = 48.
+    - Erro: Primeiro ache MMC(6, 8) = 24. Depois multiplique por 2: 24 × 2 = 48.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q141** (análise do erro, média, fonte: ia) O diagrama mostra os divisores de 18 e de 24. Pedro resolveu encontrar o MDC(18, 24) com base na figura. Em qual linha ele errou?
+    - Linha 1: A interseção contém os divisores comuns: 1, 2, 3 e 6 (por que está certa: Os divisores comuns de 18 e 24 são exatamente 1, 2, 3 e 6.)
+    - Linha 2: O maior número da interseção é 6 (por que está certa: O maior valor entre 1, 2, 3 e 6 é mesmo 6.)
+    - Linha 3: Logo, MDC(18, 24) = 1 + 2 + 3 + 6  **(o erro está aqui)**
+    - Linha 4: Portanto, a resposta final é 12
+    - Acerto: Correto! Na linha 3, Pedro somou os divisores comuns em vez de escolher apenas o maior deles (6).
+    - Erro: O erro está na linha 3: o MDC é o maior divisor comum (6), não a soma deles.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q142** (ordenar, média, fonte: ia) Calcule o valor de cada cartão mostrado na figura e coloque os resultados em ordem crescente.
+    - Ordem certa: 3 → 5 → 6 → 8
+    - Acerto: Correto! MDC(9, 12) = 3, MDC(10, 15) = 5, MDC(12, 18) = 6 e MDC(16, 24) = 8.
+    - Erro: Calcule cada um: 3, 5, 6 e 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q143** (cálculo guiado, difícil, contextualizada, fonte: ia) Um mural retangular de 18 m × 12 m (como na figura) será revestido com placas quadradas inteiras, todas do maior tamanho possível, sem recortes.
+    - Passo 1: Qual é o lado (em metros) de cada placa quadrada? → **6**
+    - Passo 2: Quantas placas serão necessárias no total? → **6**
+    - Acerto: Correto! O lado é MDC(18, 12) = 6 m. Cabem 3 placas no comprimento e 2 na largura, totalizando 3 × 2 = 6 placas.
+    - Erro: Calcule MDC(18, 12) = 6 m para o lado da placa. Depois calcule (18 ÷ 6) × (12 ÷ 6) = 3 × 2 = 6 placas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q144** (ordenar, difícil, fonte: ia) A figura mostra quatro valores. Coloque os números das barras em ordem decrescente.
+    - Ordem certa: 36 → 24 → 18 → 12
+    - Acerto: Correto! Em ordem decrescente (do maior para o menor): 36, 24, 18 e 12.
+    - Erro: Comece pelo maior valor: 36 > 24 > 18 > 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q145** (ordenar, fácil, fonte: ia) Coloque todos os divisores positivos de 15 em ordem crescente.
+    - Ordem certa: 1 → 3 → 5 → 15
+    - Acerto: Correto! Os divisores positivos de 15 são 1, 3, 5 e 15.
+    - Erro: Teste quais números naturais dividem 15 sem resto: 1, 3, 5 e 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q146** (ordenar, média, fonte: ia) Calcule o valor de cada expressão nos cartões da figura e coloque os resultados em ordem crescente.
+    - Ordem certa: 3 → 4 → 10 → 12
+    - Acerto: Correto! MDC(6, 9) = 3, MDC(8, 12) = 4, MMC(2, 5) = 10 e MMC(3, 4) = 12.
+    - Erro: Resolva cada cartão antes de ordenar: 3, 4, 10 e 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q147** (análise do erro, média, fonte: ia) Com base na fatoração de 16 e 24 mostrada na figura, Lucas tentou calcular o MMC(16, 24). Em qual linha ele errou?
+    - Linha 1: Os fatores à direita são quatro 2 e um 3 (por que está certa: A figura realmente apresenta quatro fatores 2 e um fator 3.)
+    - Linha 2: Na forma de potência, isso é 2⁴ × 3 (por que está certa: Escrever 2 × 2 × 2 × 2 × 3 como 2⁴ × 3 está correto.)
+    - Linha 3: Calculando: 2⁴ = 8  **(o erro está aqui)**
+    - Linha 4: Então MMC(16, 24) = 8 × 3 = 24
+    - Acerto: Correto! 2⁴ = 2 × 2 × 2 × 2 = 16, não 8. Por isso o MMC é 16 × 3 = 48.
+    - Erro: O erro está na linha 3: 2⁴ = 16, e não 8. Assim, o MMC correto é 48.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q148** (predição, média, contextualizada, fonte: ia) Os dois sinais da tabela piscam juntos a cada MMC(4, 6) = 12 s. Se o período do sinal A dobrar para 8 s (e B continuar em 6 s), o que acontece com o tempo até piscarem juntos novamente?
+    - A) Dobra, passando para 24 s  **(correta)**
+    - B) Aumenta apenas 4 s, passando para 16 s (por que está errada: 16 não é múltiplo de 6.)
+    - C) Continua sendo 12 s (por que está errada: 12 não é múltiplo de 8.)
+    - D) Triplica, passando para 36 s (por que está errada: O menor múltiplo comum de 8 e 6 é 24, não 36.)
+    - Acerto: Correto! O novo MMC(8, 6) é 24 s, ou seja, exatamente o dobro de 12 s.
+    - Erro: Calcule o novo MMC(8, 6): múltiplos de 8 (8, 16, 24) e de 6 (6, 12, 18, 24). O tempo dobra para 24 s.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q149** (lacuna, fácil, fonte: ia) Entre 1 e 20, o maior múltiplo de 6 é ___.
+    - A) 12 (por que está errada: 12 é múltiplo de 6, mas há outro maior antes de 20.)
+    - B) 24 (por que está errada: 24 é maior que 20.)
+    - C) 18  **(correta)**
+    - D) 16 (por que está errada: 16 não é múltiplo de 6.)
+    - Acerto: Correto! Os múltiplos de 6 entre 1 e 20 são 6, 12 e 18. O maior é 18.
+    - Erro: Liste os múltiplos de 6: 6, 12, 18, 24... O maior deles até 20 é 18.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q150** (ligar pares, fácil, fonte: ia) Ligue cada número a um de seus múltiplos.
+    - Par: 7 ↔ 21
+    - Par: 9 ↔ 27
+    - Par: 11 ↔ 33
+    - Par: 13 ↔ 26
+    - Acerto: Correto! 21 = 7 × 3, 27 = 9 × 3, 33 = 11 × 3 e 26 = 13 × 2.
+    - Erro: Confira as multiplicações: 7→21, 9→27, 11→33 e 13→26.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q151** (ligar pares, média, fonte: ia) Usando os valores das barras na figura, ligue cada par ao seu máximo divisor comum (MDC).
+    - Par: A e B (12 e 18) ↔ 6
+    - Par: A e C (12 e 20) ↔ 4
+    - Par: C e D (20 e 25) ↔ 5
+    - Par: B e D (18 e 25) ↔ 1
+    - Acerto: Correto! MDC(12, 18) = 6, MDC(12, 20) = 4, MDC(20, 25) = 5 e MDC(18, 25) = 1.
+    - Erro: Compare os divisores comuns de cada par: (12, 18)→6, (12, 20)→4, (20, 25)→5 e (18, 25)→1.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q152** (lacuna, difícil, fonte: ia) Observando as fatorações da tabela, o MDC(A, B) é igual a ___.
+    - A) 12 (por que está errada: 12 é 2² × 3, faltando um fator 3.)
+    - B) 18 (por que está errada: 18 é 2 × 3², faltando um fator 2.)
+    - C) 36  **(correta)**
+    - D) 108 (por que está errada: 108 é 2² × 3³, mas B não compartilha três fatores 3 com A.)
+    - Acerto: Correto! Pegando os fatores comuns com os menores expoentes: 2² × 3² = 4 × 9 = 36.
+    - Erro: O MDC usa apenas fatores comuns com os menores expoentes: 2² × 3² = 36.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q153** (cálculo guiado, fácil, contextualizada, fonte: ia) Em uma biblioteca, uma revista chega a cada 5 dias e um jornal a cada 8 dias. Hoje chegaram os dois juntos.
+    - Passo 1: Daqui a quantos dias eles chegarão juntos novamente (MMC de 5 e 8)? → **40**
+    - Passo 2: E na segunda vez em que coincidirem novamente (depois de hoje), quantos dias terão passado? → **80**
+    - Acerto: Correto! Como 5 e 8 são primos entre si, MMC(5, 8) = 40 dias. A segunda vez será em 40 × 2 = 80 dias.
+    - Erro: Calcule MMC(5, 8) = 40. Depois multiplique por 2 para achar a segunda coincidência: 80 dias.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q154** (análise do erro, fácil, fonte: ia) Tiago calculou o MMC(4, 8) em quatro passos. Em qual linha ele errou?
+    - Linha 1: Múltiplos positivos de 4: 4, 8, 12, 16... (por que está certa: A lista de múltiplos de 4 está correta.)
+    - Linha 2: Múltiplos positivos de 8: 8, 16, 24... (por que está certa: A lista de múltiplos de 8 está correta.)
+    - Linha 3: Então MMC(4, 8) = 4 × 8  **(o erro está aqui)**
+    - Linha 4: Portanto, MMC(4, 8) = 32
+    - Acerto: Correto! Na linha 3, Tiago multiplicou 4 × 8 em vez de escolher o menor múltiplo comum, que já é 8.
+    - Erro: O erro está na linha 3: como 8 já é múltiplo de 4, o MMC(4, 8) é 8, e não 32.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q155** (cálculo guiado, fácil, contextualizada, fonte: ia) Foram arrecadadas 18 balas de menta e 24 de morango para montar o maior número possível de saquinhos iguais, sem sobras.
+    - Passo 1: Quantos saquinhos iguais podem ser feitos (MDC de 18 e 24)? → **6**
+    - Passo 2: Quantas balas (juntando menta e morango) haverá em cada saquinho? → **7**
+    - Acerto: Correto! MDC(18, 24) = 6 saquinhos. Cada um recebe 18 ÷ 6 = 3 de menta e 24 ÷ 6 = 4 de morango, totalizando 7 balas.
+    - Erro: Calcule MDC(18, 24) = 6. Em cada saquinho vão 3 + 4 = 7 balas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q156** (predição, fácil, fonte: ia) Se dobrarmos dois números naturais (por exemplo, trocar 3 e 4 por 6 e 8), o que acontece com o MMC deles?
+    - A) Também dobra  **(correta)**
+    - B) Continua o mesmo (por que está errada: Um novo fator 2 entra nos dois números, alterando o MMC.)
+    - C) Cai pela metade (por que está errada: Multiplicar por 2 aumenta o MMC, não reduz.)
+    - D) Aumenta apenas 2 unidades (por que está errada: O MMC multiplica por 2, não soma 2.)
+    - Acerto: Correto! Multiplicar ambos os números por 2 também multiplica o MMC por 2 (de 12 para 24).
+    - Erro: Teste com um exemplo: MMC(3, 4) = 12 e MMC(6, 8) = 24. O MMC também dobra.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q157** (predição, fácil, fonte: ia) Se um número natural é múltiplo de 6, então podemos afirmar com certeza que ele sempre é divisível por:
+    - A) 4 e 6 (por que está errada: 6 é múltiplo de 6, mas não é divisível por 4.)
+    - B) 2 e 3  **(correta)**
+    - C) 3 e 4 (por que está errada: 18 é múltiplo de 6, mas não é divisível por 4.)
+    - D) 2 e 9 (por que está errada: 12 é múltiplo de 6, mas não é divisível por 9.)
+    - Acerto: Correto! Como 6 = 2 × 3, todo múltiplo de 6 é divisível por 2 e por 3.
+    - Erro: Os divisores primos de 6 são 2 e 3; portanto, todo múltiplo de 6 é divisível por 2 e por 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q158** (análise do erro, fácil, fonte: ia) Beatriz listou os divisores positivos de 14. Em qual linha ela cometeu um erro?
+    - Linha 1: 14 ÷ 1 = 14 (1 e 14 são divisores) (por que está certa: 1 e 14 dividem 14 exatamente.)
+    - Linha 2: 14 ÷ 2 = 7 (2 e 7 são divisores) (por que está certa: 2 e 7 dividem 14 exatamente.)
+    - Linha 3: 14 ÷ 4 = 3 com resto 2 (4 é divisor)  **(o erro está aqui)**
+    - Linha 4: Não há outros divisores maiores que 7 e menores que 14
+    - Acerto: Correto! Como a divisão de 14 por 4 deixou resto 2, 4 não é divisor de 14.
+    - Erro: O erro está na linha 3: um número só é divisor quando o resto da divisão é zero.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q159** (lacuna, difícil, fonte: ia) Pela fatoração simultânea da figura, o MMC(10, 15, 25) é ___.
+    - A) 30 (por que está errada: 30 não é múltiplo de 25.)
+    - B) 50 (por que está errada: 50 não é múltiplo de 15.)
+    - C) 75 (por que está errada: 75 não é múltiplo de 10.)
+    - D) 150  **(correta)**
+    - Acerto: Correto! Multiplicando todos os fatores primos: 2 × 3 × 5 × 5 = 150.
+    - Erro: Multiplique todos os fatores à direita: 2 × 3 × 5 × 5 = 150.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q160** (ligar pares, fácil, fonte: ia) Ligue cada par de números ao seu mínimo múltiplo comum (MMC).
+    - Par: 2 e 3 ↔ 6
+    - Par: 2 e 5 ↔ 10
+    - Par: 3 e 4 ↔ 12
+    - Par: 3 e 5 ↔ 15
+    - Acerto: Correto! Em cada par os números são primos entre si, então o MMC é o produto: 6, 10, 12 e 15.
+    - Erro: Como cada par não tem fatores comuns além do 1, multiplique os dois números: 2×3 = 6, 2×5 = 10, 3×4 = 12 e 3×5 = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q161** (predição, fácil, fonte: ia) Se p e q são dois números primos diferentes, qual será sempre o MMC(p, q)?
+    - A) O produto p × q  **(correta)**
+    - B) A soma p + q (por que está errada: A soma não é necessariamente múltipla de p e q.)
+    - C) O maior entre p e q (por que está errada: O maior primo não é múltiplo do menor.)
+    - D) Sempre igual a 1 (por que está errada: 1 é o MDC de primos diferentes, não o MMC.)
+    - Acerto: Correto! Como primos diferentes não têm fatores comuns, o MMC é sempre p × q.
+    - Erro: Números primos distintos são primos entre si; logo, MMC(p, q) = p × q.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q162** (cálculo guiado, fácil, contextualizada, fonte: ia) Uma turma tem 12 meninas e 18 meninos. Queremos formar o maior número possível de grupos com a mesma quantidade de meninas em cada um e a mesma quantidade de meninos em cada um.
+    - Passo 1: Quantos grupos serão formados (MDC de 12 e 18)? → **6**
+    - Passo 2: Quantas meninas ficarão em cada grupo? → **2**
+    - Acerto: Correto! MDC(12, 18) = 6 grupos, com 12 ÷ 6 = 2 meninas em cada grupo.
+    - Erro: Primeiro calcule MDC(12, 18) = 6. Depois divida 12 por 6 para achar 2 meninas por grupo.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q163** (predição, fácil, fonte: ia) Se um número natural é divisível por 2 e por 5 ao mesmo tempo, ele sempre será divisível por:
+    - A) 7 (por que está errada: 7 é a soma 2 + 5, mas 10 não é divisível por 7.)
+    - B) 8 (por que está errada: 10 é divisível por 2 e por 5, mas não por 8.)
+    - C) 12 (por que está errada: 20 é divisível por 2 e por 5, mas não por 12.)
+    - D) 10  **(correta)**
+    - Acerto: Correto! Como MMC(2, 5) = 10, todo número divisível por 2 e por 5 também é divisível por 10.
+    - Erro: O número deve ser múltiplo do MMC(2, 5), que é 10.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q164** (predição, fácil, fonte: ia) Se multiplicarmos dois números naturais a e b por 3, o que acontece com o MDC deles?
+    - A) Fica multiplicado por 3  **(correta)**
+    - B) Continua igual (por que está errada: O novo fator comum 3 entra no MDC.)
+    - C) Fica dividido por 3 (por que está errada: Multiplicar por 3 não diminui o MDC.)
+    - D) Aumenta em 3 unidades (por que está errada: O MDC é multiplicado por 3, não somado com 3.)
+    - Acerto: Correto! Como o fator 3 passa a ser comum aos dois números, MDC(3a, 3b) = 3 × MDC(a, b).
+    - Erro: Teste com 2 e 4: MDC(2, 4) = 2 e MDC(6, 12) = 6. O MDC multiplica por 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q165** (predição, média, fonte: ia) Na tabela, os dois números foram multiplicados por 2 (de 6 e 9 para 12 e 18). O que acontece com o produto MDC × MMC?
+    - A) Dobra, vai para 108 (por que está errada: Dobra apenas o MDC e o MMC separadamente; o produto multiplica por 2 × 2 = 4.)
+    - B) Quadruplica, vai para 216  **(correta)**
+    - C) Continua igual, em 54 (por que está errada: Tanto o MDC quanto o MMC aumentaram.)
+    - D) Triplica, vai para 162 (por que está errada: Não há multiplicação por 3 na tabela.)
+    - Acerto: Correto! Como o MDC dobra e o MMC também dobra, o produto quadruplica: 6 × 36 = 216 (4 × 54).
+    - Erro: Calcule 6 × 36 = 216. Como 216 = 4 × 54, o produto quadruplica.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q166** (ligar pares, média, contextualizada, fonte: ia) A tabela mostra os intervalos de funcionamento de quatro pares de bombas d'água. Ligue cada situação ao tempo até ligarem juntas novamente.
+    - Par: Situação A ↔ 10 h
+    - Par: Situação B ↔ 12 h
+    - Par: Situação C ↔ 30 h
+    - Par: Situação D ↔ 18 h
+    - Acerto: Correto! MMC(2, 5) = 10 h, MMC(3, 4) = 12 h, MMC(5, 6) = 30 h e MMC(6, 9) = 18 h.
+    - Erro: Calcule o MMC de cada par: A→10 h, B→12 h, C→30 h e D→18 h.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q167** (análise do erro, média, fonte: ia) Sabendo que para dois números naturais vale MDC(a, b) × MMC(a, b) = a × b, Diego usou MDC(8, 12) = 4 para achar o MMC(8, 12). Em qual linha ele errou?
+    - Linha 1: MDC(8, 12) × MMC(8, 12) = 8 × 12 (por que está certa: A propriedade MDC(a, b) × MMC(a, b) = a × b está correta.)
+    - Linha 2: 4 × MMC(8, 12) = 96 (por que está certa: Substituir MDC(8, 12) = 4 e 8 × 12 = 96 está correto.)
+    - Linha 3: MMC(8, 12) = 96 × 4  **(o erro está aqui)**
+    - Linha 4: MMC(8, 12) = 384
+    - Acerto: Correto! Na linha 3, Diego multiplicou por 4 em vez de dividir por 4. O correto é 96 ÷ 4 = 24.
+    - Erro: O erro está na linha 3: para isolar o MMC, dividimos 96 por 4, obtendo 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q168** (cálculo guiado, difícil, contextualizada, fonte: ia) O terreno retangular da figura (30 m × 18 m) será cercado com estacas igualmente espaçadas em todo o perímetro, com a maior distância inteira possível entre elas.
+    - Passo 1: Qual é a maior distância inteira (em metros) entre duas estacas consecutivas? → **6**
+    - Passo 2: Quantas estacas serão usadas em todo o perímetro? → **16**
+    - Acerto: Correto! A distância é MDC(30, 18) = 6 m. O perímetro é 96 m, então 96 ÷ 6 = 16 estacas.
+    - Erro: Primeiro calcule MDC(30, 18) = 6 m. Depois divida o perímetro (96 m) por 6 para obter 16 estacas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q169** (ligar pares, média, fonte: ia) Ligue cada descrição ao número correspondente.
+    - Par: Maior divisor de 18 menor que 18 ↔ 9
+    - Par: Menor múltiplo positivo de 7 maior que 10 ↔ 14
+    - Par: MDC(12, 20) ↔ 4
+    - Par: MMC(4, 6) ↔ 12
+    - Acerto: Correto! 9, 14, 4 e 12 correspondem exatamente às quatro descrições.
+    - Erro: Confira cada item: maior divisor próprio de 18 é 9; menor múltiplo de 7 acima de 10 é 14; MDC(12, 20) = 4; MMC(4, 6) = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q170** (cálculo guiado, fácil, fonte: ia) Observe os números 3 e 5 e responda em dois passos.
+    - Passo 1: Qual é o MMC(3, 5)? → **15**
+    - Passo 2: Qual é o segundo múltiplo positivo comum de 3 e 5? → **30**
+    - Acerto: Correto! MMC(3, 5) = 15 e o segundo múltiplo positivo comum é 15 × 2 = 30.
+    - Erro: O primeiro múltiplo comum positivo é 15. O próximo é 15 × 2 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q171** (ordenar, fácil, fonte: ia) Coloque em ordem decrescente todos os múltiplos positivos de 8 menores que 35.
+    - Ordem certa: 32 → 24 → 16 → 8
+    - Acerto: Correto! Do maior para o menor, os múltiplos de 8 menores que 35 são 32, 24, 16 e 8.
+    - Erro: Os múltiplos de 8 abaixo de 35 são 8, 16, 24 e 32. Em ordem decrescente: 32, 24, 16, 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q172** (predição, média, fonte: ia) Um número natural n é múltiplo de 4. Se multiplicarmos n por 2, o novo número 2n sempre será múltiplo de:
+    - A) 6 (por que está errada: Se n = 4, 2n = 8, que não é múltiplo de 6.)
+    - B) 12 (por que está errada: Se n = 4, 2n = 8, que não é múltiplo de 12.)
+    - C) 8  **(correta)**
+    - D) 16 (por que está errada: Se n = 4, 2n = 8, que não é múltiplo de 16.)
+    - Acerto: Correto! Como n = 4k, então 2n = 8k, que é sempre múltiplo de 8.
+    - Erro: Teste com o menor múltiplo positivo de 4: n = 4 → 2n = 8. Portanto, sempre será múltiplo de 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q173** (ordenar, fácil, fonte: ia) Coloque os valores de MDC e MMC abaixo em ordem crescente.
+    - Ordem certa: MDC(6, 9) → MDC(8, 12) → MMC(2, 3) → MMC(3, 4)
+    - Acerto: Correto! Os valores são MDC(6, 9) = 3, MDC(8, 12) = 4, MMC(2, 3) = 6 e MMC(3, 4) = 12.
+    - Erro: Calcule cada um: 3, 4, 6 e 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q174** (lacuna, média, fonte: ia) O menor múltiplo positivo comum entre 8 e 10 é ___.
+    - A) 20 (por que está errada: 20 é múltiplo de 10, mas não de 8.)
+    - B) 16 (por que está errada: 16 é múltiplo de 8, mas não de 10.)
+    - C) 80 (por que está errada: 80 é múltiplo comum, mas não é o menor.)
+    - D) 40  **(correta)**
+    - Acerto: Correto! Os múltiplos de 8 e 10 se encontram pela primeira vez em 40.
+    - Erro: Fatorando 8 = 2³ e 10 = 2 × 5, temos MMC(8, 10) = 2³ × 5 = 40.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q175** (predição, difícil, fonte: ia) Para dois números naturais a e b, sabemos que MDC(a, b) = 6 e MMC(a, b) = 72. Se a = 18, qual é o valor de b?
+    - A) 12 (por que está errada: 18 × 12 = 216, mas 6 × 72 = 432.)
+    - B) 24  **(correta)**
+    - C) 36 (por que está errada: 18 × 36 = 648, que é maior que 432.)
+    - D) 48 (por que está errada: 18 × 48 = 864, o dobro do esperado.)
+    - Acerto: Correto! Pela relação a × b = MDC × MMC, temos 18 × b = 432, logo b = 432 ÷ 18 = 24.
+    - Erro: Use a relação a × b = MDC(a, b) × MMC(a, b): 18 × b = 6 × 72 = 432, portanto b = 24.
     - Obs.: ____________________
 
 ## 2º bimestre
@@ -16273,7 +20708,7 @@ Obs.: ____________________
 
 ### 9G1.9: Retas paralelas, concorrentes e perpendiculares
 
-56 questões (30 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+66 questões (36 fáceis, 17 médias, 13 difíceis), 1 lição(ões).
 
 ### Lição 9G1.9_l01: Retas paralelas, concorrentes e perpendiculares
 
@@ -16778,9 +21213,93 @@ Obs.: ____________________
     - Erro: A resposta certa é Perpendiculares.
     - Obs.: ____________________
 
+- [ ] **9G1.9_q092** (múltipla escolha, fácil, fonte: ia) As retas r e s mostradas na figura formam um ângulo reto (90°) ao se cruzar. Como elas são classificadas?
+    - A) Paralelas (por que está errada: Retas paralelas não se cruzam em um ponto.)
+    - B) Coincidentes (por que está errada: Retas coincidentes ocupam exatamente a mesma posição.)
+    - C) Perpendiculares  **(correta)**
+    - D) Reversas (por que está errada: Retas reversas não estão no mesmo plano.)
+    - Acerto: Correto! Duas retas que se interceptam formando 90° são perpendiculares.
+    - Erro: Quando o cruzamento forma ângulo de 90°, as retas são perpendiculares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q093** (numérica, média, fonte: ia) Duas retas concorrentes formam dois ângulos adjacentes suplementares medindo 62° e x, como na figura. Qual é o valor de x (em graus)? Escreva apenas o número.
+    - Resposta: **118** (forma pedida: decimal)
+    - Erro previsto 62: Tratou ângulos adjacentes como se fossem opostos pelo vértice.
+    - Erro previsto 28: Subtraiu 62° de 90° em vez de 180°.
+    - Acerto: Correto! Como formam meia volta juntos: x = 180° − 62° = 118°.
+    - Erro: Ângulos adjacentes sobre uma reta somam 180°: 180° − 62° = 118°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q094** (verdadeiro ou falso, fácil, fonte: ia) No retângulo ABCD da figura, o segmento AB é paralelo ao segmento DC e perpendicular ao segmento AD.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Lados opostos de um retângulo são paralelos e lados vizinhos são perpendiculares.
+    - Erro: É verdadeiro: AB // DC e AB ⊥ AD.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q095** (múltipla escolha, média, contextualizada, fonte: ia) No mapa da figura, a Rua A e a Rua B são paralelas entre si, e a Rua C cruza ambas formando 90°. Qual afirmação está correta?
+    - A) Rua C é perpendicular tanto à Rua A quanto à Rua B  **(correta)**
+    - B) Rua A é perpendicular à Rua B (por que está errada: As ruas A e B são paralelas, não se cruzam.)
+    - C) Rua C é paralela à Rua B (por que está errada: A Rua C cruza a Rua B formando 90°.)
+    - D) As três ruas são paralelas entre si (por que está errada: A Rua C corta as outras duas.)
+    - Acerto: Correto! Uma reta perpendicular a uma de duas paralelas também é perpendicular à outra.
+    - Erro: Como Rua A // Rua B e Rua C ⊥ Rua A, então Rua C também é perpendicular à Rua B.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q096** (numérica, fácil, fonte: ia) Em quantos pontos distintos se cruzam duas retas paralelas distintas no mesmo plano? Escreva apenas o número.
+    - Resposta: **0** (forma pedida: decimal)
+    - Erro previsto 1: Confundiu retas paralelas com retas concorrentes.
+    - Erro previsto 2: Duas retas distintas nunca se cruzam em 2 pontos.
+    - Acerto: Correto! Retas paralelas distintas mantêm distância constante e têm 0 pontos em comum.
+    - Erro: Retas paralelas distintas nunca se encontram, logo têm 0 pontos de interseção.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q097** (múltipla escolha, fácil, contextualizada, fonte: ia) Os trilhos de uma linha de trem reta e nivelada representam um exemplo de segmentos de reta:
+    - A) Perpendiculares (por que está errada: Trilhos não se cruzam formando 90°.)
+    - B) Concorrentes (por que está errada: Se fossem concorrentes, o trem descarrilaria.)
+    - C) Coincidentes (por que está errada: São dois trilhos separados lado a lado.)
+    - D) Paralelos  **(correta)**
+    - Acerto: Correto! Os trilhos mantêm sempre a mesma distância entre si, sendo paralelos.
+    - Erro: Trilhos de trem lado a lado não se cruzam e são paralelos.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q098** (múltipla escolha, difícil, fonte: ia) Na figura, as retas t e u são ambas perpendiculares à reta r, e a reta s é paralela à reta r. Podemos afirmar que:
+    - A) t e u são perpendiculares entre si (por que está errada: Ambas são verticais em relação a r, logo são paralelas entre si.)
+    - B) t e u são paralelas entre si, e ambas são perpendiculares a s  **(correta)**
+    - C) t é paralela a s (por que está errada: t cruza s formando 90°.)
+    - D) u é paralela a r (por que está errada: u cruza r formando 90°.)
+    - Acerto: Correto! Duas retas perpendiculares a uma mesma reta são paralelas entre si e perpendiculares a qualquer paralela a r.
+    - Erro: Como t ⊥ r e u ⊥ r, então t // u. E como s // r, tanto t quanto u são perpendiculares a s.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q099** (múltipla escolha, fácil, contextualizada, fonte: ia) Os ponteiros de um relógio marcando exatamente 3h00min formam um ângulo reto. Eles lembram retas:
+    - A) Paralelas (por que está errada: Os ponteiros partem do mesmo centro e formam 90°.)
+    - B) Coincidentes (por que está errada: Só coincidem quando estão exatamente sobrepostos.)
+    - C) Perpendiculares  **(correta)**
+    - D) Oblíquas sem encontro (por que está errada: Eles se encontram no centro do mostrador.)
+    - Acerto: Correto! Às 3h00, o ponteiro das horas e o dos minutos formam 90°, sendo perpendiculares.
+    - Erro: Dois segmentos que se encontram formando 90° são perpendiculares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q100** (numérica, fácil, fonte: ia) Um ângulo reto mede exatamente quantos graus? Escreva apenas o número.
+    - Resposta: **90** (forma pedida: decimal)
+    - Erro previsto 180: 180° é um ângulo raso (meia volta).
+    - Erro previsto 45: 45° é metade de um ângulo reto.
+    - Acerto: Correto! Um ângulo reto corresponde a um quarto de volta: 360° ÷ 4 = 90°.
+    - Erro: O ângulo reto formado por retas perpendiculares mede 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q101** (múltipla escolha, difícil, fonte: ia) No hexágono regular ABCDEF mostrado na figura, qual segmento é paralelo ao lado AB?
+    - A) DE  **(correta)**
+    - B) BC (por que está errada: BC é consecutivo a AB e forma 120° com ele.)
+    - C) CD (por que está errada: CD está inclinado em relação a AB.)
+    - D) AF (por que está errada: AF é consecutivo a AB e forma 120° com ele.)
+    - Acerto: Correto! Em um hexágono regular, os lados opostos são paralelos: AB é paralelo a DE.
+    - Erro: O lado exatamente oposto a AB na figura é DE.
+    - Obs.: ____________________
+
 ### 9G1.10: Ângulos entre paralelas e transversal
 
-53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+59 questões (31 fáceis, 16 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.10_l01: Ângulos entre retas paralelas e transversal
 
@@ -17259,9 +21778,60 @@ Obs.: ____________________
     - Erro: A resposta certa é congruentes (têm a mesma medida). Só os colaterais somam 180°.
     - Obs.: ____________________
 
+- [ ] **9G1.10_q089** (múltipla escolha, fácil, fonte: ia) Na figura, as retas r e s são paralelas e cortadas pela transversal t. Os ângulos de 125° e x são correspondentes. Qual é a medida de x?
+    - A) 55° (por que está errada: 55° é o suplemento de 125°.)
+    - B) 65° (por que está errada: 65° não corresponde à relação de congruência.)
+    - C) 115° (por que está errada: Errou o valor da igualdade entre ângulos correspondentes.)
+    - D) 125°  **(correta)**
+    - Acerto: Correto! Ângulos correspondentes em retas paralelas têm a mesma medida: x = 125°.
+    - Erro: Ângulos correspondentes são congruentes (iguais): x = 125°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q090** (numérica, fácil, fonte: ia) Duas retas paralelas são cortadas por uma transversal. Um par de ângulos colaterais internos tem um ângulo medindo 68°. Qual é a medida do outro (em graus)? Escreva apenas o número.
+    - Resposta: **112** (forma pedida: decimal)
+    - Erro previsto 68: Achou que colaterais internos fossem iguais (são suplementares).
+    - Erro previsto 22: Subtraiu 68° de 90° em vez de 180°.
+    - Acerto: Correto! Ângulos colaterais internos são suplementares: 180° − 68° = 112°.
+    - Erro: Colaterais internos somam 180°: 180° − 68° = 112°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q091** (múltipla escolha, média, fonte: ia) Na figura, r // s e os ângulos marcados (72° e y) são alternos internos. Qual é a medida do ângulo y?
+    - A) 72°  **(correta)**
+    - B) 108° (por que está errada: 108° é o suplemento de 72° (colateral).)
+    - C) 18° (por que está errada: 18° é o complemento de 72°.)
+    - D) 144° (por que está errada: 144° é o dobro de 72°.)
+    - Acerto: Correto! Ângulos alternos internos formados por paralelas são congruentes: y = 72°.
+    - Erro: Ângulos alternos internos têm a mesma medida: y = 72°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q092** (numérica, fácil, fonte: ia) Dois ângulos alternos externos formados por retas paralelas cortadas por uma transversal medem 135° e x. Qual é o valor de x (em graus)? Escreva apenas o número.
+    - Resposta: **135** (forma pedida: decimal)
+    - Erro previsto 45: Calculou o suplemento 180° − 135° em vez de igualar.
+    - Acerto: Correto! Ângulos alternos externos são congruentes: x = 135°.
+    - Erro: Ângulos alternos externos têm a mesma medida: x = 135°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q093** (múltipla escolha, difícil, fonte: ia) Na figura, r // s e os ângulos colaterais internos medem 2x e (x + 30°). Qual é o valor de x?
+    - A) 30° (por que está errada: 30° resultaria de igualar 2x = x + 30° (isso vale para alternos, não colaterais).)
+    - B) 50°  **(correta)**
+    - C) 70° (por que está errada: 70° daria soma maior que 180°.)
+    - D) 60° (por que está errada: Dividiu 180° por 3 sem descontar 30°.)
+    - Acerto: Correto! Colaterais internos somam 180°: 2x + x + 30° = 180° → 3x = 150° → x = 50°.
+    - Erro: Some os dois ângulos e iguale a 180°: 3x + 30° = 180° → 3x = 150° → x = 50°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q094** (múltipla escolha, fácil, fonte: ia) Quando duas retas paralelas são cortadas por uma transversal, os ângulos colaterais externos são sempre:
+    - A) Iguais (por que está errada: Apenas quando a transversal é perpendicular (90°).)
+    - B) Complementares (somam 90°) (por que está errada: A soma não é 90°, e sim 180°.)
+    - C) Suplementares (somam 180°)  **(correta)**
+    - D) Opostos pelo vértice (por que está errada: Eles ficam em vértices diferentes.)
+    - Acerto: Correto! Ângulos colaterais externos somam sempre 180° (são suplementares).
+    - Erro: Colaterais (internos ou externos) em retas paralelas somam 180°.
+    - Obs.: ____________________
+
 ### 9G1.5: Propriedades do triângulo (soma dos ângulos, existência)
 
-54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+60 questões (33 fáceis, 15 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.5_l01: Propriedades do triângulo
 
@@ -17746,9 +22316,61 @@ Obs.: ____________________
     - Erro: A resposta certa é 60°. Subtraia 120° de 180°.
     - Obs.: ____________________
 
+- [ ] **9G1.5_q090** (múltipla escolha, difícil, fonte: ia) Na figura, o ângulo externo do triângulo mede 125° e um dos ângulos internos não adjacentes mede 50°. Qual é a medida do ângulo x?
+    - A) 55° (por que está errada: 55° é o ângulo suplementar de 125° (180° − 125°), não o ângulo x.)
+    - B) 75°  **(correta)**
+    - C) 175° (por que está errada: Somou 125° + 50° em vez de subtrair.)
+    - D) 65° (por que está errada: Errou a subtração 125° − 50°.)
+    - Acerto: Correto! O ângulo externo é igual à soma dos dois internos não adjacentes: 50° + x = 125° → x = 75°.
+    - Erro: Use o teorema do ângulo externo: x = 125° − 50° = 75°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q091** (múltipla escolha, fácil, fonte: ia) No triângulo da figura, dois ângulos internos medem 60° e 70°. Qual é a medida do ângulo y?
+    - A) 60° (por que está errada: 60° daria soma total de 190°.)
+    - B) 130° (por que está errada: 130° é a soma dos dois ângulos dados (60° + 70°).)
+    - C) 40° (por que está errada: 40° daria soma total de 170°.)
+    - D) 50°  **(correta)**
+    - Acerto: Correto! A soma dos ângulos internos é 180°: y = 180° − (60° + 70°) = 50°.
+    - Erro: Subtraia a soma de 60° + 70° de 180°: 180° − 130° = 50°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q092** (numérica, média, fonte: ia) No triângulo isósceles da figura, o ângulo do vértice mede 40° e os dois ângulos da base medem x cada um. Qual é o valor de x (em graus)? Escreva apenas o número.
+    - Resposta: **70** (forma pedida: decimal)
+    - Erro previsto 140: Calculou 180° − 40° sem dividir por 2.
+    - Erro previsto 50: Considerou soma total diferente de 180°.
+    - Acerto: Correto! Temos 2x + 40° = 180° → 2x = 140° → x = 70°.
+    - Erro: Subtraia 40° de 180° e divida igualmente entre os dois ângulos x: 140° ÷ 2 = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q093** (numérica, fácil, fonte: ia) Um triângulo tem dois ângulos internos medindo 45° e 90°. Qual é a medida do terceiro ângulo interno (em graus)? Escreva apenas o número.
+    - Resposta: **45** (forma pedida: decimal)
+    - Erro previsto 135: Somou 45° + 90° sem subtrair de 180°.
+    - Erro previsto 55: Errou a subtração 90° − 45°.
+    - Acerto: Correto! 180° − (45° + 90°) = 180° − 135° = 45°.
+    - Erro: A soma dos três ângulos é 180°: 180° − 135° = 45°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q094** (múltipla escolha, fácil, fonte: ia) Com quais das medidas abaixo NÃO é possível construir um triângulo?
+    - A) 2 cm, 3 cm e 6 cm  **(correta)**
+    - B) 3 cm, 4 cm e 5 cm (por que está errada: 3 + 4 = 7 > 5, forma triângulo.)
+    - C) 5 cm, 5 cm e 8 cm (por que está errada: 5 + 5 = 10 > 8, forma triângulo.)
+    - D) 4 cm, 6 cm e 7 cm (por que está errada: 4 + 6 = 10 > 7, forma triângulo.)
+    - Acerto: Correto! Pela condição de existência, 2 + 3 = 5, que é menor que 6, logo não fecha um triângulo.
+    - Erro: A soma dos dois menores lados deve ser maior que o maior lado. Em 2, 3 e 6: 2 + 3 < 6.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q095** (múltipla escolha, fácil, fonte: ia) Em todo triângulo, ao maior ângulo interno sempre se opõe:
+    - A) O menor lado (por que está errada: Ao menor lado opõe-se o menor ângulo.)
+    - B) O lado intermediário (por que está errada: Ao lado intermediário opõe-se o ângulo intermediário.)
+    - C) O maior lado  **(correta)**
+    - D) Um lado igual à soma dos outros dois (por que está errada: Nenhum lado pode ser igual à soma dos outros dois.)
+    - Acerto: Correto! Em qualquer triângulo, o maior ângulo está sempre oposto ao maior lado.
+    - Erro: Quanto maior a abertura do ângulo, maior é o lado oposto a ele.
+    - Obs.: ____________________
+
 ### 9G1.6: Classificar triângulos e quadriláteros
 
-54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+62 questões (34 fáceis, 16 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.6_l01: Classificar triângulos e quadriláteros
 
@@ -18237,6 +22859,73 @@ Obs.: ____________________
     - Erro: A resposta certa é Retângulo e isósceles.
     - Obs.: ____________________
 
+- [ ] **9G1.6_q090** (múltipla escolha, fácil, fonte: ia) Quanto aos lados, como se classifica o triângulo mostrado na figura?
+    - A) Escaleno (por que está errada: O escaleno tem os três lados com medidas diferentes.)
+    - B) Retângulo (por que está errada: Retângulo é uma classificação quanto aos ângulos, não aos lados.)
+    - C) Isósceles com apenas dois lados iguais (por que está errada: Todos os três lados medem 5 cm, não apenas dois.)
+    - D) Equilátero  **(correta)**
+    - Acerto: Correto! Como os três lados têm a mesma medida (5 cm), ele é um triângulo equilátero.
+    - Erro: Um triângulo com os três lados iguais é classificado como equilátero.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q091** (múltipla escolha, fácil, fonte: ia) O quadrilátero da figura possui apenas um par de lados paralelos (indicados pelas setas). Como ele é chamado?
+    - A) Retângulo (por que está errada: O retângulo tem dois pares de lados paralelos.)
+    - B) Losango (por que está errada: O losango tem dois pares de lados paralelos.)
+    - C) Trapézio  **(correta)**
+    - D) Quadrado (por que está errada: O quadrado tem dois pares de lados paralelos.)
+    - Acerto: Correto! Um quadrilátero com apenas um par de lados paralelos é um trapézio.
+    - Erro: Quadriláteros com apenas um par de lados paralelos são trapézios.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q092** (múltipla escolha, difícil, fonte: ia) Analisando os lados e o ângulo destacado na figura, como se classifica esse triângulo?
+    - A) Obtusângulo e escaleno  **(correta)**
+    - B) Acutângulo e escaleno (por que está errada: Um ângulo de 117° é obtuso (maior que 90°), não agudo.)
+    - C) Obtusângulo e isósceles (por que está errada: Os três lados têm medidas distintas (6 cm, 8 cm e 12 cm).)
+    - D) Retângulo e isósceles (por que está errada: Não há ângulo reto nem lados iguais.)
+    - Acerto: Correto! Como 117° > 90°, ele é obtusângulo; como os três lados são diferentes, é escaleno.
+    - Erro: Ângulo maior que 90° indica obtusângulo, e lados todos diferentes indicam escaleno.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q093** (numérica, média, fonte: ia) No paralelogramo da figura, dois ângulos consecutivos medem 65° e x. Qual é o valor de x (em graus)? Escreva apenas o número.
+    - Resposta: **115** (forma pedida: decimal)
+    - Erro previsto 65: Achou que ângulos vizinhos do paralelogramo fossem iguais (são suplementares).
+    - Erro previsto 25: Subtraiu de 90° em vez de 180°.
+    - Acerto: Correto! Em um paralelogramo, ângulos consecutivos somam 180°: x = 180° − 65° = 115°.
+    - Erro: Ângulos consecutivos de um paralelogramo são suplementares: 180° − 65° = 115°.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q094** (numérica, média, fonte: ia) Um losango tem um ângulo agudo medindo 72°. Qual é a medida do seu ângulo obtuso (em graus)? Escreva apenas o número.
+    - Resposta: **108** (forma pedida: decimal)
+    - Erro previsto 72: Informou a medida do ângulo agudo oposto.
+    - Erro previsto 18: Subtraiu 72° de 90°.
+    - Acerto: Correto! Os ângulos vizinhos de um losango somam 180°: 180° − 72° = 108°.
+    - Erro: No losango, ângulos consecutivos somam 180°: 180° − 72° = 108°.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q095** (verdadeiro ou falso, fácil, fonte: ia) Todo quadrado é também um retângulo e um losango ao mesmo tempo.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! O quadrado tem quatro ângulos retos (retângulo) e quatro lados iguais (losango).
+    - Erro: É verdadeiro: o quadrado reúne as propriedades do retângulo e do losango.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q096** (múltipla escolha, fácil, fonte: ia) Um triângulo que possui os três ângulos internos menores que 90° é chamado de:
+    - A) Retângulo (por que está errada: O retângulo tem um ângulo exatamente igual a 90°.)
+    - B) Acutângulo  **(correta)**
+    - C) Obtusângulo (por que está errada: O obtusângulo tem um ângulo maior que 90°.)
+    - D) Escaleno (por que está errada: Escaleno refere-se aos lados, não aos ângulos.)
+    - Acerto: Correto! Quando todos os ângulos são agudos (< 90°), o triângulo é acutângulo.
+    - Erro: Triângulos com os três ângulos menores que 90° são acutângulos.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q097** (múltipla escolha, fácil, fonte: ia) Qual é a soma dos ângulos internos de qualquer quadrilátero convexo?
+    - A) 360°  **(correta)**
+    - B) 180° (por que está errada: 180° é a soma dos ângulos internos de um triângulo.)
+    - C) 270° (por que está errada: 270° equivale a apenas três ângulos retos.)
+    - D) 540° (por que está errada: 540° é a soma dos ângulos internos de um pentágono.)
+    - Acerto: Correto! Um quadrilátero pode ser dividido em 2 triângulos: 2 × 180° = 360°.
+    - Erro: A soma dos ângulos internos de todo quadrilátero convexo é 360°.
+    - Obs.: ____________________
+
 ### 9G1.4: Polígonos regulares e não regulares
 
 50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
@@ -18688,7 +23377,7 @@ Obs.: ____________________
 
 ### 9G2.3: Problemas com ângulos de polígonos e cevianas
 
-54 questões (26 fáceis, 16 médias, 12 difíceis), 1 lição(ões).
+60 questões (30 fáceis, 17 médias, 13 difíceis), 1 lição(ões).
 
 ### Lição 9G2.3_l01: Ângulos de polígonos e cevianas
 
@@ -19175,6 +23864,56 @@ Obs.: ____________________
     - D) 12 (por que está errada: Com 12 lados, o externo mede 30° e o interno, 150°: o interno é 5 vezes o externo.)
     - Acerto: Correto! O interno e o externo somam 180°. Como o interno vale 3,5 externos, 4,5 externos dão 180°, e cada externo mede 40°. Então 360 ÷ 40 = 9 lados.
     - Erro: A resposta certa é 9. Interno + externo = 180°, ou seja, 4,5 externos = 180°. Ache o externo (40°) e divida 360° por ele.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q090** (múltipla escolha, fácil, fonte: ia) Na figura, o segmento tracejado é a bissetriz do ângulo de 70° no topo do triângulo. Qual é a medida de cada ângulo α?
+    - A) 70° (por que está errada: 70° é o ângulo inteiro antes de dividir.)
+    - B) 140° (por que está errada: Dobrou o ângulo em vez de dividir por 2.)
+    - C) 35°  **(correta)**
+    - D) 20° (por que está errada: Errou a divisão de 70° por 2.)
+    - Acerto: Correto! A bissetriz divide o ângulo ao meio: 70° ÷ 2 = 35°.
+    - Erro: Divida 70° por 2: 70° ÷ 2 = 35°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q091** (múltipla escolha, difícil, fonte: ia) Na figura, r // s e os ângulos alternos internos medem (3x − 10°) e (2x + 20°). Qual é o valor de x?
+    - A) 30°  **(correta)**
+    - B) 10° (por que está errada: Subtraiu 10 de 20 em vez de somar.)
+    - C) 40° (por que está errada: Somou errado ao isolar x.)
+    - D) 20° (por que está errada: Ignorou o termo −10°.)
+    - Acerto: Correto! Alternos internos são iguais: 3x − 10° = 2x + 20° → x = 30°.
+    - Erro: Iguale os dois ângulos: 3x − 10° = 2x + 20° → 3x − 2x = 20° + 10° → x = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q092** (múltipla escolha, fácil, fonte: ia) Em um triângulo, a ceviana que sai de um vértice e cai perpendicularmente (formando 90°) no lado oposto é chamada de:
+    - A) Bissetriz (por que está errada: A bissetriz divide um ângulo ao meio.)
+    - B) Altura  **(correta)**
+    - C) Mediana (por que está errada: A mediana liga o vértice ao ponto médio do lado oposto.)
+    - D) Mediatriz (por que está errada: A mediatriz é perpendicular no ponto médio, mas não precisa passar pelo vértice oposto.)
+    - Acerto: Correto! A altura é o segmento que parte do vértice e forma 90° com a reta suporte do lado oposto.
+    - Erro: O segmento perpendicular do vértice ao lado oposto chama-se altura.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q093** (múltipla escolha, média, fonte: ia) Quanto mede cada ângulo externo de um pentágono regular (como o da figura)?
+    - A) 108° (por que está errada: 108° é a medida do ângulo interno, não do externo.)
+    - B) 60° (por que está errada: 60° é o ângulo externo de um hexágono regular.)
+    - C) 90° (por que está errada: 90° é o ângulo externo de um quadrado.)
+    - D) 72°  **(correta)**
+    - Acerto: Correto! A soma dos ângulos externos é 360°: 360° ÷ 5 = 72°.
+    - Erro: Divida 360° pelo número de lados: 360° ÷ 5 = 72°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q094** (numérica, fácil, fonte: ia) Qual é a soma dos ângulos externos de qualquer polígono convexo (em graus)? Escreva apenas o número.
+    - Resposta: **360** (forma pedida: decimal)
+    - Erro previsto 180: 180° é a soma dos ângulos internos de um triângulo.
+    - Acerto: Correto! Em qualquer polígono convexo, a soma dos ângulos externos é sempre 360°.
+    - Erro: A soma dos ângulos externos de todo polígono convexo vale 360°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q095** (numérica, fácil, fonte: ia) A mediana de um triângulo divide um lado de 14 cm em duas partes iguais. Quanto mede cada metade (em cm)? Escreva apenas o número.
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 28: Dobrou a medida em vez de dividir por 2.
+    - Acerto: Correto! A mediana toca o ponto médio do lado: 14 ÷ 2 = 7 cm.
+    - Erro: Divida o comprimento do lado por 2: 14 ÷ 2 = 7 cm.
     - Obs.: ____________________
 
 ### 9M2.2: Perímetro
@@ -20114,7 +24853,7 @@ Obs.: ____________________
 
 ### 9G1.7: Reconhecer polígonos semelhantes
 
-54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+59 questões (32 fáceis, 15 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.7_l01: Reconhecer polígonos semelhantes
 
@@ -20607,6 +25346,50 @@ Obs.: ____________________
     - Erro: A resposta certa é 3. Divida o lado correspondente do maior pelo menor: 9 ÷ 3 = 3.
     - Obs.: ____________________
 
+- [ ] **9G1.7_q090** (múltipla escolha, difícil, contextualizada, fonte: ia) Os dois retângulos da figura são semelhantes. Se o menor mede 4 cm × 6 cm e a altura do maior é 10 cm, qual é a medida x da base do retângulo maior?
+    - A) 12 cm (por que está errada: 12 cm é o dobro de 6, mas a razão é 10 ÷ 4 = 2,5.)
+    - B) 14 cm (por que está errada: Somou 6 + 6 + 2 ou fez 6 + 8.)
+    - C) 16 cm (por que está errada: Errou a multiplicação 6 × 2,5.)
+    - D) 15 cm  **(correta)**
+    - Acerto: Correto! A razão de semelhança é 10 ÷ 4 = 2,5. Assim, x = 6 × 2,5 = 15 cm.
+    - Erro: Monte a proporção: 4 ÷ 10 = 6 ÷ x → 4x = 60 → x = 15 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q091** (numérica, fácil, fonte: ia) Os dois triângulos retângulos da figura são semelhantes. Qual é o valor de x? Escreva apenas o número.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 7: Somou 3 + 4 em vez de usar a razão de semelhança (dobro).
+    - Erro previsto 10: Somou 6 + 4.
+    - Acerto: Correto! Como o cateto vertical dobrou (de 3 para 6), o horizontal também dobra: x = 4 × 2 = 8.
+    - Erro: Use a razão 6 ÷ 3 = 2. Multiplicando 4 por 2, temos x = 8.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q092** (múltipla escolha, fácil, fonte: ia) Em dois polígonos semelhantes, os lados correspondentes são proporcionais e os ângulos correspondentes são:
+    - A) Multiplicados pela razão de semelhança (por que está errada: Ampliar ou reduzir uma figura não muda a abertura dos seus ângulos.)
+    - B) Congruentes (têm a mesma medida)  **(correta)**
+    - C) Suplementares (somam 180°) (por que está errada: Ângulos correspondentes são iguais, não somam 180°.)
+    - D) Sempre retos (90°) (por que está errada: Polígonos semelhantes podem ter ângulos agudos ou obtusos.)
+    - Acerto: Correto! Na semelhança de polígonos, os ângulos correspondentes mantêm sempre a mesma medida.
+    - Erro: A semelhança preserva a forma, logo os ângulos correspondentes são congruentes (iguais).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q093** (múltipla escolha, média, fonte: ia) Os dois triângulos da figura são semelhantes, sendo o maior o dobro do menor em todas as medidas lineares. Se o ângulo correspondente no triângulo menor mede 52°, quanto mede o ângulo α?
+    - A) 104° (por que está errada: Dobrou o ângulo, mas ângulos não mudam na semelhança.)
+    - B) 26° (por que está errada: Dividiu o ângulo por 2.)
+    - C) 52°  **(correta)**
+    - D) 128° (por que está errada: Calculou o suplemento 180° − 52°.)
+    - Acerto: Correto! Ângulos correspondentes em triângulos semelhantes são sempre iguais: α = 52°.
+    - Erro: Na semelhança, apenas os lados são multiplicados por 2; o ângulo permanece 52°.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q094** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado de lado 3 cm foi ampliado para um quadrado semelhante de lado 9 cm. Qual é a razão de semelhança da ampliação (maior ÷ menor)?
+    - A) 3  **(correta)**
+    - B) 6 (por que está errada: 6 é a diferença 9 − 3, não a razão.)
+    - C) 9 (por que está errada: 9 é a medida do lado maior.)
+    - D) 27 (por que está errada: 27 é o produto 3 × 9.)
+    - Acerto: Correto! A razão de semelhança é 9 ÷ 3 = 3.
+    - Erro: Divida o lado da figura maior pelo lado correspondente da menor: 9 ÷ 3 = 3.
+    - Obs.: ____________________
+
 ### 9G2.5: Problemas com semelhança
 
 50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
@@ -21065,7 +25848,7 @@ Obs.: ____________________
 
 ### 9G2.6: Teorema de Tales (paralelas e transversais)
 
-53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
+61 questões (31 fáceis, 18 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G2.6_l01: Teorema de Tales (paralelas e transversais)
 
@@ -21555,9 +26338,76 @@ Obs.: ____________________
     - Erro: A resposta certa é 10. Multiplique cruzado: 3x = 30 → x = 10.
     - Obs.: ____________________
 
+- [ ] **9G2.6_q089** (numérica, fácil, fonte: ia) Na figura, as retas r, s e t são paralelas. Pelo teorema de Tales, qual é o valor de x? Escreva apenas o número.
+    - Resposta: **9** (forma pedida: decimal)
+    - Erro previsto 8: Somou 2 em vez de usar a razão de proporcionalidade.
+    - Erro previsto 4: Copiou a medida da primeira transversal.
+    - Acerto: Correto! Montando 4 ÷ 6 = 6 ÷ x → 4x = 36 → x = 9.
+    - Erro: Use a proporção 4 ÷ 6 = 6 ÷ x → x = 36 ÷ 4 = 9.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q090** (numérica, difícil, fonte: ia) Na figura, r // s // t. Qual é o valor de x? Escreva apenas o número.
+    - Resposta: **6** (forma pedida: decimal)
+    - Erro previsto 7: Subtraiu 12 − 5 em vez de aplicar proporcionalidade.
+    - Erro previsto 24: Inverteu a razão e multiplicou 12 por 2.
+    - Acerto: Correto! Como 5 é metade de 10, x é metade de 12: x = 6.
+    - Erro: Aplique Tales: x ÷ 12 = 5 ÷ 10 → x = 60 ÷ 10 = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q091** (múltipla escolha, fácil, fonte: ia) Observando o feixe de paralelas da figura, qual é o valor do segmento y?
+    - A) 10 (por que está errada: Somou 6 ao segmento 4 em vez de multiplicar por 3.)
+    - B) 12  **(correta)**
+    - C) 15 (por que está errada: Errou a multiplicação 4 × 3.)
+    - D) 6 (por que está errada: Não manteve a razão 9 ÷ 3 = 3.)
+    - Acerto: Correto! Como 9 é o triplo de 3, y é o triplo de 4: y = 3 × 4 = 12.
+    - Erro: Pela proporção 3 ÷ 9 = 4 ÷ y → 3y = 36 → y = 12.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q092** (verdadeiro ou falso, média, fonte: ia) Na figura, r // s // t. Os segmentos determinados nas transversais são proporcionais: 6 ÷ 9 = 8 ÷ 12.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Simplificando ambas as frações obtemos (2/3).
+    - Erro: É verdadeiro: 6 × 12 = 72 e 9 × 8 = 72, logo são proporcionais.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q093** (múltipla escolha, fácil, contextualizada, fonte: ia) Dois postes verticais projetam sombras ao mesmo tempo. Um poste de 2 m projeta sombra de 3 m. Qual é a altura de um poste que projeta sombra de 6 m?
+    - A) 4 m  **(correta)**
+    - B) 5 m (por que está errada: Somou 2 + 3 em vez de dobrar a altura.)
+    - C) 9 m (por que está errada: Inverteu a razão.)
+    - D) 6 m (por que está errada: Igualou a altura à sombra.)
+    - Acerto: Correto! Como a sombra dobrou (3 m para 6 m), a altura também dobra: 2 × 2 = 4 m.
+    - Erro: Monte 2 ÷ 3 = h ÷ 6 → h = 12 ÷ 3 = 4 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q094** (múltipla escolha, fácil, fonte: ia) Um segmento paralelo à base de um triângulo divide um dos lados em partes de 2 cm e 4 cm. Se o outro lado tem a primeira parte medindo 3 cm, quanto mede a segunda parte?
+    - A) 6 cm  **(correta)**
+    - B) 5 cm (por que está errada: Somou 2 + 3.)
+    - C) 9 cm (por que está errada: Multiplicou 3 × 3.)
+    - D) 4 cm (por que está errada: Copiou o valor 4 do outro lado.)
+    - Acerto: Correto! Como 4 é o dobro de 2, a segunda parte é o dobro de 3: 6 cm.
+    - Erro: Use a proporção 2 ÷ 4 = 3 ÷ x → x = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q095** (múltipla escolha, média, contextualizada, fonte: ia) Dois terrenos vizinhos vão da Rua A à Rua B, e as divisas dos terrenos são paralelas entre si. O primeiro terreno tem frente de 10 m na Rua A e 15 m na Rua B. Se o segundo tem frente de 20 m na Rua A, quanto mede sua frente na Rua B?
+    - A) 25 m (por que está errada: Somou 10 em vez de dobrar 15.)
+    - B) 20 m (por que está errada: Não aplicou a proporção 10 : 15.)
+    - C) 40 m (por que está errada: Dobrou 20 em vez de dobrar 15.)
+    - D) 30 m  **(correta)**
+    - Acerto: Correto! A frente na Rua A dobrou (10 para 20 m), logo na Rua B também dobra: 2 × 15 = 30 m.
+    - Erro: Use Tales: 10 ÷ 20 = 15 ÷ x → x = 30 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q096** (múltipla escolha, fácil, fonte: ia) No teorema de Tales, um feixe de retas paralelas determina sobre duas transversais segmentos que são sempre:
+    - A) Congruentes (por que está errada: Só são congruentes se as transversais tiverem a mesma inclinação.)
+    - B) Perpendiculares (por que está errada: Não precisam formar 90°.)
+    - C) Proporcionais  **(correta)**
+    - D) Alternos (por que está errada: Alternos é uma classificação de ângulos, não de segmentos.)
+    - Acerto: Correto! Os segmentos correspondentes determinados por paralelas são sempre proporcionais.
+    - Erro: O teorema de Tales garante que os segmentos correspondentes são proporcionais.
+    - Obs.: ____________________
+
 ### 9G2.4: Pitágoras e relações métricas
 
-54 questões (29 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+57 questões (31 fáceis, 16 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.4_l01: Pitágoras e relações métricas
 
@@ -22049,9 +26899,35 @@ Obs.: ____________________
     - Erro: A resposta certa é 13. Como o canto forma um ângulo reto, aplique d² = 5² + 12².
     - Obs.: ____________________
 
+- [ ] **9G2.4_q090** (múltipla escolha, média, fonte: ia) Na figura, a altura h relativa à hipotenusa divide-a em projeções de 4 cm e 9 cm. Usando h² = m × n, qual é a medida de h?
+    - A) 13 cm (por que está errada: Somou 4 + 9 em vez de multiplicar e extrair a raiz.)
+    - B) 6 cm  **(correta)**
+    - C) 5 cm (por que está errada: Subtraiu 9 − 4.)
+    - D) 36 cm (por que está errada: Esqueceu de extrair a raiz quadrada de 36.)
+    - Acerto: Correto! h² = 4 × 9 = 36, logo h = √36 = 6 cm.
+    - Erro: Use h² = m × n = 4 × 9 = 36 → h = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q091** (numérica, fácil, contextualizada, fonte: ia) Uma escada de 13 m de comprimento está apoiada em uma parede, com o pé afastado 5 m da base da parede. A que altura (em metros) a escada alcança a parede? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 8: Subtraiu 13 − 5 em vez de aplicar Pitágoras.
+    - Erro previsto 18: Somou 13 + 5.
+    - Acerto: Correto! h² + 5² = 13² → h² = 169 − 25 = 144 → h = 12 m.
+    - Erro: Aplique Pitágoras: h = √(13² − 5²) = √144 = 12 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q092** (múltipla escolha, fácil, fonte: ia) Qual dos conjuntos de medidas abaixo forma um triângulo retângulo?
+    - A) 9, 12 e 15  **(correta)**
+    - B) 4, 5 e 6 (por que está errada: 4² + 5² = 41 ≠ 6² (36).)
+    - C) 5, 6 e 7 (por que está errada: 5² + 6² = 61 ≠ 7² (49).)
+    - D) 3, 5 e 6 (por que está errada: 3² + 5² = 34 ≠ 6² (36).)
+    - Acerto: Correto! 9² + 12² = 81 + 144 = 225 = 15².
+    - Erro: Verifique a² + b² = c²: apenas 9² + 12² = 15² é verdadeiro.
+    - Obs.: ____________________
+
 ### 9G1.8: Circunferência e círculo: elementos
 
-53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+60 questões (31 fáceis, 17 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.8_l01: Circunferência e círculo: elementos
 
@@ -22540,9 +27416,70 @@ Obs.: ____________________
     - Erro: É verdadeiro. Por definição, a circunferência é o lugar geométrico dos pontos equidistantes do centro.
     - Obs.: ____________________
 
+- [ ] **9G1.8_q089** (múltipla escolha, fácil, fonte: ia) Na circunferência de centro O da figura, o segmento AB liga dois pontos da circunferência sem passar pelo centro. Como ele é chamado?
+    - A) Raio (por que está errada: O raio liga o centro a um ponto da circunferência.)
+    - B) Diâmetro (por que está errada: O diâmetro é a corda que passa obrigatoriamente pelo centro O.)
+    - C) Arco (por que está errada: O arco é uma parte curva da circunferência, não um segmento reto.)
+    - D) Corda  **(correta)**
+    - Acerto: Correto! Todo segmento que une dois pontos da circunferência é chamado de corda.
+    - Erro: Como AB liga dois pontos da circunferência sem passar por O, é uma corda.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q090** (múltipla escolha, fácil, fonte: ia) O diâmetro da circunferência da figura mede 14 cm. Quanto mede o raio?
+    - A) 28 cm (por que está errada: Dobrou o diâmetro em vez de dividir por 2.)
+    - B) 7 cm  **(correta)**
+    - C) 14 cm (por que está errada: 14 cm é a medida do diâmetro inteiro.)
+    - D) 3,5 cm (por que está errada: Dividiu o diâmetro por 4.)
+    - Acerto: Correto! O raio é a metade do diâmetro: 14 ÷ 2 = 7 cm.
+    - Erro: Divida o diâmetro por 2 para obter o raio: 14 ÷ 2 = 7 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q091** (numérica, fácil, contextualizada, fonte: ia) Uma mesa circular tem raio de 65 cm. Qual é a medida do seu diâmetro (em cm)? Escreva apenas o número.
+    - Resposta: **130** (forma pedida: decimal)
+    - Erro previsto 32,5: Dividiu o raio por 2 em vez de multiplicar por 2.
+    - Erro previsto 65: Informou o próprio raio.
+    - Acerto: Correto! O diâmetro é o dobro do raio: 2 × 65 = 130 cm.
+    - Erro: Multiplique o raio por 2: 2 × 65 = 130 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q092** (múltipla escolha, difícil, fonte: ia) Na figura, o ângulo central mede 110° e determina o mesmo arco que o ângulo inscrito x. Qual é a medida de x?
+    - A) 55°  **(correta)**
+    - B) 110° (por que está errada: O ângulo inscrito não é igual ao ângulo central.)
+    - C) 220° (por que está errada: Dobrou o ângulo central em vez de dividir por 2.)
+    - D) 70° (por que está errada: Calculou o suplemento 180° − 110°.)
+    - Acerto: Correto! O ângulo inscrito mede metade do ângulo central correspondente: 110° ÷ 2 = 55°.
+    - Erro: Divida o ângulo central por 2: 110° ÷ 2 = 55°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q093** (múltipla escolha, média, fonte: ia) Na figura, o ângulo inscrito mede 38° e enxerga o mesmo arco que o ângulo central α. Qual é o valor de α?
+    - A) 76°  **(correta)**
+    - B) 19° (por que está errada: Dividiu por 2 em vez de multiplicar por 2.)
+    - C) 38° (por que está errada: Manteve o mesmo valor do ângulo inscrito.)
+    - D) 142° (por que está errada: Calculou o suplemento 180° − 38°.)
+    - Acerto: Correto! O ângulo central é o dobro do ângulo inscrito correspondente: 2 × 38° = 76°.
+    - Erro: Multiplique o ângulo inscrito por 2: 2 × 38° = 76°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q094** (numérica, média, fonte: ia) Em uma circunferência, um ângulo inscrito está sobre um diâmetro (determina uma semicircunferência de 180°). Qual é a medida desse ângulo inscrito (em graus)? Escreva apenas o número.
+    - Resposta: **90** (forma pedida: decimal)
+    - Erro previsto 180: Informou a medida do arco em vez da metade.
+    - Erro previsto 45: Dividiu 180° por 4.
+    - Acerto: Correto! Todo ângulo inscrito numa semicircunferência é reto: 180° ÷ 2 = 90°.
+    - Erro: O ângulo inscrito vale metade do arco de 180°: 180° ÷ 2 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q095** (múltipla escolha, fácil, fonte: ia) Qual é a maior corda que pode ser desenhada dentro de uma circunferência?
+    - A) Qualquer raio (por que está errada: O raio não une dois pontos da circunferência.)
+    - B) Um arco completo (por que está errada: O arco é curvo, não é uma corda.)
+    - C) O diâmetro  **(correta)**
+    - D) A metade do raio (por que está errada: A metade do raio é menor que o diâmetro.)
+    - Acerto: Correto! A maior corda possível é a que passa pelo centro, ou seja, o diâmetro.
+    - Erro: A corda de maior comprimento em uma circunferência é o diâmetro.
+    - Obs.: ____________________
+
 ### 9G2.7: Problemas com circunferência
 
-53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
+61 questões (31 fáceis, 18 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G2.7_l01: Problemas com circunferência
 
@@ -23031,9 +27968,75 @@ Obs.: ____________________
     - Erro: A resposta certa é 180°. Divida a volta completa (360°) por 2.
     - Obs.: ____________________
 
+- [ ] **9G2.7_q089** (múltipla escolha, média, fonte: ia) Na figura, o ângulo central mede 84°. Qual é a medida do ângulo inscrito x que enxerga o mesmo arco?
+    - A) 84° (por que está errada: O ângulo inscrito mede metade do central, não o mesmo valor.)
+    - B) 168° (por que está errada: Dobrou em vez de dividir por 2.)
+    - C) 96° (por que está errada: Calculou 180° − 84°.)
+    - D) 42°  **(correta)**
+    - Acerto: Correto! O ângulo inscrito é metade do central: 84° ÷ 2 = 42°.
+    - Erro: Divida 84° por 2: x = 42°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q090** (múltipla escolha, fácil, fonte: ia) A circunferência da figura tem raio de 9 cm. Qual é a medida do seu diâmetro?
+    - A) 4,5 cm (por que está errada: Dividiu por 2 em vez de multiplicar.)
+    - B) 9 cm (por que está errada: Informou apenas o raio.)
+    - C) 18 cm  **(correta)**
+    - D) 27 cm (por que está errada: Multiplicou por 3 em vez de 2.)
+    - Acerto: Correto! O diâmetro é o dobro do raio: 2 × 9 = 18 cm.
+    - Erro: Multiplique o raio por 2: 2 × 9 = 18 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q091** (numérica, difícil, contextualizada, fonte: ia) Uma pizza redonda foi fatiada em 6 pedaços iguais, como mostra a figura. Qual é a medida do ângulo central x (em graus) de cada fatia? Escreva apenas o número.
+    - Resposta: **60** (forma pedida: decimal)
+    - Erro previsto 30: Dividiu 180° por 6 em vez de 360°.
+    - Erro previsto 90: Dividiu 360° por 4.
+    - Acerto: Correto! Uma volta completa tem 360°: 360° ÷ 6 = 60°.
+    - Erro: Divida 360° por 6 fatias: 360° ÷ 6 = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q092** (múltipla escolha, fácil, fonte: ia) Na figura, os dois ângulos inscritos enxergam exatamente o mesmo arco. Se um mede 42°, quanto mede o ângulo y?
+    - A) 42°  **(correta)**
+    - B) 21° (por que está errada: Dividiu por 2 sem necessidade.)
+    - C) 84° (por que está errada: 84° é o ângulo central correspondente, não o outro inscrito.)
+    - D) 138° (por que está errada: Calculou 180° − 42°.)
+    - Acerto: Correto! Dois ângulos inscritos no mesmo arco são sempre iguais: y = 42°.
+    - Erro: Ângulos inscritos que enxergam o mesmo arco têm a mesma medida: 42°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q093** (múltipla escolha, fácil, fonte: ia) Um ângulo central mede 120°. Qual é a medida do arco correspondente (em graus)?
+    - A) 60° (por que está errada: 60° é o ângulo inscrito, não o arco.)
+    - B) 120°  **(correta)**
+    - C) 240° (por que está errada: 240° é o arco que sobra na circunferência (360° − 120°).)
+    - D) 360° (por que está errada: 360° é a circunferência inteira.)
+    - Acerto: Correto! A medida angular de um arco é igual à medida do ângulo central: 120°.
+    - Erro: O arco tem a mesma medida em graus do ângulo central: 120°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q094** (verdadeiro ou falso, média, fonte: ia) Se um ângulo inscrito em uma circunferência mede 50°, então o ângulo central que determina o mesmo arco mede 100°.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! O ângulo central é sempre o dobro do ângulo inscrito correspondente: 2 × 50° = 100°.
+    - Erro: É verdadeiro: 2 × 50° = 100°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q095** (numérica, fácil, contextualizada, fonte: ia) Uma roda-gigante completa uma volta inteira (360°) com 12 cabines igualmente espaçadas. Qual é o ângulo central (em graus) entre duas cabines vizinhas? Escreva apenas o número.
+    - Resposta: **30** (forma pedida: decimal)
+    - Erro previsto 15: Dividiu 180° por 12 em vez de 360°.
+    - Acerto: Correto! 360° ÷ 12 = 30°.
+    - Erro: Divida a volta completa por 12 cabines: 360° ÷ 12 = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q096** (múltipla escolha, fácil, fonte: ia) Uma circunferência foi dividida em 4 arcos iguais. Qual é a medida de cada arco em graus?
+    - A) 90°  **(correta)**
+    - B) 45° (por que está errada: 45° corresponde a 8 arcos iguais.)
+    - C) 180° (por que está errada: 180° corresponde a apenas 2 arcos iguais.)
+    - D) 60° (por que está errada: 60° corresponde a 6 arcos iguais.)
+    - Acerto: Correto! 360° ÷ 4 = 90°.
+    - Erro: Divida 360° por 4: 90°.
+    - Obs.: ____________________
+
 ### 9G1.2: Vértices, faces e arestas de prismas e pirâmides
 
-54 questões (29 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+58 questões (32 fáceis, 16 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.2_l01: Vértices, faces e arestas de prismas e pirâmides
 
@@ -23525,6 +28528,41 @@ Obs.: ____________________
     - D) 8 (por que está errada: 8 é o número de arestas da pirâmide quadrangular.)
     - Acerto: Correto! São 4 faces triangulares laterais + 1 base quadrada = 5 faces.
     - Erro: A resposta certa é 5. Some a base (1) com as 4 faces laterais.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q090** (múltipla escolha, fácil, fonte: ia) A pirâmide da figura tem uma base pentagonal (5 lados). Quantas arestas ela possui no total?
+    - A) 10  **(correta)**
+    - B) 5 (por que está errada: 5 é apenas o número de arestas da base.)
+    - C) 6 (por que está errada: 6 é o número de faces (ou vértices) da pirâmide pentagonal.)
+    - D) 15 (por que está errada: 15 é o número de arestas de um prisma pentagonal, não de uma pirâmide.)
+    - Acerto: Correto! Uma pirâmide de base com n lados tem 2n arestas: 2 × 5 = 10 arestas.
+    - Erro: Some as 5 arestas da base com as 5 arestas laterais que sobem ao vértice: 5 + 5 = 10.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q091** (numérica, fácil, fonte: ia) Um prisma tem base hexagonal (6 lados). Quantos vértices esse prisma possui? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 6: Contou apenas os vértices de uma das bases.
+    - Erro previsto 18: Calculou o número de arestas (3 × 6) em vez de vértices.
+    - Acerto: Correto! Um prisma de base n tem 2n vértices: 2 × 6 = 12 vértices.
+    - Erro: Multiplique o número de vértices da base por 2 (base inferior e superior): 2 × 6 = 12.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma embalagem em formato de pirâmide tem base quadrada. Quantas faces essa embalagem possui ao todo?
+    - A) 4 (por que está errada: Contou apenas as 4 faces triangulares laterais, esquecendo a base.)
+    - B) 6 (por que está errada: 6 é o número de faces de um prisma de base quadrada (cubo/paralelepípedo).)
+    - C) 5  **(correta)**
+    - D) 8 (por que está errada: 8 é o número de arestas dessa pirâmide.)
+    - Acerto: Correto! São 4 faces laterais triangulares mais 1 base quadrada: 4 + 1 = 5 faces.
+    - Erro: Uma pirâmide de base com n lados tem n + 1 faces: 4 + 1 = 5.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q093** (múltipla escolha, média, fonte: ia) Usando a relação de Euler (V + F = A + 2) e os dados da tabela na figura, quantas arestas tem o prisma hexagonal?
+    - A) 20 (por que está errada: Somou V + F = 20 sem subtrair 2.)
+    - B) 18  **(correta)**
+    - C) 22 (por que está errada: Somou 2 em vez de subtrair 2.)
+    - D) 16 (por que está errada: Subtraiu 4 em vez de 2.)
+    - Acerto: Correto! A = V + F − 2 = 12 + 8 − 2 = 18 arestas.
+    - Erro: Aplique V + F = A + 2: 12 + 8 = A + 2 → A = 18.
     - Obs.: ____________________
 
 ### 9G1.3: Planificações e vistas
@@ -24472,7 +29510,7 @@ Obs.: ____________________
 
 ### 9G2.8: Ponto médio e distância no plano cartesiano
 
-53 questões (24 fáceis, 17 médias, 12 difíceis), 1 lição(ões).
+63 questões (29 fáceis, 20 médias, 14 difíceis), 1 lição(ões).
 
 ### Lição 9G2.8_l01: Ponto médio e distância no plano cartesiano
 
@@ -24968,9 +30006,90 @@ Obs.: ____________________
     - Erro: A resposta certa é (5, 7). Tire a média de x e de y.
     - Obs.: ____________________
 
+- [ ] **9G2.8_q089** (numérica, fácil, fonte: ia) Qual é a distância entre os pontos A(1, 1) e B(5, 4) representados no plano cartesiano da figura? Escreva apenas o número.
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 7: Somou Δx + Δy (4 + 3) em vez de aplicar Pitágoras.
+    - Acerto: Correto! Δx = 4 e Δy = 3, logo d = √(4² + 3²) = √25 = 5.
+    - Erro: Use d = √((5 − 1)² + (4 − 1)²) = √(16 + 9) = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q090** (múltipla escolha, média, fonte: ia) Qual é o ponto médio M do segmento AB mostrado na figura, com A(0, 2) e B(4, 4)?
+    - A) (2, 2) (por que está errada: Errou a média das coordenadas y: (2 + 4) ÷ 2 = 3.)
+    - B) (2, 3)  **(correta)**
+    - C) (4, 6) (por que está errada: Somou as coordenadas sem dividir por 2.)
+    - D) (1, 3) (por que está errada: Errou a média de x: (0 + 4) ÷ 2 = 2.)
+    - Acerto: Correto! M = ((0 + 4) ÷ 2, (2 + 4) ÷ 2) = (2, 3).
+    - Erro: Calcule a média de cada coordenada: ((0 + 4) ÷ 2, (2 + 4) ÷ 2) = (2, 3).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q091** (múltipla escolha, fácil, fonte: ia) Qual é a distância entre P(−2, 1) e Q(4, 1) no plano cartesiano da figura?
+    - A) 6  **(correta)**
+    - B) 2 (por que está errada: Subtraiu 4 − 2 ignorando o sinal negativo de −2.)
+    - C) 4 (por que está errada: Informou apenas a coordenada x de Q.)
+    - D) 8 (por que está errada: Somou 2 unidades a mais.)
+    - Acerto: Correto! Como y é igual em ambos, d = 4 − (−2) = 6 unidades.
+    - Erro: Subtraia as coordenadas x: 4 − (−2) = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q092** (numérica, difícil, fonte: ia) Qual é a distância entre os pontos A(−3, −2) e B(3, 6) mostrados na figura? Escreva apenas o número.
+    - Resposta: **10** (forma pedida: decimal)
+    - Erro previsto 14: Somou Δx + Δy (6 + 8) em vez de aplicar Pitágoras.
+    - Acerto: Correto! Δx = 6 e Δy = 8, logo d = √(6² + 8²) = √100 = 10.
+    - Erro: Use d = √((3 − (−3))² + (6 − (−2))²) = √(36 + 64) = 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q093** (múltipla escolha, média, fonte: ia) Qual é o ponto médio do segmento MN da figura, com M(2, 0) e N(2, 4)?
+    - A) (2, 4) (por que está errada: Esse é o próprio ponto N.)
+    - B) (0, 2) (por que está errada: Inverteu x e y.)
+    - C) (2, 2)  **(correta)**
+    - D) (4, 4) (por que está errada: Somou as coordenadas sem dividir por 2.)
+    - Acerto: Correto! A média de x é 2 e a média de y é (0 + 4) ÷ 2 = 2: ponto médio (2, 2).
+    - Erro: Calcule ((2 + 2) ÷ 2, (0 + 4) ÷ 2) = (2, 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q094** (múltipla escolha, difícil, fonte: ia) Qual é o ponto médio do segmento AB da figura, sabendo que A(−2, 3) e B(4, −1)?
+    - A) (2, 2) (por que está errada: Somou as coordenadas sem dividir por 2.)
+    - B) (1, 1)  **(correta)**
+    - C) (3, 2) (por que está errada: Errou a soma −2 + 4 ou 3 − 1.)
+    - D) (−1, 1) (por que está errada: Trocou o sinal da coordenada x.)
+    - Acerto: Correto! xM = (−2 + 4) ÷ 2 = 1 e yM = (3 + (−1)) ÷ 2 = 1, logo M(1, 1).
+    - Erro: Faça a média das coordenadas: ((−2 + 4) ÷ 2, (3 − 1) ÷ 2) = (1, 1).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q095** (verdadeiro ou falso, fácil, fonte: ia) A distância entre a origem (0, 0) e o ponto (3, 4) no plano cartesiano é exatamente 5 unidades.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! d = √(3² + 4²) = √25 = 5 unidades.
+    - Erro: É verdadeiro: pelo teorema de Pitágoras, √(9 + 16) = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q096** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio do segmento de extremos (0, 0) e (6, 8)?
+    - A) (6, 8) (por que está errada: Não dividiu por 2.)
+    - B) (2, 4) (por que está errada: Dividiu x por 3 em vez de 2.)
+    - C) (3, 8) (por que está errada: Dividiu apenas x por 2.)
+    - D) (3, 4)  **(correta)**
+    - Acerto: Correto! M = (6 ÷ 2, 8 ÷ 2) = (3, 4).
+    - Erro: Divida ambas as coordenadas por 2: (3, 4).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q097** (múltipla escolha, fácil, fonte: ia) Qual é a distância entre os pontos (2, 1) e (2, 6)?
+    - A) 5  **(correta)**
+    - B) 7 (por que está errada: Somou 6 + 1 em vez de subtrair.)
+    - C) 4 (por que está errada: Errou a subtração 6 − 1.)
+    - D) 6 (por que está errada: Informou apenas a coordenada final y.)
+    - Acerto: Correto! Como x é igual nos dois pontos, d = 6 − 1 = 5.
+    - Erro: Calcule 6 − 1 = 5 unidades.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q098** (numérica, média, fonte: ia) A distância entre a origem (0, 0) e o ponto (6, 8) é igual a quantas unidades? Escreva apenas o número.
+    - Resposta: **10** (forma pedida: decimal)
+    - Erro previsto 14: Somou 6 + 8 em vez de aplicar Pitágoras.
+    - Acerto: Correto! d = √(6² + 8²) = √(36 + 64) = √100 = 10.
+    - Erro: Aplique Pitágoras: √(6² + 8²) = 10.
+    - Obs.: ____________________
+
 ### 9G1.1: Transformações no plano (reflexão, translação, rotação)
 
-54 questões (28 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+63 questões (33 fáceis, 18 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G1.1_l01: Transformações no plano (reflexão, translação, rotação)
 
@@ -25469,9 +30588,85 @@ Obs.: ____________________
     - Erro: A resposta certa é Translação de 3 unidades para a direita.
     - Obs.: ____________________
 
+- [ ] **9G1.1_q090** (múltipla escolha, média, fonte: ia) No plano cartesiano da figura, o triângulo F' foi obtido a partir do triângulo F por qual transformação geométrica?
+    - A) Reflexão em relação ao eixo x  **(correta)**
+    - B) Reflexão em relação ao eixo y (por que está errada: Uma reflexão no eixo y levaria F para o 2º quadrante.)
+    - C) Translação vertical para baixo (por que está errada: A translação não inverte o lado horizontal do triângulo.)
+    - D) Rotação de 90° em torno da origem (por que está errada: Uma rotação de 90° mudaria a orientação dos catetos em relação aos eixos.)
+    - Acerto: Correto! Cada ponto (x, y) de F foi levado em (x, −y) em F', caracterizando uma reflexão no eixo x.
+    - Erro: Como F' é o espelho de F abaixo do eixo x (mesmo x, y oposto), trata-se de reflexão em relação ao eixo x.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q091** (múltipla escolha, média, fonte: ia) Observe os triângulos F e F' no plano cartesiano da figura. Qual transformação levou F até F'?
+    - A) Reflexão em relação ao eixo y (por que está errada: A reflexão no eixo y manteria a base horizontal na reta y = 1.)
+    - B) Translação para a esquerda (por que está errada: A translação não giraria o lado vertical para a horizontal.)
+    - C) Rotação de 90° no sentido anti-horário em torno da origem  **(correta)**
+    - D) Rotação de 180° em torno da origem (por que está errada: Uma rotação de 180° levaria F para o 3º quadrante.)
+    - Acerto: Correto! Cada vértice (x, y) de F foi levado em (−y, x): (1, 1)→(−1, 1), (4, 1)→(−1, 4) e (1, 3)→(−3, 1).
+    - Erro: Compare os vértices: (4, 1) virou (−1, 4). Essa regra (x, y) → (−y, x) é rotação de 90° anti-horária em torno da origem.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) No croqui do parque representado no plano cartesiano da figura, um banco foi deslocado em linha reta do ponto P(−2, 1) até o ponto P'(3, 1). Qual foi o deslocamento feito?
+    - A) 3 unidades para a direita (por que está errada: 3 é a coordenada final x', não o deslocamento total.)
+    - B) 5 unidades para a esquerda (por que está errada: Inverteu o sentido do movimento no eixo x.)
+    - C) 5 unidades para cima (por que está errada: A coordenada y permaneceu igual a 1; não houve deslocamento vertical.)
+    - D) 5 unidades para a direita  **(correta)**
+    - Acerto: Correto! Em x, foi de −2 até 3: 3 − (−2) = +5 unidades (5 unidades para a direita).
+    - Erro: Calcule a diferença em x: 3 − (−2) = 5 unidades para a direita.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q093** (numérica, fácil, fonte: ia) Na figura, o ponto A(1, 4) sofre uma reflexão em relação à reta horizontal y = 2. Qual é a nova coordenada y do ponto imagem A'? Escreva apenas o número.
+    - Resposta: **0** (forma pedida: decimal)
+    - Erro previsto -4: Refletiu em relação ao eixo x (y = 0) em vez de y = 2.
+    - Erro previsto 2: Deixou o ponto sobre a própria reta de reflexão.
+    - Acerto: Correto! A distância de A(1, 4) até a reta y = 2 é 2 unidades. Espelhando para baixo: y' = 2 − 2 = 0.
+    - Erro: Como A está 2 unidades acima da reta y = 2, sua imagem fica 2 unidades abaixo dela: y' = 0.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q094** (múltipla escolha, fácil, fonte: ia) O ponto B(−4, −3) é refletido em relação ao eixo x. Quais são as coordenadas do ponto imagem B'?
+    - A) (4, −3) (por que está errada: Trocou o sinal de x (isso é reflexão no eixo y).)
+    - B) (−4, 3)  **(correta)**
+    - C) (4, 3) (por que está errada: Trocou os sinais de x e y (isso é rotação de 180°).)
+    - D) (−3, −4) (por que está errada: Trocou x e y de lugar em vez de inverter o sinal de y.)
+    - Acerto: Correto! Na reflexão em relação ao eixo x, mantemos x e trocamos o sinal de y: (−4, −3) → (−4, 3).
+    - Erro: Mantenha x = −4 e inverta o sinal de y: (−4, 3).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q095** (numérica, difícil, fonte: ia) Na figura, o ponto A(−3, 2) é refletido em relação à reta vertical x = 1, gerando o ponto A'. Qual é a distância (em unidades) entre A e A'? Escreva apenas o número.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 4: Calculou apenas a distância de A até a reta x = 1.
+    - Erro previsto 5: Informou a coordenada x' de A' em vez da distância até A.
+    - Acerto: Correto! A distância de A(−3, 2) até x = 1 é 4 unidades. A' fica em (5, 2), logo a distância AA' é 5 − (−3) = 8 unidades.
+    - Erro: A distância até o espelho x = 1 é 4 unidades. Dobrando: 2 × 4 = 8 unidades.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q096** (verdadeiro ou falso, fácil, fonte: ia) Ao aplicar uma rotação de 180° em torno da origem ao ponto P(a, b), obtemos sempre o ponto P'(−a, −b).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Meia volta (180°) em torno da origem inverte os sinais tanto de x quanto de y.
+    - Erro: É verdadeiro: a rotação de 180° leva (a, b) em (−a, −b).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q097** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma planta baixa no plano cartesiano, uma cadeira está no ponto (2, −1) e é empurrada 3 unidades para o norte (direção positiva de y) e 1 unidade para o oeste (direção negativa de x). Qual é sua nova posição?
+    - A) (1, 2)  **(correta)**
+    - B) (3, 2) (por que está errada: Somou +1 em x em vez de subtrair 1.)
+    - C) (5, −2) (por que está errada: Trocou os deslocamentos de x e y.)
+    - D) (1, −4) (por que está errada: Subtraiu 3 em y em vez de somar 3.)
+    - Acerto: Correto! Fazendo (2 − 1, −1 + 3), a nova posição é (1, 2).
+    - Erro: Para o oeste subtraia 1 de x (2 − 1 = 1) e para o norte some 3 em y (−1 + 3 = 2): (1, 2).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q098** (múltipla escolha, média, fonte: ia) Um ponto C(−2, 5) sofre uma rotação de 90° no sentido horário em torno da origem (0, 0). Quais são as coordenadas da sua imagem?
+    - A) (−5, −2) (por que está errada: Aplicou rotação anti-horária (−y, x) em vez de horária (y, −x).)
+    - B) (5, 2)  **(correta)**
+    - C) (2, −5) (por que está errada: Aplicou rotação de 180° (−x, −y).)
+    - D) (5, −2) (por que está errada: Esqueceu de trocar o sinal de x ao mover para a coordenada y.)
+    - Acerto: Correto! Na rotação de 90° horária em torno da origem, (x, y) → (y, −x). Assim, (−2, 5) → (5, 2).
+    - Erro: Use a regra da rotação horária de 90°: (x, y) → (y, −x), obtendo (5, 2).
+    - Obs.: ____________________
+
 ### 9G2.1: Deslocamento em mapas e plantas
 
-54 questões (27 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
+68 questões (35 fáceis, 20 médias, 13 difíceis), 1 lição(ões).
 
 ### Lição 9G2.1_l01: Deslocamento em mapas e plantas
 
@@ -25968,9 +31163,125 @@ Obs.: ____________________
     - Erro: A resposta certa é 3 quadras para o Leste.
     - Obs.: ____________________
 
+- [ ] **9G2.1_q090** (numérica, média, contextualizada, fonte: ia) No mapa da figura, cada lado de quadradinho vale 1 quadra. Seguindo o caminho tracejado da Casa (1, 1) até a Escola (4, 3), quantas quadras no total são percorridas? Escreva apenas o número.
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 3: Contou apenas o trecho horizontal para leste.
+    - Erro previsto 2: Contou apenas o trecho vertical para norte.
+    - Acerto: Correto! São 3 quadras para leste (4 − 1) e 2 para norte (3 − 1): 3 + 2 = 5 quadras.
+    - Erro: Some os trechos: (4 − 1) + (3 − 1) = 3 + 2 = 5 quadras.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q091** (múltipla escolha, difícil, contextualizada, fonte: ia) No mapa da figura, cada quadradinho mede 1 quarteirão. Se alguém caminhar do Início (0, 0) até o Museu (3, 4) pelo trajeto desenhado (passando pela Praça), qual será o comprimento do atalho em linha reta entre Início e Museu?
+    - A) 5 quarteirões  **(correta)**
+    - B) 7 quarteirões (por que está errada: 7 quarteirões é a soma 3 + 4 (o caminho pelas ruas), não a linha reta.)
+    - C) 6 quarteirões (por que está errada: Errou o cálculo pitagórico √(3² + 4²).)
+    - D) 4 quarteirões (por que está errada: 4 quarteirões é apenas o trecho norte.)
+    - Acerto: Correto! Forma-se um triângulo retângulo de catetos 3 e 4: d = √(3² + 4²) = √25 = 5 quarteirões.
+    - Erro: Use Pitágoras nos trechos 3 e 4: d² = 3² + 4² = 25 → d = 5 quarteirões.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha da figura (com o Norte para cima), qual é o deslocamento necessário para ir do ponto P(2, 2) ao ponto Q(2, 4)?
+    - A) 2 unidades para o sul (por que está errada: Inverteu o sentido: y aumentou de 2 para 4.)
+    - B) 2 unidades para o norte  **(correta)**
+    - C) 2 unidades para o leste (por que está errada: x permaneceu em 2, não houve movimento leste/oeste.)
+    - D) 4 unidades para o norte (por que está errada: 4 é a coordenada final y, não o deslocamento.)
+    - Acerto: Correto! Como x fica fixo em 2 e y vai de 2 para 4, o movimento é 2 unidades para o norte.
+    - Erro: Subtraia as coordenadas y: 4 − 2 = 2 unidades para o norte.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q093** (múltipla escolha, média, contextualizada, fonte: ia) No croqui da figura, para ir do ponto A(1, 3) ao ponto B(4, 1) caminhando sobre as linhas da malha, devemos andar:
+    - A) 3 para o oeste e 2 para o norte (por que está errada: Inverteu os dois sentidos.)
+    - B) 2 para o leste e 3 para o sul (por que está errada: Trocou os deslocamentos horizontal e vertical.)
+    - C) 3 para o leste e 2 para o norte (por que está errada: y diminuiu de 3 para 1 (sul, não norte).)
+    - D) 3 para o leste e 2 para o sul  **(correta)**
+    - Acerto: Correto! Em x: 4 − 1 = +3 (leste). Em y: 1 − 3 = −2 (sul).
+    - Erro: De (1, 3) para (4, 1): avance 3 para o leste e desça 2 para o sul.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q094** (múltipla escolha, fácil, fonte: ia) Na malha da figura, qual é a distância percorrida ao ir em linha reta de A(0, 2) até B(5, 2)?
+    - A) 5 unidades  **(correta)**
+    - B) 2 unidades (por que está errada: 2 é o valor constante de y.)
+    - C) 7 unidades (por que está errada: Somou 5 + 2.)
+    - D) 3 unidades (por que está errada: Subtraiu 5 − 2.)
+    - Acerto: Correto! Como y é igual em ambos, basta calcular 5 − 0 = 5 unidades.
+    - Erro: A distância horizontal é 5 − 0 = 5 unidades.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q095** (múltipla escolha, média, fonte: ia) Para ir do ponto S(4, 4) até o ponto T(1, 2) na malha da figura, qual deslocamento (Δx, Δy) deve ser feito?
+    - A) (3, 2) (por que está errada: Usou sinais positivos, mas ambas as coordenadas diminuem.)
+    - B) (−2, −3) (por que está errada: Inverteu Δx e Δy.)
+    - C) (3, −2) (por que está errada: O sinal de Δx também é negativo.)
+    - D) (−3, −2)  **(correta)**
+    - Acerto: Correto! Δx = 1 − 4 = −3 e Δy = 2 − 4 = −2, logo (−3, −2).
+    - Erro: Subtraia início de fim: (1 − 4, 2 − 4) = (−3, −2).
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q096** (múltipla escolha, fácil, contextualizada, fonte: ia) Um robô sai do ponto (0, 0), anda 4 m para o norte e depois gira 90° à direita (para leste) e anda 2 m. Em qual ponto ele para?
+    - A) (4, 2) (por que está errada: Trocou as coordenadas x (leste) e y (norte).)
+    - B) (2, 4)  **(correta)**
+    - C) (−2, 4) (por que está errada: Girar à direita olhando para o norte aponta para leste (+x), não oeste.)
+    - D) (2, −4) (por que está errada: O norte corresponde ao sentido positivo de y.)
+    - Acerto: Correto! 2 m para leste dá x = 2 e 4 m para o norte dá y = 4: ponto (2, 4).
+    - Erro: Leste é +x (2) e norte é +y (4), então o destino é (2, 4).
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q097** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pessoa está olhando para o norte. Ela faz um giro de 180° (meia volta). Para qual direção ela passa a olhar?
+    - A) Leste (por que está errada: Leste é um giro de 90° à direita.)
+    - B) Oeste (por que está errada: Oeste é um giro de 90° à esquerda.)
+    - C) Sul  **(correta)**
+    - D) Norte (por que está errada: Voltar para o norte exige um giro de 360°.)
+    - Acerto: Correto! Meia volta (180°) aponta para a direção exatamente oposta ao norte, que é o sul.
+    - Erro: A direção oposta ao norte (180°) é o sul.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q098** (verdadeiro ou falso, difícil, fonte: ia) Na malha da figura, para ir de X(1, 1) até Y(3, 3) caminhando apenas sobre as linhas horizontais e verticais (sem cortar diagonais), o menor trajeto possível mede apenas 2 unidades.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! São 2 unidades na horizontal mais 2 na vertical, totalizando 4 unidades.
+    - Erro: É falso: sem diagonais, o menor caminho mede (3 − 1) + (3 − 1) = 4 unidades.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q099** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Quem caminha 3 quarteirões para leste e depois 3 quarteirões para oeste retorna à mesma coluna (mesma coordenada x) de onde partiu.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! +3 − 3 = 0, então o deslocamento horizontal total é nulo.
+    - Erro: É verdadeiro: andar 3 para leste e 3 para oeste cancela o deslocamento em x.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q100** (numérica, média, contextualizada, fonte: ia) Um ciclista partiu de (2, 1), foi até (2, 5) e depois seguiu até (6, 5), com cada unidade valendo 1 km. Quantos km ele percorreu no total? Escreva apenas o número.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 4: Contou apenas um dos trechos.
+    - Acerto: Correto! De (2, 1) a (2, 5) são 4 km, e de (2, 5) a (6, 5) são mais 4 km: 4 + 4 = 8 km.
+    - Erro: Some os dois trechos: (5 − 1) + (6 − 2) = 4 + 4 = 8 km.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q101** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma pista retangular, um aluno caminha 6 m para o norte, depois 4 m para o leste e 6 m para o sul. A que distância do ponto de partida ele está?
+    - A) 16 m (por que está errada: 16 m é a distância total percorrida, não a distância final ao ponto de partida.)
+    - B) 10 m (por que está errada: Somou apenas dois trechos (6 + 4).)
+    - C) 4 m  **(correta)**
+    - D) 2 m (por que está errada: Subtraiu 6 − 4.)
+    - Acerto: Correto! Os 6 m para o norte e 6 m para o sul se cancelam, sobrando apenas 4 m para o leste.
+    - Erro: Norte e sul se anulam (+6 − 6 = 0); a distância ao início é 4 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q102** (múltipla escolha, fácil, fonte: ia) Em um plano cartesiano, andar 5 unidades para a esquerda a partir do ponto (2, 3) leva ao ponto:
+    - A) (−3, 3)  **(correta)**
+    - B) (7, 3) (por que está errada: Andou para a direita (+5) em vez da esquerda (−5).)
+    - C) (2, −2) (por que está errada: Subtraiu 5 de y em vez de x.)
+    - D) (−3, −2) (por que está errada: Subtraiu 5 das duas coordenadas.)
+    - Acerto: Correto! Subtraindo 5 de x: 2 − 5 = −3, mantendo y = 3. Ponto (−3, 3).
+    - Erro: Para a esquerda, subtraia de x: (2 − 5, 3) = (−3, 3).
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q103** (numérica, fácil, fonte: ia) Partindo do ponto (1, 2), se você caminhar 3 unidades para leste e 2 unidades para norte, qual será a soma das coordenadas (x + y) do ponto final? Escreva apenas o número.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 4: Informou apenas uma das coordenadas finais.
+    - Erro previsto 5: Somou apenas os deslocamentos 3 + 2.
+    - Acerto: Correto! O ponto final é (1 + 3, 2 + 2) = (4, 4), e a soma é 4 + 4 = 8.
+    - Erro: Calcule o destino (4, 4) e some: 4 + 4 = 8.
+    - Obs.: ____________________
+
 ### 9A1.5: Equação com duas variáveis e reta
 
-54 questões (29 fáceis, 16 médias, 9 difíceis), 1 lição(ões).
+58 questões (32 fáceis, 17 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9A1.5_l01: Equação com duas variáveis e reta
 
@@ -26475,6 +31786,41 @@ Obs.: ____________________
     - Erro: A resposta certa é (0, 3).
     - Obs.: ____________________
 
+- [ ] **9A1.5_q090** (numérica, fácil, fonte: ia) A figura mostra a reta da equação y = x + 1 no plano cartesiano e o ponto P destacado sobre ela. Qual é o valor de y do ponto P quando x = 3? Escreva apenas o número.
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 3: Informou a coordenada x em vez da coordenada y.
+    - Erro previsto 2: Subtraiu 1 em vez de somar 1.
+    - Acerto: Correto! Substituindo x = 3 em y = x + 1, temos y = 3 + 1 = 4.
+    - Erro: Na reta y = x + 1, troque x por 3: y = 3 + 1 = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q091** (múltipla escolha, fácil, contextualizada, fonte: ia) Um aplicativo de entregas cobra R$ 4,00 fixos mais R$ 3,00 por quilômetro rodado, representado pela equação y = 3x + 4. Se uma entrega percorrer x = 2 km, qual será o valor total y?
+    - A) R$ 9,00 (por que está errada: Somou 3 + 2 + 4 = 9 em vez de multiplicar 3 por 2.)
+    - B) R$ 14,00 (por que está errada: Calculou (3 + 4) × 2 = 14, multiplicando também o valor fixo.)
+    - C) R$ 10,00  **(correta)**
+    - D) R$ 11,00 (por que está errada: Somou 1 unidade a mais ao resultado correto.)
+    - Acerto: Correto! Substituindo x = 2: y = 3 × 2 + 4 = 6 + 4 = 10, ou seja, R$ 10,00.
+    - Erro: A resposta certa é R$ 10,00, pois y = 3 × 2 + 4 = 6 + 4 = 10.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q092** (múltipla escolha, média, fonte: ia) Qual equação do 1º grau corresponde à reta que passa pelos três pontos registrados na tabela da figura?
+    - A) y = 2x + 5 (por que está errada: Para x = 1, 2(1) + 5 = 7 ≠ 3.)
+    - B) y = −2x + 5  **(correta)**
+    - C) y = x + 5 (por que está errada: Para x = 1, 1 + 5 = 6 ≠ 3.)
+    - D) y = −x + 5 (por que está errada: Para x = 1, −1 + 5 = 4 ≠ 3.)
+    - Acerto: Correto! A cada 1 unidade que x aumenta, y diminui 2, e para x = 0 temos y = 5: y = −2x + 5.
+    - Erro: Teste os pontos na equação y = −2x + 5: x = 0 dá 5, x = 1 dá 3 e x = 2 dá 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q093** (múltipla escolha, fácil, fonte: ia) No plano cartesiano, qual é o ponto em que a reta x + 2y = 8 corta o eixo y (onde x = 0)?
+    - A) (0, 4)  **(correta)**
+    - B) (4, 0) (por que está errada: (4, 0) está sobre o eixo x, não sobre o eixo y.)
+    - C) (0, 8) (por que está errada: Esqueceu de dividir 8 por 2.)
+    - D) (8, 0) (por que está errada: (8, 0) é o ponto em que a reta corta o eixo x.)
+    - Acerto: Correto! Com x = 0, temos 2y = 8, logo y = 4. O ponto é (0, 4).
+    - Erro: No eixo y vale x = 0. Substituindo em x + 2y = 8: 2y = 8, então y = 4, ponto (0, 4).
+    - Obs.: ____________________
+
 ### 9A1.8: Representações de função afim e quadrática
 
 50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
@@ -26938,7 +32284,7 @@ Obs.: ____________________
 
 ### 9A2.5: Problemas com função afim
 
-53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
+62 questões (31 fáceis, 19 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9A2.5_l01: Problemas com função afim
 
@@ -27434,9 +32780,85 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 43,00. Ache a taxa por km ((22 − 13) ÷ 3 = R$ 3,00/km) e a taxa fixa (R$ 7,00); depois calcule 3 × 12 + 7 = 43.
     - Obs.: ____________________
 
+- [ ] **9A2.5_q089** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela na figura mostra a distância total percorrida por um ciclista que já havia pedalado 2 km antes de iniciar a contagem do tempo. Qual é a distância após 5 horas?
+    - A) 22 km  **(correta)**
+    - B) 20 km (por que está errada: Esqueceu de somar os 2 km iniciais.)
+    - C) 18 km (por que está errada: Somou apenas 4 km a partir de 3 horas (14 + 4 = 18).)
+    - D) 24 km (por que está errada: Usou taxa de 5 km/h ou somou 2 km duas vezes.)
+    - Acerto: Correto! A lei é d(t) = 4t + 2. Para t = 5 h: 4 × 5 + 2 = 22 km.
+    - Erro: A distância aumenta 4 km por hora, começando em 2 km: d(5) = 4 × 5 + 2 = 22 km.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q090** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico na figura mostra o aquecimento linear da água em uma chaleira. Quantos graus Celsius a temperatura sobe por minuto?
+    - A) 10 °C  **(correta)**
+    - B) 20 °C (por que está errada: 20 °C é a temperatura inicial em t = 0 min, ou o aumento em 2 minutos.)
+    - C) 15 °C (por que está errada: 15 °C/min daria 80 °C após 4 minutos.)
+    - D) 5 °C (por que está errada: 5 °C/min daria apenas 40 °C após 4 minutos.)
+    - Acerto: Correto! Em 4 minutos, a temperatura subiu de 20 °C para 60 °C: (60 − 20) ÷ 4 = 10 °C/min.
+    - Erro: Divida a variação de temperatura pelo tempo: (60 − 20) ÷ 4 = 10 °C/min.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q091** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma costureira cobra R$ 15,00 fixos para ajustar um vestido mais R$ 8,00 por cada botão trocado. Qual é o valor cobrado para ajustar um vestido e trocar 3 botões?
+    - A) R$ 26,00 (por que está errada: Somou 15 + 8 + 3 = 26 em vez de multiplicar 8 por 3.)
+    - B) R$ 39,00  **(correta)**
+    - C) R$ 53,00 (por que está errada: Calculou 15 × 3 + 8 = 53, trocando a taxa fixa pela variável.)
+    - D) R$ 24,00 (por que está errada: Esqueceu de somar o valor fixo de R$ 15,00.)
+    - Acerto: Correto! O total é P(3) = 15 + 8 × 3 = 15 + 24 = R$ 39,00.
+    - Erro: Multiplique os 3 botões por R$ 8,00 e some os R$ 15,00 fixos: 24 + 15 = R$ 39,00.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q092** (numérica, fácil, fonte: ia) Na função afim f(x) = 4x − 7, qual é o valor de f(5)? Escreva apenas o número.
+    - Resposta: **13** (forma pedida: decimal)
+    - Erro previsto 27: Somou 20 + 7 em vez de subtrair.
+    - Erro previsto 2: Calculou 4 + 5 − 7 = 2.
+    - Acerto: Correto! Substituindo x = 5: f(5) = 4 × 5 − 7 = 20 − 7 = 13.
+    - Erro: Troque x por 5: 4 × 5 = 20, e 20 − 7 = 13.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q093** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico na figura mostra o esvaziamento linear de um reservatório de 100 L até 40 L em 3 horas. Mantendo o mesmo ritmo, em quantas horas desde o início ele ficará vazio?
+    - A) 4 horas (por que está errada: Após 4 horas ainda restariam 20 L no reservatório.)
+    - B) 4,5 horas (por que está errada: Após 4,5 horas ainda restariam 10 L no reservatório.)
+    - C) 5 horas  **(correta)**
+    - D) 6 horas (por que está errada: 6 horas seria o tempo para uma perda menor que 20 L/h.)
+    - Acerto: Correto! Ele perde (100 − 40) ÷ 3 = 20 L/h. Para perder os 100 L, leva 100 ÷ 20 = 5 horas.
+    - Erro: Calcule a taxa de perda: 60 L em 3 h = 20 L/h. Logo, 100 ÷ 20 = 5 horas.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q094** (verdadeiro ou falso, média, contextualizada, fonte: ia) Considerando os planos da tabela na figura, para exatamente 60 cópias os dois planos cobram o mesmo valor total (R$ 40,00).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! No Plano X: 10 + 0,50 × 60 = 40. No Plano Y: 25 + 0,25 × 60 = 40.
+    - Erro: É verdadeiro: ambos resultam em R$ 40,00 para 60 cópias.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q095** (múltipla escolha, média, fonte: ia) Em qual valor de x a função afim g(x) = −3x + 12 cruza o eixo x (isto é, g(x) = 0)?
+    - A) −4 (por que está errada: Errou o sinal ao passar −3x para o outro lado.)
+    - B) 12 (por que está errada: 12 é o ponto onde a reta cruza o eixo y, não o eixo x.)
+    - C) −12 (por que está errada: −12 não zera a função: g(−12) = 48.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! Fazendo −3x + 12 = 0, temos 3x = 12, logo x = 4.
+    - Erro: Iguale a função a zero: −3x + 12 = 0 → 3x = 12 → x = 4.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q096** (numérica, fácil, contextualizada, fonte: ia) Um técnico cobra R$ 30,00 de taxa fixa mais R$ 20,00 por hora de trabalho. Se a conta final foi de R$ 110,00, quantas horas ele trabalhou? Escreva apenas o número.
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 5,5: Dividiu 110 por 20 sem descontar os R$ 30,00 fixos.
+    - Erro previsto 7: Somou 110 + 30 antes de dividir por 20.
+    - Acerto: Correto! Descontando a taxa fixa: 110 − 30 = 80. Dividindo por 20: 80 ÷ 20 = 4 horas.
+    - Erro: Resolva 20h + 30 = 110 → 20h = 80 → h = 4 horas.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q097** (múltipla escolha, difícil, contextualizada, fonte: ia) O gráfico na figura compara duas transportadoras: A (linha cheia) cobra R$ 40,00 fixos + R$ 20,00 por caixa; B (linha tracejada) cobra R$ 30,00 por caixa, sem taxa fixa. Para qual número de caixas x a transportadora B sai MAIS barata que a A?
+    - A) x > 4 caixas (por que está errada: Acima de 4 caixas, a reta B fica acima da reta A (mais cara).)
+    - B) x < 4 caixas  **(correta)**
+    - C) x = 4 caixas (por que está errada: Em x = 4 caixas, os dois custos são exatamente iguais (R$ 120,00).)
+    - D) Para qualquer número de caixas (por que está errada: A vantagem muda depois do ponto de encontro em x = 4.)
+    - Acerto: Correto! Antes do ponto de encontro (x < 4), a linha tracejada B está abaixo da linha cheia A, sendo mais barata.
+    - Erro: Resolva 30x < 40 + 20x → 10x < 40 → x < 4 caixas.
+    - Obs.: ____________________
+
 ### 9A1.6: Montar equação do 2º grau
 
-54 questões (28 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+59 questões (31 fáceis, 16 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9A1.6_l01: Montar equação do 2º grau
 
@@ -27945,9 +33367,53 @@ Obs.: ____________________
     - Erro: A resposta certa é x² = 36.
     - Obs.: ____________________
 
+- [ ] **9A1.6_q090** (múltipla escolha, difícil, fonte: ia) O trapézio da figura tem bases x e (x + 6) e altura x. Sabendo que sua área é 40 cm², qual equação do 2º grau na forma reduzida modela o problema?
+    - A) x² + 6x − 40 = 0 (por que está errada: Esqueceu de dividir o termo 6x por 2.)
+    - B) x² + 3x − 80 = 0 (por que está errada: Multiplicou 40 por 2, mas também dividiu (2x + 6) por 2 antes.)
+    - C) 2x² + 6x − 40 = 0 (por que está errada: Esqueceu de dividir a soma das bases por 2 na fórmula do trapézio.)
+    - D) x² + 3x − 40 = 0  **(correta)**
+    - Acerto: Correto! A área é [(x + x + 6) × x] ÷ 2 = 40, que simplifica para (x + 3)x = 40, ou seja, x² + 3x − 40 = 0.
+    - Erro: Use a área do trapézio: [(B + b) × h] ÷ 2 = 40. Assim, (2x + 6)x ÷ 2 = 40 → x² + 3x − 40 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q091** (múltipla escolha, média, fonte: ia) O losango da figura tem diagonais medindo x e (x + 4). Se sua área é igual a 48 cm², qual equação reduzida representa essa situação?
+    - A) x² + 4x − 48 = 0 (por que está errada: Esqueceu de multiplicar 48 por 2 ao eliminar o denominador da fórmula.)
+    - B) x² + 4x − 96 = 0  **(correta)**
+    - C) x² + 2x − 96 = 0 (por que está errada: Dividiu apenas o 4 por 2, deixando x² inteiro.)
+    - D) x² − 4x − 96 = 0 (por que está errada: Trocou o sinal do termo 4x para negativo.)
+    - Acerto: Correto! Pela fórmula do losango, x(x + 4) ÷ 2 = 48. Multiplicando por 2: x² + 4x = 96, logo x² + 4x − 96 = 0.
+    - Erro: A área do losango é (D × d) ÷ 2 = 48. Logo, x(x + 4) = 96, que resulta em x² + 4x − 96 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) De uma chapa quadrada de lado x, recortou-se um quadrado de 3 cm × 3 cm no canto, como mostra a figura. Se a área restante é de 55 cm², qual equação modela o problema?
+    - A) x² + 9 = 55 (por que está errada: Somou a área recortada em vez de subtrair.)
+    - B) x² − 3 = 55 (por que está errada: Subtraiu o lado 3 em vez da área 3 × 3 = 9.)
+    - C) x² − 9 = 55  **(correta)**
+    - D) 4x − 9 = 55 (por que está errada: Usou o perímetro (4x) no lugar da área (x²).)
+    - Acerto: Correto! A área inicial é x² e a área retirada é 3² = 9, portanto x² − 9 = 55.
+    - Erro: Subtraia a área do recorte (9) da área do quadrado maior (x²): x² − 9 = 55.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q093** (numérica, fácil, fonte: ia) Escrevendo a equação 2x(x − 3) = 10 na forma geral ax² + bx + c = 0 (com a = 2), qual é o valor do coeficiente b? Escreva apenas o número.
+    - Resposta: **-6** (forma pedida: decimal)
+    - Erro previsto -3: Esqueceu de multiplicar −3 por 2 na distributiva.
+    - Erro previsto 6: Esqueceu o sinal negativo do termo −6x.
+    - Acerto: Correto! Aplicando a distributiva: 2x² − 6x = 10, ou 2x² − 6x − 10 = 0. Logo, b = −6.
+    - Erro: Multiplique 2x por (x − 3): 2x² − 6x − 10 = 0. O coeficiente de x é b = −6.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q094** (múltipla escolha, fácil, contextualizada, fonte: ia) O dobro do quadrado da idade de Carla, somado a 5 anos, é igual a 55 anos. Chamando a idade de Carla de x, qual equação representa essa frase?
+    - A) 2x² + 5 = 55  **(correta)**
+    - B) (2x)² + 5 = 55 (por que está errada: (2x)² representa o quadrado do dobro, não o dobro do quadrado.)
+    - C) x² + 10 = 55 (por que está errada: Somou 2 × 5 em vez de dobrar x².)
+    - D) 2x + 5 = 55 (por que está errada: Esqueceu de elevar x ao quadrado.)
+    - Acerto: Correto! O quadrado de x é x², o dobro é 2x², e somando 5 obtemos 2x² + 5 = 55.
+    - Erro: Traduza parte por parte: dobro (2×) do quadrado (x²) mais 5 igual a 55 → 2x² + 5 = 55.
+    - Obs.: ____________________
+
 ### 9A1.7: Resolver equação do 2º grau
 
-53 questões (25 fáceis, 17 médias, 11 difíceis), 1 lição(ões).
+62 questões (30 fáceis, 20 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9A1.7_l01: Resolver equação do 2º grau
 
@@ -28453,9 +33919,85 @@ Obs.: ____________________
     - Erro: A resposta certa é −6 e 3. Calcule Δ = 9 + 72 = 81 e aplique Bhaskara: (−3 ± 9) ÷ 2.
     - Obs.: ____________________
 
+- [ ] **9A1.7_q089** (verdadeiro ou falso, fácil, fonte: ia) A equação x² − 9 = 0, representada pela parábola da figura, possui exatamente duas raízes reais opostas: −3 e 3.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A curva cruza o eixo x em −3 e 3, pois (−3)² − 9 = 0 e 3² − 9 = 0.
+    - Erro: É verdadeiro: resolvendo x² = 9, obtemos x = −3 e x = 3.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q090** (múltipla escolha, média, fonte: ia) Com base na tabela da figura, quais são as duas raízes da equação x² − 4x − 5 = 0?
+    - A) −2 e 0 (por que está errada: Para x = −2, o resultado da expressão é 7, não 0.)
+    - B) 0 e 5 (por que está errada: Para x = 0, o resultado da expressão é −5, não 0.)
+    - C) 1 e 5 (por que está errada: Para x = 1, 1 − 4 − 5 = −8 ≠ 0.)
+    - D) −1 e 5  **(correta)**
+    - Acerto: Correto! As raízes são os valores de x que zeram a expressão: x = −1 e x = 5.
+    - Erro: Procure na tabela as linhas em que a segunda coluna é 0: x = −1 e x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q091** (múltipla escolha, fácil, contextualizada, fonte: ia) No triângulo retângulo da figura, os catetos medem x e (x + 1) e a hipotenusa mede 5. Sabendo que x² + (x + 1)² = 25, qual é o valor positivo de x?
+    - A) 3  **(correta)**
+    - B) 4 (por que está errada: 4 é o valor do outro cateto (x + 1), não de x.)
+    - C) 2 (por que está errada: Para x = 2, 2² + 3² = 13 ≠ 25.)
+    - D) 5 (por que está errada: 5 é a medida da hipotenusa.)
+    - Acerto: Correto! Substituindo x = 3: 3² + 4² = 9 + 16 = 25.
+    - Erro: A resposta certa é x = 3, formando o triângulo pitagórico 3, 4 e 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q092** (numérica, fácil, fonte: ia) Qual é o valor da maior raiz da equação x² − 11x + 18 = 0? Escreva apenas o número.
+    - Resposta: **9** (forma pedida: decimal)
+    - Erro previsto 2: Informou a menor raiz em vez da maior.
+    - Erro previsto 11: Informou a soma das raízes em vez da maior raiz.
+    - Acerto: Correto! As raízes são 2 e 9 (2 + 9 = 11 e 2 × 9 = 18). A maior raiz é 9.
+    - Erro: Fatorando (x − 2)(x − 9) = 0, as raízes são 2 e 9. A maior é 9.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q093** (múltipla escolha, média, fonte: ia) A tabela na figura mostra os coeficientes a, b e c de uma equação do 2º grau. Qual é o produto das duas raízes dessa equação?
+    - A) −10 (por que está errada: −10 é o coeficiente b.)
+    - B) 10 (por que está errada: 10 é a soma das raízes (−b ÷ a), não o produto.)
+    - C) 21  **(correta)**
+    - D) −21 (por que está errada: Trocou o sinal na fórmula do produto P = c ÷ a.)
+    - Acerto: Correto! Pelas relações de Girard, o produto das raízes é c ÷ a = 21 ÷ 1 = 21.
+    - Erro: Use P = c ÷ a = 21 ÷ 1 = 21.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q094** (múltipla escolha, fácil, fonte: ia) Qual é o conjunto solução da equação incompleta 5x² − 20x = 0?
+    - A) {−4, 0} (por que está errada: Trocou o sinal ao resolver x − 4 = 0.)
+    - B) {0, 4}  **(correta)**
+    - C) {−2, 2} (por que está errada: Resolveu como se fosse 5x² − 20 = 0.)
+    - D) {0, 5} (por que está errada: Confundiu o coeficiente 5 com a raiz 4.)
+    - Acerto: Correto! Fatorando: 5x(x − 4) = 0, logo x = 0 ou x = 4.
+    - Erro: Coloque 5x em evidência: 5x(x − 4) = 0. As soluções são 0 e 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q095** (múltipla escolha, fácil, contextualizada, fonte: ia) Um canteiro quadrado de lado x metros tem área de 64 m² (x² = 64). Por ser uma medida de comprimento, qual é o único valor aceito para x?
+    - A) 8 m  **(correta)**
+    - B) −8 m (por que está errada: Um lado de canteiro não pode ter medida negativa.)
+    - C) 32 m (por que está errada: Dividiu 64 por 2 em vez de tirar a raiz quadrada.)
+    - D) 16 m (por que está errada: Dividiu 64 por 4 (como se fosse perímetro).)
+    - Acerto: Correto! Embora x² = 64 tenha raízes −8 e 8, apenas x = 8 m faz sentido como medida de lado.
+    - Erro: A raiz positiva de 64 é 8, pois 8 × 8 = 64.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q096** (numérica, difícil, contextualizada, fonte: ia) O retângulo da figura tem lados (x + 3) e (x − 1) e área igual a 32 m². Sabendo que x é positivo, qual é o valor de x? Escreva apenas o número.
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto -7: Informou a raiz negativa, que não serve para medir um lado.
+    - Erro previsto 4: Informou a altura (x − 1) em vez de x.
+    - Acerto: Correto! (x + 3)(x − 1) = 32 → x² + 2x − 35 = 0. As raízes são −7 e 5; como x > 0, temos x = 5.
+    - Erro: Expanda (x + 3)(x − 1) = 32 para obter x² + 2x − 35 = 0. A raiz positiva é x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q097** (múltipla escolha, média, fonte: ia) Resolvendo a equação (x + 2)² = 25, quais são os dois valores reais de x?
+    - A) 3 e 7 (por que está errada: Esqueceu a solução negativa x + 2 = −5.)
+    - B) −7 e 3  **(correta)**
+    - C) −3 e 7 (por que está errada: Trocou os sinais ao passar +2 para o outro lado.)
+    - D) −5 e 5 (por que está errada: São os valores de (x + 2), não de x.)
+    - Acerto: Correto! Extraindo a raiz: x + 2 = 5 (dando x = 3) ou x + 2 = −5 (dando x = −7).
+    - Erro: Faça x + 2 = ±5: para +5, x = 3; para −5, x = −7.
+    - Obs.: ____________________
+
 ### 9A2.4: Problemas com equação do 2º grau
 
-53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+58 questões (30 fáceis, 16 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9A2.4_l01: Problemas com equação do 2º grau
 
@@ -28945,6 +34487,50 @@ Obs.: ____________________
     - D) 25 m (por que está errada: Dividiu a área 50 por 2 sem resolver a equação do 2º grau.)
     - Acerto: Correto! De x(x + 5) = 50, temos x² + 5x − 50 = 0, cuja raiz positiva é x = 5 m. Logo, o comprimento é 5 + 5 = 10 m.
     - Erro: A resposta certa é 10 m. Resolva x² + 5x − 50 = 0 para achar x = 5 m e depois some 5 para obter o comprimento.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q089** (múltipla escolha, fácil, contextualizada, fonte: ia) Um salão é formado por dois ambientes quadrados iguais de lado x, unidos lado a lado, como na figura. Se a área total é de 98 m², qual é a medida x do lado de cada quadrado?
+    - A) 6 m (por que está errada: Para x = 6, 2 × 6² = 72 ≠ 98.)
+    - B) 8 m (por que está errada: Para x = 8, 2 × 8² = 128 ≠ 98.)
+    - C) 7 m  **(correta)**
+    - D) 9 m (por que está errada: Para x = 9, 2 × 9² = 162 ≠ 98.)
+    - Acerto: Correto! Temos 2x² = 98, logo x² = 49. Como x > 0, x = 7 m.
+    - Erro: Divida a área por 2: x² = 49, portanto x = 7 m.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q090** (múltipla escolha, fácil, fonte: ia) Um número positivo x é tal que o seu quadrado diminuído do seu quádruplo é igual a zero (x² − 4x = 0). Qual é esse número?
+    - A) 2 (por que está errada: 2² − 4 × 2 = −4 ≠ 0.)
+    - B) 4  **(correta)**
+    - C) 8 (por que está errada: 8² − 4 × 8 = 32 ≠ 0.)
+    - D) 16 (por que está errada: 16 é o quadrado de 4, não o valor de x.)
+    - Acerto: Correto! Fatorando x(x − 4) = 0, as raízes são 0 e 4. Como o número é positivo, x = 4.
+    - Erro: Coloque x em evidência: x(x − 4) = 0. O valor positivo é x = 4.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q091** (numérica, difícil, contextualizada, fonte: ia) De uma folha retangular de 14 cm × 10 cm, recortam-se quatro quadrados iguais de lado x nos cantos (como na figura) para montar uma caixa aberta cuja base tem área de 60 cm². Qual deve ser o valor de x (em cm)? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 10: Informou a outra raiz da equação, que é impossível pois 10 cm já é a largura da folha.
+    - Erro previsto 4: Informou 2x em vez de x.
+    - Acerto: Correto! A base mede (14 − 2x) por (10 − 2x). Resolvendo (14 − 2x)(10 − 2x) = 60, obtemos x = 2 cm.
+    - Erro: Monte (14 − 2x)(10 − 2x) = 60. Testando x = 2: 10 × 6 = 60 cm².
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) Um auditório tem (x + 1) cadeiras em cada uma das x fileiras, totalizando 56 cadeiras (x² + x = 56). Quantas fileiras (x > 0) há no auditório?
+    - A) 6 (por que está errada: 6² + 6 = 42 ≠ 56.)
+    - B) 8 (por que está errada: 8² + 8 = 72 ≠ 56.)
+    - C) 9 (por que está errada: 9² + 9 = 90 ≠ 56.)
+    - D) 7  **(correta)**
+    - Acerto: Correto! Como x(x + 1) = 56 e 7 × 8 = 56, temos x = 7 fileiras.
+    - Erro: Procure dois números positivos consecutivos cujo produto seja 56: 7 × 8 = 56, logo x = 7.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q093** (múltipla escolha, média, contextualizada, fonte: ia) Um jardim em forma de trapézio retângulo tem bases x e (x + 4), altura x e área de 35 m², como na figura. Quanto mede a altura x desse jardim?
+    - A) 5 m  **(correta)**
+    - B) 6 m (por que está errada: Para x = 6, área = (6 + 10) × 6 ÷ 2 = 48 ≠ 35.)
+    - C) 7 m (por que está errada: Para x = 7, área = (7 + 11) × 7 ÷ 2 = 63 ≠ 35.)
+    - D) 4 m (por que está errada: Para x = 4, área = (4 + 8) × 4 ÷ 2 = 24 ≠ 35.)
+    - Acerto: Correto! A área é [(x + x + 4) × x] ÷ 2 = 35 → x(x + 2) = 35. Como 5 × 7 = 35, x = 5 m.
+    - Erro: Use a fórmula do trapézio: (x + 2)x = 35 → x² + 2x − 35 = 0. A raiz positiva é x = 5 m.
     - Obs.: ____________________
 
 ### 9G2.2: Construir figuras com condições dadas
@@ -30645,10 +36231,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O que é "tabulação" em uma pesquisa?
-    - A) Inventar novos dados (por que está errada: Errado.)
-    - B) Jogar os dados fora (por que está errada: Errado.)
+    - A) Inventar novos dados (por que está errada: Tabular é contar e organizar os dados já coletados em tabelas, não inventá-los.)
+    - B) Jogar os dados fora (por que está errada: Tabular é organizar os dados coletados em tabelas, não descartá-los.)
     - C) Organizar os dados coletados em tabelas  **(correta)**
-    - D) Fazer propaganda (por que está errada: Errado.)
+    - D) Fazer propaganda (por que está errada: Tabular é organizar as respostas em tabelas para análise, não fazer propaganda.)
     - Acerto: Correto! Tabular significa contar e dispor as respostas em tabelas.
     - Erro: Tabulação facilita a leitura e os cálculos.
     - Obs.: ____________________
@@ -31119,10 +36705,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Dizer "em média o brasileiro tem 2 filhos" significa que:
-    - A) ninguém tem 1 filho (por que está errada: Falso.)
-    - B) toda família tem exatamente 2 filhos (por que está errada: Falso.)
+    - A) ninguém tem 1 filho (por que está errada: A média permite valores menores que 2; há famílias com 1 filho.)
+    - B) toda família tem exatamente 2 filhos (por que está errada: A média resume o conjunto, mas cada família pode ter quantidades diferentes.)
     - C) é um resumo numérico, não uma regra para toda família  **(correta)**
-    - D) ninguém tem 3 filhos (por que está errada: Falso.)
+    - D) ninguém tem 3 filhos (por que está errada: A média permite valores maiores que 2; há famílias com 3 ou mais filhos.)
     - Acerto: Correto! A média resume o conjunto sem descrever cada caso individual.
     - Erro: Há famílias com 0, 1, 2, 3 ou mais filhos.
     - Obs.: ____________________
@@ -31166,8 +36752,8 @@ Obs.: ____________________
     - Figura: tabela
     - A) Porque a taxa de Y (80%) é maior que a de X (40%)  **(correta)**
     - B) Porque X tem menos alunos (por que está errada: X tem mais alunos (200 contra 75).)
-    - C) Porque 60 > 80 (por que está errada: Falso.)
-    - D) Porque tabelas não mostram aprovação (por que está errada: Mostram.)
+    - C) Porque 60 > 80 (por que está errada: 80 é maior que 60, não o contrário.)
+    - D) Porque tabelas não mostram aprovação (por que está errada: A tabela mostra os aprovados e o total de alunos, permitindo calcular a taxa.)
     - Acerto: Correto! X: 80/200 = 40%; Y: 60/75 = 80%.
     - Erro: Comparar absolutos sem considerar o total induz ao erro.
     - Obs.: ____________________

@@ -1000,9 +1000,9 @@
     "explicacao_acerto": "Correto! A média resume o conjunto sem descrever cada caso individual.",
     "explicacao_erro": "Há famílias com 0, 1, 2, 3 ou mais filhos.",
     "explicacao_alternativas": {
-      "B": "Falso.",
-      "A": "Falso.",
-      "D": "Falso."
+      "B": "A média resume o conjunto, mas cada família pode ter quantidades diferentes.",
+      "A": "A média permite valores menores que 2; há famílias com 1 filho.",
+      "D": "A média permite valores maiores que 2; há famílias com 3 ou mais filhos."
     }
   },
   {
@@ -1131,8 +1131,8 @@
     "explicacao_erro": "Comparar absolutos sem considerar o total induz ao erro.",
     "explicacao_alternativas": {
       "B": "X tem mais alunos (200 contra 75).",
-      "C": "Falso.",
-      "D": "Mostram."
+      "C": "80 é maior que 60, não o contrário.",
+      "D": "A tabela mostra os aprovados e o total de alunos, permitindo calcular a taxa."
     },
     "figura": {
       "molde": "tabela",

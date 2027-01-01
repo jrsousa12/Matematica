@@ -15,7 +15,8 @@ await page.waitForSelector('[data-formato]');
 // na missão errar mostra a resposta direto (sem nova tentativa); erra só 3 questões de múltipla escolha ou numéricas
 const errados = [];
 for (let i = 0; i < 30 && await page.locator('[data-formato]').count(); i++) {
-  const sess = (await P.ler('config', 'sessao_atual')).value;
+  const sess = (await P.ler('config', 'sessao_atual'))?.value;
+  if (!sess?.corrente) break; // a sessão acabou e a última tela ainda não trocou para o Resultado (computador cheio)
   const q = await P.ler('questoes_hab', sess.corrente.questao_id);
   const errar = errados.length < 3 && q.tipo !== 'verdadeiro_falso';
   if (errar) errados.push(q.id);

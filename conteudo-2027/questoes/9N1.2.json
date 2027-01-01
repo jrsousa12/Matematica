@@ -1824,5 +1824,1471 @@
     },
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9N1.2_q101",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Some as fichas da figura em dois passos.",
+    "imagem": {
+      "descricao": "Quatro fichas circulares com valores 1, 1, 0,5 e 0,25.",
+      "arquivo": "9N1.2_q101.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Qual é a soma das duas fichas menores (0,5 e 0,25)?",
+      "Qual é o total das quatro fichas juntas?"
+    ],
+    "correta": [
+      "0,75",
+      "2,75"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "1 + 1 + 0,5 + 0,25",
+    "explicacao_acerto": "Correto! 0,5 + 0,25 = 0,75; somando com 1 + 1 = 2, temos 2,75.",
+    "explicacao_erro": "Some 0,5 + 0,25 = 0,75 e depois acrescente 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q102",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No quadro da figura há ordens com mais de 9. Ligue cada linha ao número decimal composto corretamente.",
+    "imagem": {
+      "descricao": "Quadro de ordens com trocas: A tem 1 unid., 12 déc., 5 cent.; B tem 15 déc. e 30 cent.; C tem 2 unid., 4 déc. e 18 cent.",
+      "arquivo": "9N1.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Linha A",
+        "2,25"
+      ],
+      [
+        "Linha B",
+        "1,8"
+      ],
+      [
+        "Linha C",
+        "2,58"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A: 1 + 1,2 + 0,05 = 2,25; B: 1,5 + 0,30 = 1,8; C: 2 + 0,4 + 0,18 = 2,58.",
+    "explicacao_erro": "Converta cada ordem em decimal (décimos × 0,1; centésimos × 0,01) e some.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q103",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O quadro da figura mostra 2,35. Se somarmos 10 centésimos a esse número, qual algarismo mudará?",
+    "imagem": {
+      "descricao": "Quadro de ordens mostrando 2 unidades, 3 décimos e 5 centésimos.",
+      "arquivo": "9N1.2_q103.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Apenas os centésimos",
+      "Apenas os décimos (de 3 para 4)",
+      "Apenas as unidades",
+      "Todas as três ordens"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "10 centésimos equivalem a 1 décimo, então o 5 não muda.",
+      "C": "Não completa uma unidade inteira.",
+      "D": "Apenas os décimos aumentam em 1."
+    },
+    "explicacao_acerto": "Correto! 10 centésimos = 1 décimo (0,10). Assim, 2,35 + 0,10 = 2,45.",
+    "explicacao_erro": "Troque 10 centésimos por 1 décimo: só a coluna dos décimos muda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q104",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Lucas compôs o número a partir da tabela de fichas da figura. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Tabela de fichas: 3 fichas de 10; 14 fichas de 0,1; 5 fichas de 0,01.",
+      "arquivo": "9N1.2_q104.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "3 × 10 = 30.",
+      "14 × 0,1 = 1,4.",
+      "5 × 0,01 = 0,5.",
+      "Somando tudo: 30 + 1,4 + 0,5 = 31,9."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "3 × 10 = 30 está correto.",
+      "2": "14 × 0,1 = 1,4 está correto.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! 5 × 0,01 = 0,05, e não 0,5. O total correto é 31,45.",
+    "explicacao_erro": "Cinco centésimos escreve-se 0,05, dando 31,45.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q105",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada barra da figura vale 1 inteiro dividido em 10 décimos. Ligue cada linha à composição aditiva correta.",
+    "imagem": {
+      "descricao": "Três linhas com duas barras unitárias de 10 partes: A tem 1 inteiro e 2 décimos; B tem 1 e 6 décimos; C tem 1 e 9 décimos.",
+      "arquivo": "9N1.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Linha A",
+        "1 + 0,2"
+      ],
+      [
+        "Linha B",
+        "1 + 0,6"
+      ],
+      [
+        "Linha C",
+        "1 + 0,9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada linha tem 1 barra inteira mais 2, 6 e 9 décimos respectivamente.",
+    "explicacao_erro": "Conte os inteiros e adicione os décimos hachurados da segunda barra.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q106",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os cartões da figura em ordem crescente de valor total.",
+    "imagem": {
+      "descricao": "Quatro cartões com somas: A = 2 + 0,4; B = 1 + 0,9; C = 3 + 0,1; D = 2 + 0,8.",
+      "arquivo": "9N1.2_q106.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! B = 1,9 < A = 2,4 < D = 2,8 < C = 3,1.",
+    "explicacao_erro": "Calcule cada soma antes de ordenar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q107",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque os valores dos cartões da figura em ordem decrescente (do maior valor em reais para o menor).",
+    "imagem": {
+      "descricao": "Quatro cartões com composições de reais: A (1 + 0,20), B (0,50 + 0,25), C (2 + 0,05) e D (1 + 0,50).",
+      "arquivo": "9N1.2_q107.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! C (2,05) > D (1,50) > A (1,20) > B (0,75).",
+    "explicacao_erro": "Some os valores de cada cartão: 2,05; 1,50; 1,20 e 0,75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q108",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Bianca decompôs o número do quadro da figura em multiplicações. Toque na linha em que ela errou.",
+    "imagem": {
+      "descricao": "Quadro de ordens decimais mostrando 4 unidades, 0 décimos, 7 centésimos e 2 milésimos.",
+      "arquivo": "9N1.2_q108.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "4 unidades = 4 × 1.",
+      "0 décimos = 0 × 0,1.",
+      "7 centésimos = 7 × 0,001.",
+      "2 milésimos = 2 × 0,001."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "4 × 1 representa 4 unidades.",
+      "2": "0 × 0,1 representa 0 décimos.",
+      "4": "2 × 0,001 representa 2 milésimos."
+    },
+    "explicacao_acerto": "Correto! Centésimos multiplicam por 0,01, não por 0,001.",
+    "explicacao_erro": "A ordem dos centésimos vale 0,01: 7 × 0,01.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q109",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada decomposição aditiva ao número correspondente.",
+    "correta": [
+      [
+        "5 + 0,4",
+        "5,4"
+      ],
+      [
+        "5 + 0,04",
+        "5,04"
+      ],
+      [
+        "5 + 0,004",
+        "5,004"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0,4 ocupa décimos, 0,04 centésimos e 0,004 milésimos.",
+    "explicacao_erro": "Observe a posição do 4 em cada parcela.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q110",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Rafael somou as moedas da tabela da figura. Toque na linha em que ele errou.",
+    "imagem": {
+      "descricao": "Tabela de moedas: 3 de R$ 1,00; 4 de R$ 0,50; 2 de R$ 0,05.",
+      "arquivo": "9N1.2_q110.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "3 × 1,00 = 3,00.",
+      "4 × 0,50 = 2,00.",
+      "2 × 0,05 = 1,00.",
+      "Total no cofrinho: R$ 6,00."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Três moedas de R$ 1,00 somam R$ 3,00.",
+      "2": "Quatro moedas de R$ 0,50 somam R$ 2,00.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! 2 × 0,05 = 0,10 (dez centavos), não R$ 1,00. O total é R$ 5,10.",
+    "explicacao_erro": "Duas moedas de 5 centavos valem R$ 0,10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q111",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Componha 6 × 10 + 3 × 0,1 + 9 × 0,01 em dois passos.",
+    "passos": [
+      "Qual é o valor de 6 × 10?",
+      "Qual é o número decimal final somando tudo?"
+    ],
+    "correta": [
+      "60",
+      "60,39"
+    ],
+    "formas": [
+      null,
+      "decimal"
+    ],
+    "conta": "6 × 10 + 3 × 0,1 + 9 × 0,01",
+    "explicacao_acerto": "Correto! 60 + 0,3 + 0,09 = 60,39.",
+    "explicacao_erro": "Multiplique cada termo e some: 60 + 0,3 + 0,09 = 60,39.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q112",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Natália compôs as fichas da tabela da figura. Toque na linha em que ela errou.",
+    "imagem": {
+      "descricao": "Tabela de fichas decimais: 15 de 0,1; 8 de 0,01; 25 de 0,001.",
+      "arquivo": "9N1.2_q112.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "15 × 0,1 = 1,5.",
+      "8 × 0,01 = 0,08.",
+      "25 × 0,001 = 0,025.",
+      "Somando tudo: 1,5 + 0,08 + 0,025 = 1,505."
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "15 décimos = 1,5.",
+      "2": "8 centésimos = 0,08.",
+      "3": "25 milésimos = 0,025."
+    },
+    "explicacao_acerto": "Correto! 0,08 + 0,025 = 0,105, então 1,5 + 0,105 = 1,605.",
+    "explicacao_erro": "Alinhe as casas decimais: 1,500 + 0,080 + 0,025 = 1,605.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q113",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número à sua decomposição correta.",
+    "correta": [
+      [
+        "1,25",
+        "1 + 0,2 + 0,05"
+      ],
+      [
+        "2,15",
+        "2 + 0,1 + 0,05"
+      ],
+      [
+        "5,12",
+        "5 + 0,1 + 0,02"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada algarismo é multiplicado pelo valor de sua ordem.",
+    "explicacao_erro": "Separe unidades, décimos e centésimos em cada número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q114",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número decimal formado por 9 + 0,5 + 0,02 é ___.",
+    "alternativas": [
+      "9,502",
+      "9,052",
+      "9,52",
+      "9,7"
+    ],
+    "correta": "C",
+    "conta": "9 + 0,5 + 0,02",
+    "explicacao_alternativas": {
+      "A": "Colocou o 2 na casa dos milésimos.",
+      "B": "Deslocou décimos e centésimos uma casa para a direita.",
+      "D": "Somou 5 e 2 na mesma casa decimal."
+    },
+    "explicacao_acerto": "Correto! 9 + 0,5 + 0,02 = 9,52.",
+    "explicacao_erro": "0,5 vai nos décimos e 0,02 vai nos centésimos: 9,52.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q115",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto da reta numérica da figura à sua decomposição aditiva.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 3 dividida em quintos (0,2 cada intervalo), com A em 0,4; B em 1,6; C em 2,2.",
+      "arquivo": "9N1.2_q115.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Ponto A",
+        "2 × 0,2"
+      ],
+      [
+        "Ponto B",
+        "1 + 3 × 0,2"
+      ],
+      [
+        "Ponto C",
+        "2 + 0,2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada pequeno intervalo vale 0,2: A = 0,4; B = 1,6; C = 2,2.",
+    "explicacao_erro": "Multiplique o número de divisões após o inteiro por 0,2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q116",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela da figura mostra quantas moedas há em três caixas. Ligue cada caixa ao valor total em reais.",
+    "imagem": {
+      "descricao": "Tabela com moedas em três caixas: A (2, 3, 2, 0), B (1, 4, 5, 1) e C (3, 1, 1, 4) nos valores R$ 1; R$ 0,50; R$ 0,10; R$ 0,05.",
+      "arquivo": "9N1.2_q116.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Caixa A",
+        "R$ 3,70"
+      ],
+      [
+        "Caixa B",
+        "R$ 3,55"
+      ],
+      [
+        "Caixa C",
+        "R$ 3,80"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = R$ 3,70; B = R$ 3,55; C = R$ 3,80.",
+    "explicacao_erro": "Multiplique cada quantidade pelo valor da coluna e some na horizontal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q117",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Clara decompôs 14,08 em adições e multiplicações. Toque na linha em que ela errou.",
+    "linhas": [
+      "1 × 10 = 10.",
+      "4 × 1 = 4.",
+      "8 × 0,1 = 0,8.",
+      "Total: 10 + 4 + 0,8 = 14,8."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "1 dezena = 10.",
+      "2": "4 unidades = 4.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! O algarismo 8 está nos centésimos: 8 × 0,01 = 0,08.",
+    "explicacao_erro": "Multiplique 8 por 0,01 para obter 0,08.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q118",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Componha 4 × 1 + 7 × 0,1 + 5 × 0,001 em dois passos.",
+    "passos": [
+      "Qual é o valor de 7 × 0,1 + 5 × 0,001?",
+      "Qual é o número decimal completo?"
+    ],
+    "correta": [
+      "0,705",
+      "4,705"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "4 + 0,7 + 0,005",
+    "explicacao_acerto": "Correto! 0,7 + 0,005 = 0,705; somando 4, temos 4,705.",
+    "explicacao_erro": "Mantenha o zero dos centésimos: 4,705.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q119",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No quadro da figura está 1,45. Se trocarmos 1 unidade inteira por 10 décimos, quantos décimos ficarão ao todo nessa coluna?",
+    "imagem": {
+      "descricao": "Quadro de ordens indicando 1 unidade, 4 décimos e 5 centésimos.",
+      "arquivo": "9N1.2_q119.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10",
+      "14",
+      "40",
+      "145"
+    ],
+    "correta": "B",
+    "conta": "10 + 4",
+    "explicacao_alternativas": {
+      "A": "Esqueceu os 4 décimos que já estavam lá.",
+      "C": "Multiplicou 4 por 10 em vez de somar 10.",
+      "D": "Esse seria o total em centésimos."
+    },
+    "explicacao_acerto": "Correto! 10 + 4 = 14 décimos.",
+    "explicacao_erro": "Some os 10 décimos vindos da unidade aos 4 décimos existentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q120",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Vitor quis compor 8 décimos + 3 centésimos. Toque na linha em que ele errou.",
+    "linhas": [
+      "8 décimos equivalem a 0,8.",
+      "3 centésimos equivalem a 0,03.",
+      "Somando os algarismos, obtemos 0,11.",
+      "Portanto, o número é onze centésimos."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "8 décimos = 0,8.",
+      "2": "3 centésimos = 0,03.",
+      "4": "Segue o resultado da linha 3."
+    },
+    "explicacao_acerto": "Correto! É preciso alinhar a vírgula: 0,80 + 0,03 = 0,83.",
+    "explicacao_erro": "Escreva 0,8 como 0,80 antes de somar 0,03: dá 0,83.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q121",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Cada barra da figura vale 1 unidade dividida em 10 décimos. O número composto pelas duas barras hachuradas é ___.",
+    "imagem": {
+      "descricao": "Duas barras unitárias de 10 partes: a barra 1 inteiramente hachurada e a barra 2 com 7 partes hachuradas.",
+      "arquivo": "9N1.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,17",
+      "1,07",
+      "17",
+      "1,7"
+    ],
+    "correta": "D",
+    "conta": "1 + 0,7",
+    "explicacao_alternativas": {
+      "A": "Colocou 1 inteiro como 1 décimo.",
+      "B": "Colocou 7 décimos como 7 centésimos.",
+      "C": "Não dividiu por 10."
+    },
+    "explicacao_acerto": "Correto! 1 + 0,7 = 1,7.",
+    "explicacao_erro": "Uma barra inteira (1) mais sete décimos (0,7) formam 1,7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q122",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela da figura mostra 2 fichas de 0,1 e 10 fichas de 0,01. Se juntarmos todas elas em um único número, qual será o resultado?",
+    "imagem": {
+      "descricao": "Tabela mostrando 2 fichas de 0,1 e 10 fichas de 0,01.",
+      "arquivo": "9N1.2_q122.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,21",
+      "0,12",
+      "0,3",
+      "1,2"
+    ],
+    "correta": "C",
+    "conta": "2 × 0,1 + 10 × 0,01",
+    "explicacao_alternativas": {
+      "A": "Escreveu 2 e 10 juntos sem reagrupar.",
+      "B": "Inverteu as quantidades das fichas.",
+      "D": "Multiplicou 10 × 0,01 como se fosse 1 inteiro."
+    },
+    "explicacao_acerto": "Correto! 10 × 0,01 = 0,1; assim, 0,2 + 0,1 = 0,3.",
+    "explicacao_erro": "10 centésimos valem 1 décimo: 0,2 + 0,1 = 0,3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q123",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Calcule o valor total do dinheiro da tabela da figura em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de dinheiro: 2 cédulas de R$ 5,00; 3 moedas de R$ 0,50; 4 moedas de R$ 0,10.",
+      "arquivo": "9N1.2_q123.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quanto somam apenas as moedas?",
+      "Qual é o total em reais somando cédulas e moedas?"
+    ],
+    "correta": [
+      "1,9",
+      "11,9"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "2 × 5 + 3 × 0,5 + 4 × 0,1",
+    "explicacao_acerto": "Correto! Moedas: 1,50 + 0,40 = 1,90; cédulas: 10,00; total R$ 11,90.",
+    "explicacao_erro": "Some 1,5 + 0,4 = 1,9 e depois acrescente 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q124",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A soma 20 + 0,8 + 0,01 forma o número ___.",
+    "alternativas": [
+      "20,81",
+      "20,081",
+      "2,81",
+      "20,9"
+    ],
+    "correta": "A",
+    "conta": "20 + 0,8 + 0,01",
+    "explicacao_alternativas": {
+      "B": "Deslocou a parte decimal uma casa à direita.",
+      "C": "Perdeu o zero das unidades.",
+      "D": "Somou 8 décimos e 1 centésimo como se fossem da mesma ordem."
+    },
+    "explicacao_acerto": "Correto! 20 + 0,8 + 0,01 = 20,81.",
+    "explicacao_erro": "Posicione 8 nos décimos e 1 nos centésimos: 20,81.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q125",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Coloque os cartões da figura em ordem crescente do valor resultante.",
+    "imagem": {
+      "descricao": "Quatro cartões: A (2×0,5 + 0,1), B (1 + 15×0,01), C (12 × 0,1) e D (0,9 + 2×0,02).",
+      "arquivo": "9N1.2_q125.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! D = 0,94 < A = 1,10 < B = 1,15 < C = 1,20.",
+    "explicacao_erro": "Calcule: A = 1,1; B = 1,15; C = 1,2 e D = 0,94.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q126",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na decomposição 7,34 = 7 + 0,3 + ___, o valor que falta é:",
+    "alternativas": [
+      "0,04",
+      "0,4",
+      "4",
+      "0,004"
+    ],
+    "correta": "A",
+    "conta": "7,34 - 7 - 0,3",
+    "explicacao_alternativas": {
+      "B": "Seria 7,7.",
+      "C": "Seria 11,3.",
+      "D": "Seria 7,304."
+    },
+    "explicacao_acerto": "Correto! O algarismo 4 está na casa dos centésimos: 0,04.",
+    "explicacao_erro": "Subtraia 7,3 de 7,34 para achar 0,04.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q127",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as quantidades em ordem crescente.",
+    "correta": [
+      "0,2 + 0,01",
+      "0,3 + 0,05",
+      "0,5 + 0,1",
+      "0,8 + 0,09"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 0,21 < 0,35 < 0,60 < 0,89.",
+    "explicacao_erro": "Some cada expressão antes de comparar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q128",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as ordens decimais em ordem decrescente (da maior para a menor).",
+    "correta": [
+      "10",
+      "1",
+      "0,1",
+      "0,01"
+    ],
+    "explicacao_acerto": "Correto! Dezena > unidade > décimo > centésimo.",
+    "explicacao_erro": "Cada ordem à direita vale dez vezes menos que a anterior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q129",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada linha da tabela de frações decimais da figura ao número correspondente.",
+    "imagem": {
+      "descricao": "Tabela de frações decimais: A (4 déc., 0 cent., 5 mil.); B (7 cent., 2 mil.); C (6 déc., 3 cent.).",
+      "arquivo": "9N1.2_q129.svg",
+      "fonte": "gemini"
+    },
+    "correta": [
+      [
+        "Linha A",
+        "0,405"
+      ],
+      [
+        "Linha B",
+        "0,072"
+      ],
+      [
+        "Linha C",
+        "0,63"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = 0,405; B = 0,072; C = 0,63.",
+    "explicacao_erro": "Respeite os zeros nas ordens vazias.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q130",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule 2 × 1 + 6 × 0,01 em dois passos.",
+    "passos": [
+      "Quanto vale 6 × 0,01?",
+      "Qual é o resultado final da composição?"
+    ],
+    "correta": [
+      "0,06",
+      "2,06"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "2 + 6 × 0,01",
+    "explicacao_acerto": "Correto! 6 × 0,01 = 0,06; somando 2 dá 2,06.",
+    "explicacao_erro": "Seis centésimos = 0,06; logo 2 + 0,06 = 2,06.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q131",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto M pode ser escrito como a composição ___.",
+    "imagem": {
+      "descricao": "Reta numérica de 1 a 2 dividida em décimos com o ponto M no sétimo traço após o 1.",
+      "arquivo": "9N1.2_q131.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "1 + 0,07",
+      "1 + 7",
+      "1,07",
+      "1 + 7 × 0,1"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Representa 1,07.",
+      "B": "Representa 8.",
+      "C": "Representa um inteiro e sete centésimos."
+    },
+    "explicacao_acerto": "Correto! M está em 1,7 = 1 + 7 × 0,1.",
+    "explicacao_erro": "Cada divisão vale 0,1: 1 + 7 × 0,1 = 1,7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q132",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As fichas da figura somam 2,21. Se substituirmos uma ficha de 0,1 por 10 fichas de 0,01, o valor total:",
+    "imagem": {
+      "descricao": "Cinco fichas circulares com valores: duas de 1, duas de 0,1 e uma de 0,01.",
+      "arquivo": "9N1.2_q132.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Permanece igual (2,21)",
+      "Aumenta para 2,31",
+      "Diminui para 2,11",
+      "Dobra de valor"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10 fichas de 0,01 valem exatamente 0,1.",
+      "C": "Não houve perda de valor na troca.",
+      "D": "Foi apenas uma troca equivalente."
+    },
+    "explicacao_acerto": "Correto! 10 × 0,01 = 0,1, então a troca conserva o valor total de 2,21.",
+    "explicacao_erro": "Trocar 1 décimo por 10 centésimos não muda o número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q133",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Componha o número do quadro da figura em dois passos.",
+    "imagem": {
+      "descricao": "Quadro de ordens indicando 2 dezenas, 3 unidades e 12 décimos.",
+      "arquivo": "9N1.2_q133.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quanto valem 12 décimos na forma decimal?",
+      "Qual é o número decimal final?"
+    ],
+    "correta": [
+      "1,2",
+      "24,2"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "20 + 3 + 12 × 0,1",
+    "explicacao_acerto": "Correto! 12 décimos = 1,2; somando 20 + 3 = 23, obtemos 24,2.",
+    "explicacao_erro": "20 + 3 + 1,2 = 24,2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q134",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se multiplicarmos cada parcela da decomposição 3 + 0,5 por 10, que número obtemos?",
+    "alternativas": [
+      "3,5",
+      "30,5",
+      "3,50",
+      "35"
+    ],
+    "correta": "D",
+    "conta": "(3 + 0,5) × 10",
+    "explicacao_alternativas": {
+      "A": "Não multiplicou por 10.",
+      "B": "Multiplicou apenas o 3 por 10.",
+      "C": "Apenas acrescentou um zero à direita."
+    },
+    "explicacao_acerto": "Correto! 3 × 10 = 30 e 0,5 × 10 = 5; total 35.",
+    "explicacao_erro": "Multiplique as duas parcelas por 10: 30 + 5 = 35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q135",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Somando os três ingredientes da tabela da figura, obtemos exatamente ___ litro de mistura.",
+    "imagem": {
+      "descricao": "Tabela de volumes: Água 0,5 L; Suco 0,25 L; Mel 0,05 L.",
+      "arquivo": "9N1.2_q135.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,75",
+      "0,8",
+      "1,25",
+      "0,35"
+    ],
+    "correta": "B",
+    "conta": "0,5 + 0,25 + 0,05",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o mel (0,05 L).",
+      "C": "Somou 0,05 como se fosse 0,5.",
+      "D": "Errou o alinhamento das vírgulas."
+    },
+    "explicacao_acerto": "Correto! 0,50 + 0,25 + 0,05 = 0,80 = 0,8 L.",
+    "explicacao_erro": "Alinhe as duas casas decimais: 0,50 + 0,25 + 0,05 = 0,80.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q136",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na decomposição 18,45 = 1 × 10 + 8 × 1 + ___ × 0,01, o número inteiro que falta é:",
+    "alternativas": [
+      "450",
+      "4,5",
+      "45",
+      "5"
+    ],
+    "correta": "C",
+    "conta": "0,45 / 0,01",
+    "explicacao_alternativas": {
+      "A": "450 centésimos seriam 4,5 inteiros.",
+      "B": "4,5 × 0,01 = 0,045.",
+      "D": "Ignorou os 4 décimos (= 40 centésimos)."
+    },
+    "explicacao_acerto": "Correto! 0,45 equivale a 45 centésimos (45 × 0,01).",
+    "explicacao_erro": "Converta 0,45 em centésimos: 45.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q137",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Eduarda compôs as fichas da tabela da figura. Toque na linha em que ela errou.",
+    "imagem": {
+      "descricao": "Tabela de fichas: 4 de 10; 0 de 1; 25 de 0,01.",
+      "arquivo": "9N1.2_q137.svg",
+      "fonte": "gemini"
+    },
+    "linhas": [
+      "4 × 10 = 40.",
+      "0 × 1 = 0.",
+      "25 × 0,01 = 2,5.",
+      "Total: 40 + 0 + 2,5 = 42,5."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "4 × 10 = 40.",
+      "2": "0 × 1 = 0.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! 25 × 0,01 = 0,25 (e não 2,5). O total é 40,25.",
+    "explicacao_erro": "25 centésimos escreve-se 0,25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q138",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Decomponha 3,75 em dois passos.",
+    "passos": [
+      "Retirando a parte inteira (3), quanto sobra na parte decimal?",
+      "Quantos centésimos existem em 0,75?"
+    ],
+    "correta": [
+      "0,75",
+      "75"
+    ],
+    "formas": [
+      "decimal",
+      null
+    ],
+    "conta": "0,75 / 0,01",
+    "explicacao_acerto": "Correto! 3,75 − 3 = 0,75, que equivale a 75 centésimos.",
+    "explicacao_erro": "Divida 0,75 por 0,01 para achar 75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q139",
+    "habilidade": "9N1.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Calcule o total da compra da tabela da figura em dois passos.",
+    "imagem": {
+      "descricao": "Tabela de compra: 3 lápis a R$ 1,20 cada e 2 borrachas a R$ 0,35 cada.",
+      "arquivo": "9N1.2_q139.svg",
+      "fonte": "gemini"
+    },
+    "passos": [
+      "Quanto custam os 3 lápis juntos?",
+      "Qual é o valor total da compra (lápis + borrachas)?"
+    ],
+    "correta": [
+      "3,6",
+      "4,3"
+    ],
+    "formas": [
+      "decimal",
+      "decimal"
+    ],
+    "conta": "3 × 1,2 + 2 × 0,35",
+    "explicacao_acerto": "Correto! 3 × 1,20 = 3,60 e 2 × 0,35 = 0,70; total R$ 4,30.",
+    "explicacao_erro": "Some 3,60 + 0,70 = 4,30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q140",
+    "habilidade": "9N1.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Gabriel decompôs 0,906 em frações decimais. Toque na linha em que ele errou.",
+    "linhas": [
+      "O 9 está nos décimos: <span class=\"frac\"><span>9</span><span>10</span></span>.",
+      "O 0 está nos centésimos: <span class=\"frac\"><span>0</span><span>100</span></span>.",
+      "O 6 está nos centésimos: <span class=\"frac\"><span>6</span><span>100</span></span>.",
+      "Logo, 0,906 = <span class=\"frac\"><span>9</span><span>10</span></span> + <span class=\"frac\"><span>6</span><span>100</span></span>."
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O 9 ocupa realmente os décimos.",
+      "2": "O 0 ocupa realmente os centésimos.",
+      "4": "Segue o erro da linha 3."
+    },
+    "explicacao_acerto": "Correto! O algarismo 6 está na 3ª casa (milésimos): <span class=\"frac\"><span>6</span><span>1000</span></span>.",
+    "explicacao_erro": "A terceira casa decimal vale milésimos: <span class=\"frac\"><span>6</span><span>1000</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q141",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se somarmos 5 centésimos ao número 3,95, qual será o resultado?",
+    "alternativas": [
+      "3,100",
+      "4",
+      "3,955",
+      "4,05"
+    ],
+    "correta": "B",
+    "conta": "3,95 + 0,05",
+    "explicacao_alternativas": {
+      "A": "Não fez o transporte dos 100 centésimos para 1 unidade.",
+      "C": "Somou 5 milésimos em vez de 5 centésimos.",
+      "D": "Somou 10 centésimos."
+    },
+    "explicacao_acerto": "Correto! 0,95 + 0,05 = 1,00; somando com 3 dá exatamente 4.",
+    "explicacao_erro": "95 centésimos + 5 centésimos = 1 inteiro; 3 + 1 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q142",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se tirarmos 2 décimos de 5,6, qual será o novo número?",
+    "alternativas": [
+      "3,6",
+      "5,4",
+      "5,58",
+      "5,8"
+    ],
+    "correta": "B",
+    "conta": "5,6 - 0,2",
+    "explicacao_alternativas": {
+      "A": "Subtraiu 2 unidades inteiras.",
+      "C": "Subtraiu 2 centésimos.",
+      "D": "Somou em vez de subtrair."
+    },
+    "explicacao_acerto": "Correto! 5,6 − 0,2 = 5,4.",
+    "explicacao_erro": "Subtraia 2 na casa dos décimos: 6 − 2 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q143",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números em ordem crescente.",
+    "correta": [
+      "1,02",
+      "1,2",
+      "1,22",
+      "1,3"
+    ],
+    "explicacao_acerto": "Correto! 1,02 < 1,20 < 1,22 < 1,30.",
+    "explicacao_erro": "Compare com duas casas decimais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q144",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Compare 3,9; 4,05; 3,09 e 4,5 e coloque-os em ordem decrescente (do maior para o menor).",
+    "correta": [
+      "4,5",
+      "4,05",
+      "3,9",
+      "3,09"
+    ],
+    "explicacao_acerto": "Correto! 4,50 > 4,05 > 3,90 > 3,09.",
+    "explicacao_erro": "Compare primeiro as unidades e depois os décimos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q145",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O número composto pelos valores da tabela da figura é ___.",
+    "imagem": {
+      "descricao": "Tabela de composição: 150 vezes 0,01 e 45 vezes 0,001.",
+      "arquivo": "9N1.2_q145.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "1,545",
+      "1,95",
+      "15,45",
+      "0,195"
+    ],
+    "correta": "A",
+    "conta": "150 × 0,01 + 45 × 0,001",
+    "explicacao_alternativas": {
+      "B": "Somou 45 centésimos em vez de milésimos.",
+      "C": "Multiplicou tudo por 10.",
+      "D": "Dividiu 150 por 1.000 em vez de 100."
+    },
+    "explicacao_acerto": "Correto! 150 × 0,01 = 1,50 e 45 × 0,001 = 0,045; soma = 1,545.",
+    "explicacao_erro": "1,50 + 0,045 = 1,545.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q146",
+    "habilidade": "9N1.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque as expressões em ordem crescente.",
+    "correta": [
+      "10 × 0,01",
+      "2 × 0,1",
+      "5 × 0,1",
+      "10 × 0,1"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 0,1 < 0,2 < 0,5 < 1.",
+    "explicacao_erro": "Multiplique cada expressão antes de ordenar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q147",
+    "habilidade": "9N1.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O número decimal formado por 3 × 100 + 2 × 1 + 4 × 0,01 + 9 × 0,001 é ___.",
+    "alternativas": [
+      "32,049",
+      "302,49",
+      "320,049",
+      "302,049"
+    ],
+    "correta": "D",
+    "conta": "3 × 100 + 2 + 4 × 0,01 + 9 × 0,001",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o zero das dezenas.",
+      "B": "Esqueceu o zero dos décimos.",
+      "C": "Trocou unidades com dezenas."
+    },
+    "explicacao_acerto": "Correto! 300 + 2 + 0,04 + 0,009 = 302,049.",
+    "explicacao_erro": "Preencha dezenas e décimos com zero: 302,049.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q148",
+    "habilidade": "9N1.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada decomposição multiplicativa ao número correspondente.",
+    "correta": [
+      [
+        "12 × 0,1",
+        "1,2"
+      ],
+      [
+        "12 × 0,01",
+        "0,12"
+      ],
+      [
+        "12 × 0,001",
+        "0,012"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividir por 10, 100 e 1.000 desloca a vírgula para a esquerda.",
+    "explicacao_erro": "Conte quantas casas decimais há em 0,1 (1), 0,01 (2) e 0,001 (3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q149",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Você tem R$ 10,50 e troca R$ 1,00 por moedas de R$ 0,25. Quantas moedas de R$ 0,25 receberá?",
+    "alternativas": [
+      "4",
+      "2",
+      "5",
+      "10"
+    ],
+    "correta": "A",
+    "conta": "1 / 0,25",
+    "explicacao_alternativas": {
+      "B": "2 moedas de R$ 0,25 somam apenas R$ 0,50.",
+      "C": "5 moedas somariam R$ 1,25.",
+      "D": "10 moedas somariam R$ 2,50."
+    },
+    "explicacao_acerto": "Correto! 4 × 0,25 = 1,00.",
+    "explicacao_erro": "Divida 1 por 0,25: 4 moedas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.2_q150",
+    "habilidade": "9N1.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número é formado ao juntar 12 unidades e 10 décimos?",
+    "alternativas": [
+      "12,1",
+      "12,01",
+      "13",
+      "22"
+    ],
+    "correta": "C",
+    "conta": "12 + 10 × 0,1",
+    "explicacao_alternativas": {
+      "A": "10 décimos valem 1 inteiro, não 0,1.",
+      "B": "Confundiu décimos com centésimos.",
+      "D": "Somou 10 unidades em vez de 10 décimos."
+    },
+    "explicacao_acerto": "Correto! 10 décimos = 1 unidade, então 12 + 1 = 13.",
+    "explicacao_erro": "Troque 10 décimos por 1 inteiro: 12 + 1 = 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

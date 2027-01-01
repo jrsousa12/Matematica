@@ -4,9 +4,10 @@ import { listarRevisao } from '../db/hab-repo.js';
 import { bloco, dupla } from './blocos-aba.js';
 import * as relampago from './praticar-relampago.js';
 import * as simulado from './praticar-simulado.js';
+import * as revisao from './praticar-revisao.js';
 import { simuladoPendente, HTML_BOLINHA } from './aviso-simulado.js';
 
-const SUBTELAS = { relampago, simulado };
+const SUBTELAS = { relampago, simulado, revisao };
 
 export async function render(container, params = [], { navegar }) {
   const sub = SUBTELAS[params[0]];
@@ -21,6 +22,7 @@ export async function render(container, params = [], { navegar }) {
     ${dupla(bloco({ href: '#/jogos', icone: 'jogo', titulo: 'Jogos', texto: 'Partidas rápidas que valem moedas' }),
     bloco({ href: '#/flashcards', icone: 'cartoes', titulo: 'Flashcards', texto: 'Cartões de virar' }))}
     ${bloco({ href: '#/praticar/simulado', icone: 'alvo', titulo: 'Simulado', texto: 'Mini da semana ou com código', id: 'bloco-simulado', extra: aviso })}
+    ${bloco({ href: '#/praticar/revisao', icone: 'cartoes', titulo: 'Revisão com código', texto: 'As questões que o professor separou', id: 'bloco-revisao' })}
     ${bloco({ href: '#/olimpiadas', icone: 'olimpiada', titulo: 'Olimpíadas', texto: 'Treino para a OBMEP e a OLITEF', id: 'bloco-olimpiadas' })}
     ${bloco({ href: '#/labs', icone: 'lab', titulo: 'Laboratórios', texto: 'Experimentos para mexer nos números' })}
   </div>`;

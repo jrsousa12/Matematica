@@ -1903,5 +1903,1479 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.9_q105",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra da figura representa um número racional na forma de fração. Escrito na forma decimal, esse número é ___.",
+    "alternativas": [
+      "0,2",
+      "0,3",
+      "0,6",
+      "0,8"
+    ],
+    "correta": "C",
+    "conta": "3 / 5",
+    "explicacao_alternativas": {
+      "A": "0,2 equivale a 1/5, não a 3/5.",
+      "B": "0,3 confunde 3/5 com 3/10.",
+      "D": "0,8 equivale a 4/5."
+    },
+    "explicacao_acerto": "Correto! A barra mostra <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>10</span></span> = 0,6.",
+    "explicacao_erro": "São 3 partes pintadas de 5 (<span class=\"frac\"><span>3</span><span>5</span></span>). Dividindo 3 por 5 (ou escrevendo <span class=\"frac\"><span>6</span><span>10</span></span>), obtemos 0,6.",
+    "imagem": {
+      "descricao": "Barra dividida em 5 partes iguais com 3 partes pintadas.",
+      "arquivo": "9N1.9_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q106",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A jarra graduada da figura tem capacidade de 1 litro. Converta a quantidade de líquido para forma decimal em dois passos.",
+    "passos": [
+      "Qual fração irredutível representa a parte cheia da jarra?",
+      "Qual número decimal corresponde a essa fração?"
+    ],
+    "correta": [
+      "3/4",
+      "0,75"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      "decimal"
+    ],
+    "conta": "3 / 4",
+    "explicacao_acerto": "Correto! A jarra está cheia até <span class=\"frac\"><span>3</span><span>4</span></span> de litro, que equivale a 0,75.",
+    "explicacao_erro": "Conte as marcas: 3 de 4 partes (<span class=\"frac\"><span>3</span><span>4</span></span>). Dividindo 3 por 4 obtemos 0,75.",
+    "imagem": {
+      "descricao": "Jarra graduada de 1 L dividida em 4 partes iguais com 3 partes cheias.",
+      "arquivo": "9N1.9_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q107",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as conversões entre fração, decimal e porcentagem para uma liquidação. O valor decimal que falta na última linha é ___.",
+    "alternativas": [
+      "0,375",
+      "0,38",
+      "3,75",
+      "0,0375"
+    ],
+    "correta": "A",
+    "conta": "3 / 8",
+    "explicacao_alternativas": {
+      "B": "0,38 é apenas um arredondamento, não o valor exato de 3/8.",
+      "C": "3,75 equivale a 375%, deslocando a vírgula errada.",
+      "D": "0,0375 equivale a 3,75%, não a 37,5%."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>8</span></span> = 3 ÷ 8 = 0,375 (que é 37,5%).",
+    "explicacao_erro": "Divida 3 por 8 (ou divida 37,5 por 100): 0,375.",
+    "imagem": {
+      "descricao": "Tabela de descontos: 1/4 = 0,25 = 25%; 1/8 = 0,125 = 12,5%; 3/8 = ? = 37,5%.",
+      "arquivo": "9N1.9_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q108",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o ponto A está entre 0 e 1. Se convertermos o valor de A para porcentagem, o resultado será ___.",
+    "alternativas": [
+      "menor que 10%.",
+      "maior que 100%.",
+      "igual a 50%.",
+      "entre 50% e 100%."
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "A está bem acima da metade, não abaixo de 10%.",
+      "B": "Apenas números maiores que 1 passam de 100%.",
+      "C": "50% fica exatamente no meio entre 0 e 1."
+    },
+    "explicacao_acerto": "Correto! Como A = 4/5 = 0,8, em porcentagem vale 80%, que está entre 50% e 100%.",
+    "explicacao_erro": "O ponto A está depois da metade (0,5) e antes de 1, logo sua porcentagem está entre 50% e 100%.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 5 partes iguais com o ponto A na quarta marca.",
+      "arquivo": "9N1.9_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q109",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro números em representações diferentes. Coloque os códigos (I, II, III e IV) em ordem crescente de valor.",
+    "correta": [
+      "II",
+      "IV",
+      "I",
+      "III"
+    ],
+    "explicacao_acerto": "Correto! II = 0,125; IV = 0,3; I = 0,375; e III = 0,4.",
+    "explicacao_erro": "Converta todos para decimal: I = 0,375; II = 0,125; III = 0,4; e IV = 0,3. Ordem: II, IV, I, III.",
+    "imagem": {
+      "descricao": "Tabela com quatro itens: I = 3/8, II = 12,5%, III = 2/5 e IV = 0,3.",
+      "arquivo": "9N1.9_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q110",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos P, Q, R e S na reta numérica da figura. Ligue cada ponto à sua porcentagem equivalente.",
+    "correta": [
+      [
+        "Ponto P",
+        "20%"
+      ],
+      [
+        "Ponto Q",
+        "40%"
+      ],
+      [
+        "Ponto R",
+        "60%"
+      ],
+      [
+        "Ponto S",
+        "80%"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada parte vale 1/5 = 0,2 = 20%, então P = 20%, Q = 40%, R = 60% e S = 80%.",
+    "explicacao_erro": "O intervalo de 0 a 1 tem 5 partes de 20% cada: P = 20%, Q = 40%, R = 60% e S = 80%.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 1 dividida em 5 partes com os pontos P, Q, R e S.",
+      "arquivo": "9N1.9_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q111",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A parte pintada da malha da figura, escrita em porcentagem, corresponde a ___.",
+    "alternativas": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "correta": "D",
+    "conta": "(7 / 20) × 100",
+    "explicacao_alternativas": {
+      "A": "20% seriam 4 quadradinhos de 20.",
+      "B": "25% seriam 5 quadradinhos de 20.",
+      "C": "30% seriam 6 quadradinhos de 20."
+    },
+    "explicacao_acerto": "Correto! São 7 quadradinhos em 20: <span class=\"frac\"><span>7</span><span>20</span></span> = <span class=\"frac\"><span>35</span><span>100</span></span> = 35%.",
+    "explicacao_erro": "Conte 7 quadradinhos pintados de 20. Multiplique numerador e denominador por 5: <span class=\"frac\"><span>35</span><span>100</span></span> = 35%.",
+    "imagem": {
+      "descricao": "Malha 5 por 4 (20 quadrados) com 7 quadrados pintados.",
+      "arquivo": "9N1.9_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q112",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os três círculos da figura. Ligue cada círculo ao número decimal correspondente à parte pintada.",
+    "correta": [
+      [
+        "Círculo A",
+        "0,5"
+      ],
+      [
+        "Círculo B",
+        "0,25"
+      ],
+      [
+        "Círculo C",
+        "0,75"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A = 1/2 = 0,5; B = 1/4 = 0,25; e C = 3/4 = 0,75.",
+    "explicacao_erro": "A é metade (0,5), B é um quarto (0,25) e C são três quartos (0,75).",
+    "imagem": {
+      "descricao": "Três círculos: A com 1/2 pintado, B com 1/4 pintado e C com 3/4 pintados.",
+      "arquivo": "9N1.9_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q113",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Olhando a barra da figura, Marcos converteu a fração pintada para porcentagem. Toque na linha em que ele errou.",
+    "linhas": [
+      "Barra: <span class=\"frac\"><span>3</span><span>4</span></span>",
+      "3 ÷ 4 = 0,75",
+      "0,75 = 7,5%"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A barra tem 3 partes pintadas de 4.",
+      "2": "A divisão 3 ÷ 4 = 0,75 está certa."
+    },
+    "explicacao_acerto": "Correto! Para passar de decimal para porcentagem, multiplicamos por 100: 0,75 × 100 = 75% (e não 7,5%).",
+    "explicacao_erro": "Multiplique 0,75 por 100 andando duas casas para a direita: 75%.",
+    "imagem": {
+      "descricao": "Barra dividida em 4 partes iguais com 3 pintadas.",
+      "arquivo": "9N1.9_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q114",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A barra da figura mostra 0,25. Se pintarmos mais 1/4 da mesma barra, a porcentagem total pintada será ___.",
+    "alternativas": [
+      "25%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "correta": "D",
+    "conta": "(1/4 + 1/4) × 100",
+    "explicacao_alternativas": {
+      "A": "25% é apenas o que já estava pintado.",
+      "B": "1/4 vale 25%, não 5%.",
+      "C": "25% + 25% = 50%, não 40%."
+    },
+    "explicacao_acerto": "Correto! 25% + 25% = 50% (metade da barra).",
+    "explicacao_erro": "A barra tem 25% pintados. Mais 1/4 (25%) soma 50%.",
+    "imagem": {
+      "descricao": "Barra dividida em 4 partes iguais com 1 parte pintada.",
+      "arquivo": "9N1.9_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q115",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra três barras divididas em partes diferentes. Coloque-as em ordem crescente de porcentagem pintada.",
+    "correta": [
+      "B",
+      "C",
+      "A"
+    ],
+    "explicacao_acerto": "Correto! B = 1/5 = 20%, C = 2/4 = 50% e A = 3/4 = 75%.",
+    "explicacao_erro": "Converta cada barra para porcentagem: B = 20%, C = 50% e A = 75%.",
+    "imagem": {
+      "descricao": "Três barras: A com 3/4 pintados, B com 1/5 pintado e C com 2/4 pintados.",
+      "arquivo": "9N1.9_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q116",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Larissa converteu 0,05 para porcentagem. Toque na linha em que ela errou.",
+    "linhas": [
+      "Número: 0,05",
+      "0,05 × 100 = 50",
+      "Resposta: 50%"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "O número do enunciado foi copiado certo.",
+      "3": "Seguir o valor 50 da linha 2 levaria a 50%, mas o erro está na multiplicação anterior."
+    },
+    "explicacao_acerto": "Correto! 0,05 × 100 = 5 (e não 50). O certo é 5%.",
+    "explicacao_erro": "Multiplicar por 100 anda a vírgula duas casas para a direita: 0,05 × 100 = 5%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q117",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Converta 45% para fração irredutível em dois passos.",
+    "passos": [
+      "Qual é o número decimal correspondente a 45%?",
+      "Qual é a fração irredutível equivalente a 45%?"
+    ],
+    "correta": [
+      "0,45",
+      "9/20"
+    ],
+    "formas": [
+      "decimal",
+      "fracao_irredutivel"
+    ],
+    "conta": "45 / 100",
+    "explicacao_acerto": "Correto! 45% = 0,45 = <span class=\"frac\"><span>45</span><span>100</span></span> = <span class=\"frac\"><span>9</span><span>20</span></span> (dividindo por 5).",
+    "explicacao_erro": "Escreva 45 ÷ 100 = 0,45. Simplificando <span class=\"frac\"><span>45</span><span>100</span></span> por 5 obtemos <span class=\"frac\"><span>9</span><span>20</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q118",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela da figura, Diego quis transformar 0,18 em fração irredutível. Toque na linha em que ele errou.",
+    "linhas": [
+      "0,18 = <span class=\"frac\"><span>18</span><span>100</span></span>",
+      "= <span class=\"frac\"><span>9</span><span>50</span></span> (dividiu por 2)",
+      "= <span class=\"frac\"><span>3</span><span>25</span></span> (dividiu por 3)"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "0,18 tem duas casas decimais, então é mesmo 18/100.",
+      "2": "Dividir 18 e 100 por 2 dá corretamente 9/50."
+    },
+    "explicacao_acerto": "Correto! 50 não é divisível por 3; a forma irredutível já é <span class=\"frac\"><span>9</span><span>50</span></span>.",
+    "explicacao_erro": "Pare em <span class=\"frac\"><span>9</span><span>50</span></span>, pois 9 e 50 não têm divisor comum maior que 1.",
+    "imagem": {
+      "descricao": "Tabela com um número decimal: 0,18.",
+      "arquivo": "9N1.9_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q119",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A malha da figura mostra a parte pavimentada de um pátio. Converta essa área para fração irredutível e decimal em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível da área pavimentada?",
+      "Qual é o número decimal correspondente?"
+    ],
+    "correta": [
+      "2/5",
+      "0,4"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      "decimal"
+    ],
+    "conta": "8 / 20",
+    "explicacao_acerto": "Correto! São 8 de 20 quadrados: <span class=\"frac\"><span>8</span><span>20</span></span> = <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4.",
+    "explicacao_erro": "Conte 8 pintados em 20. Simplifique por 4 (<span class=\"frac\"><span>2</span><span>5</span></span>) e divida 2 por 5: 0,4.",
+    "imagem": {
+      "descricao": "Malha 5 por 4 (20 quadrados) com 8 quadrados pintados.",
+      "arquivo": "9N1.9_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q120",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra a fração 1/3 em uma barra. Ao converter 1/3 para decimal, o resultado será ___.",
+    "alternativas": [
+      "um decimal exato igual a 0,3.",
+      "um decimal exato igual a 0,33.",
+      "uma dízima periódica (0,333...).",
+      "maior que 0,5."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "0,3 equivale a 3/10, que é menor que 1/3.",
+      "B": "0,33 equivale a 33/100, apenas uma aproximação.",
+      "D": "1/3 é menor que a metade (0,5)."
+    },
+    "explicacao_acerto": "Correto! Ao dividir 1 por 3, o resto 1 se repete sempre, gerando a dízima periódica 0,333....",
+    "explicacao_erro": "Dividindo 1 por 3, o algarismo 3 se repete infinitamente: 0,333....",
+    "imagem": {
+      "descricao": "Barra dividida em 3 partes iguais com 1 parte pintada.",
+      "arquivo": "9N1.9_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q121",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um número decimal está entre 0 e 1 e tem a forma 0,75. Se multiplicarmos por 100 para escrever em porcentagem, o símbolo % acompanha um número ___.",
+    "alternativas": [
+      "menor que 10.",
+      "entre 10 e 100.",
+      "maior que 100.",
+      "igual a 0,75."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Só ficaria menor que 10 se fosse menor que 0,10.",
+      "C": "Só passaria de 100% se fosse maior que 1.",
+      "D": "0,75% equivale a 0,0075, não a 0,75."
+    },
+    "explicacao_acerto": "Correto! 0,75 × 100 = 75%, um número entre 10 e 100.",
+    "explicacao_erro": "Multiplicando 0,75 por 100 obtemos 75%, que fica entre 10% e 100%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q122",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A jarra da figura está cheia até certa marca. Sofia converteu a fração cheia para decimal. Toque na linha em que ela errou.",
+    "linhas": [
+      "Parte cheia: <span class=\"frac\"><span>2</span><span>5</span></span>",
+      "Equivalente: <span class=\"frac\"><span>4</span><span>10</span></span>",
+      "Decimal: 0,04"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A jarra tem 2 partes cheias de 5.",
+      "2": "Multiplicar por 2 dá corretamente 4/10."
+    },
+    "explicacao_acerto": "Correto! 4 décimos se escreve 0,4 (e não 0,04, que é 4 centésimos).",
+    "explicacao_erro": "<span class=\"frac\"><span>4</span><span>10</span></span> tem apenas uma casa decimal: 0,4.",
+    "imagem": {
+      "descricao": "Jarra graduada de 1 L dividida em 5 partes iguais com 2 partes cheias.",
+      "arquivo": "9N1.9_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q123",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, cada barra inteira vale 100%. Uma barra está toda pintada e a outra tem só uma parte pintada. Em porcentagem, o total pintado será ___.",
+    "alternativas": [
+      "menor que 100%.",
+      "maior que 100%.",
+      "exatamente 100%.",
+      "igual a 50%."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Há mais de uma barra inteira pintada.",
+      "C": "100% seria apenas uma barra completa.",
+      "D": "50% seria metade de uma barra."
+    },
+    "explicacao_acerto": "Correto! Uma barra inteira vale 100%. Como há uma barra cheia e mais 1/4 da segunda, o total é 125% (maior que 100%).",
+    "explicacao_erro": "Cada barra cheia vale 100%. Como temos mais de 1 barra pintada, a porcentagem passa de 100%.",
+    "imagem": {
+      "descricao": "Duas barras: a primeira totalmente pintada (4/4) e a segunda com 1 de 4 partes pintadas.",
+      "arquivo": "9N1.9_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q124",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um número decimal. Cauã tentou achar a fração geratriz de 0,777.... Toque na linha em que ele errou.",
+    "linhas": [
+      "x = 0,777...",
+      "10x = 7,777...",
+      "10x − x = 7",
+      "9x = 7, logo x = <span class=\"frac\"><span>9</span><span>7</span></span>"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "Chamar a dízima de x está correto.",
+      "2": "Multiplicar por 10 anda a vírgula uma casa à direita: 7,777....",
+      "3": "Subtraindo as equações, a parte decimal cancela e sobra 9x = 7."
+    },
+    "explicacao_acerto": "Correto! O 9 passa dividindo o 7: x = <span class=\"frac\"><span>7</span><span>9</span></span> (e não <span class=\"frac\"><span>9</span><span>7</span></span>).",
+    "explicacao_erro": "Para isolar x em 9x = 7, divida ambos os lados por 9: x = <span class=\"frac\"><span>7</span><span>9</span></span>.",
+    "imagem": {
+      "descricao": "Tabela mostrando a dízima periódica 0,777...",
+      "arquivo": "9N1.9_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q125",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o trecho entre 1 e 2 está dividido em 4 partes iguais. Converta o ponto K em dois passos.",
+    "passos": [
+      "Qual é o número decimal correspondente ao ponto K?",
+      "Qual é a fração imprópria irredutível correspondente ao ponto K?"
+    ],
+    "correta": [
+      "1,75",
+      "7/4"
+    ],
+    "formas": [
+      "decimal",
+      "fracao_irredutivel"
+    ],
+    "conta": "7 / 4",
+    "explicacao_acerto": "Correto! K está 3 marcas após o 1: 1 + 0,75 = 1,75 = <span class=\"frac\"><span>7</span><span>4</span></span>.",
+    "explicacao_erro": "Cada parte vale 0,25 (1/4). Três marcas após o 1 dão 1,75 = <span class=\"frac\"><span>7</span><span>4</span></span>.",
+    "imagem": {
+      "descricao": "Reta numérica de 1 a 2 dividida em 4 partes iguais com o ponto K na terceira marca.",
+      "arquivo": "9N1.9_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q126",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se você converter a fração 5/10 para porcentagem, o resultado será ___.",
+    "alternativas": [
+      "5%",
+      "10%",
+      "50%",
+      "500%"
+    ],
+    "correta": "C",
+    "conta": "(5 / 10) × 100",
+    "explicacao_alternativas": {
+      "A": "5% seria 5/100, não 5/10.",
+      "B": "10% é o denominador, não a fração.",
+      "D": "500% seria o número 5 inteiro."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>5</span><span>10</span></span> = <span class=\"frac\"><span>50</span><span>100</span></span> = 50%.",
+    "explicacao_erro": "Multiplique em cima e embaixo por 10: <span class=\"frac\"><span>50</span><span>100</span></span> = 50%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q127",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números racionais abaixo em ordem crescente.",
+    "correta": [
+      "10%",
+      "0,25",
+      "1/2",
+      "80%"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,10 < 0,25 < 0,50 < 0,80.",
+    "explicacao_erro": "Passe todos para decimal: 10% = 0,10; 0,25; 1/2 = 0,50; e 80% = 0,80.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q128",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração ao seu número decimal equivalente.",
+    "correta": [
+      [
+        "1/10",
+        "0,1"
+      ],
+      [
+        "1/4",
+        "0,25"
+      ],
+      [
+        "1/2",
+        "0,5"
+      ],
+      [
+        "3/4",
+        "0,75"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividindo numerador por denominador: 0,1; 0,25; 0,5 e 0,75.",
+    "explicacao_erro": "Lembre das equivalências principais: 1/10 = 0,1; 1/4 = 0,25; 1/2 = 0,5; 3/4 = 0,75.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q129",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra frações irredutíveis. Qual das afirmações sobre a conversão de uma fração com denominador 15 para decimal é verdadeira?",
+    "alternativas": [
+      "Sempre gera um decimal exato.",
+      "Se o numerador não for múltiplo de 3, gera dízima periódica.",
+      "Sempre dá menor que 0,1.",
+      "Sempre vira um número inteiro."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Por exemplo, 1/15 = 0,0666... é dízima periódica.",
+      "C": "Por exemplo, 7/15 ≈ 0,466... é maior que 0,1.",
+      "D": "Se o numerador não for múltiplo de 15, não é inteiro."
+    },
+    "explicacao_acerto": "Correto! Como 15 = 3 × 5, o fator 3 no denominador só desaparece quando o numerador é múltiplo de 3.",
+    "explicacao_erro": "Uma fração irredutível só tem decimal exato se o denominador tiver apenas fatores 2 e/ou 5. O fator 3 em 15 gera dízima periódica.",
+    "imagem": {
+      "descricao": "Tabela comparando as frações 2/5, 3/4 e 1/15.",
+      "arquivo": "9N1.9_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q130",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A figura mostra três círculos com partes pintadas. Coloque-os em ordem crescente de valor decimal.",
+    "correta": [
+      "C",
+      "A",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! C = 1/5 = 0,2; A = 3/8 = 0,375; e B = 2/3 ≈ 0,667.",
+    "explicacao_erro": "Converta: C = 1/5 (0,2), A = 3/8 (0,375) e B = 2/3 (0,666...). Ordem: C, A, B.",
+    "imagem": {
+      "descricao": "Três círculos: A com 3/8 pintados, B com 2/3 pintados e C com 1/5 pintado.",
+      "arquivo": "9N1.9_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q131",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números abaixo em ordem decrescente (da maior para a menor).",
+    "correta": [
+      "1",
+      "75%",
+      "0,5",
+      "1/5"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 1 > 0,75 > 0,5 > 0,2.",
+    "explicacao_erro": "Converta para decimal: 1; 75% = 0,75; 0,5; e 1/5 = 0,2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q132",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um número decimal corresponde a uma fração irredutível. A fração irredutível equivalente a 0,625 é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>4</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>8</span></span>"
+    ],
+    "correta": "D",
+    "conta": "625 / 1000",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>3</span><span>8</span></span> = 0,375.",
+      "B": "<span class=\"frac\"><span>4</span><span>8</span></span> = 0,5.",
+      "C": "<span class=\"frac\"><span>3</span><span>5</span></span> = 0,6."
+    },
+    "explicacao_acerto": "Correto! 0,625 = <span class=\"frac\"><span>625</span><span>1000</span></span>. Simplificando por 125, obtemos <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_erro": "Escreva <span class=\"frac\"><span>625</span><span>1000</span></span> e divida em cima e embaixo por 125: <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "imagem": {
+      "descricao": "Tabela com Decimal = 0,625 e Fração irredutível = ?.",
+      "arquivo": "9N1.9_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q133",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escrito na forma de fração irredutível, o decimal 0,2 equivale a ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>100</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "B",
+    "conta": "2 / 10",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>2</span><span>100</span></span> equivale a 0,02.",
+      "C": "<span class=\"frac\"><span>1</span><span>4</span></span> equivale a 0,25.",
+      "D": "<span class=\"frac\"><span>1</span><span>2</span></span> equivale a 0,5."
+    },
+    "explicacao_acerto": "Correto! 0,2 = <span class=\"frac\"><span>2</span><span>10</span></span> = <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "explicacao_erro": "Escreva 0,2 como <span class=\"frac\"><span>2</span><span>10</span></span> e simplifique por 2: <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q134",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números decimais e porcentagens abaixo em ordem crescente.",
+    "correta": [
+      "0,05",
+      "15%",
+      "0,4",
+      "60%"
+    ],
+    "explicacao_acerto": "Correto! 0,05 < 0,15 < 0,40 < 0,60.",
+    "explicacao_erro": "Transforme as porcentagens em decimais: 15% = 0,15 e 60% = 0,60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q135",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se você dividir o numerador pelo denominador de uma fração própria (menor que 1), o decimal encontrado sempre começará com ___.",
+    "alternativas": [
+      "0 vírgula alguma coisa (0,...).",
+      "1 vírgula alguma coisa (1,...).",
+      "um número negativo.",
+      "o mesmo valor do denominador."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Só começa com 1,... quando está entre 1 e 2.",
+      "C": "Fração própria positiva dá decimal positivo.",
+      "D": "O resultado é sempre menor que 1."
+    },
+    "explicacao_acerto": "Correto! Como o numerador é menor que o denominador, o quociente fica entre 0 e 1 (0,...).",
+    "explicacao_erro": "Toda fração própria positiva é menor que 1, então sua forma decimal tem parte inteira igual a 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q136",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra quatro dízimas periódicas. Ligue cada item à sua fração geratriz irredutível.",
+    "correta": [
+      [
+        "Item A",
+        "1/3"
+      ],
+      [
+        "Item B",
+        "2/9"
+      ],
+      [
+        "Item C",
+        "5/9"
+      ],
+      [
+        "Item D",
+        "1/9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0,333... = 3/9 = 1/3; 0,222... = 2/9; 0,555... = 5/9; e 0,111... = 1/9.",
+    "explicacao_erro": "Dízima simples de 1 algarismo periódico 0,ddd... = d/9 (depois simplifique se der).",
+    "imagem": {
+      "descricao": "Tabela com quatro dízimas periódicas: Item A = 0,333..., Item B = 0,222..., Item C = 0,555..., Item D = 0,111...",
+      "arquivo": "9N1.9_q136.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q137",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O círculo da figura mostra a parte de uma horta plantada com verduras. Converta para fração irredutível e porcentagem em dois passos.",
+    "passos": [
+      "Qual é a fração irredutível pintada?",
+      "Qual é a porcentagem correspondente (digite só o número)?"
+    ],
+    "correta": [
+      "3/8",
+      "37,5"
+    ],
+    "formas": [
+      "fracao_irredutivel",
+      "decimal"
+    ],
+    "conta": "(3 / 8) × 100",
+    "explicacao_acerto": "Correto! São 3 de 8 fatias (<span class=\"frac\"><span>3</span><span>8</span></span> = 0,375 = 37,5%).",
+    "explicacao_erro": "Conte 3 de 8 fatias. Divida 3 por 8 (0,375) e multiplique por 100: 37,5%.",
+    "imagem": {
+      "descricao": "Círculo dividido em 8 fatias iguais com 3 fatias pintadas.",
+      "arquivo": "9N1.9_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q138",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número 1,5 escrito na forma de porcentagem é ___.",
+    "alternativas": [
+      "150%",
+      "15%",
+      "1,5%",
+      "105%"
+    ],
+    "correta": "A",
+    "conta": "1,5 × 100",
+    "explicacao_alternativas": {
+      "B": "15% equivale a 0,15.",
+      "C": "1,5% equivale a 0,015.",
+      "D": "105% equivale a 1,05."
+    },
+    "explicacao_acerto": "Correto! Multiplicando 1,5 por 100, obtemos 150%.",
+    "explicacao_erro": "Mova a vírgula duas casas para a direita: 1,5 × 100 = 150%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q139",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe a malha da figura (10 colunas por 2 linhas). Converta a parte pintada em decimal e fração irredutível.",
+    "passos": [
+      "Qual número decimal representa a parte pintada?",
+      "Qual é a fração irredutível correspondente?"
+    ],
+    "correta": [
+      "0,3",
+      "3/10"
+    ],
+    "formas": [
+      "decimal",
+      "fracao_irredutivel"
+    ],
+    "conta": "6 / 20",
+    "explicacao_acerto": "Correto! São 6 quadrados de 20: <span class=\"frac\"><span>6</span><span>20</span></span> = <span class=\"frac\"><span>3</span><span>10</span></span> = 0,3.",
+    "explicacao_erro": "Conte 6 pintados de 20. Simplifique por 2 para obter <span class=\"frac\"><span>3</span><span>10</span></span> e escreva 0,3.",
+    "imagem": {
+      "descricao": "Malha 10 por 2 (20 quadrados) com 6 quadrados pintados.",
+      "arquivo": "9N1.9_q139.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q140",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na barra da figura, cada unidade inteira vale 1. A fração imprópria irredutível que corresponde ao total pintado é ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>7</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>"
+    ],
+    "correta": "B",
+    "conta": "6 / 4",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>5</span><span>4</span></span> seriam 5 quartos, não 6.",
+      "C": "<span class=\"frac\"><span>7</span><span>4</span></span> seriam 7 quartos.",
+      "D": "<span class=\"frac\"><span>2</span><span>3</span></span> é o inverso da fração correta."
+    },
+    "explicacao_acerto": "Correto! Temos 6 partes de 1/4: <span class=\"frac\"><span>6</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "explicacao_erro": "Conte as partes pintadas: 4 da primeira barra mais 2 da segunda = 6 quartos. Simplificando: <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "imagem": {
+      "descricao": "Duas barras divididas em 4 partes cada: a primeira com 4 pintadas e a segunda com 2 pintadas.",
+      "arquivo": "9N1.9_q140.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q141",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Gabriel converteu a fração <span class=\"frac\"><span>7</span><span>25</span></span> para porcentagem. Toque na linha em que ele errou.",
+    "linhas": [
+      "<span class=\"frac\"><span>7</span><span>25</span></span>",
+      "Multiplicar por 4: <span class=\"frac\"><span>28</span><span>100</span></span>",
+      "Porcentagem: 2,8%"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "A fração inicial foi copiada corretamente.",
+      "2": "Como 25 × 4 = 100 e 7 × 4 = 28, a fração 28/100 está certa."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>28</span><span>100</span></span> é exatamente 28%, e não 2,8%.",
+    "explicacao_erro": "Uma fração sobre 100 já dá o valor da porcentagem: <span class=\"frac\"><span>28</span><span>100</span></span> = 28%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q142",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Converta a fração <span class=\"frac\"><span>9</span><span>20</span></span> em dois passos.",
+    "passos": [
+      "Qual número decimal corresponde a 9/20?",
+      "Qual porcentagem corresponde a 9/20 (digite só o número)?"
+    ],
+    "correta": [
+      "0,45",
+      "45"
+    ],
+    "formas": [
+      "decimal",
+      null
+    ],
+    "conta": "(9 / 20) × 100",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>9</span><span>20</span></span> = <span class=\"frac\"><span>45</span><span>100</span></span> = 0,45 = 45%.",
+    "explicacao_erro": "Multiplique em cima e embaixo por 5: <span class=\"frac\"><span>45</span><span>100</span></span> = 0,45 = 45%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q143",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada número decimal à sua fração irredutível.",
+    "correta": [
+      [
+        "0,4",
+        "2/5"
+      ],
+      [
+        "0,6",
+        "3/5"
+      ],
+      [
+        "0,8",
+        "4/5"
+      ],
+      [
+        "0,35",
+        "7/20"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 4/10 = 2/5, 6/10 = 3/5, 8/10 = 4/5 e 35/100 = 7/20.",
+    "explicacao_erro": "Escreva sobre 10 ou 100 e simplifique até a forma irredutível.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q144",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma loja, um produto teve desconto de 0,12 do valor original. Em fração irredutível, esse desconto equivale a ___.",
+    "alternativas": [
+      "<span class=\"frac\"><span>12</span><span>10</span></span>",
+      "<span class=\"frac\"><span>6</span><span>50</span></span>",
+      "<span class=\"frac\"><span>3</span><span>25</span></span>",
+      "<span class=\"frac\"><span>1</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "conta": "12 / 100",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>12</span><span>10</span></span> equivale a 1,2 (maior que 1).",
+      "B": "<span class=\"frac\"><span>6</span><span>50</span></span> equivale a 0,12, mas não é irredutível.",
+      "D": "<span class=\"frac\"><span>1</span><span>12</span></span> não equivale a 0,12."
+    },
+    "explicacao_acerto": "Correto! 0,12 = <span class=\"frac\"><span>12</span><span>100</span></span> = <span class=\"frac\"><span>3</span><span>25</span></span> (dividindo por 4).",
+    "explicacao_erro": "Escreva <span class=\"frac\"><span>12</span><span>100</span></span> e divida numerador e denominador por 4: <span class=\"frac\"><span>3</span><span>25</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q145",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Fernanda converteu 2,5% para decimal. Toque na linha em que ela errou.",
+    "linhas": [
+      "2,5%",
+      "= 2,5 ÷ 100",
+      "= 0,25"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O enunciado foi copiado corretamente.",
+      "2": "Dividir por 100 é a operação correta para tirar o símbolo %."
+    },
+    "explicacao_acerto": "Correto! 2,5 ÷ 100 = 0,025 (duas casas para a esquerda), e não 0,25.",
+    "explicacao_erro": "Dividir por 100 move a vírgula duas casas à esquerda: 2,5 ÷ 100 = 0,025.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q146",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada porcentagem ao número decimal equivalente.",
+    "correta": [
+      [
+        "5%",
+        "0,05"
+      ],
+      [
+        "15%",
+        "0,15"
+      ],
+      [
+        "40%",
+        "0,4"
+      ],
+      [
+        "90%",
+        "0,9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Divida cada porcentagem por 100: 0,05; 0,15; 0,4 e 0,9.",
+    "explicacao_erro": "Ande a vírgula duas casas para a esquerda em cada porcentagem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q147",
+    "habilidade": "9N1.9",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A porcentagem equivalente à fração <span class=\"frac\"><span>4</span><span>5</span></span> é ___.",
+    "alternativas": [
+      "80%",
+      "45%",
+      "40%",
+      "8%"
+    ],
+    "correta": "A",
+    "conta": "(4 / 5) × 100",
+    "explicacao_alternativas": {
+      "B": "45% junta os algarismos 4 e 5 sem converter.",
+      "C": "40% equivale a 2/5.",
+      "D": "8% equivale a 0,08, não a 0,8."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>4</span><span>5</span></span> = <span class=\"frac\"><span>80</span><span>100</span></span> = 80%.",
+    "explicacao_erro": "Multiplique em cima e embaixo por 20: <span class=\"frac\"><span>80</span><span>100</span></span> = 80%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q148",
+    "habilidade": "9N1.9",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma fração tem numerador maior que o denominador (por exemplo, 5/4). Quando convertida para porcentagem, ela será ___.",
+    "alternativas": [
+      "maior que 100%.",
+      "menor que 100%.",
+      "igual a 100%.",
+      "menor que 50%."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Fração imprópria é maior que 1, então passa de 100%.",
+      "C": "100% equivale a 1 (numerador igual ao denominador).",
+      "D": "É maior que 100%, logo também é maior que 50%."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>5</span><span>4</span></span> = 1,25 = 125%, que é maior que 100%.",
+    "explicacao_erro": "Como o numerador é maior que o denominador, a fração é maior que 1, logo passa de 100%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q149",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração decimal ao seu número decimal.",
+    "correta": [
+      [
+        "7/10",
+        "0,7"
+      ],
+      [
+        "7/100",
+        "0,07"
+      ],
+      [
+        "23/10",
+        "2,3"
+      ],
+      [
+        "23/100",
+        "0,23"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividir por 10 desloca 1 casa; dividir por 100 desloca 2 casas.",
+    "explicacao_erro": "Conte os zeros do denominador para saber quantas casas decimais terá o número.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q150",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números abaixo em ordem crescente.",
+    "correta": [
+      "1/10",
+      "30%",
+      "0,6",
+      "9/10"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,1 < 0,3 < 0,6 < 0,9.",
+    "explicacao_erro": "Escreva todos como decimais: 1/10 = 0,1; 30% = 0,3; 0,6; e 9/10 = 0,9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q151",
+    "habilidade": "9N1.9",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Converta o número decimal 1,125 em dois passos.",
+    "passos": [
+      "Qual porcentagem corresponde a 1,125 (digite só o número)?",
+      "Qual fração imprópria irredutível corresponde a 1,125?"
+    ],
+    "correta": [
+      "112,5",
+      "9/8"
+    ],
+    "formas": [
+      "decimal",
+      "fracao_irredutivel"
+    ],
+    "conta": "1125 / 1000",
+    "explicacao_acerto": "Correto! 1,125 × 100 = 112,5%, e <span class=\"frac\"><span>1125</span><span>1000</span></span> simplificado por 125 é <span class=\"frac\"><span>9</span><span>8</span></span>.",
+    "explicacao_erro": "Para porcentagem, multiplique por 100 (112,5%). Para fração, simplifique <span class=\"frac\"><span>1125</span><span>1000</span></span> por 125: <span class=\"frac\"><span>9</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q152",
+    "habilidade": "9N1.9",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada porcentagem à sua fração com denominador 100 simplificada.",
+    "correta": [
+      [
+        "10%",
+        "1/10"
+      ],
+      [
+        "20%",
+        "1/5"
+      ],
+      [
+        "30%",
+        "3/10"
+      ],
+      [
+        "40%",
+        "2/5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 10/100 = 1/10, 20/100 = 1/5, 30/100 = 3/10 e 40/100 = 2/5.",
+    "explicacao_erro": "Escreva a porcentagem sobre 100 e simplifique.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q153",
+    "habilidade": "9N1.9",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque os números racionais positivos abaixo em ordem crescente.",
+    "correta": [
+      "25%",
+      "0,5",
+      "3/4",
+      "1,2"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,25 < 0,5 < 0,75 < 1,2.",
+    "explicacao_erro": "Converta para decimal: 25% = 0,25; 0,5; 3/4 = 0,75; e 1,2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q154",
+    "habilidade": "9N1.9",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Paulo converteu 0,6 para porcentagem. Toque na linha em que ele errou.",
+    "linhas": [
+      "0,6",
+      "= <span class=\"frac\"><span>6</span><span>10</span></span>",
+      "= 6%"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "O decimal 0,6 foi copiado certo.",
+      "2": "0,6 equivale corretamente a 6/10."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>6</span><span>10</span></span> = <span class=\"frac\"><span>60</span><span>100</span></span> = 60%, e não 6%.",
+    "explicacao_erro": "Multiplique 0,6 por 100 para encontrar a porcentagem: 60%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -38,10 +38,10 @@ for (const esquema of ['light', 'dark']) {
   ok(fil.snap.startsWith('x') && fil.rolavel === 'auto', `${esquema}: a fileira de stories anda para o lado, com encaixe`);
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: os stories não criam rolagem da página`);
 
-  // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
+  // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, revisão, laboratórios
   await P.abrir('#/praticar');
   const ordem = await page.$$eval('#t-praticar a', (as) => as.map((a) => a.getAttribute('href')));
-  ok(ordem.join() === '#/caderno,#/contas,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/olimpiadas,#/labs', `${esquema}: Praticar na ordem combinada`);
+  ok(ordem.join() === '#/caderno,#/contas,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/praticar/revisao,#/olimpiadas,#/labs', `${esquema}: Praticar na ordem combinada`);
 
   // Estrelas que piscam no céu (só a opacidade anima)
   ok(await animacao(page, '::before') === 'estrelas-piscam' && await animacao(page, '::after') === 'estrelas-piscam',

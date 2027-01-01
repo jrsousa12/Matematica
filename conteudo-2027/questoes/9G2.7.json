@@ -1570,5 +1570,233 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.7_q089",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo central mede 84°. Qual é a medida do ângulo inscrito x que enxerga o mesmo arco?",
+    "alternativas": [
+      "84°",
+      "168°",
+      "96°",
+      "42°"
+    ],
+    "correta": "D",
+    "conta": "84 ÷ 2",
+    "explicacao_alternativas": {
+      "A": "O ângulo inscrito mede metade do central, não o mesmo valor.",
+      "B": "Dobrou em vez de dividir por 2.",
+      "C": "Calculou 180° − 84°."
+    },
+    "imagem": {
+      "descricao": "Circunferência com ângulo central de 84° e ângulo inscrito x sobre o mesmo arco.",
+      "arquivo": "9G2.7_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O ângulo inscrito é metade do central: 84° ÷ 2 = 42°.",
+    "explicacao_erro": "Divida 84° por 2: x = 42°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q090",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A circunferência da figura tem raio de 9 cm. Qual é a medida do seu diâmetro?",
+    "alternativas": [
+      "4,5 cm",
+      "9 cm",
+      "18 cm",
+      "27 cm"
+    ],
+    "correta": "C",
+    "conta": "2 × 9",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 2 em vez de multiplicar.",
+      "B": "Informou apenas o raio.",
+      "D": "Multiplicou por 3 em vez de 2."
+    },
+    "imagem": {
+      "descricao": "Circunferência de centro O com raio marcado como 9 cm.",
+      "arquivo": "9G2.7_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! O diâmetro é o dobro do raio: 2 × 9 = 18 cm.",
+    "explicacao_erro": "Multiplique o raio por 2: 2 × 9 = 18 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q091",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pizza redonda foi fatiada em 6 pedaços iguais, como mostra a figura. Qual é a medida do ângulo central x (em graus) de cada fatia? Escreva apenas o número.",
+    "resposta": "60",
+    "forma": "decimal",
+    "conta": "360 ÷ 6",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Dividiu 180° por 6 em vez de 360°."
+      },
+      {
+        "resposta": "90",
+        "motivo": "Dividiu 360° por 4."
+      }
+    ],
+    "imagem": {
+      "descricao": "Circunferência dividida em 6 setores iguais com um ângulo central marcado como x.",
+      "arquivo": "9G2.7_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Uma volta completa tem 360°: 360° ÷ 6 = 60°.",
+    "explicacao_erro": "Divida 360° por 6 fatias: 360° ÷ 6 = 60°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q092",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, os dois ângulos inscritos enxergam exatamente o mesmo arco. Se um mede 42°, quanto mede o ângulo y?",
+    "alternativas": [
+      "42°",
+      "21°",
+      "84°",
+      "138°"
+    ],
+    "correta": "A",
+    "conta": "42",
+    "explicacao_alternativas": {
+      "B": "Dividiu por 2 sem necessidade.",
+      "C": "84° é o ângulo central correspondente, não o outro inscrito.",
+      "D": "Calculou 180° − 42°."
+    },
+    "imagem": {
+      "descricao": "Circunferência com dois ângulos inscritos de medidas 42° e y subtendendo o mesmo arco.",
+      "arquivo": "9G2.7_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Dois ângulos inscritos no mesmo arco são sempre iguais: y = 42°.",
+    "explicacao_erro": "Ângulos inscritos que enxergam o mesmo arco têm a mesma medida: 42°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q093",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um ângulo central mede 120°. Qual é a medida do arco correspondente (em graus)?",
+    "alternativas": [
+      "60°",
+      "120°",
+      "240°",
+      "360°"
+    ],
+    "correta": "B",
+    "conta": "120",
+    "explicacao_alternativas": {
+      "A": "60° é o ângulo inscrito, não o arco.",
+      "C": "240° é o arco que sobra na circunferência (360° − 120°).",
+      "D": "360° é a circunferência inteira."
+    },
+    "explicacao_acerto": "Correto! A medida angular de um arco é igual à medida do ângulo central: 120°.",
+    "explicacao_erro": "O arco tem a mesma medida em graus do ângulo central: 120°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q094",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se um ângulo inscrito em uma circunferência mede 50°, então o ângulo central que determina o mesmo arco mede 100°.",
+    "correta": true,
+    "explicacao_acerto": "Correto! O ângulo central é sempre o dobro do ângulo inscrito correspondente: 2 × 50° = 100°.",
+    "explicacao_erro": "É verdadeiro: 2 × 50° = 100°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q095",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma roda-gigante completa uma volta inteira (360°) com 12 cabines igualmente espaçadas. Qual é o ângulo central (em graus) entre duas cabines vizinhas? Escreva apenas o número.",
+    "resposta": "30",
+    "forma": "decimal",
+    "conta": "360 ÷ 12",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "Dividiu 180° por 12 em vez de 360°."
+      }
+    ],
+    "explicacao_acerto": "Correto! 360° ÷ 12 = 30°.",
+    "explicacao_erro": "Divida a volta completa por 12 cabines: 360° ÷ 12 = 30°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q096",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma circunferência foi dividida em 4 arcos iguais. Qual é a medida de cada arco em graus?",
+    "alternativas": [
+      "90°",
+      "45°",
+      "180°",
+      "60°"
+    ],
+    "correta": "A",
+    "conta": "360 ÷ 4",
+    "explicacao_alternativas": {
+      "B": "45° corresponde a 8 arcos iguais.",
+      "C": "180° corresponde a apenas 2 arcos iguais.",
+      "D": "60° corresponde a 6 arcos iguais."
+    },
+    "explicacao_acerto": "Correto! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "Divida 360° por 4: 90°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

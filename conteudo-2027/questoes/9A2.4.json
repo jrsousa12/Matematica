@@ -1691,5 +1691,160 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A2.4_q089",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um salão é formado por dois ambientes quadrados iguais de lado x, unidos lado a lado, como na figura. Se a área total é de 98 m², qual é a medida x do lado de cada quadrado?",
+    "alternativas": [
+      "6 m",
+      "8 m",
+      "7 m",
+      "9 m"
+    ],
+    "correta": "C",
+    "conta": "7",
+    "explicacao_alternativas": {
+      "A": "Para x = 6, 2 × 6² = 72 ≠ 98.",
+      "B": "Para x = 8, 2 × 8² = 128 ≠ 98.",
+      "D": "Para x = 9, 2 × 9² = 162 ≠ 98."
+    },
+    "imagem": {
+      "descricao": "Dois quadrados congruentes de lado x unidos lado a lado, com área total indicada de 98 m².",
+      "arquivo": "9A2.4_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Temos 2x² = 98, logo x² = 49. Como x > 0, x = 7 m.",
+    "explicacao_erro": "Divida a área por 2: x² = 49, portanto x = 7 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.4_q090",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um número positivo x é tal que o seu quadrado diminuído do seu quádruplo é igual a zero (x² − 4x = 0). Qual é esse número?",
+    "alternativas": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correta": "B",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "A": "2² − 4 × 2 = −4 ≠ 0.",
+      "C": "8² − 4 × 8 = 32 ≠ 0.",
+      "D": "16 é o quadrado de 4, não o valor de x."
+    },
+    "explicacao_acerto": "Correto! Fatorando x(x − 4) = 0, as raízes são 0 e 4. Como o número é positivo, x = 4.",
+    "explicacao_erro": "Coloque x em evidência: x(x − 4) = 0. O valor positivo é x = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.4_q091",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "De uma folha retangular de 14 cm × 10 cm, recortam-se quatro quadrados iguais de lado x nos cantos (como na figura) para montar uma caixa aberta cuja base tem área de 60 cm². Qual deve ser o valor de x (em cm)? Escreva apenas o número.",
+    "resposta": "2",
+    "forma": "decimal",
+    "conta": "(12 - 8) ÷ 2",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Informou a outra raiz da equação, que é impossível pois 10 cm já é a largura da folha."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Informou 2x em vez de x."
+      }
+    ],
+    "imagem": {
+      "descricao": "Folha retangular de 14 cm por 10 cm com quadrados tracejados de lado x nos quatro cantos e base de 60 cm².",
+      "arquivo": "9A2.4_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A base mede (14 − 2x) por (10 − 2x). Resolvendo (14 − 2x)(10 − 2x) = 60, obtemos x = 2 cm.",
+    "explicacao_erro": "Monte (14 − 2x)(10 − 2x) = 60. Testando x = 2: 10 × 6 = 60 cm².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.4_q092",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um auditório tem (x + 1) cadeiras em cada uma das x fileiras, totalizando 56 cadeiras (x² + x = 56). Quantas fileiras (x > 0) há no auditório?",
+    "alternativas": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "correta": "D",
+    "conta": "7",
+    "explicacao_alternativas": {
+      "A": "6² + 6 = 42 ≠ 56.",
+      "B": "8² + 8 = 72 ≠ 56.",
+      "C": "9² + 9 = 90 ≠ 56."
+    },
+    "explicacao_acerto": "Correto! Como x(x + 1) = 56 e 7 × 8 = 56, temos x = 7 fileiras.",
+    "explicacao_erro": "Procure dois números positivos consecutivos cujo produto seja 56: 7 × 8 = 56, logo x = 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.4_q093",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um jardim em forma de trapézio retângulo tem bases x e (x + 4), altura x e área de 35 m², como na figura. Quanto mede a altura x desse jardim?",
+    "alternativas": [
+      "5 m",
+      "6 m",
+      "7 m",
+      "4 m"
+    ],
+    "correta": "A",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "B": "Para x = 6, área = (6 + 10) × 6 ÷ 2 = 48 ≠ 35.",
+      "C": "Para x = 7, área = (7 + 11) × 7 ÷ 2 = 63 ≠ 35.",
+      "D": "Para x = 4, área = (4 + 8) × 4 ÷ 2 = 24 ≠ 35."
+    },
+    "imagem": {
+      "descricao": "Trapézio retângulo com base menor x, base maior x + 4, altura x e área de 35 m².",
+      "arquivo": "9A2.4_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! A área é [(x + x + 4) × x] ÷ 2 = 35 → x(x + 2) = 35. Como 5 × 7 = 35, x = 5 m.",
+    "explicacao_erro": "Use a fórmula do trapézio: (x + 2)x = 35 → x² + 2x − 35 = 0. A raiz positiva é x = 5 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

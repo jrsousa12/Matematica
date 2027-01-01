@@ -1020,9 +1020,9 @@
     "explicacao_acerto": "Correto! Tabular significa contar e dispor as respostas em tabelas.",
     "explicacao_erro": "Tabulação facilita a leitura e os cálculos.",
     "explicacao_alternativas": {
-      "B": "Errado.",
-      "A": "Errado.",
-      "D": "Errado."
+      "B": "Tabular é organizar os dados coletados em tabelas, não descartá-los.",
+      "A": "Tabular é contar e organizar os dados já coletados em tabelas, não inventá-los.",
+      "D": "Tabular é organizar as respostas em tabelas para análise, não fazer propaganda."
     }
   },
   {

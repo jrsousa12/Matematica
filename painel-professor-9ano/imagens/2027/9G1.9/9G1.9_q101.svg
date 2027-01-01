@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Hexágono regular ABCDEF com lados opostos paralelos.">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <polygon points="150,63.4 250,63.4 300,150 250,236.6 150,236.6 100,150" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="136" y="55" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">A</text>
+  <text x="253" y="55" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">B</text>
+  <text x="309" y="155" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">C</text>
+  <text x="253" y="256" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">D</text>
+  <text x="136" y="256" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">E</text>
+  <text x="82" y="155" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">F</text>
+</svg>

@@ -1757,5 +1757,236 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.6_q089",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as retas r, s e t são paralelas. Pelo teorema de Tales, qual é o valor de x? Escreva apenas o número.",
+    "resposta": "9",
+    "forma": "decimal",
+    "conta": "(6 × 6) ÷ 4",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou 2 em vez de usar a razão de proporcionalidade."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Copiou a medida da primeira transversal."
+      }
+    ],
+    "imagem": {
+      "descricao": "Três retas paralelas r, s e t cortadas por duas transversais com segmentos 4 e 6 de um lado e 6 e x do outro.",
+      "arquivo": "9G2.6_q089.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Montando 4 ÷ 6 = 6 ÷ x → 4x = 36 → x = 9.",
+    "explicacao_erro": "Use a proporção 4 ÷ 6 = 6 ÷ x → x = 36 ÷ 4 = 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q090",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s // t. Qual é o valor de x? Escreva apenas o número.",
+    "resposta": "6",
+    "forma": "decimal",
+    "conta": "(12 × 5) ÷ 10",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Subtraiu 12 − 5 em vez de aplicar proporcionalidade."
+      },
+      {
+        "resposta": "24",
+        "motivo": "Inverteu a razão e multiplicou 12 por 2."
+      }
+    ],
+    "imagem": {
+      "descricao": "Três retas paralelas cortadas por transversais com segmentos x e 12 à esquerda e 5 e 10 à direita.",
+      "arquivo": "9G2.6_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como 5 é metade de 10, x é metade de 12: x = 6.",
+    "explicacao_erro": "Aplique Tales: x ÷ 12 = 5 ÷ 10 → x = 60 ÷ 10 = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q091",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observando o feixe de paralelas da figura, qual é o valor do segmento y?",
+    "alternativas": [
+      "10",
+      "12",
+      "15",
+      "6"
+    ],
+    "correta": "B",
+    "conta": "(9 × 4) ÷ 3",
+    "explicacao_alternativas": {
+      "A": "Somou 6 ao segmento 4 em vez de multiplicar por 3.",
+      "C": "Errou a multiplicação 4 × 3.",
+      "D": "Não manteve a razão 9 ÷ 3 = 3."
+    },
+    "imagem": {
+      "descricao": "Três retas paralelas com segmentos 3 e 9 em uma transversal e 4 e y na outra.",
+      "arquivo": "9G2.6_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como 9 é o triplo de 3, y é o triplo de 4: y = 3 × 4 = 12.",
+    "explicacao_erro": "Pela proporção 3 ÷ 9 = 4 ÷ y → 3y = 36 → y = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q092",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s // t. Os segmentos determinados nas transversais são proporcionais: 6 ÷ 9 = 8 ÷ 12.",
+    "correta": true,
+    "imagem": {
+      "descricao": "Três retas r, s e t cortadas por transversais com segmentos 6 e 9 de um lado e 8 e 12 do outro.",
+      "arquivo": "9G2.6_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Simplificando ambas as frações obtemos <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "É verdadeiro: 6 × 12 = 72 e 9 × 8 = 72, logo são proporcionais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q093",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Dois postes verticais projetam sombras ao mesmo tempo. Um poste de 2 m projeta sombra de 3 m. Qual é a altura de um poste que projeta sombra de 6 m?",
+    "alternativas": [
+      "4 m",
+      "5 m",
+      "9 m",
+      "6 m"
+    ],
+    "correta": "A",
+    "conta": "(2 × 6) ÷ 3",
+    "explicacao_alternativas": {
+      "B": "Somou 2 + 3 em vez de dobrar a altura.",
+      "C": "Inverteu a razão.",
+      "D": "Igualou a altura à sombra."
+    },
+    "explicacao_acerto": "Correto! Como a sombra dobrou (3 m para 6 m), a altura também dobra: 2 × 2 = 4 m.",
+    "explicacao_erro": "Monte 2 ÷ 3 = h ÷ 6 → h = 12 ÷ 3 = 4 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q094",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um segmento paralelo à base de um triângulo divide um dos lados em partes de 2 cm e 4 cm. Se o outro lado tem a primeira parte medindo 3 cm, quanto mede a segunda parte?",
+    "alternativas": [
+      "6 cm",
+      "5 cm",
+      "9 cm",
+      "4 cm"
+    ],
+    "correta": "A",
+    "conta": "(4 × 3) ÷ 2",
+    "explicacao_alternativas": {
+      "B": "Somou 2 + 3.",
+      "C": "Multiplicou 3 × 3.",
+      "D": "Copiou o valor 4 do outro lado."
+    },
+    "explicacao_acerto": "Correto! Como 4 é o dobro de 2, a segunda parte é o dobro de 3: 6 cm.",
+    "explicacao_erro": "Use a proporção 2 ÷ 4 = 3 ÷ x → x = 6 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q095",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Dois terrenos vizinhos vão da Rua A à Rua B, e as divisas dos terrenos são paralelas entre si. O primeiro terreno tem frente de 10 m na Rua A e 15 m na Rua B. Se o segundo tem frente de 20 m na Rua A, quanto mede sua frente na Rua B?",
+    "alternativas": [
+      "25 m",
+      "20 m",
+      "40 m",
+      "30 m"
+    ],
+    "correta": "D",
+    "conta": "(20 × 15) ÷ 10",
+    "explicacao_alternativas": {
+      "A": "Somou 10 em vez de dobrar 15.",
+      "B": "Não aplicou a proporção 10 : 15.",
+      "C": "Dobrou 20 em vez de dobrar 15."
+    },
+    "explicacao_acerto": "Correto! A frente na Rua A dobrou (10 para 20 m), logo na Rua B também dobra: 2 × 15 = 30 m.",
+    "explicacao_erro": "Use Tales: 10 ÷ 20 = 15 ÷ x → x = 30 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q096",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No teorema de Tales, um feixe de retas paralelas determina sobre duas transversais segmentos que são sempre:",
+    "alternativas": [
+      "Congruentes",
+      "Perpendiculares",
+      "Proporcionais",
+      "Alternos"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Só são congruentes se as transversais tiverem a mesma inclinação.",
+      "B": "Não precisam formar 90°.",
+      "D": "Alternos é uma classificação de ângulos, não de segmentos."
+    },
+    "explicacao_acerto": "Correto! Os segmentos correspondentes determinados por paralelas são sempre proporcionais.",
+    "explicacao_erro": "O teorema de Tales garante que os segmentos correspondentes são proporcionais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -28,3 +28,19 @@ test('pistas: depois de uma falha não começa mais nenhum', async () => {
   await emPistas(['a', 'b', 'c'].map((nome) => ({ nome, portas: new Set() })), 1, async ({ nome }) => { feitos.push(nome); return nome !== 'b'; });
   assert.deepEqual(feitos, ['a', 'b']);
 });
+
+test('o teste que mede tempo de tela roda sozinho', async () => {
+  assert.deepEqual([...portasDoTeste('// RODA SOZINHO na bateria')], ['sozinho']);
+  let agora = 0;
+  const juntos = {};
+  const item = (nome, ...portas) => ({ nome, portas: new Set(portas) });
+  await emPistas([item('a'), item('lento', 'sozinho'), item('b'), item('c'), item('d')], 3, async ({ nome }) => {
+    agora += 1;
+    juntos[nome] = agora;
+    await new Promise((r) => setTimeout(r, 5));
+    juntos[nome] = Math.max(juntos[nome], agora);
+    agora -= 1;
+  });
+  assert.equal(juntos.lento, 1);
+  assert.ok(juntos.a > 1);
+});

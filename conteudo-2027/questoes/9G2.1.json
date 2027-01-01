@@ -1883,5 +1883,398 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.1_q090",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No mapa da figura, cada lado de quadradinho vale 1 quadra. Seguindo o caminho tracejado da Casa (1, 1) até a Escola (4, 3), quantas quadras no total são percorridas? Escreva apenas o número.",
+    "resposta": "5",
+    "forma": "decimal",
+    "conta": "(4 - 1) + (3 - 1)",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Contou apenas o trecho horizontal para leste."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Contou apenas o trecho vertical para norte."
+      }
+    ],
+    "imagem": {
+      "descricao": "Malha quadriculada com Casa em (1, 1), Escola em (4, 3) e caminho tracejado passando por (4, 1).",
+      "arquivo": "9G2.1_q090.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! São 3 quadras para leste (4 − 1) e 2 para norte (3 − 1): 3 + 2 = 5 quadras.",
+    "explicacao_erro": "Some os trechos: (4 − 1) + (3 − 1) = 3 + 2 = 5 quadras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q091",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No mapa da figura, cada quadradinho mede 1 quarteirão. Se alguém caminhar do Início (0, 0) até o Museu (3, 4) pelo trajeto desenhado (passando pela Praça), qual será o comprimento do atalho em linha reta entre Início e Museu?",
+    "alternativas": [
+      "5 quarteirões",
+      "7 quarteirões",
+      "6 quarteirões",
+      "4 quarteirões"
+    ],
+    "correta": "A",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "B": "7 quarteirões é a soma 3 + 4 (o caminho pelas ruas), não a linha reta.",
+      "C": "Errou o cálculo pitagórico √(3² + 4²).",
+      "D": "4 quarteirões é apenas o trecho norte."
+    },
+    "imagem": {
+      "descricao": "Malha com Início em (0, 0), Praça em (3, 0) e Museu em (3, 4), ligados por segmentos perpendiculares.",
+      "arquivo": "9G2.1_q091.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Forma-se um triângulo retângulo de catetos 3 e 4: d = √(3² + 4²) = √25 = 5 quarteirões.",
+    "explicacao_erro": "Use Pitágoras nos trechos 3 e 4: d² = 3² + 4² = 25 → d = 5 quarteirões.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q092",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha da figura (com o Norte para cima), qual é o deslocamento necessário para ir do ponto P(2, 2) ao ponto Q(2, 4)?",
+    "alternativas": [
+      "2 unidades para o sul",
+      "2 unidades para o norte",
+      "2 unidades para o leste",
+      "4 unidades para o norte"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Inverteu o sentido: y aumentou de 2 para 4.",
+      "C": "x permaneceu em 2, não houve movimento leste/oeste.",
+      "D": "4 é a coordenada final y, não o deslocamento."
+    },
+    "imagem": {
+      "descricao": "Malha quadriculada com ponto P em (2, 2) e ponto Q em (2, 4) ligados verticalmente.",
+      "arquivo": "9G2.1_q092.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como x fica fixo em 2 e y vai de 2 para 4, o movimento é 2 unidades para o norte.",
+    "explicacao_erro": "Subtraia as coordenadas y: 4 − 2 = 2 unidades para o norte.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q093",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No croqui da figura, para ir do ponto A(1, 3) ao ponto B(4, 1) caminhando sobre as linhas da malha, devemos andar:",
+    "alternativas": [
+      "3 para o oeste e 2 para o norte",
+      "2 para o leste e 3 para o sul",
+      "3 para o leste e 2 para o norte",
+      "3 para o leste e 2 para o sul"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Inverteu os dois sentidos.",
+      "B": "Trocou os deslocamentos horizontal e vertical.",
+      "C": "y diminuiu de 3 para 1 (sul, não norte)."
+    },
+    "imagem": {
+      "descricao": "Malha quadriculada com ponto A em (1, 3) e ponto B em (4, 1).",
+      "arquivo": "9G2.1_q093.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Em x: 4 − 1 = +3 (leste). Em y: 1 − 3 = −2 (sul).",
+    "explicacao_erro": "De (1, 3) para (4, 1): avance 3 para o leste e desça 2 para o sul.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q094",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na malha da figura, qual é a distância percorrida ao ir em linha reta de A(0, 2) até B(5, 2)?",
+    "alternativas": [
+      "5 unidades",
+      "2 unidades",
+      "7 unidades",
+      "3 unidades"
+    ],
+    "correta": "A",
+    "conta": "5 - 0",
+    "explicacao_alternativas": {
+      "B": "2 é o valor constante de y.",
+      "C": "Somou 5 + 2.",
+      "D": "Subtraiu 5 − 2."
+    },
+    "imagem": {
+      "descricao": "Malha quadriculada com segmento horizontal ligando A(0, 2) a B(5, 2).",
+      "arquivo": "9G2.1_q094.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Como y é igual em ambos, basta calcular 5 − 0 = 5 unidades.",
+    "explicacao_erro": "A distância horizontal é 5 − 0 = 5 unidades.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q095",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para ir do ponto S(4, 4) até o ponto T(1, 2) na malha da figura, qual deslocamento (Δx, Δy) deve ser feito?",
+    "alternativas": [
+      "(3, 2)",
+      "(−2, −3)",
+      "(3, −2)",
+      "(−3, −2)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Usou sinais positivos, mas ambas as coordenadas diminuem.",
+      "B": "Inverteu Δx e Δy.",
+      "C": "O sinal de Δx também é negativo."
+    },
+    "imagem": {
+      "descricao": "Malha quadriculada mostrando o ponto S em (4, 4) e o ponto T em (1, 2).",
+      "arquivo": "9G2.1_q095.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto! Δx = 1 − 4 = −3 e Δy = 2 − 4 = −2, logo (−3, −2).",
+    "explicacao_erro": "Subtraia início de fim: (1 − 4, 2 − 4) = (−3, −2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q096",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um robô sai do ponto (0, 0), anda 4 m para o norte e depois gira 90° à direita (para leste) e anda 2 m. Em qual ponto ele para?",
+    "alternativas": [
+      "(4, 2)",
+      "(2, 4)",
+      "(−2, 4)",
+      "(2, −4)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Trocou as coordenadas x (leste) e y (norte).",
+      "C": "Girar à direita olhando para o norte aponta para leste (+x), não oeste.",
+      "D": "O norte corresponde ao sentido positivo de y."
+    },
+    "explicacao_acerto": "Correto! 2 m para leste dá x = 2 e 4 m para o norte dá y = 4: ponto (2, 4).",
+    "explicacao_erro": "Leste é +x (2) e norte é +y (4), então o destino é (2, 4).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q097",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pessoa está olhando para o norte. Ela faz um giro de 180° (meia volta). Para qual direção ela passa a olhar?",
+    "alternativas": [
+      "Leste",
+      "Oeste",
+      "Sul",
+      "Norte"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Leste é um giro de 90° à direita.",
+      "B": "Oeste é um giro de 90° à esquerda.",
+      "D": "Voltar para o norte exige um giro de 360°."
+    },
+    "explicacao_acerto": "Correto! Meia volta (180°) aponta para a direção exatamente oposta ao norte, que é o sul.",
+    "explicacao_erro": "A direção oposta ao norte (180°) é o sul.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q098",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na malha da figura, para ir de X(1, 1) até Y(3, 3) caminhando apenas sobre as linhas horizontais e verticais (sem cortar diagonais), o menor trajeto possível mede apenas 2 unidades.",
+    "correta": false,
+    "imagem": {
+      "descricao": "Malha quadriculada com ponto X em (1, 1) e ponto Y em (3, 3).",
+      "arquivo": "9G2.1_q098.svg",
+      "fonte": "gemini"
+    },
+    "explicacao_acerto": "Correto, é falso! São 2 unidades na horizontal mais 2 na vertical, totalizando 4 unidades.",
+    "explicacao_erro": "É falso: sem diagonais, o menor caminho mede (3 − 1) + (3 − 1) = 4 unidades.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q099",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quem caminha 3 quarteirões para leste e depois 3 quarteirões para oeste retorna à mesma coluna (mesma coordenada x) de onde partiu.",
+    "correta": true,
+    "explicacao_acerto": "Correto! +3 − 3 = 0, então o deslocamento horizontal total é nulo.",
+    "explicacao_erro": "É verdadeiro: andar 3 para leste e 3 para oeste cancela o deslocamento em x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q100",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um ciclista partiu de (2, 1), foi até (2, 5) e depois seguiu até (6, 5), com cada unidade valendo 1 km. Quantos km ele percorreu no total? Escreva apenas o número.",
+    "resposta": "8",
+    "forma": "decimal",
+    "conta": "(5 - 1) + (6 - 2)",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Contou apenas um dos trechos."
+      }
+    ],
+    "explicacao_acerto": "Correto! De (2, 1) a (2, 5) são 4 km, e de (2, 5) a (6, 5) são mais 4 km: 4 + 4 = 8 km.",
+    "explicacao_erro": "Some os dois trechos: (5 − 1) + (6 − 2) = 4 + 4 = 8 km.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q101",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma pista retangular, um aluno caminha 6 m para o norte, depois 4 m para o leste e 6 m para o sul. A que distância do ponto de partida ele está?",
+    "alternativas": [
+      "16 m",
+      "10 m",
+      "4 m",
+      "2 m"
+    ],
+    "correta": "C",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "A": "16 m é a distância total percorrida, não a distância final ao ponto de partida.",
+      "B": "Somou apenas dois trechos (6 + 4).",
+      "D": "Subtraiu 6 − 4."
+    },
+    "explicacao_acerto": "Correto! Os 6 m para o norte e 6 m para o sul se cancelam, sobrando apenas 4 m para o leste.",
+    "explicacao_erro": "Norte e sul se anulam (+6 − 6 = 0); a distância ao início é 4 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q102",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um plano cartesiano, andar 5 unidades para a esquerda a partir do ponto (2, 3) leva ao ponto:",
+    "alternativas": [
+      "(−3, 3)",
+      "(7, 3)",
+      "(2, −2)",
+      "(−3, −2)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Andou para a direita (+5) em vez da esquerda (−5).",
+      "C": "Subtraiu 5 de y em vez de x.",
+      "D": "Subtraiu 5 das duas coordenadas."
+    },
+    "explicacao_acerto": "Correto! Subtraindo 5 de x: 2 − 5 = −3, mantendo y = 3. Ponto (−3, 3).",
+    "explicacao_erro": "Para a esquerda, subtraia de x: (2 − 5, 3) = (−3, 3).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q103",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Partindo do ponto (1, 2), se você caminhar 3 unidades para leste e 2 unidades para norte, qual será a soma das coordenadas (x + y) do ponto final? Escreva apenas o número.",
+    "resposta": "8",
+    "forma": "decimal",
+    "conta": "(1 + 3) + (2 + 2)",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Informou apenas uma das coordenadas finais."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Somou apenas os deslocamentos 3 + 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! O ponto final é (1 + 3, 2 + 2) = (4, 4), e a soma é 4 + 4 = 8.",
+    "explicacao_erro": "Calcule o destino (4, 4) e some: 4 + 4 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -3,6 +3,17 @@ import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
+// [resposta certa, resposta errada] no formato que o app grava: letra (múltipla escolha, lacuna, predição), número da
+// linha (análise do erro), 'V'/'F' (V ou F) e texto curto "a | b" (numérica, ordenar, ligar pares, cálculo guiado).
+export function respostasDe(q) {
+  const texto = (v) => (Array.isArray(v) ? v.flat().join(' | ') : String(v));
+  if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) return [q.correta, ['A', 'B', 'C', 'D'].find((l) => l !== q.correta)];
+  if (q.tipo === 'analise_erro') return [String(q.correta), String(q.correta) === '1' ? '2' : '1'];
+  if (q.tipo === 'verdadeiro_falso') return q.correta ? ['V', 'F'] : ['F', 'V'];
+  if (q.tipo === 'numerica') return [q.resposta, '999'];
+  return [texto(q.correta), 'errado'];
+}
+
 // Arquivo 2.0 de um aluno que fez o simulado: acerta as questões pares da prova.
 export function comSimulado(arquivo, codigo, prova, conteudo, indice) {
   const s = JSON.parse(readFileSync(arquivo, 'utf8'));
@@ -10,14 +21,7 @@ export function comSimulado(arquivo, codigo, prova, conteudo, indice) {
   const respostas = prova.itens.map((it, i) => {
     const q = porId.get(it.questao_id);
     const certa = i % 2 === 0;
-    // Gabarito no formato que o app grava: letra (múltipla escolha, lacuna, predição), número da linha (análise do erro),
-    // 'V'/'F' (V ou F) e texto curto "a | b" (numérica, ordenar, ligar pares, cálculo guiado).
-    const letras = ['A', 'B', 'C', 'D'];
-    const texto = (v) => (Array.isArray(v) ? v.flat().join(' | ') : String(v));
-    const [boa, ruim] = ['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) ? [q.correta, letras.find((l) => l !== q.correta)]
-      : q.tipo === 'analise_erro' ? [String(q.correta), String(q.correta) === '1' ? '2' : '1']
-      : q.tipo === 'verdadeiro_falso' ? (q.correta ? ['V', 'F'] : ['F', 'V'])
-      : q.tipo === 'numerica' ? [q.resposta, '999'] : [texto(q.correta), 'errado'];
+    const [boa, ruim] = respostasDe(q);
     return { id: `rsim${i}`, sessao_id: 'sim1', questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'simulado', tempo_seg: 30,
       resposta: certa ? boa : ruim, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
   });

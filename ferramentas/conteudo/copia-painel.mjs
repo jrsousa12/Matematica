@@ -13,6 +13,7 @@ export const PASTA_COMPARTILHADA = join(RAIZ, 'painel-professor-9ano', 'js', 'co
 export const COPIAS = [
   ['app-matematica-9ano/js/motor/liberacao.js', 'motor/liberacao.js'],
   ['app-matematica-9ano/js/motor/codigo-simulado.js', 'motor/codigo-simulado.js'],
+  ['app-matematica-9ano/js/motor/codigo-revisao.js', 'motor/codigo-revisao.js'],
   ['app-matematica-9ano/js/motor/desafio.js', 'motor/desafio.js'],
   ['app-matematica-9ano/js/motor/simulado.js', 'motor/simulado.js'],
   ['app-matematica-9ano/js/motor/missao.js', 'motor/missao.js'],
@@ -39,6 +40,23 @@ export const COPIAS = [
   ['app-matematica-9ano/js/motor/contas-juntar.js', 'motor/contas-juntar.js'],
   ['app-matematica-9ano/js/motor/embaralhar.js', 'motor/embaralhar.js'],
   ['app-matematica-9ano/js/motor/lab-numeros.js', 'motor/lab-numeros.js'],
+  // o desenhista das figuras do app: o painel mostra e projeta as mesmas tabelas e gráficos
+  ['app-matematica-9ano/js/figuras/figuras.js', 'figuras/figuras.js'],
+  ['app-matematica-9ano/js/figuras/moldes-algebra.js', 'figuras/moldes-algebra.js'],
+  ['app-matematica-9ano/js/figuras/moldes-explicacao.js', 'figuras/moldes-explicacao.js'],
+  ['app-matematica-9ano/js/figuras/moldes-geometria.js', 'figuras/moldes-geometria.js'],
+  ['app-matematica-9ano/js/figuras/moldes-graficos.js', 'figuras/moldes-graficos.js'],
+  ['app-matematica-9ano/js/figuras/moldes-numeros.js', 'figuras/moldes-numeros.js'],
+  ['app-matematica-9ano/js/figuras/moldes-planificacao.js', 'figuras/moldes-planificacao.js'],
+  ['app-matematica-9ano/js/figuras/moldes-plano.js', 'figuras/moldes-plano.js'],
+  ['app-matematica-9ano/js/figuras/moldes-raizes.js', 'figuras/moldes-raizes.js'],
+  ['app-matematica-9ano/js/figuras/moldes-retas.js', 'figuras/moldes-retas.js'],
+  ['app-matematica-9ano/js/figuras/moldes-semelhanca.js', 'figuras/moldes-semelhanca.js'],
+  ['app-matematica-9ano/js/figuras/moldes-solidos.js', 'figuras/moldes-solidos.js'],
+  ['app-matematica-9ano/js/figuras/moldes-sorteio.js', 'figuras/moldes-sorteio.js'],
+  ['app-matematica-9ano/js/figuras/moldes-tabela.js', 'figuras/moldes-tabela.js'],
+  ['app-matematica-9ano/js/figuras/pecas.js', 'figuras/pecas.js'],
+  ['app-matematica-9ano/js/figuras/regras.js', 'figuras/regras.js'],
   ['ferramentas/analise-distratores.mjs', 'analise-distratores.js']
 ];
 

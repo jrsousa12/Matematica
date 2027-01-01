@@ -11,6 +11,7 @@ import * as questoes from './ui/tab-questoes.js';
 import * as abertas from './ui/tab-abertas.js';
 import * as liberacao from './ui/tab-liberacao.js';
 import * as simulados from './ui/tab-simulados.js';
+import * as revisao from './ui/tab-revisao.js';
 import * as importar from './ui/tab-importar.js';
 import * as exportar from './ui/tab-exportar.js';
 import * as config from './ui/tab-config.js';
@@ -19,7 +20,7 @@ import { EM_TESTE } from './util/ambiente.js';
 
 const AREAS = {
   hoje: ['hoje'], turma: ['painel', 'turma', 'habilidades', 'contas'],
-  aula: ['liberacao', 'simulados', 'questoes', 'abertas'], ajustes: ['importar', 'exportar', 'documentos', 'config']
+  aula: ['liberacao', 'simulados', 'revisao', 'questoes', 'abertas'], ajustes: ['importar', 'exportar', 'documentos', 'config']
 };
 const areaDe = (aba) => Object.keys(AREAS).find((a) => AREAS[a].includes(aba));
 
@@ -33,6 +34,7 @@ const ABAS = {
   abertas: { titulo: 'Atividades abertas', modulo: abertas },
   liberacao: { titulo: 'Liberação', modulo: liberacao },
   simulados: { titulo: 'Simulados', modulo: simulados },
+  revisao: { titulo: 'Revisão', modulo: revisao },
   importar: { titulo: 'Importar', modulo: importar },
   exportar: { titulo: 'Exportar', modulo: exportar },
   documentos: { titulo: 'Documentos', modulo: documentos },
