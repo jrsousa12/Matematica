@@ -101,8 +101,9 @@ try {
     && /1\) /.test(await page.$eval('#prova .gabarito-impresso', (e) => e.textContent)));
   const idsPainel = await page.$$eval('#lista-prova .questao-prova', (e) => e.map((x) => x.dataset.questao));
   confere('a prova do painel é a mesma do app, na mesma ordem', JSON.stringify(idsPainel) === JSON.stringify(prova.itens.map((i) => i.questao_id)), idsPainel.join(','));
+  // Conta questões, não desenhos: a figura "lado a lado" desenha mais de um.
   const desenhadas = prova.itens.map((i) => conteudo.questoes.find((q) => q.id === i.questao_id)).filter((q) => q.figura && !q.imagem).length;
-  confere(`prova impressa: as ${desenhadas} figuras desenhadas aparecem`, desenhadas > 0 && (await page.$$('#lista-prova .figura svg')).length === desenhadas);
+  confere(`prova impressa: as ${desenhadas} figuras desenhadas aparecem`, desenhadas > 0 && (await page.$$('#lista-prova .questao-prova:has(.figura svg)')).length === desenhadas);
   confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);
 
   // Um aluno faz o simulado e exporta: o resultado aparece no painel.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="Retângulo com lados √8 m e √2 m.">
+  <rect width="400" height="200" fill="#ffffff"/>
+  <rect x="100.0" y="38" width="200" height="104" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="200.0" y="166" font-family="sans-serif" font-size="15" fill="#1a1f36" text-anchor="middle">√8 m</text>
+  <text x="86.0" y="95.0" font-family="sans-serif" font-size="15" fill="#1a1f36" text-anchor="end">√2 m</text>
+  <text x="200.0" y="95.0" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be" text-anchor="middle">Área = ?</text>
+</svg>

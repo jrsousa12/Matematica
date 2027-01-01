@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 182" role="img" aria-label="Comparação de rodas do cadeado.">
+  <rect width="400" height="182" fill="#ffffff"/>
+  <rect x="20.0" y="36" width="180.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Cadeado</text>
+  <rect x="200.0" y="36" width="180.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Dígitos/roda</text>
+  <rect x="20.0" y="76" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Atual</text>
+  <rect x="200.0" y="76" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">5</text>
+  <rect x="20.0" y="116" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Novo</text>
+  <rect x="200.0" y="116" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">10</text>
+</svg>

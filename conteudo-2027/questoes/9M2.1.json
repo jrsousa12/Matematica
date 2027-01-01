@@ -1702,5 +1702,1419 @@
         ]
       }
     }
+  },
+  {
+    "id": "9M2.1_q086",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a distância de duas corridas. A soma total, em metros, é ___.",
+    "alternativas": [
+      "350 m",
+      "1 700 m",
+      "4 500 m",
+      "3 500 m"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Faltou um zero ao converter km para m.",
+      "B": "Somou 200 + 1 500 em vez de 2 000 + 1 500.",
+      "C": "Erro de soma."
+    },
+    "explicacao_acerto": "Correto! 2 km = 2 000 m; 2 000 + 1 500 = 3 500 m.",
+    "explicacao_erro": "Converta 2 km para 2 000 m e some 1 500 m: 3 500 m.",
+    "imagem": {
+      "descricao": "Tabela com corrida A (2 km) e corrida B (1 500 m).",
+      "arquivo": "9M2.1_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q087",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Use a tabela de equivalências e ligue cada medida ao valor correspondente em outra unidade.",
+    "correta": [
+      [
+        "0,5 m²",
+        "5 000 cm²"
+      ],
+      [
+        "2,5 L",
+        "2 500 mL"
+      ],
+      [
+        "1,5 h",
+        "90 min"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0,5 × 10 000 = 5 000 cm²; 2,5 × 1 000 = 2 500 mL; 1,5 × 60 = 90 min.",
+    "explicacao_erro": "Use os fatores: 1 m² = 10 000 cm², 1 L = 1 000 mL e 1 h = 60 min.",
+    "imagem": {
+      "descricao": "Tabela listando 0,5 m², 2,5 L e 1,5 h.",
+      "arquivo": "9M2.1_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q088",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No fluxograma da figura, uma medida em metros é convertida para centímetros (× 100) e depois para milímetros (× 10). No total, o número foi multiplicado por:",
+    "alternativas": [
+      "110",
+      "10",
+      "100",
+      "1 000"
+    ],
+    "correta": "D",
+    "conta": "100 × 10",
+    "explicacao_alternativas": {
+      "A": "Fatores sucessivos se multiplicam, não se somam.",
+      "B": "10 é só de cm para mm.",
+      "C": "100 é só de m para cm."
+    },
+    "explicacao_acerto": "Correto! 100 × 10 = 1 000 (1 m = 1 000 mm).",
+    "explicacao_erro": "Multiplique os fatores de conversão: 100 × 10 = 1 000.",
+    "imagem": {
+      "descricao": "Fluxograma de m para cm (× 100) e para mm (× 10).",
+      "arquivo": "9M2.1_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q089",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e coloque os comprimentos em ordem crescente.",
+    "correta": [
+      "50 cm",
+      "0,8 m",
+      "1,2 m",
+      "150 cm"
+    ],
+    "explicacao_acerto": "Correto! Em cm: 50 < 80 < 120 < 150.",
+    "explicacao_erro": "Passe tudo para cm: 0,8 m = 80 cm e 1,2 m = 120 cm.",
+    "imagem": {
+      "descricao": "Quatro cartões com 1,2 m, 50 cm, 150 cm e 0,8 m.",
+      "arquivo": "9M2.1_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q090",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lia converteu 2,5 kg para gramas no quadro. Em qual linha está o erro?",
+    "linhas": [
+      "1 kg = 1 000 g",
+      "2,5 kg = 2,5 × 100 g",
+      "= 250 g"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Relação correta.",
+      "3": "Segue o erro da linha 2; o certo é 2 500 g."
+    },
+    "explicacao_acerto": "Correto! Deve-se multiplicar por 1 000, dando 2 500 g.",
+    "explicacao_erro": "Para passar de kg para g, multiplique por 1 000: 2,5 × 1 000 = 2 500 g.",
+    "imagem": {
+      "descricao": "Quadro mostrando conversão errada de 2,5 kg para g.",
+      "arquivo": "9M2.1_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q091",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A jarra mostrada na tabela tem capacidade de 1,8 L. Ela enche ___ copos de 300 mL.",
+    "alternativas": [
+      "6",
+      "5",
+      "9",
+      "4"
+    ],
+    "correta": "A",
+    "conta": "1800 / 300",
+    "explicacao_alternativas": {
+      "B": "5 × 300 = 1 500 mL.",
+      "C": "9 × 300 = 2 700 mL.",
+      "D": "4 × 300 = 1 200 mL."
+    },
+    "explicacao_acerto": "Correto! 1,8 L = 1 800 mL; 1 800 ÷ 300 = 6 copos.",
+    "explicacao_erro": "Converta 1,8 L em 1 800 mL e divida por 300 mL: 6.",
+    "imagem": {
+      "descricao": "Tabela com capacidade da jarra (1,8 L) e copo (300 mL).",
+      "arquivo": "9M2.1_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q092",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Carlos converteu 2 h 15 min para minutos no quadro. Em qual linha errou?",
+    "linhas": [
+      "1 h = 60 min",
+      "2 h = 100 min",
+      "100 + 15 = 115 min"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Relação correta.",
+      "3": "Segue o erro da linha 2; o certo é 120 + 15 = 135 min."
+    },
+    "explicacao_acerto": "Correto! 2 horas valem 2 × 60 = 120 minutos, totalizando 135 min.",
+    "explicacao_erro": "Multiplique 2 × 60 = 120 e some 15 para obter 135 min.",
+    "imagem": {
+      "descricao": "Quadro mostrando conversão de 2 h 15 min para minutos.",
+      "arquivo": "9M2.1_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q093",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o consumo diário de água de uma casa em litros. Para saber o valor em metros cúbicos (m³), devemos dividir cada barra por:",
+    "alternativas": [
+      "1 000",
+      "100",
+      "10",
+      "60"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "100 é fator de comprimento (m para cm).",
+      "C": "10 é fator de L para dL.",
+      "D": "60 é fator de tempo."
+    },
+    "explicacao_acerto": "Correto! 1 m³ = 1 000 L, logo dividimos por 1 000.",
+    "explicacao_erro": "Como 1 m³ equivale a 1 000 litros, divida os litros por 1 000.",
+    "imagem": {
+      "descricao": "Gráfico de barras com consumo diário: Seg 500 L, Ter 700 L, Qua 600 L.",
+      "arquivo": "9M2.1_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q094",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e ligue cada medida de tempo ao valor em segundos.",
+    "correta": [
+      [
+        "1 min",
+        "60 s"
+      ],
+      [
+        "2 min",
+        "120 s"
+      ],
+      [
+        "5 min",
+        "300 s"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Basta multiplicar os minutos por 60.",
+    "explicacao_erro": "1 min = 60 s; multiplique cada valor por 60.",
+    "imagem": {
+      "descricao": "Três cartões com 1 min, 2 min e 5 min.",
+      "arquivo": "9M2.1_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q095",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ana converteu 72 km/h para m/s no quadro. Em qual linha está o erro?",
+    "linhas": [
+      "Para passar de km/h para m/s, divide-se por 3,6.",
+      "72 × 3,6 = 259,2 m/s",
+      "Logo, a velocidade é 259,2 m/s."
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "A regra dita está certa.",
+      "3": "Segue o erro da linha 2; o certo é 72 ÷ 3,6 = 20 m/s."
+    },
+    "explicacao_acerto": "Correto! Na linha 2 multiplicou em vez de dividir; o certo é 20 m/s.",
+    "explicacao_erro": "Divida 72 por 3,6 para obter 20 m/s.",
+    "imagem": {
+      "descricao": "Quadro mostrando conversão de 72 km/h para m/s.",
+      "arquivo": "9M2.1_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q096",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O pacote da figura pesa 0,75 kg. Em gramas, essa massa equivale a ___.",
+    "alternativas": [
+      "75 g",
+      "7 500 g",
+      "750 g",
+      "7,5 g"
+    ],
+    "correta": "C",
+    "conta": "0,75 × 1000",
+    "explicacao_alternativas": {
+      "A": "Multiplicou por 100 em vez de 1 000.",
+      "B": "Multiplicou por 10 000.",
+      "D": "Multiplicou por 10."
+    },
+    "explicacao_acerto": "Correto! 0,75 × 1 000 = 750 g.",
+    "explicacao_erro": "Desloque a vírgula 3 casas para a direita: 750 g.",
+    "imagem": {
+      "descricao": "Tabela com produto Pacote e massa 0,75 kg.",
+      "arquivo": "9M2.1_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q097",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se convertermos uma medida de metros para centímetros, o número que acompanha a unidade ficará:",
+    "alternativas": [
+      "100 vezes menor",
+      "10 vezes maior",
+      "igual",
+      "100 vezes maior"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Isso ocorre ao passar de cm para m.",
+      "B": "10 é de metros para decímetros.",
+      "C": "O número muda porque a unidade fica menor."
+    },
+    "explicacao_acerto": "Correto! Como 1 m = 100 cm, o número multiplica por 100.",
+    "explicacao_erro": "Unidade 100 vezes menor exige número 100 vezes maior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q098",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se convertermos 3 000 g para quilogramas, o resultado será:",
+    "alternativas": [
+      "3 kg",
+      "30 kg",
+      "300 kg",
+      "0,3 kg"
+    ],
+    "correta": "A",
+    "conta": "3000 / 1000",
+    "explicacao_alternativas": {
+      "B": "Dividiu por 100.",
+      "C": "Dividiu por 10.",
+      "D": "Dividiu por 10 000."
+    },
+    "explicacao_acerto": "Correto! 3 000 ÷ 1 000 = 3 kg.",
+    "explicacao_erro": "Divida gramas por 1 000 para obter quilogramas: 3 kg.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q099",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma garrafa tem 1,5 L de suco. Se retirarmos 400 mL, quanto sobrará em mL?",
+    "passos": [
+      "Quantos mL equivalem a 1,5 L?",
+      "Quantos mL sobram após retirar 400 mL?"
+    ],
+    "correta": [
+      "1500",
+      "1100"
+    ],
+    "conta": "1500 - 400",
+    "explicacao_acerto": "Correto! 1 500 − 400 = 1 100 mL.",
+    "explicacao_erro": "Converta 1,5 L para 1 500 mL e subtraia 400 mL: 1 100 mL.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q100",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe as velocidades na tabela e ligue cada uma em km/h à equivalente em m/s.",
+    "correta": [
+      [
+        "36 km/h",
+        "10 m/s"
+      ],
+      [
+        "54 km/h",
+        "15 m/s"
+      ],
+      [
+        "108 km/h",
+        "30 m/s"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Dividindo por 3,6 temos 10, 15 e 30 m/s.",
+    "explicacao_erro": "Divida cada velocidade em km/h por 3,6.",
+    "imagem": {
+      "descricao": "Tabela com 36, 54 e 108 km/h.",
+      "arquivo": "9M2.1_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q101",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada medida de comprimento nos cartões à equivalente em metros.",
+    "correta": [
+      [
+        "2,5 km",
+        "2 500 m"
+      ],
+      [
+        "350 cm",
+        "3,5 m"
+      ],
+      [
+        "4 000 mm",
+        "4 m"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2,5×1 000 = 2 500 m; 350÷100 = 3,5 m; 4 000÷1 000 = 4 m.",
+    "explicacao_erro": "Converta: km→m (×1 000), cm→m (÷100), mm→m (÷1 000).",
+    "imagem": {
+      "descricao": "Três cartões com 2,5 km, 350 cm e 4 000 mm.",
+      "arquivo": "9M2.1_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q102",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Com base na tabela, ligue cada quantidade em horas aos minutos equivalentes.",
+    "correta": [
+      [
+        "0,5 h",
+        "30 min"
+      ],
+      [
+        "1,5 h",
+        "90 min"
+      ],
+      [
+        "2,5 h",
+        "150 min"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0,5×60 = 30; 1,5×60 = 90; 2,5×60 = 150.",
+    "explicacao_erro": "Multiplique as horas por 60.",
+    "imagem": {
+      "descricao": "Tabela com 0,5 h, 1,5 h e 2,5 h.",
+      "arquivo": "9M2.1_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q103",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O reservatório cúbico da figura tem aresta de 2 m. Calcule sua capacidade em litros em dois passos.",
+    "passos": [
+      "Qual é o volume do cubo em m³?",
+      "Qual é a capacidade total em litros?"
+    ],
+    "correta": [
+      "8",
+      "8000"
+    ],
+    "conta": "8 × 1000",
+    "explicacao_acerto": "Correto! 2³ = 8 m³ = 8 000 L.",
+    "explicacao_erro": "Volume = 2 × 2 × 2 = 8 m³; multiplicando por 1 000 temos 8 000 L.",
+    "imagem": {
+      "descricao": "Cubo com aresta marcada como 2 m.",
+      "arquivo": "9M2.1_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q104",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e coloque as capacidades em ordem crescente.",
+    "correta": [
+      "450 mL",
+      "0,75 L",
+      "1,2 L",
+      "1 500 mL"
+    ],
+    "explicacao_acerto": "Correto! Em mL: 450 < 750 < 1 200 < 1 500.",
+    "explicacao_erro": "Converta litros para mL: 0,75 L = 750 mL e 1,2 L = 1 200 mL.",
+    "imagem": {
+      "descricao": "Quatro cartões com 1,2 L, 450 mL, 1 500 mL e 0,75 L.",
+      "arquivo": "9M2.1_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q105",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O painel retangular da figura mede 2 m por 50 cm. Calcule a área em metros quadrados.",
+    "passos": [
+      "Quanto vale 50 cm em metros?",
+      "Qual é a área do painel em m²?"
+    ],
+    "correta": [
+      "0,5",
+      "1"
+    ],
+    "conta": "2 × 0,5",
+    "explicacao_acerto": "Correto! 50 cm = 0,5 m; área = 2 × 0,5 = 1 m².",
+    "explicacao_erro": "Converta 50 cm = 0,5 m e multiplique por 2 m: 1 m².",
+    "imagem": {
+      "descricao": "Retângulo com base 2 m e altura 50 cm.",
+      "arquivo": "9M2.1_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q106",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma fita tem 3 m de comprimento. Quantos pedaços de 50 cm podem ser cortados?",
+    "passos": [
+      "Quantos centímetros tem a fita?",
+      "Quantos pedaços de 50 cm cabem?"
+    ],
+    "correta": [
+      "300",
+      "6"
+    ],
+    "conta": "300 / 50",
+    "explicacao_acerto": "Correto! 300 ÷ 50 = 6 pedaços.",
+    "explicacao_erro": "3 m = 300 cm; dividindo por 50 cm obtemos 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q107",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Pedro converteu 1,2 m² para cm² no quadro. Em qual linha está o erro?",
+    "linhas": [
+      "1 m = 100 cm",
+      "Logo, 1 m² = 100 cm²",
+      "1,2 m² = 120 cm²"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto para comprimento.",
+      "3": "Segue o erro da linha 2; o certo é 12 000 cm²."
+    },
+    "explicacao_acerto": "Correto! Para área, eleva-se o fator ao quadrado: 1 m² = 10 000 cm².",
+    "explicacao_erro": "1 m² = 100 × 100 = 10 000 cm²; logo 1,2 m² = 12 000 cm².",
+    "imagem": {
+      "descricao": "Quadro mostrando conversão de 1,2 m² para cm².",
+      "arquivo": "9M2.1_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q108",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um filme durou 120 minutos. Essa duração equivale a ___ horas.",
+    "alternativas": [
+      "1",
+      "1,5",
+      "2",
+      "3"
+    ],
+    "correta": "C",
+    "conta": "120 / 60",
+    "explicacao_alternativas": {
+      "A": "1 h = 60 min.",
+      "B": "1,5 h = 90 min.",
+      "D": "3 h = 180 min."
+    },
+    "explicacao_acerto": "Correto! 120 ÷ 60 = 2 horas.",
+    "explicacao_erro": "Divida minutos por 60: 120 ÷ 60 = 2 h.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q109",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra duas caixas de cereal. Calcule a massa total em quilogramas.",
+    "passos": [
+      "Qual é a massa total das duas caixas em gramas?",
+      "Qual é a massa total em quilogramas?"
+    ],
+    "correta": [
+      "1250",
+      "1,25"
+    ],
+    "conta": "1250 / 1000",
+    "explicacao_acerto": "Correto! 750 + 500 = 1 250 g = 1,25 kg.",
+    "explicacao_erro": "Some em gramas (1 250 g) e divida por 1 000 para obter 1,25 kg.",
+    "imagem": {
+      "descricao": "Tabela com Caixa A (750 g) e Caixa B (0,5 kg).",
+      "arquivo": "9M2.1_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q110",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque as massas em ordem crescente.",
+    "correta": [
+      "200 g",
+      "0,5 kg",
+      "800 g",
+      "1,2 kg"
+    ],
+    "explicacao_acerto": "Correto! Em gramas: 200 < 500 < 800 < 1 200.",
+    "explicacao_erro": "Converta kg para g: 0,5 kg = 500 g e 1,2 kg = 1 200 g.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q111",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um corredor percorreu 4 km em uma manhã. Quantos metros faltam para completar 5 000 m?",
+    "passos": [
+      "Quantos metros ele já percorreu?",
+      "Quantos metros faltam para 5 000 m?"
+    ],
+    "correta": [
+      "4000",
+      "1000"
+    ],
+    "conta": "5000 - 4000",
+    "explicacao_acerto": "Correto! 4 km = 4 000 m; faltam 1 000 m.",
+    "explicacao_erro": "Converta 4 km para 4 000 m e subtraia de 5 000 m: 1 000 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q112",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e ligue cada medida em cm ao valor em mm.",
+    "correta": [
+      [
+        "2,5 cm",
+        "25 mm"
+      ],
+      [
+        "7 cm",
+        "70 mm"
+      ],
+      [
+        "12,4 cm",
+        "124 mm"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Basta multiplicar os centímetros por 10.",
+    "explicacao_erro": "1 cm = 10 mm; multiplique cada valor por 10.",
+    "imagem": {
+      "descricao": "Três cartões com 2,5 cm, 7 cm e 12,4 cm.",
+      "arquivo": "9M2.1_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q113",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um carro percorre 108 km/h (tabela). Em 10 segundos, ele percorre ___ metros.",
+    "alternativas": [
+      "108 m",
+      "300 m",
+      "1 080 m",
+      "30 m"
+    ],
+    "correta": "B",
+    "conta": "30 × 10",
+    "explicacao_alternativas": {
+      "A": "Confundiu km/h com m/s.",
+      "C": "Multiplicou km/h por 10 sem converter.",
+      "D": "30 m é a distância percorrida em 1 segundo."
+    },
+    "explicacao_acerto": "Correto! 108 ÷ 3,6 = 30 m/s; em 10 s: 30 × 10 = 300 m.",
+    "explicacao_erro": "Converta 108 km/h para 30 m/s e multiplique por 10 s: 300 m.",
+    "imagem": {
+      "descricao": "Tabela com velocidade 108 km/h e tempo 10 s.",
+      "arquivo": "9M2.1_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q114",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quando passamos de uma medida em mililitros (mL) para litros (L), dividimos por:",
+    "alternativas": [
+      "1 000",
+      "100",
+      "10",
+      "60"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "100 é de cm para m.",
+      "C": "10 é de mm para cm.",
+      "D": "60 é de s para min."
+    },
+    "explicacao_acerto": "Correto! 1 L = 1 000 mL.",
+    "explicacao_erro": "De mL para L, dividimos sempre por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q115",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque os intervalos de tempo em ordem crescente.",
+    "correta": [
+      "45 s",
+      "1 min",
+      "90 s",
+      "2 min"
+    ],
+    "explicacao_acerto": "Correto! Em segundos: 45 < 60 < 90 < 120.",
+    "explicacao_erro": "1 min = 60 s e 2 min = 120 s.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q116",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se uma pessoa mede 1,65 m, sua altura em centímetros é:",
+    "alternativas": [
+      "16,5 cm",
+      "165 cm",
+      "1 650 cm",
+      "0,165 cm"
+    ],
+    "correta": "B",
+    "conta": "1,65 × 100",
+    "explicacao_alternativas": {
+      "A": "Multiplicou apenas por 10.",
+      "C": "Multiplicou por 1 000.",
+      "D": "Dividiu em vez de multiplicar."
+    },
+    "explicacao_acerto": "Correto! 1,65 × 100 = 165 cm.",
+    "explicacao_erro": "Multiplique metros por 100: 165 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q117",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada unidade ao que ela mede.",
+    "correta": [
+      [
+        "Litro",
+        "Capacidade"
+      ],
+      [
+        "Quilograma",
+        "Massa"
+      ],
+      [
+        "Metro",
+        "Comprimento"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Litro mede capacidade, kg mede massa e metro mede comprimento.",
+    "explicacao_erro": "Associe cada grandeza à sua unidade padrão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q118",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Sofia converteu 3,5 L para mL. Em qual linha errou?",
+    "linhas": [
+      "1 L = 1 000 mL",
+      "3,5 L = 3,5 × 1 000 mL",
+      "= 350 mL"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! 3,5 × 1 000 = 3 500 mL, não 350 mL.",
+    "explicacao_erro": "Mova a vírgula 3 casas para a direita: 3 500 mL.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q119",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma semana completa tem ___ dias e um dia tem 24 horas.",
+    "alternativas": [
+      "5",
+      "7",
+      "6",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "5 são apenas os dias úteis.",
+      "C": "A semana tem 7 dias.",
+      "D": "10 dias é uma dezena."
+    },
+    "explicacao_acerto": "Correto! Uma semana tem 7 dias.",
+    "explicacao_erro": "De segunda a domingo são 7 dias.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q120",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Vitor converteu o tempo total da tabela (1 h + 45 min) para horas decimais. Onde errou?",
+    "linhas": [
+      "1 h = 1,0 h",
+      "45 min = 0,45 h",
+      "Total = 1,45 h"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é 1,75 h."
+    },
+    "explicacao_acerto": "Correto! 45 ÷ 60 = 0,75 h, não 0,45 h.",
+    "explicacao_erro": "Como a hora tem 60 minutos, divida 45 por 60: 0,75 h.",
+    "imagem": {
+      "descricao": "Tabela com trecho 1 (1 h) e trecho 2 (45 min).",
+      "arquivo": "9M2.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q121",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Coloque as distâncias em ordem crescente.",
+    "correta": [
+      "800 m",
+      "1,2 km",
+      "1 500 m",
+      "2,1 km"
+    ],
+    "explicacao_acerto": "Correto! Em metros: 800 < 1 200 < 1 500 < 2 100.",
+    "explicacao_erro": "Passe km para m: 1,2 km = 1 200 m e 2,1 km = 2 100 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q122",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e coloque as áreas em ordem crescente.",
+    "correta": [
+      "500 cm²",
+      "0,2 m²",
+      "0,5 m²",
+      "8 000 cm²"
+    ],
+    "explicacao_acerto": "Correto! Em cm²: 500 < 2 000 < 5 000 < 8 000.",
+    "explicacao_erro": "1 m² = 10 000 cm²; logo 0,2 m² = 2 000 cm² e 0,5 m² = 5 000 cm².",
+    "imagem": {
+      "descricao": "Quatro cartões com 0,5 m², 500 cm², 8 000 cm² e 0,2 m².",
+      "arquivo": "9M2.1_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q123",
+    "habilidade": "9M2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada massa em kg ao valor em gramas.",
+    "correta": [
+      [
+        "0,25 kg",
+        "250 g"
+      ],
+      [
+        "1 kg",
+        "1 000 g"
+      ],
+      [
+        "1,5 kg",
+        "1 500 g"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique kg por 1 000.",
+    "explicacao_erro": "1 kg = 1 000 g.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q124",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque as temperaturas em ordem crescente.",
+    "correta": [
+      "-5 °C",
+      "0 °C",
+      "12 °C",
+      "28 °C"
+    ],
+    "explicacao_acerto": "Correto! −5 < 0 < 12 < 28.",
+    "explicacao_erro": "Temperaturas negativas são menores que 0 °C.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q125",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A barra mostra uma torneira que enche 2 L por minuto. Em 1 hora e meia, ela despejará:",
+    "alternativas": [
+      "90 L",
+      "180 L",
+      "120 L",
+      "300 L"
+    ],
+    "correta": "B",
+    "conta": "2 × 90",
+    "explicacao_alternativas": {
+      "A": "90 é apenas o total de minutos.",
+      "C": "120 L corresponde a apenas 1 hora.",
+      "D": "Erro de multiplicação."
+    },
+    "explicacao_acerto": "Correto! 1,5 h = 90 min; 2 × 90 = 180 L.",
+    "explicacao_erro": "Converta 1,5 h em 90 min e multiplique por 2 L/min: 180 L.",
+    "imagem": {
+      "descricao": "Tabela com vazão 2 L/min e tempo 1,5 h.",
+      "arquivo": "9M2.1_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q126",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma régua de 30 cm mede ___ milímetros.",
+    "alternativas": [
+      "3",
+      "150",
+      "300",
+      "3 000"
+    ],
+    "correta": "C",
+    "conta": "30 × 10",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 10 em vez de multiplicar.",
+      "B": "Metade do valor.",
+      "D": "Multiplicou por 100."
+    },
+    "explicacao_acerto": "Correto! 30 × 10 = 300 mm.",
+    "explicacao_erro": "1 cm = 10 mm; multiplique 30 por 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q127",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um caminhão transporta 2,4 toneladas. Em quilogramas, essa carga pesa ___.",
+    "alternativas": [
+      "240 kg",
+      "2 400 kg",
+      "24 000 kg",
+      "24 kg"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou por 100.",
+      "C": "Multiplicou por 10 000.",
+      "D": "Multiplicou por 10."
+    },
+    "explicacao_acerto": "Correto! 1 t = 1 000 kg; 2,4 × 1 000 = 2 400 kg.",
+    "explicacao_erro": "Multiplique toneladas por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q128",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A temperatura subiu de 18 °C para 26 °C. O aumento foi de:",
+    "alternativas": [
+      "8 °C",
+      "6 °C",
+      "10 °C",
+      "44 °C"
+    ],
+    "correta": "A",
+    "conta": "26 - 18",
+    "explicacao_alternativas": {
+      "B": "18 + 6 = 24.",
+      "C": "18 + 10 = 28.",
+      "D": "44 é a soma 18 + 26."
+    },
+    "explicacao_acerto": "Correto! 26 − 18 = 8 °C.",
+    "explicacao_erro": "Subtraia a temperatura inicial da final: 26 − 18 = 8 °C.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q129",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma jarra tem 2 L e vai encher copos de 250 mL. Quantos copos serão preenchidos?",
+    "passos": [
+      "Quantos mL tem a jarra?",
+      "Quantos copos de 250 mL cabem?"
+    ],
+    "correta": [
+      "2000",
+      "8"
+    ],
+    "conta": "2000 / 250",
+    "explicacao_acerto": "Correto! 2 000 ÷ 250 = 8 copos.",
+    "explicacao_erro": "2 L = 2 000 mL; dividindo por 250 mL dá 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q130",
+    "habilidade": "9M2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para transformar quilômetros em metros, devemos:",
+    "alternativas": [
+      "dividir por 1 000",
+      "multiplicar por 100",
+      "multiplicar por 1 000",
+      "multiplicar por 60"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Dividir por 1 000 transforma m em km.",
+      "B": "100 é de m para cm.",
+      "D": "60 é de horas para minutos."
+    },
+    "explicacao_acerto": "Correto! 1 km = 1 000 m.",
+    "explicacao_erro": "Multiplique quilômetros por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q131",
+    "habilidade": "9M2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma caixa de leite tem 1 000 mL. Se tomarmos 0,4 L, sobrarão ___ mL.",
+    "alternativas": [
+      "996 mL",
+      "400 mL",
+      "500 mL",
+      "600 mL"
+    ],
+    "correta": "D",
+    "conta": "1000 - 400",
+    "explicacao_alternativas": {
+      "A": "Subtraíram 4 em vez de 400.",
+      "B": "400 mL é a parte retirada.",
+      "C": "Erro de subtração."
+    },
+    "explicacao_acerto": "Correto! 1 000 − 400 = 600 mL.",
+    "explicacao_erro": "Converta 0,4 L para 400 mL e subtraia de 1 000 mL.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q132",
+    "habilidade": "9M2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e coloque as velocidades em ordem crescente.",
+    "correta": [
+      "5 m/s",
+      "36 km/h",
+      "15 m/s",
+      "72 km/h"
+    ],
+    "explicacao_acerto": "Correto! Em m/s: 5 < 10 < 15 < 20.",
+    "explicacao_erro": "Converta km/h para m/s dividindo por 3,6: 36 km/h = 10 m/s e 72 km/h = 20 m/s.",
+    "imagem": {
+      "descricao": "Quatro cartões com 36 km/h, 5 m/s, 72 km/h e 15 m/s.",
+      "arquivo": "9M2.1_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q133",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lucas converteu 500 cm para metros. Em qual linha ele errou?",
+    "linhas": [
+      "1 m = 100 cm",
+      "500 cm = 500 × 100 m",
+      "= 50 000 m"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é 5 m."
+    },
+    "explicacao_acerto": "Correto! De cm para m divide-se por 100: 500 ÷ 100 = 5 m.",
+    "explicacao_erro": "Para passar de cm para m, divida por 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q134",
+    "habilidade": "9M2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma aula dura 50 minutos. Quanto tempo duram 3 aulas seguidas, em minutos, e quantas horas inteiras cabem?",
+    "passos": [
+      "Quantos minutos somam 3 aulas?",
+      "Quantas horas completas cabem em 150 minutos?"
+    ],
+    "correta": [
+      "150",
+      "2"
+    ],
+    "conta": "2",
+    "explicacao_acerto": "Correto! 3 × 50 = 150 min (= 2 h 30 min), então cabem 2 horas inteiras.",
+    "explicacao_erro": "150 min = 2 × 60 + 30 min; logo cabem 2 horas completas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9M2.1_q135",
+    "habilidade": "9M2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Marcos calculou quantos litros cabem em 0,5 m³. Onde está o erro?",
+    "linhas": [
+      "1 m³ = 1 000 L",
+      "0,5 m³ = 0,5 × 100 L",
+      "= 50 L"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é 500 L."
+    },
+    "explicacao_acerto": "Correto! 0,5 × 1 000 = 500 L, não 50 L.",
+    "explicacao_erro": "Multiplique m³ por 1 000 para obter litros: 0,5 × 1 000 = 500 L.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

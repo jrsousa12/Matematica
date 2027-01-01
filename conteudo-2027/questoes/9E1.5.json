@@ -1835,5 +1835,1420 @@
         ]
       }
     }
+  },
+  {
+    "id": "9E1.5_q086",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Calcule a média aritmética das notas mostradas na tabela.",
+    "passos": [
+      "Qual é a soma das três notas?",
+      "Qual é a média das notas?"
+    ],
+    "correta": [
+      "24",
+      "8"
+    ],
+    "conta": "(6 + 8 + 10) / 3",
+    "explicacao_acerto": "Correto! 6 + 8 + 10 = 24; 24 ÷ 3 = 8.",
+    "explicacao_erro": "Some as notas (24) e divida por 3: média = 8.",
+    "imagem": {
+      "descricao": "Tabela com notas 6, 8 e 10.",
+      "arquivo": "9E1.5_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q087",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela (4, 6, 8), se adicionarmos uma quarta nota igual a 10, a nova média será:",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correta": "B",
+    "conta": "(4 + 6 + 8 + 10) / 4",
+    "explicacao_alternativas": {
+      "A": "6 era a média antes do 10.",
+      "C": "8 seria se a soma desse 32.",
+      "D": "Soma 28 ÷ 4 = 7."
+    },
+    "explicacao_acerto": "Correto! 28 ÷ 4 = 7.",
+    "explicacao_erro": "Soma = 4 + 6 + 8 + 10 = 28; 28 ÷ 4 = 7.",
+    "imagem": {
+      "descricao": "Tabela com notas 4, 6 e 8.",
+      "arquivo": "9E1.5_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q088",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de livros lidos em 3 meses. Calcule a média mensal.",
+    "passos": [
+      "Quantos livros foram lidos no total?",
+      "Qual é a média por mês?"
+    ],
+    "correta": [
+      "15",
+      "5"
+    ],
+    "conta": "(2 + 5 + 8) / 3",
+    "explicacao_acerto": "Correto! 2 + 5 + 8 = 15; 15 ÷ 3 = 5 livros.",
+    "explicacao_erro": "Some as barras (15) e divida por 3 meses: 5.",
+    "imagem": {
+      "descricao": "Gráfico de barras: Jan 2, Fev 5, Mar 8.",
+      "arquivo": "9E1.5_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q089",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Marcos calculou a mediana dos números da tabela. Em qual linha errou?",
+    "linhas": [
+      "Os números são 8, 2, 10 e 4.",
+      "Não precisa ordenar: os do meio são 2 e 10.",
+      "Mediana = (2 + 10) ÷ 2 = 6."
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Confere com os cartões.",
+      "3": "Segue o erro da linha 2; ordenando (2, 4, 8, 10), os centrais são 4 e 8 (mediana = 6 por coincidência, mas o método está errado)."
+    },
+    "explicacao_acerto": "Correto! Deve-se ordenar primeiro: (2, 4, 8, 10) e usar 4 e 8.",
+    "explicacao_erro": "Mesmo dando o mesmo valor aqui por acaso, a mediana exige ordenar os dados antes.",
+    "imagem": {
+      "descricao": "Quatro cartões com 8, 2, 10 e 4.",
+      "arquivo": "9E1.5_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q090",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Observe os cartões e coloque as médias dos grupos em ordem crescente.",
+    "correta": [
+      "[2, 4]",
+      "[3, 7]",
+      "[4, 8]",
+      "[6, 10]"
+    ],
+    "explicacao_acerto": "Correto! As médias são 3, 5, 6 e 8.",
+    "explicacao_erro": "Calcule a média de cada par: 3, 5, 6 e 8.",
+    "imagem": {
+      "descricao": "Quatro cartões com pares: [4,8], [2,4], [6,10], [3,7].",
+      "arquivo": "9E1.5_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q091",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A moda das idades mostradas na tabela é ___ anos.",
+    "alternativas": [
+      "12",
+      "15",
+      "14",
+      "13"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "12 aparece uma vez.",
+      "B": "15 aparece uma vez.",
+      "D": "13 não está na tabela."
+    },
+    "explicacao_acerto": "Correto! 14 aparece três vezes, sendo a moda.",
+    "explicacao_erro": "A moda é o valor mais repetido: 14.",
+    "imagem": {
+      "descricao": "Tabela com idades: 12, 14, 14, 14, 15.",
+      "arquivo": "9E1.5_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q092",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A mediana dos valores nos cartões da figura é ___.",
+    "alternativas": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "3 é o segundo valor.",
+      "C": "7 é o quarto valor.",
+      "D": "9 é o maior valor."
+    },
+    "explicacao_acerto": "Correto! Como já estão em ordem (1, 3, 5, 7, 9), o centro é 5.",
+    "explicacao_erro": "Com 5 números ordenados, a mediana é o 3º valor: 5.",
+    "imagem": {
+      "descricao": "Cinco cartões ordenados: 1, 3, 5, 7 e 9.",
+      "arquivo": "9E1.5_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q093",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Use a tabela de conjuntos e ligue cada um à sua média aritmética.",
+    "correta": [
+      [
+        "A",
+        "6"
+      ],
+      [
+        "B",
+        "10"
+      ],
+      [
+        "C",
+        "15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! (4+8)/2 = 6; (8+10+12)/3 = 10; (10+20)/2 = 15.",
+    "explicacao_erro": "Some os valores de cada conjunto e divida pela quantidade.",
+    "imagem": {
+      "descricao": "Tabela com A (4, 8), B (8, 10, 12) e C (10, 20).",
+      "arquivo": "9E1.5_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q094",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Carla calculou a média das 3 barras da figura. Em qual linha errou?",
+    "linhas": [
+      "Soma = 4 + 6 + 8 = 18",
+      "Dividir por 2: 18 ÷ 2",
+      "Média = 9"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Soma correta.",
+      "3": "Segue o erro da linha 2; o certo é 18 ÷ 3 = 6."
+    },
+    "explicacao_acerto": "Correto! São 3 valores, então deve-se dividir por 3 (média = 6).",
+    "explicacao_erro": "Divida a soma pela quantidade de barras (3): 18 ÷ 3 = 6.",
+    "imagem": {
+      "descricao": "Gráfico de barras com 4, 6 e 8.",
+      "arquivo": "9E1.5_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q095",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conjunto à sua moda.",
+    "correta": [
+      [
+        "[1, 2, 2, 5]",
+        "2"
+      ],
+      [
+        "[3, 3, 4, 6]",
+        "3"
+      ],
+      [
+        "[5, 7, 7, 9]",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Em cada conjunto, a moda é o número que mais aparece.",
+    "explicacao_erro": "Conte qual valor aparece duas vezes em cada lista.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q096",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "As temperaturas de 4 dias foram 20 °C, 22 °C, 24 °C e 26 °C. Calcule a média.",
+    "passos": [
+      "Qual é a soma das 4 temperaturas?",
+      "Qual é a média (em °C)?"
+    ],
+    "correta": [
+      "92",
+      "23"
+    ],
+    "conta": "(20 + 22 + 24 + 26) / 4",
+    "explicacao_acerto": "Correto! 92 ÷ 4 = 23 °C.",
+    "explicacao_erro": "Some os 4 valores (92) e divida por 4: 23 °C.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q097",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Calcule a mediana dos números 12, 4, 8, 6 e 10.",
+    "passos": [
+      "Qual é o 3º número depois de ordenar em ordem crescente?",
+      "Qual é a mediana?"
+    ],
+    "correta": [
+      "8",
+      "8"
+    ],
+    "conta": "8",
+    "explicacao_acerto": "Correto! Ordenado: 4, 6, 8, 10, 12; o central é 8.",
+    "explicacao_erro": "Ordene (4, 6, 8, 10, 12) e pegue o 3º termo: 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q098",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Calcule a média ponderada da tabela (nota × peso dividido pela soma dos pesos).",
+    "passos": [
+      "Qual é a soma dos produtos (nota × peso)?",
+      "Qual é a média ponderada?"
+    ],
+    "correta": [
+      "35",
+      "7"
+    ],
+    "conta": "(5 × 1 + 6 × 2 + 9 × 2) / 5",
+    "explicacao_acerto": "Correto! (5 + 12 + 18) ÷ 5 = 35 ÷ 5 = 7.",
+    "explicacao_erro": "Multiplique nota por peso (5, 12, 18), some (35) e divida pela soma dos pesos (5): 7.",
+    "imagem": {
+      "descricao": "Tabela com notas 5 (peso 1), 6 (peso 2) e 9 (peso 2).",
+      "arquivo": "9E1.5_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q099",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Pedro calculou a média das notas ponderadas da tabela (2 notas peso 1 e peso 3). Onde errou?",
+    "linhas": [
+      "Soma ponderada = 4×1 + 8×3 = 28",
+      "Soma dos pesos = 2",
+      "Média = 28 ÷ 2 = 14"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "4 + 24 = 28 correto.",
+      "3": "Segue o erro da linha 2; o certo é 28 ÷ 4 = 7."
+    },
+    "explicacao_acerto": "Correto! A soma dos pesos é 1 + 3 = 4, então 28 ÷ 4 = 7.",
+    "explicacao_erro": "Na média ponderada, divida pela soma dos pesos (1 + 3 = 4).",
+    "imagem": {
+      "descricao": "Tabela com nota 4 (peso 1) e nota 8 (peso 3).",
+      "arquivo": "9E1.5_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q100",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Sofia achou a mediana das barras na figura. Em qual linha está o erro?",
+    "linhas": [
+      "Valores ordenados: 3, 5, 7, 9",
+      "Os dois centrais são 5 e 7.",
+      "Mediana = 5 + 7 = 12"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "2": "Correto."
+    },
+    "explicacao_acerto": "Correto! Faltou dividir por 2: (5 + 7) ÷ 2 = 6.",
+    "explicacao_erro": "Com quantidade par de dados, tire a média dos dois centrais: (5+7)/2 = 6.",
+    "imagem": {
+      "descricao": "Gráfico de barras com 3, 5, 7 e 9.",
+      "arquivo": "9E1.5_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q101",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No conjunto da tabela (5, 5, 7, 9), qual é a soma da moda com a mediana?",
+    "alternativas": [
+      "11",
+      "12",
+      "10",
+      "14"
+    ],
+    "correta": "A",
+    "conta": "5 + 6",
+    "explicacao_alternativas": {
+      "B": "5 + 7 = 12 (confundiu mediana com 7).",
+      "C": "5 + 5 = 10.",
+      "D": "5 + 9 = 14."
+    },
+    "explicacao_acerto": "Correto! Moda = 5, mediana = (5+7)/2 = 6; soma = 11.",
+    "explicacao_erro": "Moda é 5 e mediana é 6; somando dá 11.",
+    "imagem": {
+      "descricao": "Quatro cartões com 5, 5, 7 e 9.",
+      "arquivo": "9E1.5_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q102",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A média aritmética entre 10 e 20 é ___.",
+    "alternativas": [
+      "15",
+      "10",
+      "30",
+      "25"
+    ],
+    "correta": "A",
+    "conta": "(10 + 20) / 2",
+    "explicacao_alternativas": {
+      "B": "10 é o menor número.",
+      "C": "30 é a soma antes de dividir.",
+      "D": "25 é maior que ambos."
+    },
+    "explicacao_acerto": "Correto! (10 + 20) ÷ 2 = 15.",
+    "explicacao_erro": "Some 10 + 20 = 30 e divida por 2: 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q103",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual será a moda se adicionarmos um '6' ao conjunto [3, 6, 8, 9]?",
+    "alternativas": [
+      "6",
+      "3",
+      "8",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 só aparece uma vez.",
+      "C": "8 só aparece uma vez.",
+      "D": "9 só aparece uma vez."
+    },
+    "explicacao_acerto": "Correto! O 6 passará a aparecer duas vezes.",
+    "explicacao_erro": "Adicionando 6, ele se torna o único número repetido.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q104",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada lista à sua mediana.",
+    "correta": [
+      [
+        "[1, 4, 9]",
+        "4"
+      ],
+      [
+        "[2, 6, 10]",
+        "6"
+      ],
+      [
+        "[5, 8, 12]",
+        "8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todas estão ordenadas; a mediana é o número do meio.",
+    "explicacao_erro": "Escolha o elemento central de cada trio ordenado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q105",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para o conjunto da tabela (2, 4, 4, 6, 9), ligue cada medida ao seu valor.",
+    "correta": [
+      [
+        "Média",
+        "5"
+      ],
+      [
+        "Moda",
+        "4"
+      ],
+      [
+        "Amplitude",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! (2+4+4+6+9)÷5 = 5; moda = 4; amplitude = 9−2 = 7.",
+    "explicacao_erro": "Calcule: soma = 25 (média 5), mais repetido = 4, 9−2 = 7.",
+    "imagem": {
+      "descricao": "Tabela com valores 2, 4, 4, 6 e 9.",
+      "arquivo": "9E1.5_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q106",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A média de 4 provas é 7,0. As 3 primeiras notas estão na tabela (6, 7 e 8). A 4ª nota é ___.",
+    "alternativas": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "correta": "D",
+    "conta": "28 - (6 + 7 + 8)",
+    "explicacao_alternativas": {
+      "A": "Daria soma 27 (média 6,75).",
+      "B": "Daria soma 29 (média 7,25).",
+      "C": "Daria soma 26 (média 6,5)."
+    },
+    "explicacao_acerto": "Correto! Soma total = 4 × 7 = 28; faltando 28 − 21 = 7.",
+    "explicacao_erro": "Multiplique a média pelo total de provas (4 × 7 = 28) e subtraia 21: 7.",
+    "imagem": {
+      "descricao": "Tabela com P1 = 6, P2 = 7, P3 = 8 e P4 = ?",
+      "arquivo": "9E1.5_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q107",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de frequência de notas, a média aritmética da turma é ___.",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correta": "B",
+    "conta": "(6 × 5 + 8 × 5) / 10",
+    "explicacao_alternativas": {
+      "A": "6 é apenas a menor nota.",
+      "C": "8 é apenas a maior nota.",
+      "D": "5 é o número de alunos em cada grupo."
+    },
+    "explicacao_acerto": "Correto! (30 + 40) ÷ 10 = 70 ÷ 10 = 7.",
+    "explicacao_erro": "Calcule (6×5 + 8×5) ÷ (5+5) = 70 ÷ 10 = 7.",
+    "imagem": {
+      "descricao": "Tabela: nota 6 (5 alunos) e nota 8 (5 alunos).",
+      "arquivo": "9E1.5_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q108",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A média de dois números iguais a 9 é:",
+    "alternativas": [
+      "18",
+      "4,5",
+      "9",
+      "0"
+    ],
+    "correta": "C",
+    "conta": "(9 + 9) / 2",
+    "explicacao_alternativas": {
+      "A": "18 é a soma.",
+      "B": "4,5 é 9 ÷ 2.",
+      "D": "Não dá zero."
+    },
+    "explicacao_acerto": "Correto! (9 + 9) ÷ 2 = 9.",
+    "explicacao_erro": "A média de valores iguais é sempre o próprio valor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q109",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada par à sua média aritmética.",
+    "correta": [
+      [
+        "4 e 6",
+        "5"
+      ],
+      [
+        "6 e 10",
+        "8"
+      ],
+      [
+        "10 e 14",
+        "12"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5, 8 e 12 são os pontos médios de cada par.",
+    "explicacao_erro": "Some os dois números e divida por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q110",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se a soma de 5 notas é 40, a média delas é:",
+    "alternativas": [
+      "5",
+      "10",
+      "40",
+      "8"
+    ],
+    "correta": "D",
+    "conta": "40 / 5",
+    "explicacao_alternativas": {
+      "A": "5 é a quantidade de notas.",
+      "B": "5 × 10 = 50.",
+      "C": "40 é a soma antes de dividir."
+    },
+    "explicacao_acerto": "Correto! 40 ÷ 5 = 8.",
+    "explicacao_erro": "Divida a soma pela quantidade: 40 ÷ 5 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q111",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Coloque as barras do gráfico em ordem crescente de valor para depois localizar a mediana.",
+    "correta": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "explicacao_acerto": "Correto! 2 < 5 < 8 < 11.",
+    "explicacao_erro": "Compare a altura de cada barra: D (2), B (5), A (8) e C (11).",
+    "imagem": {
+      "descricao": "Gráfico de barras: A=8, B=5, C=11, D=2.",
+      "arquivo": "9E1.5_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q112",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma equipe de 4 alunos teve média 6. Chegou um 5º aluno com nota 11 (fluxograma). Calcule a nova média.",
+    "passos": [
+      "Qual é a nova soma das 5 notas?",
+      "Qual é a nova média?"
+    ],
+    "correta": [
+      "35",
+      "7"
+    ],
+    "conta": "(4 × 6 + 11) / 5",
+    "explicacao_acerto": "Correto! 4 × 6 = 24; 24 + 11 = 35; 35 ÷ 5 = 7.",
+    "explicacao_erro": "Soma anterior = 24; nova soma = 35; nova média = 35 ÷ 5 = 7.",
+    "imagem": {
+      "descricao": "Fluxograma: soma 4×6, adiciona 11, divide por 5.",
+      "arquivo": "9E1.5_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q113",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A mediana das notas da tabela (ordenadas: 5, 6, 8, 9) é ___.",
+    "alternativas": [
+      "6",
+      "8",
+      "7",
+      "6,5"
+    ],
+    "correta": "C",
+    "conta": "(6 + 8) / 2",
+    "explicacao_alternativas": {
+      "A": "6 é só o 2º valor.",
+      "B": "8 é só o 3º valor.",
+      "D": "Média entre 6 e 8 é 7."
+    },
+    "explicacao_acerto": "Correto! (6 + 8) ÷ 2 = 7.",
+    "explicacao_erro": "Tire a média dos dois valores centrais (6 e 8): 7.",
+    "imagem": {
+      "descricao": "Tabela com notas 5, 6, 8 e 9.",
+      "arquivo": "9E1.5_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q114",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No conjunto [2, 5, 5, 8], a moda é:",
+    "alternativas": [
+      "2",
+      "5",
+      "8",
+      "20"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "2 aparece só uma vez.",
+      "C": "8 aparece só uma vez.",
+      "D": "20 é a soma."
+    },
+    "explicacao_acerto": "Correto! 5 aparece duas vezes.",
+    "explicacao_erro": "A moda é o valor que mais se repete: 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q115",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A média dos valores mostrados no gráfico é ___.",
+    "alternativas": [
+      "10",
+      "8",
+      "12",
+      "15"
+    ],
+    "correta": "A",
+    "conta": "(5 + 10 + 15) / 3",
+    "explicacao_alternativas": {
+      "B": "Erro de cálculo.",
+      "C": "Erro de cálculo.",
+      "D": "15 é o maior valor."
+    },
+    "explicacao_acerto": "Correto! (5 + 10 + 15) ÷ 3 = 10.",
+    "explicacao_erro": "Some 5 + 10 + 15 = 30 e divida por 3: 10.",
+    "imagem": {
+      "descricao": "Gráfico de barras: 5, 10 e 15.",
+      "arquivo": "9E1.5_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q116",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque as notas em ordem crescente para encontrar a mediana.",
+    "correta": [
+      "3",
+      "6",
+      "7",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! 3 < 6 < 7 < 9.",
+    "explicacao_erro": "Ordene do menor para o maior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q117",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O valor que falta na tabela para que a média dos 3 números seja 10 é ___.",
+    "alternativas": [
+      "10",
+      "12",
+      "14",
+      "15"
+    ],
+    "correta": "D",
+    "conta": "30 - 15",
+    "explicacao_alternativas": {
+      "A": "Daria soma 25.",
+      "B": "Daria soma 27.",
+      "C": "Daria soma 29."
+    },
+    "explicacao_acerto": "Correto! Soma necessária = 30; 30 − (7 + 8) = 15.",
+    "explicacao_erro": "3 × 10 = 30; subtraia 7 + 8 = 15 para obter 15.",
+    "imagem": {
+      "descricao": "Tabela com 7, 8 e ?",
+      "arquivo": "9E1.5_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q118",
+    "habilidade": "9E1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma lista de idades 13, 13, 14, 15, a moda é ___.",
+    "alternativas": [
+      "14",
+      "15",
+      "13,75",
+      "13"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "14 aparece uma vez.",
+      "B": "15 aparece uma vez.",
+      "C": "13,75 é a média."
+    },
+    "explicacao_acerto": "Correto! 13 se repete duas vezes.",
+    "explicacao_erro": "Moda é o valor mais frequente: 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q119",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para as notas da tabela (4, 6, 8, 8), ligue cada estatística ao seu valor.",
+    "correta": [
+      [
+        "Média",
+        "6,5"
+      ],
+      [
+        "Mediana",
+        "7"
+      ],
+      [
+        "Moda",
+        "8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Média = 26÷4 = 6,5; mediana = (6+8)÷2 = 7; moda = 8.",
+    "explicacao_erro": "Calcule cada uma: soma/4 = 6,5; média dos centrais = 7; mais repetido = 8.",
+    "imagem": {
+      "descricao": "Tabela com 4, 6, 8 e 8.",
+      "arquivo": "9E1.5_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q120",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Lia calculou a média de 6, 8 e 10. Onde errou?",
+    "linhas": [
+      "Soma = 6 + 8 + 10 = 24",
+      "Quantidade = 4",
+      "Média = 24 ÷ 4 = 6"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Soma correta.",
+      "3": "Segue o erro da linha 2; o certo é 24 ÷ 3 = 8."
+    },
+    "explicacao_acerto": "Correto! Existem 3 números, não 4.",
+    "explicacao_erro": "Divida 24 por 3 para obter 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q121",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Tiago achou a média da tabela (10, 20, 30). Onde está o erro?",
+    "linhas": [
+      "10 + 20 + 30 = 60",
+      "Dividindo por 3: 60 ÷ 3",
+      "Média = 30"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Soma correta.",
+      "2": "Divisão montada corretamente."
+    },
+    "explicacao_acerto": "Correto! 60 ÷ 3 = 20, não 30.",
+    "explicacao_erro": "Faça a divisão corretamente: 60 ÷ 3 = 20.",
+    "imagem": {
+      "descricao": "Tabela com 10, 20 e 30.",
+      "arquivo": "9E1.5_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q122",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A média de 0, 5 e 10 é:",
+    "alternativas": [
+      "5",
+      "7,5",
+      "15",
+      "0"
+    ],
+    "correta": "A",
+    "conta": "(0 + 5 + 10) / 3",
+    "explicacao_alternativas": {
+      "B": "Seria se dividisse por 2.",
+      "C": "15 é a soma.",
+      "D": "0 é o menor valor."
+    },
+    "explicacao_acerto": "Correto! (0 + 5 + 10) ÷ 3 = 5.",
+    "explicacao_erro": "Não esqueça de contar o 0 na divisão por 3: 15 ÷ 3 = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q123",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Calcule a média ponderada das notas mostradas na tabela.",
+    "passos": [
+      "Qual é a soma dos produtos (nota × peso)?",
+      "Qual é a média ponderada?"
+    ],
+    "correta": [
+      "40",
+      "8"
+    ],
+    "conta": "(7 × 3 + 10 × 1 + 9 × 1) / 5",
+    "explicacao_acerto": "Correto! (21 + 10 + 9) ÷ 5 = 40 ÷ 5 = 8.",
+    "explicacao_erro": "Some 21 + 10 + 9 = 40 e divida por 5 pesos: 8.",
+    "imagem": {
+      "descricao": "Tabela: 7 (peso 3), 10 (peso 1) e 9 (peso 1).",
+      "arquivo": "9E1.5_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q124",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Bruno achou a mediana de [1, 3, 5, 7, 9, 11]. Onde errou?",
+    "linhas": [
+      "Os valores já estão ordenados.",
+      "A mediana é apenas o 3º valor (5).",
+      "Logo, mediana = 5."
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Correto.",
+      "3": "Segue o erro da linha 2; o certo é (5+7)/2 = 6."
+    },
+    "explicacao_acerto": "Correto! Com 6 números (quantidade par), usa-se a média do 3º e do 4º: (5+7)/2 = 6.",
+    "explicacao_erro": "Em listas pares, tire a média dos dois centrais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q125",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se a média de 3 números é 12 e dobrarmos todos eles, a nova média será:",
+    "alternativas": [
+      "12",
+      "24",
+      "14",
+      "48"
+    ],
+    "correta": "B",
+    "conta": "12 × 2",
+    "explicacao_alternativas": {
+      "A": "Todos os valores dobraram.",
+      "C": "12 + 2 = 14.",
+      "D": "Seria quadruplicar."
+    },
+    "explicacao_acerto": "Correto! Multiplicar todos por 2 multiplica a média por 2 (24).",
+    "explicacao_erro": "12 × 2 = 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q126",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os números de forma decrescente.",
+    "correta": [
+      "20",
+      "15",
+      "10",
+      "5"
+    ],
+    "explicacao_acerto": "Correto! 20 > 15 > 10 > 5.",
+    "explicacao_erro": "Coloque do maior para o menor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q127",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conjunto à sua média.",
+    "correta": [
+      [
+        "[2, 2, 2]",
+        "2"
+      ],
+      [
+        "[3, 5, 7]",
+        "5"
+      ],
+      [
+        "[6, 8, 10]",
+        "8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2, 5 e 8.",
+    "explicacao_erro": "Some os 3 termos e divida por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q128",
+    "habilidade": "9E1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada lista à sua moda.",
+    "correta": [
+      [
+        "[4, 4, 7]",
+        "4"
+      ],
+      [
+        "[6, 8, 8]",
+        "8"
+      ],
+      [
+        "[9, 9, 1]",
+        "9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A moda é o valor repetido.",
+    "explicacao_erro": "Observe qual número aparece duas vezes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q129",
+    "habilidade": "9E1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tirou 7, 8 e 9. Calcule a média aritmética.",
+    "passos": [
+      "Qual é a soma das notas?",
+      "Qual é a média?"
+    ],
+    "correta": [
+      "24",
+      "8"
+    ],
+    "conta": "(7 + 8 + 9) / 3",
+    "explicacao_acerto": "Correto! 24 ÷ 3 = 8.",
+    "explicacao_erro": "Some 7+8+9 = 24 e divida por 3: 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q130",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Coloque os conjuntos da tabela em ordem crescente de mediana.",
+    "correta": [
+      "C",
+      "A",
+      "B"
+    ],
+    "explicacao_acerto": "Correto! Medianas: C = 3, A = 5, B = 8.",
+    "explicacao_erro": "Ache a mediana de cada trio: C (3), A (5) e B (8).",
+    "imagem": {
+      "descricao": "Tabela com A (1, 5, 9), B (4, 8, 12), C (2, 3, 10).",
+      "arquivo": "9E1.5_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q131",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Coloque em ordem crescente de média.",
+    "correta": [
+      "[1, 3]",
+      "[2, 6]",
+      "[5, 9]",
+      "[6, 10]"
+    ],
+    "explicacao_acerto": "Correto! Médias: 2 < 4 < 7 < 8.",
+    "explicacao_erro": "Calcule a média de cada par: 2, 4, 7 e 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q132",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Coloque em ordem crescente os dados de [7, 1, 9, 4].",
+    "correta": [
+      "1",
+      "4",
+      "7",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! 1 < 4 < 7 < 9.",
+    "explicacao_erro": "Ordene do menor para o maior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q133",
+    "habilidade": "9E1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A média de 4 números é 10. A soma total desses 4 números é:",
+    "alternativas": [
+      "2,5",
+      "14",
+      "40",
+      "20"
+    ],
+    "correta": "C",
+    "conta": "4 × 10",
+    "explicacao_alternativas": {
+      "A": "Dividiu em vez de multiplicar.",
+      "B": "Somou 10 + 4.",
+      "D": "Multiplicou por 2."
+    },
+    "explicacao_acerto": "Correto! Soma = quantidade × média = 4 × 10 = 40.",
+    "explicacao_erro": "Multiplique a quantidade de números (4) pela média (10): 40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q134",
+    "habilidade": "9E1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Henrique calculou a média de 1, 1, 1 e 9. Onde errou?",
+    "linhas": [
+      "Soma = 1 + 1 + 1 + 9 = 12",
+      "Quantidade = 4",
+      "Média = 12 ÷ 4 = 4"
+    ],
+    "correta": 3,
+    "explicacao_alternativas": {
+      "1": "Soma correta.",
+      "2": "Quantidade correta."
+    },
+    "explicacao_acerto": "Correto! 12 ÷ 4 = 3, não 4.",
+    "explicacao_erro": "Confira a divisão: 12 ÷ 4 = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.5_q135",
+    "habilidade": "9E1.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para [2, 2, 6, 10], coloque as medidas em ordem crescente.",
+    "correta": [
+      "Moda",
+      "Mediana",
+      "Média",
+      "Amplitude"
+    ],
+    "explicacao_acerto": "Correto! 2 < 4 < 5 < 8.",
+    "explicacao_erro": "Moda = 2, mediana = (2+6)/2 = 4, média = 20/4 = 5 e amplitude = 10−2 = 8.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

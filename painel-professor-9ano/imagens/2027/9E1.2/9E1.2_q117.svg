@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" role="img" aria-label="Fluxograma de fração sobre o total.">
+  <rect width="400" height="130" fill="#ffffff"/>
+  <rect x="20.0" y="36.0" width="102.7" height="58" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="71.3" y="70.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">1/5</text>
+  <line x1="126.7" y1="65.0" x2="142.7" y2="65.0" stroke="#1a1f36" stroke-width="2"/>
+  <polygon points="146.7,65.0 138.7,60.0 138.7,70.0" fill="#1a1f36"/>
+  <rect x="148.7" y="36.0" width="102.7" height="58" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="70.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">de 50</text>
+  <line x1="255.3" y1="65.0" x2="271.3" y2="65.0" stroke="#1a1f36" stroke-width="2"/>
+  <polygon points="275.3,65.0 267.3,60.0 267.3,70.0" fill="#1a1f36"/>
+  <rect x="277.3" y="36.0" width="102.7" height="58" rx="8" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="328.7" y="70.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">?</text>
+</svg>

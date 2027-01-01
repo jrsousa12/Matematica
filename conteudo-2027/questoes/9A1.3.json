@@ -1864,5 +1864,1373 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A1.3_q086",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência da tabela (2, 4, 6, 8, ...), o termo da posição n é dado por ___.",
+    "alternativas": [
+      "n + 2",
+      "n²",
+      "2n",
+      "2n + 1"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Para n=1 daria 3.",
+      "B": "Para n=3 daria 9.",
+      "D": "2n+1 gera ímpares."
+    },
+    "explicacao_acerto": "Correto! Cada termo é o dobro da posição n: 2n.",
+    "explicacao_erro": "Teste n = 1, 2, 3: 2·1=2, 2·2=4, 2·3=6.",
+    "imagem": {
+      "descricao": "Tabela de posições n = 1, 2, 3, 4 e termos 2, 4, 6, 8.",
+      "arquivo": "9A1.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q087",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sequência numérica à sua fórmula geral (n = 1, 2, 3, ...).",
+    "correta": [
+      [
+        "3, 6, 9, 12, ...",
+        "3n"
+      ],
+      [
+        "1, 3, 5, 7, ...",
+        "2n − 1"
+      ],
+      [
+        "5, 6, 7, 8, ...",
+        "n + 4"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Substituindo n = 1, 2, 3 obtemos cada sequência.",
+    "explicacao_erro": "Teste n = 1 e n = 2 em cada fórmula para conferir.",
+    "imagem": {
+      "descricao": "Cartões com as três sequências numéricas.",
+      "arquivo": "9A1.3_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q088",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de palitos, cada quadrado acrescenta 3 palitos (4, 7, 10, ...). A fórmula para o número de palitos na figura n é:",
+    "alternativas": [
+      "3n",
+      "4n",
+      "3n + 1",
+      "n + 3"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Para n=1 daria 3.",
+      "B": "Para n=2 daria 8.",
+      "D": "Para n=2 daria 5."
+    },
+    "explicacao_acerto": "Correto! 3(1)+1=4, 3(2)+1=7, 3(3)+1=10.",
+    "explicacao_erro": "A razão é 3 (3n) e para n=1 precisamos de 4, então somamos 1.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3 e palitos 4, 7, 10.",
+      "arquivo": "9A1.3_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q089",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno tentou achar a fórmula da sequência 5, 8, 11, 14, ... (n = 1, 2, 3, ...). Onde está o erro?",
+    "linhas": [
+      "A diferença entre termos é 3",
+      "Então a fórmula começa com 3n",
+      "Logo a fórmula é 3n + 5"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, para n=1, 3(1)+5=8 (não 5). O correto é 3n + 2.",
+    "explicacao_erro": "A constante não é o 1º termo; é 5 − 3 = 2, dando 3n + 2.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro na constante final +5.",
+      "arquivo": "9A1.3_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q090",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Dada a sequência da tabela (2, 7, 12, 17, ...), descubra o 10º termo usando a fórmula 5n − 3.",
+    "passos": [
+      "Quanto vale 5 · 10?",
+      "Qual é o 10º termo (5n − 3)?"
+    ],
+    "correta": [
+      "50",
+      "47"
+    ],
+    "conta": "5 * 10 - 3",
+    "explicacao_acerto": "Correto! 5·10 − 3 = 50 − 3 = 47.",
+    "explicacao_erro": "Substitua n = 10 em 5n − 3: 50 − 3 = 47.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3, 4 e termos 2, 7, 12, 17.",
+      "arquivo": "9A1.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q091",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Avalie o cálculo do 5º termo da sequência a_n = n² + 1.",
+    "linhas": [
+      "n = 5",
+      "5² = 10",
+      "a_5 = 10 + 1 = 11"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 5² = 25 (não 10), então a_5 = 25 + 1 = 26.",
+    "explicacao_erro": "5² é 5 · 5 = 25, não 5 · 2.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro em 5² = 10.",
+      "arquivo": "9A1.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q092",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fórmula de sequência ao seu 4º termo (n = 4).",
+    "correta": [
+      [
+        "a_n = 2n + 1",
+        "9"
+      ],
+      [
+        "a_n = n²",
+        "16"
+      ],
+      [
+        "a_n = 3n − 2",
+        "10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2(4)+1=9, 4²=16 e 3(4)−2=10.",
+    "explicacao_erro": "Substitua n = 4 em cada expressão.",
+    "imagem": {
+      "descricao": "Cartões com as fórmulas 2n+1, n² e 3n−2.",
+      "arquivo": "9A1.3_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q093",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na sequência de frações da tabela (1/2, 2/3, 3/4, 4/5, ...), o n-ésimo termo é:",
+    "alternativas": [
+      "n/(n + 2)",
+      "n/(n + 1)",
+      "(n + 1)/n",
+      "1/n"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Para n=1 daria 1/3.",
+      "C": "Inverteu numerador e denominador.",
+      "D": "Para n=2 daria 1/2."
+    },
+    "explicacao_acerto": "Correto! O denominador é sempre uma unidade maior que o numerador: n/(n + 1).",
+    "explicacao_erro": "Observe que em cada fração, denominador = numerador + 1.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3, 4 e frações 1/2, 2/3, 3/4, 4/5.",
+      "arquivo": "9A1.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q094",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A sequência da figura (0,5; 1,0; 1,5; 2,0; ...) aumenta sempre de 0,5 em 0,5. Sua fórmula é:",
+    "alternativas": [
+      "n + 0,5",
+      "0,5n",
+      "n/0,5",
+      "2n"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Para n=1 daria 1,5.",
+      "C": "n/0,5 = 2n.",
+      "D": "Para n=1 daria 2."
+    },
+    "explicacao_acerto": "Correto! 0,5·1=0,5; 0,5·2=1,0; 0,5·3=1,5.",
+    "explicacao_erro": "Múltiplos de 0,5 são escritos como 0,5n.",
+    "imagem": {
+      "descricao": "Cartões com 0,5, 1,0, 1,5 e 2,0.",
+      "arquivo": "9A1.3_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q095",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Verifique a sequência 4, 8, 12, 16, ... na tabela. Qual linha da conclusão está errada?",
+    "linhas": [
+      "1º termo = 4",
+      "Diferença constante = 4",
+      "Fórmula = n + 4"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, n + 4 dá 5, 6, 7...; a fórmula certa é 4n.",
+    "explicacao_erro": "Quando cresce de 4 em 4 começando no 4, a fórmula é 4n.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3 e termos 4, 8, 12.",
+      "arquivo": "9A1.3_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q096",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sequência à sua razão (diferença entre um termo e o anterior).",
+    "correta": [
+      [
+        "2, 5, 8, 11, ...",
+        "+3"
+      ],
+      [
+        "10, 8, 6, 4, ...",
+        "−2"
+      ],
+      [
+        "1, 1,5; 2; 2,5; ...",
+        "+0,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5−2=+3, 8−10=−2 e 1,5−1=+0,5.",
+    "explicacao_erro": "Subtraia o 1º termo do 2º termo para achar a razão.",
+    "imagem": {
+      "descricao": "Cartões com as três sequências.",
+      "arquivo": "9A1.3_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q097",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada posição n ao valor do termo na sequência a_n = 2n + 3.",
+    "correta": [
+      [
+        "n = 1",
+        "5"
+      ],
+      [
+        "n = 4",
+        "11"
+      ],
+      [
+        "n = 10",
+        "23"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2(1)+3=5, 2(4)+3=11 e 2(10)+3=23.",
+    "explicacao_erro": "Substitua cada valor de n em 2n + 3.",
+    "imagem": {
+      "descricao": "Fluxo da fórmula n → ×2 → +3.",
+      "arquivo": "9A1.3_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q098",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na sequência da tabela (1, 4, 9, 16, 25, ...), o termo da posição n é ___.",
+    "alternativas": [
+      "2n",
+      "n²",
+      "n + 3",
+      "3n − 2"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "2n gera pares.",
+      "C": "n+3 gera 4, 5, 6...",
+      "D": "3n−2 gera 1, 4, 7..."
+    },
+    "explicacao_acerto": "Correto! São os quadrados perfeitos: 1², 2², 3², 4², 5² = n².",
+    "explicacao_erro": "Cada termo é a posição multiplicada por ela mesma: n².",
+    "imagem": {
+      "descricao": "Tabela com n = 1..4 e termos 1, 4, 9, 16.",
+      "arquivo": "9A1.3_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q099",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sequência racional à sua lei de formação.",
+    "correta": [
+      [
+        "1/2, 1/4, 1/8, ...",
+        "1/2ⁿ"
+      ],
+      [
+        "1/3, 2/3, 3/3, ...",
+        "n/3"
+      ],
+      [
+        "0,2; 0,4; 0,6; ...",
+        "0,2n"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Teste n = 1, 2, 3 em cada expressão.",
+    "explicacao_erro": "Verifique como numerador, denominador ou decimal mudam com n.",
+    "imagem": {
+      "descricao": "Cartões com sequências racionais.",
+      "arquivo": "9A1.3_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q100",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um valor dobra a cada etapa (a_n = 2ⁿ). Calcule o 5º termo.",
+    "passos": [
+      "Quanto vale o 4º termo (2⁴)?",
+      "Quanto vale o 5º termo (2⁵)?"
+    ],
+    "correta": [
+      "16",
+      "32"
+    ],
+    "conta": "2 * 2 * 2 * 2 * 2",
+    "explicacao_acerto": "Correto! 2⁴ = 16 e 2⁵ = 32.",
+    "explicacao_erro": "Multiplique por 2 a cada passo: 2, 4, 8, 16, 32.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3 e termos 2, 4, 8.",
+      "arquivo": "9A1.3_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q101",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para a sequência 10, 20, 30, 40, ..., qual linha contém um erro?",
+    "linhas": [
+      "1º termo = 10",
+      "2º termo = 20",
+      "Fórmula = n + 10"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, n + 10 daria 11, 12, 13; a fórmula correta é 10n.",
+    "explicacao_erro": "Multiplique n por 10: 10n.",
+    "imagem": {
+      "descricao": "Tabela com 10, 20, 30, 40.",
+      "arquivo": "9A1.3_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q102",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno calculou o 3º termo de a_n = 4n − 1. Em qual linha está o erro?",
+    "linhas": [
+      "a_3 = 4(3) − 1",
+      "a_3 = 7 − 1",
+      "a_3 = 6"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, 4 · 3 = 12 (não 7), logo a_3 = 12 − 1 = 11.",
+    "explicacao_erro": "4 vezes 3 é 12; subtraindo 1 dá 11.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q103",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na sequência da tabela (3, 5, 7, 9, ...), o 50º termo vale:",
+    "alternativas": [
+      "53",
+      "99",
+      "100",
+      "101"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Usou n+3.",
+      "B": "Usou 2n−1.",
+      "C": "Usou 2n."
+    },
+    "explicacao_acerto": "Correto! Fórmula 2n + 1 → 2(50) + 1 = 101.",
+    "explicacao_erro": "Para n=1 temos 3, então a fórmula é 2n + 1; em n=50 dá 101.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3, 4 e termos 3, 5, 7, 9.",
+      "arquivo": "9A1.3_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q104",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O 6º termo da sequência a_n = 5n é ___.",
+    "alternativas": [
+      "30",
+      "11",
+      "25",
+      "35"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 5+6.",
+      "C": "5·5 = 25.",
+      "D": "5·7 = 35."
+    },
+    "explicacao_acerto": "Correto! 5 · 6 = 30.",
+    "explicacao_erro": "Substitua n = 6: 5 · 6 = 30.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q105",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência a_n = 3n + 2, calcule o 4º termo.",
+    "passos": [
+      "Quanto vale 3 · 4?",
+      "Qual é o 4º termo (3n + 2)?"
+    ],
+    "correta": [
+      "12",
+      "14"
+    ],
+    "conta": "3 * 4 + 2",
+    "explicacao_acerto": "Correto! 12 + 2 = 14.",
+    "explicacao_erro": "Multiplique 3 por 4 (12) e some 2 (14).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q106",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na sequência decrescente da figura (10, 8, 6, 4, ...), o termo da posição n é:",
+    "alternativas": [
+      "12 − 2n",
+      "10 − 2n",
+      "2n − 10",
+      "8 − n"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Para n=1 daria 8.",
+      "C": "Para n=1 daria −8.",
+      "D": "Cai de 2 em 2, não de 1 em 1."
+    },
+    "explicacao_acerto": "Correto! 12 − 2(1) = 10, 12 − 2(2) = 8, 12 − 2(3) = 6.",
+    "explicacao_erro": "Como cai de 2 em 2, tem −2n; para n=1 dar 10, somamos 12.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3, 4 e termos 10, 8, 6, 4.",
+      "arquivo": "9A1.3_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q107",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A sequência da tabela (1/1, 1/2, 1/3, 1/4, ...) tem lei de formação:",
+    "alternativas": [
+      "n/1",
+      "2/n",
+      "1/n",
+      "n/(n+1)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "n/1 = n.",
+      "B": "2/n começa em 2.",
+      "D": "n/(n+1) começa em 1/2."
+    },
+    "explicacao_acerto": "Correto! O numerador é fixo (1) e o denominador é n.",
+    "explicacao_erro": "Para cada posição n, o termo é o inverso 1/n.",
+    "imagem": {
+      "descricao": "Cartões com 1, 1/2, 1/3 e 1/4.",
+      "arquivo": "9A1.3_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q108",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual linha está errada na sequência de múltiplos de 7?",
+    "linhas": [
+      "1º termo: 7",
+      "2º termo: 14",
+      "3º termo: 20"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 7 · 3 = 21 (não 20).",
+    "explicacao_erro": "O 3º múltiplo de 7 é 21.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q109",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na sequência da tabela (0, 3, 8, 15, ...), o termo geral é ___.",
+    "alternativas": [
+      "n² + 1",
+      "n² − 1",
+      "3n − 3",
+      "2n²"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "n²+1 gera 2, 5, 10, 17.",
+      "C": "3n−3 gera 0, 3, 6, 9.",
+      "D": "2n² gera 2, 8, 18."
+    },
+    "explicacao_acerto": "Correto! 1²−1=0, 2²−1=3, 3²−1=8, 4²−1=15.",
+    "explicacao_erro": "Compare com os quadrados perfeitos (1, 4, 9, 16): cada termo é 1 a menos.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3, 4 e termos 0, 3, 8, 15.",
+      "arquivo": "9A1.3_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q110",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na sequência 1,5; 3,0; 4,5; 6,0; ... (cartões), o termo da posição n é ___.",
+    "alternativas": [
+      "n + 1,5",
+      "0,5n",
+      "1,5n",
+      "3n"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Para n=2 daria 3,5.",
+      "B": "Para n=1 daria 0,5.",
+      "D": "Para n=1 daria 3."
+    },
+    "explicacao_acerto": "Correto! Cada termo é 1,5 multiplicado por n.",
+    "explicacao_erro": "1,5 · 1 = 1,5; 1,5 · 2 = 3,0; 1,5 · 3 = 4,5.",
+    "imagem": {
+      "descricao": "Cartões com 1,5, 3,0, 4,5 e 6,0.",
+      "arquivo": "9A1.3_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q111",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em qual posição n está o termo 29 na sequência a_n = 3n + 2 (tabela)?",
+    "passos": [
+      "Quanto vale 3n = 29 − 2?",
+      "Qual é a posição n?"
+    ],
+    "correta": [
+      "27",
+      "9"
+    ],
+    "conta": "(29 - 2) / 3",
+    "explicacao_acerto": "Correto! 3n = 27 → n = 9.",
+    "explicacao_erro": "Resolva 3n + 2 = 29: 3n = 27 → n = 9.",
+    "imagem": {
+      "descricao": "Tabela com n = 1, 2, 3 e termos 5, 8, 11.",
+      "arquivo": "9A1.3_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q112",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os 4 primeiros termos da sequência a_n = 1/n da MAIOR fração para a MENOR.",
+    "correta": [
+      "1/1",
+      "1/2",
+      "1/3",
+      "1/4"
+    ],
+    "explicacao_acerto": "Correto! 1 > 1/2 > 1/3 > 1/4.",
+    "explicacao_erro": "Quanto maior o denominador (com numerador 1), menor a fração.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem: 1/4, 1/2, 1/1, 1/3.",
+      "arquivo": "9A1.3_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q113",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O termo que falta na sequência 2, 5, 8, ___, 14 é:",
+    "alternativas": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "8+1=9.",
+      "B": "8+2=10.",
+      "C": "8+4=12."
+    },
+    "explicacao_acerto": "Correto! A sequência soma 3: 8 + 3 = 11.",
+    "explicacao_erro": "Somamos 3 a cada passo: 8 + 3 = 11.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q114",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os 4 primeiros termos da sequência a_n = 2n em ordem crescente.",
+    "correta": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "explicacao_acerto": "Correto! 2, 4, 6 e 8.",
+    "explicacao_erro": "Substitua n = 1, 2, 3 e 4 em 2n.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q115",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fórmula gera os números ímpares positivos 1, 3, 5, 7, ... (n = 1, 2, 3, ...)?",
+    "alternativas": [
+      "2n − 1",
+      "2n",
+      "n + 1",
+      "n − 1"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2n gera pares.",
+      "C": "n+1 gera 2, 3, 4...",
+      "D": "n−1 gera 0, 1, 2..."
+    },
+    "explicacao_acerto": "Correto! 2(1)−1=1, 2(2)−1=3, 2(3)−1=5.",
+    "explicacao_erro": "Os ímpares são 1 unidade antes dos pares: 2n − 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q116",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as fórmulas pelo valor do seu 10º termo (do menor para o maior).",
+    "correta": [
+      "n + 2",
+      "2n",
+      "3n + 1"
+    ],
+    "explicacao_acerto": "Correto! 12 < 20 < 31.",
+    "explicacao_erro": "Substitua n = 10 em cada fórmula e compare.",
+    "imagem": {
+      "descricao": "Cartões com n+2, 2n e 3n+1.",
+      "arquivo": "9A1.3_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q117",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno verificou a fórmula da sequência 1/2, 2/4, 3/6, ... . Onde está o erro?",
+    "linhas": [
+      "Numerador segue n",
+      "Denominador segue 2n",
+      "Logo todos os termos valem 2"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, n/(2n) simplifica para 1/2, não 2.",
+    "explicacao_erro": "Dividindo n por 2n, o resultado constante é 1/2.",
+    "imagem": {
+      "descricao": "Caixa com os passos da sequência n/(2n).",
+      "arquivo": "9A1.3_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q118",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para a sequência a_n = 0,5n + 1, calcule o 6º termo.",
+    "passos": [
+      "Quanto vale 0,5 · 6?",
+      "Qual é o 6º termo (0,5n + 1)?"
+    ],
+    "correta": [
+      "3",
+      "4"
+    ],
+    "conta": "0,5 * 6 + 1",
+    "explicacao_acerto": "Correto! 3 + 1 = 4.",
+    "explicacao_erro": "Metade de 6 é 3; somando 1 dá 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q119",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência 4, 7, 10, 13, ... (a_n = 3n + 1), calcule o 5º termo.",
+    "passos": [
+      "Quanto vale 3 · 5?",
+      "Qual é o 5º termo?"
+    ],
+    "correta": [
+      "15",
+      "16"
+    ],
+    "conta": "3 * 5 + 1",
+    "explicacao_acerto": "Correto! 15 + 1 = 16.",
+    "explicacao_erro": "13 + 3 = 16 (ou 3·5 + 1 = 16).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q120",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na sequência a_n = n/2, qual termo será um número inteiro?",
+    "alternativas": [
+      "O 1º termo (1/2)",
+      "O 3º termo (3/2)",
+      "O 5º termo (5/2)",
+      "O 6º termo (6/2 = 3)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "0,5 não é inteiro.",
+      "B": "1,5 não é inteiro.",
+      "C": "2,5 não é inteiro."
+    },
+    "explicacao_acerto": "Correto! Quando n é par (6), n/2 é um número inteiro (3).",
+    "explicacao_erro": "n/2 só é inteiro quando n é par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q121",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os 4 primeiros termos de a_n = n + 3 em ordem crescente.",
+    "correta": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "explicacao_acerto": "Correto! 1+3=4, 2+3=5, 3+3=6, 4+3=7.",
+    "explicacao_erro": "Some 3 a cada posição n = 1, 2, 3, 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q122",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência a_n = 10n − 5, calcule o 3º termo.",
+    "passos": [
+      "Quanto vale 10 · 3?",
+      "Qual é o 3º termo?"
+    ],
+    "correta": [
+      "30",
+      "25"
+    ],
+    "conta": "10 * 3 - 5",
+    "explicacao_acerto": "Correto! 30 − 5 = 25.",
+    "explicacao_erro": "Multiplique 10 por 3 (30) e subtraia 5 (25).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q123",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sequência ao seu próximo termo.",
+    "correta": [
+      [
+        "2, 4, 6, ...",
+        "8"
+      ],
+      [
+        "5, 10, 15, ...",
+        "20"
+      ],
+      [
+        "1, 4, 9, ...",
+        "16"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Pares (+2), múltiplos de 5 (+5) e quadrados (4²).",
+    "explicacao_erro": "Identifique o padrão de crescimento de cada sequência.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q124",
+    "habilidade": "9A1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Onde está o erro ao listar a sequência a_n = n + 10?",
+    "linhas": [
+      "n=1 → 11",
+      "n=2 → 12",
+      "n=3 → 30"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, para n=3 temos 3 + 10 = 13 (não 30).",
+    "explicacao_erro": "Somamos 10 ao n, não multiplicamos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q125",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão algébrica ao 1º termo (n = 1).",
+    "correta": [
+      [
+        "2n + 5",
+        "7"
+      ],
+      [
+        "4n − 1",
+        "3"
+      ],
+      [
+        "n/2",
+        "0,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2+5=7, 4−1=3 e 1/2=0,5.",
+    "explicacao_erro": "Substitua n = 1 em cada fórmula.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q126",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A soma de dois termos consecutivos da sequência a_n = 2n (posição n e n+1) pode ser escrita como ___.",
+    "alternativas": [
+      "4n + 2",
+      "2n + 2",
+      "4n + 1",
+      "2n + 1"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de somar o 2n.",
+      "C": "O termo seguinte é 2n+2.",
+      "D": "A soma dá 2n + (2n+2)."
+    },
+    "explicacao_acerto": "Correto! 2n + 2(n+1) = 2n + 2n + 2 = 4n + 2.",
+    "explicacao_erro": "Substitua n e (n+1) em 2n e some os termos semelhantes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q127",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os termos da sequência a_n = 0,25n (para n = 1, 2, 3, 4).",
+    "correta": [
+      "0,25",
+      "0,50",
+      "0,75",
+      "1,00"
+    ],
+    "explicacao_acerto": "Correto! 0,25 · 1, 2, 3 e 4.",
+    "explicacao_erro": "Some 0,25 a cada termo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q128",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os termos da sequência a_n = 10 − n (para n = 1, 2, 3, 4).",
+    "correta": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "explicacao_acerto": "Correto! 10−1=9, 10−2=8, 10−3=7, 10−4=6.",
+    "explicacao_erro": "Subtraia n de 10 em cada posição.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q129",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência 3, 6, 9, 12, ..., o termo geral é ___.",
+    "alternativas": [
+      "n + 3",
+      "3n",
+      "n/3",
+      "3n + 1"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Para n=2 daria 5.",
+      "C": "Para n=3 daria 1.",
+      "D": "Para n=1 daria 4."
+    },
+    "explicacao_acerto": "Correto! São os múltiplos de 3: 3n.",
+    "explicacao_erro": "Multiplique a posição n por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q130",
+    "habilidade": "9A1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada posição n ao termo da sequência a_n = 5n.",
+    "correta": [
+      [
+        "n = 2",
+        "10"
+      ],
+      [
+        "n = 3",
+        "15"
+      ],
+      [
+        "n = 5",
+        "25"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5·2=10, 5·3=15 e 5·5=25.",
+    "explicacao_erro": "Multiplique cada posição por 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q131",
+    "habilidade": "9A1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na sequência de números naturais 1, 2, 3, 4, ..., o n-ésimo termo é ___.",
+    "alternativas": [
+      "2n",
+      "n + 1",
+      "n²",
+      "n"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "2n gera pares.",
+      "B": "n+1 começa em 2.",
+      "C": "n² gera quadrados."
+    },
+    "explicacao_acerto": "Correto! Cada termo é igual à própria posição n.",
+    "explicacao_erro": "O valor coincide com o índice n.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q132",
+    "habilidade": "9A1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule o 7º termo da sequência a_n = 2n + 4.",
+    "passos": [
+      "Quanto vale 2 · 7?",
+      "Qual é o 7º termo?"
+    ],
+    "correta": [
+      "14",
+      "18"
+    ],
+    "conta": "2 * 7 + 4",
+    "explicacao_acerto": "Correto! 14 + 4 = 18.",
+    "explicacao_erro": "Substitua n = 7: 2·7 + 4 = 18.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q133",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os 3 primeiros termos de a_n = n/4.",
+    "correta": [
+      "1/4",
+      "2/4",
+      "3/4"
+    ],
+    "explicacao_acerto": "Correto! Para n=1, 2 e 3 temos 1/4, 2/4 e 3/4.",
+    "explicacao_erro": "Substitua n = 1, 2 e 3 no numerador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q134",
+    "habilidade": "9A1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A sequência 7, 7, 7, 7, ... tem lei de formação:",
+    "alternativas": [
+      "a_n = 7",
+      "a_n = 7n",
+      "a_n = n + 7",
+      "a_n = n/7"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "7n varia com n.",
+      "C": "n+7 varia com n.",
+      "D": "n/7 varia com n."
+    },
+    "explicacao_acerto": "Correto! É uma sequência constante igual a 7.",
+    "explicacao_erro": "Como o valor não muda, não depende de n.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.3_q135",
+    "habilidade": "9A1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para encontrar o 10º termo de uma sequência dada por fórmula.",
+    "correta": [
+      "Identificar a lei de formação",
+      "Substituir n por 10",
+      "Efetuar as operações indicadas"
+    ],
+    "explicacao_acerto": "Correto! Lei → substituição → cálculo.",
+    "explicacao_erro": "Primeiro identifique a fórmula, depois substitua n = 10 e calcule.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

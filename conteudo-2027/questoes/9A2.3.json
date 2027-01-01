@@ -1929,5 +1929,1366 @@
       "C": "120 g somado em dobro daria 240 g de diferença entre as caixas."
     },
     "conta": "(440 - 280) ÷ 2"
+  },
+  {
+    "id": "9A2.3_q088",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para resolver o sistema x + y = 10 e x − y = 4 pelo método da adição.",
+    "correta": [
+      "Somar as duas equações: 2x = 14",
+      "Dividir por 2: x = 7",
+      "Substituir x = 7 em x + y = 10: y = 3"
+    ],
+    "explicacao_acerto": "Correto! Somando cancelamos y, achamos x = 7 e depois y = 3.",
+    "explicacao_erro": "Some as equações primeiro para eliminar uma incógnita.",
+    "imagem": {
+      "descricao": "Caixa com o sistema x + y = 10 e x − y = 4.",
+      "arquivo": "9A2.3_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q089",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No estacionamento da tabela há carros (4 rodas) e motos (2 rodas): 10 veículos e 28 rodas. Há ___ carros.",
+    "alternativas": [
+      "2",
+      "6",
+      "5",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "2 carros + 8 motos = 24 rodas.",
+      "B": "6 carros + 4 motos = 32 rodas.",
+      "C": "5 carros + 5 motos = 30 rodas."
+    },
+    "explicacao_acerto": "Correto! 4 carros (16 rodas) + 6 motos (12 rodas) = 28 rodas.",
+    "explicacao_erro": "Resolva c + m = 10 e 4c + 2m = 28 → 2c = 8 → c = 4.",
+    "imagem": {
+      "descricao": "Tabela com carros, motos, 10 veículos e 28 rodas.",
+      "arquivo": "9A2.3_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q090",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ao somar as equações do sistema x + y = 12 e x − y = 2 (figura), a variável que desaparece é:",
+    "alternativas": [
+      "nenhuma",
+      "ambas",
+      "x",
+      "y"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "+y e −y se cancelam.",
+      "B": "x + x = 2x.",
+      "C": "x é somado, não cancelado."
+    },
+    "explicacao_acerto": "Correto! +y + (−y) = 0, sobrando 2x = 14.",
+    "explicacao_erro": "Termos opostos (+y e −y) somam zero.",
+    "imagem": {
+      "descricao": "Caixa com x + y = 12 e x − y = 2.",
+      "arquivo": "9A2.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q091",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A soma de dois números x e y é 15 e x = 9 (tabela). O valor de y é ___.",
+    "alternativas": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "9+5=14.",
+      "C": "9+7=16.",
+      "D": "9+8=17."
+    },
+    "explicacao_acerto": "Correto! 9 + y = 15 → y = 6.",
+    "explicacao_erro": "Subtraia 9 de 15: y = 6.",
+    "imagem": {
+      "descricao": "Tabela com x + y = 15 e x = 9.",
+      "arquivo": "9A2.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q092",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno resolveu o sistema x + y = 8 e 2x − y = 7. Em qual linha está o erro?",
+    "linhas": [
+      "Somando: 3x = 15",
+      "Logo x = 5",
+      "Substituindo: y = 8 + 5 = 13"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 5 + y = 8 → y = 8 − 5 = 3 (não 13).",
+    "explicacao_erro": "Para achar y em x + y = 8, subtraia x: y = 8 − 5 = 3.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro na linha 3.",
+      "arquivo": "9A2.3_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q093",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Verifique se o par (3, 2) é solução do sistema x + y = 5 e x − y = 1.",
+    "linhas": [
+      "3 + 2 = 5 (verdadeiro)",
+      "3 − 2 = 1 (verdadeiro)",
+      "Logo não é solução"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, como satisfaz ambas as equações, (3, 2) É solução.",
+    "explicacao_erro": "Um par que torna ambas as equações verdadeiras é a solução do sistema.",
+    "imagem": {
+      "descricao": "Tabela testando o par (3, 2) nas duas equações.",
+      "arquivo": "9A2.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q094",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Resolva o sistema x + y = 20 e x − y = 6 (figura).",
+    "passos": [
+      "Somando as equações, quanto vale x?",
+      "Quanto vale y?"
+    ],
+    "correta": [
+      "13",
+      "7"
+    ],
+    "conta": "(20 - 6) / 2",
+    "explicacao_acerto": "Correto! 2x = 26 → x = 13 e y = 20 − 13 = 7.",
+    "explicacao_erro": "2x = 26 (x = 13) e y = 20 − 13 = 7.",
+    "imagem": {
+      "descricao": "Caixa com x + y = 20 e x − y = 6.",
+      "arquivo": "9A2.3_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q095",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No sistema y = 2x e x + y = 12 (tabela), substitua y na 2ª equação.",
+    "passos": [
+      "Qual é o coeficiente de x em x + 2x?",
+      "Qual é o valor de x?"
+    ],
+    "correta": [
+      "3",
+      "4"
+    ],
+    "conta": "12 / 3",
+    "explicacao_acerto": "Correto! 3x = 12 → x = 4 (e y = 8).",
+    "explicacao_erro": "Substituindo y por 2x: x + 2x = 3x = 12 → x = 4.",
+    "imagem": {
+      "descricao": "Tabela com y = 2x e x + y = 12.",
+      "arquivo": "9A2.3_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q096",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Dois amigos têm juntos R$ 50 e um tem R$ 10 a mais que o outro (tabela). O maior valor é R$ ___.",
+    "alternativas": [
+      "30",
+      "20",
+      "25",
+      "40"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "20 é o menor valor.",
+      "C": "25 seria valores iguais.",
+      "D": "40 e 10 têm diferença 30."
+    },
+    "explicacao_acerto": "Correto! x + y = 50 e x − y = 10 → 2x = 60 → x = R$ 30.",
+    "explicacao_erro": "Some 50 + 10 = 60 e divida por 2: x = 30.",
+    "imagem": {
+      "descricao": "Tabela com x + y = 50 e x − y = 10.",
+      "arquivo": "9A2.3_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q097",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "As equações x + y = 5 e 2x + 2y = 10 (figura) representam um sistema com:",
+    "alternativas": [
+      "infinitas soluções (mesma reta)",
+      "nenhuma solução",
+      "apenas a solução (2, 3)",
+      "apenas a solução (0, 0)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Não são paralelas distintas.",
+      "C": "(1, 4) e (0, 5) também servem.",
+      "D": "0 + 0 ≠ 5."
+    },
+    "explicacao_acerto": "Correto! A 2ª equação é o dobro da 1ª, então são retas coincidentes (infinitas soluções).",
+    "explicacao_erro": "Equações proporcionais representam a mesma reta.",
+    "imagem": {
+      "descricao": "Tabela com x + y = 5 e 2x + 2y = 10.",
+      "arquivo": "9A2.3_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q098",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno tentou achar y em x + y = 10 sabendo x = 6. Qual linha está errada?",
+    "linhas": [
+      "6 + y = 10",
+      "y = 10 + 6",
+      "y = 16"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, deve-se subtrair 6: y = 10 − 6 = 4.",
+    "explicacao_erro": "Passe o 6 subtraindo: y = 4.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro de sinal em y = 10 + 6.",
+      "arquivo": "9A2.3_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q099",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para resolver x + y = 9 e 2x + y = 14.",
+    "correta": [
+      "Isolar y na 1ª: y = 9 − x",
+      "Substituir na 2ª: 2x + (9 − x) = 14",
+      "Resolver: x + 9 = 14 → x = 5",
+      "Calcular y = 9 − 5 = 4"
+    ],
+    "explicacao_acerto": "Correto! (5, 4) satisfaz 5+4=9 e 10+4=14.",
+    "explicacao_erro": "Isole y, substitua na 2ª equação, ache x e depois volte para achar y.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem do sistema linear.",
+      "arquivo": "9A2.3_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q100",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sistema de soma e diferença à sua solução (x, y).",
+    "correta": [
+      [
+        "x+y=6 e x−y=2",
+        "(4, 2)"
+      ],
+      [
+        "x+y=8 e x−y=4",
+        "(6, 2)"
+      ],
+      [
+        "x+y=10 e x−y=0",
+        "(5, 5)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Teste cada par nas duas equações.",
+    "explicacao_erro": "Some as equações para achar 2x e depois encontre y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q101",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de x das soluções (2, 1), (5, 3) e (8, 0) em ordem crescente.",
+    "correta": [
+      "2",
+      "5",
+      "8"
+    ],
+    "explicacao_acerto": "Correto! Em (x, y), x é sempre o primeiro número.",
+    "explicacao_erro": "Ordene os primeiros números de cada par ordenado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q102",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No par ordenado (x, y) = (7, 4), o valor de x é ___.",
+    "alternativas": [
+      "4",
+      "11",
+      "3",
+      "7"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4 é o valor de y.",
+      "B": "11 é a soma.",
+      "C": "3 é a diferença."
+    },
+    "explicacao_acerto": "Correto! A primeira coordenada é x = 7.",
+    "explicacao_erro": "Em (x, y), o primeiro valor é sempre x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q103",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma camiseta e um boné custam juntos R$ 60; a camiseta custa o dobro do boné (tabela). O boné custa R$ ___.",
+    "alternativas": [
+      "15",
+      "20",
+      "30",
+      "40"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "15 + 30 = 45.",
+      "C": "30 + 60 = 90.",
+      "D": "40 é o preço da camiseta."
+    },
+    "explicacao_acerto": "Correto! 2b + b = 60 → 3b = 60 → b = R$ 20.",
+    "explicacao_erro": "Se c = 2b, então 3b = 60 → b = 20.",
+    "imagem": {
+      "descricao": "Tabela com c + b = 60 e c = 2b.",
+      "arquivo": "9A2.3_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q104",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tipo de sistema à interpretação gráfica das duas retas.",
+    "correta": [
+      [
+        "1 única solução",
+        "Retas concorrentes"
+      ],
+      [
+        "Nenhuma solução",
+        "Retas paralelas"
+      ],
+      [
+        "Infinitas soluções",
+        "Retas coincidentes"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cruzam (1 ponto), paralelas (0 pontos), sobrepostas (infinitos pontos).",
+    "explicacao_erro": "O número de soluções é o número de pontos em comum entre as retas.",
+    "imagem": {
+      "descricao": "Cartões com os 3 tipos de sistema linear.",
+      "arquivo": "9A2.3_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q105",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para resolver 2x + 3y = 12 e x − y = 1 por substituição.",
+    "correta": [
+      "Isolar x na 2ª: x = y + 1",
+      "Substituir: 2(y + 1) + 3y = 12",
+      "Resolver: 5y + 2 = 12 → y = 2",
+      "Encontrar x = 2 + 1 = 3"
+    ],
+    "explicacao_acerto": "Correto! (3, 2) satisfaz 6+6=12 e 3−2=1.",
+    "explicacao_erro": "Isole x na equação mais simples e substitua na outra.",
+    "imagem": {
+      "descricao": "Caixa com 2x + 3y = 12 e x − y = 1.",
+      "arquivo": "9A2.3_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q106",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se duas retas no plano cartesiano se cruzam exatamente em (2, 5), a solução do sistema é:",
+    "alternativas": [
+      "(5, 2)",
+      "(2, 5)",
+      "(2, 2)",
+      "(5, 5)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Inverteu x e y.",
+      "C": "Usou apenas x.",
+      "D": "Usou apenas y."
+    },
+    "explicacao_acerto": "Correto! A solução é o ponto de interseção (2, 5).",
+    "explicacao_erro": "O ponto de encontro representa o par ordenado (x, y) que resolve ambas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q107",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual par (x, y) satisfaz x + y = 7?",
+    "alternativas": [
+      "(3, 4)",
+      "(2, 4)",
+      "(5, 3)",
+      "(1, 5)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2+4=6.",
+      "C": "5+3=8.",
+      "D": "1+5=6."
+    },
+    "explicacao_acerto": "Correto! 3 + 4 = 7.",
+    "explicacao_erro": "Some as coordenadas de cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q108",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Avalie a verificação de (2, 1) em x + 2y = 4.",
+    "linhas": [
+      "2 + 2(1) = 4",
+      "2 + 2 = 4",
+      "Logo (2, 1) não serve"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, como 4 = 4 é verdadeiro, (2, 1) serve sim.",
+    "explicacao_erro": "Igualdade verdadeira confirma que o par é solução.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q109",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se x + y = 10 e os dois números são iguais (x = y), então ambos valem:",
+    "alternativas": [
+      "5",
+      "10",
+      "0",
+      "20"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10+10=20.",
+      "C": "0+0=0.",
+      "D": "20+20=40."
+    },
+    "explicacao_acerto": "Correto! 5 + 5 = 10.",
+    "explicacao_erro": "2x = 10 → x = y = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q110",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Onde está o erro ao somar x + y = 8 e x − y = 4?",
+    "linhas": [
+      "x + x = 2x",
+      "y − y = 2y",
+      "8 + 4 = 12"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Na linha 2, y − y = 0 (não 2y).",
+    "explicacao_erro": "Os termos +y e −y se anulam na soma.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q111",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No sistema x + y = 4 e x + y = 7 (tabela), as retas no gráfico são:",
+    "alternativas": [
+      "concorrentes",
+      "paralelas distintas (sem solução)",
+      "coincidentes",
+      "perpendiculares"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "x + y não pode ser 4 e 7 ao mesmo tempo.",
+      "C": "Os termos independentes são diferentes.",
+      "D": "Ambas têm a mesma inclinação."
+    },
+    "explicacao_acerto": "Correto! Não existe par (x, y) cuja soma seja 4 e 7 simultaneamente.",
+    "explicacao_erro": "Sistema impossível = retas paralelas sem ponto em comum.",
+    "imagem": {
+      "descricao": "Tabela com x + y = 4 e x + y = 7.",
+      "arquivo": "9A2.3_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q112",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Resolva o sistema da tabela: x + y = 18 e x = 2y.",
+    "passos": [
+      "Substituindo x por 2y, quanto vale y?",
+      "Quanto vale x?"
+    ],
+    "correta": [
+      "6",
+      "12"
+    ],
+    "conta": "18 / 3 * 2",
+    "explicacao_acerto": "Correto! 3y = 18 → y = 6 e x = 12.",
+    "explicacao_erro": "2y + y = 3y = 18 → y = 6; depois x = 2·6 = 12.",
+    "imagem": {
+      "descricao": "Tabela com x + y = 18 e x = 2y.",
+      "arquivo": "9A2.3_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q113",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sistema à soma x + y correta.",
+    "correta": [
+      [
+        "x=2 e y=3",
+        "5"
+      ],
+      [
+        "x=4 e y=4",
+        "8"
+      ],
+      [
+        "x=10 e y=−3",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2+3=5, 4+4=8 e 10+(−3)=7.",
+    "explicacao_erro": "Some os dois valores de cada par.",
+    "imagem": {
+      "descricao": "Cartões com os três pares (x, y).",
+      "arquivo": "9A2.3_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q114",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, um café e um pão custam R$ 8; dois cafés e um pão custam R$ 13. Quanto custa 1 café?",
+    "alternativas": [
+      "R$ 5",
+      "R$ 3",
+      "R$ 4",
+      "R$ 6"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "R$ 3 é o preço do pão.",
+      "C": "4+4=8, mas 8+4=12.",
+      "D": "6+2=8, mas 12+2=14."
+    },
+    "explicacao_acerto": "Correto! Subtraindo as equações: (2c+p) − (c+p) = 13 − 8 → c = R$ 5.",
+    "explicacao_erro": "A diferença de R$ 5 corresponde exatamente a 1 café extra.",
+    "imagem": {
+      "descricao": "Tabela com c+p = 8 e 2c+p = 13.",
+      "arquivo": "9A2.3_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q115",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada par (x, y) à equação que ele satisfaz.",
+    "correta": [
+      [
+        "(2, 2)",
+        "x = y"
+      ],
+      [
+        "(4, 2)",
+        "x = 2y"
+      ],
+      [
+        "(6, 2)",
+        "x = 3y"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2=2, 4=2·2 e 6=3·2.",
+    "explicacao_erro": "Verifique a razão x / y em cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q116",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as soluções (x, y) pelo valor da soma x + y (da menor para a maior).",
+    "correta": [
+      "(1, 2) soma 3",
+      "(3, 3) soma 6",
+      "(5, 4) soma 9"
+    ],
+    "explicacao_acerto": "Correto! 3 < 6 < 9.",
+    "explicacao_erro": "Some as coordenadas de cada par ordenado.",
+    "imagem": {
+      "descricao": "Cartões com (5, 4), (1, 2) e (3, 3).",
+      "arquivo": "9A2.3_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q117",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um estudante multiplicou a equação x + y = 5 por 2 para eliminar x. Qual linha está errada?",
+    "linhas": [
+      "2 · x = 2x",
+      "2 · y = 2y",
+      "Resultado: 2x + 2y = 5"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, faltou multiplicar o 5 por 2: o certo é 2x + 2y = 10.",
+    "explicacao_erro": "Multiplique ambos os lados da equação inteira por 2.",
+    "imagem": {
+      "descricao": "Caixa com erro ao multiplicar apenas o 1º membro.",
+      "arquivo": "9A2.3_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q118",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Resolva x + y = 8 e x − y = 2.",
+    "passos": [
+      "Somando as equações, quanto vale x?",
+      "Quanto vale y?"
+    ],
+    "correta": [
+      "5",
+      "3"
+    ],
+    "conta": "(8 - 2) / 2",
+    "explicacao_acerto": "Correto! 2x = 10 → x = 5 e y = 3.",
+    "explicacao_erro": "x = (8+2)/2 = 5 e y = 8 − 5 = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q119",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Num sistema 2x + y = 10 e x − y = 2, identifique a linha com erro.",
+    "linhas": [
+      "Somando: 3x = 12",
+      "x = 4",
+      "Em x − y = 2: y = 4 + 2 = 6"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, 4 − y = 2 → y = 4 − 2 = 2 (não 6).",
+    "explicacao_erro": "Subtraia 2 de 4 para achar y = 2.",
+    "imagem": {
+      "descricao": "Caixa de passos com erro na linha 3.",
+      "arquivo": "9A2.3_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q120",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas para verificar se (x, y) é solução de um sistema.",
+    "correta": [
+      "Substituir x e y na 1ª equação",
+      "Confirmar se a 1ª igualdade é verdadeira",
+      "Substituir x e y na 2ª equação",
+      "Confirmar se a 2ª igualdade também é verdadeira"
+    ],
+    "explicacao_acerto": "Correto! O par precisa satisfazer as duas equações.",
+    "explicacao_erro": "Teste nas duas equações separadamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q121",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A solução do sistema x = 3 e x + y = 8 (tabela) é:",
+    "alternativas": [
+      "(3, 8)",
+      "(5, 3)",
+      "(3, 5)",
+      "(8, 3)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "3+8=11.",
+      "B": "x deve ser 3.",
+      "D": "8+3=11."
+    },
+    "explicacao_acerto": "Correto! x = 3 e y = 8 − 3 = 5.",
+    "explicacao_erro": "Substitua x = 3 na 2ª equação: y = 5.",
+    "imagem": {
+      "descricao": "Tabela com x = 3 e x + y = 8.",
+      "arquivo": "9A2.3_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q122",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Resolva o sistema x + y = 14 e x − y = 4 (caixa).",
+    "passos": [
+      "Quanto vale x?",
+      "Quanto vale y?"
+    ],
+    "correta": [
+      "9",
+      "5"
+    ],
+    "conta": "(14 - 4) / 2",
+    "explicacao_acerto": "Correto! 2x = 18 → x = 9 e y = 14 − 9 = 5.",
+    "explicacao_erro": "Some as equações (2x = 18) → x = 9 e y = 5.",
+    "imagem": {
+      "descricao": "Caixa com x + y = 14 e x − y = 4.",
+      "arquivo": "9A2.3_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q123",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se y = 4 e x + y = 11, encontre x.",
+    "passos": [
+      "Que número subtraímos dos dois lados de x + 4 = 11?",
+      "Qual é o valor de x?"
+    ],
+    "correta": [
+      "4",
+      "7"
+    ],
+    "conta": "11 - 4",
+    "explicacao_acerto": "Correto! x = 11 − 4 = 7.",
+    "explicacao_erro": "Subtraia 4 de 11: x = 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q124",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada par de incógnitas à sua diferença x − y.",
+    "correta": [
+      [
+        "x=9, y=4",
+        "5"
+      ],
+      [
+        "x=10, y=3",
+        "7"
+      ],
+      [
+        "x=8, y=6",
+        "2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 9−4=5, 10−3=7 e 8−6=2.",
+    "explicacao_erro": "Subtraia y de x em cada item.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q125",
+    "habilidade": "9A2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em x + y = 10, se x aumentar 2 unidades, para manter a soma igual a 10, y deve:",
+    "alternativas": [
+      "aumentar 2",
+      "permanecer igual",
+      "diminuir 2",
+      "dobrar"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A soma subiria para 14.",
+      "B": "A soma subiria para 12.",
+      "D": "Não mantém a soma."
+    },
+    "explicacao_acerto": "Correto! (x + 2) + (y − 2) = x + y = 10.",
+    "explicacao_erro": "Para compensar +2 em x, devemos subtrair 2 de y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q126",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada método de resolução à sua ideia principal.",
+    "correta": [
+      [
+        "Adição",
+        "Somar equações para cancelar uma variável"
+      ],
+      [
+        "Substituição",
+        "Isolar uma variável e trocar na outra"
+      ],
+      [
+        "Gráfico",
+        "Encontrar o ponto onde as retas se cruzam"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Esses são os três métodos principais para sistemas 2×2.",
+    "explicacao_erro": "Relacione cada nome à ação característica.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q127",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um sistema com 2 equações de 1º grau e 2 incógnitas que tem uma única solução é representado por retas ___.",
+    "alternativas": [
+      "paralelas",
+      "coincidentes",
+      "concorrentes",
+      "curvas"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Paralelas não se cruzam.",
+      "B": "Coincidentes têm infinitas soluções.",
+      "D": "1º grau gera retas."
+    },
+    "explicacao_acerto": "Correto! Retas concorrentes têm um único ponto em comum.",
+    "explicacao_erro": "Solução única significa exatamente 1 cruzamento.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q128",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Resolva x + y = 12 e x − y = 0.",
+    "passos": [
+      "Quanto vale x?",
+      "Quanto vale y?"
+    ],
+    "correta": [
+      "6",
+      "6"
+    ],
+    "conta": "12 / 2",
+    "explicacao_acerto": "Correto! x = 6 e y = 6.",
+    "explicacao_erro": "Se x − y = 0, então x = y → 2x = 12 → x = y = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q129",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de y nas soluções (1, 2), (2, 5) e (3, 9) em ordem crescente.",
+    "correta": [
+      "2",
+      "5",
+      "9"
+    ],
+    "explicacao_acerto": "Correto! y é sempre o segundo número do par ordenado.",
+    "explicacao_erro": "Observe as segundas coordenadas: 2, 5 e 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q130",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada sistema simples ao valor de x.",
+    "correta": [
+      [
+        "x+y=5 e y=2",
+        "3"
+      ],
+      [
+        "x+y=5 e y=4",
+        "1"
+      ],
+      [
+        "x+y=5 e y=0",
+        "5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 5−2=3, 5−4=1 e 5−0=5.",
+    "explicacao_erro": "Subtraia y de 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q131",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se x = 4 e y = 2, então 2x + y = ___.",
+    "alternativas": [
+      "6",
+      "8",
+      "12",
+      "10"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4+2=6.",
+      "B": "8 é só 2x.",
+      "C": "2·6=12."
+    },
+    "explicacao_acerto": "Correto! 2(4) + 2 = 8 + 2 = 10.",
+    "explicacao_erro": "Multiplique 2·4 (8) e some 2 (10).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q132",
+    "habilidade": "9A2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A soma de dois números é 30 e um deles é 6 a mais que o outro (x + y = 30 e x − y = 6).",
+    "passos": [
+      "Qual é o maior número (x)?",
+      "Qual é o menor número (y)?"
+    ],
+    "correta": [
+      "18",
+      "12"
+    ],
+    "conta": "(30 - 6) / 2",
+    "explicacao_acerto": "Correto! 2x = 36 → x = 18 e y = 12.",
+    "explicacao_erro": "x = (30+6)/2 = 18 e y = 30 − 18 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q133",
+    "habilidade": "9A2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada relação ao seu par (x, y) positivo que soma 6.",
+    "correta": [
+      [
+        "x = y",
+        "(3, 3)"
+      ],
+      [
+        "x = 2y",
+        "(4, 2)"
+      ],
+      [
+        "x = 5y",
+        "(5, 1)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todos somam 6 e atendem às proporções.",
+    "explicacao_erro": "Verifique a soma e a razão entre x e y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q134",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No sistema x − y = 3 e y = 4, o valor de x é ___.",
+    "alternativas": [
+      "1",
+      "7",
+      "12",
+      "−1"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "1−4=−3.",
+      "C": "12−4=8.",
+      "D": "−1−4=−5."
+    },
+    "explicacao_acerto": "Correto! x − 4 = 3 → x = 7.",
+    "explicacao_erro": "Some 4 ao 3: x = 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q135",
+    "habilidade": "9A2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para isolar x em x + y = 10.",
+    "correta": [
+      "Escrever x + y = 10",
+      "Subtrair y dos dois lados",
+      "Obter x = 10 − y"
+    ],
+    "explicacao_acerto": "Correto! x = 10 − y.",
+    "explicacao_erro": "Passe o y para o 2º membro com sinal negativo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q136",
+    "habilidade": "9A2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Se 2x + y = 11 e x = 4, então y = ___.",
+    "alternativas": [
+      "2",
+      "4",
+      "3",
+      "7"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "8+2=10.",
+      "B": "8+4=12.",
+      "D": "11−4=7."
+    },
+    "explicacao_acerto": "Correto! 2(4) + y = 11 → 8 + y = 11 → y = 3.",
+    "explicacao_erro": "Calcule 2·4 = 8 e subtraia de 11.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.3_q137",
+    "habilidade": "9A2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Onde está o erro ao resolver x + y = 6 sabendo que x = y?",
+    "linhas": [
+      "x + x = 6",
+      "2x = 6",
+      "x = 6 · 2 = 12"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na linha 3, deveria dividir por 2: x = 6 ÷ 2 = 3.",
+    "explicacao_erro": "De 2x = 6, dividimos por 2 para obter x = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

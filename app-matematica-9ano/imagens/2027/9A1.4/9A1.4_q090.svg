@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 108" role="img" aria-label="Termos semelhantes.">
+  <rect width="400" height="108" fill="#ffffff"/>
+  <rect x="20.0" y="26.0" width="110.7" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="75.3" y="59.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">4x</text>
+  <rect x="144.7" y="26.0" width="110.7" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="59.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">+5x</text>
+  <rect x="269.3" y="26.0" width="110.7" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="324.7" y="59.0" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36" text-anchor="middle">−2x</text>
+</svg>
