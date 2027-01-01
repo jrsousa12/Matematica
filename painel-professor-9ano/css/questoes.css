@@ -15,6 +15,7 @@
 .figura svg { display: block; max-width: 100%; height: auto; }
 .projetor-corpo .figura { width: min(100%, 640px); }
 .projecao .figura { width: min(100%, 720px); }
+.projecao .figura svg { width: 100%; max-width: 100% !important; max-height: 45vh; margin: 0 auto; } /* a figura vem com largura de celular */
 .questao-imagem img { max-width: min(100%, 420px); max-height: 280px; padding: var(--esp-2); background: var(--imagem-fundo); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
 .projetor-corpo .questao-imagem img { max-width: min(100%, 640px); max-height: 50vh; }
 

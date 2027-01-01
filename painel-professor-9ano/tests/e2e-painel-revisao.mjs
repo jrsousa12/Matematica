@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { montarRevisao, criarCodigoRevisao } from '../../app-matematica-9ano/js/motor/codigo-revisao.js';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
+import { respostasDe } from './auxiliar-planejar.mjs';
 
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
@@ -29,7 +30,7 @@ function comRevisao(arquivo, codigo) {
     const respostas = itens.map((it, i) => {
       const q = porId.get(it.questao_id);
       return { id: `${id}_${i}`, sessao_id: id, questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'treino', tempo_seg: 20,
-        resposta: certa(i) ? String(q.correta) : 'D', correta: certa(i), respondida_em: `${dia}T09:00:00-03:00` };
+        resposta: respostasDe(q)[certa(i) ? 0 : 1], correta: certa(i), respondida_em: `${dia}T09:00:00-03:00` };
     });
     s.sessoes.push({ id, data: `${dia}T09:10:00-03:00`, tipo: 'revisao', codigo, content_version: indice.content_version,
       habilidades: [...new Set(itens.map((i) => i.habilidade))], questoes_ids: itens.map((i) => i.questao_id), xp_ganho: 0,
@@ -144,6 +145,27 @@ try {
   });
   confere(`os ${figuras.moldes} moldes de figura são desenhados no painel`, figuras.moldes > 10 && figuras.sem.length === 0, figuras.sem.join());
   confere('molde desconhecido vira descrição', figuras.desconhecido.includes('Figura: um desenho') && figuras.vazio === '');
+
+  // Na sala: questão com figura desenhada (tabela, gráfico) aparece com a figura na própria projeção.
+  let comFigura = null;
+  for (let pos = 0; pos < 20 && !comFigura; pos++) {
+    for (let semente = 0; semente < 40 && !comFigura; semente++) {
+      const c = criarCodigoRevisao({ posicoes: [pos], quantidade: 5, semente });
+      const primeira = porId.get(montarRevisao(conteudo, c)?.itens[0].questao_id);
+      if (primeira?.figura && !primeira.imagem) comFigura = c;
+    }
+  }
+  await page.evaluate(async (c) => {
+    const { db } = await import('./js/db/schema.js');
+    await db.simulados.put({ codigo: c, tipo: 'revisao', nome: 'Com figura', criado_em: '2026-03-19T08:00:00-03:00' });
+  }, comFigura);
+  await page.reload();
+  await page.waitForSelector('#form-revisao');
+  await page.click(`[data-projetar="${comFigura}"]`);
+  confere('a projeção desenha a figura da questão', (await page.$$('#projecao .figura svg')).length === 1, comFigura);
+  await page.evaluate(async (c) => { const { db } = await import('./js/db/schema.js'); await db.simulados.delete(c); }, comFigura);
+  await page.reload();
+  await page.waitForSelector('#form-revisao');
 
   // Resultados: vale a primeira vez de cada aluno.
   await importar(alunos);

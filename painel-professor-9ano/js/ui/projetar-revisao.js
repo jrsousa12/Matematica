@@ -1,7 +1,7 @@
 // Projeção da revisão na sala: uma questão por vez, em letra grande; a resposta só aparece quando o professor manda.
 import { respostaCerta, LETRAS } from '../compartilhado/motor/avaliar.js';
 import { ordemInicial, colunasPares } from '../compartilhado/motor/embaralhar.js';
-import { htmlImagem } from './imagem-questao.js';
+import { htmlFigura } from './imagem-questao.js';
 import { esc } from './comum.js';
 
 // O que o aluno vê para escolher, por tipo. certa = posição da alternativa certa (-1: não é de escolha).
@@ -30,7 +30,7 @@ export function projetar(el, itens, titulos) {
     const porque = (q.explicacao_acerto ?? '').replace(/^(Correto|Certo|Isso)!\s*/, '');
     el.innerHTML = `<div class="projecao">
       <p class="suave">${esc(titulos.get(habilidade) ?? habilidade)} · questão ${n + 1} de ${itens.length}</p>
-      ${htmlImagem(q)}<div class="proj-enunciado">${q.enunciado}</div>${escolhas(q, mostrar)}
+      ${htmlFigura(q)}<div class="proj-enunciado">${q.enunciado}</div>${escolhas(q, mostrar)}
       ${mostrar ? `<div class="proj-resposta" role="status"><p><strong>Resposta: ${esc(respostaCerta(q))}</strong></p><p>${porque}</p></div>` : ''}
       <div class="proj-botoes">
         <button type="button" class="botao" data-proj="ver">${mostrar ? 'Esconder resposta' : 'Mostrar resposta'}</button>
