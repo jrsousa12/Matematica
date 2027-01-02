@@ -108,6 +108,7 @@ try {
   await rota('perfil'); await cartao(/Enviado hoje/);
 
   // Sem internet: guarda; voltou: vai sozinho
+  await rota('mapa'); await page.waitForSelector('#conteudo [data-habilidade]', { state: 'attached' }); // sem service worker neste teste: a tela precisa ser lida antes de a internet cair
   rede.falha = () => 'cai'; await ctx.setOffline(true); await estudou('r8', local(-5)); await rota('mapa'); await rota('perfil'); await cartao(/1 dia guardado/); await foto('8-guardado');
   await page.click('#enviar-agora'); await cartao(/1 dia guardado[\s\S]*Tentar agora/);
   await estudou('r9', local(-6)); await rota('mapa'); await rota('perfil'); await cartao(/2 dias guardados/);

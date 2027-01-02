@@ -3,6 +3,7 @@
 Uma linha por etapa, a mais nova em cima. Só para consulta, por trecho (`ferramentas/buscar.mjs`).
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **01/01/2027 (app 3.17.0, `teste`):** organização do app, etapa 2, velocidade: 1ª visita de 3,66 para 2,09 MB (fim do download duplo), telas e desenhos lidos só ao abrir, banco de questões lido uma vez por abertura; teste novo `e2e-abertura-rapida.mjs`.
 - **01/01/2027 (só documentos):** organização do app, etapa 1: `HANDOFF.md` só com o presente, histórico e versão antiga em `materiais/arquivo/`, comandos em `materiais/comandos.md`; `CLAUDE.md` com menos da metade do tamanho.
 - **01/01/2027 (app 3.16.0, painel 2.4.0, `teste`):** 849 questões de tipos novos do 3º bimestre no app de teste (banco com 5.691); retiradas 101 contas de conferência sem uso.
 - **01/01/2027 (`teste`, só materiais):** recebidos os 17 lotes do 3º bimestre (849 de 850, em rascunho): consertada a conta de 24 questões, retirada a linha que entregava a resposta em 38 de análise do erro, refeitos 55 desenhos de cartões e 10 tabelas com texto vazando, e trocada a pergunta da `9G1.3_q110` (tinha empate); 2 regras novas no texto do pedido.

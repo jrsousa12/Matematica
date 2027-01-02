@@ -76,6 +76,8 @@ console.log(`aberturas seguintes: ${seguintes.join(', ')} ms`);
 await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
 
 // As telas que ficaram para depois abrem, e sem internet também.
+// Antes, espera as imagens que o app baixa aos poucos em segundo plano: nenhum pedido novo por 1 s.
+for (let n = -1; n !== pedidos.length;) { n = pedidos.length; await page.waitForTimeout(1000); }
 await page.context().setOffline(true);
 for (const [rota, sel] of [['perfil', '#sec-conquistas svg'], ['jogos', 'svg'], ['loja', '.card']]) {
   await page.evaluate((r) => { location.hash = `#/${r}`; }, rota);

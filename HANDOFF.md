@@ -9,9 +9,9 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 
 | Frente | Estado atual |
 | :--- | :--- |
-| Versões | **`teste`: app 3.16.0 e painel 2.4.0.** **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
+| Versões | **`teste`: app 3.17.0 e painel 2.4.0.** **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
 | Banco de questões | **5.691 questões em 59 habilidades** no `teste` (3.997 no `main`), todas com 50 ou mais; 2.919 com apoio visual (51%); 2.265 de tipos novos. **74 lições** revisadas. Olimpíadas à parte: 300 da OLITEF e 50 da OBMEP. |
-| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar). A bateria completa ainda não rodou nessas versões. |
+| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0). Bateria completa rodada no 3.17.0 em 01/01/2027: 100% de cobertura; antes do `main`, rodar o `antes-do-main`. |
 | App do aluno | Completo: missões, lições, caderno de erros, Contas do dia, simulados, revisão com código, desafio do bimestre, olimpíadas, jogos, 12 laboratórios, prêmios e perfil. No principal só aparece o visual Constelação. |
 | Painel | Novo desde a 2.0: Hoje, Turma, Aula e Ajustes. |
 | Firebase (nuvem) | Código pronto e **desligado** até o professor criar os projetos, em fevereiro (`firebase/LEIA.md`, `materiais/plano-firebase.md`). Ao criar, publicar também a regra da liberação (`turmas/{turma}/publico/calendario`). Até lá vale o arquivo exportado. |
@@ -32,14 +32,14 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 | Etapa | Situação |
 | :--- | :--- |
 | 1. Documentos mais curtos | ✅ 01/01/2027 |
-| 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | **próxima** |
-| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | prévia antes do código |
+| 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | ✅ 01/01/2027 (app 3.17.0) |
+| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | **próxima** (prévia antes do código) |
 | 4. Painel: a mesma análise | a fazer |
 | 5. Limpeza, bateria completa e passagem ao `main` | a fazer |
 
 ## Próximos passos
 
-**Claude:** etapa 2 acima; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** etapa 3 acima, começando pela prévia; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
