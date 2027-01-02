@@ -33,7 +33,7 @@ try {
   // ---------- Vazia
   const page = await novaTela(); await ir(page, 'contas');
   ok(/Ninguém começou ainda/.test(await texto(page)) && await page.locator('#cartoes-contas').count() === 0, 'sem dados, a aba explica');
-  ok(await page.locator('.abas a').nth(3).innerText() === 'Contas' && await page.locator('.abas a[aria-current]').innerText() === 'Contas', 'aba Contas depois de Habilidades');
+  ok(await page.locator('.abas a').nth(2).innerText() === 'Contas' && await page.locator('.abas a[aria-current]').innerText() === 'Contas', 'aba Contas depois de Habilidades');
 
   // ---------- Turma
   await importar(page, arquivos);
@@ -44,8 +44,8 @@ try {
   ok(travados > 0 && new RegExp(`Travados\\s*${travados}\\s`).test(cartoes) && /\(travado\)/.test(await page.locator('.aluno-chip--travado').first().innerText()), `travados em amarelo e por escrito (${travados})`);
   ok(/Ainda não começaram: Aluno Teste/.test(await texto(page, '.degraus-faltam')), 'quem não começou aparece');
   ok(await page.locator('.tabela-erros tbody tr').count() === 8 && await page.locator('.tabela-erros s').count() === 8, '8 erros, cada um com exemplo');
-  const linhas = await page.locator('#tabela-contas tbody tr').allInnerTexts();
-  ok(linhas.length === 24 && linhas.slice(0, travados).every((l) => /Travado/.test(l)) && !linhas.slice(travados).some((l) => /Travado/.test(l)) && linhas.some((l) => /Não começou/.test(l)), 'tabela com todos, travados primeiro');
+  const semTreino = (await texto(page, '.degraus-faltam')).match(/Aluno Teste \d+/)[0];
+  ok(await page.locator('#tabela-contas').count() === 0, 'cada aluno aparece uma vez só: a tabela do fim saiu');
   await foto(page, '01-turma', { fullPage: true });
 
   // ---------- Ficha
@@ -54,8 +54,8 @@ try {
   ok(await page.locator('.caminho span').count() === 10 && await page.locator('.caminho .agora').count() === 1, 'as 10 bolinhas, com a de agora');
   await page.locator('.caminho').scrollIntoViewIfNeeded(); await foto(page, '02-ficha');
   await page.click('#modal-aluno [data-fechar]');
-  await page.locator('#tabela-contas tr', { hasText: 'Não começou' }).first().locator('button').click();
-  ok(/Ainda não fez as Contas do dia/.test(await texto(page, '#modal-aluno')), 'pela tabela, a ficha de quem não começou'); await page.click('#modal-aluno [data-fechar]');
+  await page.goto('http://localhost:8129/#/painel'); await page.locator('#tabela .link-aluno', { hasText: semTreino }).click();
+  ok(/Ainda não fez as Contas do dia/.test(await texto(page, '#modal-aluno')), 'a ficha de quem não começou'); await page.click('#modal-aluno [data-fechar]'); await ir(page, 'contas');
 
   // ---------- Celular
   for (const width of [390, 320]) {
@@ -71,7 +71,7 @@ try {
   const outra = await novaTela();
   await importar(outra, { name: 'x.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({ ...modelo, contas: { comecou: true, degrau: 10, completo: true, ultimoDia: '2026-03-20', dias: { '2026-03-20': 10 }, erros: {} } })) });
   ok(/1 de 1\s*Todos já começaram[\s\S]*Sinais: × e ÷: 1 aluno\s[\s\S]*Nenhum nas últimas 4 semanas[\s\S]*Travados\s*0/.test(await texto(outra, '#cartoes-contas')), 'cartões sem erro nem travado');
-  ok(/Nenhum erro conhecido/.test(await texto(outra)) && /Completo/.test(await texto(outra, '#tabela-contas')) && await outra.locator('.degraus-faltam').count() === 0, 'completo na tabela, sem lista de quem falta');
+  ok(/Nenhum erro conhecido/.test(await texto(outra)) && await outra.locator('.degraus-faltam').count() === 0, 'sem erros e sem lista de quem falta');
   ok(outra.erros.length === 0, 'sem erros na página');
 } catch (e) { ok(false, `parou: ${e.message.split('\n')[0]}`); console.log(e.stack.split('\n').find((l) => l.includes('e2e-painel-contas'))); }
 await browser.close(); servidor.kill();

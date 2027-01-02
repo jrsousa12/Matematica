@@ -5,9 +5,9 @@ import { semReceber } from '../nuvem/receber.js';
 import { esquecerNuvem } from '../db/turma-repo.js';
 import { db, lerConfig } from '../db/schema.js';
 import { esc } from './comum.js';
-import { htmlDados, ligarDados } from './cartoes-dados.js';
+import { htmlCopia, htmlApagar, ligarDados } from './cartoes-dados.js';
+import { htmlDobra, resumir } from './dobra.js';
 import { htmlRecado } from './lembrete-copia.js';
-import { cartaoSenhaEsquecida } from './senha-esquecida.js';
 import { cartaoAparencia } from './aparencia.js';
 import { temPin, definirPin, removerPin } from '../util/pin.js';
 
@@ -36,20 +36,28 @@ export function lerFormulario(form) {
 const campo = (nome, rotulo, valor, extra = '') =>
   `<label>${rotulo}<input name="${nome}" value="${esc(valor)}" ${extra}></label>`;
 
+const fraseDoPin = () => (temPin() ? 'Ligado: pede o PIN ao abrir' : 'Desligado: o painel abre direto');
+
 export async function renderizar(el, recado = '') {
   const config = await lerConfig();
   const numeros = NUMEROS.map(([k, r, min, max]) => campo(k, r, config[k], `type="number" min="${min}" max="${max}" step="1"`)).join('');
   el.innerHTML = `<h1>Configurações</h1>${htmlRecado(recado)}
-    <section class="cartao"><h2>Turma e metas</h2>
-      <form class="filtros" id="form-config" novalidate>
+    ${htmlDobra('cartao-turma', 'Turma e metas', esc(`${config.turma_nome} · ${config.turma_codigo}`), `<form class="filtros" id="form-config" novalidate>
         ${campo('turma_codigo', 'Código da turma', config.turma_codigo)}
         ${campo('turma_nome', 'Nome da turma', config.turma_nome)}
         ${numeros}
         <button type="submit" class="botao">Salvar</button>
       </form>
       <p class="suave">Arquivos de alunos com código de turma diferente deste são recusados na importação.</p>
-      <p class="suave" id="aviso-config" role="status"></p></section>
-    ${await htmlDados()}`;
+      <p class="suave" id="aviso-config" role="status"></p>`)}
+    ${await htmlCopia()}
+    ${htmlDobra('cartao-pin', 'PIN do painel', fraseDoPin(), `<p class="suave">Salvo só neste aparelho (hash SHA-256), nunca vai para o Git.</p>
+      <div class="filtros"><label>Novo PIN (4 a 8 dígitos)<input id="novo-pin" type="password" inputmode="numeric" maxlength="8"></label>
+      <button type="button" class="botao" id="salvar-pin">Salvar PIN</button>
+      ${temPin() ? '<button type="button" class="botao botao--secundario" id="remover-pin">Remover PIN</button>' : ''}</div>
+      <p id="aviso-pin" class="suave" role="status"></p>`)}
+    ${htmlApagar()}`;
+  el.querySelector('#cartao-copia').after(cartaoAparencia());
 
   const avisoConfig = el.querySelector('#aviso-config');
 
@@ -62,28 +70,15 @@ export async function renderizar(el, recado = '') {
       await db.config.bulkPut(Object.entries(valores).map(([key, value]) => ({ key, value })));
     });
     document.getElementById('topo-turma').textContent = `${valores.turma_nome} · ${valores.turma_codigo}`;
+    resumir(el, 'cartao-turma', `${valores.turma_nome} · ${valores.turma_codigo}`);
     avisoConfig.textContent = 'Configurações salvas.';
   });
 
-  el.querySelector('#form-config').closest('section').after(cartaoSenhaEsquecida());
-
-  const pinCard = document.createElement('section');
-  pinCard.className = 'cartao';
-  pinCard.innerHTML = `<h2>PIN do painel</h2><p class="suave">Salvo só neste aparelho (hash SHA-256), nunca vai para o Git.</p>
-    <div class="filtros"><label>Novo PIN (4 a 8 dígitos)<input id="novo-pin" type="password" inputmode="numeric" maxlength="8"></label>
-    <button type="button" class="botao" id="salvar-pin">Salvar PIN</button>
-    ${temPin() ? '<button type="button" class="botao botao--secundario" id="remover-pin">Remover PIN</button>' : ''}</div>
-    <p id="aviso-pin" class="suave"></p>`;
-  el.appendChild(pinCard);
-  pinCard.querySelector('#salvar-pin').addEventListener('click', async () => {
-    try { await definirPin(pinCard.querySelector('#novo-pin').value); pinCard.querySelector('#aviso-pin').textContent = 'PIN salvo neste aparelho.'; }
-    catch (err) { pinCard.querySelector('#aviso-pin').textContent = err.message; }
+  const avisarPin = (texto) => { el.querySelector('#aviso-pin').textContent = texto; resumir(el, 'cartao-pin', fraseDoPin()); };
+  el.querySelector('#salvar-pin').addEventListener('click', async () => {
+    try { await definirPin(el.querySelector('#novo-pin').value); avisarPin('PIN salvo neste aparelho.'); } catch (erro) { avisarPin(erro.message); }
   });
-  pinCard.querySelector('#remover-pin')?.addEventListener('click', () => {
-    removerPin(); pinCard.querySelector('#aviso-pin').textContent = 'PIN removido.';
-  });
-
-  el.querySelector('#form-config').closest('section').after(cartaoAparencia());
+  el.querySelector('#remover-pin')?.addEventListener('click', () => { removerPin(); avisarPin('PIN removido.'); });
 
   ligarDados(el, async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); });
 }

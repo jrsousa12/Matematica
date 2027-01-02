@@ -27,7 +27,7 @@ test('ignora medalha não conquistada e aluno sem lista de badges', () => {
 test('quadro em HTML: nome da turma, contagens e singular/plural', () => {
   const um = htmlQuadroMedalhas([aluno('streak_7')], '9A-2027');
   assert.match(um, /9A-2027 \(1 aluno\)/);
-  assert.match(um, /data-medalha="constancia7">1</);
+  assert.match(um, /data-medalha="constancia7" data-rotulo="[^"]+">1</);
   assert.match(htmlQuadroMedalhas([aluno(), aluno()]), /Turma \(2 alunos\)/);
   assert.match(um, /Não ordena nem compara alunos/);
 });

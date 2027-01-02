@@ -5,8 +5,8 @@ import { lerConfig } from '../db/schema.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { calcularTurma } from '../analytics/metrics.js';
 import { DIAS_TRAVADO, contasDaTurma } from '../analytics/contas.js';
-import { formatarDiaBr, hoje } from '../util/datas.js';
-import { esc, pilula } from './comum.js';
+import { hoje } from '../util/datas.js';
+import { esc } from './comum.js';
 import { exemploDoErro } from './contas-aluno.js';
 import { abrirModalAluno } from './modal-aluno.js';
 
@@ -37,25 +37,15 @@ function htmlDegraus(t) {
 
 const htmlErros = (t) => `<section class="cartao"><h2>Erros que mais aparecem</h2>${t.erros.length ? `
   <p class="suave">Últimas 4 semanas. No exemplo, a resposta errada vem riscada e a certa, em verde.</p>
-  <div class="tabela-rolagem"><table class="tabela tabela-erros"><thead><tr><th>Erro</th><th>Exemplo</th><th class="num">Vezes</th><th class="num">Alunos</th></tr></thead>
+  <div class="tabela-rolagem"><table class="tabela tabela--cartoes tabela-erros"><thead><tr><th>Erro</th><th>Exemplo</th><th class="num">Vezes</th><th class="num">Alunos</th></tr></thead>
     <tbody>${t.erros.slice(0, ERROS_NA_TELA).map((e) => `<tr><td><b>${esc(e.nome)}</b><br><span class="suave motivos">Degrau ${e.degrau}: ${t.degraus[e.degrau - 1].nome}</span></td>
-      <td>${exemploDoErro(e)}</td><td class="num">${e.vezes}</td><td class="num">${e.alunos}</td></tr>`).join('')}</tbody></table></div>`
+      <td data-rotulo="Exemplo">${exemploDoErro(e)}</td><td class="num" data-rotulo="Vezes">${e.vezes}</td><td class="num" data-rotulo="Alunos">${e.alunos}</td></tr>`).join('')}</tbody></table></div>`
   : '<p class="suave">Nenhum erro conhecido nas últimas 4 semanas.</p>'}</section>`;
-
-function linha({ ra, nome, contas: c }) {
-  const quem = `<td><button type="button" class="link-aluno" data-ra="${esc(ra)}">${esc(nome)}</button></td>`;
-  if (!c) return `<tr>${quem}<td>${pilula('Não começou', 'cinza')}</td><td class="num">-</td><td class="num">-</td><td>-</td></tr>`;
-  return `<tr>${quem}<td>${c.degrau}. ${c.nome}${c.completo ? ` ${pilula('Completo', 'verde')}` : ''}</td><td class="num">${c.noDegrau}${c.travado ? ` ${pilula('Travado', 'amarelo')}` : ''}</td>
-    <td class="num">${c.total}</td><td>${formatarDiaBr(c.ultimo)}</td></tr>`;
-}
-
-const htmlAlunos = (t) => `<section class="cartao"><h2>Alunos</h2><div class="tabela-rolagem"><table class="tabela" id="tabela-contas"><thead><tr><th>Aluno</th><th>Degrau</th>
-  <th class="num">Dias no degrau</th><th class="num">Dias no total</th><th>Último treino</th></tr></thead><tbody>${t.alunos.map(linha).join('')}</tbody></table></div></section>`;
 
 export async function renderizar(el) {
   const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
   const t = contasDaTurma(base, hoje());
-  el.innerHTML = `<h1>Contas do dia</h1>${t.comecaram ? htmlCartoes(t) + htmlDegraus(t) + htmlErros(t) + htmlAlunos(t)
+  el.innerHTML = `<h1>Contas do dia</h1>${t.comecaram ? htmlCartoes(t) + htmlDegraus(t) + htmlErros(t)
     : `<section class="cartao"><h2>Ninguém começou ainda</h2><p class="suave">Quando os alunos fizerem as Contas do dia (aba Praticar do app)
       e enviarem o progresso, os degraus e os erros aparecem aqui.</p></section>`}`;
   el.addEventListener('click', (e) => {

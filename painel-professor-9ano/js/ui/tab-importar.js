@@ -1,4 +1,4 @@
-// Aba Importar: arrastar e soltar arquivos dos alunos, relatório do lote e desfazer.
+// Arquivos, parte Receber: arrastar e soltar arquivos dos alunos, relatório do lote e desfazer.
 // Só desenha a tela; a importação em si está em js/import/.
 
 import { processarLote, listarLotes } from '../import/batch-processor.js';
@@ -49,8 +49,7 @@ async function lerArquivos(lista) {
 }
 
 export async function renderizar(el) {
-  el.innerHTML = `<h1>Importar</h1>
-    <p class="suave">Solte aqui os arquivos .json exportados pelos alunos. Arquivos com defeito não impedem os demais.</p>
+  el.innerHTML = `<p class="suave">Solte aqui os arquivos .json exportados pelos alunos. Arquivos com defeito não impedem os demais.</p>
     <label class="dropzone" id="dropzone" tabindex="0">
       <input type="file" id="arquivos" accept=".json,application/json" multiple hidden>
       <strong>Arraste os arquivos ou toque para escolher</strong>
@@ -97,7 +96,7 @@ export async function renderizar(el) {
   const cardLink = document.createElement('section');
   cardLink.className = 'cartao';
   cardLink.innerHTML = `<h2>Ler relatório por link</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
-    <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="min-width:260px;">
+    <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="width:min(260px,100%);">
     <button type="button" class="botao" id="ler-link-rel">Ler link</button></div><div id="res-link-rel"></div>`;
   el.appendChild(cardLink);
   const mostrarLink = (txt) => {

@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { montarRevisao, criarCodigoRevisao } from '../../app-matematica-9ano/js/motor/codigo-revisao.js';
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 import { respostasDe } from './auxiliar-planejar.mjs';
 
@@ -43,6 +44,7 @@ function comRevisao(arquivo, codigo) {
   return destino;
 }
 
+const REV = '#lista-codigos [data-tipo=revisao]';
 let falhas = 0;
 const confere = (nome, ok, extra = '') => {
   console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`);
@@ -54,6 +56,7 @@ await new Promise((r) => setTimeout(r, 1000));
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await comDobrasAbertas(page);
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
@@ -70,25 +73,25 @@ try {
   const texto = (s) => page.textContent(s);
 
   await abrir();
-  confere('a aba fica na área Aula', (await page.getAttribute('.abas a[data-aba=revisao]', 'aria-current')) === 'page');
-  confere('começa sem revisões', (await texto('#lista')).includes('Nenhuma revisão'));
+  confere('o endereço antigo abre Códigos, na parte Revisão', (await page.getAttribute('[data-parte=revisao]', 'aria-pressed')) === 'true' && (await page.getAttribute('.abas a[data-aba=codigos]', 'aria-current')) === 'page');
+  confere('começa sem revisões', (await texto('#lista-codigos')).includes('Nenhum código'));
   await page.click('#form-revisao button[type=submit]');
   confere('sem habilidade não gera', (await texto('#aviso-revisao')).includes('ao menos uma'));
 
   for (const c of ['9N1.1', '9N1.2', '9N1.4', '9N1.5', '9N2.1', '9A1.5']) await marcar(c);
-  confere('com 6 marcadas as outras travam', await page.$eval('input[value="9N1.7"]', (e) => e.disabled));
+  confere('com 6 marcadas as outras travam', await page.$eval('#form-revisao input[value="9N1.7"]', (e) => e.disabled));
   confere('avisa a contagem', (await texto('#aviso-revisao')).includes('6 de 6'));
-  await page.selectOption('select[name=quantidade]', '5');
+  await page.selectOption('#form-revisao select[name=quantidade]', '5');
   confere('avisa quando sobra habilidade', (await texto('#aviso-revisao')).includes('fica de fora'));
   for (const c of ['9N1.2', '9N1.4', '9N2.1', '9A1.5']) await marcar(c);
-  confere('desmarcar libera de novo', !(await page.$eval('input[value="9N1.7"]', (e) => e.disabled)));
-  await page.fill('input[name=nome]', 'Revisão de quinta');
+  confere('desmarcar libera de novo', !(await page.$eval('#form-revisao input[value="9N1.7"]', (e) => e.disabled)));
+  await page.fill('#form-revisao input[name=nome]', 'Revisão de quinta');
   await page.click('#form-revisao button[type=submit]');
   await page.waitForSelector('#codigo-revisao');
   const codigo = (await texto('#codigo-revisao')).trim();
   const esperada = montarRevisao(conteudo, codigo);
   confere('o código gerado abre no app', esperada?.itens.length === 5 && [...esperada.habilidades].sort().join() === '9N1.1,9N1.5', codigo);
-  confere('a lista mostra a revisão', (await texto('#tabela-revisoes')).includes('Revisão de quinta'));
+  confere('a lista mostra a revisão', (await texto(REV)).includes('Revisão de quinta'));
 
   // Projeção: mesma ordem do celular, resposta só quando o professor pede.
   const enunciados = [];
@@ -161,7 +164,7 @@ try {
   }, comFigura);
   await page.reload();
   await page.waitForSelector('#form-revisao');
-  await page.click(`[data-projetar="${comFigura}"]`);
+  await page.click(`[data-acao=projetar][data-codigo="${comFigura}"]`);
   confere('a projeção desenha a figura da questão', (await page.$$('#projecao .figura svg')).length === 1, comFigura);
   await page.evaluate(async (c) => { const { db } = await import('./js/db/schema.js'); await db.simulados.delete(c); }, comFigura);
   await page.reload();
@@ -171,12 +174,11 @@ try {
   await importar(alunos);
   await importar([comRevisao(alunos.find((f) => f.includes('900002')), codigo)]);
   await abrir();
-  confere('lista mostra quem fez e a média da primeira vez', (await texto('#tabela-revisoes tbody tr td:nth-child(4)')).trim() === '1'
-    && (await texto('#tabela-revisoes tbody tr td:nth-child(5)')).trim() === '20%');
-  await page.click('#tabela-revisoes [data-resultado]');
+  confere('lista mostra quem fez e a média da primeira vez', (await texto(REV)).includes('1 aluno fez, média 20%'));
+  await page.click(`${REV} [data-acao=resultados]`);
   confere('resultado por aluno', (await texto('#revisao-alunos tbody')).includes('1/5'));
   confere('resultado por habilidade', (await page.$$('#revisao-habilidades tbody tr')).length === 2);
-  await page.click('#tabela-revisoes [data-projetar]');
+  await page.click(`${REV} [data-acao=projetar]`);
   confere('projetar pela lista', (await texto('#projecao')).includes('questão 1 de 5'));
 
   // Revisão que veio de outro computador, e código sem questão.
@@ -187,18 +189,18 @@ try {
     await db.simulados.put({ codigo: c, tipo: 'revisao', nome: 'Sem questões', criado_em: '2026-03-20T08:00:00-03:00' });
   }, fora);
   await abrir();
-  confere('revisão não criada aqui aparece marcada', (await texto('#tabela-revisoes')).includes('não criada aqui'));
-  await page.click(`[data-projetar="${fora}"]`);
+  confere('revisão não criada aqui aparece marcada', (await page.$$eval(REV, (l) => l.at(-1).textContent)).includes('não criado aqui'));
+  await page.click(`[data-acao=projetar][data-codigo="${fora}"]`);
   confere('código sem questão avisa', (await texto('#projecao')).includes('Não há questões'));
-  await page.click(`[data-resultado="${fora}"]`);
+  await page.click(`[data-acao=resultados][data-codigo="${fora}"]`);
   confere('sem aluno, diz que ninguém fez', (await texto('#resultado')).includes('Nenhum aluno'));
 
   await page.goto(`${base}#/simulados`);
-  await page.waitForSelector('#form-simulado, #tabela-simulados');
-  confere('a aba Simulados não mostra as revisões', !(await texto('#conteudo')).includes('Sem questões'));
+  await page.waitForSelector('#form-simulado');
+  confere('as revisões não viram simulados na lista', (await page.$$('#lista-codigos [data-tipo=simulado]')).length === 0);
   await page.setViewportSize({ width: 390, height: 800 });
   await abrir();
-  await page.click('#tabela-revisoes [data-projetar]:not([data-projetar="' + fora + '"])');
+  await page.click(`${REV} [data-acao=projetar]:not([data-codigo="${fora}"])`);
   confere('no celular nada vaza para o lado', await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
   confere('sem erros no console', erros.length === 0, erros.join(' | '));
 } finally {

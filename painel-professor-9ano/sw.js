@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v2.4.1';
+const VERSAO = 'painel-v2.5.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -91,7 +91,7 @@ const ARQUIVOS = [
   'js/compartilhado/figuras/moldes-tabela.js',
   'js/compartilhado/figuras/pecas.js',
   'js/compartilhado/figuras/regras.js',
-  'js/ui/tab-revisao.js',
+
   'js/reports/csv-exporter.js',
   'js/reports/dados-relatorio.js',
   'js/reports/pdf-exporter.js',
@@ -108,8 +108,9 @@ const ARQUIVOS = [
   'js/ui/tab-painel.js', 'js/ui/participacao.js',
   'js/ui/quadro-medalhas.js',
   'js/ui/tab-questoes.js', 'js/ui/imagem-questao.js', 'js/ui/grafico-semanas.js', 'js/util/pin.js', 'js/util/tarefas-link.js',
-  'js/ui/tab-simulados.js',
-  'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
+  'js/ui/tab-codigos.js', 'js/ui/codigos-comum.js', 'js/ui/codigos-simulado.js', 'js/ui/codigos-revisao.js',
+  'css/partes.css', 'js/util/rotas.js', 'js/ui/partes.js', 'js/ui/dobra.js', 'js/ui/tab-arquivos.js', 'js/ui/numeros-turma.js',
+  'js/ui/codigos-desafio.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
   'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
   'js/planejar/desafios.js',
   'css/contas.css', 'js/ui/tab-contas.js', 'js/ui/contas-aluno.js', 'js/analytics/contas.js', 'js/analytics/contas-erros.js',
@@ -128,7 +129,7 @@ const ARQUIVOS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE)
-      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
+      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'no-cache' }))))
       .then(() => self.skipWaiting())
   );
 });

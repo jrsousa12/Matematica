@@ -7,24 +7,26 @@ import { juntarNomes } from '../planejar/chamada.js';
 import { pedirParaApagarTurma, tomarRetomada } from './janela-apagar.js';
 import { copiarAgora, haDias } from './lembrete-copia.js';
 import { abrir, ligar } from './janela.js';
+import { htmlDobra } from './dobra.js';
 
 const ultimaCopia = async () => {
   const { dias } = await situacaoDaCopia();
   return dias === null ? 'Nenhuma cópia baixada neste computador.' : `Última cópia: ${haDias(dias)}.`;
 };
 
-export const htmlDados = async () => `<section class="cartao"><h2>Cópia de segurança</h2><p><strong id="ultima-copia">${await ultimaCopia()}</strong></p>
+export const htmlCopia = async () => htmlDobra('cartao-copia', 'Cópia de segurança', `<span id="ultima-copia">${await ultimaCopia()}</span>`, `
     <p>A cópia guarda alunos, nomes, respostas e configurações em um arquivo. Quem abrir o arquivo vê os nomes: guarde em um lugar só seu.</p>
     <p><button type="button" class="botao botao--principal" id="baixar-backup">Baixar cópia</button>
     <label class="botao">Restaurar uma cópia<input type="file" id="arquivo-backup" accept=".json,application/json" hidden></label></p>
-    <p class="suave" id="aviso-backup" role="status"></p></section>
-  <section class="cartao"><h2>Limpar este computador</h2>
-    <p>Tira os alunos, a lista da turma e o histórico só daqui. O que está na nuvem continua lá e volta quando você receber de novo. As configurações acima ficam. Baixe uma cópia antes.</p>
+    <p class="suave" id="aviso-backup" role="status"></p>`);
+
+export const htmlApagar = () => `${htmlDobra('cartao-limpar', 'Limpar este computador', 'Tira os alunos só daqui', `
+    <p>Tira os alunos, a lista da turma e o histórico só daqui. O que está na nuvem continua lá e volta quando você receber de novo. As configurações ficam. Baixe uma cópia antes.</p>
     <p><button type="button" class="botao botao--perigo" id="resetar">Limpar este computador</button></p>
-    <p class="suave" id="aviso-reset" role="status"></p></section>
-  ${nuvemExiste() ? `<section class="cartao"><h2>Apagar a turma</h2>
+    <p class="suave" id="aviso-reset" role="status"></p>`)}
+  ${nuvemExiste() ? htmlDobra('cartao-apagar-turma', 'Apagar a turma', 'Fim do ano: apaga aqui e na nuvem', `
     <p>Para o fim do ano (janeiro de 2028) ou se a escola pedir. Apaga da nuvem e deste computador o progresso de todos, e desliga todos os celulares.</p>
-    <p><button type="button" class="botao botao--perigo" id="apagar-turma">Apagar a turma</button></p></section>` : ''}`;
+    <p><button type="button" class="botao botao--perigo" id="apagar-turma">Apagar a turma</button></p>`) : ''}`;
 
 function perguntarRestauracao(copia, saem) {
   const quando = new Date(copia.gerado_em);

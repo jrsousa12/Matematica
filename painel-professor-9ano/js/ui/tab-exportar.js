@@ -1,4 +1,4 @@
-// Aba Exportar: relatório dos alunos (período e situação) e relatório por habilidade, em CSV ou PDF.
+// Arquivos, parte Relatórios: relatório dos alunos (período e situação) e relatório por habilidade, em CSV ou PDF.
 // Só desenha; os dados vêm de js/reports/ e js/analytics/.
 
 import { lerBase } from '../db/teacher-repo.js';
@@ -16,10 +16,10 @@ import { formatarDataHoraBr, formatarDiaBr, hoje, isoLocal } from '../util/datas
 export async function renderizar(el) {
   const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
   if (!base.length) {
-    el.innerHTML = '<h1>Exportar</h1><section class="cartao"><p>Ainda não há alunos. Importe os arquivos na aba <a href="#/importar">Importar</a>.</p></section>';
+    el.innerHTML = '<section class="cartao"><p>Ainda não há alunos. Toque em "Receber" e escolha os arquivos deles.</p></section>';
     return;
   }
-  el.innerHTML = `<h1>Exportar</h1><section class="cartao"><h2>Relatório da turma</h2>
+  el.innerHTML = `<section class="cartao"><h2>Relatório da turma</h2>
     <form class="filtros" id="filtros">
       <label>Período<select name="tipo"><option value="inicio">Desde o início</option><option value="30d">Últimos 30 dias</option><option value="personalizado">Personalizado</option></select></label>
       <label class="so-personalizado">De<input type="date" name="de"></label>

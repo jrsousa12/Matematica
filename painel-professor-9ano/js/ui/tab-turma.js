@@ -1,5 +1,6 @@
 // Aba Turma (Firebase N3, prévia aprovada em materiais/pranchas-painel-nuvem/): entrar com o Google, lista da chamada,
 // termo assinado, códigos de acesso, celulares ligados e respostas para conferir.
+import { cartaoSenhaEsquecida } from './senha-esquecida.js';
 import { nuvemExiste } from '../nuvem/config.js';
 import { entrou, irParaGoogle } from '../nuvem/entrada.js';
 import { gerarCodigos, cancelarCodigo, desligar } from '../nuvem/codigos.js';
@@ -88,19 +89,24 @@ async function lerTurma() {
   return situacaoDaTurma(chamada, nuvem, recebidos);
 }
 
+// O aluno que esqueceu a senha costuma avisar na hora da aula: a dobra fica logo abaixo do título.
+const porSenha = (el) => el.querySelector('h1').after(cartaoSenhaEsquecida());
+
 export async function renderizar(el, recado = '') {
   const redesenhar = () => renderizar(el);
   const terminou = async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); };
   if (nuvemExiste() && !entrou()) {
     el.innerHTML = htmlEntrar();
+    porSenha(el);
     el.querySelector('#entrar-google').onclick = () => irParaGoogle();
     await montarAvisos(el); // os avisos que vieram por arquivo aparecem mesmo sem entrar
     return;
   }
   const alunos = await lerTurma();
-  if (!alunos.length) { telaLista(el, alunos, redesenhar); await montarAvisos(el); return; }
+  if (!alunos.length) { telaLista(el, alunos, redesenhar); porSenha(el); await montarAvisos(el); return; }
   const [conferir, lembrete] = await Promise.all([repo.respostasParaConferir(), htmlLembrete()]);
   el.innerHTML = htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete });
+  porSenha(el);
   await montarFaixa(el.querySelector('#faixa'), redesenhar);
   await montarAvisos(el);
   // Da tela Hoje ("avisos de erro"): desce até o cartão quando a tela entrar na página.

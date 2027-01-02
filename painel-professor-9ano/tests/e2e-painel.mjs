@@ -5,6 +5,7 @@ import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
@@ -31,6 +32,7 @@ await new Promise((r) => setTimeout(r, 1000));
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await comDobrasAbertas(page);
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
@@ -104,7 +106,7 @@ try {
     return s.sessoes.filter((x) => x.tipo === 'missao' && naSemana(x.data)).length < 3 || (respostas.length >= 10 && acerto < 60) || dias > 10;
   }).length;
 
-  confere('em Ajustes aparecem só as telas de Ajustes', (await page.locator('.abas a:visible').allInnerTexts()).join() === 'Importar,Exportar,Documentos,Configurações');
+  confere('em Ajustes aparecem só as telas de Ajustes', (await page.locator('.abas a:visible').allInnerTexts()).join() === 'Arquivos,Configurações');
   await page.click('.areas a[data-area="turma"]');
   await page.waitForSelector('#tabela .tabela');
   const cards = await page.$$eval('.resumo__valor', (e) => e.map((x) => x.textContent));
@@ -115,7 +117,7 @@ try {
   confere('card Exportação da semana bate', cards[4] === taxa, `${cards[4]} esperado ${taxa}`);
   const com7 = turma.filter((s) => s.badges.some((b) => ['streak_7', 'streak_14', 'streak_30', 'streak_60'].includes(b.id))).length;
   confere('quadro Medalhas da turma: 4 colunas e contagem de Constância 7+ bate', (await page.$$('[data-medalha]')).length === 4 && (await page.textContent('[data-medalha="constancia7"]')) === String(com7), String(com7));
-  confere('card Visual da turma: arquivos antigos ficam como não informado', cards[5] === '-' && /não informado \d+/.test(await page.textContent('#cards')), cards[5]);
+  confere('o cartão "Visual da turma" saiu dos números', !/Visual da turma/.test(await page.textContent('#cards')));
   confere('card Pista de chute aparece com número e explicação', /Pista de chute\s*\d+/.test(await page.textContent('#cards')));
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
   const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
@@ -127,10 +129,14 @@ try {
   await page.fill('input[name=busca]', '900005');
   confere('busca por RA', (await page.$$('#tabela tbody tr')).length === 1);
   await page.fill('input[name=busca]', '');
-  await page.selectOption('select[name=situacao]', 'risco');
-  const nRisco = (await page.$$('#tabela tbody tr')).length;
-  confere('filtro "com sinal de alerta" bate com o card', nRisco === emRisco, String(nRisco));
-  await page.selectOption('select[name=situacao]', 'todos');
+  const porBotao = {};
+  for (const id of ['risco', 'atencao', 'ok', 'todos']) {
+    await page.click(`[data-filtro=${id}]`);
+    porBotao[id] = (await page.$$('#tabela tbody tr')).length;
+    confere(`botão de situação "${id}": o número escrito é o de linhas, e ele fica aceso`, (await page.textContent(`[data-filtro=${id}]`)).endsWith(` ${porBotao[id]}`)
+      && (await page.$$eval('[data-filtro][aria-pressed=true]', (l) => l.map((b) => b.dataset.filtro).join())) === id, JSON.stringify(porBotao));
+  }
+  confere('precisam de você + acompanhar bate com o cartão', porBotao.risco + porBotao.atencao === emRisco && porBotao.ok === turma.length - emRisco, JSON.stringify(porBotao));
   await page.selectOption('select[name=tipo]', '30d');
   confere('período 30 dias mostra as datas', /20\/02\/2026 a 21\/03\/2026/.test(await page.textContent('#periodo')), await page.textContent('#periodo'));
   await page.selectOption('select[name=tipo]', 'personalizado');

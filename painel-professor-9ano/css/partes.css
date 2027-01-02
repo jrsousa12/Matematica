@@ -1,0 +1,69 @@
+/* Peças da organização de 2027: partes de uma tela, filtros em botões, lista curta de alunos, cartões que abrem e fecham e códigos criados. */
+.partes { display: flex; width: 100%; max-width: 520px; margin: var(--esp-2) 0 var(--esp-4); }
+.partes button { flex: 1 1 0; min-height: 44px; }
+.partes button:focus-visible, .dobra > summary:focus-visible, .escolher-habs > summary:focus-visible, .mais-filtros > summary:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+[data-corpo][hidden] { display: none; }
+
+/* Alunos: busca, situação e filtros dobrados */
+.busca-lista { display: grid; gap: var(--esp-1); font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.busca-lista input { width: 100%; max-width: 520px; min-height: 46px; }
+.fichas-filtro { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-3) 0; }
+.fichas-filtro .botao { min-height: 44px; }
+.fichas-filtro .botao[aria-pressed="true"] { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); color: var(--cor-primaria-forte); }
+.mais-filtros > summary, .escolher-habs > summary { min-height: 44px; padding: 10px 0; cursor: pointer; font-size: var(--texto-sm); }
+.mais-filtros .filtros { margin-top: var(--esp-2); }
+.so-celular { display: none; }
+
+/* Cartão que abre e fecha */
+.dobra { padding: 0; margin-bottom: var(--esp-3); }
+.dobra > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px var(--esp-3); min-height: 64px; padding: var(--esp-3) var(--esp-4); cursor: pointer; list-style: none; }
+.dobra > summary::-webkit-details-marker { display: none; }
+.dobra > summary h2 { margin: 0; font-size: inherit; letter-spacing: 0; }
+.dobra > summary small { grid-row: 2; overflow-wrap: anywhere; }
+.dobra > summary::after { content: ''; grid-column: 2; grid-row: 1 / span 2; width: 9px; height: 9px; margin-right: 4px; border: solid var(--cor-texto-suave); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.dobra[open] > summary::after { transform: rotate(225deg); }
+.dobra summary small, .codigo-feito small { font-weight: 400; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.dobra__corpo { padding: 0 var(--esp-4) var(--esp-4); }
+
+/* Liberar: a data de cada habilidade */
+.datas-abertas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-3); align-items: center; padding: var(--esp-2) 0; font-size: var(--texto-sm); }
+
+/* Códigos criados */
+.codigos-feitos { list-style: none; margin: 0; padding: 0; }
+.codigo-feito { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-2) var(--esp-3); align-items: center; padding: var(--esp-3) 0; }
+.codigo-feito + .codigo-feito { border-top: 1px solid var(--cor-borda); }
+.codigo-feito strong { overflow-wrap: anywhere; }
+.codigo-feito small { display: block; margin-top: 2px; }
+.codigo-feito code { font-size: var(--texto-lg); font-weight: 650; }
+.codigo-feito .barra-acao { grid-column: 1 / -1; gap: var(--esp-2); margin: 0; }
+@media (max-width: 360px) { .codigo-feito { grid-template-columns: minmax(0, 1fr); } .codigo-feito code { justify-self: start; } }
+
+/* No celular todas as telas da área aparecem de uma vez, sem rolar a fileira de lado. */
+@media (max-width: 480px) {
+  .abas { gap: 6px; padding-inline: 10px; }
+  .abas a { flex: 1 1 auto; justify-content: center; min-height: 44px; padding: 0 8px; }
+}
+
+/* No celular a tabela de alunos vira uma lista curta: nome e situação em cima, motivo e acerto embaixo; a linha inteira abre a ficha. */
+@media (max-width: 640px) {
+  .so-celular { display: inline; }
+  .tabela--alunos .so-grande { display: none; }
+  .tabela--alunos thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tabela--alunos, .tabela--alunos tbody { display: block; }
+  .tabela--alunos tr { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--esp-3); align-items: center; min-height: 60px; padding: var(--esp-2) 0; border-bottom: 1px solid var(--cor-borda); }
+  .tabela--alunos td { display: block; padding: 0; border: 0; }
+  .tabela--alunos .coluna-situacao { display: contents; }
+  .tabela--alunos .pilula { grid-column: 2; grid-row: 1; justify-self: end; }
+  .tabela--alunos .motivos { grid-column: 1; grid-row: 2; }
+  .tabela--alunos .coluna-acerto { grid-column: 2; grid-row: 2; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+  .tabela--alunos .link-aluno { color: inherit; font-weight: 500; text-decoration: none; overflow-wrap: anywhere; }
+  .tabela--alunos .link-aluno::after { content: ''; position: absolute; inset: 0; }
+}
+
+/* Cartões que ficam dentro de áreas próprias guardam a mesma distância dos outros. */
+#saida, #participacao { margin-block: var(--esp-4); }
+/* O código inteiro em uma linha, também no celular. */
+.codigo-grande { font-size: clamp(1.4rem, 7.4vw, 2.5rem); white-space: nowrap; }
+#aviso-revisao .codigo-grande { display: block; }
+/* A tela desce até estas áreas: o topo fixo não pode cobrir o começo delas. */
+#saida > section, #detalhe-habilidade { scroll-margin-top: 88px; }

@@ -3,6 +3,7 @@
 Uma linha por etapa, a mais nova em cima. Só para consulta, por trecho (`ferramentas/buscar.mjs`).
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **02/01/2027 (painel 2.5.0, `teste`):** organização do app, etapa 4: painel de 14 para 11 telas (Códigos e Arquivos reúnem 5), lista curta de alunos no celular com números ao lado, Liberar e Configurações com cartões que abrem e fecham, tabelas que não saem mais da tela; endereços antigos continuam valendo.
 - **02/01/2027 (app 3.18.0, painel 2.4.1, `teste`):** organização do app, etapa 3: Praticar em 3 grupos, um só "Tenho um código" (S, D, R e T) e prêmios reunidos em "Minha coleção", com o Perfil bem mais curto; fim da missão com um cartão só, "O que você ganhou", um prêmio por linha (opção A de 4, `materiais/pranchas-premios/`).
 - **02/01/2027 (só materiais):** organização do app, etapa 3: prévia tocável das telas (Praticar em 3 grupos, "Tenho um código", "Minha coleção" e resumo único de prêmios) em `materiais/pranchas-organizacao/`, à espera da aprovação do professor.
 - **01/01/2027 (app 3.17.0, `teste`):** organização do app, etapa 2, velocidade: 1ª visita de 3,66 para 2,09 MB (fim do download duplo), telas e desenhos lidos só ao abrir, banco de questões lido uma vez por abertura; teste novo `e2e-abertura-rapida.mjs`.

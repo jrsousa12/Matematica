@@ -1,4 +1,4 @@
-// Aba Documentos: termo LGPD e avaliação diagnóstica em PDF, prontos para abrir e imprimir (funcionam sem internet).
+// Arquivos, parte Imprimir: termo LGPD e avaliação diagnóstica em PDF, prontos para abrir e imprimir (funcionam sem internet).
 // Os PDFs ficam em documentos/ e são gerados por ferramentas/gerar-documentos.mjs.
 
 import { esc } from './comum.js';
@@ -32,7 +32,6 @@ function cartao(d) {
 }
 
 export async function renderizar(el) {
-  el.innerHTML = `<h1>Documentos</h1>
-    <p class="suave">Abra o PDF e use Imprimir (Ctrl+P). Imprima em A4, sem redimensionar. O gabarito é só para você.</p>
+  el.innerHTML = `<p class="suave">Abra o PDF e use Imprimir (Ctrl+P). Imprima em A4, sem redimensionar. O gabarito é só para você.</p>
     ${DOCUMENTOS.map(cartao).join('')}`;
 }

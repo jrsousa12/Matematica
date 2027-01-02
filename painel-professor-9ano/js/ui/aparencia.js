@@ -1,5 +1,6 @@
 // Claro, escuro ou como o aparelho. A escolha fica no banco do painel.
 import { db } from '../db/schema.js';
+import { criarDobra } from './dobra.js';
 
 export const TEMAS = { auto: 'Como o aparelho', claro: 'Claro', escuro: 'Escuro' };
 const escuroDoAparelho = () => window.matchMedia('(prefers-color-scheme: dark)');
@@ -18,14 +19,15 @@ export async function aplicarTema() {
 }
 
 // O cartão "Aparência" das Configurações.
+const frase = () => `Tema: ${TEMAS[escolha].toLowerCase()}`;
+
 export function cartaoAparencia() {
-  const s = document.createElement('section');
-  s.className = 'cartao';
-  s.innerHTML = `<h2>Aparência</h2><div class="filtros"><label>Tema<select id="sel-tema">${Object.entries(TEMAS)
-    .map(([id, nome]) => `<option value="${id}" ${id === escolha ? 'selected' : ''}>${nome}</option>`).join('')}</select></label></div>`;
+  const s = criarDobra('cartao-aparencia', 'Aparência', frase(), `<div class="filtros"><label>Tema<select id="sel-tema">${Object.entries(TEMAS)
+    .map(([id, nome]) => `<option value="${id}" ${id === escolha ? 'selected' : ''}>${nome}</option>`).join('')}</select></label></div>`);
   s.querySelector('select').addEventListener('change', async (e) => {
     escolha = e.target.value;
     pintar();
+    s.querySelector('summary small').textContent = frase();
     await db.config.put({ key: 'tema', value: escolha });
   });
   return s;

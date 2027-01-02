@@ -1,4 +1,4 @@
-// O cartão "Publicar para os alunos" da Liberação: um toque e os celulares ligados recebem, sem passar pelo GitHub.
+// O cartão "Publicar para os alunos" da tela Liberar: um toque e os celulares ligados recebem, sem passar pelo GitHub.
 import { nuvemExiste } from '../nuvem/config.js';
 import { entrou, sair } from '../nuvem/entrada.js';
 import { publicarCalendario } from '../nuvem/calendario.js';
@@ -16,7 +16,7 @@ const ultima = (quando) => (quando ? `Última publicação: ${formatarDataHoraBr
 export function htmlPublicar(quando) {
   const pode = nuvemExiste() && entrou();
   const comoEntrar = nuvemExiste() ? '<p>Para publicar, <a href="#/turma">entre com sua conta na tela Chamada</a>.</p>'
-    : '<p class="suave">A nuvem ainda não está ligada neste painel. Por enquanto, use o arquivo calendario.json logo abaixo.</p>';
+    : '<p class="suave">A nuvem ainda não está ligada neste painel. Por enquanto, use o arquivo calendario.json: está em "Sem a nuvem", no fim desta tela.</p>';
   return `<h2>Publicar para os alunos</h2>
     <p class="suave">Os celulares ligados a você recebem na próxima vez que abrirem o app com internet.</p>
     ${pode ? '<button type="button" class="botao botao--primario" id="publicar-liberacao">Publicar agora</button>' : comoEntrar}

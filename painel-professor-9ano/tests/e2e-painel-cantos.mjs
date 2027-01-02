@@ -6,6 +6,7 @@ import { spawn, execFileSync } from 'node:child_process';
 import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 import { gerarLinkRelatorio } from '../../app-matematica-9ano/js/motor/tarefas-link.js';
 
@@ -46,6 +47,7 @@ try {
     const copiar = navigator.clipboard?.writeText?.bind(navigator.clipboard);
     if (copiar) navigator.clipboard.writeText = async (t) => { if (window.__falha.clip) throw new Error('sem'); return copiar(t); };
   });
+  await comDobrasAbertas(ctx);
   const page = await ctx.newPage();
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
@@ -98,7 +100,7 @@ try {
   confere('link de relatório mostra nome, XP e acerto', /Bia.*120 XP.*70% certas/.test(await page.textContent('#res-link-rel')), await page.textContent('#res-link-rel'));
   await page.goto(`${URL}?t=${Date.now()}#/?r=${link.split('r=')[1]}`); // o professor abre o link que o aluno mandou
   await page.waitForSelector('#res-link-rel strong');
-  confere('link do aluno aberto direto vai para Importar e mostra o relatório', page.url().includes('#/?r=') && (await page.textContent('#res-link-rel')).includes('Bia'));
+  confere('link do aluno aberto direto vai para Receber, em Arquivos, e mostra o relatório', page.url().includes('#/?r=') && (await page.textContent('#res-link-rel')).includes('Bia'));
 
   // tela que quebra ao montar (banco não deixa ler os alunos)
   await falha({ getAll: 'alunos' });

@@ -1,16 +1,17 @@
 // Busca única do painel: telas e ações, alunos, habilidades e questões. Funções puras.
 export const ACOES = [
   ['Liberar habilidades', '#/liberacao', 'liberar abrir conteudo calendario codigo'],
-  ['Montar um simulado', '#/simulados', 'simulado prova codigo desafio'],
-  ['Montar uma revisão', '#/revisao', 'revisao codigo projetar sala habilidades'],
+  ['Montar um simulado', '#/codigos?parte=simulado', 'simulado prova codigo'],
+  ['Montar um desafio', '#/codigos?parte=desafio', 'desafio codigo atividade extra par'],
+  ['Montar uma revisão', '#/codigos?parte=revisao', 'revisao codigo projetar sala habilidades'],
   ['Projetar uma questão', '#/questoes', 'projetor projetar questao sala'],
   ['Corrigir atividades abertas', '#/abertas', 'corrigir abertas respostas explicar'],
-  ['Lista da chamada e códigos dos alunos', '#/turma', 'chamada codigos ligar termo senha'],
+  ['Lista da chamada e códigos dos alunos', '#/turma', 'chamada codigos ligar termo senha esqueceu'],
   ['Situação por habilidade', '#/habilidades', 'habilidades dominio reforco'],
   ['Contas do dia', '#/contas', 'contas tabuada degrau'],
-  ['Importar arquivos dos alunos', '#/importar', 'importar arquivo json receber'],
-  ['Relatórios em PDF e planilha', '#/exportar', 'relatorio exportar pdf csv'],
-  ['Documentos para imprimir', '#/documentos', 'documentos termo lgpd diagnostica'],
+  ['Receber arquivos dos alunos', '#/arquivos?parte=receber', 'importar arquivo json receber'],
+  ['Relatórios em PDF e planilha', '#/arquivos?parte=relatorios', 'relatorio exportar pdf csv'],
+  ['Documentos para imprimir', '#/arquivos?parte=imprimir', 'documentos termo lgpd diagnostica'],
   ['Configurações, PIN e cópia de segurança', '#/config', 'configuracoes ajustes pin backup copia tema apagar']
 ];
 

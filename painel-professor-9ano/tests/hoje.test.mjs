@@ -67,7 +67,7 @@ test('busca: sem texto mostra as ações; com texto acha aluno, habilidade, aç�
   assert.equal(buscar('lucia', dados)[0].onde, '#/painel?aluno=700001');
   assert.deepEqual(buscar('fracao', dados).map((r) => r.grupo), ['Habilidades', 'Questões']);
   assert.equal(buscar('9n1.7', dados)[1].titulo, '9N1.7_q001');
-  assert.equal(buscar('simulado', dados)[0].onde, '#/simulados');
+  assert.equal(buscar('simulado', dados)[0].onde, '#/codigos?parte=simulado');
   assert.deepEqual(buscar('zzz'), []);
   assert.equal(simplificar(null), '');
 });

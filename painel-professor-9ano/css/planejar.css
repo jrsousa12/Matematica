@@ -1,4 +1,4 @@
-/* Abas Liberação, Simulados e Habilidades (Fase 5): código grande, escolha de habilidades, prova e impressão. */
+/* Telas Liberar, Códigos e Habilidades (Fase 5): código grande, escolha de habilidades, prova e impressão. */
 .codigo-grande {
   margin: var(--esp-3) 0; font-size: 2.5rem; font-weight: 800; letter-spacing: 0.08em;
   color: var(--cor-primaria-forte); font-variant-numeric: tabular-nums;
@@ -7,9 +7,6 @@
 code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--cor-superficie-2); }
 .tabela input[type="date"] { padding: var(--esp-1) var(--esp-2); font: inherit; color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
 
-.habilidades { margin: var(--esp-3) 0; padding: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
-.habilidades legend { padding: 0 var(--esp-1); font-size: var(--texto-xs); font-weight: 600; color: var(--cor-texto-suave); }
-#habs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: var(--esp-2); }
 .opcao { display: flex; gap: var(--esp-2); align-items: start; font-size: var(--texto-sm); }
 .opcao input { margin-top: 3px; }
 
@@ -47,7 +44,7 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
 }
 .so-impressao { display: none; }
 
-/* Aba Revisão: bimestres que abrem e fecham, e a projeção na sala (letra grande, lê-se do fundo). */
+/* Revisão (tela Códigos): bimestres que abrem e fecham, e a projeção na sala (letra grande, lê-se do fundo). */
 .revisao-bim summary { cursor: pointer; padding: var(--esp-2) 0; font-weight: 600; min-height: 44px; }
 .habilidades-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: var(--esp-2); padding-bottom: var(--esp-2); }
 .projecao { display: grid; gap: var(--esp-4); font-size: clamp(1.15rem, 2.2vw, 1.9rem); color: var(--proj-texto); }

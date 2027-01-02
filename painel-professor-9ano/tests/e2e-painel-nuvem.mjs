@@ -71,7 +71,7 @@ try {
   ok((await doBanco('respostas')).filter((r) => r.celular_disse_certa && !r.correta).length === 1, 'no painel ela conta como errada');
 
   // Publicar a liberação pela nuvem
-  await rota('liberacao'); await page.waitForSelector('#ate'); await page.selectOption('#ate', '5'); await page.waitForSelector('#tabela-abertas');
+  await rota('liberacao'); await page.waitForSelector('#ate'); await page.selectOption('#ate', '5'); await page.waitForSelector('#abertas li');
   N.falha = () => 'cai'; await page.click('#publicar-liberacao'); await espera(/Sem internet agora/, '#publicado'); N.falha = null;
   await page.click('#publicar-liberacao'); await espera(/Última publicação/, '#publicado');
   ok((await lerColecao('turmas/9A-2027/publico')).some((d) => d.id === 'calendario'), 'a liberação publicada chega à nuvem, aceita pelas regras');

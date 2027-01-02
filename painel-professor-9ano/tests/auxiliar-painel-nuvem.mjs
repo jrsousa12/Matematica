@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 import { separarPacotes } from '../../app-matematica-9ano/js/motor/nuvem.js';
 
@@ -23,6 +24,7 @@ export async function subirPainel({ porta, emulador, fotos }) {
 
   const ctx = await browser.newContext({ viewport: { width: 1200, height: 900 }, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', serviceWorkers: 'block', deviceScaleFactor: FOTOS ? 2 : 1 });
   await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await comDobrasAbertas(ctx);
   const page = await ctx.newPage(); page.setDefaultTimeout(12000);
   const erros = []; page.on('pageerror', (e) => erros.push(e.message)); page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
   const perguntas = [];

@@ -1,7 +1,8 @@
 // Senha esquecida (celular compartilhado): o professor digita o código do aluno e recebe o A-XXXX que deixa criar outra senha.
-// Fica na aba Configurações e na ficha do aluno (já preenchido). Não consulta o banco: vale para quem nunca exportou.
+// Fica na tela Chamada e na ficha do aluno (já preenchido). Não consulta o banco: vale para quem nunca exportou.
 import { criarCodigoSenha, limparRa, MAX_SORTEIO_SENHA, raValido } from '../compartilhado/motor/senha-esquecida.js';
 import { esc } from './comum.js';
+import { criarDobra } from './dobra.js';
 
 const COMO_USAR = 'Entregue só a este aluno. No celular: "Quem vai estudar?", o nome dele, "Esqueci a senha". Vale uma vez.';
 
@@ -17,16 +18,13 @@ export function mostrarCodigoSenha(ra, saida, sorteio = Math.floor(Math.random()
 }
 
 export function cartaoSenhaEsquecida() {
-  const cartao = document.createElement('section');
-  cartao.className = 'cartao';
-  cartao.id = 'cartao-senha-esquecida';
-  cartao.innerHTML = `<h2>Senha esquecida (celular compartilhado)</h2>
-    <p class="suave">Digite o código que aparece no celular do aluno, em "Esqueci a senha". Vale mesmo para quem ainda não exportou.</p>
+  const cartao = criarDobra('cartao-senha-esquecida', 'Aluno esqueceu a senha', 'Gerar o código para quem usa celular compartilhado', `
+    <p class="suave">Digite o código que aparece no celular do aluno, em "Esqueci a senha". Vale mesmo para quem ainda não enviou o progresso.</p>
     <form class="filtros" novalidate>
       <label>Código do aluno<input name="ra" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20"></label>
       <button type="submit" class="botao">Gerar código</button>
     </form>
-    <p><output class="codigo-senha" aria-live="polite"></output></p>`;
+    <p><output class="codigo-senha" aria-live="polite"></output></p>`);
   cartao.querySelector('form').addEventListener('submit', (e) => {
     e.preventDefault();
     mostrarCodigoSenha(e.target.ra.value, cartao.querySelector('output'));

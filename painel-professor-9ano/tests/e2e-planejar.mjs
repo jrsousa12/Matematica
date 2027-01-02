@@ -11,6 +11,7 @@ import { montarSimuladoCodigo } from '../../app-matematica-9ano/js/motor/codigo-
 import { lerCodigoDesafio } from '../../app-matematica-9ano/js/motor/desafio.js';
 
 import { comSimulado, comDesafio } from './auxiliar-planejar.mjs';
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
@@ -23,6 +24,7 @@ const dados = join(raiz, 'app-matematica-9ano', 'js', 'data', '2027');
 const indice = JSON.parse(readFileSync(join(dados, 'indice.json'), 'utf8'));
 const conteudo = { habilidades: indice.habilidades, questoes: indice.bimestres.flatMap((b) => JSON.parse(readFileSync(join(dados, b.arquivo), 'utf8')).questoes) };
 
+const SIM = '#lista-codigos [data-tipo=simulado]', DES = '#lista-codigos [data-tipo=desafio]';
 let falhas = 0;
 const confere = (nome, ok, extra = '') => {
   console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`);
@@ -34,6 +36,7 @@ await new Promise((r) => setTimeout(r, 1000));
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
+  await comDobrasAbertas(page);
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
@@ -53,21 +56,20 @@ try {
   await page.goto('http://localhost:8082/#/liberacao');
   await page.waitForSelector('#ate');
   await page.selectOption('#ate', '5');
-  await page.waitForSelector('#tabela-abertas');
-  confere('liberação lista as 5 abertas', (await page.$$('#tabela-abertas tbody tr')).length === 5);
+  await page.waitForSelector('#abertas li');
+  confere('liberação lista as 5 abertas', (await page.$$('#abertas li')).length === 5);
   await page.fill('#data-todas', '2026-02-16');
   await page.click('#aplicar-data');
-  await page.waitForFunction(() => [...document.querySelectorAll('#tabela-abertas input')].every((i) => i.value === '2026-02-16'));
+  await page.waitForFunction(() => [...document.querySelectorAll('#abertas input')].every((i) => i.value === '2026-02-16'));
   confere('código L- igual ao do app', (await page.textContent('#codigo-liberacao')) === codigoLiberacao(5), await page.textContent('#codigo-liberacao'));
   confere('sem a nuvem, o cartão de publicar explica', /arquivo calendario.json/.test(await page.textContent('#publicar')));
-  await page.click('details.cartao summary');
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
   const calendario = JSON.parse(readFileSync(await dl.path(), 'utf8'));
   confere('calendario.json com o nome certo e 5 habilidades de 16/02', dl.suggestedFilename() === 'calendario.json' && calendario.habilidades.length === 5 && calendario.habilidades.every((h) => h.desde === '2026-02-16'));
   const noApp = habilidadesLiberadas({ habilidades: conteudo.habilidades, calendario, dia: '2026-03-21' });
   confere('o app lê o calendário do painel e abre as 5', noApp.length === 5);
   await page.reload();
-  await page.waitForSelector('#tabela-abertas');
+  await page.waitForSelector('#abertas li');
   confere('a liberação fica salva no painel', (await page.inputValue('#ate')) === '5');
   confere('seção de liberação atrasada aparece', (await page.textContent('#lista-atrasados')).length > 0);
 
@@ -81,7 +83,6 @@ try {
   }
   await page.click('[data-tirar="0"]');
   await page.waitForFunction(() => !document.querySelector('#lista-pausas').textContent.includes('Carnaval'));
-  await page.click('details.cartao summary'); // a página foi recarregada: o cartão do arquivo volta fechado
   const [dlp] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
   const comPausas = JSON.parse(readFileSync(await dlp.path(), 'utf8'));
   confere('calendario.json leva a pausa que ficou', JSON.stringify(comPausas.pausas) === JSON.stringify([{ nome: 'Recesso', de: '2026-07-13', ate: '2026-07-31' }]), JSON.stringify(comPausas.pausas));
@@ -104,7 +105,7 @@ try {
   // Conta questões, não desenhos: a figura "lado a lado" desenha mais de um.
   const desenhadas = prova.itens.map((i) => conteudo.questoes.find((q) => q.id === i.questao_id)).filter((q) => q.figura && !q.imagem).length;
   confere(`prova impressa: as ${desenhadas} figuras desenhadas aparecem`, desenhadas > 0 && (await page.$$('#lista-prova .questao-prova:has(.figura svg)')).length === desenhadas);
-  confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);
+  confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1[\s\S]*ninguém fez ainda/.test(await page.textContent(SIM)) && (await page.$$(SIM)).length === 1);
 
   // Um aluno faz o simulado e exporta: o resultado aparece no painel.
   const aluno = validos2.find((f) => f.includes('900002'));
@@ -112,17 +113,18 @@ try {
   const r2 = await importar([sim.destino]);
   confere('arquivo com o simulado é importado (atualiza o aluno)', /1 atualizado/.test(r2), r2);
   await page.goto('http://localhost:8082/#/simulados');
-  await page.waitForSelector('#tabela-simulados');
-  confere('lista mostra 1 aluno que fez', (await page.textContent('#tabela-simulados tbody tr:first-child td:nth-child(5)')).trim() === '1');
-  await page.click('#tabela-simulados [data-resultado]');
+  await page.waitForSelector(SIM);
+  confere('lista mostra 1 aluno que fez, com a média', /1 aluno fez, média \d+%/.test(await page.textContent(SIM)), await page.textContent(SIM));
+  await page.click(`${SIM} [data-acao=resultados]`);
   await page.waitForSelector('#resultado-alunos');
   confere('resultado por aluno com os acertos', (await page.textContent('#resultado-alunos tbody')).includes(`${sim.acertos}/${sim.total}`));
   confere('resultado por habilidade aparece', (await page.$$('#resultado-habilidades tbody tr')).length === prova.habilidades.length);
 
   // ---- Desafio do bimestre (P6c): gerar o código D-, ver a folga das tentativas, importar notas e ver a ficha.
   await page.goto('http://localhost:8082/#/simulados');
+  await page.click('[data-parte=desafio]');
   await page.waitForSelector('#form-desafio');
-  confere('o simulado gerado antes não aparece na lista de desafios', (await page.$$('#tabela-desafios')).length === 0);
+  confere('o simulado gerado antes não aparece como desafio', (await page.$$(DES)).length === 0);
   await page.selectOption('#form-desafio [name=quantidade]', '10');
   confere('folga das 3 tentativas aparece', /tentativas/.test(await page.textContent('#folga-desafio')));
   await page.selectOption('#form-desafio [name=quantidade]', '40');
@@ -138,13 +140,14 @@ try {
   await page.waitForFunction(() => /^D-/.test(document.querySelector('#codigo-desafio')?.textContent ?? ''));
   const codigoD = (await page.textContent('#codigo-desafio')).trim();
   confere('código no formato D-XXXX-XXXX que o app lê', /^D-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test(codigoD) && lerCodigoDesafio(codigoD).valido, codigoD);
-  confere('desafio na lista, sem alunos e sem data de prova', /Desafio do 1º bimestre/.test(await page.textContent('#tabela-desafios')) && /sem data de prova/.test(await page.textContent('#tabela-desafios')));
-  confere('a lista de simulados não ganhou o desafio', (await page.$$('#tabela-simulados tbody tr')).length === 1);
+  confere('desafio na lista, sem alunos e sem data de prova', /Desafio do 1º bimestre[\s\S]*sem data de prova · ninguém fez ainda/.test(await page.textContent(DES)));
+  confere('o desafio não virou também um simulado', (await page.$$(SIM)).length === 1);
   const des = comDesafio(aluno, codigoD);
   confere('arquivo com desafio é importado', /1 atualizado/.test(await importar([des.destino])));
   await page.goto('http://localhost:8082/#/simulados');
-  await page.waitForSelector('#tabela-desafios');
-  await page.click('#tabela-desafios [data-desafio]');
+  await page.waitForSelector(DES);
+  confere('lista mostra quem fez e quem liberou', /1 aluno fez, 1 liberou o par/.test(await page.textContent(DES)));
+  await page.click(`${DES} [data-acao=resultados]`);
   await page.waitForSelector('#resultado-desafio');
   const linhaAluno = await page.$eval('#resultado-desafio tbody', (t, nome) => [...t.rows].find((r) => r.textContent.includes(nome))?.textContent ?? '', des.nome);
   confere('resultado: 2 de 3, melhor nota 9/10 e liberou o par', /2 de 3/.test(linhaAluno) && /9\/10 \(90%\)/.test(linhaAluno) && /Liberou o par/.test(linhaAluno), linhaAluno);
@@ -169,8 +172,8 @@ try {
   await page.emulateMedia({ media: 'screen' });
   await page.keyboard.press('Escape');
 
-  // Aba Configurações: aluno que nunca exportou, código digitado à mão.
-  await page.goto('http://localhost:8082/#/config');
+  // Tela Chamada: aluno que nunca exportou, código digitado à mão.
+  await page.goto('http://localhost:8082/#/turma');
   await page.fill('#cartao-senha-esquecida [name=ra]', 'k7');
   await page.click('#cartao-senha-esquecida button');
   confere('senha esquecida: código do aluno incompleto é recusado', /6 letras e números/.test(await page.textContent('#cartao-senha-esquecida output')));
@@ -203,6 +206,7 @@ try {
 
   // Nota de participação: todos com nota entre 0 e o valor; a meta e o valor ficam salvos.
   await page.goto('http://localhost:8082/#/painel');
+  await page.click('[data-parte=numeros]');
   await page.waitForSelector('#tabela-participacao tbody tr');
   await page.fill('#form-participacao [name=meta]', '1');
   await page.fill('#form-participacao [name=valor]', '2');
@@ -210,11 +214,11 @@ try {
   const notas = await page.$$eval('#tabela-participacao tbody tr', (l) => l.map((tr) => [...tr.cells].slice(1).map((c) => c.textContent)));
   confere('nota de participação: com meta 1, quem fez missão tem 2,0', notas.length > 0 && notas.every(([m, n]) => n === (Number(m) ? '2,0' : '0,0')), JSON.stringify(notas.slice(0, 5)));
   await page.reload();
-  await page.waitForSelector('#tabela-participacao');
+  await page.waitForSelector('#tabela-participacao', { state: 'attached' });
   confere('meta e valor ficam salvos', (await page.inputValue('#form-participacao [name=meta]')) === '1' && (await page.inputValue('#form-participacao [name=valor]')) === '2');
 
   if (process.env.CAPTURA) {
-    for (const aba of ['liberacao', 'simulados', 'habilidades']) {
+    for (const aba of ['liberacao', 'codigos', 'habilidades']) {
       await page.goto(`http://localhost:8082/#/${aba}`);
       await page.waitForSelector('h1');
       await page.waitForTimeout(300);

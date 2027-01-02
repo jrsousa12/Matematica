@@ -29,7 +29,7 @@ function htmlTurma(alunos) {
 function htmlPrecisam(alunos) {
   const lista = alunos.filter((a) => a.risco.nivel !== 'ok');
   if (!lista.length) return '';
-  return `<section class="bloco"><div class="bloco__topo"><h2>Quem olhar primeiro</h2><a href="#/painel?situacao=risco">Ver todos</a></div>
+  return `<section class="bloco"><div class="bloco__topo"><h2>Quem olhar primeiro</h2><a href="#/painel?situacao=alerta">Ver todos</a></div>
     <ul class="linhas">${lista.slice(0, MOSTRAR).map((a) => `<li><a href="#/painel?aluno=${encodeURIComponent(a.ra)}">
       <span class="linhas__nome">${esc(a.nome)}</span><span class="suave">${esc(a.risco.motivos.join(' · '))}</span>${pilula(...NIVEIS[a.risco.nivel])}</a></li>`).join('')}</ul></section>`;
 }
@@ -50,7 +50,7 @@ function htmlPendencias(lista) {
     <span class="linhas__numero">${p.n}</span><span class="linhas__nome">${p.texto}</span></a></li>`).join('')}</ul></section>`;
 }
 
-const ATALHOS = [['#/liberacao', 'Liberar'], ['#/simulados', 'Gerar código'], ['#/questoes', 'Projetar']];
+const ATALHOS = [['#/liberacao', 'Liberar'], ['#/codigos', 'Gerar código'], ['#/questoes', 'Projetar']];
 
 export async function renderizar(el) {
   const [base, config, conteudo, resolvidos, abertas] = await Promise.all([lerBase(), lerConfig(), carregarConteudo(), db.config.get('avisos_resolvidos'), carregarAbertas()]);
@@ -60,7 +60,7 @@ export async function renderizar(el) {
   if (!base.length) {
     el.innerHTML = `${cabeca}<section class="cartao vazio"><h2>Sua turma aparece aqui</h2>
       <p>Depois que os alunos enviarem o progresso, esta tela mostra quem precisa de você e o que retomar em aula.</p>
-      <div class="barra-acao"><a class="botao botao--primario" href="#/turma">Montar a lista da chamada</a><a class="botao" href="#/importar">Importar arquivos</a></div></section>`;
+      <div class="barra-acao"><a class="botao botao--primario" href="#/turma">Montar a lista da chamada</a><a class="botao" href="#/arquivos">Receber arquivos</a></div></section>`;
     await montarFaixa(el.querySelector('#faixa'), aoReceber);
     return;
   }

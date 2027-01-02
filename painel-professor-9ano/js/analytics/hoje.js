@@ -46,7 +46,7 @@ export function pendencias({ paraCorrigir, avisos, semEnviar }) {
   return [
     { id: 'abertas', n: paraCorrigir, texto: paraCorrigir === 1 ? 'resposta aberta para corrigir' : 'respostas abertas para corrigir', onde: '#/abertas' },
     { id: 'avisos', n: avisos, texto: avisos === 1 ? 'aviso de erro em questão' : 'avisos de erro em questões', onde: '#/turma?ver=avisos' },
-    { id: 'envio', n: semEnviar, texto: semEnviar === 1 ? 'aluno sem enviar o progresso' : 'alunos sem enviar o progresso', onde: '#/painel?situacao=risco' }
+    { id: 'envio', n: semEnviar, texto: semEnviar === 1 ? 'aluno sem enviar o progresso' : 'alunos sem enviar o progresso', onde: '#/painel?situacao=alerta' }
   ].filter((p) => p.n > 0);
 }
 

@@ -4,6 +4,7 @@ import { spawn, execFileSync } from 'node:child_process';
 import { readdirSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { comDobrasAbertas } from './auxiliar-dobras.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
@@ -25,6 +26,7 @@ await new Promise((r) => setTimeout(r, 1000));
 const browser = await chromium.launch();
 try {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, permissions: ['clipboard-read', 'clipboard-write'], colorScheme: 'light', ...(FOTOS ? { deviceScaleFactor: 2 } : {}) });
+  await comDobrasAbertas(ctx);
   const page = await ctx.newPage();
   page.setDefaultTimeout(12000);
   const erros = [];
@@ -39,7 +41,7 @@ try {
 
   // ---- Sem dados
   await ir('hoje');
-  confere('o painel abre na tela Hoje, vazia e com o que fazer', /Sua turma aparece aqui/.test(await texto('main')) && /Importar arquivos/.test(await texto('main')));
+  confere('o painel abre na tela Hoje, vazia e com o que fazer', /Sua turma aparece aqui/.test(await texto('main')) && /Receber arquivos/.test(await texto('main')));
   confere('4 áreas na navegação, com a atual marcada', (await page.locator('.areas a').count()) === 4 && (await page.getAttribute('.areas a[aria-current]', 'data-area')) === 'hoje');
 
   // ---- Com a turma
@@ -110,7 +112,8 @@ try {
   await page.click('[data-bim="1"]'); const so1 = await page.locator('#tabela-habilidades tbody tr').count();
   await page.click('[data-bim=""]');
   confere('filtro por bimestre', so1 < todas && (await page.locator('#tabela-habilidades tbody tr').count()) === todas, `${so1} de ${todas}`);
-  await ir('painel?situacao=risco'); confere('"ver todos" filtra quem não está em dia', (await page.inputValue('select[name="situacao"]')) === 'risco');
+  await ir('painel?situacao=alerta'); await page.waitForSelector('#tabela tbody tr');
+  confere('"ver todos" mostra quem não está em dia, com os dois botões acesos', (await page.$$eval('[data-filtro][aria-pressed=true]', (l) => l.map((b) => b.dataset.filtro).join())) === 'risco,atencao' && (await page.locator('#tabela .pilula--verde').evaluateAll((l) => l.filter((p) => p.textContent === 'Em dia').length)) === 0);
   await ir('turma?ver=avisos');
 
   // ---- Olimpíadas: o resumo vem no arquivo do aluno
@@ -119,7 +122,7 @@ try {
   comOlimpiadas.olimpiadas = { certas: ['obmep_q01', 'obmep_q02', '<b>'], temas: [], simulados: [{ chave: 'obmep:1', melhor: 12, maximo: 30, dia: ultima }, { chave: 'olitef:2', melhor: 7 }] };
   await ir('importar'); await page.setInputFiles('#arquivos', [{ name: 'olimpiadas.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(comOlimpiadas)) }]);
   await espera(/1 arquivo\(s\) lido\(s\)[\s\S]*1 atualizado/, '#relatorio');
-  await ir('painel'); await espera(/Olimpíadas\s*1/, '#cards');
+  await ir('painel'); await page.click('[data-parte=numeros]'); await espera(/Olimpíadas\s*1/, '#cards');
   // o filtro da visita anterior esconde o aluno, e a ficha pedida abre mesmo assim; o endereço fica limpo
   await ir('painel?situacao=ok'); await page.waitForFunction(() => document.querySelector('#filtros [name=situacao]')?.value === 'ok'); await page.fill('#filtros [name=busca]', 'ninguém com este nome');
   await ir('hoje'); await page.waitForSelector('.turma-viva');
@@ -139,7 +142,7 @@ try {
   confere('"como o aparelho" acompanha o aparelho', true);
 
   // ---- Celular, tablet e monitor: nada vaza de lado
-  const rotas = ['hoje', 'painel', 'turma', 'habilidades', 'contas', 'liberacao', 'simulados', 'questoes', 'abertas', 'importar', 'exportar', 'documentos', 'config'];
+  const rotas = ['hoje', 'painel', 'turma', 'habilidades', 'contas', 'liberacao', 'codigos?parte=simulado', 'codigos?parte=desafio', 'codigos?parte=revisao', 'questoes', 'abertas', 'arquivos?parte=receber', 'arquivos?parte=relatorios', 'arquivos?parte=imprimir', 'config'];
   for (const [nome, width, height] of [['cel', 320, 700], ['cel', 390, 844], ['tab', 800, 1280], ['tab', 1280, 800], ['mon', 1920, 1080]]) {
     await page.setViewportSize({ width, height });
     const ruins = [];

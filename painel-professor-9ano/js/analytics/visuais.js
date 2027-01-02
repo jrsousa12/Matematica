@@ -11,11 +11,3 @@ export function visualDoAluno(item) {
 }
 
 export const nomeDoVisual = (id) => NOMES_VISUAIS[id] ?? 'Não informado';
-
-// { ceu: n, arquipelago: n, sem: n, maisUsado: id | null }
-export function contarVisuais(itens) {
-  const conta = { ceu: 0, arquipelago: 0, sem: 0 };
-  for (const item of itens) conta[visualDoAluno(item) ?? 'sem'] += 1;
-  const ids = Object.keys(NOMES_VISUAIS).filter((id) => conta[id] > 0).sort((a, b) => conta[b] - conta[a]);
-  return { ...conta, maisUsado: ids[0] ?? null };
-}

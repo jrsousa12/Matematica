@@ -1,4 +1,4 @@
-// Aba Liberação: cadastro de férias, recessos e feriados. Vão no calendario.json (campo "pausas");
+// Tela Liberar: cadastro de férias, recessos e feriados. Vão no calendario.json (campo "pausas");
 // no app do aluno a sequência não conta nesses dias e aparece a missão de férias.
 
 import { pausasDoEstado } from '../planejar/calendario.js';
@@ -6,12 +6,11 @@ import { formatarDiaBr } from '../util/datas.js';
 import { esc } from './comum.js';
 
 export function htmlSecaoPausas() {
-  return `<section class="cartao"><h2>Férias, recessos e feriados</h2>
-    <p class="suave">Nesses dias o aluno não perde a sequência e pode fazer a missão de férias. Publique o calendario.json de novo depois de mudar.</p>
+  return `<p class="suave">Nesses dias o aluno não perde a sequência e pode fazer a missão de férias. Publique de novo depois de mudar.</p>
     <div id="lista-pausas"></div>
     <form class="filtros" id="nova-pausa"><label>Nome<input name="nome" maxlength="40" placeholder="Ex.: Carnaval"></label>
       <label>De<input type="date" name="de" required></label><label>Até (vazio = 1 dia)<input type="date" name="ate"></label>
-      <button type="submit" class="botao">Adicionar</button></form></section>`;
+      <button type="submit" class="botao">Adicionar</button></form>`;
 }
 
 function htmlLista(pausas) {

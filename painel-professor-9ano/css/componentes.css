@@ -138,5 +138,4 @@ a.botao { display: inline-block; text-decoration: none; }
   .filtros label:has(select), .filtros select, .navegacao-questoes { width: 100%; }
   .navegacao-questoes { flex-wrap: wrap; }
 }
-#form-simulado fieldset { min-width: 0; margin-inline: 0; }
 .opcao span { min-width: 0; overflow-wrap: anywhere; }

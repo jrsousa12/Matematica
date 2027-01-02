@@ -43,12 +43,12 @@ function htmlAlunos(h) {
 
 function htmlDistratores(lista) {
   if (!lista.length) return `<p class="suave">Nenhuma questão com aviso (só entram questões com ${MIN_RESPOSTAS} respostas ou mais com a letra gravada).</p>`;
-  return `<div class="tabela-rolagem"><table class="tabela" id="tabela-distratores"><thead><tr><th>Questão</th><th class="num">Respostas</th><th>Certa</th>
+  return `<div class="tabela-rolagem"><table class="tabela tabela--cartoes" id="tabela-distratores"><thead><tr><th>Questão</th><th class="num">Respostas</th><th>Certa</th>
     <th>Errada mais escolhida</th><th>Nunca escolhida</th></tr></thead><tbody>${lista.map((l) => `<tr>
-      <td><strong>${esc(l.id)}</strong> · ${esc(l.habilidade)}<div class="enunciado-curto">${l.enunciado}</div></td><td class="num">${l.n}</td>
-      <td>${esc(l.certa)} (${l.pctCerta}%)</td>
-      <td>${l.maisEscolhido ? `${pilula(`${l.maisEscolhido.resposta} (${l.pctErrada}%)`, l.forte ? 'vermelho' : 'amarelo')}${l.forte ? '<br><span class="suave">tanto quanto a certa ou mais</span>' : ''}` : '-'}</td>
-      <td>${l.nunca.length ? esc(l.nunca.join(', ')) : '-'}</td></tr>`).join('')}</tbody></table></div>`;
+      <td><strong>${esc(l.id)}</strong> · ${esc(l.habilidade)}<div class="enunciado-curto">${l.enunciado}</div></td><td class="num" data-rotulo="Respostas">${l.n}</td>
+      <td data-rotulo="Certa">${esc(l.certa)} (${l.pctCerta}%)</td>
+      <td data-rotulo="Errada mais escolhida">${l.maisEscolhido ? `${pilula(`${l.maisEscolhido.resposta} (${l.pctErrada}%)`, l.forte ? 'vermelho' : 'amarelo')}${l.forte ? '<br><span class="suave">tanto quanto a certa ou mais</span>' : ''}` : '-'}</td>
+      <td data-rotulo="Nunca escolhida">${l.nunca.length ? esc(l.nunca.join(', ')) : '-'}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
 export async function renderizar(el) {
@@ -62,9 +62,8 @@ export async function renderizar(el) {
       <p class="suave">Situação de cada aluno pelas últimas 10 questões da habilidade: abaixo de 50% reforço, de 50% a 79% prática,
       80% ou mais com 20 respondidas dominada. Clique no código para ver os alunos.</p>${htmlBimestres(linhas)}<div id="quadro">${htmlTabela(linhas)}</div></section>
     <section class="cartao" id="detalhe-habilidade" hidden></section>
-    <section class="cartao"><h2>Questões para rever os distratores</h2>
-      <p class="suave">Errada escolhida tanto quanto a certa (a questão confunde) ou alternativa que ninguém escolhe (distrator fraco).
-      Arquivos do app antigo não têm a letra e não entram aqui.</p>
+    <section class="cartao"><h2>Questões que confundem a turma</h2>
+      <p class="suave">Uma resposta errada foi escolhida tanto quanto a certa, ou mais. Vale ler o enunciado com a turma.</p>
       <div class="filtros"><label>Mostrar<select id="filtro-distratores">
         <option value="forte">Só as que confundem (${distratores.filter((d) => d.forte).length})</option>
         <option value="todas">Todas com aviso (${distratores.length})</option></select></label></div>

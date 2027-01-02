@@ -1,5 +1,5 @@
-// Navegação por hash. 4 áreas: Hoje, Turma (Alunos, Chamada, Habilidades, Contas), Aula (Liberação, Simulados, Questões,
-// Abertas) e Ajustes (Importar, Exportar, Documentos, Configurações).
+// Navegação por hash. 4 áreas: Hoje, Turma (Alunos, Habilidades, Contas, Chamada), Aula (Liberar, Códigos, Questões,
+// Abertas) e Ajustes (Arquivos, Configurações). Os endereços e as áreas estão em util/rotas.js.
 // Cada aba é um módulo com renderizar(elemento).
 
 import * as inicio from './ui/tab-hoje.js';
@@ -10,19 +10,11 @@ import * as contas from './ui/tab-contas.js';
 import * as questoes from './ui/tab-questoes.js';
 import * as abertas from './ui/tab-abertas.js';
 import * as liberacao from './ui/tab-liberacao.js';
-import * as simulados from './ui/tab-simulados.js';
-import * as revisao from './ui/tab-revisao.js';
-import * as importar from './ui/tab-importar.js';
-import * as exportar from './ui/tab-exportar.js';
+import * as codigos from './ui/tab-codigos.js';
+import * as arquivos from './ui/tab-arquivos.js';
 import * as config from './ui/tab-config.js';
-import * as documentos from './ui/tab-documentos.js';
 import { EM_TESTE } from './util/ambiente.js';
-
-const AREAS = {
-  hoje: ['hoje'], turma: ['painel', 'turma', 'habilidades', 'contas'],
-  aula: ['liberacao', 'simulados', 'revisao', 'questoes', 'abertas'], ajustes: ['importar', 'exportar', 'documentos', 'config']
-};
-const areaDe = (aba) => Object.keys(AREAS).find((a) => AREAS[a].includes(aba));
+import { AREAS, areaDe, lerRota } from './util/rotas.js';
 
 const ABAS = {
   hoje: { titulo: 'Hoje', modulo: inicio },
@@ -32,25 +24,15 @@ const ABAS = {
   contas: { titulo: 'Contas do dia', modulo: contas },
   questoes: { titulo: 'Questões', modulo: questoes },
   abertas: { titulo: 'Atividades abertas', modulo: abertas },
-  liberacao: { titulo: 'Liberação', modulo: liberacao },
-  simulados: { titulo: 'Simulados', modulo: simulados },
-  revisao: { titulo: 'Revisão', modulo: revisao },
-  importar: { titulo: 'Importar', modulo: importar },
-  exportar: { titulo: 'Exportar', modulo: exportar },
-  documentos: { titulo: 'Documentos', modulo: documentos },
+  liberacao: { titulo: 'Liberar', modulo: liberacao },
+  codigos: { titulo: 'Códigos', modulo: codigos },
+  arquivos: { titulo: 'Arquivos', modulo: arquivos },
   config: { titulo: 'Configurações', modulo: config }
 };
 
 const ABA_INICIAL = 'hoje';
 let versao = 0;
 let anterior = null;
-
-function abaAtual() {
-  const resto = location.hash.replace(/^#\/?/, '');
-  const nome = resto.split(/[/?]/)[0];
-  if (!nome && resto.startsWith('?r=')) return 'importar'; // link do relatório do aluno (F11.2): abre onde é lido
-  return ABAS[nome] ? nome : ABA_INICIAL;
-}
 
 // A área acesa e, dentro dela, as telas (a área Hoje tem uma só: a fileira some).
 function marcarNavegacao(nome) {
@@ -68,7 +50,7 @@ function marcarNavegacao(nome) {
 
 async function renderizar() {
   const minha = ++versao;
-  const nome = abaAtual();
+  const nome = lerRota(location.hash).aba;
   const aba = ABAS[nome];
   const el = document.getElementById('conteudo');
   marcarNavegacao(nome);

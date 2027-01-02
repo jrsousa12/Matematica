@@ -40,6 +40,8 @@ Ficou de fora: a cada versão nova o celular baixa o app inteiro de novo (cerca 
 
 ## Etapa 4: o que a análise do painel achou (02/01/2027)
 
+**Feita em 02/01/2027 (painel 2.5.0), como na prévia.** Detalhes em `REFERENCIA.md`, "Decisões do painel".
+
 Medido num celular de 390 px com 24 alunos fictícios. Prévia: `materiais/pranchas-painel-organizacao/`.
 
 | Tela | Hoje | Proposta |
