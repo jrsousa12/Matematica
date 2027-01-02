@@ -23,7 +23,7 @@ Pedido do professor em 01/01/2027: organizar, otimizar, mudar coisas de lugar e 
 | 2. Velocidade | Cada arquivo baixado uma vez só; medalhas, laboratórios e jogos carregados quando a tela abre; medir antes e depois | ✅ 01/01/2027 (app 3.17.0) |
 | 3. Telas | Praticar em 3 grupos (Estudar para valer, Treino rápido, Explorar); um botão "Tenho um código"; "Minha coleção"; resumo único de prêmios no fim da missão. **Prévia antes do código** | ✅ 02/01/2027 (app 3.18.0). Resumo de prêmios: opção A, a Lista, escolhida entre 4: https://claude.ai/artifact/GAj77N4hBbqpUZX6JCUfyA |
 | 4. Painel | A mesma análise: o que usar, juntar e mudar de lugar. O painel também baixa tudo duas vezes na 1ª visita: em `sw.js`, trocar `reload` por `no-cache` | ✅ 02/01/2027 (painel 2.5.0). Prévia aprovada: https://claude.ai/artifact/FRJ9gfWbvC28Ck3CSUhzWg |
-| 5. Fechamento | Tirar `aviso-visuais.js`, que nenhuma tela usa (conferir antes se serve ao Arquipélago); bateria completa; `main` com a ordem do professor | limpeza feita em 02/01/2027 (app 3.18.1: o Arquipélago não usava o arquivo); falta a ordem do professor para o `main` |
+| 5. Fechamento | Tirar `aviso-visuais.js`, que nenhuma tela usa (conferir antes se serve ao Arquipélago); bateria completa; `main` com a ordem do professor | limpeza feita em 02/01/2027 (app 3.18.1: o Arquipélago não usava o arquivo); revisões de código e de segurança e bateria completa feitas no mesmo dia (app 3.18.2, painel 2.5.1: PODE); falta a ordem do professor para o `main` |
 
 ## Etapa 2: antes e depois
 
