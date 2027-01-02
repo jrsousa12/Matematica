@@ -34,16 +34,16 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 | 1. Documentos mais curtos | ✅ 01/01/2027 |
 | 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | ✅ 01/01/2027 (app 3.17.0) |
 | 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | ✅ 02/01/2027 (app 3.18.0), com o resumo de prêmios em lista (opção A) |
-| 4. Painel: a mesma análise | a fazer |
+| 4. Painel: de 14 telas para 11 | análise e prévia prontas (02/01/2027), esperando o professor: https://claude.ai/artifact/FRJ9gfWbvC28Ck3CSUhzWg |
 | 5. Limpeza, bateria completa e passagem ao `main` | a fazer |
 
 ## Próximos passos
 
-**Claude:** etapa 4 acima (painel: o que usar, juntar e mudar de lugar; prévia antes do código); receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** etapa 4 acima: com a prévia aprovada, escrever o código e os testes (sem esquecer o `reload` por `no-cache` no `sw.js` do painel); receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
-0. Olhar no app de teste (3.18.0): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
+0. Ver a prévia do painel (link na etapa 4, acima) e dizer o que aprova. Olhar no app de teste (3.18.0): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
 1. Gemini: 14 pedidos do 4º bimestre (o limite de uso dele estourou em 01/01; mandar quando liberar).
 2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
 3. Testes no celular: `materiais/o-que-fazer-agora.md`.

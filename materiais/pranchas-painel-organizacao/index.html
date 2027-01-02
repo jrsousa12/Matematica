@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Painel do professor: organização</title>
+<meta name="claude:search" content="Prévia interativa da nova organização do painel do professor de matemática: compara cada tela de hoje com a proposta, no celular e no computador, com uma turma fictícia.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12141f);--band:light-dark(#dcdffb,#1c1f3d);--ink:light-dark(#151a27,#f1f3fb);--soft:light-dark(#4a5268,#b9c0d6);--line:light-dark(#7d84a8,#7880a8);--on:#3b3fd6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--band);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,4.6vw,42px);line-height:1.1;margin:0;text-wrap:balance}h2{font-size:21px;line-height:1.25;margin:0}p,ul{margin:0;max-width:62ch}ul{padding-left:20px;display:grid;gap:6px}
+main{max-width:1240px;margin:auto;padding:28px 20px 40px;display:grid;grid-template-columns:minmax(0,1fr) 406px;gap:20px 48px;align-items:start}
+.texto{display:grid;gap:20px}.soft{color:var(--soft)}
+.fone iframe{width:100%;height:780px;border:8px solid #151a27;border-radius:34px;background:#f5f6f9;display:block}
+main.largo{grid-template-columns:minmax(0,1fr)}main.largo iframe{height:820px;border-radius:16px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:600;padding:0 0 8px}
+button{font:600 15px Lexend,sans-serif;min-height:44px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--on);color:#fff;border-color:var(--on)}button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#sobre{display:grid;gap:10px;align-content:start;min-height:230px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.fone{width:100%;max-width:406px;margin:auto}main.largo .fone{max-width:none}#sobre{min-height:0}.fone iframe{height:720px}.tamanho{display:none}}
+</style></head><body><main id="pagina">
+<div class="texto"><h1>Painel: de 14 telas para 11, sem perder função</h1>
+<p>Toque nos botões abaixo ou navegue dentro do painel. A turma é fictícia e nada é gravado.</p>
+<fieldset><legend>Comparar</legend><button id="m-nova" data-modo="nova" aria-pressed="true">Proposta</button><button id="m-hoje" data-modo="hoje" aria-pressed="false">Como está hoje</button></fieldset>
+<fieldset id="telas"><legend>Tela</legend></fieldset>
+<fieldset class="tamanho"><legend>Tamanho</legend><button id="t-cel" data-tam="cel" aria-pressed="true">Celular</button><button id="t-pc" data-tam="pc" aria-pressed="false">Computador</button></fieldset>
+<div id="sobre" aria-live="polite"></div></div>
+<div class="fone"><iframe src="tela.html" title="Painel do professor, prévia"></iframe></div>
+</main><script>{
+const T=[
+['painel','Alunos','A lista cabe numa olhada',['Hoje cada aluno é um cartão de 8 linhas: com 24 alunos, são quase 13 telas de celular. Na proposta, cada um ocupa uma linha, e o resto está na ficha, ao tocar.','Os filtros de situação viram botões com a quantidade.','Os números da turma, as medalhas e a nota de participação ficam ao lado, em "Números da turma", e não depois do último aluno.','Sai o cartão "Visual da turma": os alunos só têm a Constelação.','No computador, a tabela completa continua.']],
+['codigos','Códigos','Um lugar só para criar código',['Simulado, desafio e revisão são três formulários quase iguais, em duas telas. Viram uma tela: você escolhe o tipo e cria.','Uma lista só com todos os códigos criados.','Combina com o app do aluno, que já tem um botão só: "Tenho um código".']],
+['liberacao','Liberar','O da semana em cima',['O que está aberto, publicar e o código do quadro ficam à vista. As datas de cada habilidade abrem ao tocar: no fim do ano serão 59 linhas.','Datas das provas, férias e liberação atrasada, que você usa poucas vezes no ano, ficam fechadas em uma linha cada.']],
+['contas','Contas','Cada aluno aparece uma vez',['Hoje todos os alunos aparecem duas vezes: nos degraus e de novo numa tabela no fim. Sai a tabela; ao tocar no nome, a ficha mostra os dias e o último treino.','A tabela de erros, que hoje passa da largura do celular, vira lista.']],
+['habilidades','Habilidades','Sem a palavra "distratores"',['"Questões para rever os distratores" passa a ser "Questões que confundem a turma".','No celular, essa tabela hoje sai da tela; na proposta, cabe inteira.']],
+['turma','Chamada','A senha esquecida vem para cá',['Hoje ela está nas Configurações, longe da lista de alunos.']],
+['arquivos','Arquivos','Importar, exportar e documentos juntos',['As três telas são de arquivo e de pouco uso, porque a nuvem já traz o progresso. Viram uma tela com três partes: Receber, Relatórios e Imprimir.']],
+['config','Configurações','Uma linha por assunto',['Hoje são quase 3 telas de rolagem. Cada assunto fica fechado, com o resumo à vista. Limpar e apagar continuam com as mesmas travas.']]];
+const f=document.querySelector('iframe'),$=i=>document.getElementById(i);let modo='nova',rota='painel';
+$('telas').insertAdjacentHTML('beforeend',T.map(t=>`<button id="r-${t[0]}" data-rota="${t[0]}">${t[1]}</button>`).join(''));
+const PAR={simulados:'codigos',revisao:'codigos',importar:'arquivos',exportar:'arquivos',documentos:'arquivos'};
+function pintar(){for(const b of document.querySelectorAll('[data-rota]'))b.setAttribute('aria-pressed',b.dataset.rota===rota);
+for(const b of document.querySelectorAll('[data-modo]'))b.setAttribute('aria-pressed',b.dataset.modo===modo);
+const t=T.find(x=>x[0]===rota);$('sobre').innerHTML=t?`<h2>${t[2]}</h2><ul>${t[3].map(x=>`<li>${x}</li>`).join('')}</ul>`:'<h2>Esta tela não muda</h2><p>Hoje, Questões e Abertas continuam como estão.</p>'}
+const ir=()=>f.contentWindow.postMessage({modo,rota},'*');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.modo){modo=b.dataset.modo;ir()}else if(b.dataset.rota){rota=b.dataset.rota;ir()}else if(b.dataset.tam){$('pagina').classList.toggle('largo',b.dataset.tam==='pc');for(const x of document.querySelectorAll('[data-tam]'))x.setAttribute('aria-pressed',x===b)}pintar()});
+addEventListener('message',e=>{if(e.source===f.contentWindow&&e.data?.rota){rota=PAR[e.data.rota]??e.data.rota;pintar()}});
+pintar()}</script></body></html>

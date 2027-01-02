@@ -1,0 +1,32 @@
+/* Regras novas da proposta (as demais são do painel de hoje). */
+.partes { display: flex; width: 100%; max-width: 520px; margin: var(--esp-2) 0 var(--esp-4); }
+.partes button { flex: 1 1 0; min-height: 44px; }
+.busca-lista { display: grid; gap: var(--esp-1); font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.busca-lista input { width: 100%; max-width: 520px; min-height: 46px; }
+.fichas-filtro { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-3) 0; }
+.fichas-filtro .botao { min-height: 44px; }
+.fichas-filtro .botao[aria-pressed="true"] { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); color: var(--cor-primaria-forte); }
+.mais-filtros > summary, .escolher-habs > summary { min-height: 44px; padding: 10px 0; cursor: pointer; font-size: var(--texto-sm); }
+.lista-alunos li > button { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--esp-3); align-items: center; width: 100%; min-height: 60px; padding: var(--esp-2) 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.lista-alunos li > button > .suave { grid-column: 1; grid-row: 2; font-size: var(--texto-xs); }
+.lista-alunos .pilula { justify-self: end; }
+.lista-alunos .acerto { grid-column: 2; grid-row: 2; justify-self: end; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.lista-alunos li > button:focus-visible, .dobra > summary:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+.lista-alunos { margin-top: 0; }
+.so-grande { display: none; }
+.dobra { padding: 0; margin-bottom: var(--esp-3); }
+.dobra > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); min-height: 64px; padding: var(--esp-3) var(--esp-4); cursor: pointer; list-style: none; }
+.dobra > summary::-webkit-details-marker { display: none; }
+.dobra > summary::after { content: ''; flex: none; width: 9px; height: 9px; margin-right: 4px; border: solid var(--cor-texto-suave); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.dobra[open] > summary::after { transform: rotate(225deg); }
+.dobra summary small, .codigo-feito small { display: block; margin-top: 2px; font-weight: 400; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.dobra > div { padding: 0 var(--esp-4) var(--esp-4); }
+.codigos-feitos { list-style: none; margin: 0; padding: 0; }
+.codigo-feito { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-2) var(--esp-3); align-items: center; padding: var(--esp-3) 0; }
+.codigo-feito + .codigo-feito { border-top: 1px solid var(--cor-borda); }
+.codigo-feito code { font-size: var(--texto-lg); font-weight: 650; }
+.codigo-feito .barra-acao { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: 0; }
+[hidden] { display: none !important; }
+@media (max-width: 480px) { .nova .abas { gap: 6px; padding-inline: 10px; } .nova .abas a { flex: 1 1 auto; justify-content: center; min-height: 44px; padding: 0 8px; } }
+@media (min-width: 760px) { .so-celular { display: none; } .so-grande { display: block; } }
+.datas-abertas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--esp-3); align-items: center; padding: var(--esp-2) 0; font-size: var(--texto-sm); }
