@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Telas mais organizadas</title>
+<meta name="claude:search" content="Prévia de telas de um app de matemática: um celular que funciona ao toque compara como cada tela está hoje e como ficará. Mostra a aba de praticar em três grupos, um botão único para códigos, uma tela que reúne a coleção de prêmios e um resumo único no fim da missão.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Lexend:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1330);--ink:light-dark(#1a1f36,#f2f4ff);--soft:light-dark(#4d5680,#bcc5ee);--band:light-dark(#dff4fd,#1a2150);--line:light-dark(#6a74ad,#8c95c6);--on:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:26px}p{margin:0;max-width:64ch}
+.palco{background:var(--band)}
+.dentro{max-width:1080px;margin:auto;padding:32px 20px}
+.palco .dentro{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:24px 56px;align-items:start}
+.texto{display:grid;gap:20px}
+iframe{width:100%;height:760px;border:8px solid #0a0e33;border-radius:36px;background:#0b1240;display:block}
+.linha{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px Lexend,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--on);color:#2a1a00;border-color:#0a0e33}
+button:focus-visible{outline:3px solid #0a6f8f;outline-offset:2px}
+#muda{display:grid;gap:10px}#muda ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.medida{font-weight:600}.suave{color:var(--soft)}
+.decidir ol{margin:16px 0 0;padding-left:22px;display:grid;gap:12px;max-width:68ch}
+@media(max-width:820px){.palco .dentro{grid-template-columns:minmax(0,1fr)}.fone{max-width:390px;width:100%;margin:auto}iframe{height:700px}}
+</style></head><body>
+<main><section class="palco"><div class="dentro">
+<div class="texto"><h1>Telas mais organizadas</h1>
+<p>Toque no celular como se fosse o app. Troque entre hoje e a proposta para comparar.</p>
+<div class="linha" role="group" aria-label="Versão"><button id="b-antes" data-modo="antes">Como está hoje</button><button id="b-depois" data-modo="depois">Como ficará</button></div>
+<div class="linha" role="group" aria-label="Tela"><button id="b-praticar" data-tela="praticar">Praticar</button><button id="b-perfil" data-tela="perfil">Perfil</button><button id="b-colecao" data-tela="colecao">Minha coleção</button><button id="b-resultado" data-tela="resultado">Fim da missão</button></div>
+<div id="muda" aria-live="polite"></div>
+<p class="suave">A aluna e os números são de exemplo.</p></div>
+<div class="fone"><iframe id="fone" src="tela.html" title="Celular com a prévia do app"></iframe></div>
+</div></section>
+<section class="decidir"><div class="dentro"><h2>O que preciso que você decida</h2>
+<ol><li><strong>Os três grupos de Praticar.</strong> Os nomes e o que entra em cada um estão bons?</li>
+<li><strong>Código da trilha (T-).</strong> Ele sairia de Configurações e entraria no mesmo botão dos outros. Continua dizendo só “Código aplicado”, sem rótulo sobre o aluno.</li>
+<li><strong>Acessórios do astronauta.</strong> Eles sairiam do Perfil e ficariam dentro de Minha coleção, a um toque a mais.</li>
+<li><strong>Fim da missão.</strong> O baú e a animação do troféu continuam antes, como hoje. Só os cartões de prêmio viram um.</li></ol>
+<p class="suave" style="margin-top:16px">Nenhum prêmio some e nada do que o aluno já ganhou muda.</p></div></section></main>
+<script>{
+const MUDA = {"praticar":{"antes":["9 blocos em fila, sem separação","Estudo, treino e brincadeira aparecem misturados.","O código do simulado e do desafio fica em Simulado; o da revisão tem um bloco próprio; o da trilha fica em Configurações."],
+"depois":["Os mesmos destinos, em 3 grupos com nome","<strong>Estudar para valer:</strong> erros, simulado e olimpíadas.","<strong>Treino rápido:</strong> contas do dia, relâmpago e flashcards.","<strong>Explorar:</strong> jogos e laboratórios.","<strong>Tenho um código</strong> recebe os 4 tipos: S (simulado), D (desafio), R (revisão) e T (trilha). Experimente digitar um."]},
+"perfil":{"antes":["Cerca de 10 telas de rolagem na primeira visita e 4 nas seguintes","Acessórios, álbum, cartas, troféus, selos e conquistas espalhados entre estatísticas, envio e dados do app."],
+"depois":["Cerca de 3 telas de rolagem, sempre","Os prêmios viram um cartão só, <strong>Minha coleção</strong>, logo abaixo do brasão.","Ficam no Perfil: céu, Loja, envio ao professor, estatísticas (agora com os recordes), alunos do aparelho e Sobre."]},
+"colecao":{"antes":["Não existe hoje"],"depois":["6 coleções em uma tela, com quanto falta em cada","No alto, a conquista mais perto de ganhar.","Toque em uma peça para abrir. O conteúdo de dentro é o de hoje, só mudou de lugar."]},
+"resultado":{"antes":["9 partes, uma por vez: uns 14 segundos","Cada prêmio chega em um cartão separado: nível, medalhas, selo, carta e conquistas."],
+"depois":["3 partes, uma por vez: uns 5 segundos","Um cartão só, <strong>O que você ganhou</strong>, com XP, moedas, sequência e todos os prêmios da missão.","Tocar em um prêmio leva até ele na coleção.","Depois vêm “O que você treinou” e “Para revisar”, como hoje."]}};
+const fone = document.getElementById('fone'); let modo = 'depois', tela = 'praticar';
+const pintar = () => {
+  document.querySelectorAll('[data-modo]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.modo === modo));
+  document.querySelectorAll('[data-tela]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.tela === tela); });
+  const m = (MUDA[tela] || MUDA.colecao)[modo];
+  document.getElementById('muda').innerHTML = `<p class="medida">${m[0]}</p><ul>${m.slice(1).map((x) => `<li>${x}</li>`).join('')}</ul>`;
+};
+const enviar = (x) => fone.contentWindow.postMessage(x, '*');
+document.querySelectorAll('[data-modo]').forEach((b) => b.addEventListener('click', () => { modo = b.dataset.modo; if (modo === 'antes' && tela === 'colecao') tela = 'perfil'; enviar({ modo, tela }); pintar(); }));
+document.querySelectorAll('[data-tela]').forEach((b) => b.addEventListener('click', () => { tela = b.dataset.tela; if (tela === 'colecao') modo = 'depois'; enviar({ modo, tela }); pintar(); }));
+addEventListener('message', ({ data, source }) => { if (source !== fone.contentWindow) return;
+  if (data.pronto) enviar({ modo, tela }); else if (data.mostrou) { tela = data.mostrou === 'simulado' ? 'praticar' : data.mostrou; pintar(); } });
+fone.addEventListener('load', () => enviar({ modo, tela }));
+pintar();
+}</script></body></html>

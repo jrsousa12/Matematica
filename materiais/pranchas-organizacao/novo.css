@@ -1,0 +1,19 @@
+/* Peças novas da etapa 3 (só var(), como no app). */
+.grupo-aba { margin-top: var(--esp-5, 24px); }
+:root[data-visual="ceu"] .grupo-aba > div:first-child h2 { color: var(--ceu-texto); margin: 0; }
+:root[data-visual="ceu"] .grupo-aba > div:first-child p { color: var(--ceu-texto-suave); margin: 0; }
+.bloco-codigo { width: 100%; font: inherit; text-align: left; cursor: pointer; }
+.colecao-arte { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 0 52px; position: relative; }
+.colecao-arte > :is(svg, img, span, div) { width: 100% !important; height: 100% !important; max-width: 52px; max-height: 52px; object-fit: contain; margin: 0; }
+.colecao-fila { display: flex; justify-content: space-between; }
+.colecao-grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-3); }
+.colecao-peca { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--esp-1); text-decoration: none; color: var(--cor-texto); }
+.colecao-peca .colecao-arte { width: 84px; height: 84px; flex-basis: 84px; }
+.colecao-peca .colecao-arte > * { max-width: 84px; max-height: 84px; }
+.colecao-peca .barra-progresso { width: 100%; }
+.barra-progresso { display: block; }
+.ganhos { list-style: none; margin: 0; padding: 0; }
+.ganhos li + li { border-top: 1px solid var(--cor-borda); }
+.ganho { display: flex; gap: var(--esp-3); align-items: center; min-height: 64px; padding: 6px 0; text-decoration: none; color: var(--cor-texto); }
+.ganho strong, .ganho small { display: block; }
+.ganho small { color: var(--cor-texto-suave); font-size: var(--texto-sm, 14px); }
