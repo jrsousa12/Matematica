@@ -2,6 +2,8 @@
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { novaCaixa } from './caixa.mjs';
+import { lerConteudo } from '../conteudo/leitor.mjs';
+import { questoesComAviso } from '../../painel-professor-9ano/js/analytics/distratores.js';
 
 let cx;
 before(() => { cx = novaCaixa(); });
@@ -20,6 +22,17 @@ test('gerar-snapshots: alunos fictícios no 1.0 e no 2.0', () => {
   r = cx.rodar(['ferramentas/gerar-snapshots.mjs', '--schema', '2.0', '--hoje', '2026-03-20']);
   assert.equal(r.status, 0, r.saida);
   assert.ok(cx.existe('ferramentas/saida/snapshots-2.0'));
+});
+
+// Sem isto, os testes do painel dependiam da sorte: com o banco maior, a tabela de questões que confundem ficava vazia.
+test('gerar-snapshots: qualquer que seja o sorteio, uma questão confunde a turma e os totais continuam certos', () => {
+  const { questoes } = lerConteudo();
+  for (const semente of ['1', '9', '30']) {
+    cx.rodar(['ferramentas/gerar-snapshots.mjs', '--schema', '2.0', '--hoje', '2026-03-20', '--semente', semente, '--saida', `ferramentas/saida/s${semente}`]);
+    const alunos = cx.listar(`ferramentas/saida/s${semente}`).filter((f) => f.endsWith('2026-03-20.json')).map((f) => cx.lerJson(`ferramentas/saida/s${semente}/${f}`));
+    assert.ok(questoesComAviso(alunos, questoes).some((q) => q.forte), `semente ${semente}`);
+    for (const a of alunos) for (const r of a.respostas) assert.ok(a.sessoes.find((s) => s.id === r.sessao_id)?.questoes_ids.includes(r.questao_id) ?? true);
+  }
 });
 
 test('gerar-codigo-simulado: gera e lê o código', () => {

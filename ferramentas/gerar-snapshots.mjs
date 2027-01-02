@@ -52,6 +52,24 @@ const FAIXAS = [
   { faixa: 'sem_exportar', qtd: 2, chanceDia: 0.6, acerto: 0.7, diasSemExportar: 13 }
 ];
 
+// Uma questão que confunde a turma, sempre (com o banco grande, o sorteio espalha as respostas e nenhuma chega ao mínimo
+// do painel): um erro já sorteado de cada aluno passa a ser na mesma questão e na mesma letra. Os totais não mudam.
+function concentrarErro(snaps, todas) {
+  const erroDe = (s, hab) => s.respostas.find((r) => r.tipo === 'multipla_escolha' && !r.correta && r.habilidade === hab);
+  const opcoes = todas.filter((q) => q.ativa !== false && q.uso === 'pratica' && q.tipo === 'multipla_escolha');
+  const quantos = (hab) => snaps.filter((s) => erroDe(s, hab)).length;
+  const hab = [...new Set(opcoes.map((q) => q.habilidade))].sort((a, b) => quantos(b) - quantos(a))[0];
+  const alvo = opcoes.find((q) => q.habilidade === hab);
+  const letra = ['A', 'B'].find((l) => l !== alvo.correta);
+  for (const s of snaps) {
+    const r = erroDe(s, hab);
+    if (!r) continue;
+    const sessao = s.sessoes.find((x) => x.id === r.sessao_id);
+    sessao.questoes_ids = sessao.questoes_ids.map((id) => (id === r.questao_id ? alvo.id : id));
+    Object.assign(r, { questao_id: alvo.id, resposta: letra });
+  }
+}
+
 const nomeArquivo = (s) => `${s.turma_codigo}_${s.perfil.ra}_${s.exported_at.slice(0, 10)}.json`;
 const json = (obj) => JSON.stringify(obj, null, 2);
 
@@ -66,10 +84,12 @@ FAIXAS.forEach((f) => {
     n += 1;
     const perfil = { ...f, nome: `Aluno Teste ${String(n).padStart(2, '0')}`, ra: String(900000 + n) };
     const snap = simular({ perfil, inicio: INICIO_PILOTO, fim: hoje, questoes, turma, versoes, rng });
-    writeFileSync(join(saida, nomeArquivo(snap)), json(snap));
     validos.push({ faixa: f.faixa, snap });
   }
 });
+
+if (v2) concentrarErro(validos.map((v) => v.snap), c2027.questoes);
+for (const { snap } of validos) writeFileSync(join(saida, nomeArquivo(snap)), json(snap));
 
 // Mesmo aluno exportado uma semana antes: o painel deve manter só o mais recente.
 const base = validos[0].snap;
