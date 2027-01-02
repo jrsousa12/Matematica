@@ -31,9 +31,11 @@ export async function dadosDaColecao(r) {
   const colada = figurinhasDoAlbum(habilidades, dominio).find((f) => f.colada);
   const areaComSelo = selos.areas.find((a) => a.ganhos) ?? selos.areas[0];
   const ganha = conquistas.grupos.flatMap((g) => g.itens).find((c) => c.ganha);
+  // Sem o conteúdo ou as cartas (primeira abertura com internet ruim), a peça fica sem desenho e o Perfil abre assim mesmo.
+  const figurinha = colada?.codigo ?? habilidades[0]?.codigo;
   const artes = {
-    figurinhas: svgFigurinha(colada?.codigo ?? habilidades[0].codigo, colada ? 'vibrante' : null),
-    cartas: desenhoCarta(cartas[0], contagens.cartas ? 'vibrante' : null),
+    figurinhas: figurinha ? svgFigurinha(figurinha, colada ? 'vibrante' : null) : '',
+    cartas: cartas.length ? desenhoCarta(cartas[0], contagens.cartas ? 'vibrante' : null) : '',
     trofeus: htmlTrofeu(trofeus[0]?.bimestre ?? 1, trofeus.length > 0),
     selos: desenhoSelo(areaComSelo.id, areaComSelo.ganhos || 1, { ganho: areaComSelo.ganhos > 0 }),
     conquistas: desenhoConquista(ganha?.id ?? 'primeiro_passo', Boolean(ganha)),

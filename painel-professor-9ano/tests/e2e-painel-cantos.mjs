@@ -106,6 +106,11 @@ try {
   await falha({ getAll: 'alunos' });
   await ir('exportar');
   confere('tela que quebra ao montar mostra o aviso', (await page.textContent('#conteudo')).includes('Não foi possível montar esta tela'));
+  await ir('painel');
+  confere('e também numa tela sem partes', (await page.textContent('#conteudo')).includes('Não foi possível montar esta tela'));
+  await ir('arquivos?parte=imprimir'); await page.click('[data-parte=relatorios]');
+  await page.waitForFunction(() => /Não foi possível montar esta tela/.test(document.querySelector('#parte').textContent));
+  confere('tocar numa parte que quebra mostra o aviso no lugar da anterior', await page.locator('.lista-documentos').count() === 0);
   await falha({ getAll: null });
 
   // PDF que não gera (biblioteca não carrega)

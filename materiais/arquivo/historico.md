@@ -3,6 +3,7 @@
 Uma linha por etapa, a mais nova em cima. Só para consulta, por trecho (`ferramentas/buscar.mjs`).
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **02/01/2027 (app 3.18.2 e painel 2.5.1, `teste`):** revisão de código e de segurança antes do `main`. Nada de segurança. 5 defeitos corrigidos, com teste: o Perfil não abria sem as cartas ou o conteúdo (primeira abertura com internet ruim); a conquista podia ser gravada sem aviso; na Chamada, o código da senha esquecida sumia quando chegava um envio da nuvem; em Alunos, a lista ficava velha com um botão em foco; em Arquivos, a parte que falhava não avisava.
 - **02/01/2027 (`teste`, só ferramentas):** corrigido o `gerar-snapshots.mjs`: com o banco maior, nenhuma questão dos alunos fictícios chegava a 10 respostas e o `e2e-painel-partes` (e o `e2e-planejar`) dependia da sorte; agora há sempre uma questão que confunde a turma (teste novo em `geradores.test.mjs`).
 - **02/01/2027 (`teste`, só materiais):** recebidos os 14 lotes do 4º bimestre (700 de 700, em rascunho): consertado o campo "conta" de 71 recusadas, trocada 1 repetida, ajustadas 31 questões (ordem ambígua, pares trocáveis, duas linhas erradas, resposta à mostra, equações sem raiz real na `9A1.7_q142`), refeitos 9 desenhos de cartões e conferidas as 350 imagens.
 - **02/01/2027 (app 3.18.1, `teste`):** organização do app, etapa 5, limpeza: saiu o cartão "Novos visuais" (`aviso-visuais.js`), que nenhuma tela usava; as marcas dos avisos ganharam testes próprios.

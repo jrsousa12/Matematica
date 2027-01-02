@@ -90,23 +90,28 @@ async function lerTurma() {
 }
 
 // O aluno que esqueceu a senha costuma avisar na hora da aula: a dobra fica logo abaixo do título.
-const porSenha = (el) => el.querySelector('h1').after(cartaoSenhaEsquecida());
+// Quando a tela se refaz (chegou envio da nuvem, termo marcado), o cartão é o mesmo: o código gerado e o que se digita ficam.
+function desenhar(el, html) {
+  const cartao = el.querySelector('#cartao-senha-esquecida') ?? cartaoSenhaEsquecida();
+  const foco = cartao.contains(document.activeElement) ? document.activeElement : null;
+  el.innerHTML = html;
+  el.querySelector('h1').after(cartao);
+  foco?.focus();
+}
 
 export async function renderizar(el, recado = '') {
   const redesenhar = () => renderizar(el);
   const terminou = async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); };
   if (nuvemExiste() && !entrou()) {
-    el.innerHTML = htmlEntrar();
-    porSenha(el);
+    desenhar(el, htmlEntrar());
     el.querySelector('#entrar-google').onclick = () => irParaGoogle();
     await montarAvisos(el); // os avisos que vieram por arquivo aparecem mesmo sem entrar
     return;
   }
   const alunos = await lerTurma();
-  if (!alunos.length) { telaLista(el, alunos, redesenhar); porSenha(el); await montarAvisos(el); return; }
+  if (!alunos.length) { telaLista(el, alunos, redesenhar); await montarAvisos(el); return; }
   const [conferir, lembrete] = await Promise.all([repo.respostasParaConferir(), htmlLembrete()]);
-  el.innerHTML = htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete });
-  porSenha(el);
+  desenhar(el, htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete }));
   await montarFaixa(el.querySelector('#faixa'), redesenhar);
   await montarAvisos(el);
   // Da tela Hoje ("avisos de erro"): desce até o cartão quando a tela entrar na página.
@@ -162,7 +167,7 @@ export async function renderizar(el, recado = '') {
 }
 
 function telaLista(el, alunos, voltar) {
-  el.innerHTML = htmlLista(alunos);
+  desenhar(el, htmlLista(alunos));
   el.onclick = async (e) => {
     if (e.target.id === 'desistir-lista') { await voltar(); return; }
     if (e.target.id !== 'salvar-lista') return;

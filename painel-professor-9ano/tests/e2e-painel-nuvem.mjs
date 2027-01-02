@@ -78,9 +78,18 @@ try {
   await rota('turma'); await espera(/Lista da chamada|Turma|Ana/);
 
   // Só o que mudou
-  corpos.length = 0; pedidos.length = 0; await receber(); await espera(/Nenhuma novidade/); const daAna = corpos.filter((_c, i) => /alunos\/1:runQuery/.test(pedidos[i])); ok(daAna.length === 1 && daAna[0].includes('GREATER_THAN'), 'depois da primeira vez pede só os dias novos');
+  await page.fill('#cartao-senha-esquecida [name=ra]', 'AB2C3D'); await page.click('#cartao-senha-esquecida [type=submit]');
+  const senha = await texto('#cartao-senha-esquecida output'); await page.fill('#cartao-senha-esquecida [name=ra]', 'XY');
+  corpos.length = 0; pedidos.length = 0; await page.evaluate(async () => { document.querySelector('#termo-1').dataset.velha = ''; (await import('./js/nuvem/receber.js')).receber(); });
+  await page.waitForSelector('#termo-1:not([data-velha])', { state: 'attached' }); await espera(/Nenhuma novidade/);
+  ok(/^A-/.test(senha) && await texto('#cartao-senha-esquecida output') === senha && await page.locator('#cartao-senha-esquecida').count() === 1, 'o código da senha continua na tela quando chega um recebimento');
+  ok(await page.evaluate(() => document.activeElement.name === 'ra' && document.activeElement.value === 'XY'), 'e quem está digitando não perde o lugar');
+  const daAna = corpos.filter((_c, i) => /alunos\/1:runQuery/.test(pedidos[i])); ok(daAna.length === 1 && daAna[0].includes('GREATER_THAN'), 'depois da primeira vez pede só os dias novos');
   await enviar(1, '700001', (s) => { s.progresso.xp_total = 4321; });
   await rota('painel'); await page.waitForSelector('.recebido'); await receber(); await espera(/pela nuvem/); await foto('8-painel');
+  await enviar(1, '700001', (s) => { s.progresso.xp_total = 4321; s.progresso.moedas = 77; }); await page.click('[data-filtro=todos]');
+  await page.evaluate(async () => { document.querySelector('#tabela').dataset.velha = ''; (await import('./js/nuvem/receber.js')).receber(); });
+  await page.waitForSelector('#tabela:not([data-velha])'); ok(true, 'com um botão da lista em foco, a novidade entra na tela');
   ok((await doBanco('alunos')).filter((a) => a.nome === 'Ana Lima').length === 1 && (await doBanco('progresso'))[0].xp_total === 4321, 'a aba Painel recebe e mostra sem arquivo nenhum');
   await enviar(1, '700009'); await receber(); await espera(/1 aluno com novidade/); ok((await doBanco('alunos')).map((a) => a.ra).join() === '700009', 'celular novo (código interno novo): o aluno não aparece duas vezes');
   await enviar(9, '700010'); await receber(); await espera(/Número 9/); ok(true, 'quem não está na lista aparece pelo número');

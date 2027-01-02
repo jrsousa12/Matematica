@@ -16,7 +16,12 @@ export async function renderizar(el) {
   async function mostrar(parte) {
     const minha = ++vez;
     const corpo = document.createElement('div');
-    await MODULOS[parte].renderizar(corpo);
+    try {
+      await MODULOS[parte].renderizar(corpo);
+    } catch (erro) {
+      console.error(erro);
+      corpo.innerHTML = '<p role="alert">Não foi possível montar esta tela. Veja o console do navegador.</p>';
+    }
     if (minha === vez) el.querySelector('#parte').replaceChildren(corpo); // tocou em outra no meio: vale a última
   }
   ligarPartes(el, mostrar, 'arquivos');

@@ -85,7 +85,8 @@ export async function renderizar(el) {
   if (SITUACAO[veio.get('situacao')] || veio.get('situacao') === 'alerta') Object.assign(filtros, { situacao: veio.get('situacao'), busca: '' });
   if (veio.get('situacao') || veio.get('aluno')) parteAtual = 'lista';
   // Chegou novidade da nuvem: refaz a tela, menos com o professor digitando ou com uma ficha aberta.
-  const aoReceber = ({ novidades }) => { if (novidades && !el.contains(document.activeElement) && !document.querySelector('dialog[open]')) renderizar(el); };
+  const digitando = () => el.contains(document.activeElement?.closest('input, select') ?? null);
+  const aoReceber = ({ novidades }) => { if (novidades && !digitando() && !document.querySelector('dialog[open]')) renderizar(el); };
   const ordem = new Map(conteudo.habilidades.map((h) => [h.codigo, h.bimestre * 100 + h.ordem]));
   if (!base.length) {
     el.innerHTML = '<h1>Alunos</h1><div id="faixa"></div><section class="cartao"><p>Ainda não há alunos. Receba os arquivos deles em <a href="#/arquivos">Arquivos</a>.</p></section>';

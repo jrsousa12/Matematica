@@ -109,6 +109,18 @@ await page.waitForTimeout(400); await page.click('[data-aba=explorar]');
 ok(ids.length === 12 && explorador === 1, `labs: os 12 abrem e respondem; a conquista Explorador aparece uma vez só (${explorador})`);
 
 ok(P.erros.length === 0, `nenhum erro no console${P.erros.length ? `: ${P.erros[0]}` : ''}`);
+
+// Internet ruim na primeira abertura: sem cartas, sem conteúdo e sem os desenhos das conquistas, o Perfil e o aviso saem assim mesmo.
+const Q = await novaPessoa(browser, '2027-03-01', { serviceWorkers: 'block' });
+await Q.page.route(/data\/cartas\.json|ui\/conquistas\.js/, (r) => r.abort());
+await Q.abrir(); await Q.cadastrar('Aluno Sem Rede');
+await Q.page.evaluate(async () => (await import('./js/db/schema.js')).db.habilidades.clear());
+await Q.page.evaluate(() => { location.hash = '#/perfil'; });
+await Q.page.waitForSelector('#cartao-colecao');
+ok(await Q.page.locator('.colecao-arte').count() === 5 && await Q.page.locator('a[href="#/config"], a[href="#/configuracoes"]').count() > 0, 'sem conteúdo: o Perfil abre, com a coleção e as Configurações');
+await Q.gravar('config', [{ key: 'feitos', value: { licoes: ['a', 'b', 'c', 'd'] } }]);
+const novas = await Q.page.evaluate(async () => (await import('./js/ui/conquista-aviso.js')).avisarConquistas('licoes', 'e'));
+ok(novas >= 1 && /Nova conquista![\s\S]*Leitor atento/.test(await Q.page.innerText('.modal')), `sem os desenhos: a conquista nova é avisada só com o nome (${novas})`);
 await browser.close();
 console.log(estado.falhas ? `\n${estado.falhas} falha(s).` : '\nTudo certo.');
 process.exit(estado.falhas ? 1 : 0);
