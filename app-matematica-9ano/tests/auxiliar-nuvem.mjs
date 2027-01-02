@@ -6,6 +6,10 @@ import { ligar, carregarRegras, limpar, entrar, gravar, DONO } from '../../fireb
 
 const EMULADOR = `http://127.0.0.1:${process.env.EMULADOR_LIGADO || process.env.EMULADOR_PORTA || 8185}/v1/`;
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
+// Os celulares destes testes usam a hora de verdade. Começar perto da meia-noite de São Paulo trocaria o "hoje" no meio
+// (falhou em 02/01/2027): faltando menos de 3 minutos, espera o dia virar antes de começar.
+export const ateVirarODia = (agora) => { const falta = 86400000 - ((agora - 3 * 3600000) % 86400000); return falta < 180000 ? falta + 1000 : 0; };
+await new Promise((r) => setTimeout(r, ateVirarODia(Date.now())));
 export const local = (n = 0) => new Date(Date.now() + n * 86400000 - 3 * 3600000).toISOString().slice(0, 10);
 export { gravar, DONO };
 
