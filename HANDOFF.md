@@ -9,9 +9,9 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 
 | Frente | Estado atual |
 | :--- | :--- |
-| Versões | **`teste`: app 3.17.0 e painel 2.4.0** (3.18.0 e 2.4.1 prontos no ramo de trabalho, em conferência). **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
+| Versões | **`teste`: app 3.18.0 e painel 2.4.1**, desde 02/01/2027. **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
 | Banco de questões | **5.691 questões em 59 habilidades** no `teste` (3.997 no `main`), todas com 50 ou mais; 2.919 com apoio visual (51%); 2.265 de tipos novos. **74 lições** revisadas. Olimpíadas à parte: 300 da OLITEF e 50 da OBMEP. |
-| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0); telas organizadas (3.18.0). Bateria completa do 3.18.0 em andamento (a última completa, no 3.17.0, deu 100% de cobertura); antes do `main`, rodar o `antes-do-main`. |
+| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0); telas organizadas (3.18.0). Bateria completa do 3.18.0 em 02/01: 91 testes de tela, 765 + 142 + 341 unitários e 100% de cobertura; antes do `main`, rodar o `antes-do-main`. |
 | App do aluno | Completo: missões, lições, caderno de erros, Contas do dia, simulados, "Tenho um código" (simulado, desafio, revisão e trilha), desafio do bimestre, olimpíadas, jogos, 12 laboratórios, prêmios em "Minha coleção" e perfil. No principal só aparece o visual Constelação. |
 | Painel | Novo desde a 2.0: Hoje, Turma, Aula e Ajustes. |
 | Firebase (nuvem) | Código pronto e **desligado** até o professor criar os projetos, em fevereiro (`firebase/LEIA.md`, `materiais/plano-firebase.md`). Ao criar, publicar também a regra da liberação (`turmas/{turma}/publico/calendario`). Até lá vale o arquivo exportado. |
