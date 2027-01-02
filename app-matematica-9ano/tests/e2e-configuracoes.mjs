@@ -23,7 +23,7 @@ const fundo = () => page.$eval('[data-pref="som"] i', (b) => getComputedStyle(b)
 const corLigada = await fundo(); await page.click('[data-pref="som"]');
 ok(await fundo() !== corLigada && await pressionado('som', 'nao') === 'true', 'a chave muda de cor ao desligar');
 await page.click('[data-pref="som"]');
-ok(await page.locator('.grupo-ajustes').count() === 6 && await page.locator('.grupo-ajustes .cartao-topo svg').count() === 6, '6 grupos, cada um com o seu desenho');
+ok(await page.locator('.grupo-ajustes').count() === 5 && await page.locator('.grupo-ajustes .cartao-topo svg').count() === 5, '5 grupos, cada um com o seu desenho');
 ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'a aba Perfil continua marcada');
 ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
 ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');

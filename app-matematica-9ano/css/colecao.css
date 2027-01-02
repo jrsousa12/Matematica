@@ -5,10 +5,12 @@
 .grupo-aba__titulo :is(h2, p) { margin: 0; }
 :root[data-visual="ceu"] .grupo-aba__titulo h2 { color: var(--ceu-texto); }
 :root[data-visual="ceu"] .grupo-aba__titulo p { color: var(--ceu-texto-suave); }
+/* Tela muito estreita ou letra grande: a dupla vira uma coluna, para "Laboratórios" não passar da borda. */
+.grupo-aba .blocos-dupla { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); }
 .bloco-codigo { width: 100%; font: inherit; text-align: left; cursor: pointer; }
 
 /* ---------- Minha coleção: cartão do Perfil e grade ---------- */
-.colecao-arte { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 0 52px; position: relative; }
+.colecao-arte { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 1 52px; min-width: 0; position: relative; }
 .colecao-arte > * { width: 100%; height: 100%; margin: 0; }
 .colecao-arte img { width: 100%; height: 100%; object-fit: contain; }
 .colecao-arte .acessorio--falta { border: 0; }
