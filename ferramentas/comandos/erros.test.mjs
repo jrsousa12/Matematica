@@ -67,8 +67,13 @@ test('extrair-zip: lista, extrai com filtro e recusa pasta que não está vazia'
   falhou(cx.rodar(['ferramentas/extrair-zip.mjs', 'teste.zip', '--para', 'zip-saida']), /não está vazia/);
 });
 
-test('lacunas.mjs sem medição avisa que precisa medir antes', () => {
+test('lacunas.mjs sem medição avisa que precisa medir antes; com ela, lista as linhas', () => {
   falhou(cx.rodar(['ferramentas/cobertura/lacunas.mjs']), /Sem medição/);
+  cx.escrever('ferramentas/saida/cobertura/relatorio.json', [{ arquivo: 'ferramentas/buscar.mjs', total: { linhas: 3, cobertas: 2, faltam: '2', pct: 67 } }]);
+  const r = cx.rodar(['ferramentas/cobertura/lacunas.mjs', 'buscar']);
+  assert.equal(r.status, 0, r.saida);
+  assert.match(r.saida, /1 linha\(s\) em 1 arquivo\(s\)[\s\S]*ferramentas\/buscar\.mjs/);
+  cx.apagar('ferramentas/saida/cobertura');
 });
 
 test('caixa: trocar um trecho que não existe é erro', () => {
