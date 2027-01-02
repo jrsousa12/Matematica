@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "9E1.1_q086",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada variável (cartões) à sua classificação estatística completa.",
+    "correta": [
+      [
+        "Número de irmãos",
+        "Quantitativa discreta"
+      ],
+      [
+        "Altura em metros",
+        "Quantitativa contínua"
+      ],
+      [
+        "Cor dos olhos",
+        "Qualitativa nominal"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Contagem é discreta, medida é contínua e cor é nominal.",
+    "explicacao_erro": "Verifique se a variável é contagem, medida ou categoria.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três variáveis estatísticas.",
+      "arquivo": "9E1.1_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q087",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno classificou o número da camisa de jogadores de futebol (passos). Onde está o erro?",
+    "linhas": [
+      "Valores: 1, 7, 9, 10, 11",
+      "São algarismos numéricos",
+      "Logo, é variável quantitativa"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O número da camisa apenas identifica o jogador (categórica/qualitativa), não mede quantidade.",
+    "explicacao_erro": "Nem todo código numérico é variável quantitativa.",
+    "imagem": {
+      "descricao": "Quadro analisando o número da camisa dos jogadores.",
+      "arquivo": "9E1.1_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q088",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma ficha de pesquisa escolar (tabela) registra idade, bairro, altura e esporte favorito.",
+    "passos": [
+      "Quantas variáveis quantitativas há na ficha?",
+      "Quantas variáveis categóricas (qualitativas) há na ficha?"
+    ],
+    "correta": [
+      "2",
+      "2"
+    ],
+    "conta": "4 - 2",
+    "explicacao_acerto": "Correto! Quantitativas: idade e altura. Categóricas: bairro e esporte.",
+    "explicacao_erro": "Separe medidas/números de categorias/nomes.",
+    "imagem": {
+      "descricao": "Tabela com as quatro variáveis da ficha escolar.",
+      "arquivo": "9E1.1_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q089",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma pesquisa sobre transporte de estudantes (tabela), quem forma a população-alvo?",
+    "alternativas": [
+      "Os ônibus",
+      "Os motoristas",
+      "As ruas",
+      "Os estudantes da escola"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É o meio de transporte.",
+      "B": "Não são entrevistados.",
+      "C": "Não são indivíduos."
+    },
+    "explicacao_acerto": "Correto! População-alvo são todos os estudantes investigados.",
+    "explicacao_erro": "Observe sobre quem os dados são coletados.",
+    "imagem": {
+      "descricao": "Tabela resumindo pesquisa de transporte escolar.",
+      "arquivo": "9E1.1_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q090",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A variável 'time preferido' da tabela é:",
+    "alternativas": [
+      "Quantitativa discreta",
+      "Categórica nominal",
+      "Quantitativa contínua",
+      "Numérica ordinal"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Não é contagem.",
+      "C": "Não é medida.",
+      "D": "Não tem ordem."
+    },
+    "explicacao_acerto": "Correto! São categorias sem ordenação natural.",
+    "explicacao_erro": "Time preferido é um nome sem hierarquia.",
+    "imagem": {
+      "descricao": "Tabela com respostas de time preferido dos alunos.",
+      "arquivo": "9E1.1_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q091",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os níveis de escolaridade (cartões) da variável qualitativa ordinal, do menor para o maior.",
+    "correta": [
+      "Ensino Fundamental",
+      "Ensino Médio",
+      "Ensino Superior",
+      "Pós-graduação"
+    ],
+    "explicacao_acerto": "Correto! Escolaridade é categórica ordinal porque possui ordem natural.",
+    "explicacao_erro": "Pense na sequência de estudos.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro níveis de escolaridade.",
+      "arquivo": "9E1.1_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q092",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Qual variável da tabela é quantitativa contínua?",
+    "alternativas": [
+      "Nº de filhos",
+      "Cor favorita",
+      "Massa corporal (kg)",
+      "Escolaridade"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É discreta.",
+      "B": "É nominal.",
+      "D": "É ordinal."
+    },
+    "explicacao_acerto": "Correto! A massa admite valores decimais contínuos.",
+    "explicacao_erro": "Contínua resulta de medição (pode ter decimais).",
+    "imagem": {
+      "descricao": "Tabela listando quatro variáveis para identificar a contínua.",
+      "arquivo": "9E1.1_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q093",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada pesquisa (cartões) à sua população-alvo.",
+    "correta": [
+      [
+        "Notas do 9º ano",
+        "Estudantes do 9º ano"
+      ],
+      [
+        "Vendas da padaria",
+        "Clientes da padaria"
+      ],
+      [
+        "Saúde dos pets",
+        "Animais atendidos"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A população é o conjunto completo de indivíduos estudados.",
+    "explicacao_erro": "Associe o tema aos indivíduos envolvidos.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três temas de pesquisa.",
+      "arquivo": "9E1.1_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q094",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um estudante classificou 'número de gols em um jogo' (passos). Onde está o erro?",
+    "linhas": [
+      "Valores: 0, 1, 2, 3, ...",
+      "Resulta de uma contagem inteira",
+      "Logo, é quantitativa contínua"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Contagem de números inteiros é quantitativa discreta, não contínua.",
+    "explicacao_erro": "Não existem 2,5 gols.",
+    "imagem": {
+      "descricao": "Quadro analisando a variável número de gols.",
+      "arquivo": "9E1.1_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q095",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de frutas preferidas, quantas variáveis estão sendo observadas?",
+    "alternativas": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Só fruta preferida.",
+      "C": "São só 3 linhas.",
+      "D": "Valor errado."
+    },
+    "explicacao_acerto": "Correto! Há uma única variável: fruta preferida.",
+    "explicacao_erro": "Conte apenas as características pesquisadas, não as pessoas.",
+    "imagem": {
+      "descricao": "Tabela com três alunos e sua fruta preferida.",
+      "arquivo": "9E1.1_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q096",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os conceitos de pesquisa estatística (cartões) do mais amplo para o mais específico.",
+    "correta": [
+      "População-alvo",
+      "Amostra selecionada",
+      "Indivíduo",
+      "Valor da variável"
+    ],
+    "explicacao_acerto": "Correto! População > amostra > indivíduo > dado.",
+    "explicacao_erro": "Comece pelo conjunto total.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro conceitos estatísticos.",
+      "arquivo": "9E1.1_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q097",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de variável (cartões) ao exemplo correspondente.",
+    "correta": [
+      [
+        "Qualitativa nominal",
+        "Bairro de moradia"
+      ],
+      [
+        "Qualitativa ordinal",
+        "Faixa etária ordenada"
+      ],
+      [
+        "Quantitativa discreta",
+        "Livros lidos no mês"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada exemplo representa exatamente seu tipo.",
+    "explicacao_erro": "Diferencie nomes, ordens e contagens.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três tipos de variáveis.",
+      "arquivo": "9E1.1_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q098",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa ouviu 30 dos 300 alunos da escola (passos). Onde está o erro?",
+    "linhas": [
+      "Total de alunos: 300",
+      "Alunos entrevistados: 30",
+      "Os 30 alunos são a população"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Os 30 alunos formam a amostra; os 300 são a população.",
+    "explicacao_erro": "Amostra é uma parte da população.",
+    "imagem": {
+      "descricao": "Quadro comparando 300 alunos e 30 entrevistados.",
+      "arquivo": "9E1.1_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q099",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O conjunto de todos os elementos de interesse de uma pesquisa chama-se ___.",
+    "alternativas": [
+      "amostra",
+      "variável",
+      "população",
+      "frequência"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É apenas um subconjunto.",
+      "B": "É a característica medida.",
+      "D": "É a contagem."
+    },
+    "explicacao_acerto": "Correto! População (ou universo) engloba todos os indivíduos.",
+    "explicacao_erro": "Não confunda o todo (população) com a parte (amostra).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q100",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa de satisfação (tabela) entrevistou 50 clientes de um total de 500.",
+    "passos": [
+      "Qual é o tamanho da amostra?",
+      "Que percentual da população foi entrevistado?"
+    ],
+    "correta": [
+      "50",
+      "10"
+    ],
+    "conta": "50 * 100 / 500",
+    "explicacao_acerto": "Correto! Amostra = 50 clientes, que equivale a 10% de 500.",
+    "explicacao_erro": "Divida a amostra pela população e multiplique por 100.",
+    "imagem": {
+      "descricao": "Tabela com população 500 e amostra 50.",
+      "arquivo": "9E1.1_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q101",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os graus de satisfação (variável ordinal) do mais negativo para o mais positivo.",
+    "correta": [
+      "Ruim",
+      "Regular",
+      "Bom",
+      "Ótimo"
+    ],
+    "explicacao_acerto": "Correto! Ruim < Regular < Bom < Ótimo.",
+    "explicacao_erro": "Siga a escala de qualidade.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q102",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as medalhas olímpicas (categórica ordinal) da menor para a maior premiação.",
+    "correta": [
+      "Bronze",
+      "Prata",
+      "Ouro"
+    ],
+    "explicacao_acerto": "Correto! 3º, 2º e 1º lugares.",
+    "explicacao_erro": "Do terceiro para o primeiro lugar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q103",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno analisou o CEP de endereços (passos). Onde está o erro?",
+    "linhas": [
+      "CEP é formado por 8 dígitos",
+      "Não faz sentido tirar a média de CEPs",
+      "Logo, CEP é quantitativa contínua"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! CEP é apenas um rótulo postal (categórica nominal).",
+    "explicacao_erro": "Variáveis quantitativas permitem operações aritméticas com sentido.",
+    "imagem": {
+      "descricao": "Quadro analisando o tipo estatístico do CEP.",
+      "arquivo": "9E1.1_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q104",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual das opções abaixo é uma variável categórica?",
+    "alternativas": [
+      "Gênero musical",
+      "Idade em anos",
+      "Peso em kg",
+      "Número de páginas"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Quantitativa.",
+      "C": "Quantitativa.",
+      "D": "Quantitativa."
+    },
+    "explicacao_acerto": "Correto! Gênero musical expressa categoria.",
+    "explicacao_erro": "Categórica não é medida em números.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q105",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de dados de um hospital, qual variável é quantitativa discreta?",
+    "alternativas": [
+      "Tipo sanguíneo",
+      "Nº de atendimentos/dia",
+      "Temperatura (°C)",
+      "Classificação de risco"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Nominal.",
+      "C": "Contínua.",
+      "D": "Ordinal."
+    },
+    "explicacao_acerto": "Correto! Número de atendimentos é uma contagem inteira.",
+    "explicacao_erro": "Procure uma variável de contagem.",
+    "imagem": {
+      "descricao": "Tabela com quatro variáveis de um hospital.",
+      "arquivo": "9E1.1_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q106",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada conceito (cartões) à sua definição correta.",
+    "correta": [
+      [
+        "Censo",
+        "Estuda toda a população"
+      ],
+      [
+        "Amostragem",
+        "Estuda parte da população"
+      ],
+      [
+        "Variável",
+        "Característica observada"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Censo é completo; amostra é parcial.",
+    "explicacao_erro": "Compare o alcance de cada método.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três conceitos de estatística.",
+      "arquivo": "9E1.1_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q107",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A variável 'tempo de espera na fila' (tabela) é quantitativa ___.",
+    "alternativas": [
+      "nominal",
+      "ordinal",
+      "contínua",
+      "discreta"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Não é nome.",
+      "B": "Não é ordem.",
+      "D": "Tempo é medido, não contado."
+    },
+    "explicacao_acerto": "Correto! O tempo pode assumir frações de segundo/minuto.",
+    "explicacao_erro": "Grandezas contínuas vêm de medição.",
+    "imagem": {
+      "descricao": "Tabela com tempos de espera em minutos decimais.",
+      "arquivo": "9E1.1_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q108",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um subconjunto retirado da população para representar o todo chama-se:",
+    "alternativas": [
+      "variável",
+      "censo",
+      "frequência",
+      "amostra"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É a característica.",
+      "B": "É o todo.",
+      "C": "É a contagem."
+    },
+    "explicacao_acerto": "Correto! Amostra é uma parte representativa da população.",
+    "explicacao_erro": "Parte da população = amostra.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q109",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa sobre renda média de 200 moradores de um bairro de 2 000 habitantes (tabela) é uma pesquisa ___.",
+    "alternativas": [
+      "censitária",
+      "amostral",
+      "nominal",
+      "ordinal"
+    ],
+    "correta": "B",
+    "conta": "200",
+    "explicacao_alternativas": {
+      "A": "Censo ouviria todos os 2 000.",
+      "C": "Tipo de variável.",
+      "D": "Tipo de variável."
+    },
+    "explicacao_acerto": "Correto! Apenas parte da população (10%) foi ouvida.",
+    "explicacao_erro": "Compare 200 com 2 000.",
+    "imagem": {
+      "descricao": "Tabela comparando total do bairro e ouvidos.",
+      "arquivo": "9E1.1_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q110",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para saber o gosto musical dos jovens do Brasil, um aluno ouviu só sua turma (passos). Qual o problema?",
+    "linhas": [
+      "População-alvo: jovens do Brasil",
+      "Amostra: 1 turma da mesma escola",
+      "Amostra é totalmente representativa"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Uma única turma não representa todo o país (amostra enviesada).",
+    "explicacao_erro": "Amostras precisam refletir a diversidade da população.",
+    "imagem": {
+      "descricao": "Quadro comparando população nacional e amostra local.",
+      "arquivo": "9E1.1_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q111",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Variáveis que expressam nomes, qualidades ou categorias são chamadas de ___.",
+    "alternativas": [
+      "qualitativas",
+      "contínuas",
+      "discretas",
+      "numéricas"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "São quantitativas.",
+      "C": "São quantitativas.",
+      "D": "São quantitativas."
+    },
+    "explicacao_acerto": "Correto! Qualitativas ou categóricas.",
+    "explicacao_erro": "Qualidade = qualitativa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q112",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma lista tem 5 variáveis: idade, cor, nota, cidade e número de pets.",
+    "passos": [
+      "Quantas são quantitativas?",
+      "Quantas são qualitativas?"
+    ],
+    "correta": [
+      "3",
+      "2"
+    ],
+    "conta": "5 - 3",
+    "explicacao_acerto": "Correto! Quantitativas: idade, nota, pets. Qualitativas: cor, cidade.",
+    "explicacao_erro": "Separe valores numéricos de categorias.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q113",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma turma tem 40 alunos e o professor sorteou 10 para responder a um questionário.",
+    "passos": [
+      "Qual é o tamanho da população?",
+      "Qual é o tamanho da amostra?"
+    ],
+    "correta": [
+      "40",
+      "10"
+    ],
+    "conta": "10",
+    "explicacao_acerto": "Correto! População = 40; amostra = 10.",
+    "explicacao_erro": "População é o total; amostra é a parte.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q114",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, 'classificação de tamanho (P, M, G)' é uma variável qualitativa ___.",
+    "alternativas": [
+      "nominal",
+      "ordinal",
+      "discreta",
+      "contínua"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Tem ordem clara.",
+      "C": "Não é número.",
+      "D": "Não é número."
+    },
+    "explicacao_acerto": "Correto! P < M < G possui ordem natural.",
+    "explicacao_erro": "Categorias ordenadas são ordinais.",
+    "imagem": {
+      "descricao": "Tabela com tamanhos P, M e G.",
+      "arquivo": "9E1.1_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q115",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno classificou 'cor do carro'. Em qual linha está o erro?",
+    "linhas": [
+      "Valores: branco, preto, prata",
+      "Não existe ordem natural",
+      "Logo, é qualitativa ordinal"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Sem ordem natural, a variável é qualitativa nominal.",
+    "explicacao_erro": "Nominal = sem ordem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q116",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os portes de empresa (categórica ordinal) do menor para o maior.",
+    "correta": [
+      "Micro",
+      "Pequena",
+      "Média",
+      "Grande"
+    ],
+    "explicacao_acerto": "Correto! Micro < Pequena < Média < Grande.",
+    "explicacao_erro": "Siga o porte crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q117",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O número de faltas de um aluno no bimestre (tabela) é uma variável quantitativa ___.",
+    "alternativas": [
+      "nominal",
+      "ordinal",
+      "discreta",
+      "contínua"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É numérica.",
+      "B": "É numérica.",
+      "D": "Não há fração de falta aqui."
+    },
+    "explicacao_acerto": "Correto! É uma contagem de números inteiros.",
+    "explicacao_erro": "Contagem inteira = discreta.",
+    "imagem": {
+      "descricao": "Tabela com faltas de alunos no bimestre.",
+      "arquivo": "9E1.1_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q118",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A variável 'estatura de uma pessoa' é quantitativa ___.",
+    "alternativas": [
+      "contínua",
+      "discreta",
+      "nominal",
+      "ordinal"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Pode ter decimais.",
+      "C": "É numérica.",
+      "D": "É numérica."
+    },
+    "explicacao_acerto": "Correto! Resulta de medição em escala contínua.",
+    "explicacao_erro": "Medida = contínua.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q119",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada variável (cartões) à forma como ela é obtida.",
+    "correta": [
+      [
+        "Gols marcados",
+        "Contagem de vezes"
+      ],
+      [
+        "Distância percorrida",
+        "Medida em km"
+      ],
+      [
+        "Temperatura do ar",
+        "Medida em °C"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Contagem é discreta; distância e temperatura são contínuas.",
+    "explicacao_erro": "Pense se há valores intermediários possíveis.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três variáveis numéricas.",
+      "arquivo": "9E1.1_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q120",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma pesquisa sobre hábitos de leitura (tabela), entrevistaram-se 40 de 200 alunos.",
+    "passos": [
+      "Quantos alunos NÃO foram entrevistados?",
+      "Que porcentagem foi entrevistada?"
+    ],
+    "correta": [
+      "160",
+      "20"
+    ],
+    "conta": "40 * 100 / 200",
+    "explicacao_acerto": "Correto! 200 − 40 = 160; 40/200 = 20%.",
+    "explicacao_erro": "Subtraia para achar o resto e divida 40 por 200.",
+    "imagem": {
+      "descricao": "Tabela com população 200 e amostra 40.",
+      "arquivo": "9E1.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q121",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os turnos do dia escolar na ordem em que acontecem.",
+    "correta": [
+      "Manhã",
+      "Tarde",
+      "Noite"
+    ],
+    "explicacao_acerto": "Correto! Ordem cronológica natural.",
+    "explicacao_erro": "Do início ao fim do dia.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q122",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as faixas de frequência (variável ordinal) da menor para a maior.",
+    "correta": [
+      "Nunca",
+      "Raramente",
+      "Às vezes",
+      "Sempre"
+    ],
+    "explicacao_acerto": "Correto! Nunca < Raramente < Às vezes < Sempre.",
+    "explicacao_erro": "Siga o aumento da frequência.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q123",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um município tem 1 000 domicílios e a pesquisa ouviu 250 deles.",
+    "passos": [
+      "Qual é o tamanho da amostra?",
+      "Que percentual representa?"
+    ],
+    "correta": [
+      "250",
+      "25"
+    ],
+    "conta": "250 * 100 / 1000",
+    "explicacao_acerto": "Correto! 250 de 1 000 = 25%.",
+    "explicacao_erro": "Divida 250 por 1 000.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q124",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada pessoa, objeto ou animal que compõe a população é chamado de:",
+    "alternativas": [
+      "indivíduo",
+      "gráfico",
+      "tabela",
+      "porcentagem"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Representação visual.",
+      "C": "Organização de dados.",
+      "D": "Razão centesimal."
+    },
+    "explicacao_acerto": "Correto! Indivíduo ou unidade estatística.",
+    "explicacao_erro": "O elemento unitário da pesquisa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q125",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "De 6 variáveis (peso, altura, cor, sexo, irmãos, notas), 4 são numéricas.",
+    "passos": [
+      "Quantas são contínuas (peso, altura, notas)?",
+      "Quantas são discretas (irmãos)?"
+    ],
+    "correta": [
+      "3",
+      "1"
+    ],
+    "conta": "4 - 3",
+    "explicacao_acerto": "Correto! 3 contínuas e 1 discreta.",
+    "explicacao_erro": "Irmãos é contagem inteira.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q126",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada exemplo ao tipo de variável.",
+    "correta": [
+      [
+        "Cidade natal",
+        "Categórica nominal"
+      ],
+      [
+        "Número de livros",
+        "Quantitativa discreta"
+      ],
+      [
+        "Nível de dor (leve, média ou forte)",
+        "Categórica ordinal"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cidade é um nome, livros se contam e o nível de dor tem ordem.",
+    "explicacao_erro": "Veja se é nome, contagem ou categoria com ordem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q127",
+    "habilidade": "9E1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa registrou dados de 20 alunos, cada um respondendo a 3 perguntas.",
+    "passos": [
+      "Quantos indivíduos foram pesquisados?",
+      "Quantos dados no total foram coletados?"
+    ],
+    "correta": [
+      "20",
+      "60"
+    ],
+    "conta": "20 * 3",
+    "explicacao_acerto": "Correto! 20 indivíduos × 3 variáveis = 60 dados.",
+    "explicacao_erro": "Multiplique indivíduos por perguntas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q128",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Quando a pesquisa entrevista TODOS os indivíduos da população, ela é chamada de ___.",
+    "alternativas": [
+      "amostra",
+      "estimativa",
+      "palpite",
+      "censo"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É apenas parte.",
+      "B": "Aproximação.",
+      "C": "Sem rigor."
+    },
+    "explicacao_acerto": "Correto! Exemplo: Censo Demográfico do IBGE.",
+    "explicacao_erro": "Pesquisa com 100% da população = censo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q129",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que 'estado civil' é variável ordinal. Em qual linha está o erro?",
+    "linhas": [
+      "Valores: solteiro, casado, divorciado",
+      "Não há hierarquia obrigatória",
+      "Logo, é ordinal"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Sem ordem natural, é qualitativa nominal.",
+    "explicacao_erro": "Nominal = sem ordem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q130",
+    "habilidade": "9E1.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, 'número de telefone' é tratado estatisticamente como variável ___.",
+    "alternativas": [
+      "categórica nominal",
+      "quantitativa contínua",
+      "quantitativa discreta",
+      "categórica ordinal"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Não se mede.",
+      "C": "Não se conta.",
+      "D": "Não tem ordem."
+    },
+    "explicacao_acerto": "Correto! Telefone é um identificador, não quantidade.",
+    "explicacao_erro": "Não faz sentido somar números de telefone.",
+    "imagem": {
+      "descricao": "Tabela com exemplo de número de telefone.",
+      "arquivo": "9E1.1_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q131",
+    "habilidade": "9E1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um estudante classificou 'número de quartos em uma casa'. Em qual linha está o erro?",
+    "linhas": [
+      "Valores possíveis: 1, 2, 3, 4",
+      "Não admite 2,7 quartos",
+      "Logo, é qualitativa nominal"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! É contagem inteira, logo quantitativa discreta.",
+    "explicacao_erro": "Números inteiros contados = quantitativa discreta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q132",
+    "habilidade": "9E1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma fábrica testa 50 lâmpadas de um lote de 5 000 para verificar a duração média. Qual é a variável?",
+    "alternativas": [
+      "As 50 lâmpadas",
+      "As 5 000 lâmpadas",
+      "A fábrica",
+      "Tempo de duração"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É a amostra.",
+      "B": "É a população.",
+      "C": "É o local."
+    },
+    "explicacao_acerto": "Correto! A variável é a característica medida (tempo de duração).",
+    "explicacao_erro": "Variável é o que está sendo medido.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q133",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tipo à palavra-chave que o identifica.",
+    "correta": [
+      [
+        "Quantitativa discreta",
+        "Contagem"
+      ],
+      [
+        "Quantitativa contínua",
+        "Medição"
+      ],
+      [
+        "Qualitativa ordinal",
+        "Hierarquia"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Resumo clássico dos tipos de variáveis.",
+    "explicacao_erro": "Relacione o tipo ao processo de obtenção.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q134",
+    "habilidade": "9E1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada atributo escolar à sua classificação.",
+    "correta": [
+      [
+        "Turma (A, B, C)",
+        "Nominal"
+      ],
+      [
+        "Série (6º ao 9º)",
+        "Ordinal"
+      ],
+      [
+        "Média final",
+        "Contínua"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A, B, C são rótulos; 6º–9º têm ordem; média admite decimais.",
+    "explicacao_erro": "Verifique se há ordem ou medida.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.1_q135",
+    "habilidade": "9E1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as patentes militares abaixo (categórica ordinal) da menor para a maior.",
+    "correta": [
+      "Soldado",
+      "Cabo",
+      "Sargento",
+      "Tenente"
+    ],
+    "explicacao_acerto": "Correto! Ordem hierárquica crescente.",
+    "explicacao_erro": "Do posto inicial ao superior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

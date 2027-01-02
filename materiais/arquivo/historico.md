@@ -3,6 +3,7 @@
 Uma linha por etapa, a mais nova em cima. Só para consulta, por trecho (`ferramentas/buscar.mjs`).
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **02/01/2027 (`teste`, só materiais):** recebidos os 14 lotes do 4º bimestre (700 de 700, em rascunho): consertado o campo "conta" de 71 recusadas, trocada 1 repetida, ajustadas 31 questões (ordem ambígua, pares trocáveis, duas linhas erradas, resposta à mostra, equações sem raiz real na `9A1.7_q142`), refeitos 9 desenhos de cartões e conferidas as 350 imagens.
 - **02/01/2027 (app 3.18.1, `teste`):** organização do app, etapa 5, limpeza: saiu o cartão "Novos visuais" (`aviso-visuais.js`), que nenhuma tela usava; as marcas dos avisos ganharam testes próprios.
 - **02/01/2027 (painel 2.5.0, `teste`):** organização do app, etapa 4: painel de 14 para 11 telas (Códigos e Arquivos reúnem 5), lista curta de alunos no celular com números ao lado, Liberar e Configurações com cartões que abrem e fecham, tabelas que não saem mais da tela; endereços antigos continuam valendo.
 - **02/01/2027 (app 3.18.0, painel 2.4.1, `teste`):** organização do app, etapa 3: Praticar em 3 grupos, um só "Tenho um código" (S, D, R e T) e prêmios reunidos em "Minha coleção", com o Perfil bem mais curto; fim da missão com um cartão só, "O que você ganhou", um prêmio por linha (opção A de 4, `materiais/pranchas-premios/`).

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 182" role="img" aria-label="Mobilidade.">
+  <rect width="400" height="182" fill="#ffffff"/>
+  <rect x="20.0" y="36" width="120.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="80.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Faixa</text>
+  <rect x="140.0" y="36" width="120.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Ônibus</text>
+  <rect x="260.0" y="36" width="120.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="320.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Bicicleta</text>
+  <rect x="20.0" y="76" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="80.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Jovens</text>
+  <rect x="140.0" y="76" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">60</text>
+  <rect x="260.0" y="76" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="320.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">40</text>
+  <rect x="20.0" y="116" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="80.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Idosos</text>
+  <rect x="140.0" y="116" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">85</text>
+  <rect x="260.0" y="116" width="120.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="320.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">5</text>
+</svg>

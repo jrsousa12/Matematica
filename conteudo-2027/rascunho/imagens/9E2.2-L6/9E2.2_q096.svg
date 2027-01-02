@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 254" role="img" aria-label="Checagem.">
+  <rect width="400" height="254" fill="#ffffff"/>
+  <rect x="20.0" y="20.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="48.0" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1a1f36" text-anchor="middle">Comparar o texto da notícia com os números</text>
+  <rect x="20.0" y="76.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="104.0" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1a1f36" text-anchor="middle">Conferir a fonte dos dados</text>
+  <rect x="20.0" y="132.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="160.0" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1a1f36" text-anchor="middle">Checar o tamanho da amostra</text>
+  <rect x="20.0" y="188.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="216.0" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1a1f36" text-anchor="middle">Verificar se o eixo y começa no zero</text>
+</svg>

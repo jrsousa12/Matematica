@@ -1,0 +1,1390 @@
+[
+  {
+    "id": "9A1.6_q095",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um quadrado de lado x (tabela) tem área igual a 49 cm².",
+    "passos": [
+      "Na equação x² = 49, qual é o coeficiente de x²?",
+      "Qual é o valor positivo de x?"
+    ],
+    "correta": [
+      "1",
+      "7"
+    ],
+    "conta": "49 / 7",
+    "explicacao_acerto": "Correto! a = 1 e x = 7 cm.",
+    "explicacao_erro": "A equação é 1·x² = 49.",
+    "imagem": {
+      "descricao": "Tabela com lado x e área 49 cm² de um quadrado.",
+      "arquivo": "9A1.6_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q096",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para modelar um problema com equação do 2º grau.",
+    "correta": [
+      "Definir a incógnita x do problema",
+      "Traduzir as relações para expressão algébrica",
+      "Igualar a expressão ao valor conhecido",
+      "Escrever todos os termos no lado esquerdo"
+    ],
+    "explicacao_acerto": "Correto! Esse é o roteiro padrão de modelagem.",
+    "explicacao_erro": "Comece definindo o que x representa.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com passos de modelagem quadrática.",
+      "arquivo": "9A1.6_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q097",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada frase (cartões) à sua expressão algébrica.",
+    "correta": [
+      [
+        "O quadrado de um número",
+        "x²"
+      ],
+      [
+        "O dobro do quadrado de um número",
+        "2x²"
+      ],
+      [
+        "O quadrado de um número mais 3",
+        "x² + 3"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Tradução direta do português para a álgebra.",
+    "explicacao_erro": "Leia cada termo com atenção.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com frases algébricas.",
+      "arquivo": "9A1.6_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q098",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada figura (cartões) à equação que representa sua área igual a 30.",
+    "correta": [
+      [
+        "Retângulo x por (x + 1)",
+        "x(x + 1) = 30"
+      ],
+      [
+        "Quadrado de lado x",
+        "x² = 30"
+      ],
+      [
+        "Retângulo x por 2x",
+        "2x² = 30"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Área do retângulo é base × altura.",
+    "explicacao_erro": "Multiplique as dimensões e iguale a 30.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três figuras e dimensões em x.",
+      "arquivo": "9A1.6_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q099",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para transformar x(x + 5) = 24 na forma geral ax² + bx + c = 0.",
+    "correta": [
+      "Aplicar distributiva no lado esquerdo",
+      "Obter a soma de x² e 5x igual a 24",
+      "Subtrair 24 dos dois lados",
+      "Chegar à forma geral igualada a zero"
+    ],
+    "explicacao_acerto": "Correto! x² + 5x − 24 = 0.",
+    "explicacao_erro": "Comece multiplicando x por (x + 5).",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas algébricas.",
+      "arquivo": "9A1.6_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q100",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O produto de dois números inteiros positivos consecutivos é 72 (tabela). A equação que modela isso é ___.",
+    "alternativas": [
+      "x(x + 1) = 72",
+      "x + (x + 1) = 72",
+      "x² = 72",
+      "2x(x + 1) = 72"
+    ],
+    "correta": "A",
+    "conta": "8 * 9",
+    "explicacao_alternativas": {
+      "B": "Representa a soma.",
+      "C": "Ignora o consecutivo.",
+      "D": "Dobra o produto."
+    },
+    "explicacao_acerto": "Correto! x e x + 1 são consecutivos; produto = x(x + 1) = 72.",
+    "explicacao_erro": "Dois consecutivos são x e x + 1.",
+    "imagem": {
+      "descricao": "Tabela com dois números consecutivos e produto 72.",
+      "arquivo": "9A1.6_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q101",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada equação do 2º grau (cartões) ao seu termo independente c.",
+    "correta": [
+      [
+        "x² − 5x + 6 = 0",
+        "6"
+      ],
+      [
+        "x² − 9 = 0",
+        "−9"
+      ],
+      [
+        "2x² + 4x = 0",
+        "0"
+      ]
+    ],
+    "explicacao_acerto": "Correto! c é o termo sem variável x.",
+    "explicacao_erro": "Identifique o termo constante na forma ax² + bx + c = 0.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três equações do 2º grau.",
+      "arquivo": "9A1.6_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q102",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O dobro do quadrado de um número x (tabela) é igual a 50.",
+    "passos": [
+      "Dividindo os dois lados de 2x² = 50 por 2, quanto vale x²?",
+      "Qual é o valor positivo de x?"
+    ],
+    "correta": [
+      "25",
+      "5"
+    ],
+    "conta": "50 / 2 / 5",
+    "explicacao_acerto": "Correto! x² = 25, logo x = 5.",
+    "explicacao_erro": "Divida 50 por 2 e tire a raiz quadrada.",
+    "imagem": {
+      "descricao": "Tabela com a equação 2x² = 50.",
+      "arquivo": "9A1.6_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q103",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um terreno retangular (tabela) tem comprimento (x + 4) e largura x, com área 60 m². Qual equação modela o terreno?",
+    "alternativas": [
+      "x² + 4x − 60 = 0",
+      "x² − 4x − 60 = 0",
+      "2x + 4 = 60",
+      "x² + 4x + 60 = 0"
+    ],
+    "correta": "A",
+    "conta": "6 * 10",
+    "explicacao_alternativas": {
+      "B": "Sinal errado em 4x.",
+      "C": "Usou soma em vez de produto.",
+      "D": "Sinal errado em 60."
+    },
+    "explicacao_acerto": "Correto! x(x + 4) = 60 → x² + 4x − 60 = 0.",
+    "explicacao_erro": "Multiplique x por (x + 4) e passe 60 para o lado esquerdo.",
+    "imagem": {
+      "descricao": "Tabela com dimensões x e x + 4 e área 60 m².",
+      "arquivo": "9A1.6_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q104",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada equação ao tipo correspondente.",
+    "correta": [
+      [
+        "x² − 16 = 0",
+        "Incompleta (b = 0)"
+      ],
+      [
+        "x² + 5x = 0",
+        "Incompleta (c = 0)"
+      ],
+      [
+        "x² + 2x − 8 = 0",
+        "Completa"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A ausência de b ou c torna a equação incompleta.",
+    "explicacao_erro": "Verifique se a, b e c são diferentes de zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q105",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno modelou 'o quadrado de um número menos 3 vezes ele é 10'. Em qual linha está o erro?",
+    "linhas": [
+      "Número: x",
+      "Expressão: x² − 3x",
+      "Equação final: x² − 3x + 10 = 0"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! De x² − 3x = 10 resulta x² − 3x − 10 = 0, não +10.",
+    "explicacao_erro": "Ao trazer 10 para o lado esquerdo, troque o sinal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q106",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A área de um triângulo (tabela) de base x e altura (x + 2) é 12 cm². Qual equação representa isso?",
+    "alternativas": [
+      "x(x + 2) = 12",
+      "x² + 2x − 24 = 0",
+      "x² + 2x − 12 = 0",
+      "2x² + 4x = 12"
+    ],
+    "correta": "B",
+    "conta": "4 * 6 / 2",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir por 2.",
+      "C": "Não multiplicou 12 por 2.",
+      "D": "Dobrou em vez de dividir."
+    },
+    "explicacao_acerto": "Correto! x(x + 2)/2 = 12 → x² + 2x = 24 → x² + 2x − 24 = 0.",
+    "explicacao_erro": "Lembre que área do triângulo é (b · h) / 2.",
+    "imagem": {
+      "descricao": "Tabela com base x, altura x + 2 e área 12 cm².",
+      "arquivo": "9A1.6_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q107",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um retângulo de lados x e (x + 3) tem área 40 m² (tabela).",
+    "passos": [
+      "Na forma x² + 3x − 40 = 0, qual é o valor de c?",
+      "Qual é a largura positiva x em metros?"
+    ],
+    "correta": [
+      "-40",
+      "5"
+    ],
+    "conta": "40 / 8",
+    "explicacao_acerto": "Correto! c = −40 e x = 5 (pois 5 · 8 = 40).",
+    "explicacao_erro": "Teste números positivos até x(x + 3) = 40.",
+    "imagem": {
+      "descricao": "Tabela com retângulo x por x + 3 e área 40 m².",
+      "arquivo": "9A1.6_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q108",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a classificação da equação 3x + 5 = 0. Em qual linha está o erro?",
+    "linhas": [
+      "Maior expoente de x é 1",
+      "Não há termo x²",
+      "Logo, é equação do 2º grau"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Sem o termo x² (a ≠ 0), a equação é do 1º grau.",
+    "explicacao_erro": "Equação do 2º grau exige termo ax² com a ≠ 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q109",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada equação ao valor do coeficiente a (que multiplica x²).",
+    "correta": [
+      [
+        "x² + 3x − 1 = 0",
+        "1"
+      ],
+      [
+        "3x² − 6 = 0",
+        "3"
+      ],
+      [
+        "−2x² + x = 0",
+        "−2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O coeficiente a acompanha x².",
+    "explicacao_erro": "Leia o número na frente de x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q110",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O quadrado de um número positivo somado a 4 é igual a 29.",
+    "passos": [
+      "Quanto vale x²?",
+      "Quanto vale o número positivo x?"
+    ],
+    "correta": [
+      "25",
+      "5"
+    ],
+    "conta": "(29 - 4) / 5",
+    "explicacao_acerto": "Correto! x² = 29 − 4 = 25; x = 5.",
+    "explicacao_erro": "Subtraia 4 de 29.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q111",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas (cartões) para modelar a área de um quadrado que aumentou 2 m no lado e passou a ter 64 m².",
+    "correta": [
+      "Chamar o lado original de x",
+      "Escrever o novo lado como x + 2",
+      "Representar a nova área como (x + 2)²",
+      "Igualar a expressão ao valor 64"
+    ],
+    "explicacao_acerto": "Correto! (x + 2)² = 64.",
+    "explicacao_erro": "Comece representando o lado original por x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas da nova área do quadrado.",
+      "arquivo": "9A1.6_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q112",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual expressão representa 'o quadrado de um número x diminuído de 9'?",
+    "alternativas": [
+      "x² − 9",
+      "2x − 9",
+      "(x − 9)²",
+      "9 − x²"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "É o dobro.",
+      "C": "É o quadrado da diferença.",
+      "D": "Inverteu a subtração."
+    },
+    "explicacao_acerto": "Correto! x² − 9.",
+    "explicacao_erro": "Primeiro eleve x ao quadrado, depois subtraia 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q113",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um estudante expandiu (x + 3)². Em qual linha está o erro?",
+    "linhas": [
+      "(x + 3)² = (x + 3)(x + 3)",
+      "Resultado: x² + 9",
+      "Para x = 1, o valor é 10"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! (x + 3)² = x² + 6x + 9.",
+    "explicacao_erro": "Lembre do produto notável: a² + 2ab + b².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q114",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para obter a equação do problema: 'a soma do quadrado de um número com seu triplo é 18'.",
+    "correta": [
+      "Representar o número por x",
+      "Escrever x² e 3x",
+      "Somar os dois termos e igualar a 18",
+      "Trazer o 18 para o lado esquerdo"
+    ],
+    "explicacao_acerto": "Correto! x² + 3x − 18 = 0.",
+    "explicacao_erro": "Monte primeiro x² e 3x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem para modelar x² + 3x − 18 = 0.",
+      "arquivo": "9A1.6_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q115",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na forma geral ax² + bx + c = 0, o coeficiente a nunca pode ser ___.",
+    "alternativas": [
+      "negativo",
+      "maior que 1",
+      "fração",
+      "zero"
+    ],
+    "correta": "D",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "Pode ser negativo.",
+      "B": "Pode ser maior que 1.",
+      "C": "Pode ser fração."
+    },
+    "explicacao_acerto": "Correto! Se a = 0, a equação deixa de ser do 2º grau.",
+    "explicacao_erro": "O termo x² precisa existir.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q116",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Para 'o produto de dois números consecutivos é 20' (passos), veja o erro:",
+    "linhas": [
+      "Números: x e x + 1",
+      "Equação: x + (x + 1) = 20",
+      "Simplificação: 2x + 1 = 20"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Produto significa multiplicação: x(x + 1) = 20.",
+    "explicacao_erro": "Não confunda produto com soma.",
+    "imagem": {
+      "descricao": "Quadro com três linhas modelando dois números consecutivos.",
+      "arquivo": "9A1.6_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q117",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A área de um quadrado de lado x é 100 m². A equação que modela isso é ___.",
+    "alternativas": [
+      "4x = 100",
+      "2x = 100",
+      "x + 4 = 100",
+      "x² = 100"
+    ],
+    "correta": "D",
+    "conta": "100",
+    "explicacao_alternativas": {
+      "A": "É o perímetro.",
+      "B": "2 · x não é área.",
+      "C": "Soma errada."
+    },
+    "explicacao_acerto": "Correto! Área do quadrado = lado² = x².",
+    "explicacao_erro": "Multiplique lado por lado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q118",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma quadra (tabela) tem comprimento igual ao triplo da largura x e área 300 m². Qual equação modela a quadra?",
+    "alternativas": [
+      "x² + 3x = 300",
+      "3x² = 300",
+      "4x = 300",
+      "3x = 300"
+    ],
+    "correta": "B",
+    "conta": "300 / 3",
+    "explicacao_alternativas": {
+      "A": "Somou em vez de multiplicar.",
+      "C": "É soma das dimensões.",
+      "D": "Esqueceu de multiplicar por x."
+    },
+    "explicacao_acerto": "Correto! x · 3x = 3x² = 300.",
+    "explicacao_erro": "Multiplique largura (x) por comprimento (3x).",
+    "imagem": {
+      "descricao": "Tabela com largura x, comprimento 3x e área 300 m².",
+      "arquivo": "9A1.6_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q119",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada situação (cartões) à sua equação.",
+    "correta": [
+      [
+        "Área do quadrado = 64",
+        "x² = 64"
+      ],
+      [
+        "Produto de x e (x − 1) = 12",
+        "x(x − 1) = 12"
+      ],
+      [
+        "Triplo de x² = 75",
+        "3x² = 75"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada expressão traduz fielmente o enunciado.",
+    "explicacao_erro": "Leia as palavras-chave: quadrado, produto, triplo.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três situações do 2º grau.",
+      "arquivo": "9A1.6_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q120",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A equação x(x + 2) = 15 modela um retângulo (tabela).",
+    "passos": [
+      "Na forma geral x² + bx + c = 0, qual é o valor de b?",
+      "Qual é o valor de c?"
+    ],
+    "correta": [
+      "2",
+      "-15"
+    ],
+    "conta": "-15",
+    "explicacao_acerto": "Correto! x² + 2x − 15 = 0, logo b = 2 e c = −15.",
+    "explicacao_erro": "Expanda x(x + 2) e passe 15 para o lado esquerdo.",
+    "imagem": {
+      "descricao": "Tabela com a equação x(x + 2) = 15 para passar à forma geral.",
+      "arquivo": "9A1.6_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q121",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual das equações abaixo é do 2º grau?",
+    "alternativas": [
+      "2x + 3 = 7",
+      "x − 5 = 0",
+      "x² − 4x + 3 = 0",
+      "x³ − 1 = 0"
+    ],
+    "correta": "C",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "1º grau.",
+      "B": "1º grau.",
+      "D": "3º grau."
+    },
+    "explicacao_acerto": "Correto! O maior expoente de x é 2.",
+    "explicacao_erro": "Procure o maior expoente igual a 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q122",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O produto de um número positivo x pelo seu antecessor é 42 (tabela). Qual equação modela o problema?",
+    "alternativas": [
+      "x(x + 1) = 42",
+      "2x − 1 = 42",
+      "x(x − 1) = 42",
+      "x² = 42"
+    ],
+    "correta": "C",
+    "conta": "7 * 6",
+    "explicacao_alternativas": {
+      "A": "Usa o sucessor.",
+      "B": "É a soma.",
+      "D": "Falta o antecessor."
+    },
+    "explicacao_acerto": "Correto! O antecessor de x é x − 1.",
+    "explicacao_erro": "Multiplique x por (x − 1).",
+    "imagem": {
+      "descricao": "Tabela com número x e antecessor x − 1.",
+      "arquivo": "9A1.6_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q123",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno identificou os coeficientes de x² − 5x + 6 = 0. Em qual linha está o erro?",
+    "linhas": [
+      "a = 1",
+      "b = 5",
+      "c = 6"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! O sinal acompanha o coeficiente: b = −5.",
+    "explicacao_erro": "Não esqueça o sinal de menos antes do 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q124",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma sala quadrada de lado x (tabela) teve seu lado aumentado em 1 m e área final 81 m². Que equação representa isso?",
+    "alternativas": [
+      "x² + 1 = 81",
+      "(x + 1)² = 81",
+      "(x − 1)² = 81",
+      "4(x + 1) = 81"
+    ],
+    "correta": "B",
+    "conta": "8 + 1",
+    "explicacao_alternativas": {
+      "A": "Não elevou o novo lado inteiro.",
+      "C": "Diminuiu em vez de aumentar.",
+      "D": "Calculou perímetro."
+    },
+    "explicacao_acerto": "Correto! Novo lado é x + 1, logo área é (x + 1)² = 81.",
+    "explicacao_erro": "Eleve o novo lado ao quadrado.",
+    "imagem": {
+      "descricao": "Tabela comparando lado original x e novo lado x + 1.",
+      "arquivo": "9A1.6_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q125",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os termos da equação −7 + 2x² + 5x = 0 na forma padrão ax² + bx + c = 0.",
+    "correta": [
+      "2x²",
+      "+5x",
+      "−7"
+    ],
+    "explicacao_acerto": "Correto! Ordem decrescente de expoentes: x², x¹, x⁰.",
+    "explicacao_erro": "Comece pelo termo com x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q126",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A soma dos quadrados de dois números iguais a x é 50 (tabela). A equação é ___.",
+    "alternativas": [
+      "x² = 50",
+      "(2x)² = 50",
+      "x² + x = 50",
+      "2x² = 50"
+    ],
+    "correta": "D",
+    "conta": "2 * 25",
+    "explicacao_alternativas": {
+      "A": "Só um quadrado.",
+      "B": "Dá 4x².",
+      "C": "Não são iguais."
+    },
+    "explicacao_acerto": "Correto! x² + x² = 2x² = 50.",
+    "explicacao_erro": "Some x² com x².",
+    "imagem": {
+      "descricao": "Tabela com soma de dois quadrados iguais a x².",
+      "arquivo": "9A1.6_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q127",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada expressão ao seu grau.",
+    "correta": [
+      [
+        "3x + 2",
+        "1º grau"
+      ],
+      [
+        "x² − 4",
+        "2º grau"
+      ],
+      [
+        "x³ + x",
+        "3º grau"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O grau é o maior expoente da variável.",
+    "explicacao_erro": "Observe o maior expoente de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q128",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em um triângulo retângulo (tabela) de catetos x e 3 e hipotenusa 5, qual equação modela o teorema de Pitágoras?",
+    "alternativas": [
+      "x + 3 = 5",
+      "x² + 5² = 3²",
+      "x² + 3² = 5²",
+      "x² − 3² = 5²"
+    ],
+    "correta": "C",
+    "conta": "5 * 5 - 3 * 3",
+    "explicacao_alternativas": {
+      "A": "Esqueceu os quadrados.",
+      "B": "Inverteu hipotenusa.",
+      "D": "Sinal errado."
+    },
+    "explicacao_acerto": "Correto! Cateto² + cateto² = hipotenusa².",
+    "explicacao_erro": "A hipotenusa (5) fica sozinha de um lado.",
+    "imagem": {
+      "descricao": "Tabela com catetos x e 3 e hipotenusa 5.",
+      "arquivo": "9A1.6_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q129",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as equações pelo valor do coeficiente a, do menor para o maior.",
+    "correta": [
+      "−x² + 2",
+      "x² − 1",
+      "3x² + x",
+      "5x² − 4"
+    ],
+    "explicacao_acerto": "Correto! −1 < 1 < 3 < 5.",
+    "explicacao_erro": "Compare o número que multiplica x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q130",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O quíntuplo de um número somado ao seu quadrado dá 24 (tabela). A equação é ___.",
+    "alternativas": [
+      "5x² = 24",
+      "x² − 5x = 24",
+      "5x = 24",
+      "x² + 5x = 24"
+    ],
+    "correta": "D",
+    "conta": "3 * 3 + 5 * 3",
+    "explicacao_alternativas": {
+      "A": "Multiplica x² por 5.",
+      "B": "Subtraído.",
+      "C": "Falta x²."
+    },
+    "explicacao_acerto": "Correto! 5x + x² = 24.",
+    "explicacao_erro": "Quíntuplo de x é 5x.",
+    "imagem": {
+      "descricao": "Tabela traduzindo quíntuplo e quadrado igual a 24.",
+      "arquivo": "9A1.6_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q131",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um estacionamento (tabela) tem x fileiras com (x + 2) vagas cada, totalizando 48 vagas. A equação é ___.",
+    "alternativas": [
+      "x² + 2x − 48 = 0",
+      "2x + 2 = 48",
+      "x² − 2x − 48 = 0",
+      "x² + 2x + 48 = 0"
+    ],
+    "correta": "A",
+    "conta": "6 * 8",
+    "explicacao_alternativas": {
+      "B": "Somou em vez de multiplicar.",
+      "C": "Sinal errado em 2x.",
+      "D": "Sinal errado em 48."
+    },
+    "explicacao_acerto": "Correto! x(x + 2) = 48 → x² + 2x − 48 = 0.",
+    "explicacao_erro": "Multiplique fileiras por vagas por fileira.",
+    "imagem": {
+      "descricao": "Tabela com x fileiras, x + 2 vagas e total 48.",
+      "arquivo": "9A1.6_q131.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q132",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja os coeficientes encontrados para 4x² − 8 = 0. Em qual linha está o erro?",
+    "linhas": [
+      "a = 4",
+      "b = −8",
+      "c = −8"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Não há termo com x, então b = 0; o −8 é só o c.",
+    "explicacao_erro": "b acompanha x, e c é o termo constante.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q133",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as etapas para verificar se um número é solução da equação modelada.",
+    "correta": [
+      "Substituir x pelo número proposto",
+      "Calcular as potências e multiplicações",
+      "Somar os termos do lado esquerdo",
+      "Comparar o resultado com o lado direito"
+    ],
+    "explicacao_acerto": "Correto! Se der igualdade verdadeira, é solução.",
+    "explicacao_erro": "Comece substituindo x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q134",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma moldura retangular (tabela) tem lados (x + 1) e (x − 1) e área 24 cm².",
+    "passos": [
+      "Ao expandir (x + 1)(x − 1) = 24, obtemos x² − 1 = 24. Quanto vale x²?",
+      "Qual é o valor positivo de x?"
+    ],
+    "correta": [
+      "25",
+      "5"
+    ],
+    "conta": "(24 + 1) / 5",
+    "explicacao_acerto": "Correto! x² = 25, logo x = 5.",
+    "explicacao_erro": "Some 1 aos dois lados de x² − 1 = 24.",
+    "imagem": {
+      "descricao": "Tabela com lados (x + 1) e (x − 1) e área 24 cm².",
+      "arquivo": "9A1.6_q134.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q135",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na equação x² + 6x − 7 = 0:",
+    "passos": [
+      "Qual é o valor de b?",
+      "Qual é o valor de c?"
+    ],
+    "correta": [
+      "6",
+      "-7"
+    ],
+    "conta": "-7",
+    "explicacao_acerto": "Correto! b = 6 e c = −7.",
+    "explicacao_erro": "Compare com ax² + bx + c = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q136",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O produto de um número por ele mesmo é 81. A equação correspondente é ___.",
+    "alternativas": [
+      "2x = 81",
+      "x² = 81",
+      "x + x = 81",
+      "x³ = 81"
+    ],
+    "correta": "B",
+    "conta": "81",
+    "explicacao_alternativas": {
+      "A": "É o dobro.",
+      "C": "É a soma.",
+      "D": "É o cubo."
+    },
+    "explicacao_acerto": "Correto! x · x = x² = 81.",
+    "explicacao_erro": "Multiplicar um número por ele mesmo dá x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q137",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para 'a área de um retângulo de lados x e 2x + 1 é 15' (passos), identifique o erro:",
+    "linhas": [
+      "Área = base × altura",
+      "x(2x + 1) = 15",
+      "Expansão: 2x² + 1 = 15"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Na distributiva faltou multiplicar x por 1: 2x² + x = 15.",
+    "explicacao_erro": "Multiplique x pelos dois termos dentro dos parênteses.",
+    "imagem": {
+      "descricao": "Quadro com três linhas expandindo x(2x + 1) = 15.",
+      "arquivo": "9A1.6_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q138",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma equação do 2º grau completa possui todos os coeficientes a, b e c diferentes de ___.",
+    "alternativas": [
+      "1",
+      "−1",
+      "0",
+      "2"
+    ],
+    "correta": "C",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "a = 1 é comum.",
+      "B": "Podem ser −1.",
+      "D": "Podem ser 2."
+    },
+    "explicacao_acerto": "Correto! Nenhum deles pode ser zero.",
+    "explicacao_erro": "Se b = 0 ou c = 0, ela é incompleta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q139",
+    "habilidade": "9A1.6",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para modelar a diagonal de um quadrado de lado x.",
+    "correta": [
+      "Aplicar o teorema de Pitágoras",
+      "Escrever x² + x² = d²",
+      "Simplificar para 2x² = d²",
+      "Substituir o valor conhecido de d"
+    ],
+    "explicacao_acerto": "Correto! Os dois catetos valem x.",
+    "explicacao_erro": "Comece com o teorema de Pitágoras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q140",
+    "habilidade": "9A1.6",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ao passar x² = 4x + 5 para a forma geral, obtemos:",
+    "alternativas": [
+      "x² − 4x − 5 = 0",
+      "x² + 4x + 5 = 0",
+      "x² − 4x + 5 = 0",
+      "x² + 4x − 5 = 0"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Sinais trocados.",
+      "C": "Sinal errado no 5.",
+      "D": "Sinal errado no 4x."
+    },
+    "explicacao_acerto": "Correto! Os dois termos mudam de sinal ao cruzar o '='.",
+    "explicacao_erro": "Subtraia 4x e 5 dos dois lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q141",
+    "habilidade": "9A1.6",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na equação 2x² − 3x + 1 = 0, o coeficiente b é ___.",
+    "alternativas": [
+      "3",
+      "−3",
+      "2",
+      "1"
+    ],
+    "correta": "B",
+    "conta": "-3",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o sinal.",
+      "C": "É o coeficiente a.",
+      "D": "É o coeficiente c."
+    },
+    "explicacao_acerto": "Correto! b = −3.",
+    "explicacao_erro": "Leia o número com sinal antes de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q142",
+    "habilidade": "9A1.6",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada produto notável à sua forma expandida.",
+    "correta": [
+      [
+        "(x + 1)²",
+        "x² + 2x + 1"
+      ],
+      [
+        "(x − 1)²",
+        "x² − 2x + 1"
+      ],
+      [
+        "(x + 1)(x − 1)",
+        "x² − 1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Três produtos notáveis essenciais.",
+    "explicacao_erro": "Aplique a distributiva para conferir.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q143",
+    "habilidade": "9A1.6",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O triplo do quadrado de um número positivo x é 48.",
+    "passos": [
+      "Quanto vale x²?",
+      "Quanto vale o número positivo x?"
+    ],
+    "correta": [
+      "16",
+      "4"
+    ],
+    "conta": "48 / 3 / 4",
+    "explicacao_acerto": "Correto! x² = 48 ÷ 3 = 16; x = 4.",
+    "explicacao_erro": "Divida 48 por 3 e tire a raiz.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q144",
+    "habilidade": "9A1.6",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno escreveu os coeficientes de x² + 7 = 0. Em qual linha está o erro?",
+    "linhas": [
+      "a = 1",
+      "b = 0",
+      "c = −7"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O termo constante é +7, não −7.",
+    "explicacao_erro": "Preserve o sinal original de 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

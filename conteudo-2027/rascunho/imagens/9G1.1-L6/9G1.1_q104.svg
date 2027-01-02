@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222" role="img" aria-label="Isometria.">
+  <rect width="400" height="222" fill="#ffffff"/>
+  <rect x="20.0" y="36" width="180.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Propriedade</text>
+  <rect x="200.0" y="36" width="180.0" height="40" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="61.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Muda?</text>
+  <rect x="20.0" y="76" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Forma</text>
+  <rect x="200.0" y="76" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="101.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Não</text>
+  <rect x="20.0" y="116" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Tamanho</text>
+  <rect x="200.0" y="116" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="141.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Não</text>
+  <rect x="20.0" y="156" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="110.0" y="181.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">Posição</text>
+  <rect x="200.0" y="156" width="180.0" height="40" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <text x="290.0" y="181.0" font-family="sans-serif" font-size="14" font-weight="normal" fill="#1a1f36" text-anchor="middle">?</text>
+</svg>

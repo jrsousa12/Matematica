@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "9A2.5_q098",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um táxi cobra R$ 6 fixos mais R$ 3 por km rodado (tabela). Quantos km foram rodados em uma corrida de R$ 30?",
+    "alternativas": [
+      "6 km",
+      "8 km",
+      "10 km",
+      "12 km"
+    ],
+    "correta": "B",
+    "conta": "(30 - 6) / 3",
+    "explicacao_alternativas": {
+      "A": "Dá R$ 24.",
+      "C": "Ignorou a bandeirada.",
+      "D": "Dá R$ 42."
+    },
+    "explicacao_acerto": "Correto! 3x + 6 = 30 → 3x = 24 → x = 8 km.",
+    "explicacao_erro": "Subtraia a taxa fixa de R$ 30 e divida por 3.",
+    "imagem": {
+      "descricao": "Tabela com taxa fixa R$ 6, R$ 3 por km e total R$ 30.",
+      "arquivo": "9A2.5_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q099",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada distância x (cartões) ao custo C(x) = 4x + 5.",
+    "correta": [
+      [
+        "0 km",
+        "R$ 5"
+      ],
+      [
+        "2 km",
+        "R$ 13"
+      ],
+      [
+        "5 km",
+        "R$ 25"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Substitua cada distância em 4x + 5.",
+    "explicacao_erro": "Multiplique por 4 e some 5.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três distâncias em km.",
+      "arquivo": "9A2.5_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q100",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma caixa d'água com 500 L esvazia a 20 L/min (tabela). Quantos litros restam após 10 min?",
+    "alternativas": [
+      "300 L",
+      "200 L",
+      "400 L",
+      "350 L"
+    ],
+    "correta": "A",
+    "conta": "500 - 20 * 10",
+    "explicacao_alternativas": {
+      "B": "É o que saiu.",
+      "C": "Fez 5 min.",
+      "D": "Erro de conta."
+    },
+    "explicacao_acerto": "Correto! 500 − 20 · 10 = 300 L.",
+    "explicacao_erro": "Subtraia 20 × 10 de 500.",
+    "imagem": {
+      "descricao": "Tabela com volume inicial 500 L e vazão 20 L/min.",
+      "arquivo": "9A2.5_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q101",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada função de custo (cartões) ao seu valor fixo (quando x = 0).",
+    "correta": [
+      [
+        "C(x) = 5x + 12",
+        "R$ 12"
+      ],
+      [
+        "C(x) = 2x + 30",
+        "R$ 30"
+      ],
+      [
+        "C(x) = 10x",
+        "R$ 0"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O valor fixo é o termo independente b.",
+    "explicacao_erro": "Substitua x por 0.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três funções de custo.",
+      "arquivo": "9A2.5_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q102",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tempo t (cartões) à temperatura T(t) = 20 + 2t (°C).",
+    "correta": [
+      [
+        "t = 0 h",
+        "20 °C"
+      ],
+      [
+        "t = 3 h",
+        "26 °C"
+      ],
+      [
+        "t = 5 h",
+        "30 °C"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 20+0=20, 20+6=26 e 20+10=30.",
+    "explicacao_erro": "Multiplique t por 2 e some 20.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três tempos em horas.",
+      "arquivo": "9A2.5_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q103",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou o preço de 3 camisetas em C(x) = 25x + 10 (passos). Onde está o erro?",
+    "linhas": [
+      "Substituir x por 3",
+      "C(3) = 25 · 3 + 10 = 75 + 10",
+      "Resultado: R$ 105"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 75 + 10 = R$ 85, não R$ 105.",
+    "explicacao_erro": "Refaça a soma 75 + 10.",
+    "imagem": {
+      "descricao": "Quadro com três linhas calculando C(3).",
+      "arquivo": "9A2.5_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q104",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma academia cobra R$ 50 de matrícula mais R$ 80 por mês (tabela). Em 3 meses, o total pago é R$ ___.",
+    "alternativas": [
+      "240",
+      "230",
+      "290",
+      "390"
+    ],
+    "correta": "C",
+    "conta": "50 + 80 * 3",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a matrícula.",
+      "B": "Inverteu fixo e mensal.",
+      "D": "Fez 3·130."
+    },
+    "explicacao_acerto": "Correto! 50 + 80 · 3 = 50 + 240 = R$ 290.",
+    "explicacao_erro": "Multiplique a mensalidade por 3 e some a matrícula.",
+    "imagem": {
+      "descricao": "Tabela com matrícula R$ 50, mensalidade R$ 80 e 3 meses.",
+      "arquivo": "9A2.5_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q105",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um encanador cobra R$ 40 pela visita e R$ 60 por hora (tabela). Em 2 horas, ele cobra R$ ___.",
+    "alternativas": [
+      "120",
+      "160",
+      "140",
+      "200"
+    ],
+    "correta": "B",
+    "conta": "40 + 60 * 2",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a visita.",
+      "C": "Inverteu os valores.",
+      "D": "Fez 2·100."
+    },
+    "explicacao_acerto": "Correto! 40 + 60 · 2 = R$ 160.",
+    "explicacao_erro": "Use C(h) = 60h + 40.",
+    "imagem": {
+      "descricao": "Tabela com visita R$ 40, hora R$ 60 e tempo 2 h.",
+      "arquivo": "9A2.5_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q106",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada função afim (cartões) à sua taxa de variação por unidade.",
+    "correta": [
+      [
+        "y = 5x + 10",
+        "+5"
+      ],
+      [
+        "y = −3x + 20",
+        "−3"
+      ],
+      [
+        "y = 2x − 1",
+        "+2"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A taxa de variação é o coeficiente de x.",
+    "explicacao_erro": "Leia o número que multiplica x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três funções afins.",
+      "arquivo": "9A2.5_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q107",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os planos (cartões) do mais barato para o mais caro para uso de 5 horas.",
+    "correta": [
+      "Plano R$ 10 por hora",
+      "Plano R$ 8 por hora + R$ 15 fixos",
+      "Plano R$ 12 por hora",
+      "Plano R$ 10 por hora + R$ 20 fixos"
+    ],
+    "explicacao_acerto": "Correto! Para 5 h: R$ 50 < R$ 55 < R$ 60 < R$ 70.",
+    "explicacao_erro": "Calcule o custo total em 5 h para cada plano.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro planos de aluguel.",
+      "arquivo": "9A2.5_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q108",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um reservatório (tabela) tinha 200 L e recebe 15 L por minuto. Em quanto tempo atingirá 350 L?",
+    "alternativas": [
+      "5 min",
+      "8 min",
+      "12 min",
+      "10 min"
+    ],
+    "correta": "D",
+    "conta": "(350 - 200) / 15",
+    "explicacao_alternativas": {
+      "A": "Dá 275 L.",
+      "B": "Dá 320 L.",
+      "C": "Dá 380 L."
+    },
+    "explicacao_acerto": "Correto! (350 − 200) / 15 = 150 / 15 = 10 min.",
+    "explicacao_erro": "Subtraia o volume inicial e divida pela vazão.",
+    "imagem": {
+      "descricao": "Tabela com inicial 200 L, vazão 15 L/min e meta 350 L.",
+      "arquivo": "9A2.5_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q109",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma fábrica tem custo fixo de R$ 100 mais R$ 5 por peça produzida.",
+    "passos": [
+      "Qual é o custo para produzir 10 peças em reais?",
+      "Qual é o custo para produzir 20 peças em reais?"
+    ],
+    "correta": [
+      "150",
+      "200"
+    ],
+    "conta": "100 + 5 * 20",
+    "explicacao_acerto": "Correto! C(10) = 150 e C(20) = 200.",
+    "explicacao_erro": "Multiplique o número de peças por 5 e some 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q110",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Dois planos de estacionamento (tabela): A cobra R$ 10 fixos + R$ 4/h; B cobra R$ 6/h sem taxa fixa.",
+    "passos": [
+      "Para quantas horas os dois planos custam igual?",
+      "Qual é esse custo igual em reais?"
+    ],
+    "correta": [
+      "5",
+      "30"
+    ],
+    "conta": "6 * 10 / (6 - 4)",
+    "explicacao_acerto": "Correto! 10 + 4h = 6h → 2h = 10 → h = 5; custo = R$ 30.",
+    "explicacao_erro": "Iguale as duas funções e resolva para h.",
+    "imagem": {
+      "descricao": "Tabela comparando plano A e plano B.",
+      "arquivo": "9A2.5_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q111",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma bateria em 100% (tabela) descarrega 5% por hora. Ela zera (0%) em ___ horas.",
+    "alternativas": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "correta": "C",
+    "conta": "100 / 5",
+    "explicacao_alternativas": {
+      "A": "Restam 50%.",
+      "B": "Restam 25%.",
+      "D": "Passou de zero."
+    },
+    "explicacao_acerto": "Correto! 100 − 5t = 0 → t = 20 h.",
+    "explicacao_erro": "Divida 100 por 5.",
+    "imagem": {
+      "descricao": "Tabela com carga inicial 100% e descarga 5%/h.",
+      "arquivo": "9A2.5_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q112",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um vendedor ganha R$ 1 000 fixos + R$ 50 por venda (passos). Onde está o erro para 4 vendas?",
+    "linhas": [
+      "Função: S(x) = 1 000 + 50x",
+      "Substituir: S(4) = 1 000 · 4 + 50",
+      "Total: R$ 4 050"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Ele multiplicou o salário fixo por 4 em vez das vendas: 1 000 + 50·4 = R$ 1 200.",
+    "explicacao_erro": "O valor por venda é que multiplica x.",
+    "imagem": {
+      "descricao": "Quadro com três linhas calculando salário do vendedor.",
+      "arquivo": "9A2.5_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q113",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A água de um aquecedor está a 25 °C e aquece 3 °C por minuto.",
+    "passos": [
+      "Qual é a temperatura após 5 minutos em °C?",
+      "Qual é a temperatura após 10 minutos em °C?"
+    ],
+    "correta": [
+      "40",
+      "55"
+    ],
+    "conta": "25 + 3 * 10",
+    "explicacao_acerto": "Correto! 25 + 15 = 40 °C e 25 + 30 = 55 °C.",
+    "explicacao_erro": "Multiplique o tempo por 3 e some 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q114",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para descobrir quando uma função afim decrescente y = 100 − 4x chega a zero.",
+    "correta": [
+      "Escrever a equação 100 − 4x igualada a zero",
+      "Isolar o termo com x",
+      "Dividir 100 por 4",
+      "Concluir o valor de x"
+    ],
+    "explicacao_acerto": "Correto! x = 25.",
+    "explicacao_erro": "Comece igualando a função a zero.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com passos para achar o zero de 100 − 4x.",
+      "arquivo": "9A2.5_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q115",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada quantidade de cadernos ao preço total P(x) = 8x.",
+    "correta": [
+      [
+        "2 cadernos",
+        "R$ 16"
+      ],
+      [
+        "4 cadernos",
+        "R$ 32"
+      ],
+      [
+        "7 cadernos",
+        "R$ 56"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique por 8.",
+    "explicacao_erro": "Use P(x) = 8x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q116",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja o custo de uma corrida com bandeirada R$ 5 e R$ 2/km para 6 km. Onde está o erro?",
+    "linhas": [
+      "Função: C(x) = 5 + 2x",
+      "Para x = 6: C(6) = 5 + 2 · 6",
+      "Resultado: 7 · 6 = R$ 42"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Multiplica-se primeiro: 5 + 12 = R$ 17.",
+    "explicacao_erro": "Respeite a ordem das operações.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q117",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno modelou um tanque que começa com 80 L e perde 4 L por minuto (passos). Onde está o erro?",
+    "linhas": [
+      "Volume inicial: 80 L",
+      "Variação por minuto: perda de 4 L",
+      "Função: V(t) = 80 + 4t"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Como perde água, o sinal deve ser negativo: V(t) = 80 − 4t.",
+    "explicacao_erro": "Perda indica taxa de variação negativa.",
+    "imagem": {
+      "descricao": "Quadro modelando esvaziamento de tanque de 80 L.",
+      "arquivo": "9A2.5_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q118",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O preço de um frete é R$ 20 fixos mais R$ 3 por quilograma.",
+    "passos": [
+      "Quanto custa enviar 4 kg em reais?",
+      "Quanto custa enviar 10 kg em reais?"
+    ],
+    "correta": [
+      "32",
+      "50"
+    ],
+    "conta": "20 + 3 * 10",
+    "explicacao_acerto": "Correto! 20 + 12 = R$ 32 e 20 + 30 = R$ 50.",
+    "explicacao_erro": "Multiplique o peso por 3 e some 20.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q119",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma empresa tem receita R(x) = 30x e custo C(x) = 10x + 200 (tabela).",
+    "passos": [
+      "Para quantas unidades o lucro é zero (R = C)?",
+      "Qual é a receita nesse ponto em reais?"
+    ],
+    "correta": [
+      "10",
+      "300"
+    ],
+    "conta": "30 * 200 / (30 - 10)",
+    "explicacao_acerto": "Correto! 30x = 10x + 200 → 20x = 200 → x = 10; R(10) = R$ 300.",
+    "explicacao_erro": "Iguale R(x) e C(x).",
+    "imagem": {
+      "descricao": "Tabela com receita 30x e custo 10x + 200.",
+      "arquivo": "9A2.5_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q120",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se um litro de suco custa R$ 7, qual é o preço de 5 litros?",
+    "alternativas": [
+      "R$ 30",
+      "R$ 35",
+      "R$ 40",
+      "R$ 42"
+    ],
+    "correta": "B",
+    "conta": "7 * 5",
+    "explicacao_alternativas": {
+      "A": "7·4+2.",
+      "C": "5·8.",
+      "D": "7·6."
+    },
+    "explicacao_acerto": "Correto! 7 · 5 = R$ 35.",
+    "explicacao_erro": "Multiplique 7 por 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q121",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os valores de C(x) = 10 + 5x para x = 0, x = 2, x = 4 e x = 6, do menor para o maior.",
+    "correta": [
+      "Custo para 0 itens",
+      "Custo para 2 itens",
+      "Custo para 4 itens",
+      "Custo para 6 itens"
+    ],
+    "explicacao_acerto": "Correto! R$ 10 < R$ 20 < R$ 30 < R$ 40.",
+    "explicacao_erro": "Como a taxa é positiva, mais itens custam mais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q122",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma planta com 12 cm cresce 3 cm por semana (tabela). Ela atingirá 30 cm na semana ___.",
+    "alternativas": [
+      "6",
+      "5",
+      "7",
+      "10"
+    ],
+    "correta": "A",
+    "conta": "(30 - 12) / 3",
+    "explicacao_alternativas": {
+      "B": "Dá 27 cm.",
+      "C": "Dá 33 cm.",
+      "D": "Ignorou os 12 cm."
+    },
+    "explicacao_acerto": "Correto! (30 − 12) / 3 = 18 / 3 = 6 semanas.",
+    "explicacao_erro": "Subtraia a altura inicial de 30 e divida por 3.",
+    "imagem": {
+      "descricao": "Tabela com altura inicial 12 cm, crescimento 3 cm/sem e meta 30 cm.",
+      "arquivo": "9A2.5_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q123",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma função afim de custo C(x) = ax + b, o valor pago quando não há consumo (x = 0) é ___.",
+    "alternativas": [
+      "a",
+      "b",
+      "x",
+      "a + b"
+    ],
+    "correta": "B",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "É a taxa variável.",
+      "C": "É zero.",
+      "D": "Seria para x = 1."
+    },
+    "explicacao_acerto": "Correto! C(0) = a · 0 + b = b.",
+    "explicacao_erro": "Substitua x por 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q124",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada número de dias ao aluguel de uma ferramenta a R$ 25 por dia.",
+    "correta": [
+      [
+        "1 dia",
+        "R$ 25"
+      ],
+      [
+        "3 dias",
+        "R$ 75"
+      ],
+      [
+        "4 dias",
+        "R$ 100"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Multiplique o número de dias por 25.",
+    "explicacao_erro": "Use C(d) = 25d.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q125",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para resolver um problema de função afim.",
+    "correta": [
+      "Identificar o valor fixo e a taxa por unidade",
+      "Escrever a função f(x) = ax + b",
+      "Substituir o dado fornecido",
+      "Calcular e interpretar a resposta"
+    ],
+    "explicacao_acerto": "Correto! Roteiro claro e direto.",
+    "explicacao_erro": "Comece identificando fixo e taxa variável.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q126",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os volumes de um tanque que esvazia (V = 100 − 10t) nos tempos 0, 2, 5 e 8 min, do maior para o menor.",
+    "correta": [
+      "No instante 0 min",
+      "No instante 2 min",
+      "No instante 5 min",
+      "No instante 8 min"
+    ],
+    "explicacao_acerto": "Correto! 100 L > 80 L > 50 L > 20 L.",
+    "explicacao_erro": "O volume diminui conforme o tempo passa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q127",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma cópia custa R$ 0,50. Quanto custam 20 cópias?",
+    "alternativas": [
+      "R$ 5",
+      "R$ 8",
+      "R$ 15",
+      "R$ 10"
+    ],
+    "correta": "D",
+    "conta": "0,5 * 20",
+    "explicacao_alternativas": {
+      "A": "10 cópias.",
+      "B": "16 cópias.",
+      "C": "30 cópias."
+    },
+    "explicacao_acerto": "Correto! 20 · 0,50 = R$ 10.",
+    "explicacao_erro": "Metade de 20 é 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q128",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno achou o tempo para uma dívida de R$ 300 ser quitada pagando R$ 60/mês (passos). Onde está o erro?",
+    "linhas": [
+      "Função: D(m) = 300 − 60m",
+      "Igualar a zero: 300 − 60m = 0",
+      "Resultado: m = 3 meses"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 300 ÷ 60 = 5 meses, não 3 meses.",
+    "explicacao_erro": "Refaça 300 ÷ 60.",
+    "imagem": {
+      "descricao": "Quadro resolvendo D(m) = 300 − 60m = 0.",
+      "arquivo": "9A2.5_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q129",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ciclista mantém velocidade constante de 15 km/h. Em 4 horas percorre ___ km.",
+    "alternativas": [
+      "30",
+      "45",
+      "60",
+      "75"
+    ],
+    "correta": "C",
+    "conta": "15 * 4",
+    "explicacao_alternativas": {
+      "A": "2 h.",
+      "B": "3 h.",
+      "D": "5 h."
+    },
+    "explicacao_acerto": "Correto! 15 · 4 = 60 km.",
+    "explicacao_erro": "Use d = 15 · t.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q130",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Veja a taxa de crescimento de uma árvore que foi de 10 cm para 22 cm em 3 meses (passos). Onde está o erro?",
+    "linhas": [
+      "Aumento total: 22 − 10 = 12 cm",
+      "Tempo: 3 meses",
+      "Taxa mensal: 12 · 3 = 36 cm/mês"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Deve-se dividir por 3 (12 ÷ 3 = 4 cm/mês), não multiplicar.",
+    "explicacao_erro": "Taxa é variação dividida pelo tempo.",
+    "imagem": {
+      "descricao": "Quadro calculando taxa de crescimento da árvore.",
+      "arquivo": "9A2.5_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q131",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um estacionamento cobra R$ 8 pela 1ª hora e R$ 5 por hora extra. Veja a conta para 3 horas totais. Em qual linha está o erro?",
+    "linhas": [
+      "Total de horas: 3",
+      "Horas extras: 2",
+      "Custo: 8 + 5 · 3 = R$ 23"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Como são apenas 2 horas extras, o certo é 8 + 5 · 2 = R$ 18.",
+    "explicacao_erro": "Multiplique R$ 5 pelas horas extras (2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q132",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma viagem a 80 km/h, a distância percorrida em 3 horas é ___ km.",
+    "alternativas": [
+      "160",
+      "200",
+      "220",
+      "240"
+    ],
+    "correta": "D",
+    "conta": "80 * 3",
+    "explicacao_alternativas": {
+      "A": "2 h.",
+      "B": "2,5 h.",
+      "C": "Valor errado."
+    },
+    "explicacao_acerto": "Correto! 80 · 3 = 240 km.",
+    "explicacao_erro": "Multiplique 80 por 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q133",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A temperatura (tabela) cai 2 °C por hora a partir de 16 °C. Qual é a temperatura após 10 horas?",
+    "alternativas": [
+      "0 °C",
+      "−4 °C",
+      "−2 °C",
+      "4 °C"
+    ],
+    "correta": "B",
+    "conta": "16 - 2 * 10",
+    "explicacao_alternativas": {
+      "A": "Após 8 h.",
+      "C": "Após 9 h.",
+      "D": "Após 6 h."
+    },
+    "explicacao_acerto": "Correto! 16 − 2 · 10 = 16 − 20 = −4 °C.",
+    "explicacao_erro": "Subtraia 20 de 16.",
+    "imagem": {
+      "descricao": "Tabela com temperatura inicial 16 °C e queda de 2 °C/h.",
+      "arquivo": "9A2.5_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q134",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um cofrinho começa com R$ 50 e recebe R$ 20 por semana.",
+    "passos": [
+      "Quanto haverá após 4 semanas em reais?",
+      "Em quantas semanas haverá R$ 190?"
+    ],
+    "correta": [
+      "130",
+      "7"
+    ],
+    "conta": "(190 - 50) / 20",
+    "explicacao_acerto": "Correto! 50 + 80 = 130; (190 − 50) / 20 = 7 semanas.",
+    "explicacao_erro": "Use S(t) = 50 + 20t.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q135",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada contexto (cartões) à função afim que o modela.",
+    "correta": [
+      [
+        "Inicial 100, soma 10 por hora",
+        "y = 100 + 10x"
+      ],
+      [
+        "Inicial 100, perde 10 por hora",
+        "y = 100 − 10x"
+      ],
+      [
+        "Sem inicial, soma 10 por hora",
+        "y = 10x"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Sinais e valor inicial correspondem a cada caso.",
+    "explicacao_erro": "Observe se cresce ou diminui e se há valor fixo.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três contextos lineares.",
+      "arquivo": "9A2.5_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q136",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma vela de 20 cm (tabela) queima 2 cm por hora. Após quantas horas terá 8 cm?",
+    "alternativas": [
+      "6 h",
+      "4 h",
+      "8 h",
+      "10 h"
+    ],
+    "correta": "A",
+    "conta": "(20 - 8) / 2",
+    "explicacao_alternativas": {
+      "B": "Teria 12 cm.",
+      "C": "Teria 4 cm.",
+      "D": "Acaba a vela."
+    },
+    "explicacao_acerto": "Correto! 20 − 2t = 8 → 2t = 12 → t = 6 h.",
+    "explicacao_erro": "Calcule (20 − 8) ÷ 2.",
+    "imagem": {
+      "descricao": "Tabela com vela de 20 cm queimando 2 cm/h até 8 cm.",
+      "arquivo": "9A2.5_q136.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q137",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um plano de internet cobra R$ 70 fixos por mês até 100 GB. Acima disso, cobra R$ 5 por GB extra. Quanto paga quem usa 106 GB?",
+    "alternativas": [
+      "R$ 75",
+      "R$ 85",
+      "R$ 95",
+      "R$ 100"
+    ],
+    "correta": "D",
+    "conta": "70 + 6 * 5",
+    "explicacao_alternativas": {
+      "A": "1 GB extra.",
+      "B": "3 GB extras.",
+      "C": "5 GB extras."
+    },
+    "explicacao_acerto": "Correto! 6 GB extras × 5 = 30; 70 + 30 = R$ 100.",
+    "explicacao_erro": "Subtraia 100 de 106 para achar os GB extras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q138",
+    "habilidade": "9A2.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função ao seu valor em x = 2.",
+    "correta": [
+      [
+        "f(x) = x + 3",
+        "5"
+      ],
+      [
+        "f(x) = 3x + 1",
+        "7"
+      ],
+      [
+        "f(x) = 5x − 1",
+        "9"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 2+3=5, 6+1=7 e 10−1=9.",
+    "explicacao_erro": "Substitua x por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q139",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as distâncias percorridas a 60 km/h do menor para o maior tempo.",
+    "correta": [
+      "1 hora",
+      "2 horas",
+      "3 horas",
+      "5 horas"
+    ],
+    "explicacao_acerto": "Correto! 60 < 120 < 180 < 300 km.",
+    "explicacao_erro": "Quanto maior o tempo, maior a distância.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q140",
+    "habilidade": "9A2.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno verificou quando P(x) = 40 − 5x fica igual a 15 (passos). Onde está o erro?",
+    "linhas": [
+      "Equação: 40 − 5x = 15",
+      "Isolar: 5x = 40 + 15 = 55",
+      "Resultado: x = 11"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Deve-se subtrair 15: 5x = 40 − 15 = 25 → x = 5.",
+    "explicacao_erro": "Confira o sinal ao isolar 5x.",
+    "imagem": {
+      "descricao": "Quadro resolvendo 40 − 5x = 15.",
+      "arquivo": "9A2.5_q140.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q141",
+    "habilidade": "9A2.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma torneira enche um balde a 3 L por minuto. Em 6 minutos há quantos litros?",
+    "alternativas": [
+      "9 L",
+      "12 L",
+      "18 L",
+      "21 L"
+    ],
+    "correta": "C",
+    "conta": "3 * 6",
+    "explicacao_alternativas": {
+      "A": "3 min.",
+      "B": "4 min.",
+      "D": "7 min."
+    },
+    "explicacao_acerto": "Correto! 3 · 6 = 18 L.",
+    "explicacao_erro": "Multiplique 3 por 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q142",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Cada ingresso de cinema custa R$ 15.",
+    "passos": [
+      "Quanto custam 2 ingressos em reais?",
+      "Quanto custam 5 ingressos em reais?"
+    ],
+    "correta": [
+      "30",
+      "75"
+    ],
+    "conta": "15 * 5",
+    "explicacao_acerto": "Correto! 2·15 = 30 e 5·15 = 75.",
+    "explicacao_erro": "Multiplique a quantidade por 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q143",
+    "habilidade": "9A2.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma barra de gelo de 600 g derrete a 30 g por minuto (tabela).",
+    "passos": [
+      "Qual é a massa após 5 minutos em gramas?",
+      "Em quantos minutos ela derrete completamente?"
+    ],
+    "correta": [
+      "450",
+      "20"
+    ],
+    "conta": "600 / 30",
+    "explicacao_acerto": "Correto! 600 − 150 = 450 g; 600 / 30 = 20 min.",
+    "explicacao_erro": "Use M(t) = 600 − 30t.",
+    "imagem": {
+      "descricao": "Tabela com massa inicial 600 g e taxa −30 g/min.",
+      "arquivo": "9A2.5_q143.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q144",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um carro percorre 12 km com 1 litro de gasolina. Com 10 litros percorre ___ km.",
+    "alternativas": [
+      "120",
+      "100",
+      "22",
+      "112"
+    ],
+    "correta": "A",
+    "conta": "12 * 10",
+    "explicacao_alternativas": {
+      "B": "Fez 10·10.",
+      "C": "Somou.",
+      "D": "Valor errado."
+    },
+    "explicacao_acerto": "Correto! 12 · 10 = 120 km.",
+    "explicacao_erro": "Multiplique 12 por 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q145",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene as situações pela taxa de variação por hora, da mais negativa para a mais positiva.",
+    "correta": [
+      "Perda de 10 L por hora",
+      "Perda de 2 L por hora",
+      "Estável (0 L por hora)",
+      "Ganho de 5 L por hora"
+    ],
+    "explicacao_acerto": "Correto! −10 < −2 < 0 < +5.",
+    "explicacao_erro": "Compare os números com sinal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q146",
+    "habilidade": "9A2.5",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A conta de água cobra R$ 35 fixos mais R$ 4 por m³ consumido. Para 5 m³, a conta é R$ ___.",
+    "alternativas": [
+      "55",
+      "20",
+      "39",
+      "75"
+    ],
+    "correta": "A",
+    "conta": "35 + 4 * 5",
+    "explicacao_alternativas": {
+      "B": "Esqueceu a taxa fixa.",
+      "C": "Somou 35 + 4.",
+      "D": "Fez 10 m³."
+    },
+    "explicacao_acerto": "Correto! 35 + 20 = R$ 55.",
+    "explicacao_erro": "Multiplique 4 por 5 e some 35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q147",
+    "habilidade": "9A2.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de f(x) = 2x + 1 para x igual a 0, 1, 2 e 3, do menor para o maior.",
+    "correta": [
+      "Para entrada zero",
+      "Para entrada um",
+      "Para entrada dois",
+      "Para entrada três"
+    ],
+    "explicacao_acerto": "Correto! 1 < 3 < 5 < 7.",
+    "explicacao_erro": "Como a = 2 > 0, a função é crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

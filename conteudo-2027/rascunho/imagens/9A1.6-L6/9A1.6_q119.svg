@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 198" role="img" aria-label="Situações.">
+  <rect width="400" height="198" fill="#ffffff"/>
+  <rect x="20.0" y="20.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="48.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Triplo de x² = 75</text>
+  <rect x="20.0" y="76.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="104.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Área do quadrado = 64</text>
+  <rect x="20.0" y="132.0" width="360.0" height="46" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="160.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36" text-anchor="middle">Produto de x e (x − 1) = 12</text>
+</svg>

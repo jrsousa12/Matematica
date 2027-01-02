@@ -1,0 +1,1390 @@
+[
+  {
+    "id": "9A1.8_q086",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra valores de uma função afim. Sua lei de formação é f(x) = ___.",
+    "alternativas": [
+      "x + 2",
+      "3x + 1",
+      "2x + 1",
+      "2x + 3"
+    ],
+    "correta": "D",
+    "conta": "2 * 2 + 3",
+    "explicacao_alternativas": {
+      "A": "Para x=0 dá 2.",
+      "B": "Para x=0 dá 1.",
+      "C": "Para x=0 dá 1."
+    },
+    "explicacao_acerto": "Correto! Para x = 0, f(0) = 3; cresce de 2 em 2, logo f(x) = 2x + 3.",
+    "explicacao_erro": "Observe o valor em x = 0 e a variação constante.",
+    "imagem": {
+      "descricao": "Tabela com x=0,1,2 e f(x)=3,5,7.",
+      "arquivo": "9A1.8_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q087",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Complete mentalmente os valores da função quadrática f(x) = x² (tabela).",
+    "passos": [
+      "Quanto vale f(3)?",
+      "Quanto vale f(4)?"
+    ],
+    "correta": [
+      "9",
+      "16"
+    ],
+    "conta": "4 * 4",
+    "explicacao_acerto": "Correto! 3² = 9 e 4² = 16.",
+    "explicacao_erro": "Eleve cada valor de x ao quadrado.",
+    "imagem": {
+      "descricao": "Tabela de f(x) = x² para x = 1, 2, 3, 4.",
+      "arquivo": "9A1.8_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q088",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual gráfico corresponde à função f(x) = x² (tabela)?",
+    "alternativas": [
+      "Reta crescente",
+      "Reta horizontal",
+      "Reta vertical",
+      "Parábola"
+    ],
+    "correta": "D",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "É função afim.",
+      "B": "É função constante.",
+      "C": "Não é função."
+    },
+    "explicacao_acerto": "Correto! Toda função quadrática tem gráfico em parábola.",
+    "explicacao_erro": "Compare a variação não linear da tabela.",
+    "imagem": {
+      "descricao": "Tabela com pontos (−2, 4), (0, 0) e (2, 4).",
+      "arquivo": "9A1.8_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q089",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos (cartões) para construir uma tabela de valores de f(x) = 2x + 1.",
+    "correta": [
+      "Escolher valores para x",
+      "Substituir cada x na fórmula",
+      "Calcular o respectivo f(x)",
+      "Organizar os pares (x, f(x)) na tabela"
+    ],
+    "explicacao_acerto": "Correto! Da fórmula partimos para a tabela e depois para o gráfico.",
+    "explicacao_erro": "Comece escolhendo valores de x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas para montar tabela.",
+      "arquivo": "9A1.8_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q090",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno analisou a concavidade de f(x) = −x² + 4 (passos). Onde está o erro?",
+    "linhas": [
+      "Coeficiente a = −1",
+      "Como a ≠ 0, é quadrática",
+      "Logo, a parábola tem concavidade para cima"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Quando a < 0, a parábola abre para baixo.",
+    "explicacao_erro": "a > 0 abre para cima; a < 0 abre para baixo.",
+    "imagem": {
+      "descricao": "Quadro com três linhas sobre f(x) = −x² + 4.",
+      "arquivo": "9A1.8_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q091",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para a tabela de f(x) = 3x + 2, um aluno calculou f(2) (passos). Onde está o erro?",
+    "linhas": [
+      "Substituir x por 2",
+      "f(2) = 3 · 2 + 2 = 6 + 2",
+      "Logo, f(2) = 10"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 6 + 2 = 8, não 10.",
+    "explicacao_erro": "Refaça a soma final.",
+    "imagem": {
+      "descricao": "Quadro com cálculo de f(2) para 3x + 2.",
+      "arquivo": "9A1.8_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q092",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as saídas f(x) da função f(x) = x² + 1 (cartões) para x = 0, x = 1, x = 2 e x = 3.",
+    "correta": [
+      "Saída para entrada 0",
+      "Saída para entrada 1",
+      "Saída para entrada 2",
+      "Saída para entrada 3"
+    ],
+    "explicacao_acerto": "Correto! Os valores são 1 < 2 < 5 < 10.",
+    "explicacao_erro": "Calcule x² + 1 para cada entrada.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro entradas de f(x) = x² + 1.",
+      "arquivo": "9A1.8_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q093",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra pontos de uma função quadrática. Sua fórmula é f(x) = ___.",
+    "alternativas": [
+      "x² + 1",
+      "x² − 1",
+      "2x²",
+      "x²"
+    ],
+    "correta": "B",
+    "conta": "2 * 2 - 1",
+    "explicacao_alternativas": {
+      "A": "Para x=0 dá 1.",
+      "C": "Para x=0 dá 0.",
+      "D": "Para x=0 dá 0."
+    },
+    "explicacao_acerto": "Correto! f(0) = −1, f(1) = 0, f(2) = 3 → f(x) = x² − 1.",
+    "explicacao_erro": "Teste x = 0, 1 e 2 nas alternativas.",
+    "imagem": {
+      "descricao": "Tabela com pontos (0, −1), (1, 0) e (2, 3).",
+      "arquivo": "9A1.8_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q094",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na tabela de f(x) = 4x, o valor que falta para x = 3 é ___.",
+    "alternativas": [
+      "7",
+      "8",
+      "12",
+      "16"
+    ],
+    "correta": "C",
+    "conta": "4 * 3",
+    "explicacao_alternativas": {
+      "A": "Somou 4 + 3.",
+      "B": "Fez 4 · 2.",
+      "D": "Fez 4 · 4."
+    },
+    "explicacao_acerto": "Correto! 4 · 3 = 12.",
+    "explicacao_erro": "Multiplique x por 4.",
+    "imagem": {
+      "descricao": "Tabela de f(x) = 4x com x = 1, 2, 3.",
+      "arquivo": "9A1.8_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q095",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função (cartões) ao formato do seu gráfico.",
+    "correta": [
+      [
+        "f(x) = 2x + 1",
+        "Reta crescente"
+      ],
+      [
+        "f(x) = −x + 4",
+        "Reta decrescente"
+      ],
+      [
+        "f(x) = x² − 2",
+        "Parábola para cima"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Grau 1 é reta; grau 2 com a > 0 é parábola para cima.",
+    "explicacao_erro": "Observe o grau e o sinal do termo líder.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três leis de função.",
+      "arquivo": "9A1.8_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q096",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A área y de um quadrado em função do lado x (tabela) é representada por y = ___.",
+    "alternativas": [
+      "4x",
+      "x²",
+      "2x",
+      "x + 2"
+    ],
+    "correta": "B",
+    "conta": "3 * 3",
+    "explicacao_alternativas": {
+      "A": "É o perímetro.",
+      "C": "Dobro do lado.",
+      "D": "Soma."
+    },
+    "explicacao_acerto": "Correto! Área do quadrado = lado² = x².",
+    "explicacao_erro": "Verifique: 1→1, 2→4, 3→9.",
+    "imagem": {
+      "descricao": "Tabela com lado x e área y do quadrado.",
+      "arquivo": "9A1.8_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q097",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para desenhar o gráfico de f(x) = x + 5 a partir de um problema, ordene as representações (cartões) na ordem em que são usadas.",
+    "correta": [
+      "Situação em palavras",
+      "Lei algébrica",
+      "Tabela de pontos",
+      "Gráfico no plano"
+    ],
+    "explicacao_acerto": "Correto! Do texto para a fórmula, tabela e gráfico.",
+    "explicacao_erro": "Comece pela descrição em palavras.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro representações de função.",
+      "arquivo": "9A1.8_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q098",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função (cartões) ao seu valor em x = 0.",
+    "correta": [
+      [
+        "f(x) = x + 5",
+        "5"
+      ],
+      [
+        "f(x) = 2x − 3",
+        "−3"
+      ],
+      [
+        "f(x) = x² + 1",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! f(0) é sempre o termo independente.",
+    "explicacao_erro": "Substitua x por 0.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três funções.",
+      "arquivo": "9A1.8_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q099",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual função quadrática passa pelos pontos da tabela (0, 0), (1, 2) e (2, 8)?",
+    "alternativas": [
+      "x²",
+      "x² + 1",
+      "4x",
+      "2x²"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Para x=2 dá 4.",
+      "B": "Para x=0 dá 1.",
+      "C": "Para x=1 dá 4."
+    },
+    "explicacao_acerto": "Correto! 2·0²=0, 2·1²=2 e 2·2²=8.",
+    "explicacao_erro": "Teste os pontos em cada alternativa.",
+    "imagem": {
+      "descricao": "Tabela com pontos (0, 0), (1, 2) e (2, 8).",
+      "arquivo": "9A1.8_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q100",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O gráfico de toda função afim f(x) = ax + b é uma ___.",
+    "alternativas": [
+      "parábola",
+      "reta",
+      "circunferência",
+      "curva fechada"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É função quadrática.",
+      "C": "Não é função.",
+      "D": "Não é função."
+    },
+    "explicacao_acerto": "Correto! Toda função do 1º grau gera uma reta.",
+    "explicacao_erro": "A variação é constante.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q101",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno verificou se a tabela (0, 1), (1, 4), (2, 9) é função afim (passos). Onde está o erro?",
+    "linhas": [
+      "De x=0 para x=1, y subiu 3",
+      "De x=1 para x=2, y subiu 5",
+      "Logo, a tabela é de função afim"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! As variações 3 e 5 não são constantes, logo não é afim.",
+    "explicacao_erro": "Na função afim, o aumento de y para Δx=1 é sempre igual.",
+    "imagem": {
+      "descricao": "Quadro comparando variações de y na tabela.",
+      "arquivo": "9A1.8_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q102",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função ao seu tipo.",
+    "correta": [
+      [
+        "f(x) = 3x + 2",
+        "Afim"
+      ],
+      [
+        "f(x) = x² − 5",
+        "Quadrática"
+      ],
+      [
+        "f(x) = 7",
+        "Constante"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Classificação pelo grau de x.",
+    "explicacao_erro": "Observe o maior expoente de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q103",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um plano de celular cobra R$ 30 fixos mais R$ 2 por GB extra x. Qual função representa o custo?",
+    "alternativas": [
+      "C(x) = 2x + 30",
+      "C(x) = 30x + 2",
+      "C(x) = 32x",
+      "C(x) = 2x² + 30"
+    ],
+    "correta": "A",
+    "conta": "2 * 1 + 30",
+    "explicacao_alternativas": {
+      "B": "Inverteu fixo e variável.",
+      "C": "Somou as taxas.",
+      "D": "Não é quadrática."
+    },
+    "explicacao_acerto": "Correto! Taxa fixa é b = 30 e variável é a = 2.",
+    "explicacao_erro": "Monte C(x) = (por GB)·x + fixo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q104",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno achou f(−2) para f(x) = x² (passos). Onde está o erro?",
+    "linhas": [
+      "Substituir x por −2",
+      "f(−2) = (−2)² = −4",
+      "Ponto: (−2, −4)"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! (−2)² = +4, não −4.",
+    "explicacao_erro": "O quadrado de um número negativo é positivo.",
+    "imagem": {
+      "descricao": "Quadro com três linhas calculando f(−2) para x².",
+      "arquivo": "9A1.8_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q105",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos (cartões) de f(x) = −x + 6 do menor para o maior valor de f(x).",
+    "correta": [
+      "Ponto (5, 1)",
+      "Ponto (4, 2)",
+      "Ponto (2, 4)",
+      "Ponto (0, 6)"
+    ],
+    "explicacao_acerto": "Correto! As ordenadas são 1 < 2 < 4 < 6.",
+    "explicacao_erro": "Compare o segundo número de cada par.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro pontos de f(x) = −x + 6.",
+      "arquivo": "9A1.8_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q106",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A parábola da função f(x) = −2x² + 5 (tabela) tem concavidade voltada para ___.",
+    "alternativas": [
+      "cima",
+      "baixo",
+      "esquerda",
+      "direita"
+    ],
+    "correta": "B",
+    "conta": "-2",
+    "explicacao_alternativas": {
+      "A": "Teria a > 0.",
+      "C": "Não é função.",
+      "D": "Não é função."
+    },
+    "explicacao_acerto": "Correto! Como a = −2 < 0, abre para baixo.",
+    "explicacao_erro": "Olhe o sinal do coeficiente de x².",
+    "imagem": {
+      "descricao": "Tabela com coeficientes de f(x) = −2x² + 5.",
+      "arquivo": "9A1.8_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q107",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função f(x) = x² − 9, o gráfico corta o eixo y no ponto (0, ___).",
+    "alternativas": [
+      "9",
+      "3",
+      "−9",
+      "−3"
+    ],
+    "correta": "C",
+    "conta": "-9",
+    "explicacao_alternativas": {
+      "A": "Sinal trocado.",
+      "B": "É uma raiz.",
+      "D": "É uma raiz."
+    },
+    "explicacao_acerto": "Correto! f(0) = 0² − 9 = −9.",
+    "explicacao_erro": "No eixo y, x = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q108",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a leitura de um ponto na tabela onde x = 2 e f(x) = 7. Em qual linha está o erro?",
+    "linhas": [
+      "Entrada x = 2",
+      "Saída y = 7",
+      "Par ordenado: (7, 2)"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O par ordenado sempre é (x, y) = (2, 7).",
+    "explicacao_erro": "Primeiro vem x, depois y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q109",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela (0, 2), (1, 5), (2, 8), qual é a taxa de crescimento da função afim?",
+    "alternativas": [
+      "2",
+      "3",
+      "5",
+      "8"
+    ],
+    "correta": "B",
+    "conta": "5 - 2",
+    "explicacao_alternativas": {
+      "A": "É o valor inicial.",
+      "C": "É f(1).",
+      "D": "É f(2)."
+    },
+    "explicacao_acerto": "Correto! Cada +1 em x soma +3 em f(x).",
+    "explicacao_erro": "Calcule f(1) − f(0).",
+    "imagem": {
+      "descricao": "Tabela com pontos (0, 2), (1, 5) e (2, 8).",
+      "arquivo": "9A1.8_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q110",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que f(x) = 2x + 3 é função quadrática. Em qual linha está o erro?",
+    "linhas": [
+      "Coeficiente de x é 2",
+      "Termo independente é 3",
+      "Maior expoente é 1, logo é quadrática"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Expoente máximo 1 caracteriza função afim.",
+    "explicacao_erro": "Função quadrática exige termo x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q111",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra a função afim f(x) = 5x + 10 para aluguel de bike.",
+    "passos": [
+      "Qual é o custo fixo em reais (x = 0)?",
+      "Qual é o custo para x = 4 horas?"
+    ],
+    "correta": [
+      "10",
+      "30"
+    ],
+    "conta": "5 * 4 + 10",
+    "explicacao_acerto": "Correto! f(0) = 10 e f(4) = 20 + 10 = 30.",
+    "explicacao_erro": "Substitua x por 0 e depois por 4.",
+    "imagem": {
+      "descricao": "Tabela com horas x e custo f(x) = 5x + 10.",
+      "arquivo": "9A1.8_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q112",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as funções afins da que corta o eixo y mais abaixo para a mais acima.",
+    "correta": [
+      "f(x) = x − 4",
+      "f(x) = x − 1",
+      "f(x) = x + 2",
+      "f(x) = x + 5"
+    ],
+    "explicacao_acerto": "Correto! −4 < −1 < 2 < 5.",
+    "explicacao_erro": "Compare o termo independente b.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q113",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para f(x) = x² − 4, um aluno achou a raiz positiva. Em qual linha está o erro?",
+    "linhas": [
+      "Fazer x² − 4 = 0",
+      "Isolar: x² = 4",
+      "Raiz positiva: x = 4"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A raiz quadrada de 4 é 2, não 4.",
+    "explicacao_erro": "Refaça √4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q114",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Considere a função f(x) = 3x − 1.",
+    "passos": [
+      "Quanto vale f(1)?",
+      "Quanto vale f(5)?"
+    ],
+    "correta": [
+      "2",
+      "14"
+    ],
+    "conta": "3 * 5 - 1",
+    "explicacao_acerto": "Correto! f(1) = 2 e f(5) = 14.",
+    "explicacao_erro": "Substitua x na expressão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q115",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em f(x) = x² + 3, o vértice da parábola é:",
+    "alternativas": [
+      "(3, 0)",
+      "(0, −3)",
+      "(0, 3)",
+      "(1, 4)"
+    ],
+    "correta": "C",
+    "conta": "3",
+    "explicacao_alternativas": {
+      "A": "Eixos invertidos.",
+      "B": "Sinal errado.",
+      "D": "Não é o mínimo."
+    },
+    "explicacao_acerto": "Correto! O menor valor ocorre em x = 0, onde y = 3.",
+    "explicacao_erro": "Como x² ≥ 0, o mínimo é em x = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q116",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os valores de f(x) = 2x² para x positivos 1, 2, 3 e 4, do menor para o maior.",
+    "correta": [
+      "Entrada 1",
+      "Entrada 2",
+      "Entrada 3",
+      "Entrada 4"
+    ],
+    "explicacao_acerto": "Correto! 2 < 8 < 18 < 32.",
+    "explicacao_erro": "Para x > 0, 2x² é estritamente crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q117",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O gráfico de f(x) = 5 é:",
+    "alternativas": [
+      "reta horizontal em y = 5",
+      "reta vertical em x = 5",
+      "reta inclinada",
+      "parábola"
+    ],
+    "correta": "A",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "B": "Não é função.",
+      "C": "Teria a ≠ 0.",
+      "D": "Seria grau 2."
+    },
+    "explicacao_acerto": "Correto! Função constante gera reta horizontal.",
+    "explicacao_erro": "Para todo x, y vale 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q118",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tabela (cartões) à função que a gera.",
+    "correta": [
+      [
+        "(0,0), (1,1), (2,4)",
+        "f(x) = x²"
+      ],
+      [
+        "(0,0), (1,2), (2,4)",
+        "f(x) = 2x"
+      ],
+      [
+        "(0,1), (1,2), (2,3)",
+        "f(x) = x + 1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada conjunto de pontos satisfaz uma lei única.",
+    "explicacao_erro": "Teste x = 0, 1 e 2.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três tabelas curtas.",
+      "arquivo": "9A1.8_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q119",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Considere a função f(x) = x² − 2x (tabela).",
+    "passos": [
+      "Quanto vale f(0)?",
+      "Quanto vale f(3)?"
+    ],
+    "correta": [
+      "0",
+      "3"
+    ],
+    "conta": "3 * 3 - 2 * 3",
+    "explicacao_acerto": "Correto! f(0) = 0 e f(3) = 9 − 6 = 3.",
+    "explicacao_erro": "Substitua x na fórmula.",
+    "imagem": {
+      "descricao": "Tabela de f(x) = x² − 2x com entradas 0 e 3.",
+      "arquivo": "9A1.8_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q120",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual função abaixo é quadrática?",
+    "alternativas": [
+      "f(x) = 4x − 1",
+      "f(x) = 9",
+      "f(x) = 3x² + 2",
+      "f(x) = x / 2"
+    ],
+    "correta": "C",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "Afim.",
+      "B": "Constante.",
+      "D": "Afim."
+    },
+    "explicacao_acerto": "Correto! Possui o termo 3x².",
+    "explicacao_erro": "Procure o expoente 2 em x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q121",
+    "habilidade": "9A1.8",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno achou o zero (raiz) da função afim f(x) = 2x − 8 (passos). Onde está o erro?",
+    "linhas": [
+      "Igualar f(x) a zero: 2x − 8 = 0",
+      "Isolar 2x: 2x = 8",
+      "Dividir: x = 16"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ele multiplicou 8 por 2 em vez de dividir (x = 4).",
+    "explicacao_erro": "8 ÷ 2 = 4.",
+    "imagem": {
+      "descricao": "Quadro com três linhas achando o zero de 2x − 8.",
+      "arquivo": "9A1.8_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q122",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma bola lançada tem altura h(t) = 10t − 5t² (tabela), em metros, após t segundos.",
+    "passos": [
+      "Qual é a altura em t = 1 s?",
+      "Qual é a altura em t = 2 s?"
+    ],
+    "correta": [
+      "5",
+      "0"
+    ],
+    "conta": "10 * 2 - 5 * 4",
+    "explicacao_acerto": "Correto! h(1) = 5 m e h(2) = 20 − 20 = 0 m.",
+    "explicacao_erro": "Substitua t = 1 e t = 2 na expressão.",
+    "imagem": {
+      "descricao": "Tabela com tempo t e altura h(t) = 10t − 5t².",
+      "arquivo": "9A1.8_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q123",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos (1, 2), (2, 5), (3, 8) e (4, 11) da menor para a maior entrada x.",
+    "correta": [
+      "(1, 2)",
+      "(2, 5)",
+      "(3, 8)",
+      "(4, 11)"
+    ],
+    "explicacao_acerto": "Correto! 1 < 2 < 3 < 4.",
+    "explicacao_erro": "Compare o primeiro número de cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q124",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função afim f(x) = −2x + 6, o gráfico é uma reta ___.",
+    "alternativas": [
+      "crescente",
+      "horizontal",
+      "vertical",
+      "decrescente"
+    ],
+    "correta": "D",
+    "conta": "-2",
+    "explicacao_alternativas": {
+      "A": "Teria a > 0.",
+      "B": "Teria a = 0.",
+      "C": "Não é função."
+    },
+    "explicacao_acerto": "Correto! Como a = −2 < 0, a reta desce.",
+    "explicacao_erro": "Olhe o sinal de a.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q125",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada entrada x ao valor de f(x) = x² + 2.",
+    "correta": [
+      [
+        "x = 0",
+        "2"
+      ],
+      [
+        "x = 1",
+        "3"
+      ],
+      [
+        "x = 2",
+        "6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 0+2=2, 1+2=3 e 4+2=6.",
+    "explicacao_erro": "Eleve x ao quadrado e some 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q126",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função ao seu coeficiente a (de x ou x²).",
+    "correta": [
+      [
+        "f(x) = 4x + 1",
+        "4"
+      ],
+      [
+        "f(x) = −3x² + 2",
+        "−3"
+      ],
+      [
+        "f(x) = x² + 5",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! É o fator do termo de maior grau.",
+    "explicacao_erro": "Observe o número que multiplica x ou x².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q127",
+    "habilidade": "9A1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O gráfico de f(x) = x² + 1 tem concavidade voltada para ___.",
+    "alternativas": [
+      "cima",
+      "baixo",
+      "esquerda",
+      "direita"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Seria a < 0.",
+      "C": "Não é função.",
+      "D": "Não é função."
+    },
+    "explicacao_acerto": "Correto! a = 1 > 0 abre para cima.",
+    "explicacao_erro": "Compare o sinal de a com zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q128",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual ponto pertence à função f(x) = 2x + 3?",
+    "alternativas": [
+      "(1, 5)",
+      "(1, 4)",
+      "(0, 2)",
+      "(2, 5)"
+    ],
+    "correta": "A",
+    "conta": "2 * 1 + 3",
+    "explicacao_alternativas": {
+      "B": "2·1+3=5.",
+      "C": "f(0)=3.",
+      "D": "f(2)=7."
+    },
+    "explicacao_acerto": "Correto! f(1) = 2 · 1 + 3 = 5.",
+    "explicacao_erro": "Teste cada par na fórmula.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q129",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada situação (cartões) ao tipo de função que a modela.",
+    "correta": [
+      [
+        "Preço fixo + taxa por km",
+        "Função afim"
+      ],
+      [
+        "Área do quadrado pelo lado",
+        "Função quadrática"
+      ],
+      [
+        "Mensalidade única sem variável",
+        "Função constante"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Relação direta entre contexto e lei algébrica.",
+    "explicacao_erro": "Veja se a grandeza cresce linearmente, ao quadrado ou não muda.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três situações cotidianas.",
+      "arquivo": "9A1.8_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q130",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para f(x) = −x² + 9:",
+    "passos": [
+      "Quanto vale f(0)?",
+      "Quanto vale f(3)?"
+    ],
+    "correta": [
+      "9",
+      "0"
+    ],
+    "conta": "-9 + 9",
+    "explicacao_acerto": "Correto! f(0) = 9 e f(3) = −9 + 9 = 0.",
+    "explicacao_erro": "Primeiro eleve x ao quadrado, depois aplique o sinal −.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q131",
+    "habilidade": "9A1.8",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene as parábolas abertas para cima da mais aberta (menor |a|) para a mais estreita (maior |a|).",
+    "correta": [
+      "0,5x²",
+      "x²",
+      "2x²",
+      "5x²"
+    ],
+    "explicacao_acerto": "Correto! Quanto maior a, mais fechada (estreita) fica a parábola.",
+    "explicacao_erro": "Compare o coeficiente a.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q132",
+    "habilidade": "9A1.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função afim f(x) = x + 4, quanto vale f(6)?",
+    "alternativas": [
+      "10",
+      "24",
+      "2",
+      "6"
+    ],
+    "correta": "A",
+    "conta": "6 + 4",
+    "explicacao_alternativas": {
+      "B": "Multiplicou.",
+      "C": "Subtraiu.",
+      "D": "Esqueceu o 4."
+    },
+    "explicacao_acerto": "Correto! 6 + 4 = 10.",
+    "explicacao_erro": "Substitua x por 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q133",
+    "habilidade": "9A1.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada função ao seu zero (valor de x que dá f(x) = 0).",
+    "correta": [
+      [
+        "f(x) = x − 2",
+        "2"
+      ],
+      [
+        "f(x) = x + 4",
+        "−4"
+      ],
+      [
+        "f(x) = 3x − 15",
+        "5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Resolva f(x) = 0 em cada caso.",
+    "explicacao_erro": "Iguale a expressão a zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q134",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na função f(x) = 2x − 4:",
+    "passos": [
+      "Quanto vale f(0)?",
+      "Para qual valor de x temos f(x) = 0?"
+    ],
+    "correta": [
+      "-4",
+      "2"
+    ],
+    "conta": "4 / 2",
+    "explicacao_acerto": "Correto! f(0) = −4 e zero em x = 2.",
+    "explicacao_erro": "Calcule x = 0 e depois 2x − 4 = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.8_q135",
+    "habilidade": "9A1.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para f(x) = x + 10:",
+    "passos": [
+      "Quanto vale f(2)?",
+      "Quanto vale f(5)?"
+    ],
+    "correta": [
+      "12",
+      "15"
+    ],
+    "conta": "5 + 10",
+    "explicacao_acerto": "Correto! 2 + 10 = 12 e 5 + 10 = 15.",
+    "explicacao_erro": "Some 10 a cada valor de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

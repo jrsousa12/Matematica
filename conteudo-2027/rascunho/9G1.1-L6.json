@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "9G1.1_q099",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um ponto A(2, 3) e sua imagem A'(2, −3). Qual transformação ocorreu?",
+    "alternativas": [
+      "Translação para direita",
+      "Reflexão em relação ao eixo x",
+      "Reflexão em relação ao eixo y",
+      "Rotação de 180°"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Mudaria x.",
+      "C": "Inverteria x.",
+      "D": "Inverteria ambos."
+    },
+    "explicacao_acerto": "Correto! Manter x e trocar o sinal de y reflete no eixo x.",
+    "explicacao_erro": "Compare os sinais de (2, 3) e (2, −3).",
+    "imagem": {
+      "descricao": "Tabela comparando ponto original (2, 3) e imagem (2, −3).",
+      "arquivo": "9G1.1_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q100",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O ponto P(2, 5) sofre translação (+3 em x, −2 em y) (tabela).",
+    "passos": [
+      "Qual é a nova abscissa x' de P'?",
+      "Qual é a nova ordenada y' de P'?"
+    ],
+    "correta": [
+      "5",
+      "3"
+    ],
+    "conta": "5 - 2",
+    "explicacao_acerto": "Correto! x' = 2 + 3 = 5 e y' = 5 − 2 = 3.",
+    "explicacao_erro": "Some +3 em x e subtraia 2 de y.",
+    "imagem": {
+      "descricao": "Tabela com ponto P(2, 5) e vetor de translação (+3, −2).",
+      "arquivo": "9G1.1_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q101",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Refletindo o ponto (4, 1) em relação ao eixo y (tabela), obtemos ___.",
+    "alternativas": [
+      "(4, −1)",
+      "(−4, −1)",
+      "(1, 4)",
+      "(−4, 1)"
+    ],
+    "correta": "D",
+    "conta": "-4",
+    "explicacao_alternativas": {
+      "A": "Reflexão no eixo x.",
+      "B": "Rotação 180°.",
+      "C": "Troca de eixos."
+    },
+    "explicacao_acerto": "Correto! Reflexão no eixo y troca apenas o sinal de x.",
+    "explicacao_erro": "Em relação ao eixo y: (x, y) → (−x, y).",
+    "imagem": {
+      "descricao": "Tabela de reflexão em relação ao eixo y.",
+      "arquivo": "9G1.1_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q102",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos (cartões) para transladar um triângulo 4 unidades para a direita.",
+    "correta": [
+      "Identificar os vértices originais",
+      "Somar 4 à coordenada x de cada vértice",
+      "Marcar os novos pontos no plano",
+      "Ligar os novos pontos formando o triângulo"
+    ],
+    "explicacao_acerto": "Correto! Translação horizontal soma apenas em x.",
+    "explicacao_erro": "Comece pelos vértices originais.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas da translação.",
+      "arquivo": "9G1.1_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q103",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na tabela, um ponto (x, y) virou (−x, −y). Essa transformação é uma:",
+    "alternativas": [
+      "Rotação de 180° na origem",
+      "Translação horizontal",
+      "Reflexão só no eixo x",
+      "Reflexão só no eixo y"
+    ],
+    "correta": "A",
+    "conta": "180",
+    "explicacao_alternativas": {
+      "B": "Somaria constante.",
+      "C": "Manteria x.",
+      "D": "Manteria y."
+    },
+    "explicacao_acerto": "Correto! Inverter ambos os sinais gira o ponto 180° em torno da origem.",
+    "explicacao_erro": "Observe que x e y trocaram de sinal juntos.",
+    "imagem": {
+      "descricao": "Tabela com regra (x, y) → (−x, −y).",
+      "arquivo": "9G1.1_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q104",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na translação (tabela), a figura mantém forma e tamanho: apenas muda de ___.",
+    "alternativas": [
+      "posição",
+      "área",
+      "ângulo",
+      "perímetro"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Área não muda.",
+      "C": "Ângulos não mudam.",
+      "D": "Perímetro não muda."
+    },
+    "explicacao_acerto": "Correto! Translação é uma isometria que apenas desloca a figura.",
+    "explicacao_erro": "Isometrias preservam medidas.",
+    "imagem": {
+      "descricao": "Tabela listando propriedades preservadas na translação.",
+      "arquivo": "9G1.1_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q105",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os ângulos de rotação no sentido anti-horário (cartões) do menor giro até uma volta completa.",
+    "correta": [
+      "Um quarto de volta",
+      "Meia volta",
+      "Três quartos de volta",
+      "Volta completa"
+    ],
+    "explicacao_acerto": "Correto! 90° < 180° < 270° < 360°.",
+    "explicacao_erro": "Comece do menor giro.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com giros de rotação.",
+      "arquivo": "9G1.1_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q106",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno rotacionou P(3, 1) em 90° anti-horário em torno da origem (passos). Onde está o erro?",
+    "linhas": [
+      "Regra correta: (x, y) → (−y, x)",
+      "Aplicar em (3, 1): (−1, 3)",
+      "Resposta final: (1, −3)"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ele inverteu os sinais na linha 3: (1, −3) é sentido horário.",
+    "explicacao_erro": "No anti-horário de 90°, (3, 1) vai para (−1, 3).",
+    "imagem": {
+      "descricao": "Quadro com rotação de 90° do ponto (3, 1).",
+      "arquivo": "9G1.1_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q107",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A imagem de (5, 2) por reflexão no eixo x (tabela) é ___.",
+    "alternativas": [
+      "(−5, 2)",
+      "(−5, −2)",
+      "(2, 5)",
+      "(5, −2)"
+    ],
+    "correta": "D",
+    "conta": "-2",
+    "explicacao_alternativas": {
+      "A": "Reflexão em y.",
+      "B": "Rotação 180°.",
+      "C": "Troca de coordenadas."
+    },
+    "explicacao_acerto": "Correto! Reflexão em x mantém x e inverte o sinal de y.",
+    "explicacao_erro": "Use (x, y) → (x, −y).",
+    "imagem": {
+      "descricao": "Tabela de reflexão de (5, 2) no eixo x.",
+      "arquivo": "9G1.1_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q108",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada regra (cartões) à sua transformação geométrica.",
+    "correta": [
+      [
+        "(x, y) → (x, −y)",
+        "Reflexão no eixo x"
+      ],
+      [
+        "(x, y) → (−x, y)",
+        "Reflexão no eixo y"
+      ],
+      [
+        "(x, y) → (−x, −y)",
+        "Rotação de 180°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Regras algébricas clássicas no plano.",
+    "explicacao_erro": "Observe qual sinal muda em cada regra.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três regras de transformação.",
+      "arquivo": "9G1.1_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q109",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os quadrantes em sentido anti-horário a partir do 1º quadrante.",
+    "correta": [
+      "1º quadrante (+, +)",
+      "2º quadrante (−, +)",
+      "3º quadrante (−, −)",
+      "4º quadrante (+, −)"
+    ],
+    "explicacao_acerto": "Correto! Essa é a ordem padrão dos quadrantes.",
+    "explicacao_erro": "Gire no sentido anti-horário.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q110",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Transladar (1, 4) 3 unidades para cima (tabela) gera o ponto ___.",
+    "alternativas": [
+      "(4, 4)",
+      "(1, 1)",
+      "(−2, 4)",
+      "(1, 7)"
+    ],
+    "correta": "D",
+    "conta": "4 + 3",
+    "explicacao_alternativas": {
+      "A": "Moveu para a direita.",
+      "B": "Moveu para baixo.",
+      "C": "Moveu para esquerda."
+    },
+    "explicacao_acerto": "Correto! Para cima soma 3 em y: (1, 4 + 3) = (1, 7).",
+    "explicacao_erro": "Deslocamento vertical altera apenas y.",
+    "imagem": {
+      "descricao": "Tabela com ponto (1, 4) subindo 3 unidades.",
+      "arquivo": "9G1.1_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q111",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada movimento de translação à operação correta.",
+    "correta": [
+      [
+        "Para a direita",
+        "Somar em x"
+      ],
+      [
+        "Para a esquerda",
+        "Subtrair de x"
+      ],
+      [
+        "Para baixo",
+        "Subtrair de y"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Eixo x é horizontal; eixo y é vertical.",
+    "explicacao_erro": "Observe o sentido dos eixos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q112",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A transformação que age como um espelho invertendo a figura é chamada de ___.",
+    "alternativas": [
+      "translação",
+      "reflexão",
+      "rotação",
+      "ampliação"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Apenas desliza.",
+      "C": "Apenas gira.",
+      "D": "Muda tamanho."
+    },
+    "explicacao_acerto": "Correto! Reflexão espelha em relação a um eixo.",
+    "explicacao_erro": "Espelhamento = reflexão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q113",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para refletir um polígono em relação ao eixo x.",
+    "correta": [
+      "Anotar os vértices do polígono",
+      "Trocar o sinal de y de cada vértice",
+      "Marcar os novos pontos no plano",
+      "Ligar os pontos e formar o novo polígono"
+    ],
+    "explicacao_acerto": "Correto! Reflexão no eixo x inverte apenas y.",
+    "explicacao_erro": "Comece listando os vértices.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q114",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto (cartões) à sua reflexão no eixo y.",
+    "correta": [
+      [
+        "(3, 2)",
+        "(−3, 2)"
+      ],
+      [
+        "(−5, 4)",
+        "(5, 4)"
+      ],
+      [
+        "(1, −6)",
+        "(−1, −6)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Troque apenas o sinal de x.",
+    "explicacao_erro": "A ordenada y permanece igual.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três pontos para refletir em y.",
+      "arquivo": "9G1.1_q114.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q115",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se girarmos o ponto (2, 0) em 90° no sentido anti-horário em torno da origem, obtemos:",
+    "alternativas": [
+      "(0, 2)",
+      "(0, −2)",
+      "(−2, 0)",
+      "(2, 2)"
+    ],
+    "correta": "A",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "B": "Seria sentido horário.",
+      "C": "Seria 180°.",
+      "D": "Não mantém a distância."
+    },
+    "explicacao_acerto": "Correto! Do eixo x positivo gira para o eixo y positivo.",
+    "explicacao_erro": "90° anti-horário leva (+x) para (+y).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q116",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O ponto A(−1, 3) sofre uma translação de (+4 em x, −1 em y) (tabela).",
+    "passos": [
+      "Qual é a nova abscissa x'?",
+      "Qual é a nova ordenada y'?"
+    ],
+    "correta": [
+      "3",
+      "2"
+    ],
+    "conta": "3 - 1",
+    "explicacao_acerto": "Correto! −1 + 4 = 3 e 3 − 1 = 2.",
+    "explicacao_erro": "Some +4 a −1 e subtraia 1 de 3.",
+    "imagem": {
+      "descricao": "Tabela com ponto A(−1, 3) e deslocamento (+4, −1).",
+      "arquivo": "9G1.1_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q117",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto (cartões) à sua rotação de 180° em torno da origem.",
+    "correta": [
+      [
+        "(2, 5)",
+        "(−2, −5)"
+      ],
+      [
+        "(−3, 4)",
+        "(3, −4)"
+      ],
+      [
+        "(−1, −7)",
+        "(1, 7)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Troque os sinais de x e de y.",
+    "explicacao_erro": "Use (x, y) → (−x, −y).",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com pontos para rotação de 180°.",
+      "arquivo": "9G1.1_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q118",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno transladou (2, 3) 5 unidades para a esquerda (passos). Onde está o erro?",
+    "linhas": [
+      "Para esquerda altera x",
+      "Conta: x' = 2 + 5 = 7",
+      "Resultado: (7, 3)"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Para a esquerda deve subtrair: x' = 2 − 5 = −3.",
+    "explicacao_erro": "Esquerda é sentido negativo de x.",
+    "imagem": {
+      "descricao": "Quadro transladando (2, 3) 5 unidades à esquerda.",
+      "arquivo": "9G1.1_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q119",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a reflexão de (3, 4) no eixo x. Em qual linha está o erro?",
+    "linhas": [
+      "Manter x = 3",
+      "Trocar sinal de y: y' = −4",
+      "Resposta: (−3, 4)"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O certo é (3, −4), não (−3, 4).",
+    "explicacao_erro": "Junte x = 3 e y' = −4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q120",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Aplica-se reflexão em x seguida de translação (+2, +1) no ponto (3, 4) (tabela).",
+    "passos": [
+      "Após a reflexão em x, qual é o valor de y?",
+      "Após a translação (+2, +1), qual é o valor final de y?"
+    ],
+    "correta": [
+      "-4",
+      "-3"
+    ],
+    "conta": "-4 + 1",
+    "explicacao_acerto": "Correto! Reflexão em x leva (3, 4) a (3, −4); translação (+2, +1) leva a (5, −3).",
+    "explicacao_erro": "Faça uma transformação de cada vez.",
+    "imagem": {
+      "descricao": "Tabela com composição de reflexão em x e translação (+2, +1).",
+      "arquivo": "9G1.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q121",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um ponto está em (2, −3) no 4º quadrante (tabela). Após refletir no eixo y, vai para qual quadrante?",
+    "alternativas": [
+      "1º",
+      "2º",
+      "3º",
+      "4º"
+    ],
+    "correta": "C",
+    "conta": "3",
+    "explicacao_alternativas": {
+      "A": "(+, +).",
+      "B": "(−, +).",
+      "D": "(+, −)."
+    },
+    "explicacao_acerto": "Correto! (2, −3) vai para (−2, −3), que está no 3º quadrante.",
+    "explicacao_erro": "Troque o sinal de x e verifique os sinais finais.",
+    "imagem": {
+      "descricao": "Tabela com ponto (2, −3) e reflexão no eixo y.",
+      "arquivo": "9G1.1_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q122",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Transladando o ponto (0, 0) por (+6 em x, +2 em y):",
+    "passos": [
+      "Qual é o valor de x'?",
+      "Qual é o valor de y'?"
+    ],
+    "correta": [
+      "6",
+      "2"
+    ],
+    "conta": "0 + 2",
+    "explicacao_acerto": "Correto! O novo ponto é (6, 2).",
+    "explicacao_erro": "Some os deslocamentos à origem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q123",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual transformação leva o segmento de (1, 1) a (3, 1) para o segmento de (1, −1) a (3, −1) (tabela)?",
+    "alternativas": [
+      "Translação de +2 em x",
+      "Reflexão em y",
+      "Reflexão no eixo x",
+      "Rotação de 90°"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Mudaria x.",
+      "B": "Mudaria x.",
+      "D": "Giraria a inclinação."
+    },
+    "explicacao_acerto": "Correto! Apenas y trocou de sinal.",
+    "explicacao_erro": "Compare as coordenadas dos extremos.",
+    "imagem": {
+      "descricao": "Tabela comparando extremos antes e depois da transformação.",
+      "arquivo": "9G1.1_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q124",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Se um quadrado de área 9 cm² sofre uma rotação de 90° (tabela), qual será sua nova área?",
+    "alternativas": [
+      "3 cm²",
+      "18 cm²",
+      "9 cm²",
+      "27 cm²"
+    ],
+    "correta": "C",
+    "conta": "9",
+    "explicacao_alternativas": {
+      "A": "Não reduz.",
+      "B": "Não dobra.",
+      "D": "Não triplica."
+    },
+    "explicacao_acerto": "Correto! Rotação é isometria e preserva a área.",
+    "explicacao_erro": "Reflexão, translação e rotação preservam medidas.",
+    "imagem": {
+      "descricao": "Tabela comparando área antes e depois da rotação.",
+      "arquivo": "9G1.1_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q125",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto (cartões) ao quadrante em que ele fica após reflexão em x.",
+    "correta": [
+      [
+        "(2, 3)",
+        "4º quadrante"
+      ],
+      [
+        "(−2, 3)",
+        "3º quadrante"
+      ],
+      [
+        "(−2, −3)",
+        "2º quadrante"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Trocar o sinal de y muda verticalmente o quadrante.",
+    "explicacao_erro": "Inverta y e veja o sinal de (x, −y).",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três pontos.",
+      "arquivo": "9G1.1_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q126",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que girar 360° muda a posição da figura. Em qual linha está o erro?",
+    "linhas": [
+      "Uma volta completa vale 360°",
+      "A figura gira e volta ao início",
+      "Logo, fica em posição diferente"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Giro de 360° traz a figura exatamente à posição original.",
+    "explicacao_erro": "360° é uma volta completa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q127",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada transformação à ação do dia a dia que mais lembra ela.",
+    "correta": [
+      [
+        "Reflexão",
+        "Olhar no espelho"
+      ],
+      [
+        "Translação",
+        "Empurrar uma caixa reta"
+      ],
+      [
+        "Rotação",
+        "Ponteiro do relógio"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Analogias claras das três isometrias.",
+    "explicacao_erro": "Relacione espelho, deslize e giro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q128",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos (cartões) transladados sobre o eixo x do mais à esquerda para o mais à direita.",
+    "correta": [
+      "(−4, 2)",
+      "(−1, 2)",
+      "(2, 2)",
+      "(5, 2)"
+    ],
+    "explicacao_acerto": "Correto! −4 < −1 < 2 < 5.",
+    "explicacao_erro": "Compare a coordenada x de cada ponto.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro pontos de mesma altura.",
+      "arquivo": "9G1.1_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q129",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto à sua reflexão no eixo x.",
+    "correta": [
+      [
+        "(1, 2)",
+        "(1, −2)"
+      ],
+      [
+        "(−4, 5)",
+        "(−4, −5)"
+      ],
+      [
+        "(3, −1)",
+        "(3, 1)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Apenas o sinal de y é invertido.",
+    "explicacao_erro": "Mantenha x fixo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q130",
+    "habilidade": "9G1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada par de transformações (cartões) ao resultado equivalente.",
+    "correta": [
+      [
+        "Duas reflexões em x",
+        "Identidade (volta ao início)"
+      ],
+      [
+        "Reflexão em x + em y",
+        "Rotação de 180°"
+      ],
+      [
+        "Duas rotações de 90°",
+        "Meia volta"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Composições fundamentais de isometrias.",
+    "explicacao_erro": "Teste em um ponto (2, 3).",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com composições de transformações.",
+      "arquivo": "9G1.1_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q131",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto (3, 7) é refletido no eixo y.",
+    "passos": [
+      "Qual é o novo valor de x?",
+      "Qual é o novo valor de y?"
+    ],
+    "correta": [
+      "-3",
+      "7"
+    ],
+    "conta": "7",
+    "explicacao_acerto": "Correto! (−3, 7).",
+    "explicacao_erro": "No eixo y, apenas x muda de sinal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q132",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno verificou se uma figura ampliada ao dobro é uma isometria (passos). Onde está o erro?",
+    "linhas": [
+      "Lados dobram de tamanho",
+      "Ângulos permanecem iguais",
+      "Logo, é uma translação simples"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Mudar o tamanho é homotetia (ampliação), não translação.",
+    "explicacao_erro": "Translação preserva o tamanho.",
+    "imagem": {
+      "descricao": "Quadro comparando ampliação com translação.",
+      "arquivo": "9G1.1_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q133",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos obtidos girando (1, 0) no sentido anti-horário de 0° até 270°.",
+    "correta": [
+      "Posição inicial (1, 0)",
+      "Após 90°: (0, 1)",
+      "Após 180°: (−1, 0)",
+      "Após 270°: (0, −1)"
+    ],
+    "explicacao_acerto": "Correto! Sequência anti-horária sobre os eixos.",
+    "explicacao_erro": "Acompanhe o giro anti-horário.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q134",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na tabela, um ponto (3, −2) sofreu translação (−3, +2) e chegou em ___.",
+    "alternativas": [
+      "(6, −4)",
+      "(0, −4)",
+      "(6, 0)",
+      "(0, 0)"
+    ],
+    "correta": "D",
+    "conta": "3 - 3",
+    "explicacao_alternativas": {
+      "A": "Subtrações invertidas.",
+      "B": "Errou y.",
+      "C": "Errou x."
+    },
+    "explicacao_acerto": "Correto! 3 − 3 = 0 e −2 + 2 = 0, logo chegou à origem (0, 0).",
+    "explicacao_erro": "Some −3 em x e +2 em y.",
+    "imagem": {
+      "descricao": "Tabela com ponto (3, −2) e vetor (−3, +2).",
+      "arquivo": "9G1.1_q134.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q135",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno aplicou rotação de 180° em (4, −5). Em qual linha está o erro?",
+    "linhas": [
+      "Regra: inverter sinais de x e y",
+      "Novo x: −4",
+      "Novo y: −5"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O oposto de −5 é +5, não −5.",
+    "explicacao_erro": "Inverta o sinal dos dois valores.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q136",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O ponto (2, 4) foi refletido no eixo x e depois no eixo y (tabela).",
+    "passos": [
+      "Qual é o valor final de x?",
+      "Qual é o valor final de y?"
+    ],
+    "correta": [
+      "-2",
+      "-4"
+    ],
+    "conta": "-4",
+    "explicacao_acerto": "Correto! (2, 4) → (2, −4) → (−2, −4).",
+    "explicacao_erro": "Inverta y e depois inverta x.",
+    "imagem": {
+      "descricao": "Tabela com dupla reflexão do ponto (2, 4).",
+      "arquivo": "9G1.1_q136.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q137",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Translação, reflexão e rotação são chamadas de ___ porque preservam distâncias e ângulos.",
+    "alternativas": [
+      "homotetias",
+      "isometrias",
+      "ampliações",
+      "equações"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Mudam tamanho.",
+      "C": "Mudam tamanho.",
+      "D": "Não é transformação."
+    },
+    "explicacao_acerto": "Correto! Iso = mesma; metria = medida.",
+    "explicacao_erro": "Prefixo 'iso' significa igual.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q138",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um ponto (0, 4) está sobre o eixo y. Ao refleti-lo no eixo y, onde ele fica?",
+    "alternativas": [
+      "(0, −4)",
+      "(0, 4)",
+      "(4, 0)",
+      "(−4, 0)"
+    ],
+    "correta": "B",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "Seria reflexão em x.",
+      "C": "Sai do eixo.",
+      "D": "Sai do eixo."
+    },
+    "explicacao_acerto": "Correto! Pontos sobre o próprio eixo de reflexão não se movem.",
+    "explicacao_erro": "O oposto de 0 ainda é 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q139",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual transformação apenas 'desliza' a figura sem girá-la nem espelhá-la?",
+    "alternativas": [
+      "Reflexão",
+      "Rotação",
+      "Translação",
+      "Distorção"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Espelha.",
+      "B": "Gira.",
+      "D": "Deforma."
+    },
+    "explicacao_acerto": "Correto! Translação é um deslocamento rígido paralelo.",
+    "explicacao_erro": "Deslizar = transladar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q140",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos (3, −2), (3, 0), (3, 3) e (3, 6) de baixo para cima.",
+    "correta": [
+      "(3, −2)",
+      "(3, 0)",
+      "(3, 3)",
+      "(3, 6)"
+    ],
+    "explicacao_acerto": "Correto! −2 < 0 < 3 < 6.",
+    "explicacao_erro": "Compare a ordenada y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q141",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que uma figura refletida no eixo x aumenta de tamanho. Onde está o erro?",
+    "linhas": [
+      "Eixo de reflexão é o eixo x",
+      "Cada ponto troca y por −y",
+      "Logo, a figura fica duas vezes maior"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Reflexão mantém exatamente o mesmo tamanho.",
+    "explicacao_erro": "Reflexão é uma isometria.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q142",
+    "habilidade": "9G1.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para aplicar uma rotação em torno de um ponto.",
+    "correta": [
+      "Marcar o centro de rotação",
+      "Escolher o ângulo e o sentido do giro",
+      "Girar cada vértice em torno do centro",
+      "Ligar os vértices girados"
+    ],
+    "explicacao_acerto": "Correto! Toda rotação precisa de centro, ângulo e sentido.",
+    "explicacao_erro": "Comece pelo centro de giro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q143",
+    "habilidade": "9G1.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um estudante transladou (1, 1) para cima em 4 unidades. Em qual linha está o erro?",
+    "linhas": [
+      "Para cima altera y",
+      "Novo ponto: (1 + 4, 1)",
+      "Resultado: (5, 1)"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Ele somou 4 em x em vez de y (certo: (1, 5)).",
+    "explicacao_erro": "Movimento vertical muda a segunda coordenada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q144",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A imagem da origem (0, 0) por qualquer rotação em torno dela mesma é ___.",
+    "alternativas": [
+      "(0, 0)",
+      "(1, 1)",
+      "(0, 1)",
+      "(1, 0)"
+    ],
+    "correta": "A",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "B": "Se moveu.",
+      "C": "Se moveu.",
+      "D": "Se moveu."
+    },
+    "explicacao_acerto": "Correto! O centro de rotação é sempre ponto fixo.",
+    "explicacao_erro": "O centro não sai do lugar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q145",
+    "habilidade": "9G1.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O movimento dos ponteiros de um relógio analógico é um exemplo de:",
+    "alternativas": [
+      "Translação",
+      "Rotação",
+      "Reflexão",
+      "Ampliação"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Deslizaria.",
+      "C": "Espelharia.",
+      "D": "Aumentaria."
+    },
+    "explicacao_acerto": "Correto! Gira em torno de um centro fixo.",
+    "explicacao_erro": "Giro = rotação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q146",
+    "habilidade": "9G1.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reflexão em relação ao eixo y, a coordenada ___ permanece igual.",
+    "alternativas": [
+      "y",
+      "x",
+      "nenhuma",
+      "ambas"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "x troca de sinal.",
+      "C": "y fica igual.",
+      "D": "x muda."
+    },
+    "explicacao_acerto": "Correto! Apenas x troca de sinal; y não muda.",
+    "explicacao_erro": "Use (x, y) → (−x, y).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q147",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto (5, 2) é deslocado 2 unidades para a esquerda e 3 para cima.",
+    "passos": [
+      "Qual é o novo valor de x?",
+      "Qual é o novo valor de y?"
+    ],
+    "correta": [
+      "3",
+      "5"
+    ],
+    "conta": "2 + 3",
+    "explicacao_acerto": "Correto! 5 − 2 = 3 e 2 + 3 = 5.",
+    "explicacao_erro": "Subtraia 2 de x e some 3 em y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q148",
+    "habilidade": "9G1.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O ponto (−2, 4) sofre rotação de 180° em torno da origem.",
+    "passos": [
+      "Qual é o novo valor de x?",
+      "Qual é o novo valor de y?"
+    ],
+    "correta": [
+      "2",
+      "-4"
+    ],
+    "conta": "-4",
+    "explicacao_acerto": "Correto! (2, −4).",
+    "explicacao_erro": "Inverta o sinal de ambas as coordenadas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

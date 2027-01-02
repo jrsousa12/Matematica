@@ -39,13 +39,13 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 
 ## Próximos passos
 
-**Claude:** terminar a etapa 5: `antes-do-main` dizendo PODE e, só com a ordem do professor, passar ao `main`; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** terminar a etapa 5: `antes-do-main` dizendo PODE e, só com a ordem do professor, passar ao `main`; com o "aprovado" do professor, pôr no app de teste os 14 lotes do 4º bimestre (700 questões, recebidas e conferidas em 02/01, em rascunho: fichas `materiais/lotes/<habilidade>-L6.md`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
 0. Olhar o painel de teste (2.5.0): Alunos, Códigos, Liberar, Arquivos e Configurações, no celular e no computador. Olhar também o app de teste (3.18.1): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
-1. Gemini: 14 pedidos do 4º bimestre (o limite de uso dele estourou em 01/01; mandar quando liberar).
-2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
+1. Dizer "aprovado" (ou "aprovado menos ...") para as 700 questões de tipos novos do 4º bimestre, que estão em rascunho: 9A1.5 a 9A1.8, 9A2.4, 9A2.5, 9E1.1, 9E1.3, 9E2.2, 9E2.3, 9G1.1, 9G2.1, 9G2.2 e 9G2.8.
+2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º e do 4º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
 3. Testes no celular: `materiais/o-que-fazer-agora.md`.
 4. Antes de a turma começar: questões e textos da primeira avaliação; preços e nomes dos temas e símbolos da Loja.
 5. Antes da primeira nota de participação: atividades no papel para quem não autorizar o app (mesmo valor).

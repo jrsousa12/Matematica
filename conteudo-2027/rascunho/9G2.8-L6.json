@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "9G2.8_q099",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Use a tabela de coordenadas para associar cada segmento à sua distância.",
+    "correta": [
+      [
+        "AB",
+        "5"
+      ],
+      [
+        "CD",
+        "10"
+      ],
+      [
+        "EF",
+        "13"
+      ],
+      [
+        "GH",
+        "6"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Aplicando d = √((Δx)² + (Δy)²) em cada par.",
+    "explicacao_erro": "Calcule Δx e Δy e aplique Pitágoras.",
+    "imagem": {
+      "descricao": "Tabela com quatro pares de pontos no plano cartesiano.",
+      "arquivo": "9G2.8_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q100",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra os extremos A(2, 4) e B(6, 10) de um segmento.",
+    "passos": [
+      "Qual é a abscissa xm do ponto médio?",
+      "Qual é a ordenada ym do ponto médio?"
+    ],
+    "correta": [
+      "4",
+      "7"
+    ],
+    "conta": "(4 + 10) / 2",
+    "explicacao_acerto": "Correto! xm = (2+6)/2 = 4 e ym = (4+10)/2 = 7.",
+    "explicacao_erro": "Faça a média aritmética de x e de y.",
+    "imagem": {
+      "descricao": "Tabela com pontos A(2, 4) e B(6, 10).",
+      "arquivo": "9G2.8_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q101",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as etapas para encontrar a distância entre dois pontos A e B.",
+    "correta": [
+      "Identificar as coordenadas de A e B",
+      "Calcular as diferenças Δx e Δy",
+      "Elevar Δx e Δy ao quadrado e somar",
+      "Extrair a raiz quadrada do resultado"
+    ],
+    "explicacao_acerto": "Correto! Sequência exata da fórmula da distância.",
+    "explicacao_erro": "Comece sempre lendo as coordenadas.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com os passos do cálculo da distância.",
+      "arquivo": "9G2.8_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q102",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Analise o cálculo do ponto médio entre A(1, 3) e B(5, 7) e ache o erro.",
+    "linhas": [
+      "xm é a média de 1 e 5.",
+      "xm igual a 6 dividido por 2 resulta 3.",
+      "ym é a diferença 7 menos 3 igual a 4.",
+      "Ponto médio M(3, 4)."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Para o ponto médio deve-se somar e dividir por 2: (3+7)/2 = 5.",
+    "explicacao_erro": "Não subtraia as coordenadas; calcule a média.",
+    "imagem": {
+      "descricao": "Quadro de cálculo com quatro linhas sobre o ponto médio.",
+      "arquivo": "9G2.8_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q103",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Conforme a tabela, a distância entre os pontos A(−2, −1) e B(4, 7) é ___.",
+    "alternativas": [
+      "10",
+      "8",
+      "12",
+      "14"
+    ],
+    "correta": "A",
+    "conta": "(36 + 64) / 10",
+    "explicacao_alternativas": {
+      "B": "Apenas Δy.",
+      "C": "Soma errada.",
+      "D": "Δx + Δy."
+    },
+    "explicacao_acerto": "Correto! Δx = 6, Δy = 8, d = √(36 + 64) = 10.",
+    "explicacao_erro": "Atenção aos sinais negativos ao calcular Δx e Δy.",
+    "imagem": {
+      "descricao": "Tabela com pontos A(−2, −1) e B(4, 7).",
+      "arquivo": "9G2.8_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q104",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja o cálculo da distância entre (0, 0) e (3, 4) e identifique a linha incorreta.",
+    "linhas": [
+      "Δx vale 3 e Δy vale 4.",
+      "Quadrados: 9 e 16.",
+      "Soma dos quadrados: 25.",
+      "Distância igual a 25 unidades."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Faltou extrair a raiz quadrada: √25 = 5.",
+    "explicacao_erro": "A soma dos quadrados é d², não d.",
+    "imagem": {
+      "descricao": "Quadro com quatro linhas sobre a distância até a origem.",
+      "arquivo": "9G2.8_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q105",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Se M(3, 2) é ponto médio de AB com A(1, −2) (tabela), o ponto B é ___.",
+    "alternativas": [
+      "(5, 6)",
+      "(4, 4)",
+      "(2, 0)",
+      "(6, 5)"
+    ],
+    "correta": "A",
+    "conta": "2*3 - 1",
+    "explicacao_alternativas": {
+      "B": "Erro em x e y.",
+      "C": "Somou em vez de dobrar.",
+      "D": "Inverteu x e y."
+    },
+    "explicacao_acerto": "Correto! xB = 2×3 − 1 = 5; yB = 2×2 − (−2) = 6.",
+    "explicacao_erro": "Use B = 2M − A.",
+    "imagem": {
+      "descricao": "Tabela com extremo A(1, −2) e ponto médio M(3, 2).",
+      "arquivo": "9G2.8_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q106",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, associe cada segmento ao seu ponto médio.",
+    "correta": [
+      [
+        "AB",
+        "(2, 2)"
+      ],
+      [
+        "CD",
+        "(4, 0)"
+      ],
+      [
+        "EF",
+        "(0, 3)"
+      ],
+      [
+        "GH",
+        "(3, 3)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todas as médias foram calculadas exatamente.",
+    "explicacao_erro": "Some as coordenadas de cada par e divida por 2.",
+    "imagem": {
+      "descricao": "Tabela listando quatro segmentos no plano.",
+      "arquivo": "9G2.8_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q107",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Encontre o erro ao calcular a distância horizontal entre (2, 5) e (9, 5).",
+    "linhas": [
+      "Os dois pontos têm mesmo valor de y.",
+      "Portanto o segmento é horizontal.",
+      "A distância é 9 menos 2 igual a 7.",
+      "A distância final é 7 mais 5 igual a 12."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Não se soma y; a distância já é 7.",
+    "explicacao_erro": "Como Δy = 0, d = |Δx| = 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q108",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Relacione os pares da tabela ao valor de d² (quadrado da distância).",
+    "correta": [
+      [
+        "PQ",
+        "2"
+      ],
+      [
+        "RS",
+        "8"
+      ],
+      [
+        "TU",
+        "20"
+      ],
+      [
+        "VW",
+        "26"
+      ]
+    ],
+    "explicacao_acerto": "Correto! d² = (Δx)² + (Δy)² em cada caso.",
+    "explicacao_erro": "Não extraia a raiz; some apenas os quadrados.",
+    "imagem": {
+      "descricao": "Tabela com quatro pares de pontos para cálculo de d².",
+      "arquivo": "9G2.8_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q109",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um triângulo retângulo formado pelos pontos A(1, 2), B(13, 2) e C(13, 7).",
+    "passos": [
+      "Qual é o comprimento da base AB?",
+      "Qual é a distância da hipotenusa AC?"
+    ],
+    "correta": [
+      "12",
+      "13"
+    ],
+    "conta": "(144 + 25) / 13",
+    "explicacao_acerto": "Correto! AB = 12, BC = 5 e AC = √(144 + 25) = 13.",
+    "explicacao_erro": "Calcule |Δx| para AB e Pitágoras para AC.",
+    "imagem": {
+      "descricao": "Tabela com vértices A(1, 2), B(13, 2) e C(13, 7).",
+      "arquivo": "9G2.8_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q110",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os segmentos da menor para a maior distância até a origem (0, 0).",
+    "correta": [
+      "Ponto P de coordenadas 1 e 2",
+      "Ponto Q de coordenadas 3 e 0",
+      "Ponto R de coordenadas 3 e 4",
+      "Ponto S de coordenadas 6 e 0"
+    ],
+    "explicacao_acerto": "Correto! √5 ≈ 2,24 < 3 < 5 < 6.",
+    "explicacao_erro": "Compare os valores de x² + y².",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro pontos no plano.",
+      "arquivo": "9G2.8_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q111",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos pela abscissa do seu ponto médio com a origem (0, 0), da menor para a maior.",
+    "correta": [
+      "A com x igual a −4",
+      "B com x igual a 0",
+      "C com x igual a 2",
+      "D com x igual a 8"
+    ],
+    "explicacao_acerto": "Correto! As abscissas médias são −2, 0, 1 e 4.",
+    "explicacao_erro": "Divida cada abscissa por 2 e compare.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com abscissas de quatro pontos.",
+      "arquivo": "9G2.8_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q112",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Analise o cálculo do ponto médio entre (−2, 4) e (2, −4).",
+    "linhas": [
+      "Soma de x: −2 mais 2 igual a 0.",
+      "Abscissa média: 0 dividido por 2 igual a 0.",
+      "Soma de y: 4 mais −4 igual a 8.",
+      "Ponto médio M(0, 4)."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 4 + (−4) = 0, não 8; o ponto médio é a origem (0, 0).",
+    "explicacao_erro": "Números opostos somam zero.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q113",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as etapas para achar o extremo B conhecendo A e o ponto médio M.",
+    "correta": [
+      "Escrever xm igual à média de xA e xB",
+      "Multiplicar xm por 2",
+      "Subtrair xA para obter xB",
+      "Repetir o processo para achar yB"
+    ],
+    "explicacao_acerto": "Correto! Isolando B obtém-se B = 2M − A.",
+    "explicacao_erro": "Primeiro monte a equação da média.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com o passo a passo para encontrar o extremo B.",
+      "arquivo": "9G2.8_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q114",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto médio do segmento que une (2, 2) e (8, 6) é ___.",
+    "alternativas": [
+      "(6, 4)",
+      "(5, 4)",
+      "(5, 8)",
+      "(10, 8)"
+    ],
+    "correta": "B",
+    "conta": "10 / 2",
+    "explicacao_alternativas": {
+      "A": "Erro em x.",
+      "C": "Esqueceu dividir y por 2.",
+      "D": "Apenas somou."
+    },
+    "explicacao_acerto": "Correto! ((2+8)/2, (2+6)/2) = (5, 4).",
+    "explicacao_erro": "Divida as somas de x e y por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q115",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra A(−1, 3) e B(5, 11).",
+    "passos": [
+      "Qual é o valor de Δx = xB − xA?",
+      "Qual é a distância entre A e B?"
+    ],
+    "correta": [
+      "6",
+      "10"
+    ],
+    "conta": "(36 + 64) / 10",
+    "explicacao_acerto": "Correto! Δx = 5 − (−1) = 6, Δy = 8 e d = √100 = 10.",
+    "explicacao_erro": "Cuidado: 5 − (−1) = 6.",
+    "imagem": {
+      "descricao": "Tabela com pontos A(−1, 3) e B(5, 11).",
+      "arquivo": "9G2.8_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q116",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Relacione os segmentos da tabela às suas distâncias exatas.",
+    "correta": [
+      [
+        "Horizontal",
+        "8"
+      ],
+      [
+        "Vertical",
+        "6"
+      ],
+      [
+        "Diagonal 1",
+        "5"
+      ],
+      [
+        "Diagonal 2",
+        "10"
+      ]
+    ],
+    "explicacao_acerto": "Correto! As duas primeiras são diretas e as duas últimas usam Pitágoras.",
+    "explicacao_erro": "Use |Δx|, |Δy| ou √(Δx² + Δy²).",
+    "imagem": {
+      "descricao": "Tabela com quatro segmentos classificados.",
+      "arquivo": "9G2.8_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q117",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos do mais próximo ao mais distante da origem (0, 0).",
+    "correta": [
+      "Ponto A(1, 0)",
+      "Ponto B(2, 0)",
+      "Ponto C(4, 0)",
+      "Ponto D(7, 0)"
+    ],
+    "explicacao_acerto": "Correto! Distâncias 1, 2, 4 e 7.",
+    "explicacao_erro": "Sobre o eixo x, a distância é o módulo de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q118",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja o cálculo de Δx entre A(−3, 2) e B(4, 2) e aponte o erro.",
+    "linhas": [
+      "xA vale −3 e xB vale 4.",
+      "Δx é dado por xB menos xA.",
+      "Logo 4 menos −3 resulta em 1.",
+      "A distância entre A e B é 1."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Menos com menos vira mais: 4 − (−3) = 7.",
+    "explicacao_erro": "Subtraia o número negativo corretamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q119",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Associe cada par da tabela ao seu ponto médio.",
+    "correta": [
+      [
+        "P1",
+        "(−1, 2)"
+      ],
+      [
+        "P2",
+        "(0, −2)"
+      ],
+      [
+        "P3",
+        "(3, −1)"
+      ],
+      [
+        "P4",
+        "(−2, −3)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todos os pontos médios conferidos com sinais.",
+    "explicacao_erro": "Some mantendo os sinais e divida por 2.",
+    "imagem": {
+      "descricao": "Tabela com quatro pares de pontos com coordenadas negativas.",
+      "arquivo": "9G2.8_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q120",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os segmentos verticais do menor para o maior comprimento.",
+    "correta": [
+      "De y 0 até y 2",
+      "De y 1 até y 5",
+      "De y −2 até y 4",
+      "De y −5 até y 5"
+    ],
+    "explicacao_acerto": "Correto! Comprimentos 2, 4, 6 e 10.",
+    "explicacao_erro": "Calcule |yB − yA| em cada caso.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q121",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos (3, 2) e (3, 10)?",
+    "alternativas": [
+      "3",
+      "5",
+      "6",
+      "8"
+    ],
+    "correta": "D",
+    "conta": "10 - 2",
+    "explicacao_alternativas": {
+      "A": "Coordenada x.",
+      "B": "Erro de subtração.",
+      "C": "Erro de subtração."
+    },
+    "explicacao_acerto": "Correto! Mesmo x, logo d = |10 − 2| = 8.",
+    "explicacao_erro": "Subtraia os valores de y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q122",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as distâncias da menor para a maior usando os dados dos cartões.",
+    "correta": [
+      "Δx 0 e Δy 3",
+      "Δx 3 e Δy 4",
+      "Δx 6 e Δy 8",
+      "Δx 5 e Δy 12"
+    ],
+    "explicacao_acerto": "Correto! 3 < 5 < 10 < 13.",
+    "explicacao_erro": "Aplique Pitágoras em cada par de catetos.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com valores de Δx e Δy.",
+      "arquivo": "9G2.8_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q123",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Use a tabela para ligar cada cidade à sua distância em linha reta da sede na origem (0, 0).",
+    "correta": [
+      [
+        "Vila A",
+        "5"
+      ],
+      [
+        "Vila B",
+        "10"
+      ],
+      [
+        "Vila C",
+        "4"
+      ],
+      [
+        "Vila D",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Valores exatos pela fórmula da distância.",
+    "explicacao_erro": "Calcule √(x² + y²) para cada vila.",
+    "imagem": {
+      "descricao": "Tabela com coordenadas de quatro vilas em relação à sede (0, 0).",
+      "arquivo": "9G2.8_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q124",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio entre (0, 0) e (6, 8)?",
+    "alternativas": [
+      "(3, 4)",
+      "(6, 8)",
+      "(1, 2)",
+      "(4, 3)"
+    ],
+    "correta": "A",
+    "conta": "6 / 2",
+    "explicacao_alternativas": {
+      "B": "O próprio extremo.",
+      "C": "Média incorreta.",
+      "D": "Inverteu x e y."
+    },
+    "explicacao_acerto": "Correto! Metade de 6 é 3 e metade de 8 é 4.",
+    "explicacao_erro": "Divida cada coordenada por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q125",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A distância entre (−4, 0) e (4, 0) no plano cartesiano é ___.",
+    "alternativas": [
+      "0",
+      "4",
+      "8",
+      "16"
+    ],
+    "correta": "C",
+    "conta": "4 - (-4)",
+    "explicacao_alternativas": {
+      "A": "Confundiu soma com distância.",
+      "B": "Apenas até a origem.",
+      "D": "Dobro da distância."
+    },
+    "explicacao_acerto": "Correto! |4 − (−4)| = 8.",
+    "explicacao_erro": "São 4 unidades até 0 e mais 4 até 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q126",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Identifique o erro no cálculo da distância entre (1, 1) e (4, 5).",
+    "linhas": [
+      "Δx vale 4 menos 1 igual a 3.",
+      "Δy vale 5 menos 1 igual a 4.",
+      "d² vale 3 mais 4 igual a 7.",
+      "Portanto d é igual a √7."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Esqueceu de elevar ao quadrado: 3² + 4² = 25.",
+    "explicacao_erro": "A fórmula usa (Δx)² + (Δy)².",
+    "imagem": {
+      "descricao": "Quadro de cálculo com quatro linhas sobre distância entre pontos.",
+      "arquivo": "9G2.8_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q127",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela dá A e o ponto médio M. Associe cada caso ao extremo B correto.",
+    "correta": [
+      [
+        "Caso 1",
+        "(4, 4)"
+      ],
+      [
+        "Caso 2",
+        "(6, 2)"
+      ],
+      [
+        "Caso 3",
+        "(0, 8)"
+      ],
+      [
+        "Caso 4",
+        "(2, 6)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Aplicando B = 2M − A em cada linha.",
+    "explicacao_erro": "Dobre M e subtraia A.",
+    "imagem": {
+      "descricao": "Tabela com quatro casos contendo A e ponto médio M.",
+      "arquivo": "9G2.8_q127.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q128",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Verifique o cálculo do ponto médio de (−6, 2) e (4, 8).",
+    "linhas": [
+      "xm é (−6 mais 4) dividido por 2.",
+      "xm resulta em −1.",
+      "ym é (2 mais 8) dividido por 2 igual a 5.",
+      "O ponto médio final é M(1, 5)."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! O sinal de xm foi perdido; o certo é M(−1, 5).",
+    "explicacao_erro": "Mantenha o sinal negativo de xm ao escrever o par.",
+    "imagem": {
+      "descricao": "Quadro de cálculo com quatro linhas sobre ponto médio.",
+      "arquivo": "9G2.8_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q129",
+    "habilidade": "9G2.8",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual linha contém um erro sobre o conceito de ponto médio?",
+    "linhas": [
+      "O ponto médio fica exatamente entre A e B.",
+      "A distância de A até M é igual à de M até B.",
+      "O ponto médio sempre fica na origem (0, 0).",
+      "Suas coordenadas são a média de A e B."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Só fica na origem quando A e B são simétricos em relação a ela.",
+    "explicacao_erro": "O ponto médio varia conforme os extremos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q130",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre (0, 0) e (0, −9)?",
+    "alternativas": [
+      "−9",
+      "0",
+      "3",
+      "9"
+    ],
+    "correta": "D",
+    "conta": "9",
+    "explicacao_alternativas": {
+      "A": "Distância não é negativa.",
+      "B": "Os pontos são distintos.",
+      "C": "Tirou raiz sem precisar."
+    },
+    "explicacao_acerto": "Correto! Distância é sempre não negativa: |−9| = 9.",
+    "explicacao_erro": "Use o valor absoluto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q131",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, qual é o ponto médio da diagonal AC de um retângulo?",
+    "alternativas": [
+      "(2, 4)",
+      "(6, 4)",
+      "(4, 3)",
+      "(3, 4)"
+    ],
+    "correta": "C",
+    "conta": "8 / 2",
+    "explicacao_alternativas": {
+      "A": "Metade incorreta.",
+      "B": "Fora do centro.",
+      "D": "Inverteu x e y."
+    },
+    "explicacao_acerto": "Correto! ((1+7)/2, (1+5)/2) = (4, 3).",
+    "explicacao_erro": "Faça a média das coordenadas de A e C.",
+    "imagem": {
+      "descricao": "Tabela com vértices opostos A(1, 1) e C(7, 5).",
+      "arquivo": "9G2.8_q131.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q132",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra dois postes. A distância reta entre eles é ___.",
+    "alternativas": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "correta": "C",
+    "conta": "(9 + 16) / 5",
+    "explicacao_alternativas": {
+      "A": "Apenas Δx.",
+      "B": "Apenas Δy.",
+      "D": "Δx + Δy."
+    },
+    "explicacao_acerto": "Correto! √(3² + 4²) = 5.",
+    "explicacao_erro": "Aplique Pitágoras em Δx = 3 e Δy = 4.",
+    "imagem": {
+      "descricao": "Tabela com poste 1 em (2, 3) e poste 2 em (5, 7).",
+      "arquivo": "9G2.8_q132.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q133",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto médio de (10, 4) e (2, 8) é ___.",
+    "alternativas": [
+      "(8, 4)",
+      "(6, 6)",
+      "(4, 6)",
+      "(12, 12)"
+    ],
+    "correta": "B",
+    "conta": "12 / 2",
+    "explicacao_alternativas": {
+      "A": "Subtrações.",
+      "C": "Dividiu errado.",
+      "D": "Esqueceu dividir por 2."
+    },
+    "explicacao_acerto": "Correto! (12/2, 12/2) = (6, 6).",
+    "explicacao_erro": "Some e divida por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q134",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o comprimento do segmento de (1, 2) até (6, 2)?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correta": "B",
+    "conta": "6 - 1",
+    "explicacao_alternativas": {
+      "A": "Erro na contagem.",
+      "C": "Coordenada final.",
+      "D": "Somou em vez de subtrair."
+    },
+    "explicacao_acerto": "Correto! 6 − 1 = 5.",
+    "explicacao_erro": "Como y é igual, subtraia os valores de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q135",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, a distância do ponto A(−3, 4) até a origem é ___.",
+    "alternativas": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "correta": "A",
+    "conta": "(9 + 16) / 5",
+    "explicacao_alternativas": {
+      "B": "Somou módulos.",
+      "C": "Subtraiu.",
+      "D": "Multiplicou."
+    },
+    "explicacao_acerto": "Correto! √((−3)² + 4²) = √25 = 5.",
+    "explicacao_erro": "Eleve −3 e 4 ao quadrado antes de somar.",
+    "imagem": {
+      "descricao": "Tabela com ponto A(−3, 4) e origem O(0, 0).",
+      "arquivo": "9G2.8_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q136",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se um segmento tem extremos em (a, b) e (a, b), a distância entre eles vale:",
+    "alternativas": [
+      "a",
+      "b",
+      "0",
+      "1"
+    ],
+    "correta": "C",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "Coordenada, não distância.",
+      "B": "Coordenada.",
+      "D": "Pontos coincidem."
+    },
+    "explicacao_acerto": "Correto! A distância de um ponto a si mesmo é zero.",
+    "explicacao_erro": "Δx = 0 e Δy = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q137",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Considere os pontos A(0, 0) e B(8, 6).",
+    "passos": [
+      "Qual é o valor de d² = (Δx)² + (Δy)²?",
+      "Qual é a distância d entre A e B?"
+    ],
+    "correta": [
+      "100",
+      "10"
+    ],
+    "conta": "(64 + 36) / 10",
+    "explicacao_acerto": "Correto! 64 + 36 = 100 e √100 = 10.",
+    "explicacao_erro": "Eleve 8 e 6 ao quadrado, some e tire a raiz.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q138",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um segmento liga A(−2, 6) a B(4, −2).",
+    "passos": [
+      "Qual é a abscissa xm do ponto médio?",
+      "Qual é a ordenada ym do ponto médio?"
+    ],
+    "correta": [
+      "1",
+      "2"
+    ],
+    "conta": "4 / 2",
+    "explicacao_acerto": "Correto! (−2+4)/2 = 1 e (6−2)/2 = 2.",
+    "explicacao_erro": "Some respeitando os sinais e divida por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q139",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, a distância entre os pontos A(1, 2) e B(6, 14) é ___.",
+    "alternativas": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correta": "D",
+    "conta": "(25 + 144) / 13",
+    "explicacao_alternativas": {
+      "A": "Terna 6-8-10.",
+      "B": "Aproximação errada.",
+      "C": "Apenas Δy."
+    },
+    "explicacao_acerto": "Correto! Δx = 5, Δy = 12, d = √(25 + 144) = 13.",
+    "explicacao_erro": "Lembre da terna pitagórica 5, 12 e 13.",
+    "imagem": {
+      "descricao": "Tabela com pontos A(1, 2) e B(6, 14).",
+      "arquivo": "9G2.8_q139.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q140",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule o ponto médio de A(4, 2) e B(8, 12).",
+    "passos": [
+      "Qual é o valor de xm?",
+      "Qual é o valor de ym?"
+    ],
+    "correta": [
+      "6",
+      "7"
+    ],
+    "conta": "(2 + 12) / 2",
+    "explicacao_acerto": "Correto! (6, 7).",
+    "explicacao_erro": "Faça (xA+xB)/2 e (yA+yB)/2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q141",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual ponto é o ponto médio entre (−5, 0) e (5, 0)?",
+    "alternativas": [
+      "(5, 0)",
+      "(0, 0)",
+      "(−5, 0)",
+      "(0, 5)"
+    ],
+    "correta": "B",
+    "conta": "0 / 2",
+    "explicacao_alternativas": {
+      "A": "Extremo direito.",
+      "C": "Extremo esquerdo.",
+      "D": "Fora do eixo x."
+    },
+    "explicacao_acerto": "Correto! (−5+5)/2 = 0, logo (0, 0).",
+    "explicacao_erro": "Pontos opostos têm ponto médio na origem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q142",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre (2, 3) e (2, 10)?",
+    "alternativas": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "correta": "D",
+    "conta": "10 - 3",
+    "explicacao_alternativas": {
+      "A": "Valor de x.",
+      "B": "y inicial.",
+      "C": "Erro de subtração."
+    },
+    "explicacao_acerto": "Correto! 10 − 3 = 7.",
+    "explicacao_erro": "Subtraia as ordenadas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q143",
+    "habilidade": "9G2.8",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A distância entre dois pontos é sempre um número:",
+    "alternativas": [
+      "maior ou igual a zero",
+      "negativo",
+      "inteiro",
+      "menor que 1"
+    ],
+    "correta": "A",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "B": "Distância nunca é negativa.",
+      "C": "Pode ser irracional como √2.",
+      "D": "Pode ser qualquer valor positivo."
+    },
+    "explicacao_acerto": "Correto! A distância é sempre não negativa.",
+    "explicacao_erro": "Só vale 0 quando os pontos coincidem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q144",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os pontos A(0, 2) e B(0, 10) formam um segmento vertical.",
+    "passos": [
+      "Qual é o comprimento do segmento AB?",
+      "Qual é a ordenada ym do ponto médio?"
+    ],
+    "correta": [
+      "8",
+      "6"
+    ],
+    "conta": "12 / 2",
+    "explicacao_acerto": "Correto! Comprimento 10 − 2 = 8; médio (2+10)/2 = 6.",
+    "explicacao_erro": "Subtraia para o comprimento e faça a média para ym.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q145",
+    "habilidade": "9G2.8",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Os pontos A(−3, −4) e B(9, 1) estão no plano.",
+    "passos": [
+      "Qual é o valor de Δx?",
+      "Qual é a distância entre A e B?"
+    ],
+    "correta": [
+      "12",
+      "13"
+    ],
+    "conta": "(144 + 25) / 13",
+    "explicacao_acerto": "Correto! Δx = 12, Δy = 5 e d = √169 = 13.",
+    "explicacao_erro": "Calcule 9 − (−3) e 1 − (−4).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q146",
+    "habilidade": "9G2.8",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos do menor para o maior valor de ordenada do ponto médio com (0, 0).",
+    "correta": [
+      "Ponto P com y igual a −6",
+      "Ponto Q com y igual a −2",
+      "Ponto R com y igual a 4",
+      "Ponto S com y igual a 10"
+    ],
+    "explicacao_acerto": "Correto! Ordenadas médias −3, −1, 2 e 5.",
+    "explicacao_erro": "Divida cada valor de y por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q147",
+    "habilidade": "9G2.8",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Associe cada par de catetos (Δx e Δy) à distância correspondente.",
+    "correta": [
+      [
+        "3 e 4",
+        "5"
+      ],
+      [
+        "6 e 8",
+        "10"
+      ],
+      [
+        "5 e 12",
+        "13"
+      ],
+      [
+        "9 e 12",
+        "15"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todas são ternas pitagóricas clássicas.",
+    "explicacao_erro": "Calcule √(a² + b²) para cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q148",
+    "habilidade": "9G2.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para calcular o ponto médio entre A(xA, yA) e B(xB, yB), fazemos a ___ das coordenadas correspondentes.",
+    "alternativas": [
+      "diferença",
+      "média aritmética",
+      "multiplicação",
+      "divisão direta"
+    ],
+    "correta": "B",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "Dá Δx e Δy.",
+      "C": "Não gera o ponto médio.",
+      "D": "Não mantém a posição."
+    },
+    "explicacao_acerto": "Correto! xm = (xA + xB)/2 e ym = (yA + yB)/2.",
+    "explicacao_erro": "Somamos e dividimos por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

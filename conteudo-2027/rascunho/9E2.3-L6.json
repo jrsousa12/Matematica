@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "9E2.3_q086",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual deve ser o primeiro passo ao planejar uma pesquisa estatística (tabela)?",
+    "alternativas": [
+      "Desenhar o gráfico final",
+      "Divulgar conclusões",
+      "Imprimir cartazes",
+      "Definir o tema e o objetivo"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Vem depois da coleta.",
+      "B": "É a etapa final.",
+      "C": "Não é etapa inicial."
+    },
+    "explicacao_acerto": "Correto! Toda pesquisa começa definindo o que se quer investigar.",
+    "explicacao_erro": "Antes de coletar, saiba qual pergunta responder.",
+    "imagem": {
+      "descricao": "Tabela com etapas da pesquisa e 1º passo destacado como '?'.",
+      "arquivo": "9E2.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q087",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada etapa da pesquisa (cartões) à sua ação principal.",
+    "correta": [
+      [
+        "Coleta",
+        "Aplicar o questionário"
+      ],
+      [
+        "Organização",
+        "Montar tabela de frequências"
+      ],
+      [
+        "Divulgação",
+        "Apresentar conclusões"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada etapa tem papel claro.",
+    "explicacao_erro": "Associe a etapa ao que se faz nela.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três etapas de pesquisa.",
+      "arquivo": "9E2.3_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q088",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela de instrumentos de coleta, qual é o mais indicado para entrevistar 100 alunos rapidamente na escola?",
+    "alternativas": [
+      "Questionário objetivo",
+      "Diário pessoal de 10 anos",
+      "Entrevista de 3 horas",
+      "Sorteio sem perguntas"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Demorado demais.",
+      "C": "Inviável para 100 alunos.",
+      "D": "Não coleta dados."
+    },
+    "explicacao_acerto": "Correto! Questionário objetivo facilita coleta e tabulação.",
+    "explicacao_erro": "Pense em rapidez e padronização.",
+    "imagem": {
+      "descricao": "Tabela comparando opções de instrumento de coleta.",
+      "arquivo": "9E2.3_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q089",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma equipe aplicou uma pesquisa em 4 turmas (tabela), ouvindo 10 alunos por turma.",
+    "passos": [
+      "Quantos alunos foram entrevistados no total?",
+      "Se o questionário tem 3 perguntas, quantas respostas serão tabuladas?"
+    ],
+    "correta": [
+      "40",
+      "120"
+    ],
+    "conta": "4 * 10 * 3",
+    "explicacao_acerto": "Correto! 4 · 10 = 40 alunos; 40 · 3 = 120 respostas.",
+    "explicacao_erro": "Multiplique turmas × alunos × perguntas.",
+    "imagem": {
+      "descricao": "Tabela com 4 turmas e 10 alunos por turma.",
+      "arquivo": "9E2.3_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q090",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um grupo planejou sua pesquisa escolar (passos). Onde está o erro de ordem?",
+    "linhas": [
+      "1. Escolher o tema",
+      "2. Fazer o gráfico final",
+      "3. Aplicar o questionário"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Não é possível fazer o gráfico antes de coletar os dados.",
+    "explicacao_erro": "O gráfico só vem depois da coleta.",
+    "imagem": {
+      "descricao": "Quadro com ordem invertida de pesquisa.",
+      "arquivo": "9E2.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q091",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja uma pergunta de questionário elaborada por um aluno (passos). Onde está o problema?",
+    "linhas": [
+      "Tema: transporte escolar",
+      "Pergunta: 'O ônibus chega na hora?'",
+      "Alternativas: apenas 'Sim'"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Só com a alternativa 'Sim', ninguém consegue discordar.",
+    "explicacao_erro": "Questionários devem ser neutros e dar todas as opções.",
+    "imagem": {
+      "descricao": "Quadro com questionário tendencioso.",
+      "arquivo": "9E2.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q092",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Depois de coletar as respostas, o pesquisador deve organizá-las em ___ ou gráficos.",
+    "alternativas": [
+      "rascunhos soltos",
+      "músicas",
+      "poemas",
+      "tabelas"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Dificulta a análise.",
+      "B": "Sem relação.",
+      "C": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Tabelas organizam os dados com clareza.",
+    "explicacao_erro": "Como se chama a etapa de tabulação?",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q093",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas principais (cartões) de uma pesquisa estatística.",
+    "correta": [
+      "Definir problema e objetivo",
+      "Coletar os dados",
+      "Organizar e representar em tabelas/gráficos",
+      "Analisar e divulgar conclusões"
+    ],
+    "explicacao_acerto": "Correto! Sequência clássica da investigação estatística.",
+    "explicacao_erro": "Comece pelo objetivo e termine na divulgação.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com as quatro macroetapas da pesquisa.",
+      "arquivo": "9E2.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q094",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Como se chama a etapa em que contamos quantas vezes cada resposta apareceu?",
+    "alternativas": [
+      "Sorteio",
+      "Divulgação",
+      "Tabulação",
+      "Escolha do tema"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Seleção da amostra.",
+      "B": "Etapa final.",
+      "D": "Etapa inicial."
+    },
+    "explicacao_acerto": "Correto! Tabular é organizar as frequências em tabela.",
+    "explicacao_erro": "Relacione a palavra 'tabela'.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q095",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as ações ao elaborar um questionário.",
+    "correta": [
+      "Escrever perguntas claras e neutras",
+      "Definir opções de resposta",
+      "Testar o questionário com poucas pessoas",
+      "Aplicar à amostra final"
+    ],
+    "explicacao_acerto": "Correto! O pré-teste evita perguntas confusas.",
+    "explicacao_erro": "Comece redigindo as perguntas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q096",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno planejou uma amostra da escola (passos). Onde está o erro?",
+    "linhas": [
+      "População: 400 alunos do 6º ao 9º ano",
+      "Amostra: apenas 5 alunos do 9º ano",
+      "Conclusão: amostra representa bem toda a escola"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A amostra é minúscula e exclui 6º, 7º e 8º anos.",
+    "explicacao_erro": "Amostra representativa precisa incluir todos os grupos.",
+    "imagem": {
+      "descricao": "Quadro comparando população e amostra escolar.",
+      "arquivo": "9E2.3_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q097",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Veja um relatório de pesquisa feito por uma equipe (passos). Onde está a falha?",
+    "linhas": [
+      "Dados coletados e tabulados corretamente",
+      "Gráfico de barras sem título e sem fonte",
+      "Conclusões apresentadas à direção"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Todo gráfico divulgado precisa de título, rótulos e fonte.",
+    "explicacao_erro": "Sem título e fonte, o leitor não entende o gráfico.",
+    "imagem": {
+      "descricao": "Quadro com relatório apresentando gráfico incompleto.",
+      "arquivo": "9E2.3_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q098",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa sobre esportes registrou as opções abaixo (passos). Onde está o erro?",
+    "linhas": [
+      "Opção 1: Futsal",
+      "Opção 2: Vôlei",
+      "Sem opção 'Outro' ou 'Nenhum'"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Quem prefere outro esporte ou nenhum ficaria sem alternativa válida.",
+    "explicacao_erro": "Opções de resposta devem cobrir todos os entrevistados.",
+    "imagem": {
+      "descricao": "Quadro com opções incompletas de questionário.",
+      "arquivo": "9E2.3_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q099",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de pesquisa à sua característica.",
+    "correta": [
+      [
+        "Censitária",
+        "Ouve toda a população"
+      ],
+      [
+        "Amostral",
+        "Ouve parte selecionada"
+      ],
+      [
+        "Pré-teste",
+        "Testa o questionário antes"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Diferenciação clara entre os três termos.",
+    "explicacao_erro": "Revise censo, amostra e pré-teste.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q100",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, a etapa que transforma respostas brutas em porcentagens e médias é a ___.",
+    "alternativas": [
+      "escolha do tema",
+      "análise dos dados",
+      "impressão do papel",
+      "entrevista"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Início.",
+      "C": "Logística.",
+      "D": "Coleta."
+    },
+    "explicacao_acerto": "Correto! Na análise calculamos medidas e interpretamos resultados.",
+    "explicacao_erro": "Cálculos estatísticos fazem parte da análise.",
+    "imagem": {
+      "descricao": "Tabela ligando ações às etapas da pesquisa.",
+      "arquivo": "9E2.3_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q101",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma boa pergunta de pesquisa deve ser clara e ___ (sem induzir a resposta).",
+    "alternativas": [
+      "neutra",
+      "longa",
+      "confusa",
+      "secreta"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Cansa o entrevistado.",
+      "C": "Gera erro.",
+      "D": "Impossível responder."
+    },
+    "explicacao_acerto": "Correto! Neutralidade evita viés nos resultados.",
+    "explicacao_erro": "A pergunta não deve forçar uma opinião.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q102",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma escola de 500 alunos, a pesquisa escolheu entrevistar 10% da população.",
+    "passos": [
+      "Quantos alunos serão entrevistados?",
+      "Quantos alunos não serão entrevistados?"
+    ],
+    "correta": [
+      "50",
+      "450"
+    ],
+    "conta": "500 - 500 * 10 / 100",
+    "explicacao_acerto": "Correto! 10% de 500 = 50; restam 450.",
+    "explicacao_erro": "Calcule 10% de 500.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q103",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para evitar viés na coleta (tabela), o ideal é selecionar a amostra de forma ___.",
+    "alternativas": [
+      "só entre amigos",
+      "só no corredor",
+      "pela cor da camisa",
+      "aleatória e estratificada"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Amostra enviesada.",
+      "B": "Amostra de conveniência.",
+      "C": "Sem critério."
+    },
+    "explicacao_acerto": "Correto! Sorteio aleatório garante representatividade justa.",
+    "explicacao_erro": "Todos os indivíduos devem ter chance de entrar.",
+    "imagem": {
+      "descricao": "Tabela comparando seleção enviesada e aleatória.",
+      "arquivo": "9E2.3_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q104",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Quando a soma das frequências relativas de uma tabela de coleta é conferida, ela deve dar ___%.",
+    "alternativas": [
+      "100",
+      "50",
+      "10",
+      "360"
+    ],
+    "correta": "A",
+    "conta": "100",
+    "explicacao_alternativas": {
+      "B": "Faltou metade.",
+      "C": "Incompleto.",
+      "D": "São graus."
+    },
+    "explicacao_acerto": "Correto! Conferir a soma igual a 100% valida a tabulação.",
+    "explicacao_erro": "O total de frequências relativas é 1 ou 100%.",
+    "imagem": {
+      "descricao": "Tabela com frequências relativas para conferência final.",
+      "arquivo": "9E2.3_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q105",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada etapa ao produto gerado nela.",
+    "correta": [
+      [
+        "Coleta",
+        "Respostas brutas"
+      ],
+      [
+        "Tabulação",
+        "Tabela de frequências"
+      ],
+      [
+        "Representação",
+        "Gráfico"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada etapa transforma o material anterior.",
+    "explicacao_erro": "Pense no resultado de cada fase.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q106",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Segundo a tabela de frequências, qual etapa vem logo após contar as respostas?",
+    "alternativas": [
+      "Apagar os dados",
+      "Inventar números",
+      "Construir um gráfico adequado",
+      "Trocar o tema"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Destrói o trabalho.",
+      "B": "Antiético.",
+      "D": "Fora de hora."
+    },
+    "explicacao_acerto": "Correto! Após tabular, representamos graficamente para facilitar a leitura.",
+    "explicacao_erro": "Depois da tabela vem o gráfico.",
+    "imagem": {
+      "descricao": "Tabela com contagem de respostas de uma pesquisa.",
+      "arquivo": "9E2.3_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q107",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na conferência de uma pesquisa (tabela), 20 pessoas responderam 'A' e 30 responderam 'B'.",
+    "passos": [
+      "Qual é o total de entrevistados?",
+      "Qual é a frequência relativa de 'B' em %?"
+    ],
+    "correta": [
+      "50",
+      "60"
+    ],
+    "conta": "30 * 100 / 50",
+    "explicacao_acerto": "Correto! Total = 50; B = 30/50 = 60%.",
+    "explicacao_erro": "Some 20 + 30 e divida 30 pelo total.",
+    "imagem": {
+      "descricao": "Tabela de frequência simples para A e B.",
+      "arquivo": "9E2.3_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q108",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas da coleta de dados em campo (cartões).",
+    "correta": [
+      "Explicar o objetivo ao entrevistado",
+      "Aplicar as perguntas sem induzir",
+      "Registrar a resposta com precisão",
+      "Agradecer a participação"
+    ],
+    "explicacao_acerto": "Correto! Ética e rigor na abordagem.",
+    "explicacao_erro": "Comece apresentando o objetivo da pesquisa.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com passos da entrevista.",
+      "arquivo": "9E2.3_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q109",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No planejamento (tabela), uma amostra de 100 alunos distribuída proporcionalmente entre 4 séries iguais terá ___ alunos por série.",
+    "alternativas": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "correta": "B",
+    "conta": "100 / 4",
+    "explicacao_alternativas": {
+      "A": "4·20 = 80.",
+      "C": "4·30 = 120.",
+      "D": "4·40 = 160."
+    },
+    "explicacao_acerto": "Correto! 100 ÷ 4 = 25 alunos por série.",
+    "explicacao_erro": "Divida 100 igualmente por 4.",
+    "imagem": {
+      "descricao": "Tabela com amostra 100 dividida entre 4 séries iguais.",
+      "arquivo": "9E2.3_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q110",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as etapas finais de divulgação de uma pesquisa.",
+    "correta": [
+      "Revisar contas e gráficos",
+      "Escrever um resumo claro",
+      "Apresentar os resultados ao público"
+    ],
+    "explicacao_acerto": "Correto! Revise sempre antes de publicar.",
+    "explicacao_erro": "A revisão precede a apresentação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q111",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno planejou entrevistar 5 pessoas por dia durante 6 dias.",
+    "passos": [
+      "Quantas pessoas serão entrevistadas no total?",
+      "Se apenas 25 responderem, quantas faltaram?"
+    ],
+    "correta": [
+      "30",
+      "5"
+    ],
+    "conta": "5 * 6 - 25",
+    "explicacao_acerto": "Correto! Meta de 30 pessoas; faltaram 5.",
+    "explicacao_erro": "Multiplique 5 por 6 e subtraia 25.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q112",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabulação da pesquisa (tabela), há 12 votos para X e 8 votos para Y.",
+    "passos": [
+      "Qual é a frequência absoluta total?",
+      "Qual é a porcentagem de votos para X?"
+    ],
+    "correta": [
+      "20",
+      "60"
+    ],
+    "conta": "12 * 100 / 20",
+    "explicacao_acerto": "Correto! Total = 20; X = 12/20 = 60%.",
+    "explicacao_erro": "Some 12 e 8; divida 12 por 20.",
+    "imagem": {
+      "descricao": "Tabela com votos para X (12) e Y (8).",
+      "arquivo": "9E2.3_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q113",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ao divulgar a pesquisa (tabela), qual item NÃO deve faltar no gráfico final?",
+    "alternativas": [
+      "Desenho de flores",
+      "Nome da caneta usada",
+      "Título e fonte",
+      "Preço do caderno"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Estética.",
+      "B": "Irrelevante.",
+      "D": "Irrelevante."
+    },
+    "explicacao_acerto": "Correto! Título, eixos, legenda (quando há) e fonte são obrigatórios.",
+    "explicacao_erro": "Pense na credibilidade e leitura do gráfico.",
+    "imagem": {
+      "descricao": "Tabela checklist de elementos do gráfico final.",
+      "arquivo": "9E2.3_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q114",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O conjunto de perguntas preparadas para coletar dados chama-se ___.",
+    "alternativas": [
+      "questionário",
+      "histograma",
+      "setor",
+      "mediana"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "É gráfico.",
+      "C": "É gráfico.",
+      "D": "É medida central."
+    },
+    "explicacao_acerto": "Correto! Questionário é o instrumento de coleta.",
+    "explicacao_erro": "Onde escrevemos as perguntas da pesquisa?",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q115",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma escola tem 200 alunos no turno da manhã e 100 à tarde (tabela). Queremos uma amostra de 30 alunos proporcional.",
+    "passos": [
+      "Quantos alunos devem ser da manhã (2/3)?",
+      "Quantos alunos devem ser da tarde (1/3)?"
+    ],
+    "correta": [
+      "20",
+      "10"
+    ],
+    "conta": "30 * 100 / 300",
+    "explicacao_acerto": "Correto! 20 da manhã e 10 da tarde mantêm a proporção 2:1.",
+    "explicacao_erro": "Multiplique 30 pela fração de cada turno.",
+    "imagem": {
+      "descricao": "Tabela com alunos da manhã (200) e tarde (100).",
+      "arquivo": "9E2.3_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q116",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene a sequência completa de organização numérica dos dados coletados (cartões).",
+    "correta": [
+      "Reunir os dados brutos",
+      "Contar a frequência absoluta",
+      "Calcular a frequência relativa (%)",
+      "Gerar o gráfico correspondente"
+    ],
+    "explicacao_acerto": "Correto! Do dado bruto até o gráfico pronto.",
+    "explicacao_erro": "Comece reunindo os dados brutos.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com sequência de tabulação.",
+      "arquivo": "9E2.3_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q117",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Aplicar o questionário a um pequeno grupo antes da coleta oficial (tabela) chama-se ___.",
+    "alternativas": [
+      "censo",
+      "pré-teste",
+      "tabulação",
+      "divulgação"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Ouve todos.",
+      "C": "Contagem.",
+      "D": "Etapa final."
+    },
+    "explicacao_acerto": "Correto! O pré-teste detecta ambiguidades antes da pesquisa real.",
+    "explicacao_erro": "Como se chama o teste prévio?",
+    "imagem": {
+      "descricao": "Tabela com pequena aplicação antes da coleta oficial.",
+      "arquivo": "9E2.3_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q118",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada cuidado na pesquisa à sua importância.",
+    "correta": [
+      [
+        "Anonimato",
+        "Respostas mais sinceras"
+      ],
+      [
+        "Pergunta neutra",
+        "Evita indução"
+      ],
+      [
+        "Fonte citada",
+        "Gera credibilidade"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Qualidade e ética em pesquisas.",
+    "explicacao_erro": "Associe a prática ao benefício.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q119",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada momento da pesquisa à pergunta que ele responde.",
+    "correta": [
+      [
+        "Planejamento",
+        "O que vou pesquisar?"
+      ],
+      [
+        "Coleta",
+        "Como vou obter os dados?"
+      ],
+      [
+        "Divulgação",
+        "O que descobri?"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Início, meio e fim da investigação.",
+    "explicacao_erro": "Combine fase e pergunta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q120",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se a pesquisa (tabela) tem uma variável contínua como 'altura', qual representação organiza melhor faixas?",
+    "alternativas": [
+      "Só nomes",
+      "Histograma",
+      "Rima",
+      "Lista sem ordem"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É categórica.",
+      "C": "Sem relação.",
+      "D": "Confusa."
+    },
+    "explicacao_acerto": "Correto! O histograma agrupa variáveis contínuas em intervalos.",
+    "explicacao_erro": "Gráfico de intervalos = histograma.",
+    "imagem": {
+      "descricao": "Tabela com faixas de altura em centímetros.",
+      "arquivo": "9E2.3_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q121",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as três grandes fases de um levantamento estatístico.",
+    "correta": [
+      "Planejar",
+      "Executar (coletar e analisar)",
+      "Comunicar resultados"
+    ],
+    "explicacao_acerto": "Correto! Planejar, executar e comunicar.",
+    "explicacao_erro": "Do início ao fim.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q122",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Por que registrar a data da coleta no relatório final da pesquisa?",
+    "alternativas": [
+      "Para enfeitar a capa",
+      "Para contar folhas",
+      "Para mudar os números",
+      "Porque os dados retratam aquele período específico"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Não é enfeite.",
+      "B": "Sem relação.",
+      "C": "Antiético."
+    },
+    "explicacao_acerto": "Correto! Opiniões e indicadores mudam com o tempo.",
+    "explicacao_erro": "Situe os dados no tempo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q123",
+    "habilidade": "9E2.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quando definimos quem exatamente vamos entrevistar (ex.: alunos do 9º ano), estamos definindo a ___.",
+    "alternativas": [
+      "cor do gráfico",
+      "legenda",
+      "população-alvo",
+      "escala"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Visual.",
+      "B": "Visual.",
+      "D": "Visual."
+    },
+    "explicacao_acerto": "Correto! População-alvo é o universo estudado.",
+    "explicacao_erro": "Quem é o público pesquisado?",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q124",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de pergunta (cartões) ao exemplo correspondente.",
+    "correta": [
+      [
+        "Fechada (múltipla escolha)",
+        "Escolha: A, B ou C"
+      ],
+      [
+        "Aberta (discursiva)",
+        "Escreva sua sugestão"
+      ],
+      [
+        "Numérica",
+        "Qual sua idade?"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Classificação dos formatos de pergunta.",
+    "explicacao_erro": "Veja se a resposta é opção, texto livre ou número.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três formatos de pergunta.",
+      "arquivo": "9E2.3_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q125",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada erro de pesquisa (cartões) à forma de evitá-lo.",
+    "correta": [
+      [
+        "Viés na amostra",
+        "Usar sorteio aleatório"
+      ],
+      [
+        "Pergunta ambígua",
+        "Fazer pré-teste"
+      ],
+      [
+        "Erro de soma",
+        "Conferir total 100%"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Controle de qualidade em cada etapa.",
+    "explicacao_erro": "Relacione problema e prevenção.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três erros comuns de pesquisa.",
+      "arquivo": "9E2.3_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q126",
+    "habilidade": "9E2.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada termo à sua descrição.",
+    "correta": [
+      [
+        "Frequência absoluta",
+        "Número de ocorrências"
+      ],
+      [
+        "Frequência relativa",
+        "Percentual do total"
+      ],
+      [
+        "Total",
+        "Soma de todas as respostas"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Conceitos básicos de tabulação.",
+    "explicacao_erro": "Diferencie contagem e percentual.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q127",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno tabulou as respostas de uma pesquisa. Em qual linha está o erro?",
+    "linhas": [
+      "Total de entrevistados: 20",
+      "Respostas 'Sim': 12; 'Não': 6",
+      "Conclusão: 12 + 6 = 20, tudo certo"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 12 + 6 = 18, faltam 2 respostas para completar 20.",
+    "explicacao_erro": "Refaça 12 + 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q128",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma equipe aplicou 25 questionários pela manhã e 25 à tarde.",
+    "passos": [
+      "Quantos questionários foram aplicados ao todo?",
+      "Se 2 foram anulados, quantos ficaram válidos?"
+    ],
+    "correta": [
+      "50",
+      "48"
+    ],
+    "conta": "25 + 25 - 2",
+    "explicacao_acerto": "Correto! 50 aplicados; 48 válidos.",
+    "explicacao_erro": "Some 25 + 25 e subtraia 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q129",
+    "habilidade": "9E2.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa prevê 40 entrevistas. Cada entrevista dura 3 minutos.",
+    "passos": [
+      "Quantos minutos totais serão necessários?",
+      "Quantas horas completas isso equivale?"
+    ],
+    "correta": [
+      "120",
+      "2"
+    ],
+    "conta": "40 * 3 / 60",
+    "explicacao_acerto": "Correto! 40 · 3 = 120 min = 2 horas.",
+    "explicacao_erro": "Multiplique e depois divida por 60.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q130",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos para apresentar os dados em um mural escolar.",
+    "correta": [
+      "Escrever o título da pesquisa",
+      "Colar a tabela ou gráfico legível",
+      "Acrescentar as conclusões principais"
+    ],
+    "explicacao_acerto": "Correto! Título, visual e conclusão.",
+    "explicacao_erro": "Comece pelo título.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q131",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Qual vantagem tem uma pergunta fechada (opções A, B, C) sobre uma pergunta aberta?",
+    "alternativas": [
+      "Impede contar votos",
+      "Facilita a tabulação e comparação",
+      "Demora mais para responder",
+      "Causa mais confusão"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É o contrário.",
+      "C": "É mais rápida.",
+      "D": "É mais padronizada."
+    },
+    "explicacao_acerto": "Correto! Respostas padronizadas agilizam a contagem.",
+    "explicacao_erro": "Pense na hora de montar a tabela.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q132",
+    "habilidade": "9E2.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos de definição de uma amostra aleatória.",
+    "correta": [
+      "Listar a população completa",
+      "Numerar cada indivíduo",
+      "Sortear a quantidade desejada"
+    ],
+    "explicacao_acerto": "Correto! Todo mundo tem a mesma chance de ser sorteado.",
+    "explicacao_erro": "Não dá para sortear sem antes listar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q133",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno divulgou os resultados da pesquisa sem conferir as contas. Onde está o erro?",
+    "linhas": [
+      "Coletou 30 respostas",
+      "Não revisou as somas",
+      "Publicou o cartaz direto"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Pular a revisão pode espalhar dados incorretos.",
+    "explicacao_erro": "Revise sempre antes de divulgar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q134",
+    "habilidade": "9E2.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um grupo decidiu fazer uma pesquisa de opinião e perguntou a cada aluno seu nome completo em destaque. Onde está o problema?",
+    "linhas": [
+      "Tema: avaliação do atendimento escolar",
+      "Exigência: nome em letra grande na folha",
+      "Participação: 30 alunos"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Sem anonimato, as pessoas podem evitar opinar com sinceridade.",
+    "explicacao_erro": "Pesquisas de avaliação costumam ser anônimas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.3_q135",
+    "habilidade": "9E2.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual é a última etapa de uma pesquisa estatística?",
+    "alternativas": [
+      "Divulgar os resultados e conclusões",
+      "Definir o tema",
+      "Aplicar o questionário",
+      "Sortear a amostra"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Primeira etapa.",
+      "C": "Coleta.",
+      "D": "Planejamento."
+    },
+    "explicacao_acerto": "Correto! A pesquisa se encerra comunicando o que foi descoberto.",
+    "explicacao_erro": "Qual etapa vem por último?",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

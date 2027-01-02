@@ -1,0 +1,1390 @@
+[
+  {
+    "id": "9A1.5_q094",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra pontos da reta y = 2x + 1. Qual é o valor de y quando x = 3?",
+    "alternativas": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "conta": "2 * 3 + 1",
+    "explicacao_alternativas": {
+      "A": "Fez 2 · 2 + 1.",
+      "C": "Esqueceu de somar 1.",
+      "D": "Fez 2 · 3 + 2."
+    },
+    "explicacao_acerto": "Correto! y = 2 · 3 + 1 = 7.",
+    "explicacao_erro": "Substitua x por 3 na equação y = 2x + 1.",
+    "imagem": {
+      "descricao": "Tabela de pontos (x, y) da reta y = 2x + 1.",
+      "arquivo": "9A1.5_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q095",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Uma reta passa pelos pontos da tabela. Sua equação é y = ___.",
+    "alternativas": [
+      "x + 1",
+      "x − 1",
+      "3x − 1",
+      "2x − 1"
+    ],
+    "correta": "D",
+    "conta": "2 * 2 - 1",
+    "explicacao_alternativas": {
+      "A": "Para x=1 dá 2.",
+      "B": "Para x=2 dá 1.",
+      "C": "Para x=2 dá 5."
+    },
+    "explicacao_acerto": "Correto! Para x = 0, y = −1; para x = 1, y = 1; logo y = 2x − 1.",
+    "explicacao_erro": "Teste os pontos (0, −1) e (1, 1) nas alternativas.",
+    "imagem": {
+      "descricao": "Tabela com pontos (0, −1), (1, 1) e (2, 3) de uma reta.",
+      "arquivo": "9A1.5_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q096",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual ponto da tabela pertence à reta x + y = 6?",
+    "alternativas": [
+      "(1, 4)",
+      "(2, 4)",
+      "(3, 4)",
+      "(5, 2)"
+    ],
+    "correta": "B",
+    "conta": "2 + 4",
+    "explicacao_alternativas": {
+      "A": "1 + 4 = 5.",
+      "C": "3 + 4 = 7.",
+      "D": "5 + 2 = 7."
+    },
+    "explicacao_acerto": "Correto! 2 + 4 = 6.",
+    "explicacao_erro": "A soma de x e y deve ser 6.",
+    "imagem": {
+      "descricao": "Tabela com quatro pares ordenados candidatos à reta x + y = 6.",
+      "arquivo": "9A1.5_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q097",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada equação (cartões) ao ponto onde sua reta corta o eixo y (x = 0).",
+    "correta": [
+      [
+        "y = x + 2",
+        "(0, 2)"
+      ],
+      [
+        "y = 3x − 1",
+        "(0, −1)"
+      ],
+      [
+        "y = −x + 5",
+        "(0, 5)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Para x = 0, y é o termo independente.",
+    "explicacao_erro": "Substitua x por 0 em cada equação.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com equações de retas.",
+      "arquivo": "9A1.5_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q098",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos (cartões) da reta y = x + 1 da menor para a maior ordenada y.",
+    "correta": [
+      "(0, 1)",
+      "(2, 3)",
+      "(4, 5)",
+      "(6, 7)"
+    ],
+    "explicacao_acerto": "Correto! As ordenadas são 1 < 3 < 5 < 7.",
+    "explicacao_erro": "Compare o segundo valor (y) de cada par.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro pontos de uma reta.",
+      "arquivo": "9A1.5_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q099",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos (cartões) para traçar a reta y = 2x + 3 no plano cartesiano.",
+    "correta": [
+      "Escolher dois valores para x",
+      "Calcular o valor de y para cada x",
+      "Marcar os dois pontos no plano",
+      "Traçar a reta que passa pelos pontos"
+    ],
+    "explicacao_acerto": "Correto! Dois pontos distintos determinam uma única reta.",
+    "explicacao_erro": "Comece escolhendo valores de x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas para traçar uma reta.",
+      "arquivo": "9A1.5_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q100",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tipo de reta (cartões) à sua equação correspondente.",
+    "correta": [
+      [
+        "Reta horizontal",
+        "y = 4"
+      ],
+      [
+        "Reta vertical",
+        "x = 2"
+      ],
+      [
+        "Reta pela origem",
+        "y = 3x"
+      ]
+    ],
+    "explicacao_acerto": "Correto! y constante é horizontal; x constante é vertical.",
+    "explicacao_erro": "Observe qual variável aparece fixa.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com tipos de retas no plano.",
+      "arquivo": "9A1.5_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q101",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno verificou se o ponto (3, 1) pertence à reta y = 2x − 5 (passos). Onde está o erro?",
+    "linhas": [
+      "Substituir x = 1 e y = 3",
+      "Conta: 3 = 2 · 1 − 5",
+      "Conclusão: 3 = −3 (não pertence)"
+    ],
+    "correta": 1,
+    "explicacao_acerto": "Correto! Na linha 1 ele inverteu x e y: o correto é x = 3 e y = 1 (1 = 2·3 − 5).",
+    "explicacao_erro": "No par (x, y), o primeiro número é x.",
+    "imagem": {
+      "descricao": "Quadro com três linhas de verificação de ponto em reta.",
+      "arquivo": "9A1.5_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q102",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para x = 0 na equação y = 3x + 4 (tabela), o ponto da reta sobre o eixo y é ___.",
+    "alternativas": [
+      "(4, 0)",
+      "(0, 3)",
+      "(0, 4)",
+      "(3, 4)"
+    ],
+    "correta": "C",
+    "conta": "3 * 0 + 4",
+    "explicacao_alternativas": {
+      "A": "Inverteu x e y.",
+      "B": "Usou o coeficiente de x.",
+      "D": "Par errado."
+    },
+    "explicacao_acerto": "Correto! y = 3 · 0 + 4 = 4, ponto (0, 4).",
+    "explicacao_erro": "Sobre o eixo y, x sempre vale 0.",
+    "imagem": {
+      "descricao": "Tabela com x = 0 para calcular o corte da reta no eixo y.",
+      "arquivo": "9A1.5_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q103",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A reta da tabela representa x − y = 2. Que valor falta para y quando x = 5?",
+    "alternativas": [
+      "3",
+      "7",
+      "−3",
+      "2"
+    ],
+    "correta": "A",
+    "conta": "5 - 2",
+    "explicacao_alternativas": {
+      "B": "Somou 5 + 2.",
+      "C": "Inverteu o sinal.",
+      "D": "Valor fixo errado."
+    },
+    "explicacao_acerto": "Correto! 5 − y = 2, logo y = 3.",
+    "explicacao_erro": "Isole y em 5 − y = 2.",
+    "imagem": {
+      "descricao": "Tabela de pontos da reta x − y = 2.",
+      "arquivo": "9A1.5_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q104",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Considere a reta de equação y = 4x − 2.",
+    "passos": [
+      "Qual é o valor de y quando x = 1?",
+      "Qual é o valor de y quando x = 3?"
+    ],
+    "correta": [
+      "2",
+      "10"
+    ],
+    "conta": "4 * 3 - 2",
+    "explicacao_acerto": "Correto! Para x = 1, y = 2; para x = 3, y = 10.",
+    "explicacao_erro": "Substitua cada valor de x na equação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q105",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as retas (cartões) da menor para a maior inclinação (coeficiente angular).",
+    "correta": [
+      "Inclinação −2",
+      "Inclinação 1",
+      "Inclinação 2",
+      "Inclinação 5"
+    ],
+    "explicacao_acerto": "Correto! −2 < 1 < 2 < 5.",
+    "explicacao_erro": "Compare o número que multiplica x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro equações de retas.",
+      "arquivo": "9A1.5_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q106",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno achou o corte da reta y = x + 5 no eixo x. Em qual linha está o erro?",
+    "linhas": [
+      "No eixo x, y = 0",
+      "Logo, 0 = x + 5",
+      "Portanto, x = 5"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! De 0 = x + 5 obtemos x = −5, não 5.",
+    "explicacao_erro": "Ao passar +5 para o outro lado, ele vira −5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q107",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Uma reta tem equação 2x + y = 10 (tabela).",
+    "passos": [
+      "Qual é o valor de y quando x = 0?",
+      "Qual é o valor de x quando y = 0?"
+    ],
+    "correta": [
+      "10",
+      "5"
+    ],
+    "conta": "10 / 2",
+    "explicacao_acerto": "Correto! Para x = 0, y = 10; para y = 0, 2x = 10 e x = 5.",
+    "explicacao_erro": "Zere uma variável por vez.",
+    "imagem": {
+      "descricao": "Tabela com zeros para achar os cortes da reta 2x + y = 10.",
+      "arquivo": "9A1.5_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q108",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual reta passa pela origem (0, 0)?",
+    "alternativas": [
+      "y = 4x",
+      "y = 4x + 1",
+      "y = x − 2",
+      "y = 5"
+    ],
+    "correta": "A",
+    "conta": "4 * 0",
+    "explicacao_alternativas": {
+      "B": "Passa por (0, 1).",
+      "C": "Passa por (0, −2).",
+      "D": "Passa por (0, 5)."
+    },
+    "explicacao_acerto": "Correto! Quando x = 0, y = 4 · 0 = 0.",
+    "explicacao_erro": "Teste (0, 0) nas equações.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q109",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O gráfico de uma equação polinomial de 1º grau com duas variáveis é sempre uma ___.",
+    "alternativas": [
+      "parábola",
+      "circunferência",
+      "reta",
+      "hipérbole"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É de 2º grau.",
+      "B": "Tem x² e y².",
+      "D": "É função racional."
+    },
+    "explicacao_acerto": "Correto! Toda equação ax + by = c representa uma reta.",
+    "explicacao_erro": "Equações lineares formam retas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q110",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela traz pontos da reta y = −x + 4. Qual ponto tem ordenada negativa?",
+    "alternativas": [
+      "(5, −1)",
+      "(4, 0)",
+      "(2, 2)",
+      "(0, 4)"
+    ],
+    "correta": "A",
+    "conta": "-5 + 4",
+    "explicacao_alternativas": {
+      "B": "y = 0.",
+      "C": "y = 2.",
+      "D": "y = 4."
+    },
+    "explicacao_acerto": "Correto! Para x = 5, y = −5 + 4 = −1.",
+    "explicacao_erro": "Procure o ponto com y < 0.",
+    "imagem": {
+      "descricao": "Tabela de pontos da reta y = −x + 4.",
+      "arquivo": "9A1.5_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q111",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada valor de x ao respectivo y na reta y = x + 3.",
+    "correta": [
+      [
+        "x = 0",
+        "y = 3"
+      ],
+      [
+        "x = 2",
+        "y = 5"
+      ],
+      [
+        "x = 5",
+        "y = 8"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Some 3 a cada valor de x.",
+    "explicacao_erro": "Use y = x + 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q112",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Dada a reta 3x − y = 6 (tabela), determine as coordenadas de dois pontos.",
+    "passos": [
+      "Qual é o valor de x quando y = 0?",
+      "Qual é o valor de y quando x = 4?"
+    ],
+    "correta": [
+      "2",
+      "6"
+    ],
+    "conta": "3 * 4 - 6",
+    "explicacao_acerto": "Correto! Para y = 0, x = 2; para x = 4, y = 6.",
+    "explicacao_erro": "Substitua o valor conhecido e resolva para a outra variável.",
+    "imagem": {
+      "descricao": "Tabela com pontos incompletos da reta 3x − y = 6.",
+      "arquivo": "9A1.5_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q113",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se uma reta é paralela ao eixo x e passa por (0, 7), sua equação é ___.",
+    "alternativas": [
+      "y = 7",
+      "x = 7",
+      "y = 7x",
+      "y = x + 7"
+    ],
+    "correta": "A",
+    "conta": "7",
+    "explicacao_alternativas": {
+      "B": "É paralela ao eixo y.",
+      "C": "Passa pela origem.",
+      "D": "É inclinada."
+    },
+    "explicacao_acerto": "Correto! Toda reta horizontal tem y constante.",
+    "explicacao_erro": "O valor de y não muda.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q114",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto (2, ___) pertence à reta y = 5x − 3.",
+    "alternativas": [
+      "10",
+      "7",
+      "13",
+      "4"
+    ],
+    "correta": "B",
+    "conta": "5 * 2 - 3",
+    "explicacao_alternativas": {
+      "A": "Não subtraiu 3.",
+      "C": "Somou 3.",
+      "D": "Usou x = 1."
+    },
+    "explicacao_acerto": "Correto! 5 · 2 − 3 = 7.",
+    "explicacao_erro": "Calcule y para x = 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q115",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra o custo y (em reais) de uma corrida por x quilômetros: y = 3x + 5. Quanto custa 4 km?",
+    "alternativas": [
+      "R$ 17",
+      "R$ 12",
+      "R$ 23",
+      "R$ 15"
+    ],
+    "correta": "A",
+    "conta": "3 * 4 + 5",
+    "explicacao_alternativas": {
+      "B": "Esqueceu a taxa fixa de R$ 5.",
+      "C": "Fez 3·6+5.",
+      "D": "Fez 3·5."
+    },
+    "explicacao_acerto": "Correto! 3 · 4 + 5 = R$ 17.",
+    "explicacao_erro": "Substitua x por 4.",
+    "imagem": {
+      "descricao": "Tabela relacionando distância x e preço y.",
+      "arquivo": "9A1.5_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q116",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um estudante isolou y em 2x + y = 8 (passos). Em qual linha está o erro?",
+    "linhas": [
+      "Equação: 2x + y = 8",
+      "Isolar y: y = 8 + 2x",
+      "Logo, a inclinação é +2"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! Ao passar 2x para o lado direito, o sinal muda: y = 8 − 2x.",
+    "explicacao_erro": "Verifique a inversão de sinal na transposição.",
+    "imagem": {
+      "descricao": "Quadro com três linhas isolando y em 2x + y = 8.",
+      "arquivo": "9A1.5_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q117",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um aluno classificou a reta y = −3x + 2 (passos). Em qual linha está o erro?",
+    "linhas": [
+      "Coeficiente de x é −3",
+      "Coeficiente linear é 2",
+      "Logo, a reta é crescente"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Como −3 < 0, a reta é decrescente.",
+    "explicacao_erro": "Coeficiente angular negativo indica reta decrescente.",
+    "imagem": {
+      "descricao": "Quadro com análise da reta y = −3x + 2.",
+      "arquivo": "9A1.5_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q118",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A reta y = −x + 3 é:",
+    "alternativas": [
+      "crescente",
+      "decrescente",
+      "horizontal",
+      "vertical"
+    ],
+    "correta": "B",
+    "conta": "-1",
+    "explicacao_alternativas": {
+      "A": "Teria a > 0.",
+      "C": "Teria a = 0.",
+      "D": "Seria x = c."
+    },
+    "explicacao_acerto": "Correto! O coeficiente de x é −1 (negativo).",
+    "explicacao_erro": "Observe o sinal que acompanha x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q119",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "As retas y = 2x + 1 e y = 2x − 4 (tabela) são ___.",
+    "alternativas": [
+      "perpendiculares",
+      "coincidentes",
+      "concorrentes na origem",
+      "paralelas"
+    ],
+    "correta": "D",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "Produto seria −1.",
+      "B": "Cortam o eixo y em pontos distintos.",
+      "C": "Nenhuma passa na origem."
+    },
+    "explicacao_acerto": "Correto! Mesma inclinação (2) e cortes diferentes.",
+    "explicacao_erro": "Compare os coeficientes angulares.",
+    "imagem": {
+      "descricao": "Tabela comparando os coeficientes das duas retas.",
+      "arquivo": "9A1.5_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q120",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene as retas verticais da esquerda para a direita no plano cartesiano.",
+    "correta": [
+      "Abscissa −3",
+      "Abscissa 0",
+      "Abscissa 2",
+      "Abscissa 5"
+    ],
+    "explicacao_acerto": "Correto! −3 < 0 < 2 < 5.",
+    "explicacao_erro": "Compare os valores de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q121",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Dada a reta y = x − 4:",
+    "passos": [
+      "Qual é o valor de y quando x = 0?",
+      "Qual é o valor de x quando y = 0?"
+    ],
+    "correta": [
+      "-4",
+      "4"
+    ],
+    "conta": "4",
+    "explicacao_acerto": "Correto! Cortes em (0, −4) e (4, 0).",
+    "explicacao_erro": "Zere x e depois zere y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q122",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada reta ao seu coeficiente angular (inclinação).",
+    "correta": [
+      [
+        "y = 3x + 1",
+        "3"
+      ],
+      [
+        "y = −2x + 5",
+        "−2"
+      ],
+      [
+        "y = x − 7",
+        "1"
+      ]
+    ],
+    "explicacao_acerto": "Correto! É o número que multiplica x.",
+    "explicacao_erro": "Observe o fator de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q123",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as retas (cartões) da que corta o eixo y mais abaixo para a mais acima.",
+    "correta": [
+      "y = x − 5",
+      "y = x − 1",
+      "y = x + 2",
+      "y = x + 6"
+    ],
+    "explicacao_acerto": "Correto! −5 < −1 < 2 < 6.",
+    "explicacao_erro": "Compare o termo independente b.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro retas paralelas.",
+      "arquivo": "9A1.5_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q124",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada equação ao ponto onde ela corta o eixo x (y = 0).",
+    "correta": [
+      [
+        "y = x − 2",
+        "(2, 0)"
+      ],
+      [
+        "y = x + 3",
+        "(−3, 0)"
+      ],
+      [
+        "y = 2x − 10",
+        "(5, 0)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Resolva y = 0 em cada caso.",
+    "explicacao_erro": "Substitua y por 0 e isole x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q125",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta x + y = 10, se x = 6, então y vale ___.",
+    "alternativas": [
+      "16",
+      "6",
+      "4",
+      "−4"
+    ],
+    "correta": "C",
+    "conta": "10 - 6",
+    "explicacao_alternativas": {
+      "A": "Somou.",
+      "B": "Repetiu x.",
+      "D": "Inverteu o sinal."
+    },
+    "explicacao_acerto": "Correto! 6 + 4 = 10.",
+    "explicacao_erro": "Faça 10 − 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q126",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "As retas y = x + 2 e y = −x + 4 (tabela) se cruzam no ponto ___.",
+    "alternativas": [
+      "(0, 2)",
+      "(2, 4)",
+      "(3, 1)",
+      "(1, 3)"
+    ],
+    "correta": "D",
+    "conta": "(4 - 2) / 2",
+    "explicacao_alternativas": {
+      "A": "Não está na segunda.",
+      "B": "Não está na segunda.",
+      "C": "Não está na primeira."
+    },
+    "explicacao_acerto": "Correto! x + 2 = −x + 4 → 2x = 2 → x = 1, y = 3.",
+    "explicacao_erro": "Iguale as duas expressões para y.",
+    "imagem": {
+      "descricao": "Tabela com as duas equações para achar a interseção.",
+      "arquivo": "9A1.5_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q127",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a verificação se (0, 2) está em y = 3x + 2. Em qual linha está o erro?",
+    "linhas": [
+      "Substituir x = 0 e y = 2",
+      "Fazer y = 3 · 0 + 2 = 3",
+      "Logo, (0, 2) não pertence"
+    ],
+    "correta": 2,
+    "explicacao_acerto": "Correto! 3 · 0 + 2 = 0 + 2 = 2, não 3.",
+    "explicacao_erro": "Qualquer número multiplicado por 0 é 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q128",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um aluno buscou a equação da reta que passa por (0, 3) e (1, 5) (passos). Onde está o erro?",
+    "linhas": [
+      "De (0, 3), b = 3",
+      "Inclinação: a = (5 − 3) / (1 − 0) = 2",
+      "Equação final: y = 3x + 2"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ele trocou a e b na linha 3: o certo é y = 2x + 3.",
+    "explicacao_erro": "Na forma y = ax + b, a acompanha x.",
+    "imagem": {
+      "descricao": "Quadro com passos para achar a equação da reta.",
+      "arquivo": "9A1.5_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q129",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Dada a reta y = 2x + 1 (tabela):",
+    "passos": [
+      "Qual é o valor de x quando y = 9?",
+      "Qual é o valor de y quando x = −2?"
+    ],
+    "correta": [
+      "4",
+      "-3"
+    ],
+    "conta": "2 * (-2) + 1",
+    "explicacao_acerto": "Correto! Para y = 9, 2x = 8 e x = 4; para x = −2, y = −3.",
+    "explicacao_erro": "Substitua e resolva a equação de 1º grau.",
+    "imagem": {
+      "descricao": "Tabela com valores incompletos da reta y = 2x + 1.",
+      "arquivo": "9A1.5_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q130",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual reta passa exatamente pelos pontos da tabela?",
+    "alternativas": [
+      "y = 2x",
+      "y = 3x",
+      "y = x + 3",
+      "y = 3x + 1"
+    ],
+    "correta": "B",
+    "conta": "3 * 2",
+    "explicacao_alternativas": {
+      "A": "Para x=2 dá 4.",
+      "C": "Para x=1 dá 4.",
+      "D": "Para x=0 dá 1."
+    },
+    "explicacao_acerto": "Correto! y é sempre o triplo de x.",
+    "explicacao_erro": "Divida y por x para x diferente de 0.",
+    "imagem": {
+      "descricao": "Tabela com pontos (0, 0), (1, 3) e (2, 6).",
+      "arquivo": "9A1.5_q130.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q131",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Considere a equação y = −2x + 8.",
+    "passos": [
+      "Qual é o valor de y quando x = 0?",
+      "Qual é o valor de x quando y = 0?"
+    ],
+    "correta": [
+      "8",
+      "4"
+    ],
+    "conta": "8 / 2",
+    "explicacao_acerto": "Correto! Cortes em (0, 8) e (4, 0).",
+    "explicacao_erro": "Substitua x = 0 e depois y = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q132",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os pontos da reta y = 3x da menor para a maior abscissa x.",
+    "correta": [
+      "(−2, −6)",
+      "(0, 0)",
+      "(1, 3)",
+      "(4, 12)"
+    ],
+    "explicacao_acerto": "Correto! −2 < 0 < 1 < 4.",
+    "explicacao_erro": "Compare o primeiro número (x) de cada par.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q133",
+    "habilidade": "9A1.5",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos pontos distintos são necessários no mínimo para determinar uma reta?",
+    "alternativas": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correta": "C",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "Passam infinitas retas.",
+      "B": "Bastam 2.",
+      "D": "Bastam 2."
+    },
+    "explicacao_acerto": "Correto! Por dois pontos distintos passa uma única reta.",
+    "explicacao_erro": "Lembre do postulado da reta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q134",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta x + y = 7:",
+    "passos": [
+      "Qual é o valor de y quando x = 2?",
+      "Qual é o valor de y quando x = 6?"
+    ],
+    "correta": [
+      "5",
+      "1"
+    ],
+    "conta": "7 - 6",
+    "explicacao_acerto": "Correto! 2 + 5 = 7 e 6 + 1 = 7.",
+    "explicacao_erro": "Subtraia x de 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q135",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada ponto à equação da reta que o contém.",
+    "correta": [
+      [
+        "(1, 1)",
+        "y = x"
+      ],
+      [
+        "(1, 2)",
+        "y = 2x"
+      ],
+      [
+        "(1, 3)",
+        "y = 3x"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Para x = 1, y vale 1, 2 e 3.",
+    "explicacao_erro": "Teste x = 1 em cada equação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q136",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que x = 3 é uma reta horizontal. Em qual linha está o erro?",
+    "linhas": [
+      "Em x = 3, x vale sempre 3",
+      "O valor de y pode variar",
+      "Logo, a reta é horizontal"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Com x fixo e y variando, a reta é vertical.",
+    "explicacao_erro": "Marque (3, 0), (3, 1) e (3, 2) no plano.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q137",
+    "habilidade": "9A1.5",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Uma reta passa por (2, 5) e (4, 9) (tabela). Sua inclinação é ___.",
+    "alternativas": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correta": "D",
+    "conta": "(9 - 5) / (4 - 2)",
+    "explicacao_alternativas": {
+      "A": "Fez 2/2.",
+      "B": "Esqueceu de dividir por 2.",
+      "C": "Valor errado."
+    },
+    "explicacao_acerto": "Correto! a = (9 − 5) / (4 − 2) = 4 / 2 = 2.",
+    "explicacao_erro": "Use a = Δy / Δx.",
+    "imagem": {
+      "descricao": "Tabela com pontos (2, 5) e (4, 9) para cálculo de inclinação.",
+      "arquivo": "9A1.5_q137.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q138",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada reta (cartões) ao seu comportamento no plano cartesiano.",
+    "correta": [
+      [
+        "y = 4x − 1",
+        "Crescente"
+      ],
+      [
+        "y = −3x + 2",
+        "Decrescente"
+      ],
+      [
+        "y = 6",
+        "Horizontal"
+      ]
+    ],
+    "explicacao_acerto": "Correto! a > 0 cresce, a < 0 decresce, a = 0 é horizontal.",
+    "explicacao_erro": "Observe o coeficiente de x.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três equações de retas.",
+      "arquivo": "9A1.5_q138.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q139",
+    "habilidade": "9A1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Veja a verificação se (4, 2) pertence a x − 2y = 0. Em qual linha está o erro?",
+    "linhas": [
+      "Substituir x = 4 e y = 2",
+      "Conta: 4 − 2 · 2 = 4 − 4 = 0",
+      "Conclusão: o ponto não pertence"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Como 0 = 0 é verdadeiro, o ponto pertence à reta.",
+    "explicacao_erro": "Igualdade verdadeira confirma pertinência.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q140",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para encontrar o ponto onde uma reta corta o eixo x.",
+    "correta": [
+      "Substituir y por 0 na equação",
+      "Resolver a equação para achar x",
+      "Escrever o par ordenado (x, 0)"
+    ],
+    "explicacao_acerto": "Correto! Todo ponto do eixo x tem ordenada 0.",
+    "explicacao_erro": "Comece zerando y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q141",
+    "habilidade": "9A1.5",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ligue cada reta paralela ao eixo y à sua abscissa fixa.",
+    "correta": [
+      [
+        "x = −1",
+        "−1"
+      ],
+      [
+        "x = 4",
+        "4"
+      ],
+      [
+        "x = 7",
+        "7"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Em x = k, a abscissa é sempre k.",
+    "explicacao_erro": "Leia o valor constante de x.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q142",
+    "habilidade": "9A1.5",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene as retas decrescentes da menos inclinada (mais próxima de horizontal) para a mais íngreme.",
+    "correta": [
+      "y = −0,5x",
+      "y = −x",
+      "y = −3x",
+      "y = −5x"
+    ],
+    "explicacao_acerto": "Correto! Em módulo, 0,5 < 1 < 3 < 5.",
+    "explicacao_erro": "Compare o valor absoluto da inclinação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q143",
+    "habilidade": "9A1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para a reta y = 5x:",
+    "passos": [
+      "Qual é o valor de y quando x = 2?",
+      "Qual é o valor de y quando x = 4?"
+    ],
+    "correta": [
+      "10",
+      "20"
+    ],
+    "conta": "5 * 4",
+    "explicacao_acerto": "Correto! 5 · 2 = 10 e 5 · 4 = 20.",
+    "explicacao_erro": "Multiplique cada x por 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

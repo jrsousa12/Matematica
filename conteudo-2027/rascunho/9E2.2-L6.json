@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "9E2.2_q086",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de argumento (cartões) à sua avaliação estatística.",
+    "correta": [
+      [
+        "Usa dados verificáveis",
+        "Argumento sustentado"
+      ],
+      [
+        "Ignora o tamanho da amostra",
+        "Conclusão frágil"
+      ],
+      [
+        "Inverte maior e menor valor",
+        "Erro de leitura"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Argumentos sólidos respeitam dados e amostra.",
+    "explicacao_erro": "Analise se o argumento é fiel aos dados.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três características de argumentos.",
+      "arquivo": "9E2.2_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q087",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os meses (cartões) do menor para o maior número de livros emprestados.",
+    "correta": [
+      "Abril",
+      "Janeiro",
+      "Março",
+      "Fevereiro"
+    ],
+    "explicacao_acerto": "Correto! 15 < 20 < 30 < 45.",
+    "explicacao_erro": "Compare os valores citados nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com empréstimos mensais de livros.",
+      "arquivo": "9E2.2_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q088",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada afirmação sobre vendas A=60 e B=40 (cartões) ao seu julgamento.",
+    "correta": [
+      [
+        "A vendeu mais que B",
+        "Verdadeira: 60 > 40"
+      ],
+      [
+        "A diferença foi 20 unidades",
+        "Verdadeira: 60 − 40 = 20"
+      ],
+      [
+        "B superou A",
+        "Falsa: 40 < 60"
+      ]
+    ],
+    "explicacao_acerto": "Correto! 60 > 40 e 60 − 40 = 20.",
+    "explicacao_erro": "Compare 60 e 40.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três afirmações sobre vendas.",
+      "arquivo": "9E2.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q089",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada armadilha visual em gráficos (cartões) ao efeito que ela causa.",
+    "correta": [
+      [
+        "Eixo y não começa no zero",
+        "Exagera diferenças"
+      ],
+      [
+        "Setores sem porcentagem",
+        "Dificulta comparação"
+      ],
+      [
+        "Sem legenda ou título",
+        "Impede interpretação"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Ler gráficos com senso crítico evita enganos.",
+    "explicacao_erro": "Pense em como cada falha distorce a leitura.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três falhas comuns em gráficos.",
+      "arquivo": "9E2.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q090",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Segundo a tabela de notas, a afirmação correta é que a Turma ___ teve maior média.",
+    "alternativas": [
+      "B",
+      "A",
+      "C",
+      "nenhuma"
+    ],
+    "correta": "A",
+    "conta": "8",
+    "explicacao_alternativas": {
+      "B": "A teve 6,8.",
+      "C": "C teve 7,1.",
+      "D": "B teve a maior."
+    },
+    "explicacao_acerto": "Correto! 8,0 > 7,1 > 6,8.",
+    "explicacao_erro": "Compare os três números da coluna Média.",
+    "imagem": {
+      "descricao": "Tabela com média de notas das turmas A, B e C.",
+      "arquivo": "9E2.2_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q091",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra aprovação: Turma X teve 30 de 40 aprovados; Turma Y teve 24 de 30.",
+    "passos": [
+      "Qual é o percentual de aprovação da Turma X?",
+      "Qual é o percentual de aprovação da Turma Y?"
+    ],
+    "correta": [
+      "75",
+      "80"
+    ],
+    "conta": "24 * 100 / 30",
+    "explicacao_acerto": "Correto! X = 75% e Y = 80%; portanto Y teve melhor taxa proporcional.",
+    "explicacao_erro": "Compare percentuais, não apenas números absolutos.",
+    "imagem": {
+      "descricao": "Tabela com aprovados e total nas turmas X e Y.",
+      "arquivo": "9E2.2_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q092",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os canais de atendimento (cartões) da menor para a maior nota de satisfação.",
+    "correta": [
+      "Telefone",
+      "E-mail",
+      "Chat",
+      "Presencial"
+    ],
+    "explicacao_acerto": "Correto! 6,0 < 7,2 < 8,1 < 9,0.",
+    "explicacao_erro": "Observe as notas nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com notas de satisfação por canal.",
+      "arquivo": "9E2.2_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q093",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de vendas, o total de janeiro a março foi ___ unidades.",
+    "alternativas": [
+      "120",
+      "100",
+      "110",
+      "130"
+    ],
+    "correta": "A",
+    "conta": "30 + 40 + 50",
+    "explicacao_alternativas": {
+      "B": "Erro de soma.",
+      "C": "Erro de soma.",
+      "D": "Erro de soma."
+    },
+    "explicacao_acerto": "Correto! 30 + 40 + 50 = 120 unidades.",
+    "explicacao_erro": "Some os três valores.",
+    "imagem": {
+      "descricao": "Tabela com vendas em Jan, Fev e Mar.",
+      "arquivo": "9E2.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q094",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para comparar dois grupos de tamanhos muito diferentes, é mais justo usar ___.",
+    "alternativas": [
+      "só a soma",
+      "o primeiro valor",
+      "o nome do grupo",
+      "porcentagens ou taxas"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Favorece o grupo maior.",
+      "B": "Não representa o grupo.",
+      "C": "Não é dado numérico."
+    },
+    "explicacao_acerto": "Correto! Taxas e percentuais padronizam a comparação.",
+    "explicacao_erro": "Valores absolutos enganam quando os totais diferem.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q095",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra a produção de lixo reciclável de uma escola em dois meses.",
+    "passos": [
+      "De quanto foi o aumento de março para abril em kg?",
+      "Que aumento percentual isso representa em relação a março?"
+    ],
+    "correta": [
+      "20",
+      "50"
+    ],
+    "conta": "20 * 100 / 40",
+    "explicacao_acerto": "Correto! 60 − 40 = 20 kg; 20/40 = 50% de aumento.",
+    "explicacao_erro": "Divida o aumento pelo valor inicial (40 kg).",
+    "imagem": {
+      "descricao": "Tabela com lixo reciclável em março (40 kg) e abril (60 kg).",
+      "arquivo": "9E2.2_q095.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q096",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para checar uma notícia com gráfico, veja primeiro quem publicou, depois o desenho do gráfico, depois quem foi ouvido e, por fim, o texto. Ordene as ações (cartões).",
+    "correta": [
+      "Conferir a fonte dos dados",
+      "Verificar se o eixo y começa no zero",
+      "Checar o tamanho da amostra",
+      "Comparar o texto da notícia com os números"
+    ],
+    "explicacao_acerto": "Correto! Checagem crítica completa.",
+    "explicacao_erro": "Comece verificando quem publicou os dados.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas de checagem de gráfico.",
+      "arquivo": "9E2.2_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q097",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as turmas (cartões) da menor para a maior taxa de presença.",
+    "correta": [
+      "Turma C",
+      "Turma A",
+      "Turma D",
+      "Turma B"
+    ],
+    "explicacao_acerto": "Correto! 75% < 80% < 85% < 95%.",
+    "explicacao_erro": "Compare os percentuais nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com taxas de presença de quatro turmas.",
+      "arquivo": "9E2.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q098",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um gráfico de barras onde o eixo vertical começa em 90 em vez de 0 tende a ___ pequenas diferenças.",
+    "alternativas": [
+      "esconder",
+      "exagerar",
+      "apagar",
+      "inverter"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Faz parecer maior.",
+      "C": "Não apaga.",
+      "D": "Não inverte a ordem."
+    },
+    "explicacao_acerto": "Correto! Cortar a base do eixo distorce visualmente a proporção.",
+    "explicacao_erro": "Pense na altura relativa das barras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q099",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os percentuais 15%, 30%, 50% e 80% do menor para o maior.",
+    "correta": [
+      "15%",
+      "30%",
+      "50%",
+      "80%"
+    ],
+    "explicacao_acerto": "Correto! 15 < 30 < 50 < 80.",
+    "explicacao_erro": "Compare os números.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q100",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os argumentos (cartões) do mais fraco ao mais forte com base em uma pesquisa escolar.",
+    "correta": [
+      "Opinião sem nenhum número",
+      "Depoimento de apenas 1 aluno",
+      "Pesquisa com 10% da escola",
+      "Pesquisa com amostra representativa e fonte"
+    ],
+    "explicacao_acerto": "Correto! Quanto mais dados e rigor, mais forte o argumento.",
+    "explicacao_erro": "Comece pela opinião sem evidências.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro argumentos estatísticos.",
+      "arquivo": "9E2.2_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q101",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra erros em uma fábrica em duas semanas: Semana 1 teve 20 erros; Semana 2 teve 15 erros.",
+    "passos": [
+      "De quanto foi a redução absoluta de erros?",
+      "Que percentual de redução ocorreu em relação à Semana 1?"
+    ],
+    "correta": [
+      "5",
+      "25"
+    ],
+    "conta": "5 * 100 / 20",
+    "explicacao_acerto": "Correto! Reduziu 5 erros, ou seja, 5/20 = 25%.",
+    "explicacao_erro": "Subtraia e divida pelo valor inicial (20).",
+    "imagem": {
+      "descricao": "Tabela com erros nas semanas 1 e 2.",
+      "arquivo": "9E2.2_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q102",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno leu que 40% preferem futebol e 60% preferem vôlei. Onde está o erro?",
+    "linhas": [
+      "Futebol: 40%",
+      "Vôlei: 60%",
+      "Conclusão: futebol é o esporte preferido da maioria"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A maioria (60%) prefere vôlei, não futebol.",
+    "explicacao_erro": "Compare 60% com 40%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q103",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um gráfico de setores, um esporte tem 25% e outro tem 35%.",
+    "passos": [
+      "Qual é a soma desses dois percentuais?",
+      "Quanto falta para completar 100%?"
+    ],
+    "correta": [
+      "60",
+      "40"
+    ],
+    "conta": "100 - 60",
+    "explicacao_acerto": "Correto! 25 + 35 = 60%; faltam 40%.",
+    "explicacao_erro": "Some os dois e subtraia de 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q104",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Se um gráfico mostra aumento contínuo de vendas de janeiro a junho, o que se pode afirmar?",
+    "alternativas": [
+      "As vendas caíram",
+      "As vendas ficaram paradas",
+      "Houve tendência de crescimento",
+      "Não há dados suficientes"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Oposto do gráfico.",
+      "B": "Oposto.",
+      "D": "A tendência está clara."
+    },
+    "explicacao_acerto": "Correto! Aumento contínuo indica tendência de alta.",
+    "explicacao_erro": "Acompanhe a direção da linha.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q105",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra duas cidades: A teve 10 acidentes em 1 000 carros; B teve 15 acidentes em 3 000 carros. Qual afirmação é verdadeira?",
+    "alternativas": [
+      "A cidade B teve taxa proporcional menor",
+      "A cidade A teve taxa menor",
+      "As taxas são iguais",
+      "Não é possível calcular"
+    ],
+    "correta": "A",
+    "conta": "10 * 3000 - 15 * 1000",
+    "explicacao_alternativas": {
+      "B": "A teve 1%, B teve 0,5%.",
+      "C": "1% ≠ 0,5%.",
+      "D": "Basta dividir."
+    },
+    "explicacao_acerto": "Correto! A = 10/1000 (1,0%) e B = 15/3000 (0,5%).",
+    "explicacao_erro": "Compare a razão acidentes/carros.",
+    "imagem": {
+      "descricao": "Tabela com acidentes e frota nas cidades A e B.",
+      "arquivo": "9E2.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q106",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A soma de todos os setores de um gráfico de pizza completo é sempre ___%.",
+    "alternativas": [
+      "50",
+      "100",
+      "360",
+      "180"
+    ],
+    "correta": "B",
+    "conta": "100",
+    "explicacao_alternativas": {
+      "A": "Seria metade.",
+      "C": "São 360 graus, não %.",
+      "D": "Seria metade em graus."
+    },
+    "explicacao_acerto": "Correto! O todo equivale a 100%.",
+    "explicacao_erro": "Porcentagem total = 100%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q107",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno comparou notas: em Português tirou 7 e em Matemática tirou 9.",
+    "passos": [
+      "Qual foi a diferença entre as duas notas?",
+      "Qual foi a média aritmética das duas notas?"
+    ],
+    "correta": [
+      "2",
+      "8"
+    ],
+    "conta": "(7 + 9) / 2",
+    "explicacao_acerto": "Correto! 9 − 7 = 2; (7 + 9) / 2 = 8.",
+    "explicacao_erro": "Subtraia para achar a diferença e divida a soma por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q108",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um texto concluiu sobre uma tabela de vendas (passos). Onde está a falha lógica?",
+    "linhas": [
+      "Loja A vendeu R$ 500 a mais que B",
+      "Não foi informado o número de dias abertos",
+      "Logo, A certamente vende mais por dia"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Sem saber o número de dias abertos, não dá para concluir a venda diária.",
+    "explicacao_erro": "Conclusões não podem ignorar informações ausentes.",
+    "imagem": {
+      "descricao": "Quadro com análise de conclusão sobre vendas diárias.",
+      "arquivo": "9E2.2_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q109",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, os salários de 4 pessoas são 1 000, 1 000, 1 000 e 9 000. Qual argumento descreve melhor o salário típico?",
+    "alternativas": [
+      "A média de R$ 3 000 representa todos",
+      "O valor típico está perto de R$ 1 000 (mediana)",
+      "Todos ganham R$ 9 000",
+      "Ninguém ganha R$ 1 000"
+    ],
+    "correta": "B",
+    "conta": "1000",
+    "explicacao_alternativas": {
+      "A": "Distorcido pelo valor 9 000.",
+      "C": "Apenas uma pessoa.",
+      "D": "Três pessoas ganham."
+    },
+    "explicacao_acerto": "Correto! Valores extremos puxam a média; a mediana representa melhor.",
+    "explicacao_erro": "Observe o efeito do valor extremo R$ 9 000.",
+    "imagem": {
+      "descricao": "Tabela com quatro salários incluindo um valor extremo.",
+      "arquivo": "9E2.2_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q110",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada medida (cartões) ao que ela ajuda a argumentar.",
+    "correta": [
+      [
+        "Média",
+        "Equilíbrio aritmético"
+      ],
+      [
+        "Mediana",
+        "Valor central"
+      ],
+      [
+        "Moda",
+        "Mais frequente"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada medida resume o conjunto de um jeito.",
+    "explicacao_erro": "Revise média, mediana e moda.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com as três medidas centrais.",
+      "arquivo": "9E2.2_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q111",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela de temperaturas, a amplitude térmica (maior menos menor) é ___ °C.",
+    "alternativas": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correta": "C",
+    "conta": "28 - 20",
+    "explicacao_alternativas": {
+      "A": "Erro de subtração.",
+      "B": "Erro.",
+      "D": "Erro."
+    },
+    "explicacao_acerto": "Correto! 28 − 20 = 8 °C.",
+    "explicacao_erro": "Subtraia o menor valor do maior.",
+    "imagem": {
+      "descricao": "Tabela com temperaturas ao longo do dia.",
+      "arquivo": "9E2.2_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q112",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para construir um argumento baseado em tabela.",
+    "correta": [
+      "Ler os dados relevantes na tabela",
+      "Calcular diferenças ou porcentagens",
+      "Formular uma afirmação objetiva",
+      "Conferir se a conclusão não exagera os dados"
+    ],
+    "explicacao_acerto": "Correto! Evidência antes da opinião.",
+    "explicacao_erro": "Comece lendo os números.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q113",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno viu duas barras de 20 e 40. Em qual linha está o erro?",
+    "linhas": [
+      "Barra A = 20",
+      "Barra B = 40",
+      "Logo, B é 20 vezes maior que A"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! B é 20 unidades maior (ou 2 vezes maior), não 20 vezes.",
+    "explicacao_erro": "Não confunda diferença (subtração) com razão (divisão).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q114",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada expressão ao seu significado estatístico.",
+    "correta": [
+      [
+        "Dobrou",
+        "Multiplicou por 2"
+      ],
+      [
+        "Caiu pela metade",
+        "Dividiu por 2"
+      ],
+      [
+        "Aumentou 50%",
+        "Multiplicou por 1,5"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Vocabulário essencial para interpretar manchetes.",
+    "explicacao_erro": "Leia com calma cada variação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q115",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "As vendas de uma loja passaram de 50 para 75 itens.",
+    "passos": [
+      "Quantos itens foram vendidos a mais?",
+      "Que percentual de aumento houve sobre 50?"
+    ],
+    "correta": [
+      "25",
+      "50"
+    ],
+    "conta": "25 * 100 / 50",
+    "explicacao_acerto": "Correto! +25 itens equivale a +50%.",
+    "explicacao_erro": "Divida 25 por 50.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q116",
+    "habilidade": "9E2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as médias 5,5; 6,8; 7,2 e 9,1 da menor para a maior.",
+    "correta": [
+      "5,5",
+      "6,8",
+      "7,2",
+      "9,1"
+    ],
+    "explicacao_acerto": "Correto! 5,5 < 6,8 < 7,2 < 9,1.",
+    "explicacao_erro": "Compare a parte inteira e a decimal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q117",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um gráfico de setores, um aluno somou as fatias. Onde está o erro?",
+    "linhas": [
+      "Fatias: 40%, 35% e 35%",
+      "Soma: 40 + 35 + 35 = 110%",
+      "Conclusão: o gráfico está correto"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A soma de um gráfico de pizza completo não pode passar de 100%.",
+    "explicacao_erro": "Confira 40 + 35 + 35.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q118",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um aluno disse que correlação sempre prova causa. Em qual linha está o erro?",
+    "linhas": [
+      "Venda de sorvete sobe no verão",
+      "Uso de protetor solar sobe no verão",
+      "Logo, sorvete causa uso de protetor"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ambas têm uma causa comum (o calor), uma não causa a outra.",
+    "explicacao_erro": "Associação não é necessariamente causalidade.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q119",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Veja uma conclusão tirada de um histograma de idades (passos). Onde está o erro?",
+    "linhas": [
+      "Faixa 10 a 19 anos: 50 pessoas",
+      "Faixa 20 a 29 anos: 30 pessoas",
+      "Conclusão: há 50 pessoas com exatamente 10 anos"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! As 50 pessoas estão distribuídas entre 10 e 19 anos, não todas com 10.",
+    "explicacao_erro": "Em histogramas, os dados estão agrupados em intervalos.",
+    "imagem": {
+      "descricao": "Quadro com análise de faixa etária em histograma.",
+      "arquivo": "9E2.2_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q120",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa ouviu 80 alunos: 60 aprovaram o projeto e 20 não aprovaram.",
+    "passos": [
+      "Qual é o percentual de aprovação?",
+      "Qual é o percentual que não aprovou?"
+    ],
+    "correta": [
+      "75",
+      "25"
+    ],
+    "conta": "20 * 100 / 80",
+    "explicacao_acerto": "Correto! 75% aprovaram e 25% não aprovaram.",
+    "explicacao_erro": "Divida cada grupo por 80.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q121",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a variação de preço de um item. Qual afirmação está correta?",
+    "alternativas": [
+      "De jan a mar houve queda acumulada de R$ 20",
+      "O preço subiu todo mês",
+      "Março foi o mês mais caro",
+      "Fevereiro foi o mais barato"
+    ],
+    "correta": "A",
+    "conta": "100 - 80",
+    "explicacao_alternativas": {
+      "B": "Caiu em fev e mar.",
+      "C": "Janeiro foi mais caro.",
+      "D": "Março foi mais barato."
+    },
+    "explicacao_acerto": "Correto! Passou de R$ 100 para R$ 80 (queda de R$ 20).",
+    "explicacao_erro": "Compare o valor inicial e final.",
+    "imagem": {
+      "descricao": "Tabela com preço em janeiro, fevereiro e março.",
+      "arquivo": "9E2.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q122",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de dupla entrada, o percentual de meninas no vôlei em relação ao total de meninas (40) é ___%.",
+    "alternativas": [
+      "25",
+      "50",
+      "60",
+      "75"
+    ],
+    "correta": "B",
+    "conta": "20 * 100 / 40",
+    "explicacao_alternativas": {
+      "A": "10/40.",
+      "C": "24/40.",
+      "D": "30/40."
+    },
+    "explicacao_acerto": "Correto! 20 de 40 meninas = 50%.",
+    "explicacao_erro": "Divida 20 pelo total da linha Meninas (40).",
+    "imagem": {
+      "descricao": "Tabela de dupla entrada: gênero versus esporte.",
+      "arquivo": "9E2.2_q122.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q123",
+    "habilidade": "9E2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra visitantes de um museu no fim de semana.",
+    "passos": [
+      "Qual foi o total de visitantes nos dois dias?",
+      "Quantos visitantes a mais houve no domingo?"
+    ],
+    "correta": [
+      "300",
+      "60"
+    ],
+    "conta": "180 - 120",
+    "explicacao_acerto": "Correto! 120 + 180 = 300; diferença de 60.",
+    "explicacao_erro": "Some e depois subtraia.",
+    "imagem": {
+      "descricao": "Tabela com visitantes no sábado (120) e domingo (180).",
+      "arquivo": "9E2.2_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q124",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Veja uma conclusão baseada apenas em janeiro e fevereiro (passos). Onde está o erro?",
+    "linhas": [
+      "Vendas subiram de jan para fev",
+      "Não há dados dos outros 10 meses",
+      "Logo, o ano inteiro teve recorde histórico"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Dois meses não bastam para concluir sobre o ano inteiro.",
+    "explicacao_erro": "Evite generalizar além do período observado.",
+    "imagem": {
+      "descricao": "Quadro sobre generalização indevida a partir de dois meses.",
+      "arquivo": "9E2.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q125",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na tabela, a energia solar caiu de 40% para 35% enquanto o consumo total dobrou. Que conclusão é cautelosa?",
+    "alternativas": [
+      "A energia solar parou de crescer",
+      "Não existe mais energia solar",
+      "O percentual subiu",
+      "O percentual caiu, mas o volume gerado pode ter aumentado"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "35% do dobro é 70% do inicial!",
+      "B": "Falso.",
+      "C": "40% para 35% caiu."
+    },
+    "explicacao_acerto": "Correto! 35% do dobro equivale a mais energia em valores absolutos.",
+    "explicacao_erro": "Percentual menor de um total muito maior pode ser mais quantidade.",
+    "imagem": {
+      "descricao": "Tabela mostrando participação solar e consumo total.",
+      "arquivo": "9E2.2_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q126",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada tipo de dado ao cuidado necessário na análise.",
+    "correta": [
+      [
+        "Percentual",
+        "Conferir a base (100%)"
+      ],
+      [
+        "Média",
+        "Checar valores extremos"
+      ],
+      [
+        "Gráfico de linhas",
+        "Verificar escala do eixo"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Boas práticas de leitura crítica.",
+    "explicacao_erro": "Associe cada indicador ao seu risco de erro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q127",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela de notas (4 alunos), a diferença entre a maior e a menor nota é ___.",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": "D",
+    "conta": "10 - 5",
+    "explicacao_alternativas": {
+      "A": "Erro.",
+      "B": "Erro.",
+      "C": "Erro."
+    },
+    "explicacao_acerto": "Correto! 10 − 5 = 5.",
+    "explicacao_erro": "Subtraia a menor nota da maior.",
+    "imagem": {
+      "descricao": "Tabela com quatro notas de alunos.",
+      "arquivo": "9E2.2_q127.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q128",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma propaganda diz '9 em 10 pessoas aprovam', mas entrevistou apenas 10 amigos. Qual é o problema?",
+    "alternativas": [
+      "9 em 10 é pouco",
+      "A conta 9/10 está errada",
+      "Amostra pequena e enviesada",
+      "Falta cor no anúncio"
+    ],
+    "correta": "C",
+    "conta": "10",
+    "explicacao_alternativas": {
+      "A": "90% é alto.",
+      "B": "9/10 está correto.",
+      "D": "Irrelevante."
+    },
+    "explicacao_acerto": "Correto! Amigos não formam uma amostra representativa.",
+    "explicacao_erro": "Avalie o tamanho e a seleção da amostra.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q129",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada termo à sua ideia central.",
+    "correta": [
+      [
+        "Tendência",
+        "Direção geral dos dados"
+      ],
+      [
+        "Pico",
+        "Valor mais alto"
+      ],
+      [
+        "Queda",
+        "Redução do valor"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Termos essenciais para descrever gráficos.",
+    "explicacao_erro": "Relacione palavra e comportamento visual.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q130",
+    "habilidade": "9E2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou a média das médias sem considerar o tamanho das turmas. Onde está o erro?",
+    "linhas": [
+      "Turma A (10 alunos): média 10",
+      "Turma B (90 alunos): média 5",
+      "Média geral: (10 + 5) / 2 = 7,5"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Como as turmas têm tamanhos diferentes, deve-se usar média ponderada (5,5).",
+    "explicacao_erro": "Média simples ignora o peso de cada turma.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q131",
+    "habilidade": "9E2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada afirmação à classificação lógica.",
+    "correta": [
+      [
+        "A maioria (> 50%) escolheu A",
+        "Sustentada se A > 50%"
+      ],
+      [
+        "Todos escolheram A",
+        "Exige 100% em A"
+      ],
+      [
+        "Ninguém escolheu B",
+        "Exige 0% em B"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Palavras como 'todos' e 'nenhum' são absolutas.",
+    "explicacao_erro": "Confira o quantificador usado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q132",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se um produto caiu 50% e depois subiu 50%, o preço final é:",
+    "alternativas": [
+      "Igual ao inicial",
+      "Maior que o inicial",
+      "Menor que o inicial",
+      "Zero"
+    ],
+    "correta": "C",
+    "conta": "0,5 * 1,5",
+    "explicacao_alternativas": {
+      "A": "Bases diferentes.",
+      "B": "0,75 < 1.",
+      "D": "Falso."
+    },
+    "explicacao_acerto": "Correto! De 100 cai para 50, e +50% de 50 vai para 75.",
+    "explicacao_erro": "As porcentagens incidem sobre valores diferentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q133",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O que significa dizer que a temperatura ficou estável em um gráfico de linhas?",
+    "alternativas": [
+      "A linha subiu muito",
+      "A linha ficou praticamente horizontal",
+      "A linha desceu rápido",
+      "O gráfico sumiu"
+    ],
+    "correta": "B",
+    "conta": "0",
+    "explicacao_alternativas": {
+      "A": "Indica alta.",
+      "C": "Indica queda.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Estabilidade aparece como segmento horizontal.",
+    "explicacao_erro": "Sem mudança = altura constante.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q134",
+    "habilidade": "9E2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma pesquisa com margem de erro de 3 pontos percentuais, um candidato com 45% pode ter entre:",
+    "alternativas": [
+      "42% e 48%",
+      "45% e 48%",
+      "42% e 45%",
+      "40% e 50%"
+    ],
+    "correta": "A",
+    "conta": "45 - 3",
+    "explicacao_alternativas": {
+      "B": "Só somou.",
+      "C": "Só subtraiu.",
+      "D": "Margem seria 5 pp."
+    },
+    "explicacao_acerto": "Correto! 45 − 3 = 42% e 45 + 3 = 48%.",
+    "explicacao_erro": "Subtraia e some 3 pontos percentuais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.2_q135",
+    "habilidade": "9E2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ao analisar qualquer gráfico, o primeiro cuidado é ler o ___ e os eixos.",
+    "alternativas": [
+      "rodapé do livro",
+      "preço do jornal",
+      "nome da gráfica",
+      "título"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Irrelevante.",
+      "B": "Irrelevante.",
+      "C": "Irrelevante."
+    },
+    "explicacao_acerto": "Correto! Título e eixos dão o contexto exato.",
+    "explicacao_erro": "Nunca leia barras sem ler o título.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

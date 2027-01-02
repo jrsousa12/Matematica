@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "9E1.3_q086",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de tabela ou gráfico (cartões) à finalidade mais adequada.",
+    "correta": [
+      [
+        "Gráfico de linhas",
+        "Evolução no tempo"
+      ],
+      [
+        "Gráfico de setores",
+        "Proporção do todo"
+      ],
+      [
+        "Gráfico de barras",
+        "Comparar categorias"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada gráfico destaca uma relação distinta.",
+    "explicacao_erro": "Pense em tempo, parte do todo e comparação.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três tipos de gráficos.",
+      "arquivo": "9E1.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q087",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma cantina pesquisou o lanche favorito dos alunos (tabela) para planejar o estoque.",
+    "passos": [
+      "Quantos votos teve o lanche mais pedido?",
+      "Quantos alunos participaram no total?"
+    ],
+    "correta": [
+      "40",
+      "100"
+    ],
+    "conta": "40 + 35 + 25",
+    "explicacao_acerto": "Correto! Sanduíche lidera com 40 votos de 100 alunos.",
+    "explicacao_erro": "Leia o maior valor e some a coluna de votos.",
+    "imagem": {
+      "descricao": "Tabela com votos de três lanches da cantina.",
+      "arquivo": "9E1.3_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q088",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra o consumo de água mensal de uma escola de janeiro a abril. Qual é a finalidade principal desse levantamento?",
+    "alternativas": [
+      "Monitorar gastos e reduzir desperdício",
+      "Definir o cardápio",
+      "Sortear alunos",
+      "Escolher o uniforme"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Sem relação com água.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Acompanhar o consumo permite agir contra o desperdício.",
+    "explicacao_erro": "Relacione os dados da tabela à gestão escolar.",
+    "imagem": {
+      "descricao": "Tabela de consumo mensal de água em m³.",
+      "arquivo": "9E1.3_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q089",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os meses (cartões) do menor para o maior número de faltas registradas para planejar reforço.",
+    "correta": [
+      "Fevereiro",
+      "Março",
+      "Abril",
+      "Maio"
+    ],
+    "explicacao_acerto": "Correto! 5 < 8 < 12 < 18 faltas.",
+    "explicacao_erro": "Observe os valores citados nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com meses e quantidade de faltas.",
+      "arquivo": "9E1.3_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q090",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada levantamento (cartões) ao seu provável objetivo.",
+    "correta": [
+      [
+        "Livros mais emprestados",
+        "Ampliar acervo"
+      ],
+      [
+        "Horário de pico do ônibus",
+        "Ajustar frota"
+      ],
+      [
+        "Satisfação com merenda",
+        "Melhorar cardápio"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Toda pesquisa orienta uma decisão prática.",
+    "explicacao_erro": "Conecte o tema à melhoria correspondente.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três temas de pesquisa.",
+      "arquivo": "9E1.3_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q091",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma tabela mostra os esportes escolhidos para a gincana escolar (passos). Onde está o erro na conclusão?",
+    "linhas": [
+      "Futsal: 45 votos; Vôlei: 30 votos",
+      "Basquete: 15 votos",
+      "Finalidade: medir a altura dos alunos"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A finalidade é escolher as modalidades da gincana, não medir altura.",
+    "explicacao_erro": "A finalidade precisa estar ligada à variável pesquisada.",
+    "imagem": {
+      "descricao": "Quadro resumindo votos de esportes da gincana.",
+      "arquivo": "9E1.3_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q092",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma prefeitura mediu o ruído em 3 avenidas (passos). Em qual linha está o erro?",
+    "linhas": [
+      "Dados: decibéis por horário",
+      "Objetivo: identificar horários críticos",
+      "Decisão: pintar as calçadas de azul"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A ação deve combater a poluição sonora, não pintar calçadas.",
+    "explicacao_erro": "A decisão deve responder aos dados coletados.",
+    "imagem": {
+      "descricao": "Quadro com análise de pesquisa de ruído urbano.",
+      "arquivo": "9E1.3_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q093",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para descobrir a finalidade de uma tabela desconhecida.",
+    "correta": [
+      "Ler o título da tabela",
+      "Observar os rótulos das linhas e colunas",
+      "Identificar o que está sendo contado",
+      "Inferir que decisão os dados apoiam"
+    ],
+    "explicacao_acerto": "Correto! Comece sempre pelo título e pelos cabeçalhos.",
+    "explicacao_erro": "A leitura começa pelo título.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas de leitura de tabela.",
+      "arquivo": "9E1.3_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q094",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela de dupla entrada cruza 'Turno' e 'Acesso à internet'. Qual é a finalidade mais provável dessa pesquisa?",
+    "alternativas": [
+      "Escolher a cor do muro",
+      "Planejar políticas de inclusão digital por turno",
+      "Calcular área do pátio",
+      "Definir feriados"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Permite direcionar apoio digital onde há mais necessidade.",
+    "explicacao_erro": "Observe o cruzamento entre turno e internet.",
+    "imagem": {
+      "descricao": "Tabela de dupla entrada: turno versus acesso à internet.",
+      "arquivo": "9E1.3_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q095",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma loja registra o número de clientes por hora do dia. Para que serve essa tabela?",
+    "alternativas": [
+      "Mudar o CNPJ",
+      "Escolher o nome da cidade",
+      "Organizar o número de atendentes por horário",
+      "Medir a altura do teto"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "B": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Nos horários de pico, mais atendentes evitam filas.",
+    "explicacao_erro": "Pense na gestão do atendimento.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q096",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma escola tabulou faltas por dia da semana (passos). Onde está o erro na interpretação?",
+    "linhas": [
+      "Segunda: 10; Sexta: 25 faltas",
+      "Sexta tem o maior número de faltas",
+      "Logo, segunda-feira é o dia mais problemático"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Sexta (25) tem mais faltas que segunda (10).",
+    "explicacao_erro": "Compare 25 com 10.",
+    "imagem": {
+      "descricao": "Quadro comparando faltas na segunda e na sexta.",
+      "arquivo": "9E1.3_q096.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q097",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada dado coletado à área interessada na pesquisa.",
+    "correta": [
+      [
+        "Vacinação por bairro",
+        "Saúde pública"
+      ],
+      [
+        "Notas por disciplina",
+        "Gestão escolar"
+      ],
+      [
+        "Vendas por produto",
+        "Comércio"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada setor usa dados para planejar ações.",
+    "explicacao_erro": "Associe o indicador ao setor correspondente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q098",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada pergunta ao tipo de dado que ela produz.",
+    "correta": [
+      [
+        "Qual sabor vende mais?",
+        "Preferência de consumo"
+      ],
+      [
+        "Quantos anos têm os alunos?",
+        "Perfil etário"
+      ],
+      [
+        "Quanto choveu no mês?",
+        "Monitoramento climático"
+      ]
+    ],
+    "explicacao_acerto": "Correto! A pergunta define o objetivo da pesquisa.",
+    "explicacao_erro": "Leia o foco de cada pergunta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q099",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma clínica analisou o tempo de espera por especialidade (passos). Onde está o erro?",
+    "linhas": [
+      "Pediatria: 15 min; Ortopedia: 50 min",
+      "Objetivo: reduzir filas",
+      "Ação: aumentar médicos só na Pediatria"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! O gargalo está na Ortopedia (50 min), não na Pediatria.",
+    "explicacao_erro": "Direcione reforço para onde a espera é maior.",
+    "imagem": {
+      "descricao": "Quadro comparando espera em Pediatria e Ortopedia.",
+      "arquivo": "9E1.3_q099.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q100",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os produtos (cartões) do menor para o maior volume de vendas para definir o estoque prioritário.",
+    "correta": [
+      "Produto C",
+      "Produto A",
+      "Produto D",
+      "Produto B"
+    ],
+    "explicacao_acerto": "Correto! 10 < 25 < 40 < 60 unidades.",
+    "explicacao_erro": "Observe as vendas nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro produtos e suas vendas.",
+      "arquivo": "9E1.3_q100.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q101",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma biblioteca contou 30 empréstimos de ficção e 20 de história em uma semana.",
+    "passos": [
+      "Qual é o total de empréstimos?",
+      "Que porcentagem foi de ficção?"
+    ],
+    "correta": [
+      "50",
+      "60"
+    ],
+    "conta": "30 * 100 / 50",
+    "explicacao_acerto": "Correto! 30 + 20 = 50; 30/50 = 60%.",
+    "explicacao_erro": "Some os empréstimos e divida ficção pelo total.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q102",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela de acidentes por horário serve principalmente para orientar ___.",
+    "alternativas": [
+      "a venda de roupas",
+      "o preço do pão",
+      "a fiscalização de trânsito",
+      "a grade de aulas"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "B": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Identificar horários críticos reforça a segurança viária.",
+    "explicacao_erro": "Relacione os dados ao problema mostrado.",
+    "imagem": {
+      "descricao": "Tabela com número de acidentes por turno.",
+      "arquivo": "9E1.3_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q103",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene o ciclo de uso de uma pesquisa estatística.",
+    "correta": [
+      "Coletar dados",
+      "Organizar em tabela ou gráfico",
+      "Analisar padrões",
+      "Tomar uma decisão"
+    ],
+    "explicacao_acerto": "Correto! Dados viram informação e orientam decisões.",
+    "explicacao_erro": "Comece pela coleta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q104",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em uma pesquisa de reciclagem (tabela), 45 de 150 casas separam o lixo.",
+    "passos": [
+      "Quantas casas ainda NÃO separam o lixo?",
+      "Que porcentagem separa o lixo?"
+    ],
+    "correta": [
+      "105",
+      "30"
+    ],
+    "conta": "45 * 100 / 150",
+    "explicacao_acerto": "Correto! 150 − 45 = 105 casas; 45/150 = 30%.",
+    "explicacao_erro": "Subtraia para achar as demais e calcule 45 ÷ 150.",
+    "imagem": {
+      "descricao": "Tabela com dados de reciclagem em 150 casas.",
+      "arquivo": "9E1.3_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q105",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa sobre cursos extras teve 25 votos para robótica e 15 para música.",
+    "passos": [
+      "Qual é o total de votos?",
+      "Quantos votos robótica teve a mais que música?"
+    ],
+    "correta": [
+      "40",
+      "10"
+    ],
+    "conta": "25 - 15",
+    "explicacao_acerto": "Correto! 40 votos no total; diferença de 10 votos.",
+    "explicacao_erro": "Some e depois subtraia.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q106",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa sobre a cor mais vendida de um tênis ajuda a fábrica a planejar a ___.",
+    "alternativas": [
+      "estrada",
+      "produção",
+      "energia solar",
+      "chuva"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Produzir mais das cores preferidas evita sobras.",
+    "explicacao_erro": "Dados de venda guiam a produção.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q107",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a altura média de mudas sob dois adubos. Qual é a finalidade desse levantamento?",
+    "alternativas": [
+      "Pintar vasos",
+      "Contar folhas secas",
+      "Medir a chuva",
+      "Comparar a eficiência dos adubos"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "B": "Sem relação.",
+      "C": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Permite escolher o adubo com melhor resultado.",
+    "explicacao_erro": "Compare o crescimento médio entre A e B.",
+    "imagem": {
+      "descricao": "Tabela comparando adubo A e adubo B.",
+      "arquivo": "9E1.3_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q108",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um jornal divulgou pesquisa de intenções de voto (passos). Onde está o erro?",
+    "linhas": [
+      "Título: Pesquisa para prefeito",
+      "Amostra: 400 eleitores da cidade",
+      "Conclusão: mostra o sabor de sorvete preferido"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A pesquisa eleitoral mede intenção de voto, não preferência alimentar.",
+    "explicacao_erro": "Conclusões devem seguir a variável pesquisada.",
+    "imagem": {
+      "descricao": "Quadro com três linhas sobre pesquisa eleitoral.",
+      "arquivo": "9E1.3_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q109",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em uma campanha de vacinação (tabela), a meta é 200 idosos e 140 já foram vacinados.",
+    "passos": [
+      "Quantos idosos faltam vacinar?",
+      "Qual percentual da meta já foi cumprido?"
+    ],
+    "correta": [
+      "60",
+      "70"
+    ],
+    "conta": "140 * 100 / 200",
+    "explicacao_acerto": "Correto! Faltam 60 idosos; já foram 70% da meta.",
+    "explicacao_erro": "Subtraia 140 de 200 e divida 140 por 200.",
+    "imagem": {
+      "descricao": "Tabela de progresso da campanha de vacinação.",
+      "arquivo": "9E1.3_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q110",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os horários da menor para a maior temperatura esperada em um dia típico de sol.",
+    "correta": [
+      "6 horas",
+      "9 horas",
+      "13 horas"
+    ],
+    "explicacao_acerto": "Correto! Aquece ao longo da manhã até o início da tarde.",
+    "explicacao_erro": "Compare o aquecimento solar.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q111",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O objetivo de registrar o rendimento dos alunos (tabela) antes e depois de aulas extras é ___.",
+    "alternativas": [
+      "escolher o uniforme",
+      "mudar o bairro",
+      "sortear livros",
+      "avaliar o efeito das aulas extras"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "B": "Sem relação.",
+      "C": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Comparar antes e depois mede o impacto da intervenção.",
+    "explicacao_erro": "Observe as colunas Antes e Depois.",
+    "imagem": {
+      "descricao": "Tabela comparando média antes e depois das aulas extras.",
+      "arquivo": "9E1.3_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q112",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um gráfico de setores mostrando os gastos da família ajuda a planejar o ___.",
+    "alternativas": [
+      "orçamento mensal",
+      "time de futebol",
+      "horário do sol",
+      "nome da rua"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Sem relação.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Permite ver onde o dinheiro é mais gasto.",
+    "explicacao_erro": "Gastos ligam-se ao orçamento.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q113",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja o uso de um gráfico de setores. Em qual linha está o erro?",
+    "linhas": [
+      "Mostra partes de um total de 100%",
+      "Bom para comparar poucas categorias",
+      "Ideal para acompanhar 50 anos seguidos"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Para evolução ao longo do tempo, usa-se gráfico de linhas.",
+    "explicacao_erro": "Setores mostram proporção; linhas mostram evolução.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q114",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene as prioridades de compra da biblioteca pela maior procura (da 1ª para a 3ª).",
+    "correta": [
+      "Gênero mais emprestado",
+      "Gênero intermediário",
+      "Gênero menos emprestado"
+    ],
+    "explicacao_acerto": "Correto! Atende primeiro a maior demanda.",
+    "explicacao_erro": "Comece pelo mais procurado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q115",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma tabela cruza faixa etária e tipo de transporte público. Qual política ela melhor orienta?",
+    "alternativas": [
+      "Planejar acessibilidade e horários por perfil de passageiro",
+      "Trocar a cor da escola",
+      "Aumentar o salário dos chefs",
+      "Construir um estádio"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Sem relação.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Entender quem usa cada transporte melhora o serviço.",
+    "explicacao_erro": "Relacione idade e transporte.",
+    "imagem": {
+      "descricao": "Tabela cruzando faixa etária e meio de transporte.",
+      "arquivo": "9E1.3_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q116",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os bairros (cartões) da menor para a maior necessidade de novas creches segundo os dados.",
+    "correta": [
+      "Bairro Sul",
+      "Bairro Leste",
+      "Bairro Norte",
+      "Bairro Centro"
+    ],
+    "explicacao_acerto": "Correto! Fila: 10 < 25 < 45 < 80 vagas.",
+    "explicacao_erro": "Compare o tamanho da fila em cada cartão.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com fila de espera por creches.",
+      "arquivo": "9E1.3_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q117",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra temperatura e consumo de energia de um prédio. Que relação a pesquisa busca?",
+    "alternativas": [
+      "Número de salas",
+      "Peso dos elevadores",
+      "Altura das árvores",
+      "Se o calor aumenta o consumo de energia"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Sem relação.",
+      "B": "Sem relação.",
+      "C": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Relaciona temperatura ambiente com uso de ar-condicionado.",
+    "explicacao_erro": "Compare as duas colunas da tabela.",
+    "imagem": {
+      "descricao": "Tabela com temperatura média e consumo em kWh.",
+      "arquivo": "9E1.3_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q118",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um histograma de idades dos frequentadores de um parque serve para conhecer a ___ do público.",
+    "alternativas": [
+      "altura média",
+      "cor favorita",
+      "distribuição etária",
+      "profissão"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Não mede altura.",
+      "B": "Não mede cor.",
+      "D": "Não mede profissão."
+    },
+    "explicacao_acerto": "Correto! Mostra em quais faixas de idade há mais pessoas.",
+    "explicacao_erro": "Idades formam a distribuição etária.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q119",
+    "habilidade": "9E1.3",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os trimestres (cartões) do menor para o maior faturamento.",
+    "correta": [
+      "1º trimestre",
+      "3º trimestre",
+      "2º trimestre",
+      "4º trimestre"
+    ],
+    "explicacao_acerto": "Correto! 10 < 15 < 20 < 35 mil reais.",
+    "explicacao_erro": "Leia os valores em cada cartão.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com faturamento trimestral.",
+      "arquivo": "9E1.3_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q120",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de pesquisa (cartões) ao exemplo.",
+    "correta": [
+      [
+        "Climatologia",
+        "Chuva anual"
+      ],
+      [
+        "Educação",
+        "Taxa de aprovação"
+      ],
+      [
+        "Saúde",
+        "Índice de vacinação"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada indicador pertence à sua área.",
+    "explicacao_erro": "Associe área e indicador.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três áreas de pesquisa.",
+      "arquivo": "9E1.3_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q121",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pesquisa sobre o recreio teve 60 respostas 'curto' e 40 'ideal'.",
+    "passos": [
+      "Quantos alunos responderam ao todo?",
+      "Qual percentual achou o recreio curto?"
+    ],
+    "correta": [
+      "100",
+      "60"
+    ],
+    "conta": "60 * 100 / 100",
+    "explicacao_acerto": "Correto! 100 alunos e 60%.",
+    "explicacao_erro": "Some 60 e 40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q122",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para que uma empresa faz pesquisa de satisfação com clientes?",
+    "alternativas": [
+      "Para ignorar reclamações",
+      "Para melhorar produtos e atendimento",
+      "Para adivinhar o tempo",
+      "Para mudar o calendário"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "É o oposto.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Ouvir o cliente orienta melhorias.",
+    "explicacao_erro": "Pesquisa de satisfação busca aprimoramento.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q123",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno leu um gráfico de chuva mensal. Em qual linha está o erro?",
+    "linhas": [
+      "Janeiro teve 250 mm de chuva",
+      "Junho teve 40 mm de chuva",
+      "Logo, junho foi o mês mais chuvoso"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Janeiro (250 mm) choveu muito mais que junho (40 mm).",
+    "explicacao_erro": "Compare 250 com 40.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q124",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma escola registrou alunos que levam lanche de casa (tabela) em duas turmas.",
+    "passos": [
+      "Quantos alunos das duas turmas somam no total?",
+      "Quantos levam lanche de casa ao todo?"
+    ],
+    "correta": [
+      "60",
+      "35"
+    ],
+    "conta": "20 + 15",
+    "explicacao_acerto": "Correto! 30 + 30 = 60 alunos; 20 + 15 = 35 levam lanche.",
+    "explicacao_erro": "Some as duas linhas da tabela.",
+    "imagem": {
+      "descricao": "Tabela com total de alunos e quem leva lanche nas turmas A e B.",
+      "arquivo": "9E1.3_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q125",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O título de um gráfico sempre informa qual é o ___ da pesquisa.",
+    "alternativas": [
+      "preço",
+      "assunto",
+      "tamanho da letra",
+      "formato do papel"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Nem sempre.",
+      "C": "Estética.",
+      "D": "Impressão."
+    },
+    "explicacao_acerto": "Correto! O título apresenta o tema central.",
+    "explicacao_erro": "Comece sempre lendo o título.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q126",
+    "habilidade": "9E1.3",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja a conclusão sobre uma tabela de notas de uma turma. Onde está o erro?",
+    "linhas": [
+      "80% tiraram nota acima de 7",
+      "20% tiraram nota abaixo de 7",
+      "Logo, a maioria ficou abaixo de 7"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 80% é a grande maioria e ficou acima de 7.",
+    "explicacao_erro": "Compare 80% com 20%.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q127",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um gráfico de linhas é ideal para mostrar a ___ de um indicador ao longo do tempo.",
+    "alternativas": [
+      "evolução",
+      "cor",
+      "marca",
+      "idade fixa"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Sem relação.",
+      "C": "Sem relação.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! Linhas evidenciam subidas, quedas e tendências.",
+    "explicacao_erro": "Tempo no eixo horizontal pede gráfico de linhas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q128",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada tipo de gráfico (cartões) à sua melhor característica.",
+    "correta": [
+      [
+        "Pictórico",
+        "Usa ícones para representar quantidades"
+      ],
+      [
+        "Histograma",
+        "Agrupa dados contínuos em intervalos"
+      ],
+      [
+        "Barras agrupadas",
+        "Compara duas séries lado a lado"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Definições precisas de cada gráfico.",
+    "explicacao_erro": "Associe nome e função.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três gráficos estatísticos.",
+      "arquivo": "9E1.3_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q129",
+    "habilidade": "9E1.3",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma enquete escolar teve 36 votos 'sim' e 14 votos 'não'.",
+    "passos": [
+      "Qual é o total de votos?",
+      "Qual é a porcentagem de votos 'sim'?"
+    ],
+    "correta": [
+      "50",
+      "72"
+    ],
+    "conta": "36 * 100 / 50",
+    "explicacao_acerto": "Correto! 36 + 14 = 50; 36/50 = 72%.",
+    "explicacao_erro": "Divida 36 por 50 e multiplique por 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q130",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Quando uma tabela apresenta duas variáveis cruzadas (linhas e colunas), ela é chamada de tabela de ___ entrada.",
+    "alternativas": [
+      "única",
+      "dupla",
+      "tripla",
+      "zero"
+    ],
+    "correta": "B",
+    "conta": "2",
+    "explicacao_alternativas": {
+      "A": "Só uma variável.",
+      "C": "Três variáveis.",
+      "D": "Inexistente."
+    },
+    "explicacao_acerto": "Correto! Tabela de dupla entrada cruza duas variáveis.",
+    "explicacao_erro": "Duas variáveis = dupla entrada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q131",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Se um hospital quer comparar o número de pacientes de três alas por mês, qual gráfico ajuda melhor?",
+    "alternativas": [
+      "Apenas um círculo",
+      "Nenhum gráfico",
+      "Colunas agrupadas",
+      "Desenho livre"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Só mostra um mês.",
+      "B": "Dificulta leitura.",
+      "D": "Sem escala."
+    },
+    "explicacao_acerto": "Correto! Colunas agrupadas comparam facilmente categorias e períodos.",
+    "explicacao_erro": "Duas séries lado a lado usam barras/colunas agrupadas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q132",
+    "habilidade": "9E1.3",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A ___ de um gráfico explica o significado das cores ou símbolos usados.",
+    "alternativas": [
+      "legenda",
+      "margem",
+      "moldura",
+      "fonte de papel"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Espaço em branco.",
+      "C": "Borda.",
+      "D": "Sem relação."
+    },
+    "explicacao_acerto": "Correto! A legenda traduz cores e símbolos.",
+    "explicacao_erro": "Onde olhamos para saber o que cada cor significa?",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q133",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada pesquisa à fonte mais provável de dados.",
+    "correta": [
+      [
+        "População do país",
+        "IBGE"
+      ],
+      [
+        "Previsão do tempo",
+        "Meteorologia"
+      ],
+      [
+        "Notas da turma",
+        "Diário escolar"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada fonte produz seus dados oficiais.",
+    "explicacao_erro": "Relacione o tema à instituição responsável.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q134",
+    "habilidade": "9E1.3",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual elemento de uma tabela indica quem coletou e publicou os dados?",
+    "alternativas": [
+      "A grade",
+      "A cor de fundo",
+      "O título",
+      "A fonte"
+    ],
+    "correta": "D",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Linhas visuais.",
+      "B": "Estética.",
+      "C": "Assunto."
+    },
+    "explicacao_acerto": "Correto! A fonte dá credibilidade aos dados.",
+    "explicacao_erro": "Costuma aparecer logo abaixo da tabela.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E1.3_q135",
+    "habilidade": "9E1.3",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada pergunta ao gráfico ideal.",
+    "correta": [
+      [
+        "Como mudou de 2020 a 2025?",
+        "Linhas"
+      ],
+      [
+        "Qual parte do todo cada gasto ocupa?",
+        "Setores"
+      ],
+      [
+        "Qual produto vendeu mais?",
+        "Barras"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Escolha do gráfico conforme a pergunta.",
+    "explicacao_erro": "Tempo = linhas, proporção = setores, ranking = barras.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

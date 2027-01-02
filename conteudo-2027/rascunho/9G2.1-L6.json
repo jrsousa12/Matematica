@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "9G2.1_q104",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pessoa na casa A(1, 2) (tabela) anda 3 quadras para o leste (+x). Ela chega em ___.",
+    "alternativas": [
+      "(1, 5)",
+      "(−2, 2)",
+      "(4, 2)",
+      "(4, 5)"
+    ],
+    "correta": "C",
+    "conta": "1 + 3",
+    "explicacao_alternativas": {
+      "A": "Andou para norte.",
+      "B": "Andou para oeste.",
+      "D": "Moveu x e y."
+    },
+    "explicacao_acerto": "Correto! Leste soma 3 em x: (4, 2).",
+    "explicacao_erro": "Leste aumenta a coordenada x.",
+    "imagem": {
+      "descricao": "Tabela com posição inicial (1, 2) e deslocamento +3 para leste.",
+      "arquivo": "9G2.1_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q105",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno virou 90° à direita partindo do norte (passos). Onde está o erro?",
+    "linhas": [
+      "Direção inicial: Norte",
+      "Giro de 90° à direita (sentido horário)",
+      "Nova direção: Oeste"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Girando à direita a partir do Norte aponta-se para o Leste, não Oeste.",
+    "explicacao_erro": "Leste fica à direita do Norte na rosa dos ventos.",
+    "imagem": {
+      "descricao": "Quadro com três linhas descrevendo giro à direita do Norte.",
+      "arquivo": "9G2.1_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q106",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os pontos cardeais (cartões) no sentido horário começando pelo Norte.",
+    "correta": [
+      "Norte",
+      "Leste",
+      "Sul",
+      "Oeste"
+    ],
+    "explicacao_acerto": "Correto! N → L → S → O no sentido horário.",
+    "explicacao_erro": "Siga o movimento dos ponteiros do relógio.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com os quatro pontos cardeais.",
+      "arquivo": "9G2.1_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q107",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene o trajeto de saída de casa até a escola (cartões).",
+    "correta": [
+      "Sair de casa na rua A",
+      "Andar 2 quadras até a esquina B",
+      "Virar à direita na avenida C",
+      "Entrar pelo portão da escola"
+    ],
+    "explicacao_acerto": "Correto! Sequência lógica do percurso.",
+    "explicacao_erro": "Comece saindo de casa.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com instruções do trajeto até a escola.",
+      "arquivo": "9G2.1_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q108",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em um mapa de escala 1:100 (tabela), 4 cm no desenho representam quantos metros na realidade?",
+    "alternativas": [
+      "0,4 m",
+      "40 m",
+      "400 m",
+      "4 m"
+    ],
+    "correta": "D",
+    "conta": "4 * 100 / 100",
+    "explicacao_alternativas": {
+      "A": "Dividiu demais.",
+      "B": "10× maior.",
+      "C": "Deixou em cm."
+    },
+    "explicacao_acerto": "Correto! 4 · 100 = 400 cm = 4 m.",
+    "explicacao_erro": "Multiplique por 100 e converta cm para m.",
+    "imagem": {
+      "descricao": "Tabela com escala 1:100 e medida no mapa 4 cm.",
+      "arquivo": "9G2.1_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q109",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um robô (tabela) parte da origem (0, 0), anda 3 m para leste (+x) e 4 m para norte (+y).",
+    "passos": [
+      "Qual é a coordenada x final?",
+      "Qual é a coordenada y final?"
+    ],
+    "correta": [
+      "3",
+      "4"
+    ],
+    "conta": "0 + 4",
+    "explicacao_acerto": "Correto! Chega ao ponto (3, 4).",
+    "explicacao_erro": "Leste é +x; norte é +y.",
+    "imagem": {
+      "descricao": "Tabela com deslocamentos do robô em x e y.",
+      "arquivo": "9G2.1_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q110",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quem caminha para o sul e faz meia-volta (180°) (tabela) passa a caminhar para o ___.",
+    "alternativas": [
+      "leste",
+      "oeste",
+      "norte",
+      "sul"
+    ],
+    "correta": "C",
+    "conta": "180",
+    "explicacao_alternativas": {
+      "A": "Seria 90°.",
+      "B": "Seria 90°.",
+      "D": "Seria 360°."
+    },
+    "explicacao_acerto": "Correto! O sentido oposto ao sul é o norte.",
+    "explicacao_erro": "Meia-volta inverte a direção.",
+    "imagem": {
+      "descricao": "Tabela com direção inicial Sul e giro de 180°.",
+      "arquivo": "9G2.1_q110.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q111",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um ciclista partiu de (2, 2) e andou 3 quadras para o sul (passos). Onde está o erro?",
+    "linhas": [
+      "Sul altera o eixo y para menos",
+      "Conta: y' = 2 − 3 = −1",
+      "Posição final: (−1, 2)"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ele trocou x e y na linha 3: o certo é (2, −1).",
+    "explicacao_erro": "Mantenha x = 2 e use y' = −1.",
+    "imagem": {
+      "descricao": "Quadro com deslocamento de (2, 2) para o sul.",
+      "arquivo": "9G2.1_q111.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q112",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um mapa (tabela) registra: 4 quadras ao norte e 3 a leste. Qual é a menor distância em linha reta (Pitágoras)?",
+    "alternativas": [
+      "5 quadras",
+      "7 quadras",
+      "6 quadras",
+      "1 quadra"
+    ],
+    "correta": "A",
+    "conta": "(3 * 3 + 4 * 4) / 5",
+    "explicacao_alternativas": {
+      "B": "É o trajeto em L.",
+      "C": "Erro.",
+      "D": "Subtraiu."
+    },
+    "explicacao_acerto": "Correto! √(3² + 4²) = √25 = 5 quadras.",
+    "explicacao_erro": "Use o teorema de Pitágoras nos catetos 3 e 4.",
+    "imagem": {
+      "descricao": "Tabela com catetos 4 (Norte) e 3 (Leste).",
+      "arquivo": "9G2.1_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q113",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene os deslocamentos totais percorridos (cartões) do menor para o maior.",
+    "correta": [
+      "2 quadras",
+      "4 quadras",
+      "6 quadras",
+      "9 quadras"
+    ],
+    "explicacao_acerto": "Correto! 2 < 4 < 6 < 9.",
+    "explicacao_erro": "Compare as distâncias nos cartões.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro distâncias em quadras.",
+      "arquivo": "9G2.1_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q114",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada direção cardeal à sua oposta.",
+    "correta": [
+      [
+        "Norte",
+        "Sul"
+      ],
+      [
+        "Leste",
+        "Oeste"
+      ],
+      [
+        "Nordeste",
+        "Sudoeste"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Opostos em 180° na bússola.",
+    "explicacao_erro": "Pense na direção contrária.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q115",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma pessoa foi de (0, 0) a (2, 0) e depois voltou para (0, 0) (passos). Onde está o erro?",
+    "linhas": [
+      "Ida: 2 m",
+      "Volta: 2 m",
+      "Distância total percorrida: 0 m"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A distância total percorrida é 2 + 2 = 4 m (o deslocamento final é que é zero).",
+    "explicacao_erro": "Não confunda distância percorrida com posição final.",
+    "imagem": {
+      "descricao": "Quadro comparando ida e volta de 2 m.",
+      "arquivo": "9G2.1_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q116",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Olhando de cima um prédio ou sala de aula, desenhamos a vista ___ (planta baixa).",
+    "alternativas": [
+      "lateral",
+      "superior",
+      "frontal",
+      "traseira"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "De lado.",
+      "C": "De frente.",
+      "D": "De trás."
+    },
+    "explicacao_acerto": "Correto! A planta baixa representa a vista superior.",
+    "explicacao_erro": "Vista de cima = superior.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q117",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos (cartões) para ler a distância real entre dois pontos em um mapa com escala.",
+    "correta": [
+      "Localizar os dois pontos no mapa",
+      "Medir a distância entre eles com régua",
+      "Comparar a medida com a escala",
+      "Multiplicar a medida pelo fator da escala"
+    ],
+    "explicacao_acerto": "Correto! Procedimento exato de leitura cartográfica.",
+    "explicacao_erro": "Comece localizando os pontos.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com etapas de uso de escala.",
+      "arquivo": "9G2.1_q117.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q118",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em uma planta de escala 1:50 (tabela), uma parede de 3 m reais aparece desenhada com ___ cm.",
+    "alternativas": [
+      "3",
+      "30",
+      "6",
+      "15"
+    ],
+    "correta": "C",
+    "conta": "300 / 50",
+    "explicacao_alternativas": {
+      "A": "1:100.",
+      "B": "1:10.",
+      "D": "1:20."
+    },
+    "explicacao_acerto": "Correto! 3 m = 300 cm; 300 ÷ 50 = 6 cm.",
+    "explicacao_erro": "Converta metros para cm e divida por 50.",
+    "imagem": {
+      "descricao": "Tabela com escala 1:50 e parede real de 3 m.",
+      "arquivo": "9G2.1_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q119",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Veja um cálculo de escala 1:200 para 5 cm no mapa (passos). Onde está o erro?",
+    "linhas": [
+      "Escala: 1 cm = 200 cm",
+      "Medida: 5 cm → 1 000 cm",
+      "Conversão: 1 000 cm = 100 m"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 1 000 cm ÷ 100 = 10 m, não 100 m.",
+    "explicacao_erro": "1 metro tem 100 centímetros.",
+    "imagem": {
+      "descricao": "Quadro convertendo 1 000 cm em metros.",
+      "arquivo": "9G2.1_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q120",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um entregador (tabela) vai de (1, 1) até (5, 1) e depois até (5, 4).",
+    "passos": [
+      "Quantas quadras ele anda no 1º trecho?",
+      "Quantas quadras ele anda no total dos dois trechos?"
+    ],
+    "correta": [
+      "4",
+      "7"
+    ],
+    "conta": "4 + 3",
+    "explicacao_acerto": "Correto! 1º trecho: 5−1 = 4; 2º trecho: 4−1 = 3; total = 7 quadras.",
+    "explicacao_erro": "Calcule cada trecho separadamente e some.",
+    "imagem": {
+      "descricao": "Tabela com três pontos da rota do entregador.",
+      "arquivo": "9G2.1_q120.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q121",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma sala na planta baixa (tabela) mede 6 cm × 4 cm na escala 1:100 (1 cm = 1 m).",
+    "passos": [
+      "Qual é o comprimento real em metros?",
+      "Qual é a área real da sala em m²?"
+    ],
+    "correta": [
+      "6",
+      "24"
+    ],
+    "conta": "6 * 4",
+    "explicacao_acerto": "Correto! 6 m × 4 m = 24 m².",
+    "explicacao_erro": "Converta as dimensões e multiplique.",
+    "imagem": {
+      "descricao": "Tabela com sala 6 cm por 4 cm na escala 1:100.",
+      "arquivo": "9G2.1_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q122",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada ponto de vista ao nome da vista geométrica.",
+    "correta": [
+      [
+        "De frente",
+        "Vista frontal"
+      ],
+      [
+        "De cima",
+        "Vista superior"
+      ],
+      [
+        "De lado",
+        "Vista lateral"
+      ]
+    ],
+    "explicacao_acerto": "Correto! As três vistas ortogonais principais.",
+    "explicacao_erro": "Associe a posição do observador.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q123",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ordene as escalas (cartões) da mais detalhada (mostra área menor com mais detalhes) para a mais ampla.",
+    "correta": [
+      "1:10",
+      "1:100",
+      "1:1 000",
+      "1:10 000"
+    ],
+    "explicacao_acerto": "Correto! Menor denominador significa mais detalhes e maior desenho.",
+    "explicacao_erro": "Quanto menor o segundo número, mais próximo o zoom.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com quatro escalas cartográficas.",
+      "arquivo": "9G2.1_q123.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q124",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um drone (tabela) sobe 5 m, anda 12 m para leste e 3 m para oeste.",
+    "passos": [
+      "Qual é o deslocamento líquido para leste em metros?",
+      "Qual é a altitude do drone em metros?"
+    ],
+    "correta": [
+      "9",
+      "5"
+    ],
+    "conta": "5",
+    "explicacao_acerto": "Correto! 12 − 3 = 9 m a leste e 5 m de altura.",
+    "explicacao_erro": "Leste e oeste têm sentidos opostos.",
+    "imagem": {
+      "descricao": "Tabela com movimentos do drone.",
+      "arquivo": "9G2.1_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q125",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um estudante caminha 4 quadras ao norte e depois mais 2 quadras ao norte.",
+    "passos": [
+      "Quantas quadras ao norte ele andou no total?",
+      "Se cada quadra mede 100 m, quantos metros ele percorreu?"
+    ],
+    "correta": [
+      "6",
+      "600"
+    ],
+    "conta": "6 * 100",
+    "explicacao_acerto": "Correto! 4 + 2 = 6 quadras = 600 m.",
+    "explicacao_erro": "Some as quadras e multiplique por 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q126",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que girar 90° à esquerda e depois 90° à esquerda mantém o mesmo sentido (passos). Onde está o erro?",
+    "linhas": [
+      "1º giro: 90° à esquerda",
+      "2º giro: +90° à esquerda = 180°",
+      "Resultado: mesmo sentido inicial"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 180° inverte completamente para o sentido oposto.",
+    "explicacao_erro": "Somente 360° retorna ao sentido inicial.",
+    "imagem": {
+      "descricao": "Quadro com dois giros de 90° à esquerda.",
+      "arquivo": "9G2.1_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q127",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os deslocamentos no eixo horizontal do mais negativo ao mais positivo.",
+    "correta": [
+      "4 quadras a oeste",
+      "2 quadras a oeste",
+      "Parado no zero",
+      "3 quadras a leste"
+    ],
+    "explicacao_acerto": "Correto! −4 < −2 < 0 < +3.",
+    "explicacao_erro": "Oeste é negativo; leste é positivo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q128",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Olhando uma esfera (tabela) de frente, de cima ou de lado, qual formato vemos?",
+    "alternativas": [
+      "Quadrado",
+      "Círculo",
+      "Triângulo",
+      "Retângulo"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Seria um cubo.",
+      "C": "Seria cone/pirâmide.",
+      "D": "Seria cilindro/prisma."
+    },
+    "explicacao_acerto": "Correto! Todas as vistas ortogonais da esfera são círculos.",
+    "explicacao_erro": "A esfera é simétrica em todas as direções.",
+    "imagem": {
+      "descricao": "Tabela com as três vistas ortogonais da esfera.",
+      "arquivo": "9G2.1_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q129",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um cilindro em pé (tabela) tem vista superior em formato de ___.",
+    "alternativas": [
+      "círculo",
+      "retângulo",
+      "triângulo",
+      "losango"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "É a vista frontal.",
+      "C": "Seria cone.",
+      "D": "Não corresponde."
+    },
+    "explicacao_acerto": "Correto! Visto de cima, o cilindro revela sua base circular.",
+    "explicacao_erro": "Imagine olhar uma lata de cima.",
+    "imagem": {
+      "descricao": "Tabela com vistas do cilindro em pé.",
+      "arquivo": "9G2.1_q129.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q130",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A vista superior de um cone em pé com seu vértice no centro é:",
+    "alternativas": [
+      "um quadrado",
+      "um círculo com um ponto no centro",
+      "um triângulo",
+      "um trapézio"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Seria pirâmide.",
+      "C": "É a vista frontal.",
+      "D": "Tronco de cone."
+    },
+    "explicacao_acerto": "Correto! Base circular e ápice projetado no centro.",
+    "explicacao_erro": "Olhe um chapéu de festa bem de cima.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q131",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os giros no sentido horário do menor para o maior.",
+    "correta": [
+      "Um oitavo de volta",
+      "Um quarto de volta",
+      "Meia volta",
+      "Uma volta completa"
+    ],
+    "explicacao_acerto": "Correto! 45° < 90° < 180° < 360°.",
+    "explicacao_erro": "Compare as frações de volta.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q132",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um esboço simplificado de um ambiente ou bairro sem exigir escala rigorosa chama-se ___.",
+    "alternativas": [
+      "croqui",
+      "equação",
+      "gráfico",
+      "matriz"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Álgebra.",
+      "C": "Estatística.",
+      "D": "Tabela numérica."
+    },
+    "explicacao_acerto": "Correto! Croqui é um desenho esquemático de localização.",
+    "explicacao_erro": "Desenho rápido de trajeto = croqui.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q133",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada sólido em pé (cartões) à sua vista superior.",
+    "correta": [
+      [
+        "Pirâmide de base quadrada",
+        "Quadrado com diagonais"
+      ],
+      [
+        "Cilindro reto",
+        "Círculo"
+      ],
+      [
+        "Cone reto",
+        "Círculo com ponto central"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada vista superior revela a base e o ápice.",
+    "explicacao_erro": "Imagine olhar cada sólido bem de cima.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com três sólidos geométricos.",
+      "arquivo": "9G2.1_q133.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q134",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um mapa, o lado oposto ao Leste é o:",
+    "alternativas": [
+      "Oeste",
+      "Norte",
+      "Sul",
+      "Nordeste"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "90°.",
+      "C": "90°.",
+      "D": "45°."
+    },
+    "explicacao_acerto": "Correto! Leste e Oeste são opostos.",
+    "explicacao_erro": "Eixo horizontal da rosa dos ventos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q135",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um aluno calculou a diagonal de um quarteirão 6 m × 8 m (passos). Onde está o erro?",
+    "linhas": [
+      "Pitágoras: d² = 6² + 8²",
+      "Conta: d² = 36 + 64 = 100",
+      "Conclusão: d = 50 m"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Ele dividiu 100 por 2 em vez de tirar a raiz (√100 = 10 m).",
+    "explicacao_erro": "A raiz quadrada de 100 é 10.",
+    "imagem": {
+      "descricao": "Quadro resolvendo diagonal 6×8 por Pitágoras.",
+      "arquivo": "9G2.1_q135.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q136",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada seta de mapa ao significado.",
+    "correta": [
+      [
+        "Seta para cima",
+        "Norte"
+      ],
+      [
+        "Seta para baixo",
+        "Sul"
+      ],
+      [
+        "Seta para direita",
+        "Leste"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Convenção padrão de mapas.",
+    "explicacao_erro": "Norte em cima, Sul embaixo, Leste à direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q137",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno disse que um cubo visto de frente parece um triângulo. Onde está o erro?",
+    "linhas": [
+      "Sólido: cubo",
+      "Faces são quadradas",
+      "Logo, a vista frontal é um triângulo"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A vista frontal ortogonal do cubo é um quadrado.",
+    "explicacao_erro": "Cada face do cubo é um quadrado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q138",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No mapa de escala 1:250 (tabela), uma quadra mede 8 cm.",
+    "passos": [
+      "Qual é o comprimento real em centímetros?",
+      "Qual é o comprimento real em metros?"
+    ],
+    "correta": [
+      "2000",
+      "20"
+    ],
+    "conta": "8 * 250 / 100",
+    "explicacao_acerto": "Correto! 8 · 250 = 2 000 cm = 20 m.",
+    "explicacao_erro": "Multiplique por 250 e divida por 100.",
+    "imagem": {
+      "descricao": "Tabela com escala 1:250 e medida 8 cm.",
+      "arquivo": "9G2.1_q138.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q139",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada direção intermediária ao par de pontos cardeais.",
+    "correta": [
+      [
+        "Nordeste",
+        "Norte e Leste"
+      ],
+      [
+        "Noroeste",
+        "Norte e Oeste"
+      ],
+      [
+        "Sudeste",
+        "Sul e Leste"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Pontos colaterais.",
+    "explicacao_erro": "Leia as sílabas de cada nome.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q140",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na planta de uma casa, qual informação mostra quantas vezes o desenho foi reduzido?",
+    "alternativas": [
+      "A escala",
+      "A cor da parede",
+      "O nome da rua",
+      "O título"
+    ],
+    "correta": "A",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "B": "Estética.",
+      "C": "Endereço.",
+      "D": "Identificação."
+    },
+    "explicacao_acerto": "Correto! A escala dá a proporção entre desenho e realidade.",
+    "explicacao_erro": "Ex.: 1:50 ou 1:100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q141",
+    "habilidade": "9G2.1",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ordene os passos para orientar alguém a chegar a uma sala no andar de cima.",
+    "correta": [
+      "Subir a escada principal",
+      "Virar no corredor da direita",
+      "Seguir até a segunda porta",
+      "Entrar na sala indicada"
+    ],
+    "explicacao_acerto": "Correto! Instruções claras em sequência.",
+    "explicacao_erro": "Comece subindo ao andar certo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q142",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A representação do deslocamento de um ponto em linha reta com direção e sentido chama-se ___.",
+    "alternativas": [
+      "ângulo",
+      "vetor",
+      "área",
+      "perímetro"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Abertura.",
+      "C": "Superfície.",
+      "D": "Contorno."
+    },
+    "explicacao_acerto": "Correto! Um vetor tem módulo, direção e sentido.",
+    "explicacao_erro": "Seta de deslocamento = vetor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q143",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um barco (tabela) navega 6 km ao norte e 8 km a leste. Qual é a distância em linha reta do ponto inicial?",
+    "alternativas": [
+      "14 km",
+      "12 km",
+      "2 km",
+      "10 km"
+    ],
+    "correta": "D",
+    "conta": "(6 * 6 + 8 * 8) / 10",
+    "explicacao_alternativas": {
+      "A": "É a soma.",
+      "B": "Erro.",
+      "C": "Subtraiu."
+    },
+    "explicacao_acerto": "Correto! √(36 + 64) = √100 = 10 km.",
+    "explicacao_erro": "Use Pitágoras: 6² + 8² = d².",
+    "imagem": {
+      "descricao": "Tabela com deslocamento 6 km norte e 8 km leste.",
+      "arquivo": "9G2.1_q143.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q144",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Qual símbolo em mapas indica o Norte?",
+    "alternativas": [
+      "A grade",
+      "A rosa dos ventos",
+      "A legenda de cores",
+      "A borda"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Coordenadas.",
+      "C": "Símbolos.",
+      "D": "Moldura."
+    },
+    "explicacao_acerto": "Correto! A rosa dos ventos orienta os pontos cardeais.",
+    "explicacao_erro": "Símbolo de orientação em mapas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q145",
+    "habilidade": "9G2.1",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Veja um cálculo de escala 1:100. Onde está o erro?",
+    "linhas": [
+      "1 cm no mapa = 100 cm reais",
+      "100 cm = 1 m",
+      "Logo, 5 cm no mapa = 50 m reais"
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 5 · 1 m = 5 m, não 50 m.",
+    "explicacao_erro": "Multiplique 5 por 1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q146",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada deslocamento no plano à sua variação (Δx, Δy).",
+    "correta": [
+      [
+        "(1, 2) até (4, 2)",
+        "(+3, 0)"
+      ],
+      [
+        "(2, 5) até (2, 1)",
+        "(0, −4)"
+      ],
+      [
+        "(0, 0) até (3, 4)",
+        "(+3, +4)"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Subtraia inicial do final.",
+    "explicacao_erro": "Δx = x2 − x1 e Δy = y2 − y1.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q147",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Ligue cada escala à equivalência real de 1 cm no mapa.",
+    "correta": [
+      [
+        "1:100",
+        "1 m"
+      ],
+      [
+        "1:1 000",
+        "10 m"
+      ],
+      [
+        "1:10 000",
+        "100 m"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Divida os centímetros por 100 para obter metros.",
+    "explicacao_erro": "100 cm = 1 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q148",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Para ir de (0, 0) até (5, 0) caminhamos 5 unidades para o ___.",
+    "alternativas": [
+      "norte",
+      "sul",
+      "oeste",
+      "leste"
+    ],
+    "correta": "D",
+    "conta": "5",
+    "explicacao_alternativas": {
+      "A": "+y.",
+      "B": "−y.",
+      "C": "−x."
+    },
+    "explicacao_acerto": "Correto! Sentido positivo do eixo x é o leste.",
+    "explicacao_erro": "Aumentar x move para a direita (leste).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q149",
+    "habilidade": "9G2.1",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma pessoa dá 3 voltas completas de 360° em uma pista circular. Qual ângulo total ela girou?",
+    "alternativas": [
+      "360°",
+      "720°",
+      "900°",
+      "1 080°"
+    ],
+    "correta": "D",
+    "conta": "3 * 360",
+    "explicacao_alternativas": {
+      "A": "1 volta.",
+      "B": "2 voltas.",
+      "C": "2,5 voltas."
+    },
+    "explicacao_acerto": "Correto! 3 · 360° = 1 080°.",
+    "explicacao_erro": "Multiplique 3 por 360°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q150",
+    "habilidade": "9G2.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ligue cada giro ao ângulo em graus.",
+    "correta": [
+      [
+        "Um quarto de volta",
+        "90°"
+      ],
+      [
+        "Meia volta",
+        "180°"
+      ],
+      [
+        "Volta completa",
+        "360°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Ângulos fundamentais de orientação.",
+    "explicacao_erro": "Divida 360° pela fração.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q151",
+    "habilidade": "9G2.1",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Numa sala, a planta baixa mostra portas, janelas e paredes vistos de ___.",
+    "alternativas": [
+      "baixo",
+      "trás",
+      "cima",
+      "fora"
+    ],
+    "correta": "C",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Não é usual.",
+      "B": "Vista traseira.",
+      "D": "Fachada."
+    },
+    "explicacao_acerto": "Correto! Planta baixa é corte horizontal visto de cima.",
+    "explicacao_erro": "Vista superior = de cima.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q152",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na escala 1:100, um corredor mede 9 cm no desenho.",
+    "passos": [
+      "Quanto mede em centímetros na realidade?",
+      "Quanto mede em metros na realidade?"
+    ],
+    "correta": [
+      "900",
+      "9"
+    ],
+    "conta": "9 * 100 / 100",
+    "explicacao_acerto": "Correto! 900 cm = 9 m.",
+    "explicacao_erro": "Multiplique por 100 e divida por 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q153",
+    "habilidade": "9G2.1",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um aluno parte de (2, 3), anda 1 unidade para leste (+x) e 2 para norte (+y).",
+    "passos": [
+      "Qual é o novo valor de x?",
+      "Qual é o novo valor de y?"
+    ],
+    "correta": [
+      "3",
+      "5"
+    ],
+    "conta": "3 + 2",
+    "explicacao_acerto": "Correto! Posição final (3, 5).",
+    "explicacao_erro": "Some +1 em x e +2 em y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

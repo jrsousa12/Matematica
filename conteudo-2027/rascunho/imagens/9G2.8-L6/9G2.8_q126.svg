@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208" role="img" aria-label="Fórmula da distância.">
+  <rect width="400" height="208" fill="#ffffff"/>
+  <rect x="24" y="24" width="352" height="160" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="42" y="58" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">L1:</text>
+  <text x="78" y="58" font-family="sans-serif" font-size="15" fill="#1a1f36">1. Δx = 3</text>
+  <text x="42" y="92" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">L2:</text>
+  <text x="78" y="92" font-family="sans-serif" font-size="15" fill="#1a1f36">2. Δy = 4</text>
+  <text x="42" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">L3:</text>
+  <text x="78" y="126" font-family="sans-serif" font-size="15" fill="#1a1f36">3. d² = 3 + 4 = 7</text>
+  <text x="42" y="160" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">L4:</text>
+  <text x="78" y="160" font-family="sans-serif" font-size="15" fill="#1a1f36">4. d = √7</text>
+</svg>

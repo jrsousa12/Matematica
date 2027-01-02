@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "9G2.2_q086",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os cartões com as etapas para construir um quadrado de lado 5 cm com régua e esquadro.",
+    "correta": [
+      "Traçar o segmento AB de 5 cm",
+      "Levantar perpendiculares em A e B",
+      "Marcar 5 cm sobre cada perpendicular",
+      "Unir os pontos C e D"
+    ],
+    "explicacao_acerto": "Correto! Base, perpendiculares, medida dos lados e fechamento.",
+    "explicacao_erro": "Comece sempre pela base AB antes de levantar os ângulos retos.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com etapas da construção de um quadrado de lado 5 cm.",
+      "arquivo": "9G2.2_q086.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q087",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Analise o roteiro para construir um triângulo equilátero de lado 6 cm e indique a linha com erro.",
+    "linhas": [
+      "Traçar a base AB com 6 cm.",
+      "Com centro em A e raio 6 cm, traçar um arco.",
+      "Com centro em B e raio 4 cm, traçar outro arco.",
+      "Unir a interseção dos arcos a A e B."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Para ser equilátero, o segundo arco também deve ter raio 6 cm.",
+    "explicacao_erro": "Verifique se os dois arcos garantem lados iguais.",
+    "imagem": {
+      "descricao": "Quadro de passos da construção de um triângulo equilátero de lado 6 cm.",
+      "arquivo": "9G2.2_q087.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q088",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja o cálculo da soma dos ângulos internos de um hexágono regular a construir e ache o erro.",
+    "linhas": [
+      "Um hexágono possui n igual a 6 lados.",
+      "Fórmula da soma: (6 − 2) vezes 180°.",
+      "Soma interna: 4 vezes 180° igual a 720°.",
+      "Cada ângulo interno mede 720° dividido por 5 igual a 144°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Deve-se dividir por 6 lados, dando 120° por ângulo.",
+    "explicacao_erro": "Conte quantos ângulos internos tem um hexágono.",
+    "imagem": {
+      "descricao": "Quadro com quatro etapas para achar o ângulo interno do hexágono regular.",
+      "arquivo": "9G2.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q089",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Conforme a tabela, para construir um triângulo com lados 3 cm, 4 cm e 5 cm, o maior ângulo mede ___.",
+    "alternativas": [
+      "60°",
+      "120°",
+      "90°",
+      "45°"
+    ],
+    "correta": "C",
+    "conta": "180 - 90",
+    "explicacao_alternativas": {
+      "A": "Seria equilátero.",
+      "B": "Seria obtusângulo.",
+      "D": "Ângulo agudo menor."
+    },
+    "explicacao_acerto": "Correto! 3² + 4² = 5², formando um triângulo retângulo (90°).",
+    "explicacao_erro": "Teste a relação de Pitágoras nos lados da tabela.",
+    "imagem": {
+      "descricao": "Tabela com as medidas dos três lados do triângulo: 3 cm, 4 cm e 5 cm.",
+      "arquivo": "9G2.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q090",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra três segmentos. É possível construir um triângulo com eles?",
+    "alternativas": [
+      "Não, pois 2 + 3 é menor que 7",
+      "Sim, será equilátero",
+      "Sim, será retângulo",
+      "Sim, será isósceles"
+    ],
+    "correta": "A",
+    "conta": "2 + 3",
+    "explicacao_alternativas": {
+      "B": "Lados diferentes.",
+      "C": "Não satisfaz Pitágoras nem existe.",
+      "D": "Todos os lados são distintos."
+    },
+    "explicacao_erro": "Aplique a condição de existência: soma de dois lados > terceiro.",
+    "explicacao_acerto": "Correto! 2 + 3 = 5 < 7, os arcos não se encontram.",
+    "imagem": {
+      "descricao": "Tabela com os segmentos de 2 cm, 3 cm e 7 cm.",
+      "arquivo": "9G2.2_q090.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q091",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as etapas para traçar a mediatriz de um segmento AB usando régua e compasso.",
+    "correta": [
+      "Abrir o compasso com raio maior que a metade de AB",
+      "Traçar dois arcos com centro em A",
+      "Manter o raio e traçar dois arcos com centro em B",
+      "Unir os dois pontos de interseção dos arcos"
+    ],
+    "explicacao_acerto": "Correto! Abertura maior que a metade, arcos em A e B, e reta pelas interseções.",
+    "explicacao_erro": "Primeiro defina o raio no compasso antes de traçar os arcos.",
+    "imagem": {
+      "descricao": "Cartões fora de ordem com os passos do traçado da mediatriz.",
+      "arquivo": "9G2.2_q091.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q092",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Deseja-se construir um polígono regular cujos dados estão na tabela.",
+    "passos": [
+      "Quanto mede a soma dos ângulos internos de um octógono?",
+      "Quanto mede cada ângulo interno do octógono regular?"
+    ],
+    "correta": [
+      "1080",
+      "135"
+    ],
+    "conta": "6 * 180 / 8",
+    "explicacao_acerto": "Correto! (8 − 2) × 180° = 1080° e 1080° ÷ 8 = 135°.",
+    "explicacao_erro": "Use S = (n − 2) × 180° e depois divida por n = 8.",
+    "imagem": {
+      "descricao": "Tabela especificando um polígono regular com 8 lados (octógono).",
+      "arquivo": "9G2.2_q092.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q093",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela dá as dimensões da planificação de um prisma de base quadrada.",
+    "passos": [
+      "Qual é a área de uma das duas bases quadradas em cm²?",
+      "Qual é a área total das 4 faces laterais retangulares em cm²?"
+    ],
+    "correta": [
+      "16",
+      "160"
+    ],
+    "conta": "4 * 40",
+    "explicacao_acerto": "Correto! Base: 4 × 4 = 16 cm²; lateral: 4 × (4 × 10) = 160 cm².",
+    "explicacao_erro": "Calcule lado × lado para a base e 4 × lado × altura para a lateral.",
+    "imagem": {
+      "descricao": "Tabela com aresta da base 4 cm e altura 10 cm de um prisma quadrangular.",
+      "arquivo": "9G2.2_q093.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q094",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe os passos para desenhar um retângulo de perímetro 20 cm e altura 4 cm. Qual linha tem erro?",
+    "linhas": [
+      "O perímetro é 2 vezes base mais altura.",
+      "Logo, base mais altura soma 10 cm.",
+      "Como a altura é 4 cm, a base deve medir 8 cm.",
+      "Desenhar dois lados de 8 cm e dois de 4 cm."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! 10 − 4 = 6 cm, e não 8 cm.",
+    "explicacao_erro": "Subtraia 4 de 10 para achar a base.",
+    "imagem": {
+      "descricao": "Quadro com quatro linhas sobre o cálculo da base do retângulo.",
+      "arquivo": "9G2.2_q094.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q095",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Relacione cada sólido geométrico à figura plana que compõe suas faces.",
+    "correta": [
+      [
+        "Cubo",
+        "6 quadrados"
+      ],
+      [
+        "Tetraedro regular",
+        "4 triângulos"
+      ],
+      [
+        "Pirâmide quadrangular",
+        "1 quadrado e 4 triângulos"
+      ],
+      [
+        "Cilindro",
+        "2 círculos e 1 retângulo"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todas as planificações foram associadas corretamente.",
+    "explicacao_erro": "Imagine abrir cada sólido sobre a mesa para contar as faces.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q096",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual instrumento é ideal para traçar uma circunferência exata de raio 4 cm?",
+    "alternativas": [
+      "Compasso",
+      "Transferidor",
+      "Esquadro",
+      "Régua curva"
+    ],
+    "correta": "A",
+    "conta": "4",
+    "explicacao_alternativas": {
+      "B": "Mede ângulos.",
+      "C": "Traça paralelas e perpendiculares.",
+      "D": "Não garante raio constante."
+    },
+    "explicacao_acerto": "Correto! O compasso mantém a distância fixa do centro.",
+    "explicacao_erro": "Pense no instrumento que gira em torno de um ponto fixo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q097",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os passos para construir um hexágono regular inscrito em uma circunferência.",
+    "correta": [
+      "Traçar a circunferência de raio desejado",
+      "Marcar um ponto A sobre a circunferência",
+      "Transportar o mesmo raio sucessivamente sobre a borda",
+      "Ligar os seis pontos consecutivos obtidos"
+    ],
+    "explicacao_acerto": "Correto! No hexágono regular inscrito, o lado tem medida igual ao raio.",
+    "explicacao_erro": "Primeiro trace a circunferência e marque o ponto de partida.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com os passos de construção do hexágono inscrito.",
+      "arquivo": "9G2.2_q097.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q098",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra as medidas de um quadrilátero com 4 lados iguais e ângulos de 60° e 120°. Qual figura será desenhada?",
+    "alternativas": [
+      "Losango",
+      "Quadrado",
+      "Retângulo",
+      "Trapézio retângulo"
+    ],
+    "correta": "A",
+    "conta": "60 + 120",
+    "explicacao_alternativas": {
+      "B": "Teria ângulos de 90°.",
+      "C": "Teria ângulos de 90°.",
+      "D": "Teria ângulos retos."
+    },
+    "explicacao_acerto": "Correto! Quatro lados congruentes sem ângulos retos formam um losango.",
+    "explicacao_erro": "Observe que todos os lados são iguais, mas os ângulos não são de 90°.",
+    "imagem": {
+      "descricao": "Tabela com quatro lados de 5 cm e ângulos internos 60°, 120°, 60° e 120°.",
+      "arquivo": "9G2.2_q098.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q099",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos do menor para o maior número de lados que precisam ser desenhados.",
+    "correta": [
+      "Triângulo",
+      "Quadrilátero",
+      "Pentágono",
+      "Hexágono"
+    ],
+    "explicacao_acerto": "Correto! 3, 4, 5 e 6 lados em ordem crescente.",
+    "explicacao_erro": "Conte os lados de cada polígono.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q100",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Relacione o instrumento geométrico à sua principal função no desenho.",
+    "correta": [
+      [
+        "Régua",
+        "Medir segmentos"
+      ],
+      [
+        "Compasso",
+        "Traçar arcos"
+      ],
+      [
+        "Transferidor",
+        "Medir ângulos"
+      ],
+      [
+        "Esquadro",
+        "Traçar perpendiculares"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada instrumento cumpre sua função específica.",
+    "explicacao_erro": "Revise o uso de régua, compasso, transferidor e esquadro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q101",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, o ângulo interno de um pentágono regular a ser desenhado com transferidor mede ___.",
+    "alternativas": [
+      "108°",
+      "120°",
+      "90°",
+      "72°"
+    ],
+    "correta": "A",
+    "conta": "540 / 5",
+    "explicacao_alternativas": {
+      "B": "Ângulo do hexágono.",
+      "C": "Ângulo do quadrado.",
+      "D": "Ângulo externo do pentágono."
+    },
+    "explicacao_acerto": "Correto! 540° ÷ 5 = 108°.",
+    "explicacao_erro": "Divida a soma interna pela quantidade de lados.",
+    "imagem": {
+      "descricao": "Tabela mostrando pentágono regular com 5 lados e soma interna de 540°.",
+      "arquivo": "9G2.2_q101.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q102",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ordene as etapas para construir a bissetriz de um ângulo de vértice O.",
+    "correta": [
+      "Colocar a ponta seca em O e cortar os dois lados",
+      "Com centro nos pontos de corte, traçar dois arcos internos",
+      "Marcar o ponto P de encontro dos arcos",
+      "Traçar a semirreta partindo de O por P"
+    ],
+    "explicacao_acerto": "Correto! Primeiro os cortes nos lados, depois os arcos, a interseção P e a semirreta.",
+    "explicacao_erro": "Comece sempre pelo arco centrado no vértice O.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com os passos do traçado da bissetriz.",
+      "arquivo": "9G2.2_q102.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q103",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Veja a verificação de existência de um triângulo com lados 5 cm, 5 cm e 10 cm.",
+    "linhas": [
+      "Os lados medem 5 cm, 5 cm e 10 cm.",
+      "A soma dos menores é 5 mais 5 igual a 10.",
+      "Como 10 é igual a 10, o triângulo fecha normalmente.",
+      "Portanto, o triângulo é construído com sucesso."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! Quando a soma é igual ao maior lado, os pontos ficam alinhados e não há triângulo.",
+    "explicacao_erro": "A condição exige soma estritamente maior que o terceiro lado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q104",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Use a tabela de uma circunferência para planejar seu desenho.",
+    "passos": [
+      "Qual é o diâmetro da circunferência em cm?",
+      "Qual é o comprimento aproximado (use π = 3,14) em cm?"
+    ],
+    "correta": [
+      "10",
+      "31,4"
+    ],
+    "conta": "2 * 3,14 * 5",
+    "explicacao_acerto": "Correto! Diâmetro = 2 × 5 = 10 cm; comprimento = 10 × 3,14 = 31,4 cm.",
+    "explicacao_erro": "Multiplique o raio por 2 para o diâmetro e depois por 3,14.",
+    "imagem": {
+      "descricao": "Tabela com raio de 5 cm e aproximação π igual a 3,14.",
+      "arquivo": "9G2.2_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q105",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Analise a planificação de um paralelepípedo de dimensões 3 cm, 4 cm e 5 cm.",
+    "linhas": [
+      "Um paralelepípedo tem 6 faces retangulares.",
+      "As faces ocorrem em 3 pares congruentes.",
+      "As áreas dos pares são 12 cm², 15 cm² e 20 cm².",
+      "A área total é 12 mais 15 mais 20 igual a 47 cm²."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! Falta multiplicar por 2: 2 × 47 = 94 cm².",
+    "explicacao_erro": "Lembre que cada medida de face aparece duas vezes.",
+    "imagem": {
+      "descricao": "Quadro de cálculo da área total da planificação de um paralelepípedo.",
+      "arquivo": "9G2.2_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q106",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Associe cada ângulo à sua classificação na construção geométrica.",
+    "correta": [
+      [
+        "30°",
+        "Agudo"
+      ],
+      [
+        "90°",
+        "Reto"
+      ],
+      [
+        "120°",
+        "Obtuso"
+      ],
+      [
+        "180°",
+        "Raso"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Agudo < 90°, reto = 90°, obtuso entre 90° e 180°, raso = 180°.",
+    "explicacao_erro": "Compare cada medida com 90° e 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q107",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Verifique os ângulos de um triângulo que um aluno tentou desenhar e aponte o erro.",
+    "linhas": [
+      "Ângulo A medindo 70°.",
+      "Ângulo B medindo 60°.",
+      "Ângulo C medindo 60°.",
+      "Soma total: 70° mais 60° mais 60° igual a 180°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! 70° + 60° + 60° = 190°, impossível num triângulo plano.",
+    "explicacao_erro": "Some os três ângulos novamente.",
+    "imagem": {
+      "descricao": "Quadro listando os ângulos A 70°, B 60°, C 60° e a soma declarada 180°.",
+      "arquivo": "9G2.2_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q108",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para desenhar um cubo em papel quadriculado por planificação, quantos quadrados congruentes são necessários?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correta": "C",
+    "conta": "6",
+    "explicacao_alternativas": {
+      "A": "Faltariam duas tampas.",
+      "B": "Caixa sem tampa.",
+      "D": "Excesso de faces."
+    },
+    "explicacao_acerto": "Correto! Um cubo tem 6 faces quadradas.",
+    "explicacao_erro": "Conte as faces de um dado comum.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q109",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela de ângulos centrais, relacione cada polígono regular ao seu ângulo central.",
+    "correta": [
+      [
+        "Triângulo equilátero",
+        "120°"
+      ],
+      [
+        "Quadrado",
+        "90°"
+      ],
+      [
+        "Hexágono regular",
+        "60°"
+      ],
+      [
+        "Octógono regular",
+        "45°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Basta dividir 360° pelo número de lados.",
+    "explicacao_erro": "Calcule 360° ÷ n para cada polígono.",
+    "imagem": {
+      "descricao": "Tabela de referência com a fórmula do ângulo central igual a 360° dividido por n.",
+      "arquivo": "9G2.2_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q110",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Associe a descrição à figura plana correspondente.",
+    "correta": [
+      [
+        "Três lados iguais",
+        "Triângulo equilátero"
+      ],
+      [
+        "Quatro lados e quatro ângulos retos",
+        "Retângulo"
+      ],
+      [
+        "Apenas um par de lados paralelos",
+        "Trapézio"
+      ],
+      [
+        "Pontos equidistantes de um centro",
+        "Circunferência"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Cada definição corresponde à sua figura.",
+    "explicacao_erro": "Leia com atenção a propriedade de lados e ângulos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q111",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual passo está incorreto ao desenhar duas retas paralelas com régua e esquadro?",
+    "linhas": [
+      "Posicionar um lado do esquadro sobre a reta inicial.",
+      "Apoiar a régua firmemente contra outro lado do esquadro.",
+      "Girar a régua 90° antes de deslizar o esquadro.",
+      "Deslizar o esquadro ao longo da régua fixa e traçar a paralela."
+    ],
+    "correta": 3,
+    "explicacao_acerto": "Correto! A régua deve permanecer fixa enquanto o esquadro desliza.",
+    "explicacao_erro": "Se a régua girar, perde-se a direção paralela.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q112",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um terreno retangular será desenhado na escala da tabela.",
+    "passos": [
+      "Qual é o comprimento no desenho em cm?",
+      "Qual é a largura no desenho em cm?"
+    ],
+    "correta": [
+      "12",
+      "8"
+    ],
+    "conta": "800 / 100",
+    "explicacao_acerto": "Correto! Na escala 1:100, cada 1 m vira 1 cm: 12 cm por 8 cm.",
+    "explicacao_erro": "Converta metros para centímetros e divida por 100.",
+    "imagem": {
+      "descricao": "Tabela com medidas reais 12 m por 8 m e escala 1:100.",
+      "arquivo": "9G2.2_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q113",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, o ângulo interno desconhecido C para fechar o triângulo deve medir ___.",
+    "alternativas": [
+      "40°",
+      "50°",
+      "65°",
+      "75°"
+    ],
+    "correta": "C",
+    "conta": "180 - 115",
+    "explicacao_alternativas": {
+      "A": "Soma daria 155°.",
+      "B": "Soma daria 165°.",
+      "D": "Soma daria 190°."
+    },
+    "explicacao_acerto": "Correto! 180° − (50° + 65°) = 65°.",
+    "explicacao_erro": "Subtraia a soma de A e B de 180°.",
+    "imagem": {
+      "descricao": "Tabela com ângulo A igual a 50°, ângulo B igual a 65° e ângulo C em branco.",
+      "arquivo": "9G2.2_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q114",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Você vai construir um triângulo isósceles com ângulo do vértice igual a 40°.",
+    "passos": [
+      "Quanto somam juntos os dois ângulos da base?",
+      "Quanto mede cada ângulo da base?"
+    ],
+    "correta": [
+      "140",
+      "70"
+    ],
+    "conta": "140 / 2",
+    "explicacao_acerto": "Correto! 180° − 40° = 140°, logo cada ângulo da base mede 70°.",
+    "explicacao_erro": "No triângulo isósceles, os dois ângulos da base são iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q115",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A soma dos ângulos internos de qualquer quadrilátero plano a construir é ___.",
+    "alternativas": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correta": "D",
+    "conta": "2 * 180",
+    "explicacao_alternativas": {
+      "A": "Um ângulo reto.",
+      "B": "Soma de um triângulo.",
+      "C": "Três quartos de volta."
+    },
+    "explicacao_acerto": "Correto! Todo quadrilátero se divide em 2 triângulos: 360°.",
+    "explicacao_erro": "Use (4 − 2) × 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q116",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os sólidos do menor para o maior número de vértices.",
+    "correta": [
+      "Tetraedro",
+      "Pirâmide de base quadrada",
+      "Prisma triangular",
+      "Cubo"
+    ],
+    "explicacao_acerto": "Correto! 4, 5, 6 e 8 vértices respectivamente.",
+    "explicacao_erro": "Conte os cantos de cada sólido.",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com os nomes de quatro poliedros.",
+      "arquivo": "9G2.2_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q117",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma caixa cúbica terá aresta de 5 cm.",
+    "passos": [
+      "Qual é o perímetro de uma face quadrada em cm?",
+      "Qual é a soma de todas as 12 arestas do cubo em cm?"
+    ],
+    "correta": [
+      "20",
+      "60"
+    ],
+    "conta": "12 * 5",
+    "explicacao_acerto": "Correto! Perímetro = 4 × 5 = 20 cm; 12 arestas = 60 cm.",
+    "explicacao_erro": "O cubo tem 4 arestas por face e 12 arestas no total.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q118",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Relacione o número de lados ao nome do polígono.",
+    "correta": [
+      [
+        "3",
+        "Triângulo"
+      ],
+      [
+        "5",
+        "Pentágono"
+      ],
+      [
+        "7",
+        "Heptágono"
+      ],
+      [
+        "8",
+        "Octógono"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Nomes corretamente associados.",
+    "explicacao_erro": "Lembre dos prefixos tri, penta, hepta e octa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q119",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um retângulo tem base de 9 cm e altura de 4 cm.",
+    "passos": [
+      "Qual é o perímetro desse retângulo em cm?",
+      "Qual é a área desse retângulo em cm²?"
+    ],
+    "correta": [
+      "26",
+      "36"
+    ],
+    "conta": "9 * 4",
+    "explicacao_acerto": "Correto! P = 2 × (9 + 4) = 26 cm; A = 9 × 4 = 36 cm².",
+    "explicacao_erro": "Some os quatro lados para o perímetro e multiplique base × altura para a área.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q120",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ordene os ângulos do menor para o maior para marcá-los com transferidor.",
+    "correta": [
+      "Agudo",
+      "Reto",
+      "Obtuso",
+      "Raso"
+    ],
+    "explicacao_acerto": "Correto! Agudo < Reto < Obtuso < Raso.",
+    "explicacao_erro": "Compare cada tipo com 90° e 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q121",
+    "habilidade": "9G2.2",
+    "tipo": "analise_erro",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Analise o cálculo do ângulo interno de um dodecágono regular (12 lados) e ache o erro.",
+    "linhas": [
+      "Um dodecágono regular tem n igual a 12.",
+      "O ângulo externo é 360° dividido por 12 igual a 30°.",
+      "O ângulo interno é 180° menos o externo.",
+      "Portanto o ângulo interno mede 140°."
+    ],
+    "correta": 4,
+    "explicacao_acerto": "Correto! 180° − 30° = 150°, e não 140°.",
+    "explicacao_erro": "Subtraia 30° de 180° com atenção.",
+    "imagem": {
+      "descricao": "Quadro com quatro linhas sobre ângulo externo e interno de um dodecágono.",
+      "arquivo": "9G2.2_q121.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q122",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um paralelogramo tem ângulo agudo de 55°. Qual é a medida do ângulo adjacente obtuso?",
+    "alternativas": [
+      "55°",
+      "115°",
+      "125°",
+      "135°"
+    ],
+    "correta": "C",
+    "conta": "180 - 55",
+    "explicacao_alternativas": {
+      "A": "Ângulo oposto, não adjacente.",
+      "B": "Soma daria 170°.",
+      "D": "Soma daria 190°."
+    },
+    "explicacao_acerto": "Correto! Ângulos adjacentes são suplementares: 180° − 55° = 125°.",
+    "explicacao_erro": "Subtraia 55° de 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q123",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A reta perpendicular que passa pelo ponto médio de um segmento chama-se ___.",
+    "alternativas": [
+      "bissetriz",
+      "diagonal",
+      "hipotenusa",
+      "mediatriz"
+    ],
+    "correta": "D",
+    "conta": "90",
+    "explicacao_alternativas": {
+      "A": "Divide ângulos.",
+      "B": "Liga vértices não consecutivos.",
+      "C": "Maior lado do triângulo retângulo."
+    },
+    "explicacao_acerto": "Correto! A mediatriz corta o segmento ao meio em ângulo de 90°.",
+    "explicacao_erro": "Não confunda divisão de segmento (mediatriz) com divisão de ângulo (bissetriz).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q124",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pela tabela, a hipotenusa de um triângulo retângulo a ser construído com catetos 6 cm e 8 cm mede ___.",
+    "alternativas": [
+      "7 cm",
+      "9 cm",
+      "12 cm",
+      "10 cm"
+    ],
+    "correta": "D",
+    "conta": "(6 * 6 + 8 * 8) / 10",
+    "explicacao_alternativas": {
+      "A": "Menor que um cateto.",
+      "B": "9² = 81 ≠ 100.",
+      "C": "12² = 144 ≠ 100."
+    },
+    "explicacao_acerto": "Correto! √(36 + 64) = √100 = 10 cm.",
+    "explicacao_erro": "Use o teorema de Pitágoras.",
+    "imagem": {
+      "descricao": "Tabela com catetos de 6 cm e 8 cm e hipotenusa desconhecida.",
+      "arquivo": "9G2.2_q124.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q125",
+    "habilidade": "9G2.2",
+    "tipo": "calculo_guiado",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela traz as bases e a altura de um trapézio isósceles a ser desenhado.",
+    "passos": [
+      "Qual é a soma das bases em cm?",
+      "Qual é a área do trapézio em cm²?"
+    ],
+    "correta": [
+      "16",
+      "40"
+    ],
+    "conta": "16 * 5 / 2",
+    "explicacao_acerto": "Correto! Soma = 10 + 6 = 16 cm; área = (16 × 5) ÷ 2 = 40 cm².",
+    "explicacao_erro": "Some as bases, multiplique pela altura e divida por 2.",
+    "imagem": {
+      "descricao": "Tabela com base maior 10 cm, base menor 6 cm e altura 5 cm.",
+      "arquivo": "9G2.2_q125.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q126",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Conforme a tabela, o número total de diagonais de um hexágono é ___.",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correta": "D",
+    "conta": "6 * 3 / 2",
+    "explicacao_alternativas": {
+      "A": "Número de lados.",
+      "B": "Menos que o real.",
+      "C": "Erro na divisão."
+    },
+    "explicacao_acerto": "Correto! d = 6 × (6 − 3) ÷ 2 = 9 diagonais.",
+    "explicacao_erro": "Aplique d = n(n − 3)/2 com n = 6.",
+    "imagem": {
+      "descricao": "Tabela com polígono hexágono (n = 6) e fórmula de diagonais.",
+      "arquivo": "9G2.2_q126.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q127",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Para desenhar um cilindro de raio 3 cm e altura 8 cm, a largura da face lateral retangular aberta mede ___.",
+    "alternativas": [
+      "3π cm",
+      "6π cm",
+      "9π cm",
+      "8 cm"
+    ],
+    "correta": "B",
+    "conta": "2 * 3",
+    "explicacao_alternativas": {
+      "A": "Falta multiplicar por 2.",
+      "C": "Seria a área da base.",
+      "D": "É a altura do retângulo."
+    },
+    "explicacao_acerto": "Correto! A largura do retângulo coincide com o comprimento da base: 2πr = 6π cm.",
+    "explicacao_erro": "Use o comprimento da circunferência 2πr.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q128",
+    "habilidade": "9G2.2",
+    "tipo": "ordenar",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Ordene os polígonos regulares do maior para o menor ângulo externo.",
+    "correta": [
+      "Triângulo equilátero",
+      "Quadrado",
+      "Pentágono regular",
+      "Hexágono regular"
+    ],
+    "explicacao_acerto": "Correto! 120°, 90°, 72° e 60° em ordem decrescente.",
+    "explicacao_erro": "Quanto mais lados, menor o ângulo externo (360° ÷ n).",
+    "imagem": {
+      "descricao": "Quatro cartões fora de ordem com polígonos regulares.",
+      "arquivo": "9G2.2_q128.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q129",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ao traçar uma diagonal em um quadrado de lado 5 cm, que tipo de triângulos são formados?",
+    "alternativas": [
+      "Equiláteros",
+      "Retângulos isósceles",
+      "Obtusângulos",
+      "Escalenos"
+    ],
+    "correta": "B",
+    "conta": "90",
+    "explicacao_alternativas": {
+      "A": "A diagonal é maior que o lado.",
+      "C": "Não há ângulo maior que 90°.",
+      "D": "Há dois lados iguais."
+    },
+    "explicacao_acerto": "Correto! Cada triângulo tem ângulo reto e dois catetos iguais a 5 cm.",
+    "explicacao_erro": "Observe os ângulos e lados após cortar o quadrado na diagonal.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q130",
+    "habilidade": "9G2.2",
+    "tipo": "lacuna",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo equilátero de perímetro 24 cm, cada lado a ser traçado mede ___.",
+    "alternativas": [
+      "6 cm",
+      "8 cm",
+      "12 cm",
+      "4 cm"
+    ],
+    "correta": "B",
+    "conta": "24 / 3",
+    "explicacao_alternativas": {
+      "A": "Seria para quadrado.",
+      "C": "Metade do perímetro.",
+      "D": "Seria para hexágono."
+    },
+    "explicacao_acerto": "Correto! 24 ÷ 3 = 8 cm.",
+    "explicacao_erro": "Divida o perímetro pelos 3 lados iguais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q131",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Quantas faces, arestas e vértices possui um prisma de base hexagonal?",
+    "alternativas": [
+      "8 faces, 18 arestas e 12 vértices",
+      "6 faces, 12 arestas e 8 vértices",
+      "7 faces, 12 arestas e 7 vértices",
+      "8 faces, 12 arestas e 6 vértices"
+    ],
+    "correta": "A",
+    "conta": "8 + 12",
+    "explicacao_alternativas": {
+      "B": "Prisma quadrangular.",
+      "C": "Pirâmide hexagonal.",
+      "D": "Não satisfaz V + F = A + 2."
+    },
+    "explicacao_acerto": "Correto! 2 bases + 6 laterais = 8 faces; 18 arestas; 12 vértices.",
+    "explicacao_erro": "Confira pela relação de Euler: V + F = A + 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q132",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual figura espacial tem planificação formada por um círculo e um setor circular?",
+    "alternativas": [
+      "Cilindro",
+      "Cone",
+      "Esfera",
+      "Pirâmide"
+    ],
+    "correta": "B",
+    "conta": "1",
+    "explicacao_alternativas": {
+      "A": "Dois círculos e um retângulo.",
+      "C": "Não tem planificação exata.",
+      "D": "Polígonos planos."
+    },
+    "explicacao_acerto": "Correto! A base é um círculo e a lateral aberta é um setor circular.",
+    "explicacao_erro": "Imagine abrir um chapéu de festa.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q133",
+    "habilidade": "9G2.2",
+    "tipo": "predicao",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para desenhar duas retas que se cruzam formando quatro ângulos de 90°, elas devem ser:",
+    "alternativas": [
+      "Paralelas",
+      "Perpendiculares",
+      "Coincidentes",
+      "Reversas"
+    ],
+    "correta": "B",
+    "conta": "90",
+    "explicacao_alternativas": {
+      "A": "Não se cruzam.",
+      "C": "São a mesma reta.",
+      "D": "Não estão no mesmo plano."
+    },
+    "explicacao_acerto": "Correto! Retas perpendiculares formam ângulos retos.",
+    "explicacao_erro": "Use o esquadro para lembrar do ângulo de 90°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q134",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Relacione cada polígono regular ao seu ângulo interno.",
+    "correta": [
+      [
+        "Quadrado",
+        "90°"
+      ],
+      [
+        "Pentágono",
+        "108°"
+      ],
+      [
+        "Hexágono",
+        "120°"
+      ],
+      [
+        "Octógono",
+        "135°"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todos os ângulos internos combinam com 180° − 360°/n.",
+    "explicacao_erro": "Calcule 180° menos o ângulo externo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.2_q135",
+    "habilidade": "9G2.2",
+    "tipo": "ligar_pares",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Associe a terna de segmentos ao resultado da construção de um triângulo.",
+    "correta": [
+      [
+        "3, 4 e 5",
+        "Triângulo retângulo"
+      ],
+      [
+        "5, 5 e 5",
+        "Triângulo equilátero"
+      ],
+      [
+        "6, 6 e 4",
+        "Triângulo isósceles"
+      ],
+      [
+        "2, 3 e 8",
+        "Impossível construir"
+      ]
+    ],
+    "explicacao_acerto": "Correto! Todas as classificações e existência estão corretas.",
+    "explicacao_erro": "Verifique primeiro a desigualdade triangular e depois os lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]
