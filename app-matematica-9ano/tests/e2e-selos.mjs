@@ -34,11 +34,11 @@ ok(await page.locator('.modal').count() === 0, 'Fechar fecha o selo grande');
 
 // Rodada perfeita
 await missao(() => true);
-const novo = page.locator('.selo-novo');
+const novo = page.locator('[data-ganho=selo]');
 ok(await novo.count() === 1 && (await novo.innerText()).includes('Novo selo: Bronze em Números'), 'missão perfeita: "Novo selo: Bronze em Números" no Resultado');
 ok((await novo.innerText()).includes('1 rodada perfeita. Faltam 4 para o selo Prata.'), 'o cartão diz quantas faltam para a Prata');
 ok(await novo.locator('img').evaluateAll((l) => l.length === 2 && l.every((i) => i.complete && i.naturalWidth > 0)), 'os 2 desenhos do selo carregam');
-await foto('resultado', '.selo-novo');
+await foto('resultado', '[data-ganho=selo]');
 ok((await selos())?.N.perfeitas === 1 && (await selos()).N.datas[0] === '2027-03-01', 'contagem e data guardadas no aparelho');
 
 // Rodada com um erro

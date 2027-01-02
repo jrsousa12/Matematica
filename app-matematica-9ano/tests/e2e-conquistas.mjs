@@ -60,12 +60,12 @@ async function rodar(tema) {
   await P.abrir('#/inicio');
   await page.locator('[data-acao=missao]').first().click(); await page.waitForSelector('#comecar'); await page.click('#comecar');
   await P.responderSessao(() => true);
-  await page.waitForSelector('.conquista-nova', { state: 'attached' });
-  const novas = page.locator('.conquista-nova');
-  ok((await novas.textContent()).includes('Novas conquistas!') && await novas.locator('[data-nova=primeiro_passo] svg').count() === 1, `${tema}: o Resultado mostra as novas com o desenho`);
+  await page.waitForSelector('#premios', { state: 'attached' });
+  const novas = page.locator('#premios');
+  ok((await novas.textContent()).includes('Nova conquista: ') && await novas.locator('[data-nova=primeiro_passo] svg').count() === 1, `${tema}: o Resultado mostra as novas com o desenho`);
   await page.locator('.tela-ceu h1').click(); // um toque mostra tudo
   await novas.waitFor({ state: 'visible' });
-  await foto('resultado', '.conquista-nova');
+  await foto('resultado', '#premios');
 
   // Fora da sessão: a janela "Nova conquista!" na lição lida até o fim, no laboratório usado e no jogo terminado
   const feitos = async () => (await P.ler('config', 'feitos'))?.value ?? { licoes: [], usados: [], dias: [] };

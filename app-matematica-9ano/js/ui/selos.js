@@ -1,5 +1,5 @@
 // Selos de conquista nas telas: desenho com o movimento de cada nível, tela em Minha coleção (os que faltam em silhueta),
-// selo grande ao tocar e "Novo selo" no Resultado. Desenhos em icons/selos/: um centro e uma moldura por área e nível (V2.4 do professor, materiais/pranchas-selos/).
+// e selo grande ao tocar. O "Novo selo" do Resultado está em resultado-premios.js. Desenhos em icons/selos/: um centro e uma moldura por área e nível (V2.4 do professor, materiais/pranchas-selos/).
 
 import { resumoSelos, AREAS_SELOS, NIVEIS_SELOS } from '../motor/selos.js';
 import { abrirModal, esc, plural } from './comum.js';
@@ -7,7 +7,7 @@ import { formatarDiaBr } from '../util/datas.js';
 
 const ARQUIVO = ['1-bronze', '2-prata', '3-ouro', '4-cristal', '5-lendario'];
 const area = (id) => AREAS_SELOS.find((a) => a.id === id);
-const perfeitas = (n) => plural(n, 'rodada perfeita', 'rodadas perfeitas');
+export const perfeitas = (n) => plural(n, 'rodada perfeita', 'rodadas perfeitas');
 
 // vivo = com o movimento do nível (só no selo grande; na coleção todos ficam parados). Bronze, Prata e Ouro nunca se movem.
 export function desenhoSelo(idArea, nivel, { ganho = true, vivo = false } = {}) {
@@ -66,16 +66,4 @@ export function ligarSelos(container, dados) {
     const a = areas.find((x) => x.id === id);
     abrirSelo(a, a.niveis[nivel - 1]);
   }));
-}
-
-// Resultado: um cartão por selo ganho nesta rodada.
-export function blocoSelosNovos(r) {
-  return (r.selos || []).map(({ area: id, nivel }) => {
-    const n = NIVEIS_SELOS[nivel - 1];
-    const prox = NIVEIS_SELOS[nivel];
-    return `<section class="card card--destaque centro pilha-sm recompensa selo-novo" data-som="nivel" data-festa>
-      ${desenhoSelo(id, nivel, { vivo: true })}
-      <h2>Novo selo: ${n.nome} em ${esc(area(id).nome)}</h2>
-      <p class="pequeno">${perfeitas(n.meta)}. ${prox ? `Faltam ${prox.meta - n.meta} para o selo ${prox.nome}.` : 'É o maior selo desta área!'}</p></section>`;
-  }).join('');
 }

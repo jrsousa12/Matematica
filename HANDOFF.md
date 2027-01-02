@@ -33,17 +33,17 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 | :--- | :--- |
 | 1. Documentos mais curtos | ✅ 01/01/2027 |
 | 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | ✅ 01/01/2027 (app 3.17.0) |
-| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | Praticar, código único e "Minha coleção": ✅ 02/01/2027 (app 3.18.0). **Resumo de prêmios: prévia com 4 opções, esperando a escolha do professor:** https://claude.ai/artifact/GAj77N4hBbqpUZX6JCUfyA (fontes em `materiais/pranchas-premios/`) |
+| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | ✅ 02/01/2027 (app 3.18.0), com o resumo de prêmios em lista (opção A) |
 | 4. Painel: a mesma análise | a fazer |
 | 5. Limpeza, bateria completa e passagem ao `main` | a fazer |
 
 ## Próximos passos
 
-**Claude:** etapa 3 acima: escolhida a opção do resumo de prêmios, escrever o código e os testes dela; depois, a etapa 4 (painel); receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** etapa 4 acima (painel: o que usar, juntar e mudar de lugar; prévia antes do código); receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
-0. Escolher a opção (A, B, C ou D) do fim da missão na prévia, e olhar Praticar, Perfil e "Minha coleção" no app de teste.
+0. Olhar no app de teste (3.18.0): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
 1. Gemini: 14 pedidos do 4º bimestre (o limite de uso dele estourou em 01/01; mandar quando liberar).
 2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
 3. Testes no celular: `materiais/o-que-fazer-agora.md`.

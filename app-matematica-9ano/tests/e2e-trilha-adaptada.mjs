@@ -32,7 +32,7 @@ for (let i = 0; i < 5; i++) {
 }
 await page.waitForSelector('.indicador--xp');
 ok((await P.ler('config', 'ultimo_resultado')).value.streak === 1, 'a missão menor vale um dia de sequência');
-ok(await page.locator('.selo-novo').count() === 1, 'a missão menor perfeita também dá o selo');
+ok(await page.locator('[data-ganho=selo]').count() === 1, 'a missão menor perfeita também dá o selo');
 await P.abrir('#/configuracoes');
 ok(await page.locator('#conteudo input[name=codigo]').count() === 0, 'o campo do código saiu de Configurações');
 const prefs = await page.evaluate(async () => (await (await import('./js/export/snapshot.js')).gerarSnapshot()).preferencias);

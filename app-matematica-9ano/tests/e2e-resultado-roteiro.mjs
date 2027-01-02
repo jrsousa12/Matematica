@@ -28,16 +28,32 @@ const botoesAVista = () => page.$eval('.resultado-fim > a:last-child', (e) => e.
 
 // ---- A sequência inteira
 await abrirResultado(resultado());
-ok(await esperando() === 6 && await rolagem() === 0, 'começa no topo com as 6 partes guardadas');
+ok(await esperando() === 4 && await rolagem() === 0, 'começa no topo com as 4 partes guardadas');
 await page.waitForFunction(() => window.__vibra.length === 1, null, { timeout: 5000 });
-ok(await esperando() === 5, 'as partes entram uma por vez');
+ok(await esperando() === 3, 'as partes entram uma por vez');
 await page.waitForTimeout(900);
 ok((await page.locator('.indicador strong').allTextContents()).join() === '+120,+25,5', 'os três valores terminam certos');
 await acabou();
 await page.waitForTimeout(600);
-ok((await vibracoes()).join(' | ') === '15,60,15 | 40,60,40 | 50,50,50,50,120 | 15 | 15', 'uma vibração por parte, nenhuma nos botões');
+ok((await vibracoes()).join(' | ') === '40,60,40 | 15 | 15', 'uma vibração por parte, nenhuma nos botões');
 ok(await rolagem() > 0 && await botoesAVista(), 'a tela desceu sozinha e ficou nos botões');
 ok(await page.$eval('#conteudo', (e) => getComputedStyle(e).animationName) === 'none', 'a tela não treme');
+
+// ---- "O que você ganhou": um cartão só, um prêmio por linha, o mais importante primeiro
+const premios = async (extra) => { await abrirResultado(resultado(extra)); await page.mouse.click(20, 200); return page.$$eval('#premios li', (l) => l.map((e) => e.dataset.ganho)); };
+const cheio = await premios({ medalhas: [{ habilidade: '9N1.4', medalha: 'bronze' }, { habilidade: '9N1.5', medalha: 'prata' }], selos: [{ area: 'N', nivel: 2 }, { area: 'G', nivel: 5 }], badges: ['sequencia_10'] });
+ok(cheio.join() === 'nivel,dominada,selo,selo,medalha,conquista', `todos os prêmios numa lista, sem repetir a prata da dominada (${cheio})`);
+const lista = await page.innerText('#premios');
+ok(['nível 4!', 'Habilidade dominada!', 'Novo selo: Prata em Números', 'Faltam 10 para o selo Ouro.', 'É o maior selo desta área!', 'Medalha de bronze', 'Nova conquista: '].every((x) => lista.includes(x)), 'cada linha diz o que é o prêmio');
+ok(await page.locator('#premios .indicador').count() === 3 && await page.locator('.card--destaque').count() === 0, 'os números ficam no mesmo cartão e não sobra cartão solto de prêmio');
+await page.waitForFunction(() => [...document.querySelectorAll('#premios img')].every((i) => i.complete && i.naturalWidth > 0));
+await page.setViewportSize({ width: 280, height: 640 });
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'celular de 280 px: nada sai para o lado');
+await page.setViewportSize({ width: 390, height: 640 });
+const nada = { subiuNivel: false, dominadas: [] };
+ok((await premios(nada)).length === 0 && await page.locator('#premios .indicador').count() === 3, 'sem prêmio novo: só os números');
+ok((await premios({ ...nada, refazer: true })).length === 0 && await page.locator('#premios').count() === 0, 'refazer erros, sem números e sem prêmio: o cartão não aparece');
+ok((await premios({ ...nada, dominadas: ['9N1.5'], repetida: true })).join() === 'dominada' && await page.locator('#premios .indicador').count() === 0, 'sem números, mas com prêmio: só a lista');
 
 // ---- Um toque mostra tudo e para a rolagem
 await abrirResultado(resultado());

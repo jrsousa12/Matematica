@@ -1,12 +1,11 @@
 // Resumo pós-sessão: acertos, XP, moedas, sequência, habilidades dominadas, medalhas e conquistas.
 // Nos simulados, também os acertos por habilidade e a revisão das erradas (resultado-simulado.js).
 
-import { blocoConquistasNovas } from './conquistas.js';
 import { marcarTrofeuVisto, ultimoResultado } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
 import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
-import { esc, htmlMedalha, toast } from './comum.js';
+import { esc, toast } from './comum.js';
 import { blocoSimulado, porHabilidade } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, esconderPartes, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
@@ -15,8 +14,8 @@ import { htmlTrofeu } from './chefao-svg.js';
 import { TROFEUS_BIMESTRE } from '../motor/chefao.js';
 import { festaDoTrofeu } from './trofeu-festa.js';
 import { confete } from './festa.js';
-import { blocoCartaNova, ligarCartaNova } from './cartas.js';
-import { blocoSelosNovos } from './selos.js';
+import { cartasDaSessao, ligarCartaNova } from './cartas.js';
+import { blocoPremios } from './resultado-premios.js';
 import { palavra, visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
 import { htmlFalaResultado } from './mascote-fala.js';
@@ -95,7 +94,7 @@ export async function render(container, params, { navegar } = {}) {
   const diag = r.tipo === 'diagnostica';
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
-  const carta = r.jaFeito ? { html: '', cartas: [] } : await blocoCartaNova(r);
+  const cartas = r.jaFeito ? [] : await cartasDaSessao(r);
   const fala = diag || r.simulado || r.jaFeito ? '' : await htmlFalaResultado(r.acertos, r.total);
   const visual = visualAtual();
   const pontos = r.itens.map((i) => diag ? 'feito' : i.correta ? 'certo' : 'errado').map((c) => `<span class="${c}">${marcaDoPonto(visual, c)}</span>`).join('');
@@ -108,28 +107,14 @@ export async function render(container, params, { navegar } = {}) {
         ${fala || `<p class="suave">${sub}</p>`}${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
-      ${r.jaFeito || r.refazer || r.repetida || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
-        <div class="indicador indicador--xp"><strong>+${r.xp}</strong><span class="pequeno">XP</span></div>
-        <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
-        <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
-      </div>`}
       ${blocoChefao(r)}
-      ${r.jaFeito ? '' : blocoSelosNovos(r)}
-      ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel" data-festa><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
-      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio" data-festa><h2>Habilidade dominada!</h2>
-        <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>
-        <p class="pequeno">Medalha de prata. Ela agora volta só na revisão.</p></section>` : ''}
-      ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
-        <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
-        <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
-      ${carta.html}
+      ${blocoPremios(r, { titulos, cartas, badges })}
       ${blocoRelampago(r)}
       ${diag || r.revisao ? '' : blocoTreinou(r, titulos)}
       ${blocoRevisar(r)}
       ${diag && r.diagnostica ? blocoDiagnostica(r, titulos) : ''}
       ${simulado}
       ${r.revisao ? porHabilidade([...r.revisao].sort((a, b) => a.acertos / a.total - b.acertos / b.total), titulos, new Map(habs.map((h) => [h.codigo, h.bimestre])), 'O que vale estudar mais') : ''}
-      ${blocoConquistasNovas(badges)}
       <div class="pilha resultado-fim">
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
@@ -141,7 +126,7 @@ export async function render(container, params, { navegar } = {}) {
     </div>`;
   recompensas(container, r);
   ligarCompartilhar(container, r);
-  ligarCartaNova(container, carta.cartas);
+  ligarCartaNova(container, cartas);
   container.querySelector('#refazer-erros')?.addEventListener('click', async (e) => {
     const b = e.currentTarget;
     b.disabled = true;

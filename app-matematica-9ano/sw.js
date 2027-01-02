@@ -133,7 +133,7 @@ const ARQUIVOS = [
   'js/ui/ceu-mapa.js', 'js/ui/mapa-fileira.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js', 'js/ui/resultado-visuais.js',
   'js/ui/avatares.js',
   'js/ui/loja.js',
-  'js/ui/colecao-tela.js', 'js/ui/colecao-peca.js', 'js/motor/colecao.js', 'css/colecao.css',
+  'js/ui/resultado-premios.js', 'js/ui/colecao-tela.js', 'js/ui/colecao-peca.js', 'js/motor/colecao.js', 'css/colecao.css',
   'js/ui/conquistas.js', 'js/ui/conquistas-desenho.js', 'js/motor/conquistas.js', 'css/conquistas.css',
   'js/motor/conquistas-lista.js', 'js/motor/conquistas-contagem.js', 'js/db/conquistas-repo.js', 'js/ui/conquista-aviso.js', 'js/ui/medalhas/constancia.js', 'js/ui/medalhas/superacao.js', 'js/ui/medalhas/habilidades.js', 'js/ui/medalhas/pratica.js', 'js/ui/medalhas/explorar.js',
   'js/motor/brasao.js', 'js/db/brasao.js', 'js/ui/brasao-desenho.js', 'js/ui/brasao-pecas.js', 'js/ui/brasao-simbolos.js', 'js/ui/brasao-camadas.js', 'js/ui/perfil-brasao.js',

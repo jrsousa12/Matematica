@@ -55,7 +55,7 @@ export function ligarConquistas(container, badges, contagens) {
   });
 }
 
-// Resultado: um cartão com as conquistas novas da sessão, com o desenho grande.
+// Janela "Nova conquista!" (conquista-aviso.js): as novas, com o desenho grande.
 export function blocoConquistasNovas(badges) {
   if (!badges.length) return '';
   return `<section class="card pilha-sm centro recompensa conquista-nova"><h2>${badges.length === 1 ? 'Nova conquista!' : 'Novas conquistas!'}</h2>

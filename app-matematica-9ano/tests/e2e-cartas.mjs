@@ -28,7 +28,7 @@ await P.responderSessao();
 await page.waitForSelector('[data-carta-nova]');
 await page.waitForTimeout(2500); // espera as recompensas aparecerem uma a uma
 const aviso = await page.textContent('[data-carta-nova]');
-ok(aviso.includes('Carta nova!') && aviso.includes('Pitágoras'), `o resultado avisa a carta nova (${aviso.replace(/\s+/g, ' ').trim().slice(0, 40)})`);
+ok(aviso.includes('Carta nova') && aviso.includes('Pitágoras'), `o resultado avisa a carta nova (${aviso.replace(/\s+/g, ' ').trim().slice(0, 40)})`);
 await page.click('[data-carta-nova]'); await page.waitForTimeout(300);
 ok((await page.locator('.carta-aberta').textContent()).includes('a² = b² + c²'), 'tocar no aviso abre a carta com o texto');
 

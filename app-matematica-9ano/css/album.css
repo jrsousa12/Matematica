@@ -76,5 +76,3 @@
 .carta-aberta .barra-carta { width: 100%; }
 .barra-carta > span { background: var(--ic-amarelo); }
 .proxima-carta { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: var(--esp-3); }
-.carta-nova { width: 100%; font: inherit; color: inherit; cursor: pointer; }
-.carta-nova__desenhos { display: flex; justify-content: center; gap: var(--esp-3); color: var(--cor-primaria); }

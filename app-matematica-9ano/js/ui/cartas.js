@@ -71,24 +71,17 @@ export async function renderCartas(container) {
   }));
 }
 
-// Resultado da sessão: cartão "Carta nova!" quando os acertos desta sessão alcançaram a meta de uma carta.
-export async function blocoCartaNova(r) {
-  if (!r || r.tipo === 'diagnostica' || !r.acertos) return { html: '', cartas: [] };
+// Resultado da sessão: as cartas novas, quando os acertos desta sessão alcançaram a meta de uma carta.
+export async function cartasDaSessao(r) {
+  if (r.tipo === 'diagnostica' || !r.acertos) return [];
   const [respostas, cartas, doBau] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau()]);
   const depois = contarAcertos(respostas);
   const ids = cartasNovas(cartas, depois - r.acertos, depois, doBau).map((c) => c.id);
-  const novas = vestir(cartasDesbloqueadas(cartas, depois, doBau).filter((c) => ids.includes(c.id)), {}, depois, doBau);
-  if (!novas.length) return { html: '', cartas: [] };
-  const html = `<button type="button" class="card card--destaque centro pilha-sm recompensa carta-nova" data-som="nivel" data-festa data-carta-nova>
-    <h2>${novas.length > 1 ? `${novas.length} cartas novas!` : 'Carta nova!'}</h2>
-    <div class="carta-nova__desenhos">${novas.map((c) => desenhoCarta(c, c.acabamento, 96)).join('')}</div>
-    <p>${novas.map((c) => `<strong>${esc(c.nome)}</strong>`).join(', ')}</p>
-    <span class="pequeno suave">Toque para ver a carta.</span></button>`;
-  return { html, cartas: novas };
+  return vestir(cartasDesbloqueadas(cartas, depois, doBau).filter((c) => ids.includes(c.id)), {}, depois, doBau);
 }
 
 export function ligarCartaNova(container, cartas) {
-  container.querySelector('[data-carta-nova]')?.addEventListener('click', (e) => { e.stopPropagation(); abrirCarta(cartas[0]); });
+  container.querySelectorAll('[data-carta-nova]').forEach((b, i) => b.addEventListener('click', (e) => { e.stopPropagation(); abrirCarta(cartas[i]); }));
 }
 
 export async function renderRanking(container) {
