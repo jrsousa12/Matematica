@@ -20,12 +20,7 @@ const A = await novaPessoa(browser, '2027-02-15');
 const { page } = A;
 await A.abrir(); await A.cadastrar('Aluno Revisao');
 const texto = () => page.locator('body').innerText();
-const digitar = async (P, codigo) => {
-  await P.abrir('#/praticar/revisao');
-  await P.page.fill('#codigo-revisao', codigo);
-  await P.page.click('#form-revisao button');
-  await P.page.waitForTimeout(400);
-};
+const digitar = (P, codigo) => P.usarCodigo(codigo);
 // Faz a revisão inteira. acertar(i) diz se a questão i deve estar certa. Devolve os ids na ordem em que apareceram.
 async function fazer(P, acertar) {
   const ids = [];
@@ -44,24 +39,17 @@ async function fazer(P, acertar) {
   return ids;
 }
 
-await A.abrir('#/praticar');
-await page.click('#bloco-revisao');
-await page.waitForSelector('#t-revisao');
-ok((await page.locator('#titulo-pagina').innerText()) === 'Revisão com código', 'Praticar tem a entrada da revisão');
-await page.fill('#codigo-revisao', 'R-2222-2222-222'); await page.click('#form-revisao button');
-await page.waitForTimeout(300);
-ok((await page.locator('#erro-revisao').innerText()).includes('não reconhecido'), 'código errado é recusado com mensagem');
-await digitar(A, VAZIO);
-ok((await page.locator('#erro-revisao').innerText()).includes('ainda não tem questões'), 'código sem questão no app avisa para atualizar');
+ok((await digitar(A, 'R-2222-2222-222')).includes('não reconhecido'), 'código errado é recusado com mensagem');
+ok((await digitar(A, VAZIO)).includes('ainda não tem questões'), 'código sem questão no app avisa para atualizar');
 
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 await digitar(A, CODIGO.toLowerCase());
-ok((await page.locator('#titulo-pagina').innerText()) === 'Revisão com código', 'código certo abre a revisão');
 await page.waitForSelector('[data-formato]');
+ok((await page.locator('#titulo-pagina').innerText()) === 'Revisão com código', 'código certo abre a revisão');
 await digitar(A, CODIGO); // voltar a digitar o mesmo código continua de onde estava
+await page.waitForSelector('[data-formato]');
 ok((await page.locator('[data-formato]').count()) === 1, 'o mesmo código retoma a revisão em andamento');
-await digitar(A, criarCodigoRevisao({ posicoes, quantidade: 10, semente: 8 }));
-ok((await page.locator('#erro-revisao').innerText()).includes('sessão em andamento'), 'outra revisão só depois de terminar a atual');
+ok((await digitar(A, criarCodigoRevisao({ posicoes, quantidade: 10, semente: 8 }))).includes('sessão em andamento'), 'outra revisão só depois de terminar a atual');
 await A.abrir('#/pratica');
 const ids = await fazer(A, (i) => i !== 1);
 ok(ids.join() === esperada.join(), 'as questões são as do código, na ordem');

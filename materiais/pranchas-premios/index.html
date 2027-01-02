@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Fim da missão: opções</title>
+<meta name="claude:search" content="Prévia de quatro opções para mostrar os prêmios no fim da missão de um app de matemática, comparadas com a tela de hoje, em dias com muitos prêmios, um prêmio ou nenhum.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Lexend:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1330);--ink:light-dark(#1a1f36,#f2f4ff);--soft:light-dark(#4d5680,#bcc5ee);--band:light-dark(#dff4fd,#1a2150);--line:light-dark(#6a74ad,#8c95c6);--on:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--band);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:24px}p{margin:0;max-width:60ch}
+main{max-width:1080px;margin:auto;padding:32px 20px;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:24px 56px;align-items:start}
+.texto{display:grid;gap:20px}
+iframe{width:100%;height:780px;border:8px solid #0a0e33;border-radius:36px;background:#0b1240;display:block}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:600;padding:0 0 8px}
+button{font:600 16px Lexend,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--on);color:#2a1a00;border-color:#0a0e33}
+button:focus-visible{outline:3px solid #0a6f8f;outline-offset:2px}
+#sobre{display:grid;gap:8px;min-height:190px;align-content:start}.suave{color:var(--soft)}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.fone{max-width:390px;width:100%;margin:auto}iframe{height:700px}#sobre{min-height:0}}
+</style></head><body><main>
+<div class="texto"><h1>Fim da missão: escolha uma opção</h1>
+<p>As partes aparecem uma por vez, como no app. Um toque na tela mostra tudo.</p>
+<fieldset><legend>Opção</legend><button data-op="hoje">Como está hoje</button><button data-op="a">A. Lista</button><button data-op="b">B. Destaque</button><button data-op="c">C. Grade</button><button data-op="d">D. Um de cada vez</button></fieldset>
+<fieldset><legend>Dia</legend><button data-dia="cheio">Muitos prêmios</button><button data-dia="um">Um prêmio</button><button data-dia="nenhum">Nenhum prêmio novo</button></fieldset>
+<div id="sobre" aria-live="polite"></div>
+<p class="suave">Nas quatro opções nenhum prêmio some. O baú e a animação do troféu continuam antes desta tela. A aluna e os números são de exemplo; um dia com seis prêmios é raro e serve para testar o pior caso.</p></div>
+<div class="fone"><iframe id="fone" src="tela.html" title="Celular com o fim da missão"></iframe></div>
+</main><script>{
+const SOBRE = {
+  hoje: ['Como está hoje', 'Cada prêmio chega em um cartão próprio, um depois do outro. Com muitos prêmios, são uns 11 segundos até o fim.', 'O aluno precisa rolar bastante para chegar aos botões.'],
+  a: ['A. Lista', 'Um cartão só, com um prêmio por linha e a explicação de cada um.', 'É a mais clara para ler. Com muitos prêmios fica comprida, e todos parecem ter o mesmo valor.'],
+  b: ['B. Destaque (a que eu recomendo)', 'O prêmio mais importante aparece grande; os outros ficam menores, embaixo. Tocar em um deles mostra o que é.', 'Mantém a emoção do prêmio principal e cabe em pouco espaço. Nos dias comuns, o único prêmio ganha o destaque.'],
+  c: ['C. Grade', 'Todos os prêmios pequenos, lado a lado. Tocar em um mostra o que é.', 'É a mais curta. Em troca, nenhum prêmio chama atenção, e a explicação só aparece com o toque.'],
+  d: ['D. Um de cada vez', 'Um prêmio grande por vez, e o aluno toca em “Próximo prêmio”.', 'Cada prêmio tem o seu momento, sem rolar a tela. Com muitos prêmios são vários toques, e quem não tocar não vê todos.']
+};
+let op = 'b', dia = 'cheio';
+const fone = document.getElementById('fone');
+const enviar = () => fone.contentWindow.postMessage({ nome: `${dia}-${op}` }, '*');
+function pintar() {
+  for (const [k, v] of [['op', op], ['dia', dia]]) document.querySelectorAll(`[data-${k}]`).forEach((b) => b.setAttribute('aria-pressed', b.dataset[k] === v));
+  const [t, ...ps] = SOBRE[op];
+  document.getElementById('sobre').innerHTML = `<h2>${t}</h2>${ps.map((p) => `<p>${p}</p>`).join('')}`;
+}
+document.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { op = b.dataset.op || op; dia = b.dataset.dia || dia; pintar(); enviar(); }));
+fone.addEventListener('load', enviar);
+pintar();
+}</script></body></html>

@@ -1,4 +1,4 @@
-// Par no Perfil (P6e): cartão "Seu par" enquanto o tatu-bola está com o aluno e, depois do prazo, o selo "Desafio concluído".
+// Par no Perfil (P6e): cartão "Seu par" enquanto o tatu-bola está com o aluno e, depois do prazo, o selo "Desafio concluído" (em Minha coleção > Troféus).
 // Devolve { cartao, concluidos }: dois trechos de HTML, cada um '' quando não se aplica (ou se o desenho falhar).
 
 import { situacaoPar } from '../db/desafio-repo.js';

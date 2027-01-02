@@ -79,7 +79,7 @@ await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
 // Antes, espera as imagens que o app baixa aos poucos em segundo plano: nenhum pedido novo por 1 s.
 for (let n = -1; n !== pedidos.length;) { n = pedidos.length; await page.waitForTimeout(1000); }
 await page.context().setOffline(true);
-for (const [rota, sel] of [['perfil', '#sec-conquistas svg'], ['jogos', 'svg'], ['loja', '.card']]) {
+for (const [rota, sel] of [['perfil', '#cartao-colecao svg'], ['colecao/conquistas', '#sec-conquistas svg'], ['jogos', 'svg'], ['loja', '.card']]) {
   await page.evaluate((r) => { location.hash = `#/${r}`; }, rota);
   ok(await page.waitForSelector(`#conteudo ${sel}`, { state: 'attached', timeout: 15000 }).then(() => true, () => false), `${rota} abre sem internet`);
 }

@@ -64,11 +64,13 @@ async function rodar(tema) {
     }, undefined, { polling: 250, timeout: 25000 });
     ok((await conferir(t)).medidos >= 3, `${tema}, ${t}: a tela pronta foi medida`);
   }
-  // Perfil com as seções abertas (conquistas, selos, troféus): todo texto das conquistas precisa estar sobre cor lisa e ser medido.
-  await page.evaluate(async () => { (await import('./js/router.js')).navegar('perfil'); });
-  await page.waitForSelector('#sec-conquistas');
-  await page.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true; }));
-  ok((await conferir('perfil com as seções abertas')).medidos >= 80, `${tema}, perfil aberto: selos e conquistas foram medidos`);
+  // Minha coleção: todo texto dos prêmios precisa estar sobre cor lisa e ser medido.
+  for (const [tela, sel, minimo] of [['colecao', '#t-colecao', 12], ['colecao/conquistas', '#sec-conquistas', 60], ['colecao/selos', '#sec-selos', 10], ['colecao/trofeus', '#sec-trofeus', 8]]) {
+    await page.evaluate(async (t) => { (await import('./js/router.js')).navegar(t); }, tela);
+    await page.waitForSelector(sel);
+    const { medidos } = await conferir(tela);
+    ok(medidos >= minimo, `${tema}, ${tela}: textos medidos (${medidos})`);
+  }
   // Celular compartilhado: com 2 alunos, "Sair deste celular"; depois, "Quem vai estudar?", a senha e "Esqueci a senha".
   await page.evaluate(() => localStorage.setItem('mat9_alunos', JSON.stringify([1, 2].map((n) => ({ n, nome: `Aluno ${n}`, sal: 's', senha: 'h' })))));
   const passo = async (fazer, seletor, nome) => { await fazer(); await page.waitForSelector(seletor); await conferir(nome); };

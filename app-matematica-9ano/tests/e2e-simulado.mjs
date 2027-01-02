@@ -92,11 +92,9 @@ ok((await texto()).includes('Mini-simulado desta semana feito'), 'domingo ainda 
 await A.dia('2027-02-22'); await A.abrir('#/praticar/simulado');
 ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'na segunda seguinte tem mini de novo');
 
-// ---- Simulado com código (cartão só em Praticar > Simulado desde a P3c)
-await page.fill('#codigo-simulado', 'S-2222-2222'); await page.click('#form-simulado button');
-await page.waitForTimeout(300);
-ok((await page.locator('#erro-simulado').innerText()).includes('não reconhecido'), 'código errado é recusado com mensagem');
-await page.fill('#codigo-simulado', CODIGO.toLowerCase().replace(/-/g, ' ')); await page.click('#form-simulado button');
+// ---- Simulado com código (em Praticar, "Tenho um código")
+ok((await A.usarCodigo('S-2222-2222')).includes('não reconhecido'), 'código errado é recusado com mensagem');
+await A.usarCodigo(CODIGO.toLowerCase().replace(/-/g, ' '));
 await page.waitForTimeout(400);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'código certo (minúsculo, com espaços) abre o simulado');
 for (let i = 0; i < 50 && !(await A.ler('config', 'sessao_atual'))?.value?.plano; i += 1) await page.waitForTimeout(200);   // a prova é gravada logo depois de a tela abrir
@@ -116,15 +114,13 @@ await bolinha(false, 'depois de concluir o mini e o simulado de código');
 
 // Mesma prova em outro celular
 const B = await novaPessoa(browser, '2027-02-22');
-await B.abrir(); await B.cadastrar('Outro Aluno'); await B.abrir('#/praticar/simulado');
-await B.page.fill('#codigo-simulado', CODIGO); await B.page.click('#form-simulado button');
+await B.abrir(); await B.cadastrar('Outro Aluno'); await B.usarCodigo(CODIGO);
 for (let i = 0; i < 50 && !(await B.ler('config', 'sessao_atual'))?.value; i++) await B.page.waitForTimeout(100); // espera a prova ser gravada
 const planoB = (await B.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 ok(JSON.stringify(planoB) === JSON.stringify(plano), 'o mesmo código monta a mesma prova em outro celular');
 
 // Código já feito mostra o resultado
-await A.abrir('#/praticar/simulado');
-await page.fill('#codigo-simulado', CODIGO); await page.click('#form-simulado button'); await page.waitForTimeout(600);
+await A.usarCodigo(CODIGO); await page.getByText('Você fez este simulado').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await texto()).includes('Você fez este simulado em 22/02/2027'), 'código já feito mostra o resultado de novo');
 
 // ---- Exportação 2.0 e troca de celular
@@ -144,7 +140,7 @@ await C.page.click('#restaurar'); await C.page.fill('#texto-progresso', json);
 await C.page.click('[data-acao=restaurar]'); await C.page.waitForTimeout(900);
 await C.abrir('#/praticar/simulado');
 ok((await C.page.locator('body').innerText()).includes('Mini-simulado desta semana feito'), 'restaurado: mini da semana continua feito');
-await C.page.fill('#codigo-simulado', CODIGO); await C.page.click('#form-simulado button'); await C.page.waitForTimeout(600);
+await C.usarCodigo(CODIGO); await C.page.getByText('Você fez este simulado').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await C.page.locator('body').innerText()).includes('Você fez este simulado'), 'restaurado: código já feito continua feito');
 
 const erros = [...A.erros, ...B.erros, ...C.erros];

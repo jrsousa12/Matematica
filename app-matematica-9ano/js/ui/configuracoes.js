@@ -12,7 +12,6 @@ import { linhaModoLeve, ligarModoLeve } from './modo-leve.js';
 import { VISUAIS, visualAtual } from './visual.js';
 import { linhasAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
-import { cartaoCodigoProfessor, ligarCodigoProfessor } from './codigo-professor.js';
 import { vozDisponivel } from './voz.js';
 import { linhaVoz, ligarVoz } from './voz-ajustes.js';
 import { perguntarVersao } from './aviso-versao.js';
@@ -47,7 +46,6 @@ export async function render(container) {
       ${grupo('som', 'Sons e voz', chavePref(ITENS.som) + chavePref(ITENS.vibracao) + linhaVoz() + (vozDisponivel() ? chavePref(LER_SOZINHO) : ''))}
       ${grupo('ler', 'Leitura e conforto', chavePref(ITENS.animacoes) + chavePref(ITENS.contraste) + chavePref(ITENS.espacamento) + linhaModoLeve())}
       ${grupo('celular', 'Este celular', linhasAparelho() + (notificacaoPossivel() ? chavePref(NOTIFICACAO, await notificacaoLigada()) : ''))}
-      ${cartaoCodigoProfessor()}
       ${cartaoZerar()}
       <p class="pequeno suave grade-2__inteiro">Estes ajustes ficam guardados só neste aparelho.</p>
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
@@ -59,7 +57,6 @@ export async function render(container) {
   ligarModoLeve(container);
   ligarAparelho(container);
   ligarZerar(container);
-  ligarCodigoProfessor(container);
   ligarVoz(container);
   container.querySelectorAll('[data-pref]').forEach((botao) => botao.addEventListener('click', async () => {
     const { pref } = botao.dataset;

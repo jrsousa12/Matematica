@@ -14,7 +14,15 @@ await P.abrir(); await P.cadastrar('Aluna Coleção');
 await P.gravar('dominio_habilidade', [{ habilidade: '9N1.5', ultimas: [true, true, true], total: 10, acertos_total: 9,
   situacao: 'dominada', medalha: 'ouro' }]);
 await P.abrir('#/perfil');
-await page.click('a[href="#/album"]');
+const noPerfil = (await texto('#cartao-colecao')).match(/(\d+) de (\d+)/).slice(1).map(Number);
+await page.click('#cartao-colecao a[href="#/colecao"]');
+await page.waitForSelector('#t-colecao');
+const pecas = await page.$$eval('[data-colecao]', (l) => l.map((e) => [e.dataset.colecao, ...e.querySelector('.suave').textContent.match(/\d+/g).map(Number)]));
+ok(pecas.map((p) => p[0]).join() === 'figurinhas,cartas,trofeus,selos,conquistas,acessorios' && pecas[0][1] === 1, `coleção: 6 peças, com 1 figurinha (${pecas})`);
+ok(noPerfil.join() === [1, 2].map((i) => pecas.reduce((n, p) => n + p[i], 0)).join(), `Perfil: o cartão soma as 6 peças (${noPerfil})`);
+ok(await page.locator('#t-colecao > [data-perto]').count() === 1, 'coleção: "Mais perto" no alto');
+ok(await page.locator('.colecao-peca .barra-progresso').count() === 6 && await page.locator('#topo-voltar').isVisible(), 'coleção: barras e a seta de voltar');
+await page.click('[data-colecao=figurinhas]');
 await page.waitForSelector('.album-grade');
 ok(/1 de \d+ coladas/.test(await texto('.card')), 'álbum: o resumo conta 1 figurinha colada');
 ok(await page.locator('.figurinha--colada').count() === 1, 'álbum: só a figurinha da habilidade dominada está colada');

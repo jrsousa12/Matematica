@@ -13,5 +13,5 @@ export function htmlTrilhaAdaptada(ligada) {
 export function mostrarCodigoTrilha(botao, sorteio = Math.floor(Math.random() * (MAX_SORTEIO + 1))) {
   const codigo = criarCodigoTrilha(botao.dataset.trilha === 'ligar', sorteio);
   botao.parentElement.querySelector('output').innerHTML =
-    `<strong>${codigo}</strong> <span class="suave">Entregue só a este aluno: Perfil, engrenagem, "Código do professor". Vale na próxima missão.</span>`;
+    `<strong>${codigo}</strong> <span class="suave">Entregue só a este aluno: no app, em Praticar, "Tenho um código". Vale na próxima missão.</span>`;
 }

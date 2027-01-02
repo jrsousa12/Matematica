@@ -106,10 +106,9 @@ await page.click('[data-diminuir]');
 ok(await alto() === antes, '"Mostrar" volta ao tamanho');
 
 // ---- Clicáveis com cara de botão
-await page.evaluate(() => document.querySelectorAll('details.secao-aberta').forEach((d) => { d.open = true; }));
-ok(await clicaveis('.selo-botao') && await clicaveis('.conquista'), 'selos e conquistas têm relevo e seta');
-ok(await page.locator('.trofeu-card .ver').count() === 4, 'os 4 troféus têm "Ver"');
-for (const id of ['sec-trofeus', 'sec-selos', 'sec-conquistas']) { await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id); await foto(`8-${id}`); }
+await P.abrir('#/colecao/selos'); ok(await clicaveis('.selo-botao'), 'os selos têm relevo e seta'); await foto('8-selos');
+await P.abrir('#/colecao/conquistas'); ok(await clicaveis('.conquista'), 'as conquistas têm relevo e seta'); await foto('8-conquistas');
+await P.abrir('#/colecao/trofeus'); ok(await page.locator('.trofeu-card .ver').count() === 4, 'os 4 troféus têm "Ver"'); await foto('8-trofeus');
 await P.abrir('#/cartas'); ok(await clicaveis('[data-c]'), 'as cartas têm relevo e seta'); await foto('9-cartas');
 await P.abrir('#/album'); ok(await clicaveis('[data-cod]'), 'as figurinhas têm relevo e seta'); await foto('9-album');
 await P.abrir('#/jogos'); ok(await page.locator('.lab-card .ver', { hasText: 'Jogar' }).count() === 6, 'os 6 jogos têm "Jogar"'); await foto('9-jogos');
@@ -122,14 +121,13 @@ await foto('10-flashcard'); await page.click('#fc-virar'); await page.waitForTim
 await P.abrir('#/sobre/privacidade');
 ok(/No banco de dados do professor/.test(await page.locator('#conteudo').innerText()), 'Perfil, Privacidade: o mesmo aviso');
 await page.setViewportSize({ width: 320, height: 700 });
-for (const tela of ['perfil', 'cartas', 'album', 'jogos', 'labs', 'flashcards']) {
+for (const tela of ['perfil', 'praticar', 'colecao', 'colecao/trofeus', 'colecao/selos', 'colecao/conquistas', 'colecao/acessorios', 'cartas', 'album', 'jogos', 'labs', 'flashcards']) {
   await P.abrir(`#/${tela}`);
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= 320), `${tela}: nada sai para o lado em 320 px`);
 }
 if (fotos) {
   await page.setViewportSize({ width: 390, height: 800 }); await page.emulateMedia({ colorScheme: 'dark' });
-  await P.abrir('#/perfil'); await page.evaluate(() => document.querySelectorAll('details.secao-aberta').forEach((d) => { d.open = true; }));
-  for (const id of ['sec-trofeus', 'sec-conquistas']) { await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id); await foto(`escuro-${id}`); }
+  for (const id of ['colecao', 'colecao/trofeus', 'colecao/conquistas']) { await P.abrir(`#/${id}`); await foto(`escuro-${id.replace('/', '-')}`); }
   await P.abrir('#/jogos'); await foto('escuro-jogos'); await P.abrir('#/flashcards'); await foto('escuro-flashcard');
 }
 // Lição de habilidade ainda fechada, aberta pelo endereço da missão extra: avisa, em vez de ir para uma prática vazia

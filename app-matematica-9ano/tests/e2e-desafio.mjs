@@ -25,9 +25,7 @@ await A.abrir(); await A.cadastrar('Aluna Desafio');
 const texto = () => page.locator('body').innerText();
 const foto = async (nome) => { if (FOTOS) await page.screenshot({ path: new URL(`${nome}.png`, pastaFotos).pathname, fullPage: true }); };
 const irPara = async (hash) => { await page.evaluate((h) => { location.hash = h; }, hash); await page.waitForTimeout(700); };
-const digitar = async (cod) => {
-  await page.fill('#codigo-simulado', cod); await page.click('#form-simulado button'); await page.waitForTimeout(700);
-};
+const digitar = async (cod) => { const erro = await A.usarCodigo(cod); await page.waitForTimeout(700); return erro; };
 // Responde as questões que faltam da tentativa; acertar(i) diz se a i-ésima (desta chamada) fica certa.
 async function responderTentativa(acertar, ate = 10) {
   await page.waitForSelector('[data-formato]', { timeout: 8000 }).catch(() => {});
@@ -51,10 +49,8 @@ const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 
 // ---- Campo do código aceita D-
 await A.abrir('#/praticar/simulado');
-ok((await texto()).toLowerCase().includes('simulado ou desafio com código'), 'Praticar > Simulado: o campo fala de simulado e desafio');
 ok((await page.locator('.desafio-cartao').count()) === 0, 'sem desafio aberto, sem cartão dourado');
-await digitar('D-2222-2222');
-ok((await page.locator('#erro-simulado').innerText()).includes('não reconhecido'), 'código D- errado é recusado no campo');
+ok((await digitar('D-2222-2222')).includes('não reconhecido'), 'código D- errado é recusado no campo');
 await digitar(COD.toLowerCase());
 ok(page.url().endsWith(`#/desafio/${COD}`), 'código D- certo (minúsculo) abre a tela do desafio');
 
@@ -131,7 +127,6 @@ ok((await page.locator('.trilha-mascote--par .fala__par').innerText()).includes(
 await A.abrir('#/perfil');
 ok((await page.locator('[data-par=ativo]').count()) === 1 && (await page.locator('[data-par=ativo]').innerText()).includes('vencido com 100%'), 'Perfil: cartão "Seu par" com a nota');
 await foto('5b-perfil-par');
-await A.abrir('#/praticar/simulado');
 
 // ---- Fim das tentativas (outro desafio)
 await digitar(COD2);
@@ -152,9 +147,11 @@ await irPara(`#/desafio/${COD3}`);
 ok((await texto()).includes('Este desafio terminou') && (await texto()).includes('14/02'), 'depois da prova: desafio encerrado');
 
 // P6e: passado o prazo o par some e fica o selo
-await irPara('#/perfil');
-await page.locator('[data-desafio-concluido="1"]').waitFor({ timeout: 15000 }).catch(() => {}); // espera o Perfil desenhar, e não um tempo fixo
-ok((await page.locator('[data-par=ativo]').count()) === 0 && (await page.locator('[data-desafio-concluido="1"]').count()) === 1, 'Perfil depois do prazo: sem o par e com o selo "Desafio concluído"');
+await irPara('#/colecao/trofeus');
+await page.locator('[data-desafio-concluido="1"]').waitFor({ timeout: 15000 }).catch(() => {}); // espera a tela desenhar, e não um tempo fixo
+ok((await page.locator('[data-desafio-concluido="1"]').count()) === 1, 'Troféus depois do prazo: selo "Desafio concluído"');
+await irPara('#/perfil'); await page.waitForSelector('#cartao-colecao');
+ok((await page.locator('[data-par=ativo]').count()) === 0, 'Perfil depois do prazo: sem o par');
 await irPara('#/home'); await page.waitForTimeout(500);
 ok((await page.locator('.trilha-mascote--par').count()) === 0, 'Início depois do prazo: volta o astronauta sozinho');
 

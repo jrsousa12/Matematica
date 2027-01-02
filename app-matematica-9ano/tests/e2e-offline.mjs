@@ -59,15 +59,15 @@ ok(await chegou('a[data-habilidade]', 11), 'mapa do ano abre offline, com o cale
 await page.goto(URL + 'index.html#/licao/b01');
 ok(await chegou('.tela-licao'), 'lição abre offline');
 await page.goto(URL + 'index.html#/perfil');
-ok(await chegou('#sec-trofeus') && (await page.locator('body').innerText()).length > 50, 'perfil abre offline');
+ok(await chegou('#cartao-colecao') && (await page.locator('body').innerText()).length > 50, 'perfil abre offline');
 
 // Simulado com código também funciona sem internet (a prova sai só do conteúdo guardado).
 await page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
   q.onsuccess = () => { const t = q.result.transaction('config', 'readwrite');
     t.objectStore('config').put({ key: 'sessao_atual', value: null }); t.oncomplete = res; }; }));
-await page.goto(URL + 'index.html#/praticar/simulado'); await chegou('#codigo-simulado');
-await page.fill('#codigo-simulado', criarCodigoSimulado({ bimestre: 1, mascara: 3, quantidade: 5, semente: 9 }));
-await page.click('#form-simulado button'); await chegou('[data-formato]');
+await page.goto(URL + 'index.html#/praticar/codigo'); await chegou('#campo-codigo');
+await page.fill('#campo-codigo', criarCodigoSimulado({ bimestre: 1, mascara: 3, quantidade: 5, semente: 9 }));
+await page.click('#form-codigo [type=submit]'); await chegou('[data-formato]');
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'simulado com código abre offline');
 await errar();
 await page.waitForTimeout(600);

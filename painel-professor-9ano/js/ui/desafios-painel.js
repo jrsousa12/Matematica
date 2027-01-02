@@ -45,7 +45,7 @@ function htmlResultado(r) {
 
 export async function montarDesafios(el, { conteudo, base }) {
   el.innerHTML = `<section class="cartao nao-imprimir"><h2>Montar um desafio</h2>
-      <p class="suave">Atividade extra: o aluno tem até ${TENTATIVAS} tentativas, com questões diferentes. 80% ou mais libera o astronauta com o tatu-bola até a prova do bimestre. O aluno digita o código no mesmo campo do simulado.</p>
+      <p class="suave">Atividade extra: o aluno tem até ${TENTATIVAS} tentativas, com questões diferentes. 80% ou mais libera o astronauta com o tatu-bola até a prova do bimestre. O aluno digita o código no app, em Praticar, "Tenho um código".</p>
       <form id="form-desafio" class="form-simulado">
         <div class="filtros"><label>Nome<input name="nome" placeholder="Ex.: Desafio do 1º bimestre" maxlength="60"></label>
           <label>Bimestre<select name="bimestre">${[1, 2, 3, 4].map((b) => `<option value="${b}">${b}º bimestre</option>`).join('')}</select></label>

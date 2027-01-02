@@ -38,9 +38,7 @@ async function tentativa(cod, certas) {
   return fim.concluirSessao(s);
 }
 
-test('reconhece o código D- e recusa o que não é código', async () => {
-  assert.equal(dz.ehDesafio(' d-7qk2'), true);
-  assert.equal(dz.ehDesafio('S-7QK2-M9PA'), false);
+test('recusa o que não é código de desafio', async () => {
   assert.match((await dz.situacaoDesafio('D-0000')).erro, /não reconhecido/);
   assert.match((await dz.iniciarTentativa('qualquer')).erro, /não reconhecido/);
 });

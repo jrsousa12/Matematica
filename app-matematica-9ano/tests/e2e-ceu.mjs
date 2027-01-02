@@ -189,11 +189,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     await A.abrir('#/inicio'); await A.abrir('#/perfil');
     ok(await page.locator('[data-peca="cor"][data-id="mata"]').getAttribute('aria-pressed') === 'true', 'perfil: a escolha do brasão fica guardada');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
-    await page.evaluate(() => localStorage.removeItem('mat9_perfil_secoes'));
-    await A.abrir('#/inicio'); await A.abrir('#/perfil');
-    ok(await page.locator('#sec-conquistas[open]').count() === 1, 'perfil: na primeira visita, conquistas e troféus abertos');
-    await A.abrir('#/inicio'); await A.abrir('#/perfil');
-    ok(await page.locator('#sec-conquistas[open]').count() === 0 && await page.locator('#sec-trofeus[open]').count() === 0, 'perfil: depois da primeira visita, as seções vêm fechadas');
+    ok(await page.locator('#cartao-colecao .colecao-arte').count() === 5 && await page.locator('#conteudo details').count() === 1, 'perfil: os prêmios viraram um cartão só, sem seções para abrir');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-perfil.png`, fullPage: true });
   ok(A.erros.length === 0, `sem erros no console (${A.erros.slice(0, 3).join(' | ')})`);

@@ -45,7 +45,7 @@ function blocoChefao(r) {
       <h2>Chefão derrotado!</h2>
       <strong>${esc(TROFEUS_BIMESTRE.find((t) => t.bimestre === c.bimestre).nome)}</strong>
       <p>${c.novoTrofeu ? `Você conquistou o troféu do ${c.bimestre}º\u00a0bimestre!` : 'Vitória confirmada: o troféu já é seu.'}</p>
-      <a class="trofeu-gala__link" href="#/perfil/trofeus">Ver no Perfil</a>
+      <a class="trofeu-gala__link" href="#/colecao/trofeus">Ver na coleção</a>
     </section>`;
   }
   return `<section class="card centro pilha-sm" data-bimestre="${c.bimestre}">

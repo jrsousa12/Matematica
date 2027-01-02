@@ -1,4 +1,4 @@
-// Ponta a ponta dos acessórios do astronauta: cartão do Perfil (silhuetas, vestir, trocar e tirar), baú grande com o
+// Ponta a ponta dos acessórios do astronauta: cartão em Minha coleção (silhuetas, vestir, trocar e tirar), baú grande com o
 // prêmio já vestido, "Usar agora" e "Continuar sem usar", exportação e falha do desenho.
 // Uso: servidor na porta 8080 e  node tests/e2e-acessorios.mjs [--fotos]
 import { mkdirSync } from 'node:fs';
@@ -26,7 +26,7 @@ const abrirBau = (id, botao) => page.evaluate(async ([i, b]) => {
 }, [id, botao]);
 
 await P.abrir(); await P.cadastrar('Ana Clara');
-await P.abrir('#/perfil');
+await P.abrir('#/colecao/acessorios');
 await cartao.waitFor();
 ok(await cartao.locator('.acessorio--falta').count() === 8 && await cartao.locator('[data-acessorio]').count() === 0, 'sem nenhum ganho: 8 silhuetas, nada para tocar');
 ok((await recado()).includes('ainda não ganhou'), 'e o recado diz que ainda não ganhou nenhum');
@@ -34,7 +34,7 @@ await cartao.locator('.acessorio--falta').first().click();
 ok(await uso() === null, 'tocar numa silhueta não veste nada');
 
 await P.gravar('config', [{ key: 'acessorios', value: ['bone', 'capa'] }]);
-await P.abrir('#/perfil');
+await P.abrir('#/colecao/acessorios');
 await cartao.waitFor();
 ok(await cartao.locator('[data-acessorio]').count() === 2 && (await cartao.innerText()).includes('2 de 8'), 'dois ganhos: dois botões e "2 de 8"');
 await cartao.locator('[data-acessorio=capa]').click();
@@ -64,7 +64,7 @@ ok(await uso() === 'mochila-jato' && await vestido('.trilha-mascote', 'ac-aco'),
 // ---- Tirar, exportar e tema escuro
 await P.gravar('config', [{ key: 'acessorios', value: ['bone', 'capa', 'mochila-jato'] }]);
 await page.emulateMedia({ colorScheme: 'dark' });
-await P.abrir('#/perfil');
+await P.abrir('#/colecao/acessorios');
 await cartao.waitFor(); await cartao.scrollIntoViewIfNeeded(); await foto('perfil-escuro');
 await cartao.locator('[data-acessorio=mochila-jato]').click();
 ok(await uso() === null && (await recado()).startsWith('Toque num'), 'tocar de novo tira');
@@ -78,7 +78,7 @@ const F = await novaPessoa(browser, '2027-03-01');
 await F.ctx.route('**/icons/acessorios/**', (r) => r.abort());
 await F.abrir(); await F.cadastrar('Bruno');
 await F.gravar('config', [{ key: 'acessorios', value: ['capa'] }]);
-await F.abrir('#/perfil');
+await F.abrir('#/colecao/acessorios');
 await F.page.click('[data-acessorio=capa]');
 ok(await F.page.locator('.acessorios__astro svg').count() === 1, 'sem o arquivo do acessório, o astronauta continua na tela');
 await F.ctx.close();

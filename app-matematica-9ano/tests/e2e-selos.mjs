@@ -1,4 +1,4 @@
-// Ponta a ponta dos selos de conquista: coleção no Perfil (silhuetas, contagem, selo grande), rodada perfeita que dá
+// Ponta a ponta dos selos de conquista: tela em Minha coleção (silhuetas, contagem, selo grande), rodada perfeita que dá
 // o Bronze no Resultado, rodada com erro que não conta, movimento do Lendário, "reduzir movimento" e exportação.
 // Uso: servidor na porta 8080 e  node tests/e2e-selos.mjs [--fotos]
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
@@ -21,11 +21,10 @@ const missao = async (acerta) => {
 };
 
 await P.abrir(); await P.cadastrar('Ana Clara');
-await P.abrir('#/perfil');
+await P.abrir('#/colecao/selos');
 const secao = page.locator('#sec-selos');
-ok((await secao.locator('summary').innerText()).includes('Selos (0 de 25)'), 'o Perfil começa com 0 de 25 selos');
-ok(await page.locator('#sec-selos[open]').count() === 0, 'a coleção começa fechada');
-await secao.locator('summary').click();
+ok((await secao.locator('h2').first().innerText()).includes('Selos (0 de 25)'), 'a coleção começa com 0 de 25 selos');
+ok(await page.textContent('#titulo-pagina') === 'Selos', 'a tela tem o título Selos');
 ok(await secao.locator('[data-area-selo]').count() === 5 && await secao.locator('.selo-area--falta').count() === 25, '5 áreas e 25 silhuetas');
 await secao.locator('[data-selo="N-2"]').click();
 ok((await page.locator('.modal').innerText()).includes('Faltam 5 para este selo.'), 'tocar na silhueta diz quantas faltam');
@@ -50,14 +49,13 @@ ok(await novo.count() === 0 && (await selos()).N.perfeitas === 1, 'missão com u
 // Coleção com vários níveis
 await P.gravar('config', [{ key: 'selos', value: { N: { perfeitas: 7, datas: ['2027-03-01', '2027-04-05'] },
   G: { perfeitas: 50, datas: ['2027-03-01', '2027-03-08', '2027-04-01', '2027-06-01', '2027-09-01'] } } }]);
-await P.abrir('#/perfil');
-await secao.locator('summary').click();
-ok((await secao.locator('summary').innerText()).includes('7 de 25'), 'a coleção soma os selos das áreas');
+await P.abrir('#/colecao/selos');
+ok((await secao.locator('h2').first().innerText()).includes('7 de 25'), 'a coleção soma os selos das áreas');
 const numeros = await secao.locator('[data-area-selo=N]').innerText();
 ok(numeros.includes('2 de 5 selos') && numeros.includes('7 de 15 perfeitas para o selo Ouro'), 'Números: 2 selos e o que falta para o Ouro');
 ok((await secao.locator('[data-area-selo=G]').innerText()).includes('Todos os selos desta área são seus!'), 'área completa avisa que está completa');
 ok(await secao.locator('.selo-area--vivo').count() === 0, 'na coleção os selos ficam parados');
-ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'sem rolagem lateral no Perfil');
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'sem rolagem lateral na tela dos selos');
 ok(await secao.locator('.selo-botao').evaluateAll((l) => l.every((b) => b.getBoundingClientRect().height >= 44)), 'cada selo tem área de toque de 44 px ou mais');
 await foto('perfil-claro', '#sec-selos');
 await secao.locator('[data-selo="G-5"]').click();

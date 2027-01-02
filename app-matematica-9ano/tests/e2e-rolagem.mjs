@@ -26,7 +26,7 @@ await page.evaluate(async (c) => { await (await import('./js/db/hab-repo.js')).a
 // Perfil: cada botão, de cima a baixo, volta para o mesmo lugar pela seta do topo
 await page.click('.barra-inferior [data-aba="perfil"]'); await titulo('Perfil');
 ok(await y() === 0, 'Perfil aberto pela barra começa no topo');
-for (const [sel, nome] of [['#bloco-loja', 'Loja'], ['a[href="#/album"]', 'Álbum de figurinhas'], ['a[href="#/cartas"]', 'Cartas colecionáveis'], ['a[href="#/sobre/privacidade"]', 'Sobre o app']]) {
+for (const [sel, nome] of [['#bloco-loja', 'Loja'], ['a[href="#/ranking"]', 'Recordes no aparelho'], ['a[href="#/sobre/privacidade"]', 'Sobre o app']]) {
   const antes = await rolarAte(sel);
   await page.locator(sel).first().click(); await titulo(nome);
   ok(antes > 200 && await y() === 0, `${nome}: abre no topo`);
@@ -34,17 +34,16 @@ for (const [sel, nome] of [['#bloco-loja', 'Loja'], ['a[href="#/album"]', 'Álbu
   ok(perto(await y(), antes), `voltar de ${nome}: Perfil em ${await y()}, estava em ${antes}`);
 }
 
-// Seções abertas continuam abertas, senão a altura muda e o lugar se perde
-await page.click('#sec-selos > summary');
+// Voltar do celular
 const abertas = await rolarAte('a[href="#/sobre/fontes"]');
 await page.click('a[href="#/sobre/fontes"]'); await titulo('Sobre o app');
 await page.goBack(); await titulo('Perfil');
-ok(await page.locator('#sec-selos[open]').count() === 1 && perto(await y(), abertas), 'voltar do celular: a seção Selos segue aberta, no mesmo lugar');
+ok(perto(await y(), abertas), 'voltar do celular: o Perfil segue no mesmo lugar');
 
 // Chegaram dados do outro celular: a tela é refeita sem sair do lugar
 const evento = await page.evaluate(async () => (await import('./js/nuvem/envio.js')).CHEGOU);
 await page.evaluate((n) => { document.querySelector('#conteudo > *').dataset.velho = '1'; window.dispatchEvent(new Event(n)); }, evento);
-await page.waitForFunction(() => !document.querySelector('[data-velho]') && document.querySelector('#sec-selos'));
+await page.waitForFunction(() => !document.querySelector('[data-velho]') && document.querySelector('#cartao-colecao'));
 await page.waitForTimeout(200);
 ok(perto(await y(), abertas), 'dados novos do outro celular: o Perfil é refeito no mesmo lugar');
 
@@ -53,13 +52,17 @@ await page.click('.barra-inferior [data-aba="estudar"]'); await titulo('Estudar'
 await page.click('.barra-inferior [data-aba="perfil"]'); await titulo('Perfil');
 ok(await y() === 0, 'pela barra de baixo, o Perfil abre no topo');
 
-// Troféus vindos do Resultado: abre na seção; na volta, vale o lugar em que o aluno estava
-await page.evaluate(() => { location.hash = '#/perfil/trofeus'; });
-await page.waitForFunction(() => scrollY > 200 && document.querySelector('#sec-trofeus[open]')); // o app rola até a seção logo depois de abrir
-const loja = await rolarAte('#bloco-loja');
-await page.click('#bloco-loja'); await titulo('Loja');
-await page.goBack(); await titulo('Perfil');
-ok(perto(await y(), loja), 'Perfil aberto nos troféus: a volta vai para onde o aluno estava');
+// Minha coleção: cada tela abre no topo e a seta volta à coleção, no mesmo lugar
+await page.click('a[href="#/colecao"]'); await titulo('Minha coleção');
+ok(await y() === 0, 'Minha coleção abre no topo');
+for (const [id, nome] of [['trofeus', 'Troféus'], ['conquistas', 'Conquistas'], ['cartas', 'Cartas colecionáveis']]) {
+  const antes = await rolarAte(`[data-colecao=${id}]`);
+  await page.click(`[data-colecao=${id}]`); await titulo(nome);
+  ok(await y() === 0, `${nome}: abre no topo`);
+  await page.click('#topo-voltar'); await titulo('Minha coleção');
+  ok(perto(await y(), antes), `voltar de ${nome}: a coleção em ${await y()}, estava em ${antes}`);
+}
+await page.click('#topo-voltar'); await titulo('Perfil');
 
 // Mapa: outro bimestre e a lista aberta
 await page.click('.barra-inferior [data-aba="mapa"]'); await titulo('Mapa do ano');

@@ -179,6 +179,9 @@ ok(await aviso('Não há questões disponíveis agora.'), 'mini-simulado sem que
 await P.abrir('#/home');
 await page.waitForSelector('.trilha-momento');
 ok((await page.textContent('.trilha-momento')).includes('Questões em breve'), 'sem questões: "Questões em breve"');
+await P.abrir('#/praticar/simulado');
+await page.waitForSelector('#t-simulado');
+ok((await page.textContent('#t-simulado')).includes('Nenhum simulado para fazer agora'), 'Praticar, simulado: sem nada a fazer, a tela diz isso');
 
 // banco que não deixa ler o progresso: a tela não abre e aparece "Algo deu errado"
 const errosAntes = P.erros.length;

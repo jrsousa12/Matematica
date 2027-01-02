@@ -1,4 +1,4 @@
-// Troféu em tela própria (prévia aprovada em 27/12/2026): tocar no Perfil abre o troféu em 3D, girando; o dedo vira.
+// Troféu em tela própria (prévia aprovada em 27/12/2026): tocar em Minha coleção > Troféus abre o troféu em 3D, girando; o dedo vira.
 // O que falta aparece em cinza, com o jeito de ganhar. Sem animação ou sem 3D no aparelho, fica a imagem parada.
 
 import { esc } from './comum.js';

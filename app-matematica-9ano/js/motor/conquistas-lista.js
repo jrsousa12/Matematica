@@ -1,4 +1,4 @@
-// As 36 conquistas (P5e; 21 novas em 27/12/2026): textos, grupos do Perfil e metas. Só dados, sem importar nada:
+// As 36 conquistas (P5e; 21 novas em 27/12/2026): textos, grupos da tela e metas. Só dados, sem importar nada:
 // o painel leva uma cópia (js/compartilhado/). Conquista nova: entra aqui e nos desenhos (js/ui/conquistas-desenho.js).
 
 // descricao = depois de ganhar; como = o que falta fazer.
@@ -77,7 +77,7 @@ export const BADGES = [
     como: 'Feche todas as missões do dia em 10 dias.' }
 ];
 
-// Grupos do Perfil, na ordem da tela.
+// Grupos, na ordem da tela.
 export const GRUPOS_BADGES = [
   { id: 'constancia', titulo: 'Constância', ids: ['streak_3', 'streak_7', 'streak_14', 'streak_30', 'streak_60', 'dias_30', 'dias_100', 'dia_completo'] },
   { id: 'superacao', titulo: 'Superação', ids: ['virou_o_jogo', 'virada_10', 'caderno_limpo', 'volta_por_cima', 'subindo_regua', 'memoria_boa'] },

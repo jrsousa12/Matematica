@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v3.17.0';
+const VERSAO = 'mat9-v3.18.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -61,7 +61,7 @@ const ARQUIVOS = [
   'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/traco-fino.js', 'js/ui/simbolos-habilidade.js', 'js/ui/simbolos-numeros.js', 'js/ui/simbolos-pecas.js', 'js/ui/simbolos-algebra.js', 'js/ui/simbolos-geometria.js', 'js/ui/simbolos-estatistica.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
   'css/contraste-escuro.css', 'css/linhas.css', 'css/telas-tipos.css',
   'js/ui/aparelho.js',
-  'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',
+  'js/ui/zerar.js', 'js/ui/codigo-unico.js', 'js/motor/codigo-unico.js', 'js/motor/trilha-adaptada.js',
   'js/ui/voz.js',
   'js/ui/voz-ajustes.js',
   'js/ui/sobre.js', 'js/ui/aviso-dados.js',
@@ -86,7 +86,7 @@ const ARQUIVOS = [
   'js/motor/missao.js',
   'js/motor/missoes-dia.js', 'js/motor/bau.js', 'js/motor/desafio.js',
   'js/motor/simulado.js',
-  'js/motor/codigo-simulado.js', 'js/motor/codigo-revisao.js', 'js/motor/sessao-revisao.js', 'js/ui/praticar-revisao.js',
+  'js/motor/codigo-simulado.js', 'js/motor/codigo-revisao.js', 'js/motor/sessao-revisao.js',
   'js/motor/sessao-simulado.js',
   'js/motor/dominio.js',
   'js/motor/banco.js',
@@ -133,6 +133,7 @@ const ARQUIVOS = [
   'js/ui/ceu-mapa.js', 'js/ui/mapa-fileira.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js', 'js/ui/resultado-visuais.js',
   'js/ui/avatares.js',
   'js/ui/loja.js',
+  'js/ui/colecao-tela.js', 'js/ui/colecao-peca.js', 'js/motor/colecao.js', 'css/colecao.css',
   'js/ui/conquistas.js', 'js/ui/conquistas-desenho.js', 'js/motor/conquistas.js', 'css/conquistas.css',
   'js/motor/conquistas-lista.js', 'js/motor/conquistas-contagem.js', 'js/db/conquistas-repo.js', 'js/ui/conquista-aviso.js', 'js/ui/medalhas/constancia.js', 'js/ui/medalhas/superacao.js', 'js/ui/medalhas/habilidades.js', 'js/ui/medalhas/pratica.js', 'js/ui/medalhas/explorar.js',
   'js/motor/brasao.js', 'js/db/brasao.js', 'js/ui/brasao-desenho.js', 'js/ui/brasao-pecas.js', 'js/ui/brasao-simbolos.js', 'js/ui/brasao-camadas.js', 'js/ui/perfil-brasao.js',

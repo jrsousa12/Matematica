@@ -1,0 +1,16 @@
+/* Resumo dos prêmios no fim da missão: as 4 opções (só var(), como no app). */
+.premio-arte { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 0 52px; position: relative; }
+.premio-arte > * { width: 100%; height: 100%; margin: 0; }
+.premio-arte--grande { width: 128px; height: 128px; margin: 0 auto var(--esp-2); }
+.premio-lista { list-style: none; margin: 0; padding: 0; }
+.premio-lista li { display: flex; gap: var(--esp-3); align-items: center; min-height: 64px; padding: 6px 0; }
+.premio-lista li + li { border-top: 1px solid var(--cor-borda); }
+.resumo-premios :is(.premio-lista, .premio-maior) :is(strong, small) { display: block; }
+.resumo-premios small { color: var(--cor-texto-suave); font-size: var(--texto-sm); }
+.premio-maior strong { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-lg); }
+.premio-tambem { margin: var(--esp-2) 0 0; font-weight: 700; }
+.premio-grade { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--esp-2); }
+.premio-peca { display: grid; justify-items: center; align-content: start; gap: 4px; padding: var(--esp-2) 4px; font: inherit; font-size: var(--texto-sm); line-height: 1.25; text-align: center;
+  color: var(--cor-texto); background: var(--cor-superficie); border: 1.5px solid var(--cor-borda); border-radius: var(--raio); cursor: pointer; }
+.premio-peca:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.premio-recado { min-height: 1.5em; margin: 0; }

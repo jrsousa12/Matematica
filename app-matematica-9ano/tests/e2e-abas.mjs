@@ -32,16 +32,18 @@ for (const esquema of ['light', 'dark']) {
   // Início da P3g: stories no topo (a fileira "Para hoje" saiu); Jogos, Medalhas e o código do simulado também não estão na Início
   ok(await page.locator('.stories [data-story]').count() >= 2 && await page.locator('.stories [data-story="desafio"]').count() === 1, `${esquema}: stories do dia, com o desafio diário`);
   ok(await page.locator('.para-hoje, .fileira, .avisos-home').count() === 0, `${esquema}: a fileira "Para hoje" e os avisos fixos saíram`);
-  ok(await page.locator('[data-cartao=jogos], #form-simulado, [aria-label="Suas medalhas"]').count() === 0, `${esquema}: Jogos, Medalhas e o código do simulado saíram da Início`);
+  ok(await page.locator('[data-cartao=jogos], #bloco-codigo, [aria-label="Suas medalhas"]').count() === 0, `${esquema}: Jogos, Medalhas e o código do simulado saíram da Início`);
   ok(await page.locator('[data-story="mini"]').count() === 0, `${esquema}: o mini-simulado só entra depois da missão`);
   const fil = await page.locator('.stories').evaluate((e) => ({ snap: getComputedStyle(e).scrollSnapType, rolavel: getComputedStyle(e).overflowX }));
   ok(fil.snap.startsWith('x') && fil.rolavel === 'auto', `${esquema}: a fileira de stories anda para o lado, com encaixe`);
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: os stories não criam rolagem da página`);
 
-  // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, revisão, laboratórios
+  // Praticar em 3 grupos (02/01/2027), com "Tenho um código" no alto
   await P.abrir('#/praticar');
   const ordem = await page.$$eval('#t-praticar a', (as) => as.map((a) => a.getAttribute('href')));
-  ok(ordem.join() === '#/caderno,#/contas,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/praticar/revisao,#/olimpiadas,#/labs', `${esquema}: Praticar na ordem combinada`);
+  ok(ordem.join() === '#/caderno,#/praticar/simulado,#/olimpiadas,#/contas,#/praticar/relampago,#/flashcards,#/jogos,#/labs', `${esquema}: Praticar na ordem combinada`);
+  const grupos = await page.$$eval('#t-praticar h2', (l) => l.map((h) => h.textContent));
+  ok(grupos.join() === 'Estudar para valer,Treino rápido,Explorar' && await page.evaluate(() => document.querySelector('#t-praticar').firstElementChild.id) === 'bloco-codigo', `${esquema}: "Tenho um código" no alto e os 3 grupos com nome`);
 
   // Estrelas que piscam no céu (só a opacidade anima)
   ok(await animacao(page, '::before') === 'estrelas-piscam' && await animacao(page, '::after') === 'estrelas-piscam',
@@ -120,9 +122,7 @@ ok(await rp.getAttribute('[data-hab]', 'data-hab') === codigos[1] && (await rp.t
 if (FOTOS) await rp.screenshot({ path: `${PASTA}dark-relampago.png`, fullPage: true });
 
 await R.abrir('#/praticar/simulado'); await rp.waitForSelector('#t-simulado');
-ok(await rp.textContent('#titulo-pagina') === 'Simulado' && await rp.locator('#form-simulado').count() === 1, 'simulado: tela própria com o simulado com código');
-await rp.fill('#codigo-simulado', 'S-ERRO-0000'); await rp.click('#form-simulado button'); await rp.waitForTimeout(400);
-ok((await rp.textContent('#erro-simulado')).includes('não reconhecido'), 'simulado: código errado mostra o aviso');
+ok(await rp.textContent('#titulo-pagina') === 'Simulado' && await rp.locator('input').count() === 0, 'simulado: tela própria, sem campo de código');
 if (FOTOS) await rp.screenshot({ path: `${PASTA}dark-simulado.png`, fullPage: true });
 
 await R.abrir('#/praticar/relampago'); await rp.waitForSelector('#t-relampago');
@@ -134,6 +134,19 @@ await rp.click(`[data-hab="${codigos[1]}"]`); await rp.waitForTimeout(500);
 ok(rp.url().endsWith('#/praticar/relampago') && await rp.locator('.aviso-toast').count() >= 1, 'relâmpago: com sessão em andamento, avisa e não começa outro');
 await R.abrir('#/praticar/simulado'); await rp.waitForSelector('#t-simulado');
 ok(await rp.locator('#t-simulado a[href="#/pratica"]').count() === 1, 'simulado: com sessão em andamento, oferece continuar a sessão');
+
+// "Tenho um código": a janela, o erro, o foco, e como fecha
+ok((await R.usarCodigo('S-ERRO-0000')).includes('não reconhecido'), 'código: errado mostra o aviso e a janela continua');
+ok(await rp.getAttribute('.modal', 'aria-labelledby') === 'titulo-codigo' && await rp.textContent('.modal h2') === 'Tenho um código', 'código: a janela tem nome para o leitor de tela');
+await rp.click('.modal [data-f]');
+ok(await rp.locator('.modal').count() === 0, 'código: Fechar fecha a janela');
+for (const fim of ['codigo', 'revisao']) {
+  await R.abrir(`#/praticar/${fim}`); await rp.waitForSelector('#campo-codigo');
+  ok(rp.url().endsWith('#/praticar') && await rp.evaluate(() => document.activeElement.id) === 'campo-codigo', `código: o endereço praticar/${fim} já abre a janela, com o cursor no campo`);
+}
+if (FOTOS) await rp.screenshot({ path: `${PASTA}dark-codigo.png` });
+await rp.evaluate(() => { location.hash = '#/estudar'; }); await rp.waitForSelector('#t-estudar');
+ok(await rp.locator('.modal').count() === 0, 'código: trocar de tela fecha a janela');
 ok(R.erros.length === 0, 'relâmpago e simulado: sem erros no console: ' + R.erros.join(' | '));
 await R.ctx.close();
 

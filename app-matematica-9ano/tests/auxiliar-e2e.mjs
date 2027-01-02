@@ -133,6 +133,14 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     await page.waitForSelector('#proxima');
     return q;
   };
+  // "Tenho um código" (aba Praticar): abre a janela e usa o código. Devolve o erro que a janela mostrar ('' se aceitou).
+  const usarCodigo = async (codigo, { abrirAba = true } = {}) => {
+    if (abrirAba) { await abrir('#/praticar'); await page.click('#bloco-codigo'); }
+    await page.fill('#campo-codigo', codigo);
+    await page.click('#form-codigo [type=submit]');
+    await page.waitForFunction(() => { const e = document.querySelector('#erro-codigo'); return !e || e.textContent; });
+    return page.evaluate(() => document.querySelector('#erro-codigo')?.textContent ?? '');
+  };
   // Responde a sessão inteira; acertar(i) diz se a questão i deve estar certa.
   // P5d: no fim da missão da trilha o baú abre por cima do Resultado; por padrão ele é fechado (Esc) para o teste
   // seguir no Resultado. O e2e-missoes.mjs passa { fecharBau: false } para conferir o baú.
@@ -158,7 +166,7 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     await page.waitForTimeout(300);
     for (let i = 0; i < 5 && await page.locator('.bau-tela').count(); i++) { await page.keyboard.press('Escape'); await page.waitForTimeout(250); }
   }
-  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus, pronta, questaoDaVez };
+  return { usarCodigo, ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus, pronta, questaoDaVez };
 }
 
 // Stories da Início (P3g): abre o story pelo id, avança até o último slide e toca no botão de ação dele.

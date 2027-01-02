@@ -83,28 +83,28 @@ for (const [nome, pular] of [['botão Pular', () => page.click('.trofeu-festa__p
 // ---- Voltar de tela no meio
 await abrirResultado(vitoria(3));
 await fase('cresce');
-await page.evaluate(() => { location.hash = '#/perfil'; });
+await page.evaluate(() => { location.hash = '#/colecao/trofeus'; });
 await festa.waitFor({ state: 'detached', timeout: 2000 });
 await page.waitForSelector('.trofeus-grade', { state: 'attached' });
 ok(await page.locator('.trofeu-pousou, .bau-tela').count() === 0, 'sair no meio fecha a animação e abre a outra tela limpa');
 
-// ---- Perfil: os 4 troféus parados
+// ---- Minha coleção: os 4 troféus parados
 await P.gravar('config', [{ key: 'trofeus_bimestre', value: { 1: '2027-03-01' } }]);
 await abrirResultado(vitoria(1, { trofeuVisto: true }));
 await page.click('.trofeu-gala__link');
-await page.waitForSelector('#sec-trofeus[open]');
+await page.waitForSelector('#sec-trofeus');
 await page.waitForTimeout(500);
-ok(await page.$eval('.trofeus-grade', (e) => { const b = e.getBoundingClientRect(); return b.top >= 0 && b.top < innerHeight / 2; }), '"Ver no Perfil" abre os troféus e rola até eles');
+ok(await page.$eval('.trofeus-grade', (e) => { const b = e.getBoundingClientRect(); return b.top >= 0 && b.top < innerHeight / 2; }), '"Ver na coleção" abre a tela dos troféus');
 await page.waitForFunction(() => [...document.querySelectorAll('.trofeus-grade img')].every((i) => i.complete && i.naturalWidth === 288));
-ok(await page.locator('.trofeus-grade img').count() === 4 && await page.locator('.trofeu-img--falta').count() === 3, 'Perfil: 1 troféu colorido e 3 em cinza');
+ok(await page.locator('.trofeus-grade img').count() === 4 && await page.locator('.trofeu-img--falta').count() === 3, 'coleção: 1 troféu colorido e 3 em cinza');
 const alinhado = () => page.$$eval('.trofeu-card', (l) => {
   const y = (e, s) => Math.round(e.querySelector(s).getBoundingClientRect().top - e.getBoundingClientRect().top);
   return new Set(l.map((e) => Math.round(e.offsetHeight))).size === 1 && ['img', '.trofeu-card__etiqueta', 'small'].every((s) => new Set(l.map((e) => y(e, s))).size === 1);
 });
-ok(await alinhado(), 'Perfil: os 4 cartões têm a mesma altura e as mesmas linhas');
+ok(await alinhado(), 'coleção: os 4 cartões têm a mesma altura e as mesmas linhas');
 await foto('3-perfil');
 await page.setViewportSize({ width: 320, height: 700 });
-ok(await page.evaluate(() => document.documentElement.scrollWidth <= 320), 'Perfil em tela estreita: nada sai para o lado');
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= 320), 'troféus em tela estreita: nada sai para o lado');
 await foto('4-perfil-estreito');
 await page.setViewportSize({ width: 390, height: 800 });
 await page.emulateMedia({ colorScheme: 'dark' });
@@ -168,7 +168,7 @@ for (const [nome, modo] of [['sem 3D', 'nada'], ['3D que não aceita o desenho',
   await P.gravar('config', [{ key: 'ultimo_resultado', value: vitoria(1) }]);
   await page.evaluate((m) => { window.__sem3d = m; location.hash = '#/resultado'; }, modo);
   ok(await semFesta() && await visivel(), `aparelho ${nome}: o troféu aparece parado no cartão`);
-  await page.evaluate(() => { location.hash = '#/perfil/trofeus'; });
+  await page.evaluate(() => { location.hash = '#/colecao/trofeus'; });
   await page.locator('.trofeu-card').first().click();
   ok(await page.locator('.janela-noite img').count() === 1 && await page.locator('.janela-noite canvas').count() === 0, `aparelho ${nome}: a tela do troféu mostra a imagem`);
 }

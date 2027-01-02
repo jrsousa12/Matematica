@@ -30,6 +30,7 @@ const ROTAS = {
   estudar: { abrir: () => import('./ui/estudar.js'), titulo: 'Estudar', barra: true, aba: 'estudar' },
   loja: { abrir: () => import('./ui/loja.js'), titulo: 'Loja', barra: true, aba: 'perfil' },
   perfil: { abrir: () => import('./ui/perfil.js'), titulo: 'Perfil', barra: true, aba: 'perfil' },
+  colecao: { abrir: () => import('./ui/colecao-tela.js'), titulo: 'Minha coleção', barra: true, aba: 'perfil' },
   caderno: { abrir: () => import('./ui/caderno.js'), titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
   contas: { abrir: () => import('./ui/contas.js'), titulo: 'Contas do dia', barra: true, aba: 'praticar' },
   'fazer-contas': { abrir: () => import('./ui/contas-fazer.js'), titulo: 'Contas do dia', barra: false },
@@ -139,7 +140,7 @@ export function iniciarRouter() {
   prepararRolagem();
   window.addEventListener('hashchange', (e) => { trocouDeTela(e); renderizar(); });
   window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
-    if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
+    if (['home', 'mapa', 'perfil', 'colecao'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
   });
   avisarCorrecoes(() => { manterLugar(); renderizar(); });
   return renderizar();

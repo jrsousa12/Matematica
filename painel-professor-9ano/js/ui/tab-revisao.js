@@ -84,7 +84,7 @@ export async function renderizar(el) {
     await db.simulados.put(rev);
     resultados = resultadosRevisoes(base, await db.simulados.toArray());
     desenharLista();
-    $('aviso-revisao').innerHTML = `Código <strong class="codigo-grande" id="codigo-revisao">${esc(rev.codigo)}</strong> Os alunos digitam no app, em Praticar, "Revisão com código".`;
+    $('aviso-revisao').innerHTML = `Código <strong class="codigo-grande" id="codigo-revisao">${esc(rev.codigo)}</strong> Os alunos digitam no app, em Praticar, "Tenho um código".`;
     abrirProjecao(rev.codigo);
   });
   $('lista').addEventListener('click', (e) => {

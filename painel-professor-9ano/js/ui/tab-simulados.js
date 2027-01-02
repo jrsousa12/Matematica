@@ -38,7 +38,7 @@ function htmlProva(sim, prova) {
     <p>Nome: ________________________________ Turma: ________ Data: ___/___/_____</p></div>
     <h2 class="nao-impressao-titulo">${esc(sim.nome)}</h2><p class="codigo-grande" id="codigo-simulado">${esc(sim.codigo)}</p>
     <p class="suave">${sim.bimestre}º bimestre, ${prova.questoes.length} questões. Escreva o código no quadro: cada aluno digita no app
-    (tela inicial, "Simulado com código") e todos recebem esta mesma prova, na mesma ordem.</p>
+    (Praticar, "Tenho um código") e todos recebem esta mesma prova, na mesma ordem.</p>
     ${prova.semQuestao ? `<p class="suave">${prova.semQuestao} habilidade(s) ainda sem questões ficaram fora da prova.</p>` : ''}
     <p class="nao-imprimir"><button type="button" class="botao" id="imprimir">Imprimir prova com gabarito</button></p>
     <ol class="lista-prova" id="lista-prova">${prova.questoes.map(htmlQuestao).join('')}</ol>

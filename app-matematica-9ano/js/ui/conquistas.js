@@ -1,4 +1,4 @@
-// Conquistas nas telas: grade no Perfil (as que faltam em cinza, com quanto falta), janela ao tocar e "Nova conquista" no Resultado.
+// Conquistas nas telas: grade em Minha coleção (as que faltam em cinza, com quanto falta), janela ao tocar e "Nova conquista" no Resultado.
 // Contas em js/motor/conquistas.js, desenhos em conquistas-desenho.js. Prévia: https://claude.ai/artifact/86iWhjpgMX8ngMYKRzPmy6 (opção A).
 
 import { resumoConquistas } from '../motor/conquistas.js';
@@ -14,7 +14,8 @@ function situacao(c) {
   return c.progresso ? `<small>${conta(c.progresso)}</small>${barra(c.progresso)}` : '<small>Falta ganhar</small>';
 }
 
-function cartaoPerto(c) {
+// A que falta menos: no alto de Minha coleção e da tela das conquistas.
+export function cartaoPerto(c) {
   if (!c) return '';
   const faltam = c.progresso.meta - c.progresso.tem;
   return `<div class="card conquista-perto" data-perto="${c.id}">${desenhoConquista(c.id, false)}
@@ -22,11 +23,11 @@ function cartaoPerto(c) {
       <p class="pequeno suave">${conta(c.progresso)}. ${faltam === 1 ? 'Falta 1' : `Faltam ${formatarNumero(faltam)}`}.</p>${barra(c.progresso)}</div></div>`;
 }
 
-// Seção do Perfil. abertas = 'open' na primeira visita.
-export function htmlConquistas(badges, contagens, abertas) {
+// Tela Minha coleção > Conquistas.
+export function htmlConquistas(badges, contagens) {
   const r = resumoConquistas(badges, contagens);
-  return `<details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-conquistas" ${abertas}>
-    <summary><h2>Conquistas (${r.ganhas} de ${r.total})</h2></summary>
+  return `<section class="pilha-sm" id="sec-conquistas">
+    <h2>Conquistas (${r.ganhas} de ${r.total})</h2>
     <div class="conquistas">
       ${r.ganhas === r.total ? '<div class="card"><strong>Todas as conquistas são suas!</strong></div>' : cartaoPerto(r.perto)}
       ${r.grupos.map((g) => `<section class="card" data-grupo="${g.id}">
@@ -35,7 +36,7 @@ export function htmlConquistas(badges, contagens, abertas) {
           ${desenhoConquista(c.id, c.ganha)}<strong>${esc(c.titulo)}</strong>${situacao(c)}</button>`).join('')}</div>
       </section>`).join('')}
     </div>
-  </details>`;
+  </section>`;
 }
 
 export function ligarConquistas(container, badges, contagens) {

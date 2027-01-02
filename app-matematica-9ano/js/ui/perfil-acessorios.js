@@ -1,4 +1,4 @@
-// Acessórios do astronauta no Perfil (prévia aprovada em 24/12/2026): o astronauta vestido e os 8 em quadradinhos.
+// Acessórios do astronauta em Minha coleção (prévia aprovada em 24/12/2026): o astronauta vestido e os 8 em quadradinhos.
 // Tocar num ganho veste; tocar de novo tira. Os que faltam ficam em silhueta, com "?".
 
 import { ACESSORIOS, acessorio, arquivoAcessorio } from '../motor/acessorios.js';

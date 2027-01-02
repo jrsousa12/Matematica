@@ -13,7 +13,6 @@ import { criarSessao } from './sessao.js';
 import { hoje, diferencaDias } from '../util/datas.js';
 
 export const TIPO = 'desafio_bimestre';
-export const ehDesafio = (texto) => /^\s*D/i.test(String(texto ?? ''));
 
 // Situação do desafio para a tela de abertura. Devolve { erro } ou
 // { codigo, bimestre, quantidade, tentativa, restantes, tentativas, melhor, fim, estado, emAndamento }.

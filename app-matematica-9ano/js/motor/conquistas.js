@@ -1,4 +1,4 @@
-// Quanto falta para cada conquista e qual está mais perto (seção Conquistas do Perfil). Funções puras.
+// Quanto falta para cada conquista e qual está mais perto (Minha coleção > Conquistas). Funções puras.
 
 import { BADGES, GRUPOS_BADGES, METAS } from './conquistas-lista.js';
 

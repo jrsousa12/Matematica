@@ -1,4 +1,4 @@
-// Ponta a ponta das conquistas: grade no Perfil (5 grupos, cinza, barra, "Mais perto"), janela ao tocar, todas ganhas,
+// Ponta a ponta das conquistas: grade em Minha coleção (5 grupos, cinza, barra, "Mais perto"), janela ao tocar, todas ganhas,
 // "Nova conquista" no Resultado e celular estreito, claro e escuro.
 // Uso: servidor na porta 8080 e  node tests/e2e-conquistas.mjs [--fotos]
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
@@ -18,11 +18,11 @@ async function rodar(tema) {
   const { page } = P;
   const foto = async (nome, sel) => { if (fotos) { await page.waitForTimeout(500); await page.locator(sel).screenshot({ path: `${pasta}${tema}-${nome}.png` }); } };
   const secao = page.locator('#sec-conquistas');
-  const abrir = async () => { await P.abrir('#/inicio'); await P.abrir('#/perfil'); await secao.waitFor(); await secao.evaluate((d) => { d.open = true; }); };
+  const abrir = async () => { await P.abrir('#/inicio'); await P.abrir('#/colecao/conquistas'); await secao.waitFor(); };
   await P.abrir(); await P.cadastrar('Ana Clara');
 
   await abrir();
-  ok((await secao.locator('summary').innerText()).includes('Conquistas (0 de 36)'), `${tema}: aluno novo tem 0 de 36`);
+  ok((await secao.locator('h2').first().innerText()).includes('Conquistas (0 de 36)'), `${tema}: aluno novo tem 0 de 36`);
   ok(await secao.locator('[data-grupo]').count() === 5 && await secao.locator('[data-grupo=constancia] [data-badge]').count() === 8
     && await secao.locator('.conquista__medalha--falta').count() === 37, `${tema}: 5 grupos, 36 em cinza e a mais perto`);
   ok((await secao.locator('[data-perto]').innerText()).includes('0 de 3 dias. Faltam 3.'), `${tema}: a mais perto é a sequência de 3`);
@@ -31,7 +31,7 @@ async function rodar(tema) {
   const progresso = (await P.ler('progresso'))[0];
   await P.gravar('progresso', [{ ...progresso, streak_atual: 13, ultimo_dia_ativo: '2027-03-01', sequencia_acertos: 6 }]);
   await abrir();
-  ok((await secao.locator('summary').innerText()).includes('(2 de 36)') && await secao.locator('.conquista .conquista__medalha:not(.conquista__medalha--falta)').count() === 2, `${tema}: as 2 ganhas ficam coloridas`);
+  ok((await secao.locator('h2').first().innerText()).includes('(2 de 36)') && await secao.locator('.conquista .conquista__medalha:not(.conquista__medalha--falta)').count() === 2, `${tema}: as 2 ganhas ficam coloridas`);
   ok((await secao.locator('[data-perto="streak_14"]').innerText()).includes('13 de 14 dias. Falta 1.'), `${tema}: a mais perto muda e diz "Falta 1"`);
   ok((await secao.locator('[data-badge=streak_3]').innerText()).includes('26/02/2027'), `${tema}: a ganha mostra a data`);
   await foto('perfil', '#sec-conquistas');

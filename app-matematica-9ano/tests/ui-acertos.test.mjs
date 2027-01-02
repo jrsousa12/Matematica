@@ -20,15 +20,17 @@ test('a seta de voltar só aparece nas telas de dentro', () => {
   assert.equal(destinoDoVoltar('caderno'), 'praticar');
   assert.equal(destinoDoVoltar('praticar'), '');
   assert.equal(destinoDoVoltar('praticar', ['relampago']), 'praticar');
+  assert.equal(destinoDoVoltar('praticar', ['codigo']), '');
   assert.equal(destinoDoVoltar('jogos', ['memoria']), 'jogos');
   assert.equal(destinoDoVoltar('jogos', ['labs']), 'praticar');
   assert.equal(destinoDoVoltar('labs', ['pizza']), 'jogos/labs');
+  assert.deepEqual([destinoDoVoltar('colecao'), destinoDoVoltar('colecao', ['selos']), destinoDoVoltar('album'), destinoDoVoltar('cartas')], ['perfil', 'colecao', 'colecao', 'colecao']);
   assert.equal(destinoDoVoltar('home'), '');
   assert.deepEqual(['loja', 'habilidade', 'vespera'].map((t) => destinoDoVoltar(t)), ['perfil', 'mapa', 'home']);
   const el = { hidden: true, innerHTML: '', setAttribute(n, v) { this[n] = v; } };
   globalThis.document = { getElementById: () => el };
   mostrarVoltar('album', []);
-  assert.deepEqual([el.hidden, el.href], [false, '#/perfil']);
+  assert.deepEqual([el.hidden, el.href], [false, '#/colecao']);
   assert.match(el.innerHTML, /<svg/);
   mostrarVoltar('home', []);
   assert.equal(el.hidden, true);

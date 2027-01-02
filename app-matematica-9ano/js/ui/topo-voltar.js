@@ -6,12 +6,14 @@ import { habilidadeDa } from '../motor/abertas.js';
 const DESTINOS = {
   caderno: 'praticar', contas: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos/labs',
   glossario: 'estudar', colinhas: 'estudar', tabelas: 'estudar', extras: 'estudar',
-  album: 'perfil', loja: 'perfil', habilidade: 'mapa', vespera: 'home', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', ligar: 'perfil', visual: 'configuracoes'
+  album: 'colecao', loja: 'perfil', habilidade: 'mapa', vespera: 'home', cartas: 'colecao', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', ligar: 'perfil', visual: 'configuracoes'
 };
 
 export function destinoDoVoltar(nome, params = []) {
   // Praticar e Estudar só têm volta nas telas de dentro (#/praticar/relampago, #/estudar/licoes)
+  if (nome === 'praticar' && ['codigo', 'revisao'].includes(params[0])) return ''; // é a própria aba, com a janela do código
   if (nome === 'praticar' || nome === 'estudar') return params.length ? nome : '';
+  if (nome === 'colecao') return params.length ? 'colecao' : 'perfil';
   if (nome === 'jogos' && params.length && params[0] !== 'labs') return 'jogos';
   if (nome === 'olimpiadas') return params.length ? 'olimpiadas' : 'praticar';
   if (nome === 'explicar') return `habilidade/${habilidadeDa(params[0])}`;

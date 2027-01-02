@@ -3,16 +3,16 @@
 O presente do projeto, e só ele: onde estamos, o que falta e o que fazer a seguir. Ler antes de qualquer tarefa.
 O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate-2027-01-01.md` com todos os detalhes antigos); decisões e mapa do código, em `REFERENCIA.md`. Consultar só por trecho, com `ferramentas/buscar.mjs`.
 
-## Panorama (01/01/2027)
+## Panorama (02/01/2027)
 
 **Regra anti-retrabalho:** o que está como feito aqui não se refaz nem se relê. Quantidade de questões: `node ferramentas/contar-questoes.mjs [--faltam]`, nunca à mão.
 
 | Frente | Estado atual |
 | :--- | :--- |
-| Versões | **`teste`: app 3.17.0 e painel 2.4.0.** **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
+| Versões | **`teste`: app 3.17.0 e painel 2.4.0** (3.18.0 e 2.4.1 prontos no ramo de trabalho, em conferência). **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
 | Banco de questões | **5.691 questões em 59 habilidades** no `teste` (3.997 no `main`), todas com 50 ou mais; 2.919 com apoio visual (51%); 2.265 de tipos novos. **74 lições** revisadas. Olimpíadas à parte: 300 da OLITEF e 50 da OBMEP. |
-| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0). Bateria completa rodada no 3.17.0 em 01/01/2027: 100% de cobertura; antes do `main`, rodar o `antes-do-main`. |
-| App do aluno | Completo: missões, lições, caderno de erros, Contas do dia, simulados, revisão com código, desafio do bimestre, olimpíadas, jogos, 12 laboratórios, prêmios e perfil. No principal só aparece o visual Constelação. |
+| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0); telas organizadas (3.18.0). Bateria completa do 3.18.0 em andamento (a última completa, no 3.17.0, deu 100% de cobertura); antes do `main`, rodar o `antes-do-main`. |
+| App do aluno | Completo: missões, lições, caderno de erros, Contas do dia, simulados, "Tenho um código" (simulado, desafio, revisão e trilha), desafio do bimestre, olimpíadas, jogos, 12 laboratórios, prêmios em "Minha coleção" e perfil. No principal só aparece o visual Constelação. |
 | Painel | Novo desde a 2.0: Hoje, Turma, Aula e Ajustes. |
 | Firebase (nuvem) | Código pronto e **desligado** até o professor criar os projetos, em fevereiro (`firebase/LEIA.md`, `materiais/plano-firebase.md`). Ao criar, publicar também a regra da liberação (`turmas/{turma}/publico/calendario`). Até lá vale o arquivo exportado. |
 | Guardadas fora do banco | Sobras do pacote de 20/12 em `materiais/lotes/sobras-*-pacote-2026-12-20.json`. Não precisam voltar. |
@@ -33,17 +33,17 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 | :--- | :--- |
 | 1. Documentos mais curtos | ✅ 01/01/2027 |
 | 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | ✅ 01/01/2027 (app 3.17.0) |
-| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | **prévia pronta em 02/01/2027, esperando a aprovação do professor:** https://claude.ai/artifact/Breh52zNCzWrBkJwpGWQnn (fontes em `materiais/pranchas-organizacao/`). Nenhum código do app mudou ainda |
+| 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | Praticar, código único e "Minha coleção": ✅ 02/01/2027 (app 3.18.0). **Resumo de prêmios: prévia com 4 opções, esperando a escolha do professor:** https://claude.ai/artifact/GAj77N4hBbqpUZX6JCUfyA (fontes em `materiais/pranchas-premios/`) |
 | 4. Painel: a mesma análise | a fazer |
 | 5. Limpeza, bateria completa e passagem ao `main` | a fazer |
 
 ## Próximos passos
 
-**Claude:** etapa 3 acima: com a prévia aprovada, escrever o código e os testes; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** etapa 3 acima: escolhida a opção do resumo de prêmios, escrever o código e os testes dela; depois, a etapa 4 (painel); receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
-0. Ver a prévia da etapa 3 e responder às 4 decisões do fim da página (grupos de Praticar, código T-, acessórios na coleção, resumo de prêmios).
+0. Escolher a opção (A, B, C ou D) do fim da missão na prévia, e olhar Praticar, Perfil e "Minha coleção" no app de teste.
 1. Gemini: 14 pedidos do 4º bimestre (o limite de uso dele estourou em 01/01; mandar quando liberar).
 2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
 3. Testes no celular: `materiais/o-que-fazer-agora.md`.

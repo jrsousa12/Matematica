@@ -10,7 +10,7 @@ import { esc, toast } from './comum.js';
 const passo = (n, titulo, corpo) => `<section class="card pilha-sm"><span class="rotulo">Passo ${n}</span><h2>${titulo}</h2>${corpo}</section>`;
 
 function passoFichas(fichas) {
-  if (!fichas.length) return passo(1, 'Ficha-resumo', '<p class="pequeno suave">Ainda não há fichas abertas para esta prova. Veja as suas colinhas no Perfil.</p>');
+  if (!fichas.length) return passo(1, 'Ficha-resumo', '<p class="pequeno suave">Ainda não há fichas abertas para esta prova. Veja as suas colinhas em Estudar.</p>');
   return passo(1, 'Ficha-resumo', `<p class="pequeno">Leia as fichas das habilidades que mais pedem revisão.</p>
     <ul class="lista-simples" role="list">${fichas.map((f) => `<li><a class="botao botao--secundario botao--compacto" href="#/ficha/${esc(f.codigo)}">
       ${esc(f.codigo)} · ${esc(f.titulo)}</a></li>`).join('')}</ul>`);

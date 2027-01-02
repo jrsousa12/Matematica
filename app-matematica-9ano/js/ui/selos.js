@@ -1,4 +1,4 @@
-// Selos de conquista nas telas: desenho com o movimento de cada nível, coleção no Perfil (os que faltam em silhueta),
+// Selos de conquista nas telas: desenho com o movimento de cada nível, tela em Minha coleção (os que faltam em silhueta),
 // selo grande ao tocar e "Novo selo" no Resultado. Desenhos em icons/selos/: um centro e uma moldura por área e nível (V2.4 do professor, materiais/pranchas-selos/).
 
 import { resumoSelos, AREAS_SELOS, NIVEIS_SELOS } from '../motor/selos.js';
@@ -39,14 +39,14 @@ function htmlArea(a) {
   </section>`;
 }
 
-// Seção do Perfil, logo antes das Conquistas. Fechada até o aluno abrir (são 25 desenhos).
+// Tela Minha coleção > Selos.
 export function htmlSelos(dados) {
   const r = resumoSelos(dados);
-  return `<details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-selos">
-    <summary><h2>Selos (${r.ganhos} de ${r.total})</h2></summary>
+  return `<section class="pilha-sm" id="sec-selos">
+    <h2>Selos (${r.ganhos} de ${r.total})</h2>
     <p class="pequeno">Acerte tudo numa missão, num treino relâmpago ou num simulado: é uma rodada perfeita. Ela conta para as áreas que mais apareceram na rodada.</p>
     <div class="selos-areas">${r.areas.map(htmlArea).join('')}</div>
-  </details>`;
+  </section>`;
 }
 
 function abrirSelo(a, n) {
