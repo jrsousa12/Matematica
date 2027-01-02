@@ -9,9 +9,9 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 
 | Frente | Estado atual |
 | :--- | :--- |
-| Versões | **`teste`: app 3.18.0 e painel 2.5.0**, desde 02/01/2027. **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
+| Versões | **`teste`: app 3.18.1 e painel 2.5.0**, desde 02/01/2027. **`main`: app 3.14.0 e painel 2.2.1**, desde 01/01/2027. Para voltar o `main` ao que era em 29/12: `239031a` (app 3.3.29, painel 1.22.25). |
 | Banco de questões | **5.691 questões em 59 habilidades** no `teste` (3.997 no `main`), todas com 50 ou mais; 2.919 com apoio visual (51%); 2.265 de tipos novos. **74 lições** revisadas. Olimpíadas à parte: 300 da OLITEF e 50 da OBMEP. |
-| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0); telas organizadas (3.18.0); painel em 11 telas (2.5.0). Bateria completa do painel 2.5.0: em andamento (a do 3.18.0 passou em 02/01); antes do `main`, rodar o `antes-do-main`. |
+| No `teste`, esperando o `main` | Tipos novos do 2º bimestre (845, revisados com o Gemini) e do 3º (849, a revisar); abertura mais rápida (3.17.0); telas organizadas (3.18.0); painel em 11 telas (2.5.0). No painel 2.5.0, os 92 testes de tela passaram em 02/01. Bateria final do app 3.18.1 com o painel 2.5.0: em andamento; só passar ao `main` com o PODE dela. |
 | App do aluno | Completo: missões, lições, caderno de erros, Contas do dia, simulados, "Tenho um código" (simulado, desafio, revisão e trilha), desafio do bimestre, olimpíadas, jogos, 12 laboratórios, prêmios em "Minha coleção" e perfil. No principal só aparece o visual Constelação. |
 | Painel | 11 telas em 4 áreas: Hoje; Turma (Alunos, Habilidades, Contas, Chamada); Aula (Liberar, Códigos, Questões, Abertas); Ajustes (Arquivos, Configurações). |
 | Firebase (nuvem) | Código pronto e **desligado** até o professor criar os projetos, em fevereiro (`firebase/LEIA.md`, `materiais/plano-firebase.md`). Ao criar, publicar também a regra da liberação (`turmas/{turma}/publico/calendario`). Até lá vale o arquivo exportado. |
@@ -35,15 +35,15 @@ O que já terminou está em `materiais/arquivo/` (`historico.md`, e `handoff-ate
 | 2. Velocidade: fim do download duplo; desenhos pesados só quando a tela abrir | ✅ 01/01/2027 (app 3.17.0) |
 | 3. Telas: Praticar em 3 grupos, um só "Tenho um código", "Minha coleção", resumo único de prêmios | ✅ 02/01/2027 (app 3.18.0), com o resumo de prêmios em lista (opção A) |
 | 4. Painel: de 14 telas para 11 | ✅ 02/01/2027 (painel 2.5.0), como na prévia aprovada |
-| 5. Limpeza, bateria completa e passagem ao `main` | a fazer |
+| 5. Limpeza, bateria completa e passagem ao `main` | limpeza ✅ 02/01/2027 (app 3.18.1); bateria final em andamento; `main` só com a ordem do professor |
 
 ## Próximos passos
 
-**Claude:** etapa 5 acima, quando o professor pedir: limpeza, `antes-do-main` e, só com a ordem dele, passar ao `main`; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
+**Claude:** terminar a etapa 5: `antes-do-main` dizendo PODE e, só com a ordem do professor, passar ao `main`; receber os 14 lotes do 4º bimestre quando chegarem (pedidos em `materiais/pedidos-gemini/`); depois, só questões de OLITEF e OBMEP (a OBMEP tem 50 e a OLITEF, 300).
 
 **Professor:**
 
-0. Olhar o painel de teste (2.5.0): Alunos, Códigos, Liberar, Arquivos e Configurações, no celular e no computador. Olhar também o app de teste (3.18.0): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
+0. Olhar o painel de teste (2.5.0): Alunos, Códigos, Liberar, Arquivos e Configurações, no celular e no computador. Olhar também o app de teste (3.18.1): Praticar, "Tenho um código", Perfil, "Minha coleção" e o fim de uma missão.
 1. Gemini: 14 pedidos do 4º bimestre (o limite de uso dele estourou em 01/01; mandar quando liberar).
 2. Revisões com o Gemini: ver "Fila de revisão" em `materiais/planejamento-2027.md` (tipos novos do 3º bimestre, 5 lotes da OLITEF, textos do "Avisar erro", do painel novo e da Revisão com código).
 3. Testes no celular: `materiais/o-que-fazer-agora.md`.

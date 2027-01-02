@@ -45,8 +45,8 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
   return v;
 }
 
-// Aviso único "Novos visuais: quer conhecer?" (Etapa 2 do V6, parte C): aparece na Início até o aluno
-// tocar em "Conhecer" ou "Agora não". Não aparece para quem já escolheu um visual em Configurações.
+// Aviso único dos visuais (só no app de teste): um dos avisos redondos da Início, até o aluno abrir.
+// Não aparece para quem já escolheu um visual em Configurações.
 const CHAVE_AVISO_VISUAIS = chaveDoAluno('mat9_aviso_visuais');
 
 export function mostrarAvisoVisuais(teste = EM_TESTE) {
