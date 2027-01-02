@@ -132,8 +132,9 @@ ok(await page.locator(`[data-c="${ultima.id}"].figurinha--colada`).count() === 1
 await P.abrir('#/inicio');
 const premio = await page.evaluate(async (carta) => {
   const { telaBau } = await import('./js/ui/bau.js');
-  setTimeout(() => document.querySelector('.bau-botao').click(), 50);
-  setTimeout(() => document.querySelector('[href="#/cartas"]').click(), 900);
+  // toca assim que a peça existe: o baú é desenhado depois de ler os arquivos dele, e o tempo varia
+  const tocar = (sel) => new Promise((pronto) => { const t = setInterval(() => { const e = document.querySelector(sel); if (e) { clearInterval(t); e.click(); pronto(); } }, 30); });
+  tocar('.bau-botao').then(() => tocar('.bau-premio [href="#/cartas"]'));
   return (await telaBau({ tipo: 'grande', moedas: 30, item: { tipo: 'carta', id: carta.id, carta }, trocado: false })).moedas;
 }, ultima);
 ok(premio === 30 && page.url().endsWith('#/cartas') && await page.locator('.bau-tela').count() === 0, '"Ver na coleção" fecha o baú e leva às cartas');
